@@ -1,0 +1,217 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:24:00+00:00'
+evidence_fingerprint: be99e066f4a383f64d998cd31f552306e433e6f44c421fbcbbbacc70aa406add
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/config-validator
+  repository_id: 178277384
+  url: https://github.com/GoogleCloudPlatform/config-validator
+  description: Golang library which provides functionality to evaluate GCP resources against Rego-based policies
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-24T16:42:36Z'
+  stars: 48
+  readme_url: https://github.com/GoogleCloudPlatform/config-validator/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 63894da4c9e3f81a6333bb3c56973b321121f817
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  - build/policy-tool/Dockerfile
+  - build/proto/Dockerfile
+  source_files_inspected:
+  - cmd/server/main.go
+  - main.go
+  - cmd/policy-tool/debug/debug.go
+  - cmd/policy-tool/lint/lint.go
+  repository_tree:
+    status: captured
+    sha: 713c1894960e687766757910361e69ff36c1108c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a Golang library which provides functionality to evaluate GCP resources against Rego-based policies.
+    It can be used to add config policy support to new projects without having to integrate Rego parsing directly.
+  why_used: Golang library which provides functionality to evaluate GCP resources against Rego-based policies
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Dockerfile
+    - Makefile
+    - Open Policy Agent
+    frameworks_and_libraries: []
+    dependencies:
+    - cloud.google.com/go
+    - cloud.google.com/go/accesscontextmanager
+    - cloud.google.com/go/asset
+    - cloud.google.com/go/compute
+    - cloud.google.com/go/compute/metadata
+    - cloud.google.com/go/iam
+    - cloud.google.com/go/longrunning
+    - cloud.google.com/go/orgpolicy
+    - cloud.google.com/go/osconfig
+    - cloud.google.com/go/storage
+    - github.com/OneOfOne/xxhash
+    - github.com/agnivade/levenshtein
+    - github.com/antlr/antlr4/runtime/Go/antlr
+    - github.com/asaskevich/govalidator
+    - github.com/beorn7/perks
+    - github.com/blang/semver/v4
+    - github.com/cenkalti/backoff/v4
+    - github.com/cespare/xxhash/v2
+    - github.com/davecgh/go-spew
+    - github.com/emicklei/go-restful/v3
+    - github.com/evanphx/json-patch
+    - github.com/evanphx/json-patch/v5
+    - github.com/felixge/httpsnoop
+    - github.com/fsnotify/fsnotify
+    - github.com/ghodss/yaml
+    - github.com/go-ini/ini
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/go-openapi/analysis
+    - github.com/go-openapi/errors
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/loads
+    - github.com/go-openapi/spec
+    - github.com/go-openapi/strfmt
+    - github.com/go-openapi/swag
+    - github.com/go-openapi/validate
+    - github.com/go-stack/stack
+    - github.com/gobwas/glob
+    - github.com/gogo/protobuf
+    - github.com/golang/glog
+    - github.com/golang/groupcache
+    - github.com/golang/protobuf
+    - github.com/google/cel-go
+    - github.com/google/gnostic
+    - github.com/google/go-cmp
+    - github.com/google/gofuzz
+    - github.com/google/pprof
+    - github.com/google/uuid
+    - github.com/googleapis/enterprise-certificate-proxy
+    - github.com/googleapis/gax-go/v2
+    - github.com/gorilla/mux
+    - github.com/grpc-ecosystem/grpc-gateway/v2
+    - github.com/hashicorp/errwrap
+    - github.com/hashicorp/go-multierror
+    - github.com/imdario/mergo
+    - github.com/inconshreveable/mousetrap
+    - github.com/josharian/intern
+    - github.com/json-iterator/go
+    - github.com/mailru/easyjson
+    - github.com/matttproud/golang_protobuf_extensions
+    - github.com/miekg/dns
+    - github.com/mitchellh/mapstructure
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/munnerz/goautoneg
+    - github.com/oklog/ulid
+    - github.com/open-policy-agent/frameworks/constraint
+    - github.com/open-policy-agent/gatekeeper/v3
+    - github.com/open-policy-agent/opa
+    - github.com/pkg/errors
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/rcrowley/go-metrics
+    - github.com/sirupsen/logrus
+    - github.com/smallfish/simpleyaml
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/stoewer/go-strcase
+    - github.com/tchap/go-patricia/v2
+    - github.com/xeipuuv/gojsonpointer
+    - github.com/xeipuuv/gojsonreference
+    - github.com/yashtewari/glob-intersection
+    - go.mongodb.org/mongo-driver
+    - go.opencensus.io
+    - go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/exporters/otlp/internal/retry
+    - go.opentelemetry.io/otel/exporters/otlp/otlptrace
+    - go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/sdk
+    - go.opentelemetry.io/otel/trace
+    - go.opentelemetry.io/proto/otlp
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sys
+    - golang.org/x/term
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/server/main.go,
+    main.go, cmd/policy-tool/debug/debug.go, cmd/policy-tool/lint/lint.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/config-validator/blob/master/README.md
+  path: README.md
+  blob_sha: 63894da4c9e3f81a6333bb3c56973b321121f817
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 1338dafd56d8c289603d3ae40d850c7c5b66a337
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 93610f3b1a67bd4c503c51f6bd5f57b90619cbc9
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 801d1d5faa34507c316c892cec167a5aec00eaad
+  retrieved: true
+- type: manifest
+  path: build/policy-tool/Dockerfile
+  blob_sha: 960c509689d932f5e28d7d495450a1873534f2fc
+  retrieved: true
+- type: manifest
+  path: build/proto/Dockerfile
+  blob_sha: 99eacca39c7bbf55b2be13a6a9b35375124dd3d8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 220738
+    Dockerfile: 3609
+    Makefile: 3079
+    Open Policy Agent: 2355
+- type: Git tree
+  status: captured
+  sha: 713c1894960e687766757910361e69ff36c1108c
+  truncated: false
+- type: source_file
+  path: cmd/server/main.go
+  blob_sha: 5d801c4b7de2987a566aac96ab4908935869e3fe
+  retrieved: true
+- type: source_file
+  path: main.go
+  blob_sha: 1641b726a0e4b2a0fec460cf75153ad7a7bcd135
+  retrieved: true
+- type: source_file
+  path: cmd/policy-tool/debug/debug.go
+  blob_sha: 1fd383745d13bc3a6dfcaea37c990104b0a95fda
+  retrieved: true
+- type: source_file
+  path: cmd/policy-tool/lint/lint.go
+  blob_sha: 64ca68c3151908cb00fc969f9f6f74dcbe0c9257
+  retrieved: true

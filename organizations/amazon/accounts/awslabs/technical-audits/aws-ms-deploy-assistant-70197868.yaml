@@ -1,0 +1,149 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:35:08+00:00'
+evidence_fingerprint: 6d7159fe5af714abfc3cc832c0590d642549b4286232d6e4d49d1db48f1697b5
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-ms-deploy-assistant
+  repository_id: 70197868
+  url: https://github.com/awslabs/aws-ms-deploy-assistant
+  description: The AWS Deployment Assistance for Microsoft Developer Platform enables integration of the AWS CodePipeline
+    and CodeDeploy Services into the Visual Studio or Team Foundation Server build process
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-01-29T20:48:44Z'
+  stars: 8
+  readme_url: https://github.com/awslabs/aws-ms-deploy-assistant/blob/master/Readme.md
+  readme_path: Readme.md
+  readme_sha: 1c10b299f2221e7ec8b5745a0a5b1056eeb65f06
+  manifest_paths: []
+  source_files_inspected:
+  - DemoSite/Scripts/src/index.js
+  - DemoSite/Scripts/src/modifiers/index.js
+  - DemoSite/Scripts/src/utils/index.js
+  - DemoSite/Scripts/src/methods/defaults.js
+  repository_tree:
+    status: captured
+    sha: 864f1c00c47e05f204c28513af88454a94d71330
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Deployment automation from Microsoft Developer platforms (Microsoft Visual Studio and/or Microsoft Team
+    Foundation Server) to AWS EC2 instances is a common customer requirement. AWS Developer Tools can support the
+    continuos delivery/continuous deployment requirements for AWS customers leveraging these development platforms
+    at a very low cost while monitoring and maintaining application availability. This capability comes through
+    the AWS CodePipline and CodeDeploy services that can consume the precomipled output of the Microsoft Build System.
+    To begin this pipeline, build output must be packaged and uploaded to an AWS S3 staging location where it is
+    pickedup by the AWS CodePipeline service and can then flow through a customer defined continous delivery workflow.
+  why_used: The AWS Deployment Assistance for Microsoft Developer Platform enables integration of the AWS CodePipeline
+    and CodeDeploy Services into the Visual Studio or Team Foundation Server build process
+  core_features:
+  - name: Build Output Preparation
+    description: Build Output Preparation
+    evidence:
+    - README.md#Features
+  - name: Automates the packaging and preparation of build output
+    description: Automates the packaging and preparation of build output
+    evidence:
+    - README.md#Features
+  - name: Extensible plugin framework enables custom task insertion (more info below)
+    description: Extensible plugin framework enables custom task insertion (more info below)
+    evidence:
+    - README.md#Features
+  - name: Create Deployment Package
+    description: Create Deployment Package
+    evidence:
+    - README.md#Features
+  - name: Creates zip format archive of build output
+    description: Creates zip format archive of build output
+    evidence:
+    - README.md#Features
+  - name: Filtered by include and exclude expression
+    description: Filtered by include and exclude expression
+    evidence:
+    - README.md#Features
+  - name: Upload Package to S3 Drop Location
+    description: Upload Package to S3 Drop Location
+    evidence:
+    - README.md#Features
+  - name: Package pushed to S3 drop location where CodePipeline can pickup and execution workflow
+    description: Package pushed to S3 drop location where CodePipeline can pickup and execution workflow
+    evidence:
+    - README.md#Features
+  - name: Uses stored credential profile
+    description: Uses stored credential profile
+    evidence:
+    - README.md#Features
+  - name: Stored Credential Profile Management
+    description: Stored Credential Profile Management
+    evidence:
+    - README.md#Features
+  - name: Enables command line management of stored credential profiles
+    description: Enables command line management of stored credential profiles
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - JavaScript
+    - C#
+    - HTML
+    - PowerShell
+    - CSS
+    - ASP
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: DemoSite/Scripts/src/index.js,
+    DemoSite/Scripts/src/modifiers/index.js, DemoSite/Scripts/src/utils/index.js, DemoSite/Scripts/src/methods/defaults.js'
+  setup_and_usage: []
+  limitations:
+  - 'AWS EC2 Deployment Assistant for Microsoft Developer Platforms: Deployment automation from Microsoft Developer
+    platforms (Microsoft Visual Studio and/or Microsoft Team Foundation Server) to AWS EC2 instances is a common
+    customer requirement. AWS Developer Tools can support the continuos delivery/continuous deployment requirements
+    for AWS customers leveraging these development platforms at a very low cost while '
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-ms-deploy-assistant/blob/master/Readme.md
+  path: Readme.md
+  blob_sha: 1c10b299f2221e7ec8b5745a0a5b1056eeb65f06
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 550576
+    C#: 72499
+    HTML: 9683
+    PowerShell: 2452
+    CSS: 1058
+    ASP: 646
+- type: Git tree
+  status: captured
+  sha: 864f1c00c47e05f204c28513af88454a94d71330
+  truncated: false
+- type: source_file
+  path: DemoSite/Scripts/src/index.js
+  blob_sha: 3f37a066993639935b98fb1942546f5a24547a86
+  retrieved: true
+- type: source_file
+  path: DemoSite/Scripts/src/modifiers/index.js
+  blob_sha: 3fd648a8c66a7badaef7fa73403f772ec153fc58
+  retrieved: true
+- type: source_file
+  path: DemoSite/Scripts/src/utils/index.js
+  blob_sha: 7f386808fa8a202400a9375a33bc04e1af4b23c2
+  retrieved: true
+- type: source_file
+  path: DemoSite/Scripts/src/methods/defaults.js
+  blob_sha: 461f98106e94dbcb9884a22656250e177fde08fb
+  retrieved: true

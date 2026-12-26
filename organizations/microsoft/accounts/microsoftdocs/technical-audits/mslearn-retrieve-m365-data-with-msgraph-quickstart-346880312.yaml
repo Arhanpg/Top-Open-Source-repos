@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:36:43+00:00'
+evidence_fingerprint: 3117304eccc72cee76ce7f193117b96aab3fb78d46fd2e78e65e93fac7629e5f
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-retrieve-m365-data-with-msgraph-quickstart
+  repository_id: 346880312
+  url: https://github.com/MicrosoftDocs/mslearn-retrieve-m365-data-with-msgraph-quickstart
+  description: 'Quick start sample using JavaScript to retrieve M365 data using Microsoft Graph '
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-03-18T03:32:15Z'
+  stars: 47
+  readme_url: https://github.com/MicrosoftDocs/mslearn-retrieve-m365-data-with-msgraph-quickstart/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ccca29975cf54d94aa4f26fc90ef0ed04019b1a6
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - auth.js
+  - graph.js
+  - ui.js
+  repository_tree:
+    status: captured
+    sha: c6b307114cc0f62c3a5a6f1565c5d607d738b072
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: You have to register an application in Azure Active Directory in order to run this application. You could
+    do it manually in the Azure Portal.
+  why_used: Quick start sample using JavaScript to retrieve M365 data using Microsoft Graph
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: auth.js, graph.js,
+    ui.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-retrieve-m365-data-with-msgraph-quickstart/blob/main/README.md
+  path: README.md
+  blob_sha: ccca29975cf54d94aa4f26fc90ef0ed04019b1a6
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 3061926000a281b56b85180c079a554f37886183
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 2690
+    HTML: 955
+- type: Git tree
+  status: captured
+  sha: c6b307114cc0f62c3a5a6f1565c5d607d738b072
+  truncated: false
+- type: source_file
+  path: auth.js
+  blob_sha: c9b88e5344943b9f630d91a604f50a507773c269
+  retrieved: true
+- type: source_file
+  path: graph.js
+  blob_sha: 13466e514a09bdbb852bcf0a445c49fe5f335a1d
+  retrieved: true
+- type: source_file
+  path: ui.js
+  blob_sha: 4e54df59783d9380bfcd8ff62f5de894d1014a6f
+  retrieved: true

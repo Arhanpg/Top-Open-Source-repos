@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:21:36+00:00'
+evidence_fingerprint: cde0806a69da842d1406b672494caae6850d2631444da5609c20d07c47c6524a
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/compute-windows-drivers
+  repository_id: 30994515
+  url: https://github.com/GoogleCloudPlatform/compute-windows-drivers
+  description: 'Windows paravirtualized '
+  default_branch: master
+  license_spdx: BSD-3-Clause
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2019-06-11T18:08:16Z'
+  stars: 7
+  readme_url: https://github.com/GoogleCloudPlatform/compute-windows-drivers/blob/master/NetKVM/ReadMe.txt
+  readme_path: NetKVM/ReadMe.txt
+  readme_sha: 7f9719811168836f04a58e361985745b67cfa381
+  manifest_paths:
+  - vioserial/lib/makefile
+  - vioserial/libtestapp/makefile
+  - vioserial/libtestsvc/makefile
+  - NetKVM/DebugTools/HCKParser/Makefile
+  source_files_inspected:
+  - Balloon/app/main.cpp
+  - vioserial/app/main.cpp
+  - vioserial/lib/main.cpp
+  - NetKVM/DebugTools/NetKVMDumpParser/main.cpp
+  repository_tree:
+    status: captured
+    sha: 6d5ec8342f760478d67be690d157ba89dca95de9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: For any queries/suggestion/complains please contact me yvugenfi-redhat-dot-com
+  why_used: Windows paravirtualized
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - C++
+    - Batchfile
+    - JavaScript
+    - Ruby
+    - Visual Basic
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Balloon/app/main.cpp,
+    vioserial/app/main.cpp, vioserial/lib/main.cpp, NetKVM/DebugTools/NetKVMDumpParser/main.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/compute-windows-drivers/blob/master/NetKVM/ReadMe.txt
+  path: NetKVM/ReadMe.txt
+  blob_sha: 7f9719811168836f04a58e361985745b67cfa381
+  retrieved: true
+- type: manifest
+  path: vioserial/lib/makefile
+  blob_sha: 58db4ce3b185099606c7023d59f5717b116a2227
+  retrieved: true
+- type: manifest
+  path: vioserial/libtestapp/makefile
+  blob_sha: 58db4ce3b185099606c7023d59f5717b116a2227
+  retrieved: true
+- type: manifest
+  path: vioserial/libtestsvc/makefile
+  blob_sha: 58db4ce3b185099606c7023d59f5717b116a2227
+  retrieved: true
+- type: manifest
+  path: NetKVM/DebugTools/HCKParser/Makefile
+  blob_sha: 90b4dcd31c05478cec78753958508c79b8e826f9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 1357681
+    C++: 799865
+    Batchfile: 44585
+    JavaScript: 9251
+    Ruby: 8689
+    Visual Basic: 2056
+    Makefile: 834
+- type: Git tree
+  status: captured
+  sha: 6d5ec8342f760478d67be690d157ba89dca95de9
+  truncated: false
+- type: source_file
+  path: Balloon/app/main.cpp
+  blob_sha: fc0862788cc1e80ba93320439adc9488d8dc9b62
+  retrieved: true
+- type: source_file
+  path: vioserial/app/main.cpp
+  blob_sha: 127041ae18b40b33ed98ec24afed8a33e2e57c4c
+  retrieved: true
+- type: source_file
+  path: vioserial/lib/main.cpp
+  blob_sha: e65082747bbe0a96306e9ab5db95a45b4278adb4
+  retrieved: true
+- type: source_file
+  path: NetKVM/DebugTools/NetKVMDumpParser/main.cpp
+  blob_sha: a8733e2636138353a13f7aef9511eb4c3ff467fc
+  retrieved: true

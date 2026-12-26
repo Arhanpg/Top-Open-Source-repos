@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:20:47+00:00'
+evidence_fingerprint: 4e20e698328e4a2b4058576f9ec17897e263aa40701bdb870a84d95fd4bc8644
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-last-mile-district-opt
+  repository_id: 527404444
+  url: https://github.com/awslabs/aws-last-mile-district-opt
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-08-25T02:39:30Z'
+  stars: 1
+  readme_url: https://github.com/awslabs/aws-last-mile-district-opt/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f2605588433ef961ceb96aac3f571f1081469fdb
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - 01_data_download_bgu.py
+  - 03_gen_dist_matrix.py
+  - 04_gen_graph.py
+  - 05_graph_partition.py
+  repository_tree:
+    status: captured
+    sha: f8608d2a8c045faf67050d3e19b2bec79744673a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository demonstrates our solution to the district optimization problem for package allocation
+    and last mile planning). In our approach, we assemble basic geographic units, such as streets, post code areas,
+    suburbs, into larger geographic districts known as **polygons**, in order to achieve some optimisation objectives
+    or planning criteria. Packages are automatically allocated to different polygons based on the spatial matching
+    between their addresses and the geo-fence of the established polygons. Our solution runs on SageMaker notebook
+    instances.
+  why_used: This repository demonstrates our solution to the district optimization problem for package allocation
+    and last mile planning). In our approach, we assemble basic geographic units, such as streets, post code areas,
+    suburbs, into larger geographic districts known as **polygons**, in order to achieve some optimisation objectives
+    or planning criteria. Packages are automatically allocated to different polygons based on the spatial matching
+    between their addresses and the geo-fence of the established polygons. Our solution runs on SageMaker notebook
+    instances.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - geopandas
+    - metis
+    - shapely
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: 01_data_download_bgu.py,
+    03_gen_dist_matrix.py, 04_gen_graph.py, 05_graph_partition.py'
+  setup_and_usage:
+  - 'Quick Start: Going through Step 1 to Step 7 by running the following terminal commands on a SageMaker notebook
+    instance. Step 2 and Step 3 can also be integrated as a SageMaker processing job.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-last-mile-district-opt/blob/main/README.md
+  path: README.md
+  blob_sha: f2605588433ef961ceb96aac3f571f1081469fdb
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 4402af47568a3ab6a58f85f2b5108d089c7ad30e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 17325
+- type: Git tree
+  status: captured
+  sha: f8608d2a8c045faf67050d3e19b2bec79744673a
+  truncated: false
+- type: source_file
+  path: 01_data_download_bgu.py
+  blob_sha: f2eef1aeb363d30c427894322c5c2b51910a6331
+  retrieved: true
+- type: source_file
+  path: 03_gen_dist_matrix.py
+  blob_sha: e7dd394a3d3f15736db9ec4a83a5abef3f15357d
+  retrieved: true
+- type: source_file
+  path: 04_gen_graph.py
+  blob_sha: 98509ecd7ac484ac3c6cca107655d1af28b0d09a
+  retrieved: true
+- type: source_file
+  path: 05_graph_partition.py
+  blob_sha: a5643028d9ca4ec4618255d81ef2de6e6473c75e
+  retrieved: true

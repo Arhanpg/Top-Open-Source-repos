@@ -1,0 +1,130 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:24:16+00:00'
+evidence_fingerprint: 8b29eacd229ddd0d59e4e9aaf820d98ad2ba52d18f0b96d47434e9c1d15369eb
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-connect-ivr-searchandplay
+  repository_id: 357370787
+  url: https://github.com/aws-samples/amazon-connect-ivr-searchandplay
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-07-27T06:06:01Z'
+  stars: 3
+  readme_url: https://github.com/aws-samples/amazon-connect-ivr-searchandplay/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 28f40e86159ce9035acd4fea584759c378533799
+  manifest_paths:
+  - package.json
+  - amplify/backend/function/connectgetreclambda/src/package.json
+  - amplify/backend/function/connectgeturl/src/package.json
+  source_files_inspected:
+  - amplify/backend/function/connectgetreclambda/src/app.js
+  - amplify/backend/function/connectgetreclambda/src/index.js
+  - amplify/backend/function/connectgeturl/src/app.js
+  - amplify/backend/function/connectgeturl/src/index.js
+  repository_tree:
+    status: captured
+    sha: 0a3dabc1c58d43b146f418edf8f03e8303481180
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Wagering IVR provides the capability for users to Search and Play IVR call recordings
+  why_used: Wagering IVR provides the capability for users to Search and Play IVR call recordings
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - CSS
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-amplify
+    - aws-amplify-react
+    - aws-serverless-express
+    - axios
+    - body-parser
+    - bunyan
+    - express
+    - js-file-download
+    - lodash
+    - moment
+    - prop-types
+    - query-string
+    - react
+    - react-dates
+    - react-dom
+    - react-json-view
+    - react-moment-proptypes
+    - react-router-dom
+    - react-scripts
+    - react-sound
+    - semantic-ui-react
+    - styled-components
+    - url-parse
+    - wavesurfer.js
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: amplify/backend/function/connectgetreclambda/src/app.js,
+    amplify/backend/function/connectgetreclambda/src/index.js, amplify/backend/function/connectgeturl/src/app.js,
+    amplify/backend/function/connectgeturl/src/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-connect-ivr-searchandplay/blob/main/README.md
+  path: README.md
+  blob_sha: 28f40e86159ce9035acd4fea584759c378533799
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: b288b0a22b0350f0e117189a6729f62790bda923
+  retrieved: true
+- type: manifest
+  path: amplify/backend/function/connectgetreclambda/src/package.json
+  blob_sha: d0c30d44fc1d75b1e6df357860da17e1b433ab5a
+  retrieved: true
+- type: manifest
+  path: amplify/backend/function/connectgeturl/src/package.json
+  blob_sha: da109f8d5e9828010cb0a9ad636c33fa2af38d6a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 48623
+    HTML: 1719
+    CSS: 79
+    Shell: 56
+- type: Git tree
+  status: captured
+  sha: 0a3dabc1c58d43b146f418edf8f03e8303481180
+  truncated: false
+- type: source_file
+  path: amplify/backend/function/connectgetreclambda/src/app.js
+  blob_sha: 5d5e8d7c3a53956215d4d4a88d6ead978c61f4f0
+  retrieved: true
+- type: source_file
+  path: amplify/backend/function/connectgetreclambda/src/index.js
+  blob_sha: 951246da897c10cc527b4309451f371182d23553
+  retrieved: true
+- type: source_file
+  path: amplify/backend/function/connectgeturl/src/app.js
+  blob_sha: 9500516042e1eefceb1905a5ba7b6ca4ba3374ad
+  retrieved: true
+- type: source_file
+  path: amplify/backend/function/connectgeturl/src/index.js
+  blob_sha: 951246da897c10cc527b4309451f371182d23553
+  retrieved: true

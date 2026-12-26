@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:30:27+00:00'
+evidence_fingerprint: f836fb177df8665b79c6de0031abf891ed24719426032e8234df28c191475b00
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Microsoft.Extensions.Caching.Postgres
+  repository_id: 975046506
+  url: https://github.com/Azure/Microsoft.Extensions.Caching.Postgres
+  description: Distributed cache implemented with Postgres
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T17:06:41Z'
+  stars: 69
+  readme_url: https://github.com/Azure/Microsoft.Extensions.Caching.Postgres/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4232db2bba5a4fd0f05d532bbd735d95a31d7f1b
+  manifest_paths:
+  - Dockerfile
+  source_files_inspected:
+  - src/AssemblyInfo.cs
+  - src/CallerArgument/CallerArgumentExpressionAttribute.cs
+  - src/Columns.cs
+  - src/DatabaseOperations.cs
+  repository_tree:
+    status: captured
+    sha: 02e8a1c153ff28e2b9d40cf2a2b62199a88e6203
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A distributed cache implementation using PostgreSQL for .NET applications.
+  why_used: Distributed cache implemented with Postgres
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/AssemblyInfo.cs,
+    src/CallerArgument/CallerArgumentExpressionAttribute.cs, src/Columns.cs, src/DatabaseOperations.cs'
+  setup_and_usage:
+  - 'Installation: Install the NuGet package:'
+  - 'Installation: dotnet add package Microsoft.Extensions.Caching.Postgres'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Microsoft.Extensions.Caching.Postgres/blob/main/README.md
+  path: README.md
+  blob_sha: 4232db2bba5a4fd0f05d532bbd735d95a31d7f1b
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 51babc890ac634d132c4ee866e24dd13641aa25d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 107132
+    PowerShell: 3400
+    Dockerfile: 411
+- type: Git tree
+  status: captured
+  sha: 02e8a1c153ff28e2b9d40cf2a2b62199a88e6203
+  truncated: false
+- type: source_file
+  path: src/AssemblyInfo.cs
+  blob_sha: faff9cb20ec7828d8bcb40f2568b95e89fd46f0a
+  retrieved: true
+- type: source_file
+  path: src/CallerArgument/CallerArgumentExpressionAttribute.cs
+  blob_sha: bac02b8b5aa673d3b0cb6a3e9600342baf64dc63
+  retrieved: true
+- type: source_file
+  path: src/Columns.cs
+  blob_sha: cc9099d86367307735714ae53b4462dfc938b101
+  retrieved: true
+- type: source_file
+  path: src/DatabaseOperations.cs
+  blob_sha: 1ae782158bd9fef067bac071206cd9ea40baa17b
+  retrieved: true

@@ -1,0 +1,126 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:38:20+00:00'
+evidence_fingerprint: 98055ad3b476c1d907aeb443b6bdf0689dd253ca48e8648e28eeffa6358a5175
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/conversational-analytics-prism
+  repository_id: 1444485051
+  url: https://github.com/GoogleCloudPlatform/conversational-analytics-prism
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T19:07:53Z'
+  stars: 13
+  readme_url: https://github.com/GoogleCloudPlatform/conversational-analytics-prism/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 839364682a72f5476521fb4ead3d838baf82d5b9
+  manifest_paths:
+  - Dockerfile
+  - pyproject.toml
+  source_files_inspected:
+  - src/prism/cli.py
+  - src/prism/ui/app.py
+  - src/prism/__init__.py
+  - src/prism/client/__init__.py
+  repository_tree:
+    status: captured
+    sha: 453a77a82768372b01be76399fde0b57ec0049dd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Copyright 2026 Google LLC
+  why_used: Copyright 2026 Google LLC
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    - Mako
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - alembic
+    - cloud-sql-python-connector
+    - dash
+    - dash-iconify
+    - dash-mantine-components
+    - dash-vega-components
+    - fast-depends
+    - flask
+    - google-api-core
+    - google-auth
+    - google-cloud-bigquery
+    - google-cloud-geminidataanalytics
+    - google-genai
+    - gunicorn
+    - looker-sdk
+    - pg8000
+    - protobuf
+    - psutil
+    - psycopg2-binary
+    - pydantic
+    - python-dotenv
+    - sqlalchemy
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/prism/cli.py,
+    src/prism/ui/app.py, src/prism/__init__.py, src/prism/client/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/conversational-analytics-prism/blob/main/README.md
+  path: README.md
+  blob_sha: 839364682a72f5476521fb4ead3d838baf82d5b9
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 5598e5b15698601607d4c34663e76d3fd2d30344
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 2e15948b9643115a9e9e6fbb3bc52410d409d2cf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 3176329
+    Shell: 30640
+    Dockerfile: 3080
+    Mako: 1492
+    CSS: 737
+- type: Git tree
+  status: captured
+  sha: 453a77a82768372b01be76399fde0b57ec0049dd
+  truncated: false
+- type: source_file
+  path: src/prism/cli.py
+  blob_sha: de5280ab2d40ccd04f252a5c602ee1643e12a569
+  retrieved: true
+- type: source_file
+  path: src/prism/ui/app.py
+  blob_sha: 00ef379d3591bc8b34713e81cd24e57c05093197
+  retrieved: true
+- type: source_file
+  path: src/prism/__init__.py
+  blob_sha: 79868541ea57c090f10c556ac5abc1fb866fbc4b
+  retrieved: true
+- type: source_file
+  path: src/prism/client/__init__.py
+  blob_sha: ffa6f203b3da33d6098237fcf216789524eaa6cc
+  retrieved: true

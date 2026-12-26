@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:24:39+00:00'
+evidence_fingerprint: 25d4d84fe7f8da07ca63c77d33d2f97251b9f6c496b16ec0a244bc415217be09
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BST
+  repository_id: 960566787
+  url: https://github.com/microsoft/BST
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-24T12:38:27Z'
+  stars: 17
+  readme_url: https://github.com/microsoft/BST/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9b3e90e2e18594b1d2a054f9f58313bcdfe67cf2
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - core_train.py
+  - data/pretokenized.py
+  - data/pretokenized/train_val_split.py
+  - data/shakespeare/prepare.py
+  repository_tree:
+    status: captured
+    sha: 13657f25986f617b787322b49de9bf5ec2110cbc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ICLR 2025 \ Edward S. Hu 1,2 , Kwangjun Ahn 1 , Qinghua Liu 1 , Haoran Xu 1,3 , Manan Tomar 1,4 , Ada
+    Langford 1 , Dinesh Jayaraman 2 , Alex Lamb 1 , John Langford 1
+  why_used: ICLR 2025 \ Edward S. Hu 1,2 , Kwangjun Ahn 1 , Qinghua Liu 1 , Haoran Xu 1,3 , Manan Tomar 1,4 , Ada
+    Langford 1 , Dinesh Jayaraman 2 , Alex Lamb 1 , John Langford 1
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - datasets
+    - liger-kernel
+    - lightning
+    - omegaconf
+    - scikit-learn
+    - torch
+    - transformers
+    - trl
+    - wandb
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: core_train.py, data/pretokenized.py,
+    data/pretokenized/train_val_split.py, data/shakespeare/prepare.py'
+  setup_and_usage:
+  - 'Quick start for stargraph experiments: We are following the setup in The Pitfalls of Next-Token Prediction
+    by Gregor Bachmann, Vaishnavh Nagarajan.'
+  - 'Quick start for stargraph experiments: The data preparation code is as follows.'
+  - 'Quick start for stargraph experiments: python data/stargraph/prepare.py --num_samples 8000000 --num_paths 2
+    --path_length 5 --max_nodes 50'
+  - 'Quick start for stargraph experiments: python data/stargraph/prepare.py --num_samples 8000000 --num_paths 2
+    --path_length 10 --max_nodes 50'
+  - 'Quick start for stargraph experiments: python data/stargraph/prepare.py --num_samples 8000000 --num_paths 5
+    --path_length 5 --max_nodes 50'
+  - 'Quick start for stargraph experiments: This creates a data file (such as graph_2_5_sample_8000000.txt) in the
+    data directory data/stargraph/.'
+  - 'Quick start for stargraph experiments: After data is generated, you can run the following line to train a model.
+    When running on a single GPU on a multi-gpu machine, it is necessary to set the environment variable CUDA_VISIBLE_DEVICES:'
+  - 'Quick start for stargraph experiments: CUDA_VISIBLE_DEVICES=0 python train.py --config config/bst_stargraph_defaults.yaml
+    data.stargraph_data_path="data/stargraph/graph_2_5_sample_8000000.txt"'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BST/blob/main/README.md
+  path: README.md
+  blob_sha: 9b3e90e2e18594b1d2a054f9f58313bcdfe67cf2
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: ed2c3c3522cb1a894c09ab49da639610cc36a9e2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 216862
+- type: Git tree
+  status: captured
+  sha: 13657f25986f617b787322b49de9bf5ec2110cbc
+  truncated: false
+- type: source_file
+  path: core_train.py
+  blob_sha: 79dcd000218a2bc933cbf05f1e4c42601b7ea79a
+  retrieved: true
+- type: source_file
+  path: data/pretokenized.py
+  blob_sha: f29b669ff49b57f15991c3184351a7831bb36d89
+  retrieved: true
+- type: source_file
+  path: data/pretokenized/train_val_split.py
+  blob_sha: 65db05c31f47b634294c4671959a4b737e16a7f1
+  retrieved: true
+- type: source_file
+  path: data/shakespeare/prepare.py
+  blob_sha: 5d6bca49ef6ad6fa3b70304b6aaff704452f5df3
+  retrieved: true

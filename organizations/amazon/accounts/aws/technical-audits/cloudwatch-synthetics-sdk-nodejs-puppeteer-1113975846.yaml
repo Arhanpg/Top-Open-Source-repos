@@ -1,0 +1,128 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:32:28+00:00'
+evidence_fingerprint: 0059300f7ea45a68ffe15e2f0e07ca748a2b9d54ef066e513359f7ddbca91784
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/cloudwatch-synthetics-sdk-nodejs-puppeteer
+  repository_id: 1113975846
+  url: https://github.com/aws/cloudwatch-synthetics-sdk-nodejs-puppeteer
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-16T21:57:31Z'
+  stars: 1
+  readme_url: https://github.com/aws/cloudwatch-synthetics-sdk-nodejs-puppeteer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 77c271b19726f87e955956d6fcde9c896550943d
+  manifest_paths:
+  - package.json
+  - packages/synthetics-broken-link-checker-report/package.json
+  - packages/synthetics-link/package.json
+  - packages/synthetics-log-helper/package.json
+  - packages/synthetics-logger/package.json
+  - packages/synthetics-puppeteer/package.json
+  source_files_inspected:
+  - packages/synthetics-broken-link-checker-report/lib/index.d.ts
+  - packages/synthetics-link/lib/index.d.ts
+  - packages/synthetics-log-helper/lib/index.d.ts
+  - packages/synthetics-logger/lib/index.d.ts
+  repository_tree:
+    status: captured
+    sha: fa385bbade37c6344f671ea44146a1b54bc65a40
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: TypeScript type definitions for Amazon CloudWatch Synthetics syn-nodejs-puppeteer-* runtime.
+  why_used: TypeScript type definitions for Amazon CloudWatch Synthetics syn-nodejs-puppeteer-* runtime.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws/synthetics-link'
+    - '@types/node'
+    - puppeteer-core
+    - tsd
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/synthetics-broken-link-checker-report/lib/index.d.ts,
+    packages/synthetics-link/lib/index.d.ts, packages/synthetics-log-helper/lib/index.d.ts, packages/synthetics-logger/lib/index.d.ts'
+  setup_and_usage:
+  - 'Installation: Install the core package:'
+  - 'Installation: npm install @aws/synthetics-puppeteer'
+  - 'Installation: Or install specific packages as needed:'
+  - 'Installation: npm install @aws/synthetics-link'
+  - 'Installation: npm install @aws/synthetics-logger'
+  - 'Usage: import { synthetics } from ''@aws/synthetics-puppeteer'';'
+  - 'Usage: const runCanary = async () => {'
+  - 'Usage: await synthetics.launch();'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/cloudwatch-synthetics-sdk-nodejs-puppeteer/blob/main/README.md
+  path: README.md
+  blob_sha: 77c271b19726f87e955956d6fcde9c896550943d
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: ce6dd4eb19877217e948680cbacf66176baf8cf4
+  retrieved: true
+- type: manifest
+  path: packages/synthetics-broken-link-checker-report/package.json
+  blob_sha: 8812e5bfe752d2b6f1baab834b346b931371dccb
+  retrieved: true
+- type: manifest
+  path: packages/synthetics-link/package.json
+  blob_sha: 0d0f83a6a00fe39d40e8b3ab52264bd197f3de29
+  retrieved: true
+- type: manifest
+  path: packages/synthetics-log-helper/package.json
+  blob_sha: 95af6fa2fd9dd90c377488aa4d2e299589da4bc0
+  retrieved: true
+- type: manifest
+  path: packages/synthetics-logger/package.json
+  blob_sha: 53ca33c5449f87cd36b598d12f50f8b2e192d2e1
+  retrieved: true
+- type: manifest
+  path: packages/synthetics-puppeteer/package.json
+  blob_sha: 7279f445372e4f377ace89b0fe348d84c0a23d35
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 5618
+- type: Git tree
+  status: captured
+  sha: fa385bbade37c6344f671ea44146a1b54bc65a40
+  truncated: false
+- type: source_file
+  path: packages/synthetics-broken-link-checker-report/lib/index.d.ts
+  blob_sha: 62548f1b5b1956db1ab49160cddcb5b423029e34
+  retrieved: true
+- type: source_file
+  path: packages/synthetics-link/lib/index.d.ts
+  blob_sha: 35419cada6187ba5ae37a62fdcad33337419ba4b
+  retrieved: true
+- type: source_file
+  path: packages/synthetics-log-helper/lib/index.d.ts
+  blob_sha: 7e1c347a5a93b6971363763b14ac1827078ebd07
+  retrieved: true
+- type: source_file
+  path: packages/synthetics-logger/lib/index.d.ts
+  blob_sha: 815b947ee64032045a3df9e030978b0a375a13f6
+  retrieved: true

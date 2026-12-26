@@ -1,0 +1,196 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:21:20+00:00'
+evidence_fingerprint: fbe8db4254f54fd8660a111c91dc57e09691fb8142a3fa01f1374b5b9903fc53
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/fleet-intelligence-client
+  repository_id: 1277259669
+  url: https://github.com/NVIDIA/fleet-intelligence-client
+  description: nvfleetint provides command-line and Go interfaces to NVIDIA Fleet Intelligence.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T00:35:18Z'
+  stars: 14
+  readme_url: https://github.com/NVIDIA/fleet-intelligence-client/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 801af9c6ffd48048b16c3266f18f03968527aad2
+  manifest_paths:
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - cmd/nvfleetint/main.go
+  - cmd/nvfleetint/main_test.go
+  - cmd/nvfleetint/name_search_test.go
+  - cmd/nvfleetint/root.go
+  repository_tree:
+    status: captured
+    sha: a8d0dfc354ffd25a42ef3f12006c933eb307caf4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: nvfleetint provides command-line and Go interfaces to NVIDIA Fleet Intelligence.
+  why_used: nvfleetint provides command-line and Go interfaces to NVIDIA Fleet Intelligence.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Python
+    - PowerShell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/apapsch/go-jsonmerge/v2
+    - github.com/asaskevich/govalidator
+    - github.com/blang/semver
+    - github.com/cenkalti/backoff/v5
+    - github.com/cespare/xxhash/v2
+    - github.com/coreos/go-oidc/v3
+    - github.com/cyberphone/json-canonicalization
+    - github.com/digitorus/pkcs7
+    - github.com/digitorus/timestamp
+    - github.com/go-jose/go-jose/v4
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/go-openapi/analysis
+    - github.com/go-openapi/errors
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/loads
+    - github.com/go-openapi/runtime
+    - github.com/go-openapi/runtime/server-middleware
+    - github.com/go-openapi/spec
+    - github.com/go-openapi/strfmt
+    - github.com/go-openapi/swag
+    - github.com/go-openapi/swag/cmdutils
+    - github.com/go-openapi/swag/conv
+    - github.com/go-openapi/swag/fileutils
+    - github.com/go-openapi/swag/jsonname
+    - github.com/go-openapi/swag/jsonutils
+    - github.com/go-openapi/swag/loading
+    - github.com/go-openapi/swag/mangling
+    - github.com/go-openapi/swag/netutils
+    - github.com/go-openapi/swag/pools
+    - github.com/go-openapi/swag/stringutils
+    - github.com/go-openapi/swag/typeutils
+    - github.com/go-openapi/swag/yamlutils
+    - github.com/go-openapi/validate
+    - github.com/go-viper/mapstructure/v2
+    - github.com/google/certificate-transparency-go
+    - github.com/google/go-containerregistry
+    - github.com/google/uuid
+    - github.com/grpc-ecosystem/grpc-gateway/v2
+    - github.com/hashicorp/go-cleanhttp
+    - github.com/hashicorp/go-retryablehttp
+    - github.com/in-toto/attestation
+    - github.com/in-toto/in-toto-golang
+    - github.com/inconshreveable/mousetrap
+    - github.com/jedisct1/go-minisign
+    - github.com/oapi-codegen/runtime
+    - github.com/oklog/ulid/v2
+    - github.com/opencontainers/go-digest
+    - github.com/pkg/browser
+    - github.com/pkg/errors
+    - github.com/sassoftware/relic
+    - github.com/secure-systems-lab/go-securesystemslib
+    - github.com/shibumi/go-pathspec
+    - github.com/sigstore/protobuf-specs
+    - github.com/sigstore/rekor
+    - github.com/sigstore/rekor-tiles/v2
+    - github.com/sigstore/sigstore
+    - github.com/sigstore/sigstore-go
+    - github.com/sigstore/timestamp-authority/v2
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/theupdateframework/go-tuf
+    - github.com/theupdateframework/go-tuf/v2
+    - github.com/transparency-dev/formats
+    - github.com/transparency-dev/merkle
+    - github.com/youmark/pkcs8
+    - go.opentelemetry.io/auto/sdk
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/trace
+    - go.yaml.in/yaml/v3
+    - golang.org/x/crypto
+    - golang.org/x/mod
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - google.golang.org/genproto/googleapis/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - k8s.io/klog/v2
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/nvfleetint/main.go,
+    cmd/nvfleetint/main_test.go, cmd/nvfleetint/name_search_test.go, cmd/nvfleetint/root.go'
+  setup_and_usage:
+  - 'Quick Start: Choose an NGC API key:'
+  - 'Quick Start: programmatic integrations.'
+  - 'Quick Start: nvfleetint auth add # prompts for the API key and API URL'
+  - 'Quick Start: auth add reads the API key from stdin rather than a flag.'
+  - 'Quick Start: Credentials are stored in named profiles; with no name, auth add uses one'
+  - 'Quick Start: called default, so single-tenant setup is the one command above. To work'
+  - 'Quick Start: against several tenants or endpoints, name them: add more with nvfleetint auth'
+  - 'Quick Start: add , switch the default with nvfleetint auth use , and select one'
+  limitations:
+  - 'Security: Report vulnerabilities through the security policy.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/fleet-intelligence-client/blob/main/README.md
+  path: README.md
+  blob_sha: 801af9c6ffd48048b16c3266f18f03968527aad2
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 16d4b902e9e7c3a9f9e146fdefa7964e55575b8c
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: ec592505f5fc9befec1b98d6c2a59e9d7e897d28
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 1545820
+    Shell: 31230
+    Python: 13587
+    PowerShell: 7912
+    Makefile: 3297
+- type: Git tree
+  status: captured
+  sha: a8d0dfc354ffd25a42ef3f12006c933eb307caf4
+  truncated: false
+- type: source_file
+  path: cmd/nvfleetint/main.go
+  blob_sha: 4ede7094188ae68aa1ff35cb7a1315240448854d
+  retrieved: true
+- type: source_file
+  path: cmd/nvfleetint/main_test.go
+  blob_sha: 2153f42d10c03bb6948ebe2108ddc7476cca01ef
+  retrieved: true
+- type: source_file
+  path: cmd/nvfleetint/name_search_test.go
+  blob_sha: 378a1d3483aa6d352bfd44d9b09802c90194ec65
+  retrieved: true
+- type: source_file
+  path: cmd/nvfleetint/root.go
+  blob_sha: 16ee8a264bc2735739e3fe0abff0533ad40a3a4a
+  retrieved: true

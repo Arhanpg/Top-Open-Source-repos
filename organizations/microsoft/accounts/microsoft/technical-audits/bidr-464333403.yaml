@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:43:47+00:00'
+evidence_fingerprint: 3b3704031a39e3355f2e2a022321669008779a2631790319423b957d13718207
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BiDR
+  repository_id: 464333403
+  url: https://github.com/microsoft/BiDR
+  description: 'Repo for WWW 2022 paper: Progressively Optimized Bi-Granular Document Representation for Scalable
+    Embedding Based Retrieval'
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-03-01T11:44:08Z'
+  stars: 16
+  readme_url: https://github.com/microsoft/BiDR/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 139af8313372ea115783fb3c9350ec11938545db
+  manifest_paths: []
+  source_files_inspected:
+  - arguments.py
+  - dataset/dataloader.py
+  - dataset/dataset.py
+  - dataset/download_data.sh
+  repository_tree:
+    status: captured
+    sha: 9e0a95786d46db929e26e43f4cec8740fcd2a4df
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Repo for WWW 2022 paper: Progressively Optimized Bi-Granular Document Representation for Scalable Embedding
+    Based Retrieval.'
+  why_used: 'Repo for WWW 2022 paper: Progressively Optimized Bi-Granular Document Representation for Scalable Embedding
+    Based Retrieval'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: arguments.py, dataset/dataloader.py,
+    dataset/dataset.py, dataset/download_data.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BiDR/blob/main/README.md
+  path: README.md
+  blob_sha: 139af8313372ea115783fb3c9350ec11938545db
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 90112
+    Shell: 1664
+- type: Git tree
+  status: captured
+  sha: 9e0a95786d46db929e26e43f4cec8740fcd2a4df
+  truncated: false
+- type: source_file
+  path: arguments.py
+  blob_sha: 08dff23869d386d5b05892ef0ee7b61a6f30c004
+  retrieved: true
+- type: source_file
+  path: dataset/dataloader.py
+  blob_sha: 072d93e5273feb41147124315193699da99b9d98
+  retrieved: true
+- type: source_file
+  path: dataset/dataset.py
+  blob_sha: a8882584a659237f3df7c4280e9f1b96ab10dbda
+  retrieved: true
+- type: source_file
+  path: dataset/download_data.sh
+  blob_sha: 70968cbd85ed9751cf04a5305ac067db744c889a
+  retrieved: true

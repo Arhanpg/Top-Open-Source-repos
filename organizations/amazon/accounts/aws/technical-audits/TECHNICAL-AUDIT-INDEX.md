@@ -1,10 +1,10 @@
 # Technical audits — aws
 
-Updated: 2026-12-25T20:27:00+00:00
+Updated: 2026-12-26T00:45:50+00:00
 
 ## Status counts
 
-- evidence_only: 362
+- evidence_only: 384
 - insufficient_evidence: 1
 - manual_reviewed: 12
 
@@ -376,7 +376,29 @@ Updated: 2026-12-25T20:27:00+00:00
 | bedrock-agentcore-sdk-typescript-1100999807 | evidence_only | [bedrock-agentcore-sdk-typescript-1100999807.md](bedrock-agentcore-sdk-typescript-1100999807.md) | [bedrock-agentcore-sdk-typescript-1100999807.yaml](bedrock-agentcore-sdk-typescript-1100999807.yaml) |
 | bedrock-agentcore-starter-toolkit-1018391377 | evidence_only | [bedrock-agentcore-starter-toolkit-1018391377.md](bedrock-agentcore-starter-toolkit-1018391377.md) | [bedrock-agentcore-starter-toolkit-1018391377.yaml](bedrock-agentcore-starter-toolkit-1018391377.yaml) |
 | boto3-s3-access-grants-plugin-782673044 | evidence_only | [boto3-s3-access-grants-plugin-782673044.md](boto3-s3-access-grants-plugin-782673044.md) | [boto3-s3-access-grants-plugin-782673044.yaml](boto3-s3-access-grants-plugin-782673044.yaml) |
+| buyer-approval-sdk-agentcore-payments-1469339173 | evidence_only | [buyer-approval-sdk-agentcore-payments-1469339173.md](buyer-approval-sdk-agentcore-payments-1469339173.md) | [buyer-approval-sdk-agentcore-payments-1469339173.yaml](buyer-approval-sdk-agentcore-payments-1469339173.yaml) |
+| c3r-567374498 | evidence_only | [c3r-567374498.md](c3r-567374498.md) | [c3r-567374498.yaml](c3r-567374498.yaml) |
+| capability-insights-for-aws-1189650642 | evidence_only | [capability-insights-for-aws-1189650642.md](capability-insights-for-aws-1189650642.md) | [capability-insights-for-aws-1189650642.yaml](capability-insights-for-aws-1189650642.yaml) |
+| cats-904333676 | evidence_only | [cats-904333676.md](cats-904333676.md) | [cats-904333676.yaml](cats-904333676.yaml) |
+| cdk-blocks-1264419530 | evidence_only | [cdk-blocks-1264419530.md](cdk-blocks-1264419530.md) | [cdk-blocks-1264419530.yaml](cdk-blocks-1264419530.yaml) |
+| cdk-blocks-swift-1264420900 | evidence_only | [cdk-blocks-swift-1264420900.md](cdk-blocks-swift-1264420900.md) | [cdk-blocks-swift-1264420900.yaml](cdk-blocks-swift-1264420900.yaml) |
+| chalice-59868262 | evidence_only | [chalice-59868262.md](chalice-59868262.md) | [chalice-59868262.yaml](chalice-59868262.yaml) |
+| chrony-candm-422671674 | evidence_only | [chrony-candm-422671674.md](chrony-candm-422671674.md) | [chrony-candm-422671674.yaml](chrony-candm-422671674.yaml) |
 | cicd-for-sagemakerunifiedstudio-1129251564 | evidence_only | [cicd-for-sagemakerunifiedstudio-1129251564.md](cicd-for-sagemakerunifiedstudio-1129251564.md) | [cicd-for-sagemakerunifiedstudio-1129251564.yaml](cicd-for-sagemakerunifiedstudio-1129251564.yaml) |
+| clock-bound-421495894 | evidence_only | [clock-bound-421495894.md](clock-bound-421495894.md) | [clock-bound-421495894.yaml](clock-bound-421495894.yaml) |
+| cloudwatch-synthetics-sdk-nodejs-1113257630 | evidence_only | [cloudwatch-synthetics-sdk-nodejs-1113257630.md](cloudwatch-synthetics-sdk-nodejs-1113257630.md) | [cloudwatch-synthetics-sdk-nodejs-1113257630.yaml](cloudwatch-synthetics-sdk-nodejs-1113257630.yaml) |
+| cloudwatch-synthetics-sdk-nodejs-playwright-1113976715 | evidence_only | [cloudwatch-synthetics-sdk-nodejs-playwright-1113976715.md](cloudwatch-synthetics-sdk-nodejs-playwright-1113976715.md) | [cloudwatch-synthetics-sdk-nodejs-playwright-1113976715.yaml](cloudwatch-synthetics-sdk-nodejs-playwright-1113976715.yaml) |
+| cloudwatch-synthetics-sdk-nodejs-puppeteer-1113975846 | evidence_only | [cloudwatch-synthetics-sdk-nodejs-puppeteer-1113975846.md](cloudwatch-synthetics-sdk-nodejs-puppeteer-1113975846.md) | [cloudwatch-synthetics-sdk-nodejs-puppeteer-1113975846.yaml](cloudwatch-synthetics-sdk-nodejs-puppeteer-1113975846.yaml) |
+| code-editor-883210897 | evidence_only | [code-editor-883210897.md](code-editor-883210897.md) | [code-editor-883210897.yaml](code-editor-883210897.yaml) |
+| codeartifact-origin-control-toolkit-490808159 | evidence_only | [codeartifact-origin-control-toolkit-490808159.md](codeartifact-origin-control-toolkit-490808159.md) | [codeartifact-origin-control-toolkit-490808159.yaml](codeartifact-origin-control-toolkit-490808159.yaml) |
+| codecatalyst-blueprints-425037137 | evidence_only | [codecatalyst-blueprints-425037137.md](codecatalyst-blueprints-425037137.md) | [codecatalyst-blueprints-425037137.yaml](codecatalyst-blueprints-425037137.yaml) |
+| codecatalyst-runner-cli-752920446 | evidence_only | [codecatalyst-runner-cli-752920446.md](codecatalyst-runner-cli-752920446.md) | [codecatalyst-runner-cli-752920446.yaml](codecatalyst-runner-cli-752920446.yaml) |
+| codelyzer-294775872 | evidence_only | [codelyzer-294775872.md](codelyzer-294775872.md) | [codelyzer-294775872.yaml](codelyzer-294775872.yaml) |
+| codepipeline-starter-templates-884472182 | evidence_only | [codepipeline-starter-templates-884472182.md](codepipeline-starter-templates-884472182.md) | [codepipeline-starter-templates-884472182.yaml](codepipeline-starter-templates-884472182.yaml) |
+| common-io-basic-626056272 | evidence_only | [common-io-basic-626056272.md](common-io-basic-626056272.md) | [common-io-basic-626056272.yaml](common-io-basic-626056272.yaml) |
+| common-io-ble-623709805 | evidence_only | [common-io-ble-623709805.md](common-io-ble-623709805.md) | [common-io-ble-623709805.yaml](common-io-ble-623709805.yaml) |
+| connect-rtc-js-86845236 | evidence_only | [connect-rtc-js-86845236.md](connect-rtc-js-86845236.md) | [connect-rtc-js-86845236.yaml](connect-rtc-js-86845236.yaml) |
+| constructs-231674050 | evidence_only | [constructs-231674050.md](constructs-231674050.md) | [constructs-231674050.yaml](constructs-231674050.yaml) |
 | device-defender-for-aws-iot-embedded-sdk-295881054 | evidence_only | [device-defender-for-aws-iot-embedded-sdk-295881054.md](device-defender-for-aws-iot-embedded-sdk-295881054.md) | [device-defender-for-aws-iot-embedded-sdk-295881054.yaml](device-defender-for-aws-iot-embedded-sdk-295881054.yaml) |
 | device-shadow-for-aws-iot-embedded-sdk-292416858 | evidence_only | [device-shadow-for-aws-iot-embedded-sdk-292416858.md](device-shadow-for-aws-iot-embedded-sdk-292416858.md) | [device-shadow-for-aws-iot-embedded-sdk-292416858.yaml](device-shadow-for-aws-iot-embedded-sdk-292416858.yaml) |
 | fleet-provisioning-for-aws-iot-embedded-sdk-356429788 | evidence_only | [fleet-provisioning-for-aws-iot-embedded-sdk-356429788.md](fleet-provisioning-for-aws-iot-embedded-sdk-356429788.md) | [fleet-provisioning-for-aws-iot-embedded-sdk-356429788.yaml](fleet-provisioning-for-aws-iot-embedded-sdk-356429788.yaml) |

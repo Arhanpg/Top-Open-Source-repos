@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:33:31+00:00'
+evidence_fingerprint: 306f3a26f6ed5fd11b5cfe12334a3332d68a75fba1922795bc19b961263e9872
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/continuous-deployment-bitbucket
+  repository_id: 70103682
+  url: https://github.com/GoogleCloudPlatform/continuous-deployment-bitbucket
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-02-23T23:14:28Z'
+  stars: 67
+  readme_url: https://github.com/GoogleCloudPlatform/continuous-deployment-bitbucket/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 703b9294aa6165db78c7f79056eda4e2069d6a97
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - main.py
+  - e2e_test.py
+  - scripts/fetch_gae_sdk.py
+  - test_main.py
+  repository_tree:
+    status: captured
+    sha: b657ba6c7e5abaac230655e5a95021007aecf2e1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project is a sample, demonstrating how to deploy from Bitbucket, using Bitbucket Pipelines, to Google
+    App Engine, and run an end-to-end test against a staging environment. See documentation on Continuous Deployment
+    to App Engine Using Bitbucket Pipelines for details. Documentation should be considered sufficient only for
+    developers who already know both Bitbucket Pipelines and Google App Engine well.
+  why_used: This project is a sample, demonstrating how to deploy from Bitbucket, using Bitbucket Pipelines, to
+    Google App Engine, and run an end-to-end test against a staging environment. See documentation on Continuous
+    Deployment to App Engine Using Bitbucket Pipelines for details. Documentation should be considered sufficient
+    only for developers who already know both Bitbucket Pipelines and Google App Engine well.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, e2e_test.py,
+    scripts/fetch_gae_sdk.py, test_main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/continuous-deployment-bitbucket/blob/master/README.md
+  path: README.md
+  blob_sha: 703b9294aa6165db78c7f79056eda4e2069d6a97
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: a257e293a8b53433e0944e410980027430b54297
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 6102
+- type: Git tree
+  status: captured
+  sha: b657ba6c7e5abaac230655e5a95021007aecf2e1
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: d50f56150ac99d1f677a50f563cd4b9a71286aff
+  retrieved: true
+- type: source_file
+  path: e2e_test.py
+  blob_sha: b38bf7aec4bd81b2eb2bae44c27dcbe67635c9c4
+  retrieved: true
+- type: source_file
+  path: scripts/fetch_gae_sdk.py
+  blob_sha: 25e2b2c6a473d0a471c1fb870914d04987c97ca9
+  retrieved: true
+- type: source_file
+  path: test_main.py
+  blob_sha: 75a4f3db5aaa53aad63bb8463a96dd63aabfcfc3
+  retrieved: true

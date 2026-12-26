@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:29:15+00:00'
+evidence_fingerprint: 3e2221f6d649575ca0c53d7b1988b52c701d185fbd244c62a4b5b5b48fb784c9
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Microsoft.Extensions.Caching.Cosmos
+  repository_id: 174588906
+  url: https://github.com/Azure/Microsoft.Extensions.Caching.Cosmos
+  description: Distributed cache implemented with Azure Cosmos DB
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-10T15:28:32Z'
+  stars: 54
+  readme_url: https://github.com/Azure/Microsoft.Extensions.Caching.Cosmos/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 1baf0760223b20572b99b21e51084caaf6a063fd
+  manifest_paths: []
+  source_files_inspected:
+  - src/AssemblyInfo.cs
+  - src/CosmosCache.cs
+  - src/CosmosCacheOptions.cs
+  - src/CosmosCacheServiceCollectionExtensions.cs
+  repository_tree:
+    status: captured
+    sha: c7c52522015753db9f01ca22fc97c04f26176bb5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains an implementation of IDistributedCache using Azure Cosmos DB that can be leveraged
+    in ASP.NET Core as a Session State Provider.
+  why_used: Distributed cache implemented with Azure Cosmos DB
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/AssemblyInfo.cs,
+    src/CosmosCache.cs, src/CosmosCacheOptions.cs, src/CosmosCacheServiceCollectionExtensions.cs'
+  setup_and_usage:
+  - 'Installation: This project is available on Nuget to install through any of the available package management
+    tools.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Microsoft.Extensions.Caching.Cosmos/blob/master/README.md
+  path: README.md
+  blob_sha: 1baf0760223b20572b99b21e51084caaf6a063fd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 157910
+- type: Git tree
+  status: captured
+  sha: c7c52522015753db9f01ca22fc97c04f26176bb5
+  truncated: false
+- type: source_file
+  path: src/AssemblyInfo.cs
+  blob_sha: 003d7820f23d1f29b40770cbb86abb2166b598d9
+  retrieved: true
+- type: source_file
+  path: src/CosmosCache.cs
+  blob_sha: 252f58f3f641bd1867e8d4a9b4ff5874c2ef9cca
+  retrieved: true
+- type: source_file
+  path: src/CosmosCacheOptions.cs
+  blob_sha: a665dee1fc88e30d8cb1843d3fb3c30bd476ccac
+  retrieved: true
+- type: source_file
+  path: src/CosmosCacheServiceCollectionExtensions.cs
+  blob_sha: f85281c86631171d4747d8bb1e216606579a42f7
+  retrieved: true

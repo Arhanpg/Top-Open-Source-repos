@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:44:27+00:00'
+evidence_fingerprint: 74a79d49862e5a5bedc26288c839fbe58d584b7d64170f2fce49c3258967d487
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/constructs
+  repository_id: 231674050
+  url: https://github.com/aws/constructs
+  description: Define composable configuration models through code
+  default_branch: 10.x
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-14T22:41:23Z'
+  stars: 465
+  readme_url: https://github.com/aws/constructs/blob/10.x/README.md
+  readme_path: README.md
+  readme_sha: 1fbf87fbfdeceba890b190ecae266b0945255ade
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/index.ts
+  - src/construct.ts
+  - src/dependency.ts
+  - src/metadata.ts
+  repository_tree:
+    status: captured
+    sha: 71d6bf2d8df976bc8955894911908f5c6e02f81e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> Software-defined persistent state'
+  why_used: Define composable configuration models through code
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@stylistic/eslint-plugin'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - cdklabs-projen-project-types
+    - commit-and-tag-version
+    - eslint
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - jest
+    - jest-junit
+    - jsii
+    - jsii-diff
+    - jsii-docgen
+    - jsii-pacmak
+    - jsii-rosetta
+    - projen
+    - ts-jest
+    - tsx
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, src/construct.ts,
+    src/dependency.ts, src/metadata.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Support policy: All maintained Node.js versions are supported by this package.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/constructs/blob/10.x/README.md
+  path: README.md
+  blob_sha: 1fbf87fbfdeceba890b190ecae266b0945255ade
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 4ba02e8bbcf12c60d4ce6745a884ed1efce26d9a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 62667
+    Shell: 1117
+- type: Git tree
+  status: captured
+  sha: 71d6bf2d8df976bc8955894911908f5c6e02f81e
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: f4360fe8397f689057b4d22287ef6bfebb2fb8af
+  retrieved: true
+- type: source_file
+  path: src/construct.ts
+  blob_sha: 4c85eb9cd9ebd4809a8aa2912af3bc4a81b0df32
+  retrieved: true
+- type: source_file
+  path: src/dependency.ts
+  blob_sha: 5a2de2566a0e3016d2a11a79e6b404859ca4e505
+  retrieved: true
+- type: source_file
+  path: src/metadata.ts
+  blob_sha: fe73ebfd389d9fbc51e7feb1d1b598497916e0c9
+  retrieved: true

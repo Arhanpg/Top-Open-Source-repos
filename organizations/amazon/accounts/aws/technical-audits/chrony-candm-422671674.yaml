@@ -1,0 +1,119 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:27:40+00:00'
+evidence_fingerprint: c7ec24157917f356b3c7f37baad6f418c1416971a97db29580bda1fcc4f60f0d
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/chrony-candm
+  repository_id: 422671674
+  url: https://github.com/aws/chrony-candm
+  description: Rust API for Chrony's control & monitoring interface
+  default_branch: main
+  license_spdx: GPL-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-04-18T21:19:23Z'
+  stars: 14
+  readme_url: https://github.com/aws/chrony-candm/blob/main/README.md
+  readme_path: README.md
+  readme_sha: dd3ba8d966b59e20137e56933c915712ae09ca1b
+  manifest_paths:
+  - Cargo.toml
+  - chrony-candm-derive/Cargo.toml
+  - chrony-candm/Cargo.toml
+  source_files_inspected:
+  - chrony-candm-derive/src/lib.rs
+  - chrony-candm/src/lib.rs
+  - chrony-candm/src/async_net.rs
+  - chrony-candm/src/common.rs
+  repository_tree:
+    status: captured
+    sha: a3b99d267c0489570d4c77c08d8520a1bd86a4b7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: chrony-candm is a Rust crate for communicating with Chrony's control & monitoring interface. It provides
+    programmatic access to information about Chrony's status that one would otherwise have to scrape from the output
+    of chronyc. For API documentation, see docs.rs.
+  why_used: Rust API for Chrony's control & monitoring interface
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    frameworks_and_libraries: []
+    dependencies:
+    - arrayvec
+    - bitflags
+    - bytes
+    - chrono
+    - chrony-candm-derive
+    - clap
+    - futures
+    - hex
+    - libc
+    - num_enum
+    - proc-macro2
+    - quote
+    - rand
+    - siphasher
+    - syn
+    - thiserror
+    - tokio
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: chrony-candm-derive/src/lib.rs,
+    chrony-candm/src/lib.rs, chrony-candm/src/async_net.rs, chrony-candm/src/common.rs'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/chrony-candm/blob/main/README.md
+  path: README.md
+  blob_sha: dd3ba8d966b59e20137e56933c915712ae09ca1b
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: ca89524edfdc5fda1b4b86c053b8212017eb2f3f
+  retrieved: true
+- type: manifest
+  path: chrony-candm-derive/Cargo.toml
+  blob_sha: e1f4a5f1fc388ba20485be921618123b299a06d0
+  retrieved: true
+- type: manifest
+  path: chrony-candm/Cargo.toml
+  blob_sha: 4505b5c72496b39a2a04689402dc01caa471f49d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 81295
+- type: Git tree
+  status: captured
+  sha: a3b99d267c0489570d4c77c08d8520a1bd86a4b7
+  truncated: false
+- type: source_file
+  path: chrony-candm-derive/src/lib.rs
+  blob_sha: dbd5f2f436f9a91fddd5c48a2bedcf8d5c08399e
+  retrieved: true
+- type: source_file
+  path: chrony-candm/src/lib.rs
+  blob_sha: 04f055868dc5edb74b20d54a368678bda912998e
+  retrieved: true
+- type: source_file
+  path: chrony-candm/src/async_net.rs
+  blob_sha: 2606e4ecc5a95ce1267208a8c4a05559ec1a1003
+  retrieved: true
+- type: source_file
+  path: chrony-candm/src/common.rs
+  blob_sha: 5b621073f62e31cbcdb0e7c2b5e91f6307391e1c
+  retrieved: true

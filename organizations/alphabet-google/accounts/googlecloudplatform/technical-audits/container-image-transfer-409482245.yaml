@@ -1,0 +1,75 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:31:07+00:00'
+evidence_fingerprint: 6d2df8a15de6638257dc46c884e69a37cc40f41da95c6df0b32b9652cf8375c6
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/container-image-transfer
+  repository_id: 409482245
+  url: https://github.com/GoogleCloudPlatform/container-image-transfer
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-10-26T09:05:52Z'
+  stars: 1
+  readme_url: https://github.com/GoogleCloudPlatform/container-image-transfer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ceabc9a561bb5c2e6b8471a60c57565d51d873e7
+  manifest_paths: []
+  source_files_inspected:
+  - dumpimage.sh
+  repository_tree:
+    status: captured
+    sha: e66b728aa0925c241809f4e74038d17748bc0bdd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is not an officially supported Google product.
+  why_used: This is not an officially supported Google product.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dumpimage.sh'
+  setup_and_usage:
+  - 'Usage: To use the script, first download and install crane from https://github.com/google/go-containerregistry/releases,'
+  - 'Usage: dumpimage.sh image dest-dir'
+  - 'Usage: You can laterly run the auto.sh in dest-dir to upload the image to another registry.'
+  - 'Usage: To use the generated auto.sh, you need to set the following environment variables:'
+  - 'Usage: - TARGETHOST: the hostname of private registry you want to push to.'
+  - 'Usage: - TARGETNAMESPACE: the namespace ifn that registry you want to push to, default is "library"'
+  - 'Usage: - AUTHCRED: the credentials used for authenticate to the registry, for basic authentication,'
+  - 'Usage: use this command to set(assume user and pass are username and password respectively):'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/container-image-transfer/blob/main/README.md
+  path: README.md
+  blob_sha: ceabc9a561bb5c2e6b8471a60c57565d51d873e7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 3932
+- type: Git tree
+  status: captured
+  sha: e66b728aa0925c241809f4e74038d17748bc0bdd
+  truncated: false
+- type: source_file
+  path: dumpimage.sh
+  blob_sha: 60e2d2a059f0b5b1099ade40ba11f584ba2bb685
+  retrieved: true

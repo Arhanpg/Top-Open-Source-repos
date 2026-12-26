@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:35:15+00:00'
+evidence_fingerprint: 4f04c29f36c70e11f902f8133e7b6e29633f48b707253323ee488fc6cfa2bd37
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Moneo
+  repository_id: 495542809
+  url: https://github.com/Azure/Moneo
+  description: Distributed AI/HPC Monitoring Framework
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-04-11T07:12:21Z'
+  stars: 29
+  readme_url: https://github.com/Azure/Moneo/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5e22390fff9d8dc691ecd624b00662ea4e7b8cab
+  manifest_paths: []
+  source_files_inspected:
+  - src/azinsights/__init__.py
+  - src/azinsights/azinsights_main.py
+  - src/azinsights/collector/__init__.py
+  - src/azinsights/collector/MetricCollector.py
+  repository_tree:
+    status: captured
+    sha: 2e8516509e80bd8236154e9aeae27a62cfe38871
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Moneo is a distributed GPU system monitor for AI workflows. It orchestrates metric collection (DCGMI
+    + Prometheus DB) and visualization (Grafana) across multi-GPU/node systems. This provides useful insights into
+    workflow and system level characterization.
+  why_used: Distributed AI/HPC Monitoring Framework
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/azinsights/__init__.py,
+    src/azinsights/azinsights_main.py, src/azinsights/collector/__init__.py, src/azinsights/collector/MetricCollector.py'
+  setup_and_usage:
+  - 'CLI Usage: - python3 moneo.py [-d/--deploy] [-c hostfile] {manager,workers,full}'
+  - 'CLI Usage: - python3 moneo.py [-s/--shutdown] [-c hostfile] {manager,workers,full}'
+  - 'CLI Usage: - python3 moneo.py [-j JOB_ID ] [-c hostfile]'
+  - 'CLI Usage: - i.e. python3 moneo.py -d -c ./hostfile full'
+  - 'CLI Usage: Note: For more options check the Moneo help menu'
+  - 'CLI Usage: python3 moneo.py --help'
+  limitations:
+  - 'Known Issues: - NVIDIA exporter may conflict with DCGMI'
+  - 'Known Issues: There''re two modes for DCGM: embedded mode and standalone mode.'
+  - 'Known Issues: If DCGM is started as embedded mode (e.g., nv-hostengine -n, using no daemon option -n), the
+    exporter will use the DCGM agent while DCGMI may return error.'
+  - 'Known Issues: It''s recommended to start DCGM in standalone mode in a daemon, so that multiple clients like
+    exporter and DCGMI can interact with DCGM at the same time, according to NVIDIA.'
+  - 'Known Issues: > Generally, NVIDIA prefers this mode of operation, as it provides the most flexibility and lowest
+    maintenance cost to users.'
+  - 'Known Issues: - Moneo will attempt to install a tested version of DCGM if it is not present on the worker nodes.
+    However, this step is skipped if DCGM is already installed. In instances DCGM installed may be too old.'
+  - 'Known Issues: This may cause the Nvidia exporter to fail. In this case it is recommended that DCGM be upgraded
+    to atleast version 2.4.4.'
+  - 'Known Issues: To view which exporters are running on a worker just run ps -eaf | grep python3'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Moneo/blob/main/README.md
+  path: README.md
+  blob_sha: 5e22390fff9d8dc691ecd624b00662ea4e7b8cab
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 154891
+    Shell: 31775
+    Dockerfile: 2834
+- type: Git tree
+  status: captured
+  sha: 2e8516509e80bd8236154e9aeae27a62cfe38871
+  truncated: false
+- type: source_file
+  path: src/azinsights/__init__.py
+  blob_sha: 94b913e10618c1b5fa800e93fd63d77c832f8ad0
+  retrieved: true
+- type: source_file
+  path: src/azinsights/azinsights_main.py
+  blob_sha: 7924201b45dfc181055c12584f918db5f9c72ce9
+  retrieved: true
+- type: source_file
+  path: src/azinsights/collector/__init__.py
+  blob_sha: cd7aa267169f50cb4fc51c9c96a141b98906482a
+  retrieved: true
+- type: source_file
+  path: src/azinsights/collector/MetricCollector.py
+  blob_sha: 9c511b7d0a0e6035b7b36ca40e6d73c455b62849
+  retrieved: true

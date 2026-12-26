@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:21:04+00:00'
+evidence_fingerprint: 24e551688bafaf043244f6facdcad18809fbb2d4d8965bbe1d190ca30470afdf
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BLAS-on-flash
+  repository_id: 136537259
+  url: https://github.com/microsoft/BLAS-on-flash
+  description: Linear algebra subroutines for large SSD-resident dense and sparse matrices
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-12-14T22:15:27Z'
+  stars: 31
+  readme_url: https://github.com/microsoft/BLAS-on-flash/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 22cf2e2fced78c19680f54a00242d354dbd1d5dd
+  manifest_paths:
+  - CMakeLists.txt
+  source_files_inspected:
+  - src/blas/csrcsc.cpp
+  - src/blas/csrgemv.cpp
+  - src/blas/csrmm.cpp
+  - src/blas/gemm.cpp
+  repository_tree:
+    status: captured
+    sha: 3f1e25ca822e312c3f658b5b74a67c6e788d1f79
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project is archived. Please reach to authors by email for questions.
+  why_used: Linear algebra subroutines for large SSD-resident dense and sparse matrices
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/blas/csrcsc.cpp,
+    src/blas/csrgemv.cpp, src/blas/csrmm.cpp, src/blas/gemm.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BLAS-on-flash/blob/master/README.md
+  path: README.md
+  blob_sha: 22cf2e2fced78c19680f54a00242d354dbd1d5dd
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 1b1baea2c99e07503a34999c46122b9ebe8840c2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 308000
+    CMake: 6575
+    Shell: 1560
+- type: Git tree
+  status: captured
+  sha: 3f1e25ca822e312c3f658b5b74a67c6e788d1f79
+  truncated: false
+- type: source_file
+  path: src/blas/csrcsc.cpp
+  blob_sha: b4bea5110085dccbd3b73650df3513428b81ce4f
+  retrieved: true
+- type: source_file
+  path: src/blas/csrgemv.cpp
+  blob_sha: 97446213e9c09cceb36877e8532b42b0100ee27c
+  retrieved: true
+- type: source_file
+  path: src/blas/csrmm.cpp
+  blob_sha: 8113cd6ffbb06185c41a82d8c6e183838cd8ee23
+  retrieved: true
+- type: source_file
+  path: src/blas/gemm.cpp
+  blob_sha: 320250dfeb1b9a2517cf5f0d989cb0107584e6ec
+  retrieved: true

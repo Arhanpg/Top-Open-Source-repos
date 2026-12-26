@@ -1,0 +1,132 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:29:48+00:00'
+evidence_fingerprint: 6abf1602f0ee112b21a20f3d76a63bae54072b189eeb988ad154be3460413ecc
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/cdep
+  repository_id: 84880723
+  url: https://github.com/google/cdep
+  description: CDep is a decentralized native package dependency manager with a focus on Android. Runs on Windows,
+    Linux, and MacOS.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-20T18:55:06Z'
+  stars: 105
+  readme_url: https://github.com/google/cdep/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 0f4ecc6bb9fcaca452bc71dbd1d53d6f43abb722
+  manifest_paths:
+  - build.gradle
+  - bootstrap/build.gradle
+  - cdep/build.gradle
+  - integration/build.gradle
+  - smoke-test/CMakeLists.txt
+  source_files_inspected:
+  - bootstrap/src/main/java/io/cdep/bootstrap/Bootstrap.java
+  - bootstrap/src/main/java/io/cdep/bootstrap/BuildInfo.java
+  - bootstrap/src/main/java/io/cdep/bootstrap/WebUtils.java
+  - cdep/src/main/java/io/cdep/annotations/NotNull.java
+  repository_tree:
+    status: captured
+    sha: 2f276aac5de9d608fa39d15d471afd0a90695aa1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: CDep is a decentralized native package dependency manager with a focus on Android.
+  why_used: CDep is a decentralized native package dependency manager with a focus on Android. Runs on Windows,
+    Linux, and MacOS.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    - Kotlin
+    - Batchfile
+    - C
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bootstrap/src/main/java/io/cdep/bootstrap/Bootstrap.java,
+    bootstrap/src/main/java/io/cdep/bootstrap/BuildInfo.java, bootstrap/src/main/java/io/cdep/bootstrap/WebUtils.java,
+    cdep/src/main/java/io/cdep/annotations/NotNull.java'
+  setup_and_usage:
+  - 'Getting started on Windows: Get started with CDep on Windows, enter the following in the command line:'
+  - 'Getting started on Windows: > git clone https://github.com/jomof/cdep-redist.git'
+  - 'Getting started on Windows: > ..\cdep-redist\cdep wrapper'
+  - 'Getting started on Windows: After this, the instructions are the same as Linux and Mac.'
+  - 'Getting started on Linux and Mac: Get started with CDep on Linux or Mac by following these steps:'
+  - 'Getting started on Linux and Mac: 1. Open a terminal window and navigate to the directory where your project
+    is located.'
+  - 'Getting started on Linux and Mac: 2. Enter the following commands:'
+  - 'Getting started on Linux and Mac: $ git clone https://github.com/jomof/cdep-redist.git'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/cdep/blob/master/README.md
+  path: README.md
+  blob_sha: 0f4ecc6bb9fcaca452bc71dbd1d53d6f43abb722
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: dfcb6bcdf4fe5eff7905f43057b41aca15109a11
+  retrieved: true
+- type: manifest
+  path: bootstrap/build.gradle
+  blob_sha: ba7a2f8501c8fb7784557b7990447d930ff6a1e2
+  retrieved: true
+- type: manifest
+  path: cdep/build.gradle
+  blob_sha: 68d0b477d97c064117a1dffaa6fae303955d2d56
+  retrieved: true
+- type: manifest
+  path: integration/build.gradle
+  blob_sha: 49a2d14fe4b45b60212bdb99e01c53588b9c9d5f
+  retrieved: true
+- type: manifest
+  path: smoke-test/CMakeLists.txt
+  blob_sha: 3f81b9d1d58d579eab231b2de0f5427d2e4d1613
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 768666
+    Shell: 17260
+    Kotlin: 9106
+    Batchfile: 4564
+    C: 667
+    CMake: 484
+- type: Git tree
+  status: captured
+  sha: 2f276aac5de9d608fa39d15d471afd0a90695aa1
+  truncated: false
+- type: source_file
+  path: bootstrap/src/main/java/io/cdep/bootstrap/Bootstrap.java
+  blob_sha: 904b1ad2904a453e8e3b59ec4cfa34b93f6cefc6
+  retrieved: true
+- type: source_file
+  path: bootstrap/src/main/java/io/cdep/bootstrap/BuildInfo.java
+  blob_sha: 604da3b8a41e4c6257730d6ba701d118e66800f3
+  retrieved: true
+- type: source_file
+  path: bootstrap/src/main/java/io/cdep/bootstrap/WebUtils.java
+  blob_sha: 017e6acd7ead775703dcc251efc5ecaf54c4a282
+  retrieved: true
+- type: source_file
+  path: cdep/src/main/java/io/cdep/annotations/NotNull.java
+  blob_sha: 8f43f31b5d7330ad365e7a32f4c3bf3c1b8ed971
+  retrieved: true

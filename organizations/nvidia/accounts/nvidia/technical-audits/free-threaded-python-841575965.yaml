@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:26:03+00:00'
+evidence_fingerprint: b774e3e80e77485f0f41274064b66f4e627b728ed966c89cb923e87ae92db7f1
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/free-threaded-python
+  repository_id: 841575965
+  url: https://github.com/NVIDIA/free-threaded-python
+  description: No-GIL Python environment featuring NVIDIA Deep Learning libraries.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-04-14T21:20:40Z'
+  stars: 71
+  readme_url: https://github.com/NVIDIA/free-threaded-python/blob/main/README.rst
+  readme_path: README.rst
+  readme_sha: b49e11fe26fec5914c0b28c845b74fa3f51a4860
+  manifest_paths:
+  - docker/Dockerfile
+  source_files_inspected:
+  - docker/entrypoint.d/10-banner.sh
+  - docker/entrypoint.d/50-gpu-driver-check.sh
+  - docker/scripts/validate_args.sh
+  repository_tree:
+    status: captured
+    sha: fd326a855152dd7ecc27ab51c9035a1225322564
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Free-threaded Python ====================
+  why_used: No-GIL Python environment featuring NVIDIA Deep Learning libraries.
+  core_features: []
+  technology_stack:
+    languages:
+    - Dockerfile
+    - Shell
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: docker/entrypoint.d/10-banner.sh,
+    docker/entrypoint.d/50-gpu-driver-check.sh, docker/scripts/validate_args.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/free-threaded-python/blob/main/README.rst
+  path: README.rst
+  blob_sha: b49e11fe26fec5914c0b28c845b74fa3f51a4860
+  retrieved: true
+- type: manifest
+  path: docker/Dockerfile
+  blob_sha: bf7e2737ab27b8ce59f87c1fb4eeadac14844704
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Dockerfile: 5261
+    Shell: 2347
+    Python: 2097
+- type: Git tree
+  status: captured
+  sha: fd326a855152dd7ecc27ab51c9035a1225322564
+  truncated: false
+- type: source_file
+  path: docker/entrypoint.d/10-banner.sh
+  blob_sha: a5cc64b10b96d8650cbdb6f24105ae6d89d11e1a
+  retrieved: true
+- type: source_file
+  path: docker/entrypoint.d/50-gpu-driver-check.sh
+  blob_sha: 51514d782a1717a1242ce2270e8a9a810cb532a2
+  retrieved: true
+- type: source_file
+  path: docker/scripts/validate_args.sh
+  blob_sha: e12598a19b01d3a0544fa6738cbed744b52bb15c
+  retrieved: true

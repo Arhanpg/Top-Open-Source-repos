@@ -1,0 +1,125 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:31:32+00:00'
+evidence_fingerprint: 30dc8e85961574d63d8c908d039cb0f78ae8acb269b22518c68937a81b58c0ce
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-mobile-appsync-sdk-android
+  repository_id: 119583553
+  url: https://github.com/awslabs/aws-mobile-appsync-sdk-android
+  description: Android SDK for AWS AppSync.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-08T18:03:57Z'
+  stars: 105
+  readme_url: https://github.com/awslabs/aws-mobile-appsync-sdk-android/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 42967de27a1ff444eab84db10b6719e707c8ff9e
+  manifest_paths:
+  - build.gradle
+  - app/build.gradle
+  - aws-android-sdk-appsync-api/build.gradle
+  - aws-android-sdk-appsync-compiler/build.gradle
+  - aws-android-sdk-appsync-gradle-plugin/build.gradle
+  - aws-android-sdk-appsync-runtime/build.gradle
+  source_files_inspected:
+  - app/src/main/java/com/amazonaws/postsapp/AddPostActivity.java
+  - app/src/main/java/com/amazonaws/postsapp/ClientFactory.java
+  - app/src/main/java/com/amazonaws/postsapp/Constants.java
+  - app/src/main/java/com/amazonaws/postsapp/PostsActivity.java
+  repository_tree:
+    status: captured
+    sha: 374eac9baca41708240d3ed2dad032f164aaf318
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: For front-end web and mobile development, we recommend using the Amplify clients which are optimized
+    to connect to the AppSync backend.
+  why_used: Android SDK for AWS AppSync.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Kotlin
+    - Groovy
+    - Velocity Template Language
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/src/main/java/com/amazonaws/postsapp/AddPostActivity.java,
+    app/src/main/java/com/amazonaws/postsapp/ClientFactory.java, app/src/main/java/com/amazonaws/postsapp/Constants.java,
+    app/src/main/java/com/amazonaws/postsapp/PostsActivity.java'
+  setup_and_usage: []
+  limitations:
+  - 'Platform Support: AWS AppSync SDK for Android supports Android API level 21 (Android 5.0) and above.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-mobile-appsync-sdk-android/blob/main/README.md
+  path: README.md
+  blob_sha: 42967de27a1ff444eab84db10b6719e707c8ff9e
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 91622d0fcb8aad3574bd06caeef1c1299b1bd7b8
+  retrieved: true
+- type: manifest
+  path: app/build.gradle
+  blob_sha: 69f079527c5408976644c9a8a42f10a6c0bff4dc
+  retrieved: true
+- type: manifest
+  path: aws-android-sdk-appsync-api/build.gradle
+  blob_sha: 4b88212e18bd22d4eee531bae00d76b9bb56fbbc
+  retrieved: true
+- type: manifest
+  path: aws-android-sdk-appsync-compiler/build.gradle
+  blob_sha: 8079c2c74ca731a8793c5e4dea1ab3316fac673c
+  retrieved: true
+- type: manifest
+  path: aws-android-sdk-appsync-gradle-plugin/build.gradle
+  blob_sha: 2c2d14a8a0f3729ee1f8b853db570728013dc66f
+  retrieved: true
+- type: manifest
+  path: aws-android-sdk-appsync-runtime/build.gradle
+  blob_sha: 8da06f08e72475a125946419185d7140627fe1d7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 909417
+    Kotlin: 137244
+    Groovy: 7700
+    Velocity Template Language: 5710
+    Ruby: 1251
+- type: Git tree
+  status: captured
+  sha: 374eac9baca41708240d3ed2dad032f164aaf318
+  truncated: false
+- type: source_file
+  path: app/src/main/java/com/amazonaws/postsapp/AddPostActivity.java
+  blob_sha: 212840de15487e3c4562d1575afcb4a92dbea9b0
+  retrieved: true
+- type: source_file
+  path: app/src/main/java/com/amazonaws/postsapp/ClientFactory.java
+  blob_sha: 2a9aee8a040c1dbe27e2c12ebc962a8867512df3
+  retrieved: true
+- type: source_file
+  path: app/src/main/java/com/amazonaws/postsapp/Constants.java
+  blob_sha: 9243b32d5d6d5311a318cfabfdf1f9e862ffb2e3
+  retrieved: true
+- type: source_file
+  path: app/src/main/java/com/amazonaws/postsapp/PostsActivity.java
+  blob_sha: b0c303ea1f7b327948e3d2a66ae9bab75c627598
+  retrieved: true

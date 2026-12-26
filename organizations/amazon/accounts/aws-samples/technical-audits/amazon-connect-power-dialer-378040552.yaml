@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:32:36+00:00'
+evidence_fingerprint: 838e5eaa29f61fce2e38d2b93adf53577a101af4f2e2c1a0ae071219d5e76d4c
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-connect-power-dialer
+  repository_id: 378040552
+  url: https://github.com/aws-samples/amazon-connect-power-dialer
+  description: Serverless Dialer for Amazon Connect.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-08-14T18:00:56Z'
+  stars: 18
+  readme_url: https://github.com/aws-samples/amazon-connect-power-dialer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d382409e1e98c31291d6443e42a258c5fd4e419d
+  manifest_paths:
+  - PowerDialer-connectStatus/requirements.txt
+  - PowerDialer-dial/requirements.txt
+  - PowerDialer-getAvailAgents/requirements.txt
+  - PowerDialer-getConfig/requirements.txt
+  - PowerDialer-getContacts/requirements.txt
+  - PowerDialer-layer/requirements.txt
+  source_files_inspected:
+  - PowerDialer-connectStatus/lambda_function.py
+  - PowerDialer-dial/lambda_function.py
+  - PowerDialer-getAvailAgents/lambda_function.py
+  - PowerDialer-getConfig/lambda_function.py
+  repository_tree:
+    status: captured
+    sha: 621814e7ce54c0d42bef9b9acb67d9a9106fdb39
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '04/21/24: Simplified dialing mechanism based on a single Step Function. Added attribute handling from
+    Pinpoint list. Added ClientToken on start_outbound_voice_call to remove potential duplicate calls per campaign.'
+  why_used: Serverless Dialer for Amazon Connect.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - pytz
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: PowerDialer-connectStatus/lambda_function.py,
+    PowerDialer-dial/lambda_function.py, PowerDialer-getAvailAgents/lambda_function.py, PowerDialer-getConfig/lambda_function.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-connect-power-dialer/blob/main/README.md
+  path: README.md
+  blob_sha: d382409e1e98c31291d6443e42a258c5fd4e419d
+  retrieved: true
+- type: manifest
+  path: PowerDialer-connectStatus/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: PowerDialer-dial/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: PowerDialer-getAvailAgents/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: PowerDialer-getConfig/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: PowerDialer-getContacts/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: PowerDialer-layer/requirements.txt
+  blob_sha: 9850437cd17f43e7e4538ab910ea461396d2f729
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 39048
+- type: Git tree
+  status: captured
+  sha: 621814e7ce54c0d42bef9b9acb67d9a9106fdb39
+  truncated: false
+- type: source_file
+  path: PowerDialer-connectStatus/lambda_function.py
+  blob_sha: 6e8c94da6dad3ae2e0f97bffc11b1093327062e2
+  retrieved: true
+- type: source_file
+  path: PowerDialer-dial/lambda_function.py
+  blob_sha: 14652438bdae06a07615d272c6a8809c0a6a306e
+  retrieved: true
+- type: source_file
+  path: PowerDialer-getAvailAgents/lambda_function.py
+  blob_sha: 98e0cc0f8c6ec65c68e181a1d435f6034032471c
+  retrieved: true
+- type: source_file
+  path: PowerDialer-getConfig/lambda_function.py
+  blob_sha: 8343191cbfda6bd57b25be2cecb502526afbbedb
+  retrieved: true

@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:33:39+00:00'
+evidence_fingerprint: 58d26b4dc21c0a227637fbef657563ba9e74c780b0f48f075fd225087610d077
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/code-editor
+  repository_id: 883210897
+  url: https://github.com/aws/code-editor
+  description: Code Editor, based on Code-OSS
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-20T00:17:37Z'
+  stars: 30
+  readme_url: https://github.com/aws/code-editor/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f70f26022265c8673abaaa10203df7caa1f0fd0e
+  manifest_paths:
+  - build-tools/oss-attribution/oss-attribution-generator/package.json
+  source_files_inspected:
+  - sagemaker-tests/base-path-compatibility.test.ts
+  - sagemaker-tests/custom-extensions-marketplace.test.ts
+  - sagemaker-tests/disable-online-services.test.ts
+  - sagemaker-tests/disable-telemetry.test.ts
+  repository_tree:
+    status: captured
+    sha: 1fdbf4edbc78ad80a3b81f34f9c4ac579cf15a06
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the repo for code-editor.
+  why_used: Code Editor, based on Code-OSS
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - TypeScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@electrovir/oss-attribution-generator'
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: sagemaker-tests/base-path-compatibility.test.ts,
+    sagemaker-tests/custom-extensions-marketplace.test.ts, sagemaker-tests/disable-online-services.test.ts, sagemaker-tests/disable-telemetry.test.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/code-editor/blob/main/README.md
+  path: README.md
+  blob_sha: f70f26022265c8673abaaa10203df7caa1f0fd0e
+  retrieved: true
+- type: manifest
+  path: build-tools/oss-attribution/oss-attribution-generator/package.json
+  blob_sha: 4d831515ab237a7ce79b1037b0af8ff0048ad69e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 61223
+    TypeScript: 48631
+    HTML: 1931
+- type: Git tree
+  status: captured
+  sha: 1fdbf4edbc78ad80a3b81f34f9c4ac579cf15a06
+  truncated: false
+- type: source_file
+  path: sagemaker-tests/base-path-compatibility.test.ts
+  blob_sha: 79d8c4a8fb92317c99e9ab10684f2f0668dbeba3
+  retrieved: true
+- type: source_file
+  path: sagemaker-tests/custom-extensions-marketplace.test.ts
+  blob_sha: 94f0193cf49bd1bca53260b33338e7e11dc10a13
+  retrieved: true
+- type: source_file
+  path: sagemaker-tests/disable-online-services.test.ts
+  blob_sha: 7dd4f6550d45d3829164133584fae6460bd5f87f
+  retrieved: true
+- type: source_file
+  path: sagemaker-tests/disable-telemetry.test.ts
+  blob_sha: 419b5dbb3d303e994f5bb25a19d26e527787ed8b
+  retrieved: true

@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:38:27+00:00'
+evidence_fingerprint: 56d770a3e2784f835a224199e166adf294838df80a721569da44e5befef1cff8
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/codelyzer
+  repository_id: 294775872
+  url: https://github.com/aws/codelyzer
+  description: Codelyzer is a framework that provides interfaces to build and analyze source code in various languages
+    and generates a platform-independent representation as a universal abstract syntax tree (UAST) model or a JSON
+    file.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-03-20T00:03:24Z'
+  stars: 69
+  readme_url: https://github.com/aws/codelyzer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 925c60746476fe05021445141b83af0eeb560dcb
+  manifest_paths: []
+  source_files_inspected:
+  - src/Analysis/Codelyzer.Analysis.Analyzer/CodeAnalyzer.cs
+  - src/Analysis/Codelyzer.Analysis.Analyzer/CSharpAnalyzer.cs
+  - src/Analysis/Codelyzer.Analysis.Analyzer/CSharpAnalyzerFactory.cs
+  - src/Analysis/Codelyzer.Analysis.Analyzer/LanguageAnalyzer.cs
+  repository_tree:
+    status: captured
+    sha: 1d87c3e53cb303abafdbd22d971fd317a749e013
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Codelyzer is a framework that provides interfaces to build and analyze source code in various languages
+    and generates a platform-independent representation as a universal abstract syntax tree (UAST) model or a JSON
+    file. It offers fine-grained controls to specify the kind of metadata (properties of classes, methods, etc.)
+    to gather and how deep in the hierarchy of the code to search while generating these artifacts. Currently, the
+    framework only supports the C# language.
+  why_used: Codelyzer is a framework that provides interfaces to build and analyze source code in various languages
+    and generates a platform-independent representation as a universal abstract syntax tree (UAST) model or a JSON
+    file.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Shell
+    - F#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Analysis/Codelyzer.Analysis.Analyzer/CodeAnalyzer.cs,
+    src/Analysis/Codelyzer.Analysis.Analyzer/CSharpAnalyzer.cs, src/Analysis/Codelyzer.Analysis.Analyzer/CSharpAnalyzerFactory.cs,
+    src/Analysis/Codelyzer.Analysis.Analyzer/LanguageAnalyzer.cs'
+  setup_and_usage:
+  - 'Getting Started: Follow the example below to see how the library can be integrated into your application for
+    analyzing .NET application.'
+  - 'Getting Started: /* 1. Create logger object */'
+  - 'Getting Started: var loggerFactory = LoggerFactory.Create(builder =>'
+  - 'Getting Started: builder.SetMinimumLevel(LogLevel.Debug).AddConsole());'
+  - 'Getting Started: var logger = loggerFactory.CreateLogger("Analyzer");'
+  - 'Getting Started: var outputPath = @"/home/users/steve/porting-analysis";'
+  - 'Getting Started: /* 2. Create Configuration settings */'
+  - 'Getting Started: var configuration = new AnalyzerConfiguration(LanguageOptions.CSharp);'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/codelyzer/blob/main/README.md
+  path: README.md
+  blob_sha: 925c60746476fe05021445141b83af0eeb560dcb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 905543
+    Shell: 182
+    F#: 164
+- type: Git tree
+  status: captured
+  sha: 1d87c3e53cb303abafdbd22d971fd317a749e013
+  truncated: false
+- type: source_file
+  path: src/Analysis/Codelyzer.Analysis.Analyzer/CodeAnalyzer.cs
+  blob_sha: 89faf823f3542f26ea71acbc1f214c5d9809dd7e
+  retrieved: true
+- type: source_file
+  path: src/Analysis/Codelyzer.Analysis.Analyzer/CSharpAnalyzer.cs
+  blob_sha: febbbe0a93cbbc19532a87b980247b42b352d830
+  retrieved: true
+- type: source_file
+  path: src/Analysis/Codelyzer.Analysis.Analyzer/CSharpAnalyzerFactory.cs
+  blob_sha: e4ffcff2f9a345b78531174c8d0338dbc9258554
+  retrieved: true
+- type: source_file
+  path: src/Analysis/Codelyzer.Analysis.Analyzer/LanguageAnalyzer.cs
+  blob_sha: e985d2d9f57f2f1cce1bba55d64582358c597eef
+  retrieved: true

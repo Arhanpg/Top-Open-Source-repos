@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:23:27+00:00'
+evidence_fingerprint: 725c558d0402003e058b108396e9f43902d396c9147831c0cd2026a499fac52e
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BRK142-finetuning-example
+  repository_id: 800185116
+  url: https://github.com/microsoft/BRK142-finetuning-example
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-23T21:50:00Z'
+  stars: 15
+  readme_url: https://github.com/microsoft/BRK142-finetuning-example/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a981d6c7966767ffe223715f5d647971d70d8a94
+  manifest_paths: []
+  source_files_inspected:
+  - labelTestWebsite.py
+  - static/main.js
+  - utils.py
+  repository_tree:
+    status: captured
+    sha: 09410650400bd427900e8181f26dbd4ed075fbf3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is an example repo that shows the finetuning example code shown in the BRK 142 - Zero to Hero session
+    at BUILD 2024
+  why_used: This is an example repo that shows the finetuning example code shown in the BRK 142 - Zero to Hero session
+    at BUILD 2024
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: labelTestWebsite.py,
+    static/main.js, utils.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BRK142-finetuning-example/blob/main/README.md
+  path: README.md
+  blob_sha: a981d6c7966767ffe223715f5d647971d70d8a94
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 10938
+    HTML: 1317
+    JavaScript: 1136
+- type: Git tree
+  status: captured
+  sha: 09410650400bd427900e8181f26dbd4ed075fbf3
+  truncated: false
+- type: source_file
+  path: labelTestWebsite.py
+  blob_sha: b5a2cc1ca7ec35bd91ccb20b6c88c144bc88ffc7
+  retrieved: true
+- type: source_file
+  path: static/main.js
+  blob_sha: 4d2dd2f5441150935062756c4b122e01a9aaa0a8
+  retrieved: true
+- type: source_file
+  path: utils.py
+  blob_sha: ba036678501d782548078aa9623501d3a0ca586e
+  retrieved: true

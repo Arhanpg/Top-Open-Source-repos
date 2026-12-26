@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:33:15+00:00'
+evidence_fingerprint: 0f18a785192ee257837d1b704675c1fbb362f1cef18ce99cbcaebe7b4e406e24
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/gdn-cli
+  repository_id: 1284413064
+  url: https://github.com/NVIDIA/gdn-cli
+  description: ' GDN CLI is a Go-based command-line tool for uploading game folders to NGC and managing GDN portal
+    apps, versions, resources, launch URLs, and related publishing workflows.'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-16T03:37:13Z'
+  stars: 0
+  readme_url: https://github.com/NVIDIA/gdn-cli/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 32398cf94c41a4cb028e0b1b8d76d6065bfd3414
+  manifest_paths:
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - cmd/gdn/main.go
+  - src/main.go
+  - src/cmd/aliases.go
+  - src/cmd/app.go
+  repository_tree:
+    status: captured
+    sha: 83fe0405836e95579650c5bae03ef42ecb6676a3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: GDN CLI for publishing app folders to NGC and managing apps in the GDN portal.
+  why_used: GDN CLI is a Go-based command-line tool for uploading game folders to NGC and managing GDN portal apps,
+    versions, resources, launch URLs, and related publishing workflows.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    - Shell
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/go-jose/go-jose/v4
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/gdn/main.go, src/main.go,
+    src/cmd/aliases.go, src/cmd/app.go'
+  setup_and_usage: []
+  limitations:
+  - 'Compatibility: Older flat command names such as create-app, upload, and add-version are kept as hidden compatibility
+    aliases. New docs and help recommend the grouped commands.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/gdn-cli/blob/main/README.md
+  path: README.md
+  blob_sha: 32398cf94c41a4cb028e0b1b8d76d6065bfd3414
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 5f855fa8b4ce70399797928b2ab147d1885b3eb7
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: d46c1d47be90deeae0c8213038ebd32f7fc97c63
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 421762
+    Makefile: 4332
+    Shell: 1790
+    PowerShell: 992
+- type: Git tree
+  status: captured
+  sha: 83fe0405836e95579650c5bae03ef42ecb6676a3
+  truncated: false
+- type: source_file
+  path: cmd/gdn/main.go
+  blob_sha: f26c75a3ae079d5a362f698e999cbb31f5b157ca
+  retrieved: true
+- type: source_file
+  path: src/main.go
+  blob_sha: f26c75a3ae079d5a362f698e999cbb31f5b157ca
+  retrieved: true
+- type: source_file
+  path: src/cmd/aliases.go
+  blob_sha: 455a0516b764de1808015886abcc969f8458ccb6
+  retrieved: true
+- type: source_file
+  path: src/cmd/app.go
+  blob_sha: e73728fba8e50f0439fa12635fea4735eea8380f
+  retrieved: true

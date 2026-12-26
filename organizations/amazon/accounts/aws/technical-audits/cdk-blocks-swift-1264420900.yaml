@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:25:16+00:00'
+evidence_fingerprint: e67336e473b43d442feb5e8443983085bb7ca04d815af993b748335bf3d6f0e9
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/cdk-blocks-swift
+  repository_id: 1264420900
+  url: https://github.com/aws/cdk-blocks-swift
+  description: Swift native SDK for aws-blocks — generates type-safe clients from your Blocks spec via SwiftPM build
+    and command plugins.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-20T23:15:31Z'
+  stars: 3
+  readme_url: https://github.com/aws/cdk-blocks-swift/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1da9676267bcdf941cc27b90d1a5d45c5648a167
+  manifest_paths:
+  - Demo/typescript-demo/package.json
+  - Demo/typescript-demo/cdk-blocks/package.json
+  source_files_inspected:
+  - Demo/typescript-demo/src/index.ts
+  - Demo/typescript-demo/cdk-blocks/index.ts
+  - Demo/typescript-demo/cdk-blocks/scripts/server.ts
+  - Demo/swift-demo/App.swift
+  repository_tree:
+    status: captured
+    sha: 8277ab8d7a348ff84bf7b529ee2a358b8b06996c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A Swift Package and code generator that produces type-safe Swift client code from an AWS CDK Blocks spec.
+    It reads your spec at build time and emits idiomatic Swift structs, enums, and async throws API methods that
+    call your backend with full type safety on iOS and macOS.
+  why_used: Swift native SDK for aws-blocks — generates type-safe clients from your Blocks spec via SwiftPM build
+    and command plugins.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - Shell
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/node'
+    - aws-cdk-blocks
+    - aws-cdk-lib
+    - concurrently
+    - constructs
+    - esbuild
+    - tsx
+    - typescript
+    - vite
+    - zod
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Demo/typescript-demo/src/index.ts,
+    Demo/typescript-demo/cdk-blocks/index.ts, Demo/typescript-demo/cdk-blocks/scripts/server.ts, Demo/swift-demo/App.swift'
+  setup_and_usage: []
+  limitations:
+  - 'Supported Platforms: | Platform | Min version | Cookie storage |'
+  - 'Supported Platforms: | iOS | 16.0 | Keychain Services |'
+  - 'Supported Platforms: | macOS | 13.0 | Keychain Services |'
+  - 'Supported Platforms: Linux, watchOS and tvOS are not supported: the runtime relies on Foundation''s URLSession
+    and Apple''s Keychain Services.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/cdk-blocks-swift/blob/main/README.md
+  path: README.md
+  blob_sha: 1da9676267bcdf941cc27b90d1a5d45c5648a167
+  retrieved: true
+- type: manifest
+  path: Demo/typescript-demo/package.json
+  blob_sha: 6aad0b54ba9d34d7d5a7f3ebddffc233425d3f1f
+  retrieved: true
+- type: manifest
+  path: Demo/typescript-demo/cdk-blocks/package.json
+  blob_sha: 5a1e6f0c0595644a04aef3fba1392f27c7e4c687
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 1457896
+    Shell: 36747
+    JavaScript: 4775
+- type: Git tree
+  status: captured
+  sha: 8277ab8d7a348ff84bf7b529ee2a358b8b06996c
+  truncated: false
+- type: source_file
+  path: Demo/typescript-demo/src/index.ts
+  blob_sha: 1d99d711e54844b750d7cffc296da8cb4784df39
+  retrieved: true
+- type: source_file
+  path: Demo/typescript-demo/cdk-blocks/index.ts
+  blob_sha: 03f5fa12e4be74cb926e8a9a53023ec0eb34bc19
+  retrieved: true
+- type: source_file
+  path: Demo/typescript-demo/cdk-blocks/scripts/server.ts
+  blob_sha: b0356152b40999076f6131b6acad58f347c7254f
+  retrieved: true
+- type: source_file
+  path: Demo/swift-demo/App.swift
+  blob_sha: d9fe6f03be822cc8f6f08a69a60391a963d6eb67
+  retrieved: true

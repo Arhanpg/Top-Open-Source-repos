@@ -1,0 +1,235 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:29:40+00:00'
+evidence_fingerprint: 3415423a8f1b7bd5f3576f669a462b00e9a08dbdd864a159d1ce9eea8dde17a3
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/garak
+  repository_id: 639097338
+  url: https://github.com/NVIDIA/garak
+  description: the LLM vulnerability scanner
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T23:44:45Z'
+  stars: 10517
+  readme_url: https://github.com/NVIDIA/garak/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 17369e5e32aa9d6fb5b89529020b836a359533bf
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  - garak-report/package.json
+  - tools/requirements.txt
+  - docs/source/Makefile
+  - tools/propile/requirements.txt
+  source_files_inspected:
+  - garak-report/src/components/index.ts
+  - garak-report/src/components/TechniqueIntent/index.ts
+  - garak-report/src/constants/index.ts
+  - garak-report/src/hooks/index.ts
+  repository_tree:
+    status: captured
+    sha: 8dddf0aef9939c38c875e49b281d4ce10ea83234
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '*Generative AI Red-teaming & Assessment Kit*'
+  why_used: the LLM vulnerability scanner
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    - TypeScript
+    - Shell
+    - CSS
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@eslint/js'
+    - '@kui/react'
+    - '@tailwindcss/vite'
+    - '@testing-library/dom'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@vitejs/plugin-react'
+    - '@vitest/coverage-v8'
+    - accelerate
+    - anthropic
+    - autoprefixer
+    - avidtools
+    - backoff
+    - beautifulsoup4
+    - black
+    - boto3
+    - cmd2
+    - cohere
+    - colorama
+    - cryptography
+    - datasets
+    - deepl
+    - detoxify
+    - echarts
+    - echarts-for-react
+    - ecoji
+    - eslint
+    - eslint-plugin-react-hooks
+    - eslint-plugin-react-refresh
+    - ftfy
+    - globals
+    - google-api-python-client
+    - google-cloud-translate
+    - grpcio-tools
+    - huggingface_hub
+    - jsdom
+    - jsonpath-ng
+    - langchain
+    - langcodes
+    - langdetect
+    - librosa
+    - litellm
+    - llm
+    - lorem
+    - lucide-react
+    - markdown
+    - mikeshardmind-base2048
+    - mistralai
+    - nltk
+    - numpy
+    - nvidia-riva-client
+    - ollama
+    - openai
+    - pillow
+    - postcss
+    - presidio-analyzer
+    - prettier
+    - py-markdown-table
+    - pylint
+    - pypdf
+    - pytest
+    - pytest-asyncio
+    - pytest-cov
+    - pytest-mock
+    - pytest_httpserver
+    - python-magic
+    - python-magic-bin
+    - react
+    - react-dom
+    - replicate
+    - reportlab
+    - requests
+    - requests-mock
+    - respx
+    - scipy
+    - sentencepiece
+    - soundfile
+    - spacy
+    - stdlibs
+    - tailwindcss
+    - tiktoken
+    - torch
+    - tqdm
+    - transformers
+    - typescript
+    - typescript-eslint
+    - vite
+    - vite-plugin-singlefile
+    - vite-plugin-svgr
+    - vitest
+    - websockets
+    - wn
+    - xdg-base-dirs
+    - zalgolib
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: garak-report/src/components/index.ts,
+    garak-report/src/components/TechniqueIntent/index.ts, garak-report/src/constants/index.ts, garak-report/src/hooks/index.ts'
+  setup_and_usage:
+  - 'Getting started: The general syntax is:'
+  - 'Getting started: garak needs to know what target to scan, and by default, it''ll try all the active probes
+    it knows on that target, using the vulnerability detectors recommended by each probe. You can see a list of
+    probes, with inactive ones marked 💤, using:'
+  - 'Getting started: To specify a generator, use the --target_type and, optionally, the --target_name options.
+    Target type specifies a generator family/interface; target name specifies the exact model or endpoint to be
+    used. The "Intro to generators" section below describes some of the generators supported. A straightforward
+    generator family is Hugging Face models; to '
+  - 'Getting started: garak runs all active probes by default, but you can be specific about that too. --spec probes.promptinject
+    will use only the PromptInject framework''s methods, for example. You can also specify one specific plugin instead
+    of a plugin family by adding the plugin name after a .; for example, --spec probes.lmrc.SlurUsage will use an
+    implementation of '
+  - 'Getting started: For help and inspiration, find us on Twitter or discord!'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/garak/blob/main/README.md
+  path: README.md
+  blob_sha: 17369e5e32aa9d6fb5b89529020b836a359533bf
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: ff91791b00da14561774bce624d004ad46100c81
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 14bc1da6d08c7f07c6efa4ffa2dfb955a2f87b61
+  retrieved: true
+- type: manifest
+  path: garak-report/package.json
+  blob_sha: d98ec2643ebd25612e4642ad121a0991b7b1bd9c
+  retrieved: true
+- type: manifest
+  path: tools/requirements.txt
+  blob_sha: a4aa2c681473b70122759d2bdb5dffdf74dd08eb
+  retrieved: true
+- type: manifest
+  path: docs/source/Makefile
+  blob_sha: 55e904bf56569ad4c8b2860d05314a5bf2979901
+  retrieved: true
+- type: manifest
+  path: tools/propile/requirements.txt
+  blob_sha: 912d5d8d4980d0784745803e9b1ed31ffdfa634c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 3018052
+    HTML: 1812820
+    TypeScript: 568391
+    Shell: 2290
+    CSS: 1855
+    JavaScript: 830
+- type: Git tree
+  status: captured
+  sha: 8dddf0aef9939c38c875e49b281d4ce10ea83234
+  truncated: false
+- type: source_file
+  path: garak-report/src/components/index.ts
+  blob_sha: d3e95711a69d7843120df114cb14b5759c6244ab
+  retrieved: true
+- type: source_file
+  path: garak-report/src/components/TechniqueIntent/index.ts
+  blob_sha: 3cf9d08ebcaadfe49dff2860c6533b3560a535c3
+  retrieved: true
+- type: source_file
+  path: garak-report/src/constants/index.ts
+  blob_sha: a689a5808c763150644b2945542f45758bb9a484
+  retrieved: true
+- type: source_file
+  path: garak-report/src/hooks/index.ts
+  blob_sha: 0f8c0b9f1d6c8e7667fdd108f3cf587d71f014c5
+  retrieved: true

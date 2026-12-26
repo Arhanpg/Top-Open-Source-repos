@@ -1,11 +1,11 @@
 # Technical audits — google
 
-Updated: 2026-12-25T20:26:42+00:00
+Updated: 2026-12-26T00:45:36+00:00
 
 ## Status counts
 
-- evidence_only: 447
-- insufficient_evidence: 10
+- evidence_only: 468
+- insufficient_evidence: 12
 - manual_reviewed: 8
 
 ## Repository dossiers
@@ -394,7 +394,30 @@ Updated: 2026-12-25T20:26:42+00:00
 | cast-moderator-centipede-557281329 | evidence_only | [cast-moderator-centipede-557281329.md](cast-moderator-centipede-557281329.md) | [cast-moderator-centipede-557281329.yaml](cast-moderator-centipede-557281329.yaml) |
 | categorybuilder-133875387 | evidence_only | [categorybuilder-133875387.md](categorybuilder-133875387.md) | [categorybuilder-133875387.yaml](categorybuilder-133875387.yaml) |
 | catnip-21360081 | evidence_only | [catnip-21360081.md](catnip-21360081.md) | [catnip-21360081.yaml](catnip-21360081.yaml) |
+| cauliflowervest-25319416 | evidence_only | [cauliflowervest-25319416.md](cauliflowervest-25319416.md) | [cauliflowervest-25319416.yaml](cauliflowervest-25319416.yaml) |
+| causal-panel-synthetic-data-274702215 | evidence_only | [causal-panel-synthetic-data-274702215.md](causal-panel-synthetic-data-274702215.md) | [causal-panel-synthetic-data-274702215.yaml](causal-panel-synthetic-data-274702215.yaml) |
+| causalexpanalysis-503868240 | evidence_only | [causalexpanalysis-503868240.md](causalexpanalysis-503868240.md) | [causalexpanalysis-503868240.yaml](causalexpanalysis-503868240.yaml) |
 | causalimpact-22765467 | manual_reviewed | [causalimpact-22765467.md](causalimpact-22765467.md) | [causalimpact-22765467.yaml](causalimpact-22765467.yaml) |
+| cbortree-157481962 | evidence_only | [cbortree-157481962.md](cbortree-157481962.md) | [cbortree-157481962.yaml](cbortree-157481962.yaml) |
+| cc-device-plugin-768845240 | evidence_only | [cc-device-plugin-768845240.md](cc-device-plugin-768845240.md) | [cc-device-plugin-768845240.yaml](cc-device-plugin-768845240.yaml) |
+| cc4d-1210122231 | insufficient_evidence | [cc4d-1210122231.md](cc4d-1210122231.md) | [cc4d-1210122231.yaml](cc4d-1210122231.yaml) |
+| cctz-42454583 | evidence_only | [cctz-42454583.md](cctz-42454583.md) | [cctz-42454583.yaml](cctz-42454583.yaml) |
+| cdc-file-transfer-561239892 | evidence_only | [cdc-file-transfer-561239892.md](cdc-file-transfer-561239892.md) | [cdc-file-transfer-561239892.yaml](cdc-file-transfer-561239892.yaml) |
+| cddlconv-663401590 | evidence_only | [cddlconv-663401590.md](cddlconv-663401590.md) | [cddlconv-663401590.yaml](cddlconv-663401590.yaml) |
+| cdep-84880723 | evidence_only | [cdep-84880723.md](cdep-84880723.md) | [cdep-84880723.yaml](cdep-84880723.yaml) |
+| ce-open-data-set-110889838 | insufficient_evidence | [ce-open-data-set-110889838.md](ce-open-data-set-110889838.md) | [ce-open-data-set-110889838.yaml](ce-open-data-set-110889838.yaml) |
+| ced-111030086 | evidence_only | [ced-111030086.md](ced-111030086.md) | [ced-111030086.yaml](ced-111030086.yaml) |
+| cel-go-1356492957 | evidence_only | [cel-go-1356492957.md](cel-go-1356492957.md) | [cel-go-1356492957.yaml](cel-go-1356492957.yaml) |
+| cel-policy-templates-go-238310207 | evidence_only | [cel-policy-templates-go-238310207.md](cel-policy-templates-go-238310207.md) | [cel-policy-templates-go-238310207.yaml](cel-policy-templates-go-238310207.yaml) |
+| cell-img-436811378 | evidence_only | [cell-img-436811378.md](cell-img-436811378.md) | [cell-img-436811378.yaml](cell-img-436811378.yaml) |
+| centaur-351565144 | evidence_only | [centaur-351565144.md](centaur-351565144.md) | [centaur-351565144.yaml](centaur-351565144.yaml) |
+| centipede-493485072 | evidence_only | [centipede-493485072.md](centipede-493485072.md) | [centipede-493485072.yaml](centipede-493485072.yaml) |
+| certificate-maker-168422608 | evidence_only | [certificate-maker-168422608.md](certificate-maker-168422608.md) | [certificate-maker-168422608.yaml](certificate-maker-168422608.yaml) |
+| certificate-transparency-19989605 | evidence_only | [certificate-transparency-19989605.md](certificate-transparency-19989605.md) | [certificate-transparency-19989605.yaml](certificate-transparency-19989605.yaml) |
+| certificate-transparency-community-site-247658226 | evidence_only | [certificate-transparency-community-site-247658226.md](certificate-transparency-community-site-247658226.md) | [certificate-transparency-community-site-247658226.yaml](certificate-transparency-community-site-247658226.yaml) |
+| certificate-transparency-go-90636971 | evidence_only | [certificate-transparency-go-90636971.md](certificate-transparency-go-90636971.md) | [certificate-transparency-go-90636971.yaml](certificate-transparency-go-90636971.yaml) |
+| certificate-transparency-java-63905914 | evidence_only | [certificate-transparency-java-63905914.md](certificate-transparency-java-63905914.md) | [certificate-transparency-java-63905914.yaml](certificate-transparency-java-63905914.yaml) |
+| certificate-transparency-rfcs-20069953 | evidence_only | [certificate-transparency-rfcs-20069953.md](certificate-transparency-rfcs-20069953.md) | [certificate-transparency-rfcs-20069953.yaml](certificate-transparency-rfcs-20069953.yaml) |
 | cfu-playground-346151420 | evidence_only | [cfu-playground-346151420.md](cfu-playground-346151420.md) | [cfu-playground-346151420.yaml](cfu-playground-346151420.yaml) |
 | channelplate-5511393 | evidence_only | [channelplate-5511393.md](channelplate-5511393.md) | [channelplate-5511393.yaml](channelplate-5511393.yaml) |
 | chrome-docs-41880252 | evidence_only | [chrome-docs-41880252.md](chrome-docs-41880252.md) | [chrome-docs-41880252.yaml](chrome-docs-41880252.yaml) |

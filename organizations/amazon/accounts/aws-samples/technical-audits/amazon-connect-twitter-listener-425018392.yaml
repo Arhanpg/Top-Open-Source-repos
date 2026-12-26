@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:40:59+00:00'
+evidence_fingerprint: bb1914f99f080876682e0bd8539b5b0c5d519cdf52aed2ae51fdd1188f6b6385
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-connect-twitter-listener
+  repository_id: 425018392
+  url: https://github.com/aws-samples/amazon-connect-twitter-listener
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-03-29T05:46:04Z'
+  stars: 0
+  readme_url: https://github.com/aws-samples/amazon-connect-twitter-listener/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4f1ec904dd8ee10c5874e323114367c50e1050ca
+  manifest_paths:
+  - Stream-Processor/requirements.txt
+  - twitter-layer/requirements.txt
+  - Twitter-Replier/requirements.txt
+  source_files_inspected:
+  - ListenerScript/twitter-stream.py
+  - Stream-Processor/lambda_function.py
+  - Twitter-Replier/lambda_function.py
+  repository_tree:
+    status: captured
+    sha: bac03915ea6cb1fcc7226ffc8ea686e785d74e5c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project contains source code and supporting files for twitter streaming to Amazon Connect Tasks.
+    Tweets are filtered on the specified tag and analyzed using comprehend to identify language and sentiment. Both
+    tags are added as attributes to the task so additional branching decisions can be made.
+  why_used: This project contains source code and supporting files for twitter streaming to Amazon Connect Tasks.
+    Tweets are filtered on the specified tag and analyzed using comprehend to identify language and sentiment. Both
+    tags are added as attributes to the task so additional branching decisions can be made.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - tweepy
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ListenerScript/twitter-stream.py,
+    Stream-Processor/lambda_function.py, Twitter-Replier/lambda_function.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-connect-twitter-listener/blob/main/README.md
+  path: README.md
+  blob_sha: 4f1ec904dd8ee10c5874e323114367c50e1050ca
+  retrieved: true
+- type: manifest
+  path: Stream-Processor/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: twitter-layer/requirements.txt
+  blob_sha: 69ae13e665e8e02248061159ba40232d71593984
+  retrieved: true
+- type: manifest
+  path: Twitter-Replier/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: GitHub Languages API
+  values:
+    Python: 12296
+- type: Git tree
+  status: captured
+  sha: bac03915ea6cb1fcc7226ffc8ea686e785d74e5c
+  truncated: false
+- type: source_file
+  path: ListenerScript/twitter-stream.py
+  blob_sha: a456a187df6ad3c302f0992c40c7c8adb614c5ad
+  retrieved: true
+- type: source_file
+  path: Stream-Processor/lambda_function.py
+  blob_sha: 2feb5363456eab0afee60d04b26ae491ef37e6c9
+  retrieved: true
+- type: source_file
+  path: Twitter-Replier/lambda_function.py
+  blob_sha: dff638e7b7ef00d3c24d004240cf71736275a44b
+  retrieved: true

@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:30:03+00:00'
+evidence_fingerprint: 029650e93dfa6aa5187616da4afb07af3bf24247d630aa1692c2bc493fae98be
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/cloudwatch-synthetics-sdk-nodejs
+  repository_id: 1113257630
+  url: https://github.com/aws/cloudwatch-synthetics-sdk-nodejs
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-15T17:22:36Z'
+  stars: 1
+  readme_url: https://github.com/aws/cloudwatch-synthetics-sdk-nodejs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 92e46aafee67c4d9c3f1a499112edb08ff1c548b
+  manifest_paths:
+  - package.json
+  - packages/synthetics-core/package.json
+  source_files_inspected:
+  - packages/synthetics-core/lib/index.d.ts
+  - packages/synthetics-core/test-d/index.test-d.ts
+  repository_tree:
+    status: captured
+    sha: 44ac7fe1fe9799b45d5a085acabc6bd836f06e2d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: TypeScript type definitions for the Amazon CloudWatch Synthetics Node.js runtime library.
+  why_used: TypeScript type definitions for the Amazon CloudWatch Synthetics Node.js runtime library.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - tsd
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/synthetics-core/lib/index.d.ts,
+    packages/synthetics-core/test-d/index.test-d.ts'
+  setup_and_usage:
+  - 'Installation: npm install @aws/synthetics-core'
+  - 'Usage: import { synthetics } from ''@aws/synthetics-core'';'
+  - 'Usage: // Execute a step with custom configuration'
+  - 'Usage: await synthetics.executeStep(''checkHomepage'', async () => {'
+  - 'Usage: // Your test logic here'
+  - 'Usage: includeRequestHeaders: true,'
+  - 'Usage: includeResponseHeaders: true,'
+  - 'Usage: restrictedHeaders: [''authorization''],'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/cloudwatch-synthetics-sdk-nodejs/blob/main/README.md
+  path: README.md
+  blob_sha: 92e46aafee67c4d9c3f1a499112edb08ff1c548b
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: ddb7e8edcbdb2cf1822d7fe60f599f6756d41b81
+  retrieved: true
+- type: manifest
+  path: packages/synthetics-core/package.json
+  blob_sha: e5a7286eeb62ff8ea17b29454f00b9be6107e812
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 2158
+- type: Git tree
+  status: captured
+  sha: 44ac7fe1fe9799b45d5a085acabc6bd836f06e2d
+  truncated: false
+- type: source_file
+  path: packages/synthetics-core/lib/index.d.ts
+  blob_sha: 600dde8d579a434ac1848bf0f4bb0a0f9ee43a71
+  retrieved: true
+- type: source_file
+  path: packages/synthetics-core/test-d/index.test-d.ts
+  blob_sha: ad9c137bc9455a19e31b19ad0a97e20e4970ce8e
+  retrieved: true

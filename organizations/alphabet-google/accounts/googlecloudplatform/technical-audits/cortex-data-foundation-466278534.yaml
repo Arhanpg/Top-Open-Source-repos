@@ -1,0 +1,189 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:44:20+00:00'
+evidence_fingerprint: 608c45dd3260290ca4de527e89453fbdbdb46ec581d4d93879c2de04229f1b78
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cortex-data-foundation
+  repository_id: 466278534
+  url: https://github.com/GoogleCloudPlatform/cortex-data-foundation
+  description: Data Foundation - Google Cloud Cortex Framework
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-07T11:50:13Z'
+  stars: 242
+  readme_url: https://github.com/GoogleCloudPlatform/cortex-data-foundation/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 22c6f2d599d475e95fe3227bbd3d3f2d92051bf6
+  manifest_paths:
+  - requirements.txt
+  - src/utils/interactive/requirements.txt
+  - src/marketing/src/CM360/src/raw/pipelines/setup.py
+  - src/marketing/src/GoogleAds/src/raw/pipelines/setup.py
+  - src/marketing/src/Meta/src/raw/pipelines/setup.py
+  - src/marketing/src/SFMC/src/raw/pipelines/setup.py
+  source_files_inspected:
+  - src/utils/interactive/main.py
+  - src/common/__init__.py
+  - src/common/annotations_loader.py
+  - src/common/create_test_harness.py
+  repository_tree:
+    status: captured
+    sha: 3e8612bef1818bc409f8996e138653243a265b10
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Cortex Framework data foundation is the core architectural component of Google Cloud Cortex Framework.
+    Cortex Framework provides reference architectures and deployable solution content to kickstart your Agentic
+    Data Cloud journey with Google Cloud. Cortex Framework incorporates your source data into tools and services
+    that help ingest, transform, and load it to get insights faster from pre-defined data models that can be automatically
+    deployed for use with Google Cloud BigQuery.
+  why_used: Data Foundation - Google Cloud Cortex Framework
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Jinja
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies:
+    - argcomplete
+    - argparse-ext
+    - astroid
+    - cachetools
+    - certifi
+    - charset-normalizer
+    - coverage
+    - dill
+    - exceptiongroup
+    - google-api-core
+    - google-api-python-client
+    - google-auth
+    - google-auth-httplib2
+    - google-cloud-bigquery
+    - google-cloud-core
+    - google-cloud-iam
+    - google-cloud-resource-manager
+    - google-cloud-storage
+    - google-crc32c
+    - google-resumable-media
+    - googleapis-common-protos
+    - grpc-google-iam-v1
+    - grpcio
+    - grpcio-status
+    - httplib2
+    - idna
+    - importlib-metadata
+    - iniconfig
+    - isort
+    - jinja-cli
+    - jinja2
+    - lazy-object-proxy
+    - markupsafe
+    - mccabe
+    - packaging
+    - parameterized
+    - platformdirs
+    - pluggy
+    - prompt-toolkit
+    - proto-plus
+    - protobuf
+    - pyasn1
+    - pyasn1-modules
+    - pygments
+    - pylint
+    - pyparsing
+    - pytest
+    - pytest-cov
+    - pytest-env
+    - python-dateutil
+    - pyyaml
+    - requests
+    - rsa
+    - six
+    - tomli
+    - tomlkit
+    - typing-extensions
+    - uritemplate
+    - urllib3
+    - wcwidth
+    - wrapt
+    - xmltodict
+    - yapf
+    - yq
+    - zipp
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/utils/interactive/main.py,
+    src/common/__init__.py, src/common/annotations_loader.py, src/common/create_test_harness.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cortex-data-foundation/blob/main/README.md
+  path: README.md
+  blob_sha: 22c6f2d599d475e95fe3227bbd3d3f2d92051bf6
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 2013d18f38f88f4ec4ae3bf40cc1180a68ee8520
+  retrieved: true
+- type: manifest
+  path: src/utils/interactive/requirements.txt
+  blob_sha: 754e5fd678541554d1854b1b5dba43a338ad1d25
+  retrieved: true
+- type: manifest
+  path: src/marketing/src/CM360/src/raw/pipelines/setup.py
+  blob_sha: 2b61d992037518fea51327b87f6468a8e9b843c0
+  retrieved: true
+- type: manifest
+  path: src/marketing/src/GoogleAds/src/raw/pipelines/setup.py
+  blob_sha: c18e0d4db63398bf6e0b80773d045cfea757246f
+  retrieved: true
+- type: manifest
+  path: src/marketing/src/Meta/src/raw/pipelines/setup.py
+  blob_sha: 0fc7ad93393c86705a0bd8181fababc1010a6ca4
+  retrieved: true
+- type: manifest
+  path: src/marketing/src/SFMC/src/raw/pipelines/setup.py
+  blob_sha: 11134ec5a91637b6b932cbabfc6f6913f0c766a9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 2107976
+    Shell: 118708
+    Jinja: 75441
+    Jupyter Notebook: 44609
+- type: Git tree
+  status: captured
+  sha: 3e8612bef1818bc409f8996e138653243a265b10
+  truncated: false
+- type: source_file
+  path: src/utils/interactive/main.py
+  blob_sha: af736b0f5806c252470d2257269fb3ce040fd6d6
+  retrieved: true
+- type: source_file
+  path: src/common/__init__.py
+  blob_sha: 5678014ca9551f37d1c6db5d2859775e15cd6b54
+  retrieved: true
+- type: source_file
+  path: src/common/annotations_loader.py
+  blob_sha: 5f0dc8fd1fb7af0268bbc51956ebe3fa4c202856
+  retrieved: true
+- type: source_file
+  path: src/common/create_test_harness.py
+  blob_sha: e6b81df525e56faf784ca50ed516a7d9bae00c12
+  retrieved: true

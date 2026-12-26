@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:25:56+00:00'
+evidence_fingerprint: f1e6ef3e828afcaca3c7561fbf6db2edce963a738cc2e8fbde0b5ec25bc79d90
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-python-django
+  repository_id: 256056604
+  url: https://github.com/MicrosoftDocs/mslearn-python-django
+  description: Code used in Microsoft Learn modules to support Azure DevOps
+  default_branch: master
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-06-10T16:53:18Z'
+  stars: 7
+  readme_url: https://github.com/MicrosoftDocs/mslearn-python-django/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d3fc6fa6b01c4fe072ac7db95d2acd6a20af2447
+  manifest_paths:
+  - Application/requirements.txt
+  source_files_inspected:
+  - Application/app/__init__.py
+  - Application/app/forms.py
+  - Application/app/migrations/__init__.py
+  - Application/app/models.py
+  repository_tree:
+    status: captured
+    sha: 69ba463f1099182593881f9e4fb106662f5c9a66
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.opensource.microsoft.com.
+  why_used: Code used in Microsoft Learn modules to support Azure DevOps
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - CSS
+    - Python
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - django
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Application/app/__init__.py,
+    Application/app/forms.py, Application/app/migrations/__init__.py, Application/app/models.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-python-django/blob/master/README.md
+  path: README.md
+  blob_sha: d3fc6fa6b01c4fe072ac7db95d2acd6a20af2447
+  retrieved: true
+- type: manifest
+  path: Application/requirements.txt
+  blob_sha: f2425cea50c2ced2a261957909fed5140c119acc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 118826
+    CSS: 49012
+    Python: 11065
+    HTML: 6513
+- type: Git tree
+  status: captured
+  sha: 69ba463f1099182593881f9e4fb106662f5c9a66
+  truncated: false
+- type: source_file
+  path: Application/app/__init__.py
+  blob_sha: fd7c6fafaca223b6d4953cc13dd442219bf8de39
+  retrieved: true
+- type: source_file
+  path: Application/app/forms.py
+  blob_sha: 67407da3d7d023b5f6f3c92fbd8406d08508ce27
+  retrieved: true
+- type: source_file
+  path: Application/app/migrations/__init__.py
+  blob_sha: 8b137891791fe96927ad78e64b0aad7bded08bdc
+  retrieved: true
+- type: source_file
+  path: Application/app/models.py
+  blob_sha: f69bba81aff77432cc73c5b078b5579909897ae4
+  retrieved: true

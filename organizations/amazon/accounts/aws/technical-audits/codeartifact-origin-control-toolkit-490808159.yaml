@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:34:51+00:00'
+evidence_fingerprint: c7d8d6aa97dc293a6362b0bd409397fae7b61e65c9dab3d510c1e014c7a38be0
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/codeartifact-origin-control-toolkit
+  repository_id: 490808159
+  url: https://github.com/aws/codeartifact-origin-control-toolkit
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-18T03:20:30Z'
+  stars: 7
+  readme_url: https://github.com/aws/codeartifact-origin-control-toolkit/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6348a57ecf7d3af9f65cfc9852d4834dd9ca942b
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - apply_package_configurations.py
+  - generate_package_configurations.py
+  - toolkit/backup_manager.py
+  repository_tree:
+    status: captured
+    sha: 4c7d8850b61c206dd4a8864b9d9c7bee5f0f2579
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS CodeArtifact is a fully managed artifact repository service that makes it easy for organizations
+    to securely store and share software packages used for application development. On [launch date] we introduced
+    a feature called “Package Origin Control” which allows customers to protect themselves against “dependency substitution“
+    or “dependency confusion" attacks.
+  why_used: AWS CodeArtifact is a fully managed artifact repository service that makes it easy for organizations
+    to securely store and share software packages used for application development. On [launch date] we introduced
+    a feature called “Package Origin Control” which allows customers to protect themselves against “dependency substitution“
+    or “dependency confusion" attacks.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - botocore
+    - jmespath
+    - python-dateutil
+    - s3transfer
+    - six
+    - tqdm
+    - urllib3
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: apply_package_configurations.py,
+    generate_package_configurations.py, toolkit/__init__.py, toolkit/backup_manager.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/codeartifact-origin-control-toolkit/blob/main/README.md
+  path: README.md
+  blob_sha: 6348a57ecf7d3af9f65cfc9852d4834dd9ca942b
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: afe2304d6906d29ee34fc0f2f849ac2e210dc608
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 39162
+- type: Git tree
+  status: captured
+  sha: 4c7d8850b61c206dd4a8864b9d9c7bee5f0f2579
+  truncated: false
+- type: source_file
+  path: apply_package_configurations.py
+  blob_sha: 2242c5357875d3df4e5f6636880216ecc1829e05
+  retrieved: true
+- type: source_file
+  path: generate_package_configurations.py
+  blob_sha: 4d7155eb275cc89a5fdd6cad64145e158b095d91
+  retrieved: true
+- type: source_file
+  path: toolkit/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: toolkit/backup_manager.py
+  blob_sha: f251464705b1584e2e18bc250d7b7dde2caca1ae
+  retrieved: true

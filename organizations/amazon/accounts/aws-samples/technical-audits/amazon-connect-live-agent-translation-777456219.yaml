@@ -1,0 +1,75 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:26:35+00:00'
+evidence_fingerprint: 075806f29f67c77f0536ed448ddeb19e56e9439baee77b40e931c482cb59f745
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-connect-live-agent-translation
+  repository_id: 777456219
+  url: https://github.com/aws-samples/amazon-connect-live-agent-translation
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-03-27T17:37:16Z'
+  stars: 11
+  readme_url: https://github.com/aws-samples/amazon-connect-live-agent-translation/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c5aaa225737331d13451863880c72ab2b0e5b6ce
+  manifest_paths: []
+  source_files_inspected:
+  - cloudformation/asset.7b1f3c122a53128c55239bc2e97800299bcce83e3fb7394b79ed0b35af5757ee/mlcc-transcribe-polly.py
+  repository_tree:
+    status: captured
+    sha: 51410081239af6a4567267657685980fd734ae00
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This walkthrough depicts an AWS Cloud-based solution that supports organizations in providing near real-time
+    translation support through Amazon Connect, Amazon Transcribe, and serverless code through AWS Lambda. Translations
+    that would take hours to complete manually are performed in moments and read back, in life-like speech, and
+    in a member’s chosen language through Amazon Polly.
+  why_used: This walkthrough depicts an AWS Cloud-based solution that supports organizations in providing near real-time
+    translation support through Amazon Connect, Amazon Transcribe, and serverless code through AWS Lambda. Translations
+    that would take hours to complete manually are performed in moments and read back, in life-like speech, and
+    in a member’s chosen language through Amazon Polly.
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cloudformation/asset.7b1f3c122a53128c55239bc2e97800299bcce83e3fb7394b79ed0b35af5757ee/mlcc-transcribe-polly.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-connect-live-agent-translation/blob/main/README.md
+  path: README.md
+  blob_sha: c5aaa225737331d13451863880c72ab2b0e5b6ce
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 59821
+    Python: 2644
+- type: Git tree
+  status: captured
+  sha: 51410081239af6a4567267657685980fd734ae00
+  truncated: false
+- type: source_file
+  path: cloudformation/asset.7b1f3c122a53128c55239bc2e97800299bcce83e3fb7394b79ed0b35af5757ee/mlcc-transcribe-polly.py
+  blob_sha: 66ab1b4b7b823f67d163acfe5e800896c2c172cd
+  retrieved: true

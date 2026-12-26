@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:27:24+00:00'
+evidence_fingerprint: 9ae01162881940dd3e9ed93ba21da597501cbae0fa21983300cbdb06b3f27f4e
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/cdc-file-transfer
+  repository_id: 561239892
+  url: https://github.com/google/cdc-file-transfer
+  description: Tools for synching and streaming files from Windows to Linux
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-09-03T22:17:30Z'
+  stars: 3388
+  readme_url: https://github.com/google/cdc-file-transfer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 94837f5a5f65f356671849f2793883df22754725
+  manifest_paths: []
+  source_files_inspected:
+  - absl_helper/jedec_size_flag.cc
+  - absl_helper/jedec_size_flag.h
+  - cdc_fuse_fs/asset.cc
+  repository_tree:
+    status: captured
+    sha: 216c49b6f287718afbe3e28d80896c8d01a7e124
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Born from the ashes of Stadia, this repository contains tools for syncing and streaming files from Windows
+    to Windows or Linux. The tools are based on Content Defined Chunking (CDC), in particular FastCDC, to split
+    up files into chunks.
+  why_used: Tools for synching and streaming files from Windows to Linux
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - Starlark
+    - Batchfile
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: __init__.py, absl_helper/jedec_size_flag.cc,
+    absl_helper/jedec_size_flag.h, cdc_fuse_fs/asset.cc'
+  setup_and_usage:
+  - 'Getting Started: Download the precompiled binaries from the'
+  - 'Getting Started: Windows device and unzip them. The Linux binaries are automatically deployed'
+  - 'Getting Started: to ~/.cache/cdc-file-transfer by the Windows tools. There is no need to manually'
+  - 'Getting Started: deploy them. We currently provide Linux binaries compiled on'
+  - 'Getting Started: Github''s latest Ubuntu version.'
+  - 'Getting Started: If the binaries work for you, you can skip the following two sections.'
+  - 'Getting Started: Alternatively, the project can be built from source. Some binaries have to be'
+  - 'Getting Started: built on Windows, some on Linux.'
+  limitations:
+  - 'Supported Platforms: | cdc_rsync | From | To |'
+  - 'Supported Platforms: |:-----------------------------|:--------------------:|:--------------------:|'
+  - 'Supported Platforms: | Windows x86_64 | &check; | &check; 1 |'
+  - 'Supported Platforms: | Ubuntu 22.04 x86_64 | &cross; 2 | &check; |'
+  - 'Supported Platforms: | Ubuntu 22.04 aarch64 | &cross; | &cross; |'
+  - 'Supported Platforms: | macOS 13 x86_64 3 | &cross; | &cross; |'
+  - 'Supported Platforms: | macOS 13 aarch64 3 | &cross; | &cross; |'
+  - 'Supported Platforms: | cdc_stream | From | To |'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/cdc-file-transfer/blob/main/README.md
+  path: README.md
+  blob_sha: 94837f5a5f65f356671849f2793883df22754725
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 1703245
+    Python: 131765
+    Starlark: 58812
+    Batchfile: 1362
+    C: 1017
+- type: Git tree
+  status: captured
+  sha: 216c49b6f287718afbe3e28d80896c8d01a7e124
+  truncated: false
+- type: source_file
+  path: __init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: absl_helper/jedec_size_flag.cc
+  blob_sha: 3ce154703dafa73d5d26f552ddd767abc9c4c3f6
+  retrieved: true
+- type: source_file
+  path: absl_helper/jedec_size_flag.h
+  blob_sha: fe0cf591d6be02ec45f14a176269f5d3fef334ed
+  retrieved: true
+- type: source_file
+  path: cdc_fuse_fs/asset.cc
+  blob_sha: d83fa7edb6ab223d57051ae00f2797201704f4b8
+  retrieved: true

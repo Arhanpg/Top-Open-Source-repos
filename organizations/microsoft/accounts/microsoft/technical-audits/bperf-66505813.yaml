@@ -1,0 +1,151 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:22:16+00:00'
+evidence_fingerprint: 734d037fe46a80c284a7d79e0470b752088829eab5ecf2730633b600be90da10
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BPerf
+  repository_id: 66505813
+  url: https://github.com/microsoft/BPerf
+  description: BPerf is a Cloud Profiling system used by Bing.com based on CoreCLR Profiling APIs & Event Tracing
+    for Windows.
+  default_branch: dev
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-12-07T21:25:35Z'
+  stars: 81
+  readme_url: https://github.com/microsoft/BPerf/blob/dev/README.md
+  readme_path: README.md
+  readme_sha: 48dd30f705c0f49b883ef08ffaab078894732b97
+  manifest_paths:
+  - CoreCLRProfiler/native/CMakeLists.txt
+  - CoreCLRProfiler/native/coreclr_headers/src/inc/CMakeLists.txt
+  - CoreCLRProfiler/native/coreclr_headers/src/pal/CMakeLists.txt
+  - CoreCLRProfiler/native/coreclr_headers/src/pal/src/CMakeLists.txt
+  - CoreCLRProfiler/native/coreclr_headers/src/pal/tests/CMakeLists.txt
+  - CoreCLRProfiler/native/coreclr_headers/src/pal/prebuilt/inc/CMakeLists.txt
+  source_files_inspected:
+  - CoreCLRProfiler/native/coreclr_headers/src/inc/allocacheck.h
+  - CoreCLRProfiler/native/coreclr_headers/src/inc/arrayholder.h
+  - CoreCLRProfiler/native/coreclr_headers/src/inc/arraylist.h
+  - CoreCLRProfiler/native/coreclr_headers/src/inc/bbsweep.h
+  repository_tree:
+    status: captured
+    sha: 3df13471039bee96dbb9aa03334b2fe494cd1790
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: BPerf is a Cloud Profiling system used by Bing.com based on Event Tracing for Windows.
+  why_used: BPerf is a Cloud Profiling system used by Bing.com based on CoreCLR Profiling APIs & Event Tracing for
+    Windows.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - C#
+    - CMake
+    - Assembly
+    - TeX
+    - Roff
+    - Makefile
+    - Shell
+    - HTML
+    - JavaScript
+    - Perl
+    - M4
+    - Pawn
+    - Batchfile
+    - PowerShell
+    - Objective-C
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: CoreCLRProfiler/native/coreclr_headers/src/inc/allocacheck.h,
+    CoreCLRProfiler/native/coreclr_headers/src/inc/arrayholder.h, CoreCLRProfiler/native/coreclr_headers/src/inc/arraylist.h,
+    CoreCLRProfiler/native/coreclr_headers/src/inc/bbsweep.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BPerf/blob/dev/README.md
+  path: README.md
+  blob_sha: 48dd30f705c0f49b883ef08ffaab078894732b97
+  retrieved: true
+- type: manifest
+  path: CoreCLRProfiler/native/CMakeLists.txt
+  blob_sha: ef53f7fb57dbfa5bd90011c7b5fff770f0608f9e
+  retrieved: true
+- type: manifest
+  path: CoreCLRProfiler/native/coreclr_headers/src/inc/CMakeLists.txt
+  blob_sha: 4f75d3a882d4c1db7efd6298768e377bdda553cd
+  retrieved: true
+- type: manifest
+  path: CoreCLRProfiler/native/coreclr_headers/src/pal/CMakeLists.txt
+  blob_sha: ca4a35da8619a4d0235b46dcfb54997727e585f9
+  retrieved: true
+- type: manifest
+  path: CoreCLRProfiler/native/coreclr_headers/src/pal/src/CMakeLists.txt
+  blob_sha: 712dabf46a3e683ef41c6a94e1431ba3f21544fb
+  retrieved: true
+- type: manifest
+  path: CoreCLRProfiler/native/coreclr_headers/src/pal/tests/CMakeLists.txt
+  blob_sha: d6f9fa55543a89b4f00a2fa18b73bea0988caa0c
+  retrieved: true
+- type: manifest
+  path: CoreCLRProfiler/native/coreclr_headers/src/pal/prebuilt/inc/CMakeLists.txt
+  blob_sha: 79f8e541e02a81e4639b2b8618bbed967f345857
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 10554444
+    C: 3816736
+    C#: 731614
+    CMake: 314790
+    Assembly: 139948
+    TeX: 126781
+    Roff: 116991
+    Makefile: 48367
+    Shell: 31040
+    HTML: 17370
+    JavaScript: 16638
+    Perl: 16318
+    M4: 15064
+    Pawn: 11198
+    Batchfile: 2914
+    PowerShell: 2542
+    Objective-C: 1778
+    Python: 1063
+- type: Git tree
+  status: captured
+  sha: 3df13471039bee96dbb9aa03334b2fe494cd1790
+  truncated: false
+- type: source_file
+  path: CoreCLRProfiler/native/coreclr_headers/src/inc/allocacheck.h
+  blob_sha: ca2a57a277cdfd53e80af3e9ca6d3a11aba9cd06
+  retrieved: true
+- type: source_file
+  path: CoreCLRProfiler/native/coreclr_headers/src/inc/arrayholder.h
+  blob_sha: 1795ec56ab9d1e30e27c304b3c45b5a7607e74ff
+  retrieved: true
+- type: source_file
+  path: CoreCLRProfiler/native/coreclr_headers/src/inc/arraylist.h
+  blob_sha: e4e008214ac90ae061ea8d62e288fe49ede4f68f
+  retrieved: true
+- type: source_file
+  path: CoreCLRProfiler/native/coreclr_headers/src/inc/bbsweep.h
+  blob_sha: a65e9a94cbedb66253fcf30b9d8a1c90cb313f32
+  retrieved: true

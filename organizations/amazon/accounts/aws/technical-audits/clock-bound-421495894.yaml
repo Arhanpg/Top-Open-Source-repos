@@ -1,0 +1,176 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:28:52+00:00'
+evidence_fingerprint: 1890ffa86ff8e529e9db12e6a1285d37e918ddcd283b534c562f5c13c9346666
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/clock-bound
+  repository_id: 421495894
+  url: https://github.com/aws/clock-bound
+  description: Used to generate and compare bounded timestamps.
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-16T00:43:04Z'
+  stars: 364
+  readme_url: https://github.com/aws/clock-bound/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e211e3475aa708b116d1819a11fa0011c8d405ba
+  manifest_paths:
+  - Cargo.toml
+  - clock-bound-ff-tester/Cargo.toml
+  - clock-bound-ffi/Cargo.toml
+  - clock-bound/Cargo.toml
+  - test-daemon-component/Cargo.toml
+  - test-system/Cargo.toml
+  source_files_inspected:
+  - clock-bound-ff-tester/src/lib.rs
+  - clock-bound-ff-tester/src/main.rs
+  - clock-bound-ffi/src/lib.rs
+  - clock-bound/src/lib.rs
+  repository_tree:
+    status: captured
+    sha: 1f2bdcc4bae16f3df09b64e89d49e8c11243ba72
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ClockBound is a solution to synchronize your Operating System clock and determine a consistent order
+    of events across distributed nodes.
+  why_used: Used to generate and compare bounded timestamps.
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - TypeScript
+    - JavaScript
+    - C
+    - CSS
+    - Shell
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - anyhow
+    - approx
+    - bon
+    - byteorder
+    - bytes
+    - chrono
+    - clap
+    - clock-bound
+    - clock-bound-client
+    - errno
+    - flate2
+    - futures
+    - hex-literal
+    - indoc
+    - jsonschema
+    - libc
+    - libtest-mimic
+    - md5
+    - mockall
+    - mockall_double
+    - nalgebra
+    - nix
+    - nom
+    - num-traits
+    - rand
+    - rand_chacha
+    - regex
+    - rstest
+    - serde
+    - serde_json
+    - sha2
+    - socket2
+    - statrs
+    - tempfile
+    - test-log
+    - thiserror
+    - tokio
+    - tokio-util
+    - toml
+    - tracing
+    - tracing-appender
+    - tracing-subscriber
+    - tracing-test
+    - varpro
+    - wiremock
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: clock-bound-ff-tester/src/lib.rs,
+    clock-bound-ff-tester/src/main.rs, clock-bound-ffi/src/lib.rs, clock-bound/src/lib.rs'
+  setup_and_usage:
+  - 'Getting Started: To use ClockBound, you must run the ClockBound daemon and make use of a ClockBound client
+    to communicate with'
+  - 'Getting Started: the daemon. ClockBound clients are provided as a Rust crate and C library.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/clock-bound/blob/main/README.md
+  path: README.md
+  blob_sha: e211e3475aa708b116d1819a11fa0011c8d405ba
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: fcb1b7d3b02b5eeb2965e1c08746b28861e7b47f
+  retrieved: true
+- type: manifest
+  path: clock-bound-ff-tester/Cargo.toml
+  blob_sha: dc57fe9cd20b1d267929b0cd077d5846dac4f513
+  retrieved: true
+- type: manifest
+  path: clock-bound-ffi/Cargo.toml
+  blob_sha: 14c3b2adae184417e09c995f2a6a2375ef91e354
+  retrieved: true
+- type: manifest
+  path: clock-bound/Cargo.toml
+  blob_sha: 19bc00b6cf4b9ebeba35911984486e1ef9b16178
+  retrieved: true
+- type: manifest
+  path: test-daemon-component/Cargo.toml
+  blob_sha: ec55aa84d510b7a76a70538048ab1d53bd0e191c
+  retrieved: true
+- type: manifest
+  path: test-system/Cargo.toml
+  blob_sha: ae7e12bbdc6598f3bf384c009e67d2d578e1d472
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 2357300
+    TypeScript: 217129
+    JavaScript: 7553
+    C: 4135
+    CSS: 3968
+    Shell: 2689
+    HTML: 722
+- type: Git tree
+  status: captured
+  sha: 1f2bdcc4bae16f3df09b64e89d49e8c11243ba72
+  truncated: false
+- type: source_file
+  path: clock-bound-ff-tester/src/lib.rs
+  blob_sha: c15563641dd400d4552bb1bb44e717d5967d39f2
+  retrieved: true
+- type: source_file
+  path: clock-bound-ff-tester/src/main.rs
+  blob_sha: 03c99c454b29562d0d8b71b1f31be9e541e55321
+  retrieved: true
+- type: source_file
+  path: clock-bound-ffi/src/lib.rs
+  blob_sha: 1d9eb1bd5b2cf0a6e837981a7a8b86a2d4c2955d
+  retrieved: true
+- type: source_file
+  path: clock-bound/src/lib.rs
+  blob_sha: 3b231c90df24506aadb1b4f593291dc685e12154
+  retrieved: true

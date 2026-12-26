@@ -1,0 +1,162 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:33:56+00:00'
+evidence_fingerprint: 379fb6f3d9ac56175eb9d925e5c1ffc60b45f8ab346925364fec0391a04c55d8
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-mobile-appsync-sdk-js
+  repository_id: 108162421
+  url: https://github.com/awslabs/aws-mobile-appsync-sdk-js
+  description: JavaScript library files for Offline, Sync, Sigv4. includes support for React Native
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-30T22:38:53Z'
+  stars: 915
+  readme_url: https://github.com/awslabs/aws-mobile-appsync-sdk-js/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 8088c146824247aaa46e75f8ad82246e0fc9aa90
+  manifest_paths:
+  - package.json
+  - integration-tests/package.json
+  - integration-tests/vite-app/package.json
+  - integration-tests/webpack-app/package.json
+  - packages/aws-appsync-auth-link/package.json
+  - packages/aws-appsync-subscription-link/package.json
+  source_files_inspected:
+  - integration-tests/webpack-app/src/index.js
+  - packages/aws-appsync-auth-link/src/index.ts
+  - packages/aws-appsync-auth-link/src/signer/index.ts
+  - packages/aws-appsync-subscription-link/src/index.ts
+  repository_tree:
+    status: captured
+    sha: b1ff821216284f9fdbc1b0f8231932a74f0d81c3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> **⚠️ Maintenance Mode:** The AWS AppSync Apollo links (V3 and V4) are in Maintenance Mode. This means
+    we will continue to include updates to ensure compatibility with backend services and security. No new features
+    will be introduced.'
+  why_used: JavaScript library files for Offline, Sync, Sigv4. includes support for React Native
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Shell
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@apollo/client'
+    - '@aws-crypto/sha256-js'
+    - '@aws-sdk/types'
+    - '@aws-sdk/util-hex-encoding'
+    - '@redux-offline/redux-offline'
+    - '@swc/core'
+    - '@types/graphql'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/uuid'
+    - '@types/zen-observable'
+    - aws-appsync-auth-link
+    - aws-appsync-subscription-link
+    - debug
+    - graphql
+    - graphql-tag
+    - jest
+    - lerna
+    - node-fetch
+    - rxjs
+    - ts-jest
+    - tsup
+    - typescript
+    - url
+    - uuid
+    - vite
+    - webpack
+    - webpack-cli
+    - zen-observable-ts
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: integration-tests/webpack-app/src/index.js,
+    packages/aws-appsync-auth-link/src/index.ts, packages/aws-appsync-auth-link/src/signer/index.ts, packages/aws-appsync-subscription-link/src/index.ts'
+  setup_and_usage: []
+  limitations:
+  - 'React Native Compatibility: When using this library with React Native, you need to ensure you are using the
+    correct version of the library based on your version of React Native. Take a look at the table below to determine
+    what version to use.'
+  - 'React Native Compatibility: | aws-appsync version | Required React Native Version |'
+  - 'React Native Compatibility: | --------------------- | ----------------------------- |'
+  - 'React Native Compatibility: If you are using React Native 0.60 and above, you also need to install @react-native-community/netinfo
+    and @react-native-community/async-storage:'
+  - 'React Native Compatibility: npm install --save @react-native-community/netinfo@5.9.4 @react-native-community/async-storage'
+  - 'React Native Compatibility: yarn add @react-native-community/netinfo@5.9.4 @react-native-community/async-storage'
+  - 'React Native Compatibility: If you are using React Native 0.60+ for iOS, run the following command as an additional
+    step:'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-mobile-appsync-sdk-js/blob/master/README.md
+  path: README.md
+  blob_sha: 8088c146824247aaa46e75f8ad82246e0fc9aa90
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: c51a9bd2229abe029b3acb84e58ad03715dc9163
+  retrieved: true
+- type: manifest
+  path: integration-tests/package.json
+  blob_sha: c3b8f72ce2dbf11f8a4c504e14526ff91685421f
+  retrieved: true
+- type: manifest
+  path: integration-tests/vite-app/package.json
+  blob_sha: 5acd7efb5d226035d76c1e7325d762b48a30395c
+  retrieved: true
+- type: manifest
+  path: integration-tests/webpack-app/package.json
+  blob_sha: 5ba36ab3372acf7a4850b040dbbd2acb5360858d
+  retrieved: true
+- type: manifest
+  path: packages/aws-appsync-auth-link/package.json
+  blob_sha: 3610d037da46228f0a803c4d873a243262109f54
+  retrieved: true
+- type: manifest
+  path: packages/aws-appsync-subscription-link/package.json
+  blob_sha: 7dce6fc20b8a3f32bca5a1e8a20ee7bc2ad8263e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 88338
+    JavaScript: 14288
+    Shell: 5307
+    HTML: 305
+- type: Git tree
+  status: captured
+  sha: b1ff821216284f9fdbc1b0f8231932a74f0d81c3
+  truncated: false
+- type: source_file
+  path: integration-tests/webpack-app/src/index.js
+  blob_sha: 8bfb21273c250274e4917620ab5be8e5091991a6
+  retrieved: true
+- type: source_file
+  path: packages/aws-appsync-auth-link/src/index.ts
+  blob_sha: 1eb7624cd2124a6b0150619a45f7261d7abe30c5
+  retrieved: true
+- type: source_file
+  path: packages/aws-appsync-auth-link/src/signer/index.ts
+  blob_sha: fe28afbf9b72a8c5332b35730e6e2d704afbddbb
+  retrieved: true
+- type: source_file
+  path: packages/aws-appsync-subscription-link/src/index.ts
+  blob_sha: 5ed1240171f011ca26743984ecf9ff0224546608
+  retrieved: true

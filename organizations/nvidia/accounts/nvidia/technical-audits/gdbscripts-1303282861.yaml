@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:32:03+00:00'
+evidence_fingerprint: d458c4360a92978261b6140f099c3a73b45fa900ecb847abd9b1da7b98ed1b02
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/gdbscripts
+  repository_id: 1303282861
+  url: https://github.com/NVIDIA/gdbscripts
+  description: This repository contains the GDB Toolbox to be used with an official GDB to debug Tegra SOCs
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-07T20:50:50Z'
+  stars: 1
+  readme_url: https://github.com/NVIDIA/gdbscripts/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d2499df98db395436fa222e453d9325d5914cfac
+  manifest_paths:
+  - CMakeLists.txt
+  - tests/CMakeLists.txt
+  source_files_inspected:
+  - ai.py
+  - apb.py
+  - axi.py
+  - bmc.py
+  repository_tree:
+    status: captured
+    sha: 2cb87db253aab191f49af0fe2572907c4d38f4b5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains NVidia's GDB Python scripts and launcher utilities for debugging supported NVidia
+    CPU complex targets through GDB and OpenOCD.
+  why_used: This repository contains the GDB Toolbox to be used with an official GDB to debug Tegra SOCs
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - CMake
+    - GDB
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ai.py, apb.py, axi.py,
+    bmc.py'
+  setup_and_usage:
+  - 'Getting Started: You will need CMake version 3.22.1 or newer.'
+  - 'Getting Started: cmake .. -DCMAKE_INSTALL_PREFIX='
+  - 'Getting Started: The install step places the launcher in /bin, GDB startup files'
+  - 'Getting Started: in /share/gdb, Python command modules in'
+  - 'Getting Started: /share/gdb/python, and packaged register databases in'
+  - 'Getting Started: /share/gdb/res. It creates a transferable package under'
+  - 'Getting Started: To start GDB with the toolbox loaded:'
+  - 'Getting Started: On first run, run_gdb.sh creates a data directory named run_gdb.sh.data in'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/gdbscripts/blob/main/README.md
+  path: README.md
+  blob_sha: d2499df98db395436fa222e453d9325d5914cfac
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 19b2b34864c2a7bc8e07f93b95a6ee798c9be675
+  retrieved: true
+- type: manifest
+  path: tests/CMakeLists.txt
+  blob_sha: b3c21a0dd6740b9650bcc4425bd222b2e5d4846e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 504453
+    Shell: 7888
+    CMake: 4844
+    GDB: 801
+- type: Git tree
+  status: captured
+  sha: 2cb87db253aab191f49af0fe2572907c4d38f4b5
+  truncated: false
+- type: source_file
+  path: ai.py
+  blob_sha: 1eec8f25833a5aa1f27886e1b07e59b8d84c1119
+  retrieved: true
+- type: source_file
+  path: apb.py
+  blob_sha: 9f661c2484adfd6787fe576815a64ca311d500ce
+  retrieved: true
+- type: source_file
+  path: axi.py
+  blob_sha: 49a5072e093672f59ad6bc59928d59257b9e954a
+  retrieved: true
+- type: source_file
+  path: bmc.py
+  blob_sha: 415bf23c93c235339726b9f30b5625f08d4a4845
+  retrieved: true

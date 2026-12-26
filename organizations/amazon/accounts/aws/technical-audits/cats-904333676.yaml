@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:22:55+00:00'
+evidence_fingerprint: 85998280744559838d1c6ccb0a1ff4081cd1dd440c1de47e1996bf2d394dadb3
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/cats
+  repository_id: 904333676
+  url: https://github.com/aws/cats
+  description: 'Control Acceptance Testing Suite: test AWS controls, network paths, and account behavior across
+    many accounts with pytest and ephemeral test infrastructure.'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-08T16:07:26Z'
+  stars: 7
+  readme_url: https://github.com/aws/cats/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8d89c0fe1aa75b278560baeaa1f5d5f8e07b7136
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - cats/__main__.py
+  - cats/__init__.py
+  - cats/boto_config.py
+  - cats/cfn/__init__.py
+  repository_tree:
+    status: captured
+    sha: 450202a398bbe588e54918045fcf22cc53e0146e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'CATS proves your AWS security controls and applications work by testing them, not just by checking configuration.
+    Network paths, data perimeters, SCP and IAM enforcement, service behavior: all probed and proven through CLI,
+    MCP, or pytest tests, across as many accounts and regions as you point it at.'
+  why_used: 'Control Acceptance Testing Suite: test AWS controls, network paths, and account behavior across many
+    accounts with pytest and ephemeral test infrastructure.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jinja
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - jinja2
+    - pydantic
+    - pydantic-settings
+    - pytest
+    - rich
+    - typer
+    - typing-extensions
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cats/__main__.py,
+    cats/__init__.py, cats/boto_config.py, cats/cfn/__init__.py'
+  setup_and_usage:
+  - 'Quickstart: You need AWS credentials in a parent account, and a role CATS can assume in'
+  - 'Quickstart: each account under test (AWSControlTowerExecution in Control Tower'
+  - 'Quickstart: organizations, OrganizationAccountAccessRole, or your own).'
+  - 'Quickstart: uv run cats init --parent-account-id $ACCOUNT_ID --deploy-role-name "AWSControlTowerExecution"'
+  - 'Quickstart: Add an account under test to the generated cats.yaml:'
+  - 'Quickstart: global_account_settings:'
+  - 'Quickstart: account_id: "123456789012"'
+  - 'Quickstart: Deploy, write a test, run it, clean up:'
+  limitations:
+  - 'Security: Report potential security issues according to'
+  - 'Security: public GitHub issues.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/cats/blob/main/README.md
+  path: README.md
+  blob_sha: 8d89c0fe1aa75b278560baeaa1f5d5f8e07b7136
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: a1f42ce3564b9393307209697702d3e36789558f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 2319162
+    Jinja: 72096
+    HTML: 19907
+- type: Git tree
+  status: captured
+  sha: 450202a398bbe588e54918045fcf22cc53e0146e
+  truncated: false
+- type: source_file
+  path: cats/__main__.py
+  blob_sha: c8404d038d809b0021d89f047d4b573fc3c49701
+  retrieved: true
+- type: source_file
+  path: cats/__init__.py
+  blob_sha: 7489e88bd22a4eb976a956747ad8956b7666fc97
+  retrieved: true
+- type: source_file
+  path: cats/boto_config.py
+  blob_sha: 177fc9732c374a6a74a94b42723a7926ee47de82
+  retrieved: true
+- type: source_file
+  path: cats/cfn/__init__.py
+  blob_sha: ed0d1104100e5efc27c79755899429085d8b6394
+  retrieved: true

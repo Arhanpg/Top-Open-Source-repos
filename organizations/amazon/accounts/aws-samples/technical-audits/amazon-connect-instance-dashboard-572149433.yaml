@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:23:03+00:00'
+evidence_fingerprint: c5e5b5039bfa8ab3c040b4212516658d1cecbd3ede636d009eccad3d2e35121a
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-connect-instance-dashboard
+  repository_id: 572149433
+  url: https://github.com/aws-samples/amazon-connect-instance-dashboard
+  description: Visualize Amazon Connect instance metrics in CloudWatch Dashboard
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-18T17:42:47Z'
+  stars: 8
+  readme_url: https://github.com/aws-samples/amazon-connect-instance-dashboard/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 75068c670b618976e28e6edbadc69a2b649ffab6
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - lib/amazon-connect-instance-level-dashboard-stack.ts
+  - lib/build-config.ts
+  - bin/amazon-connect-instance-level-dashboard.ts
+  - jest.config.js
+  repository_tree:
+    status: captured
+    sha: 8af6d79e0459900611590b3b4a93b26d5cf3bce3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the companion repository for the blog post Visualizing Amazon Connect instance metrics with Amazon
+    CloudWatch.
+  why_used: Visualize Amazon Connect instance metrics in CloudWatch Dashboard
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-s3'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/prettier'
+    - aws-cdk
+    - aws-cdk-lib
+    - constructs
+    - jest
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/amazon-connect-instance-level-dashboard-stack.ts,
+    lib/build-config.ts, bin/amazon-connect-instance-level-dashboard.ts, jest.config.js'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-connect-instance-dashboard/blob/main/README.md
+  path: README.md
+  blob_sha: 75068c670b618976e28e6edbadc69a2b649ffab6
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 7e0790ccf9cba20e2d729e51fc568c73d481c838
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 8994
+    JavaScript: 1354
+- type: Git tree
+  status: captured
+  sha: 8af6d79e0459900611590b3b4a93b26d5cf3bce3
+  truncated: false
+- type: source_file
+  path: lib/amazon-connect-instance-level-dashboard-stack.ts
+  blob_sha: 665635c8f5e8a937fb8967683d31717fdab59233
+  retrieved: true
+- type: source_file
+  path: lib/build-config.ts
+  blob_sha: 535ebb72677d1332b9746fbfa1b8f0545515d114
+  retrieved: true
+- type: source_file
+  path: bin/amazon-connect-instance-level-dashboard.ts
+  blob_sha: baf6e84a913ea13f2392d78241074a1d2eb6a770
+  retrieved: true
+- type: source_file
+  path: jest.config.js
+  blob_sha: 08263b8954a4237f482c48466fa39295f5ac347b
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-25T20:27:05+00:00
+Updated: 2026-12-26T00:45:40+00:00
 
 ## Status counts
 
-- evidence_only: 419
+- evidence_only: 441
 
 ## Repository dossiers
 
@@ -397,6 +397,28 @@ Updated: 2026-12-25T20:27:05+00:00
 | aws-lambda-powershell-runtime-493283892 | evidence_only | [aws-lambda-powershell-runtime-493283892.md](aws-lambda-powershell-runtime-493283892.md) | [aws-lambda-powershell-runtime-493283892.yaml](aws-lambda-powershell-runtime-493283892.yaml) |
 | aws-lambda-python-aurora-version-check-159548636 | evidence_only | [aws-lambda-python-aurora-version-check-159548636.md](aws-lambda-python-aurora-version-check-159548636.md) | [aws-lambda-python-aurora-version-check-159548636.yaml](aws-lambda-python-aurora-version-check-159548636.yaml) |
 | aws-lambda-redshift-loader-31708026 | evidence_only | [aws-lambda-redshift-loader-31708026.md](aws-lambda-redshift-loader-31708026.md) | [aws-lambda-redshift-loader-31708026.yaml](aws-lambda-redshift-loader-31708026.yaml) |
+| aws-lambda-security-controls-149330065 | evidence_only | [aws-lambda-security-controls-149330065.md](aws-lambda-security-controls-149330065.md) | [aws-lambda-security-controls-149330065.yaml](aws-lambda-security-controls-149330065.yaml) |
+| aws-last-mile-district-opt-527404444 | evidence_only | [aws-last-mile-district-opt-527404444.md](aws-last-mile-district-opt-527404444.md) | [aws-last-mile-district-opt-527404444.yaml](aws-last-mile-district-opt-527404444.yaml) |
+| aws-lc-verification-268277770 | evidence_only | [aws-lc-verification-268277770.md](aws-lc-verification-268277770.md) | [aws-lc-verification-268277770.yaml](aws-lc-verification-268277770.yaml) |
+| aws-lex-ai-kit-100647666 | evidence_only | [aws-lex-ai-kit-100647666.md](aws-lex-ai-kit-100647666.md) | [aws-lex-ai-kit-100647666.yaml](aws-lex-ai-kit-100647666.yaml) |
+| aws-lex-browser-audio-capture-92970482 | evidence_only | [aws-lex-browser-audio-capture-92970482.md](aws-lex-browser-audio-capture-92970482.md) | [aws-lex-browser-audio-capture-92970482.yaml](aws-lex-browser-audio-capture-92970482.yaml) |
+| aws-managed-services-368700678 | evidence_only | [aws-managed-services-368700678.md](aws-managed-services-368700678.md) | [aws-managed-services-368700678.yaml](aws-managed-services-368700678.yaml) |
+| aws-marketplace-catalog-api-shapes-for-java-778510013 | evidence_only | [aws-marketplace-catalog-api-shapes-for-java-778510013.md](aws-marketplace-catalog-api-shapes-for-java-778510013.md) | [aws-marketplace-catalog-api-shapes-for-java-778510013.yaml](aws-marketplace-catalog-api-shapes-for-java-778510013.yaml) |
+| aws-marketplace-catalog-api-shapes-for-python-777454882 | evidence_only | [aws-marketplace-catalog-api-shapes-for-python-777454882.md](aws-marketplace-catalog-api-shapes-for-python-777454882.md) | [aws-marketplace-catalog-api-shapes-for-python-777454882.yaml](aws-marketplace-catalog-api-shapes-for-python-777454882.yaml) |
+| aws-media-insights-278736492 | evidence_only | [aws-media-insights-278736492.md](aws-media-insights-278736492.md) | [aws-media-insights-278736492.yaml](aws-media-insights-278736492.yaml) |
+| aws-media-replay-engine-429563291 | evidence_only | [aws-media-replay-engine-429563291.md](aws-media-replay-engine-429563291.md) | [aws-media-replay-engine-429563291.yaml](aws-media-replay-engine-429563291.yaml) |
+| aws-mobile-appsync-sdk-android-119583553 | evidence_only | [aws-mobile-appsync-sdk-android-119583553.md](aws-mobile-appsync-sdk-android-119583553.md) | [aws-mobile-appsync-sdk-android-119583553.yaml](aws-mobile-appsync-sdk-android-119583553.yaml) |
+| aws-mobile-appsync-sdk-ios-108313472 | evidence_only | [aws-mobile-appsync-sdk-ios-108313472.md](aws-mobile-appsync-sdk-ios-108313472.md) | [aws-mobile-appsync-sdk-ios-108313472.yaml](aws-mobile-appsync-sdk-ios-108313472.yaml) |
+| aws-mobile-appsync-sdk-js-108162421 | evidence_only | [aws-mobile-appsync-sdk-js-108162421.md](aws-mobile-appsync-sdk-js-108162421.md) | [aws-mobile-appsync-sdk-js-108162421.yaml](aws-mobile-appsync-sdk-js-108162421.yaml) |
+| aws-ms-deploy-assistant-70197868 | evidence_only | [aws-ms-deploy-assistant-70197868.md](aws-ms-deploy-assistant-70197868.md) | [aws-ms-deploy-assistant-70197868.yaml](aws-ms-deploy-assistant-70197868.yaml) |
+| aws-multi-account-viewer-202444163 | evidence_only | [aws-multi-account-viewer-202444163.md](aws-multi-account-viewer-202444163.md) | [aws-multi-account-viewer-202444163.yaml](aws-multi-account-viewer-202444163.yaml) |
+| aws-mysql-jdbc-320135333 | evidence_only | [aws-mysql-jdbc-320135333.md](aws-mysql-jdbc-320135333.md) | [aws-mysql-jdbc-320135333.yaml](aws-mysql-jdbc-320135333.yaml) |
+| aws-network-drivers-336120915 | evidence_only | [aws-network-drivers-336120915.md](aws-network-drivers-336120915.md) | [aws-network-drivers-336120915.yaml](aws-network-drivers-336120915.yaml) |
+| aws-nitro-enclaves-cose-292395346 | evidence_only | [aws-nitro-enclaves-cose-292395346.md](aws-nitro-enclaves-cose-292395346.md) | [aws-nitro-enclaves-cose-292395346.yaml](aws-nitro-enclaves-cose-292395346.yaml) |
+| aws-opsworkscm-server-mgmt-131758550 | evidence_only | [aws-opsworkscm-server-mgmt-131758550.md](aws-opsworkscm-server-mgmt-131758550.md) | [aws-opsworkscm-server-mgmt-131758550.yaml](aws-opsworkscm-server-mgmt-131758550.yaml) |
+| aws-oracle-to-oracle-object-postmigration-sanity-561255816 | evidence_only | [aws-oracle-to-oracle-object-postmigration-sanity-561255816.md](aws-oracle-to-oracle-object-postmigration-sanity-561255816.md) | [aws-oracle-to-oracle-object-postmigration-sanity-561255816.yaml](aws-oracle-to-oracle-object-postmigration-sanity-561255816.yaml) |
+| aws-orbit-workbench-302433568 | evidence_only | [aws-orbit-workbench-302433568.md](aws-orbit-workbench-302433568.md) | [aws-orbit-workbench-302433568.yaml](aws-orbit-workbench-302433568.yaml) |
+| aws-parallelcluster-pipeline-gatk-quick-start-217611704 | evidence_only | [aws-parallelcluster-pipeline-gatk-quick-start-217611704.md](aws-parallelcluster-pipeline-gatk-quick-start-217611704.md) | [aws-parallelcluster-pipeline-gatk-quick-start-217611704.yaml](aws-parallelcluster-pipeline-gatk-quick-start-217611704.yaml) |
 | awscodepipeline-jenkins-awscodedeploy-windows-38643531 | evidence_only | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.md](awscodepipeline-jenkins-awscodedeploy-windows-38643531.md) | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml](awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml) |
 | chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204 | evidence_only | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md) | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml) |
 | clear-1200842024 | evidence_only | [clear-1200842024.md](clear-1200842024.md) | [clear-1200842024.yaml](clear-1200842024.yaml) |

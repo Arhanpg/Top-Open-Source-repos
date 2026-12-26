@@ -1,0 +1,136 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:36:59+00:00'
+evidence_fingerprint: cff8e67ba4e769b02b33a88f448bab37299b1193a753c75405d4cf04d98aecfa
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/centaur
+  repository_id: 351565144
+  url: https://github.com/google/centaur
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-15T20:05:42Z'
+  stars: 13
+  readme_url: https://github.com/google/centaur/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 01d77d0ace9eb6a170516c82f0a27d0c1c95f479
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/app/app.ts
+  - src/app/module.ts
+  - src/common/interfaces.ts
+  - src/common/wordlists.ts
+  repository_tree:
+    status: captured
+    sha: ac2356b5460ffff4287602cfa20b004486b05b29
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A Human Computer Interface for few shot learning aimed at creative writers.
+  why_used: A Human Computer Interface for few shot learning aimed at creative writers.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - HTML
+    - SCSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@angular-devkit/architect'
+    - '@angular-devkit/build-angular'
+    - '@angular/animations'
+    - '@angular/cdk'
+    - '@angular/cli'
+    - '@angular/common'
+    - '@angular/compiler'
+    - '@angular/compiler-cli'
+    - '@angular/core'
+    - '@angular/fire'
+    - '@angular/forms'
+    - '@angular/material'
+    - '@angular/platform-browser'
+    - '@angular/platform-browser-dynamic'
+    - '@angular/router'
+    - '@tensorflow-models/universal-sentence-encoder'
+    - '@tensorflow/tfjs'
+    - '@types/d3'
+    - '@types/jasmine'
+    - '@types/jasminewd2'
+    - '@types/node'
+    - codelyzer
+    - d3
+    - firebase
+    - firebase-tools
+    - fuzzy
+    - inquirer
+    - inquirer-autocomplete-prompt
+    - jasmine-core
+    - jasmine-spec-reporter
+    - karma
+    - karma-chrome-launcher
+    - karma-coverage-istanbul-reporter
+    - karma-jasmine
+    - karma-jasmine-html-reporter
+    - protractor
+    - rxjs
+    - ts-node
+    - tslib
+    - tslint
+    - typescript
+    - uuid
+    - zone.js
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/app/app.ts, src/app/module.ts,
+    src/common/interfaces.ts, src/common/wordlists.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/centaur/blob/main/README.md
+  path: README.md
+  blob_sha: 01d77d0ace9eb6a170516c82f0a27d0c1c95f479
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: a697ed124e07fab81cae7180c8d39c110f4122e4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 114327
+    HTML: 21636
+    SCSS: 17264
+- type: Git tree
+  status: captured
+  sha: ac2356b5460ffff4287602cfa20b004486b05b29
+  truncated: false
+- type: source_file
+  path: src/app/app.ts
+  blob_sha: 578bf216317c49d6c37e9f0354381fc486ded915
+  retrieved: true
+- type: source_file
+  path: src/app/module.ts
+  blob_sha: fc165e7a88221a72920a152c28018ab0b18e3e11
+  retrieved: true
+- type: source_file
+  path: src/common/interfaces.ts
+  blob_sha: ec92f70c85641bd7d05e109acad3bbe78b1bb805
+  retrieved: true
+- type: source_file
+  path: src/common/wordlists.ts
+  blob_sha: c52401e95f610796864f1410ab965bff1aaeb486
+  retrieved: true

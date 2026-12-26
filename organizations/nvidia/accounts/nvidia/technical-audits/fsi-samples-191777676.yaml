@@ -1,0 +1,196 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:27:16+00:00'
+evidence_fingerprint: 45aba72e1e7f2f3ca940dbfa7e49608719a0082ebe98d97e9eaae5683bd17e5d
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/fsi-samples
+  repository_id: 191777676
+  url: https://github.com/NVIDIA/fsi-samples
+  description: A collection of open-source GPU accelerated Python tools and examples for quantitative analyst tasks
+    and leverages RAPIDS AI project, Numba, cuDF, and Dask.
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-11-01T18:29:42Z'
+  stars: 311
+  readme_url: https://github.com/NVIDIA/fsi-samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: dd9b158a2e3551ebffbbdc1c7cf84c1042f00961
+  manifest_paths:
+  - federated_learning/requirements.txt
+  - greenflow/setup.py
+  - greenflowlab/package.json
+  - greenflowlab/pyproject.toml
+  - greenflowlab/setup.py
+  - hf-tabular-tokenizer/pyproject.toml
+  source_files_inspected:
+  - greenflowlab/src/index.ts
+  - nlp_demo_riva/client/js/app.js
+  - greenflowlab/src/chart.tsx
+  - greenflowlab/src/chartEngine.tsx
+  repository_tree:
+    status: captured
+    sha: abc677cd89beb0a79eb0bed38e71ee392dead323
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Repo Index
+  why_used: A collection of open-source GPU accelerated Python tools and examples for quantitative analyst tasks
+    and leverages RAPIDS AI project, Numba, cuDF, and Dask.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - CSS
+    - TypeScript
+    - C++
+    - Shell
+    - JavaScript
+    - Cuda
+    - R
+    - Dockerfile
+    - HTML
+    - CMake
+    - Makefile
+    - C
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@emotion/core'
+    - '@emotion/styled'
+    - '@jupyter-widgets/base'
+    - '@jupyterlab/application'
+    - '@jupyterlab/builder'
+    - '@jupyterlab/cells'
+    - '@jupyterlab/coreutils'
+    - '@jupyterlab/docregistry'
+    - '@jupyterlab/filebrowser'
+    - '@jupyterlab/launcher'
+    - '@jupyterlab/mainmenu'
+    - '@jupyterlab/notebook'
+    - '@jupyterlab/services'
+    - '@jupyterlab/ui-components'
+    - '@lumino/coreutils'
+    - '@lumino/signaling'
+    - '@lumino/widgets'
+    - '@rjsf/core'
+    - '@types/d3'
+    - '@types/js-yaml'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - accelerate
+    - bootstrap
+    - d3
+    - d3-dag
+    - datasets
+    - deprecated
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-prettier
+    - iso18245
+    - jupyter
+    - matplotlib
+    - mkdirp
+    - npm-run-all
+    - numpy
+    - nvflare
+    - pandas
+    - prettier
+    - protobuf
+    - pytest
+    - rimraf
+    - scikit-learn
+    - tensorboard
+    - torch
+    - torchvision
+    - tqdm
+    - transformers
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: greenflowlab/src/index.ts,
+    nlp_demo_riva/client/js/app.js, greenflowlab/src/chart.tsx, greenflowlab/src/chartEngine.tsx'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/fsi-samples/blob/main/README.md
+  path: README.md
+  blob_sha: dd9b158a2e3551ebffbbdc1c7cf84c1042f00961
+  retrieved: true
+- type: manifest
+  path: federated_learning/requirements.txt
+  blob_sha: ee010f716d2361f36d13b5df0348cce115bc2d06
+  retrieved: true
+- type: manifest
+  path: greenflow/setup.py
+  blob_sha: 6341e5bb1b2f4a2ac7f48fc558c4cfbd3c81eb4a
+  retrieved: true
+- type: manifest
+  path: greenflowlab/package.json
+  blob_sha: 1722cf3b272f79acdfecc8beb46d6ba31ad1ac47
+  retrieved: true
+- type: manifest
+  path: greenflowlab/pyproject.toml
+  blob_sha: 5f536843d5575862fee9850f1b9c35e70f8b1364
+  retrieved: true
+- type: manifest
+  path: greenflowlab/setup.py
+  blob_sha: d15911c8af431ab6beec055332193ca6de967593
+  retrieved: true
+- type: manifest
+  path: hf-tabular-tokenizer/pyproject.toml
+  blob_sha: b696c73a3c7f1ab142bccb702a53260687ea1d4a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 16717928
+    Python: 1400356
+    CSS: 129292
+    TypeScript: 127821
+    C++: 123905
+    Shell: 66733
+    JavaScript: 21974
+    Cuda: 13999
+    R: 11574
+    Dockerfile: 7053
+    HTML: 2353
+    CMake: 1670
+    Makefile: 1162
+    C: 969
+    Batchfile: 781
+- type: Git tree
+  status: captured
+  sha: abc677cd89beb0a79eb0bed38e71ee392dead323
+  truncated: false
+- type: source_file
+  path: greenflowlab/src/index.ts
+  blob_sha: 2ce37288c08ffa40512e28f57d2ec932a83d84e1
+  retrieved: true
+- type: source_file
+  path: nlp_demo_riva/client/js/app.js
+  blob_sha: 26c6a344bb02a188881bcad468ee9b772c6c1bfd
+  retrieved: true
+- type: source_file
+  path: greenflowlab/src/chart.tsx
+  blob_sha: 7f06dea12731569f4e4fdc4efded2ea81bded33e
+  retrieved: true
+- type: source_file
+  path: greenflowlab/src/chartEngine.tsx
+  blob_sha: beda52f667cf18ffde7912e11f7ed17343ad0532
+  retrieved: true

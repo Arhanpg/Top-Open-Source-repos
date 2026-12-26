@@ -1,0 +1,189 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:45:32+00:00'
+evidence_fingerprint: f53cdcf40b5534eed1ac721d914422d5d0f74f6c721272351170e820fe71a355
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cortex-framework
+  repository_id: 1223847012
+  url: https://github.com/GoogleCloudPlatform/cortex-framework
+  description: Google Cloud Cortex Framework v7 provides solution accelerators that help you build trusted, high-quality
+    data products ready for advanced analytics and agentic use cases. The framework uses Google Cloud's products
+    including BigQuery, Dataform, Knowledge Catalog, and Gemini Enterprise Agent Platform.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T14:54:14Z'
+  stars: 20
+  readme_url: https://github.com/GoogleCloudPlatform/cortex-framework/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b9c5283747f66d920e1277adad8a4f5c19a16183
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - src/common/__init__.py
+  - src/common/builders/analytics_hub_catalog_builder.py
+  - src/common/builders/assertion_resolver.py
+  - src/common/builders/base.py
+  repository_tree:
+    status: captured
+    sha: 23380a947961396df8e33134dbdd92aecd62e019
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Google Cloud Cortex Framework provides packaged developer tooling, an enterprise orchestration framework,
+    and ready-to-deploy solution content to help you build, validate, and govern your Agentic Data Cloud with best
+    practices when working with BigQuery, Knowledge Catalog, and Gemini.
+  why_used: Google Cloud Cortex Framework v7 provides solution accelerators that help you build trusted, high-quality
+    data products ready for advanced analytics and agentic use cases. The framework uses Google Cloud's products
+    including BigQuery, Dataform, Knowledge Catalog, and Gemini Enterprise Agent Platform.
+  core_features:
+  - name: '**Orchestration framework:**'
+    description: '**Orchestration framework:**'
+    evidence:
+    - README.md#Key solution features
+  - name: '**Build and deployment:** The build and deployment framework translates declarative YAML configurations
+      (config.yaml and table_settings.yaml) into executable Da'
+    description: '**Build and deployment:** The build and deployment framework translates declarative YAML configurations
+      (config.yaml and table_settings.yaml) into executable Dataform pipelines and active BigQuery datasets through
+      Python CLI tools managed with uv. You can run these CLI tools from local development environments or automated
+      CI/CD pipelines. During compilation, the framework validates source schemas and module metadata, generates
+      Dataform JavaScript and SQLX models alongside declarative data quali'
+    evidence:
+    - README.md#Key solution features
+  - name: '**Dataform workspaces**: Syncs compiled assets directly to Dataform for immediate execution.'
+    description: '**Dataform workspaces**: Syncs compiled assets directly to Dataform for immediate execution.'
+    evidence:
+    - README.md#Key solution features
+  - name: '**Git repositories**: Commits and pushes compiled Dataform workspaces over SSH, HTTPS, or local protocols
+      so GitOps and enterprise CI/CD pipelines control downs'
+    description: '**Git repositories**: Commits and pushes compiled Dataform workspaces over SSH, HTTPS, or local
+      protocols so GitOps and enterprise CI/CD pipelines control downstream promotion.'
+    evidence:
+    - README.md#Key solution features
+  - name: '**Extensions:** The extensibility framework is the structured architecture for customizing Cortex Framework''s
+      data foundation and building your own BigQuery/Dat'
+    description: '**Extensions:** The extensibility framework is the structured architecture for customizing Cortex
+      Framework''s data foundation and building your own BigQuery/Dataform analytical data products while keeping
+      custom code cleanly isolated from the core cortex namespace so upstream framework updates don''t overwrite
+      or break your work.'
+    evidence:
+    - README.md#Key solution features
+  - name: '**Solution content:**'
+    description: '**Solution content:**'
+    evidence:
+    - README.md#Key solution features
+  - name: '**Data products:** Data products in Cortex Framework represent the curated, logical packaging of data
+      assets engineered to solve specific business problems. The'
+    description: '**Data products:** Data products in Cortex Framework represent the curated, logical packaging
+      of data assets engineered to solve specific business problems. They serve as the business-facing layer that
+      powers business intelligence (BI) dashboards, reporting tools, machine learning models, and autonomous agents.
+      Dataform pipelines transform data from the standardized data foundation layer, external zero-copy catalogs,
+      and upstream models into available data products that can be registered directl'
+    evidence:
+    - README.md#Key solution features
+  - name: '**Agentic skills and templates:** To help developers and business analysts extend the framework, Cortex
+      Framework provides packaged skills to guide AI coding as'
+    description: '**Agentic skills and templates:** To help developers and business analysts extend the framework,
+      Cortex Framework provides packaged skills to guide AI coding assistants (such as Antigravity paired with Gemini)
+      to:'
+    evidence:
+    - README.md#Key solution features
+  - name: '**Inspect schemas and lineage:** Retrieve accurate column names, types, descriptions and relationships
+      across data and deployed data products without hallucinat'
+    description: '**Inspect schemas and lineage:** Retrieve accurate column names, types, descriptions and relationships
+      across data and deployed data products without hallucination.'
+    evidence:
+    - README.md#Key solution features
+  - name: '**Generate custom data products:** Automatically scaffold namespaces, manifests, table settings, SQLX/JS
+      models, and annotations.'
+    description: '**Generate custom data products:** Automatically scaffold namespaces, manifests, table settings,
+      SQLX/JS models, and annotations.'
+    evidence:
+    - README.md#Key solution features
+  - name: '**Validate changes:** Run linting rules, metadata checks, and offline Dataform compilation checks before
+      deployment.'
+    description: '**Validate changes:** Run linting rules, metadata checks, and offline Dataform compilation checks
+      before deployment.'
+    evidence:
+    - README.md#Key solution features
+  - name: '**Deploy conversational agents:** Provision pre-built and custom BigQuery data agent templates and publish
+      them to Gemini.'
+    description: '**Deploy conversational agents:** Provision pre-built and custom BigQuery data agent templates
+      and publish them to Gemini.'
+    evidence:
+    - README.md#Key solution features
+  technology_stack:
+    languages:
+    - JavaScript
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - google-auth
+    - google-cloud-bigquery
+    - google-cloud-bigquery-analyticshub
+    - google-cloud-bigquery-reservation
+    - google-cloud-datacatalog
+    - google-cloud-dataform
+    - google-cloud-dataplex
+    - google-cloud-discoveryengine
+    - google-cloud-geminidataanalytics
+    - google-cloud-resource-manager
+    - google-cloud-service-usage
+    - google-cloud-storage
+    - jinja2
+    - pydantic
+    - pyyaml
+    - requests
+    - sqlglot
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/common/__init__.py,
+    src/common/builders/analytics_hub_catalog_builder.py, src/common/builders/assertion_resolver.py, src/common/builders/base.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cortex-framework/blob/main/README.md
+  path: README.md
+  blob_sha: b9c5283747f66d920e1277adad8a4f5c19a16183
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 329dfb27460c491abb388e11955d2198c4be38cb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 4036430
+    Python: 3791418
+- type: Git tree
+  status: captured
+  sha: 23380a947961396df8e33134dbdd92aecd62e019
+  truncated: false
+- type: source_file
+  path: src/common/__init__.py
+  blob_sha: 98f8f7401b3c0784044c981928b45df29571f589
+  retrieved: true
+- type: source_file
+  path: src/common/builders/analytics_hub_catalog_builder.py
+  blob_sha: a907ce43402814dafd30d9573830eae40583f7fc
+  retrieved: true
+- type: source_file
+  path: src/common/builders/assertion_resolver.py
+  blob_sha: cef928f9989500414e6f648f865ebd867c943f11
+  retrieved: true
+- type: source_file
+  path: src/common/builders/base.py
+  blob_sha: 851b63c577dbf5779a58b72b5e60e2ca7121c801
+  retrieved: true

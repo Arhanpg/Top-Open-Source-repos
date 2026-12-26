@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-25T20:26:53+00:00
+Updated: 2026-12-26T00:45:46+00:00
 
 ## Status counts
 
-- evidence_only: 420
+- evidence_only: 442
 - insufficient_evidence: 1
 - manual_reviewed: 3
 
@@ -421,10 +421,19 @@ Updated: 2026-12-25T20:26:53+00:00
 | azuretre-deployment-517593853 | evidence_only | [azuretre-deployment-517593853.md](azuretre-deployment-517593853.md) | [azuretre-deployment-517593853.yaml](azuretre-deployment-517593853.yaml) |
 | azureusageandbillingportal-56877539 | evidence_only | [azureusageandbillingportal-56877539.md](azureusageandbillingportal-56877539.md) | [azureusageandbillingportal-56877539.yaml](azureusageandbillingportal-56877539.yaml) |
 | azurlshortener-246278300 | evidence_only | [azurlshortener-246278300.md](azurlshortener-246278300.md) | [azurlshortener-246278300.yaml](azurlshortener-246278300.yaml) |
+| babylonjs-react-template-604203483 | evidence_only | [babylonjs-react-template-604203483.md](babylonjs-react-template-604203483.md) | [babylonjs-react-template-604203483.yaml](babylonjs-react-template-604203483.yaml) |
+| backupdwtoblob-300578873 | evidence_only | [backupdwtoblob-300578873.md](backupdwtoblob-300578873.md) | [backupdwtoblob-300578873.yaml](backupdwtoblob-300578873.yaml) |
+| backwardcompatibilityml-278461724 | evidence_only | [backwardcompatibilityml-278461724.md](backwardcompatibilityml-278461724.md) | [backwardcompatibilityml-278461724.yaml](backwardcompatibilityml-278461724.yaml) |
 | bam-frontier-hack-1089130287 | evidence_only | [bam-frontier-hack-1089130287.md](bam-frontier-hack-1089130287.md) | [bam-frontier-hack-1089130287.yaml](bam-frontier-hack-1089130287.yaml) |
 | bang-433711592 | evidence_only | [bang-433711592.md](bang-433711592.md) | [bang-433711592.yaml](bang-433711592.yaml) |
 | bas-ecosystem-engineering-317692973 | evidence_only | [bas-ecosystem-engineering-317692973.md](bas-ecosystem-engineering-317692973.md) | [bas-ecosystem-engineering-317692973.yaml](bas-ecosystem-engineering-317692973.yaml) |
+| baselinemanagement-84945293 | evidence_only | [baselinemanagement-84945293.md](baselinemanagement-84945293.md) | [baselinemanagement-84945293.yaml](baselinemanagement-84945293.yaml) |
 | basic-m6502-1020977032 | evidence_only | [basic-m6502-1020977032.md](basic-m6502-1020977032.md) | [basic-m6502-1020977032.yaml](basic-m6502-1020977032.yaml) |
+| basicraiddr-983780968 | evidence_only | [basicraiddr-983780968.md](basicraiddr-983780968.md) | [basicraiddr-983780968.yaml](basicraiddr-983780968.yaml) |
+| batchmovetoteams-342961616 | evidence_only | [batchmovetoteams-342961616.md](batchmovetoteams-342961616.md) | [batchmovetoteams-342961616.yaml](batchmovetoteams-342961616.yaml) |
+| batchprompt-785831637 | evidence_only | [batchprompt-785831637.md](batchprompt-785831637.md) | [batchprompt-785831637.yaml](batchprompt-785831637.yaml) |
+| batchprompt-iclr2024-784443150 | evidence_only | [batchprompt-iclr2024-784443150.md](batchprompt-iclr2024-784443150.md) | [batchprompt-iclr2024-784443150.yaml](batchprompt-iclr2024-784443150.yaml) |
+| batteryml-675604959 | evidence_only | [batteryml-675604959.md](batteryml-675604959.md) | [batteryml-675604959.yaml](batteryml-675604959.yaml) |
 | bc-alagents-1293630738 | evidence_only | [bc-alagents-1293630738.md](bc-alagents-1293630738.md) | [bc-alagents-1293630738.yaml](bc-alagents-1293630738.yaml) |
 | bc-bench-1066223558 | evidence_only | [bc-bench-1066223558.md](bc-bench-1066223558.md) | [bc-bench-1066223558.yaml](bc-bench-1066223558.yaml) |
 | bcapps-639472514 | evidence_only | [bcapps-639472514.md](bcapps-639472514.md) | [bcapps-639472514.yaml](bcapps-639472514.yaml) |
@@ -432,7 +441,20 @@ Updated: 2026-12-25T20:26:53+00:00
 | bcquality-1212471969 | evidence_only | [bcquality-1212471969.md](bcquality-1212471969.md) | [bcquality-1212471969.yaml](bcquality-1212471969.yaml) |
 | bctech-157689333 | evidence_only | [bctech-157689333.md](bctech-157689333.md) | [bctech-157689333.yaml](bctech-157689333.yaml) |
 | bcupgrade-221895097 | evidence_only | [bcupgrade-221895097.md](bcupgrade-221895097.md) | [bcupgrade-221895097.yaml](bcupgrade-221895097.yaml) |
+| beanspy-3085152 | evidence_only | [beanspy-3085152.md](beanspy-3085152.md) | [beanspy-3085152.yaml](beanspy-3085152.yaml) |
+| bertrandnashequilibriumcomputation-69919596 | evidence_only | [bertrandnashequilibriumcomputation-69919596.md](bertrandnashequilibriumcomputation-69919596.md) | [bertrandnashequilibriumcomputation-69919596.yaml](bertrandnashequilibriumcomputation-69919596.yaml) |
+| bestpractice-deploy-scripts-1279681189 | evidence_only | [bestpractice-deploy-scripts-1279681189.md](bestpractice-deploy-scripts-1279681189.md) | [bestpractice-deploy-scripts-1279681189.yaml](bestpractice-deploy-scripts-1279681189.yaml) |
+| bidr-464333403 | evidence_only | [bidr-464333403.md](bidr-464333403.md) | [bidr-464333403.yaml](bidr-464333403.yaml) |
+| bimodalaudioseparation-744272904 | evidence_only | [bimodalaudioseparation-744272904.md](bimodalaudioseparation-744272904.md) | [bimodalaudioseparation-744272904.yaml](bimodalaudioseparation-744272904.yaml) |
 | bipia-738936550 | evidence_only | [bipia-738936550.md](bipia-738936550.md) | [bipia-738936550.yaml](bipia-738936550.yaml) |
+| bits-manager-157477886 | evidence_only | [bits-manager-157477886.md](bits-manager-157477886.md) | [bits-manager-157477886.yaml](bits-manager-157477886.yaml) |
+| blas-on-flash-136537259 | evidence_only | [blas-on-flash-136537259.md](blas-on-flash-136537259.md) | [blas-on-flash-136537259.yaml](blas-on-flash-136537259.yaml) |
+| bperf-66505813 | evidence_only | [bperf-66505813.md](bperf-66505813.md) | [bperf-66505813.yaml](bperf-66505813.yaml) |
+| brk142-finetuning-example-800185116 | evidence_only | [brk142-finetuning-example-800185116.md](brk142-finetuning-example-800185116.md) | [brk142-finetuning-example-800185116.yaml](brk142-finetuning-example-800185116.yaml) |
+| bst-960566787 | evidence_only | [bst-960566787.md](bst-960566787.md) | [bst-960566787.yaml](bst-960566787.yaml) |
+| build25-lab331-972083267 | evidence_only | [build25-lab331-972083267.md](build25-lab331-972083267.md) | [build25-lab331-972083267.yaml](build25-lab331-972083267.yaml) |
+| build25-lab333-964764080 | evidence_only | [build25-lab333-964764080.md](build25-lab333-964764080.md) | [build25-lab333-964764080.yaml](build25-lab333-964764080.yaml) |
+| build25-lab334-964798286 | evidence_only | [build25-lab334-964798286.md](build25-lab334-964798286.md) | [build25-lab334-964798286.yaml](build25-lab334-964798286.yaml) |
 | github-194898737 | evidence_only | [github-194898737.md](github-194898737.md) | [github-194898737.yaml](github-194898737.yaml) |
 | net-interactive-kernels-ads-342423762 | evidence_only | [net-interactive-kernels-ads-342423762.md](net-interactive-kernels-ads-342423762.md) | [net-interactive-kernels-ads-342423762.yaml](net-interactive-kernels-ads-342423762.yaml) |
 | net-modernization-in-a-day-255536764 | evidence_only | [net-modernization-in-a-day-255536764.md](net-modernization-in-a-day-255536764.md) | [net-modernization-in-a-day-255536764.yaml](net-modernization-in-a-day-255536764.yaml) |

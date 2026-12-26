@@ -1,0 +1,177 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:21:52+00:00'
+evidence_fingerprint: 77404d4c0a8daeaa34248d00b8f4edbe317181b130a9b9a241c02dc7d6cb28c5
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-connect-global-resiliency
+  repository_id: 564806026
+  url: https://github.com/aws-samples/amazon-connect-global-resiliency
+  description: Starter project to create a dashboard to interact with Amazon Connect Global Resiliency APIs
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-02-20T11:18:43Z'
+  stars: 15
+  readme_url: https://github.com/aws-samples/amazon-connect-global-resiliency/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c7205e78dcfed32678cabd06ed8a27ac9e057c93
+  manifest_paths:
+  - cdk-stacks/package.json
+  - webapp/package.json
+  - cdk-stacks/lambdas/package.json
+  - cdk-stacks/lambda-layer/nodejs/package.json
+  source_files_inspected:
+  - webapp/src/App.js
+  - webapp/src/index.js
+  - cdk-stacks/lambdas/lib/AuthUtility.js
+  - cdk-stacks/lambdas/lib/CommonUtility.js
+  repository_tree:
+    status: captured
+    sha: 36d69dca7ccb88335799e4167f33361e7ff0b43f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '>**BE AWARE:** This code base is an Open Source starter project designed to provide a demonstration
+    and a base to start from for specific use cases. It should not be considered fully Production-ready. If you
+    plan to deploy and use this in a Production environment please review the Using this in Production section at
+    the end for some additional guidance.'
+  why_used: Starter project to create a dashboard to interact with Amazon Connect Global Resiliency APIs
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - TypeScript
+    - Python
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-amplify/api-rest'
+    - '@aws-amplify/auth'
+    - '@aws-amplify/ui-components'
+    - '@aws-amplify/ui-react'
+    - '@aws-cdk/aws-apigatewayv2-alpha'
+    - '@aws-cdk/aws-apigatewayv2-authorizers-alpha'
+    - '@aws-cdk/aws-apigatewayv2-integrations-alpha'
+    - '@aws-sdk/client-ssm'
+    - '@babel/core'
+    - '@babel/plugin-transform-runtime'
+    - '@babel/preset-env'
+    - '@babel/preset-react'
+    - '@babel/runtime'
+    - '@types/node'
+    - aws-amplify
+    - aws-cdk
+    - aws-cdk-lib
+    - aws-northstar
+    - aws-sdk
+    - babel-loader
+    - cdk-nag
+    - clean-webpack-plugin
+    - constructs
+    - crypto-browserify
+    - css-loader
+    - esbuild
+    - eslint
+    - eslint-config-standard
+    - eslint-plugin-import
+    - eslint-plugin-n
+    - eslint-plugin-promise
+    - eslint-plugin-react
+    - html-webpack-plugin
+    - jest
+    - process
+    - react
+    - react-dom
+    - react-router-dom
+    - source-map-support
+    - stream-browserify
+    - style-loader
+    - ts-jest
+    - ts-node
+    - typescript
+    - webpack
+    - webpack-cli
+    - webpack-dev-server
+    - webpack-merge
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: webapp/src/App.js,
+    webapp/src/index.js, cdk-stacks/lambdas/lib/AuthUtility.js, cdk-stacks/lambdas/lib/CommonUtility.js'
+  setup_and_usage: []
+  limitations:
+  - 'Key limitations: - Once an instance has been replicated it will be empty. You will need to use the AWS Console
+    (and Amazon Connect console) to configure it..'
+  - 'Key limitations: - You cannot claim new numbers from the dashboard, only move them into and out of your traffic
+    distribution group.'
+  - 'Key limitations: - You cannot associate numbers to queues from the dashboard, please ensure any phone numbers
+    moved to your traffic distribution groups are associated to queues on both instances through the standard Amazon
+    Connect dashboard.'
+  - 'Key limitations: - Certain actions can only be taken on the source Connect instance and not on the replica
+    created from it, for instance adding TDGs and assigning numbers to a TDG. This is a limitation of the APIs themselves.'
+  - 'Key limitations: Please ensure that you have all your configuration set up prior to needing failover.'
+  - 'Key limitations: Check the docs for more details on specific operations.'
+  - 'Key limitations: (NOTE: you **can** distribute traffic between instances from either instance).'
+  - 'Key limitations: > This application MUST be deployed into **both regions** where your linked Amazon Connect
+    instances are. This is necessary for a failover situation where you might not be able to access one of the environments.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-connect-global-resiliency/blob/main/README.md
+  path: README.md
+  blob_sha: c7205e78dcfed32678cabd06ed8a27ac9e057c93
+  retrieved: true
+- type: manifest
+  path: cdk-stacks/package.json
+  blob_sha: c5fac0a95a93b0cbafeb1b4581797fe8a1f68638
+  retrieved: true
+- type: manifest
+  path: webapp/package.json
+  blob_sha: c97ad36b6a2b1429ca04a4ec24d2ee3672296072
+  retrieved: true
+- type: manifest
+  path: cdk-stacks/lambdas/package.json
+  blob_sha: 134a31e811f91e7aa4a41baf96f10c3bbd50124d
+  retrieved: true
+- type: manifest
+  path: cdk-stacks/lambda-layer/nodejs/package.json
+  blob_sha: 1db8e5f7b1d966e0d3c80ba2a24f39bee283e3ae
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 106941
+    TypeScript: 38957
+    Python: 5646
+    CSS: 2137
+    HTML: 771
+- type: Git tree
+  status: captured
+  sha: 36d69dca7ccb88335799e4167f33361e7ff0b43f
+  truncated: false
+- type: source_file
+  path: webapp/src/App.js
+  blob_sha: 51af52706f3481f657afd96eb97834a2b0940c19
+  retrieved: true
+- type: source_file
+  path: webapp/src/index.js
+  blob_sha: f5059fb79e760779448329168e06a0a46153922b
+  retrieved: true
+- type: source_file
+  path: cdk-stacks/lambdas/lib/AuthUtility.js
+  blob_sha: e857a859987d76722203c9077688e6c5720ada2a
+  retrieved: true
+- type: source_file
+  path: cdk-stacks/lambdas/lib/CommonUtility.js
+  blob_sha: ceae9424f7890dd68e5421ed2e2519a589eae3ce
+  retrieved: true

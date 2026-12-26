@@ -1,0 +1,82 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:26:59+00:00'
+evidence_fingerprint: 6ec1379b74a5417b2eb6200d0fd822a37b14d06aadc9fb6807a1a28ea8de6279
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BUILD25-LAB333
+  repository_id: 964764080
+  url: https://github.com/microsoft/BUILD25-LAB333
+  description: This repository hosts the instructions and workshop materials for Lab 333 - Evaluate Reasoning Models
+    for Your Generative AI Solutions
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-21T20:36:36Z'
+  stars: 20
+  readme_url: https://github.com/microsoft/BUILD25-LAB333/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ebb7e03ef1c272401ac07f2b965986554568ac9a
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: d056a826290cdee607d25af3def2c61f21123bd7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!IMPORTANT] > This repository contains training materials for a hands-on workshop on Reasoning models.
+    It provides an overview of reasoning models (what they are, how they work, when to use them) and illustrates
+    tradeoffs and best practices for usage with examples. You can complete this in self-guided mode at home - if
+    you have questions or need help, post messages to this discussion thread - we''ll monitor it regularly and respond
+    within 24 hours.'
+  why_used: This repository hosts the instructions and workshop materials for Lab 333 - Evaluate Reasoning Models
+    for Your Generative AI Solutions
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies:
+    - ipython
+    - mkdocs-material
+    - openai
+    - python-dotenv
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Quickstart: 1. Fork the repo to your personal GitHub account to get your own copy'
+  - 'Quickstart: 1. Launch GitHub Codespaces and work with a VS Code editor in the browser'
+  - 'Quickstart: 1. Open a VS Code terminal when ready, run mkdocs serve > /dev/null 2>&1 &'
+  - 'Quickstart: 1. Work through the instructions in GitHub Codespaces.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BUILD25-LAB333/blob/main/README.md
+  path: README.md
+  blob_sha: ebb7e03ef1c272401ac07f2b965986554568ac9a
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 3159820077511b6d1b82c9aa365bb054e07a028c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 37521
+- type: Git tree
+  status: captured
+  sha: d056a826290cdee607d25af3def2c61f21123bd7
+  truncated: false

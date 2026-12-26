@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:22:23+00:00'
+evidence_fingerprint: 506c99d78245f1ba97141e6ca98b1e2cea893544d60e1b9f2226faa3a3238b96
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-publish-manage-apis-with-azure-api-management
+  repository_id: 180827392
+  url: https://github.com/MicrosoftDocs/mslearn-publish-manage-apis-with-azure-api-management
+  description: Sample code for MS Learn module
+  default_branch: master
+  license_spdx: CC-BY-4.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-06-20T11:39:17Z'
+  stars: 23
+  readme_url: https://github.com/MicrosoftDocs/mslearn-publish-manage-apis-with-azure-api-management/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 80ef5ab61935c997493de17ac25222470daa954b
+  manifest_paths: []
+  source_files_inspected:
+  - setup.sh
+  - ShoeCompany/Controllers/InventoryController.cs
+  - ShoeCompany/Controllers/ProductsController.cs
+  - ShoeCompany/Models/Inventory.cs
+  repository_tree:
+    status: captured
+    sha: 664a601c4fb14f9d291e0b84ff004f3aaee2e5e0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.microsoft.com.
+  why_used: Sample code for MS Learn module
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: setup.sh, ShoeCompany/Controllers/InventoryController.cs,
+    ShoeCompany/Controllers/ProductsController.cs, ShoeCompany/Models/Inventory.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-publish-manage-apis-with-azure-api-management/blob/master/README.md
+  path: README.md
+  blob_sha: 80ef5ab61935c997493de17ac25222470daa954b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 6633
+    Shell: 1833
+- type: Git tree
+  status: captured
+  sha: 664a601c4fb14f9d291e0b84ff004f3aaee2e5e0
+  truncated: false
+- type: source_file
+  path: setup.sh
+  blob_sha: 3f6e3173532b2004dcda2956d7d67e68c55d68f2
+  retrieved: true
+- type: source_file
+  path: ShoeCompany/Controllers/InventoryController.cs
+  blob_sha: a7f9219c7fc3f936c33ce3bfd1b10314a119e0e9
+  retrieved: true
+- type: source_file
+  path: ShoeCompany/Controllers/ProductsController.cs
+  blob_sha: 44b672139c0373c93b77e9c26a38a9efd62d4271
+  retrieved: true
+- type: source_file
+  path: ShoeCompany/Models/Inventory.cs
+  blob_sha: cca24a79600559451cd716ab579199b762c87a9a
+  retrieved: true

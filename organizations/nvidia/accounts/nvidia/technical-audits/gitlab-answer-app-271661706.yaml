@@ -1,0 +1,143 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:38:04+00:00'
+evidence_fingerprint: f668629111296bb4a727975a358da79cf0608e4e845301104372de8afe0291cf
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/gitlab-answer-app
+  repository_id: 271661706
+  url: https://github.com/NVIDIA/gitlab-answer-app
+  description: Simple GitHub App that notifies users of the correct way to contribute
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-04-18T13:14:43Z'
+  stars: 4
+  readme_url: https://github.com/NVIDIA/gitlab-answer-app/blob/master/README.md
+  readme_path: README.md
+  readme_sha: b22d03e87846012d4e138da5e42582004ea31257
+  manifest_paths:
+  - package.json
+  - node_modules/abbrev/package.json
+  - node_modules/accepts/package.json
+  - node_modules/acorn-jsx/package.json
+  - node_modules/acorn/package.json
+  - node_modules/agent-base/package.json
+  source_files_inspected:
+  - index.js
+  repository_tree:
+    status: captured
+    sha: 39de2558436a2ee42afc53db04049be0a6e79bf7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A GitHub App built with Probot that notifies users of the correct way to contribute to our repositories.
+    Redirects Github PR contributors to the matching Gitlab repository.
+  why_used: Simple GitHub App that notifies users of the correct way to contribute
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Shell
+    - Procfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/debug'
+    - '@types/mocha'
+    - '@types/node'
+    - '@types/semver'
+    - '@types/ws'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - acorn
+    - async-listen
+    - cpy-cli
+    - debug
+    - deep-equal
+    - eslint
+    - eslint-config-airbnb
+    - eslint-config-prettier
+    - eslint-config-standard
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - eslint-plugin-jsx-a11y
+    - eslint-plugin-markdown
+    - eslint-plugin-node
+    - eslint-plugin-promise
+    - eslint-plugin-react
+    - eslint-plugin-standard
+    - jest
+    - mime-types
+    - mocha
+    - negotiator
+    - nock
+    - node-notifier
+    - nodemon
+    - nyc
+    - probot
+    - rimraf
+    - semver
+    - smee-client
+    - standard
+    - tap
+    - typescript
+    - ws
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/gitlab-answer-app/blob/master/README.md
+  path: README.md
+  blob_sha: b22d03e87846012d4e138da5e42582004ea31257
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 3d33c23791c424c56d6ed1643326e6cce434889f
+  retrieved: true
+- type: manifest
+  path: node_modules/abbrev/package.json
+  blob_sha: bf4e8015bba9d59b616d2ed6e8533e93a40a171d
+  retrieved: true
+- type: manifest
+  path: node_modules/accepts/package.json
+  blob_sha: bc750cf80f9fd94789b2c9af5af5c63aeac25e49
+  retrieved: true
+- type: manifest
+  path: node_modules/acorn-jsx/package.json
+  blob_sha: 6debde9caa30ba90f7c4ad48c3fd1b070cd7095b
+  retrieved: true
+- type: manifest
+  path: node_modules/acorn/package.json
+  blob_sha: 896061c412f5498a0aea2336aaeac30c17cb2057
+  retrieved: true
+- type: manifest
+  path: node_modules/agent-base/package.json
+  blob_sha: fadce3ad99f22df16cf1e9be85c8598f812339c9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 4027
+    Shell: 236
+    Procfile: 15
+- type: Git tree
+  status: captured
+  sha: 39de2558436a2ee42afc53db04049be0a6e79bf7
+  truncated: false
+- type: source_file
+  path: index.js
+  blob_sha: b1bd28c37a86481b8353212721c4874186970d83
+  retrieved: true

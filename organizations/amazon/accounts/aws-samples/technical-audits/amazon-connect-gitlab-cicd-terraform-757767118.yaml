@@ -1,0 +1,149 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:20:40+00:00'
+evidence_fingerprint: 286e3235cacae5b9d4f901b521e347a6b3cb8cdbac0ec2ecf820fe6c42ed1f8a
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-connect-gitlab-cicd-terraform
+  repository_id: 757767118
+  url: https://github.com/aws-samples/amazon-connect-gitlab-cicd-terraform
+  description: Infrastructure as Code framework for automating Amazon Connect deployments using GitLab CI/CD and
+    Terraform
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-17T14:09:22Z'
+  stars: 25
+  readme_url: https://github.com/aws-samples/amazon-connect-gitlab-cicd-terraform/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bad5a56965b01bf8e67172b2298e6c1d70772ac1
+  manifest_paths:
+  - amzconnect-lambda-functions/package.json
+  - export-cli/package.json
+  - amzconnect-contact-flows/scripts/replacer/package.json
+  source_files_inspected:
+  - amzconnect-contact-flows/scripts/replacer/src/index.ts
+  - amzconnect-lambda-functions/src/lambdas/exampleFunction/index.ts
+  - amzconnect-contact-flows/scripts/replacer/src/constants.ts
+  - amzconnect-contact-flows/scripts/replacer/src/helpers.ts
+  repository_tree:
+    status: captured
+    sha: 52ac358561ca32eca58e0013f594caffc8ebf64d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'The original Amazon Connect CI/CD workshop has been revamped to create a more comprehensive, structured,
+    and user-friendly implementation experience. Key improvements include:'
+  why_used: Infrastructure as Code framework for automating Amazon Connect deployments using GitLab CI/CD and Terraform
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - HCL
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-lambda-powertools/logger'
+    - '@aws-lambda-powertools/parameters'
+    - '@aws-lambda-powertools/tracer'
+    - '@aws-sdk/client-connect'
+    - '@aws-sdk/client-lambda'
+    - '@aws-sdk/client-lex-models-v2'
+    - '@aws-sdk/client-qconnect'
+    - '@aws-sdk/client-s3'
+    - '@aws-sdk/client-ssm'
+    - '@aws-sdk/client-sts'
+    - '@aws-sdk/lib-storage'
+    - '@smithy/util-retry'
+    - '@types/aws-lambda'
+    - '@types/jest'
+    - '@types/js-beautify'
+    - '@types/node'
+    - '@types/node-fetch'
+    - '@types/readable-stream'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - adm-zip
+    - aws-cdk
+    - aws-sdk-client-mock
+    - aws-xray-sdk-core
+    - constructs
+    - eslint
+    - fs-extra
+    - jest
+    - js-beautify
+    - jszip
+    - moderndash
+    - node-fetch
+    - prettier
+    - prompt-sync
+    - rmdir-cli
+    - shelljs
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    - uuid
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: amzconnect-contact-flows/scripts/replacer/src/index.ts,
+    amzconnect-lambda-functions/src/lambdas/exampleFunction/index.ts, amzconnect-contact-flows/scripts/replacer/src/constants.ts,
+    amzconnect-contact-flows/scripts/replacer/src/helpers.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-connect-gitlab-cicd-terraform/blob/main/README.md
+  path: README.md
+  blob_sha: bad5a56965b01bf8e67172b2298e6c1d70772ac1
+  retrieved: true
+- type: manifest
+  path: amzconnect-lambda-functions/package.json
+  blob_sha: 7e04d8ca519a9d6b8002cb6be2a8015910bcc84b
+  retrieved: true
+- type: manifest
+  path: export-cli/package.json
+  blob_sha: 780abaa58da86f7d691e62f5ee715f70278848ef
+  retrieved: true
+- type: manifest
+  path: amzconnect-contact-flows/scripts/replacer/package.json
+  blob_sha: 08ac78f7f594636c2e413b565cbc1b71c4250b17
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 81192
+    JavaScript: 74059
+    HCL: 70039
+    Shell: 7766
+- type: Git tree
+  status: captured
+  sha: 52ac358561ca32eca58e0013f594caffc8ebf64d
+  truncated: false
+- type: source_file
+  path: amzconnect-contact-flows/scripts/replacer/src/index.ts
+  blob_sha: 91d1b4ad41ff1779537f48787fde6360f7645e47
+  retrieved: true
+- type: source_file
+  path: amzconnect-lambda-functions/src/lambdas/exampleFunction/index.ts
+  blob_sha: f49667f74cb0fca70475d48085729f97326048c8
+  retrieved: true
+- type: source_file
+  path: amzconnect-contact-flows/scripts/replacer/src/constants.ts
+  blob_sha: 3ce7214abc4006b480c130e8b4ecfe0332751a2c
+  retrieved: true
+- type: source_file
+  path: amzconnect-contact-flows/scripts/replacer/src/helpers.ts
+  blob_sha: 10fee879b6433ca33cfe44599b29023f7340ca5d
+  retrieved: true

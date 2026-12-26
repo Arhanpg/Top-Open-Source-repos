@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:31:15+00:00'
+evidence_fingerprint: 07ef1b2c136e068d14bbe68e8df3f82f89a1d2717ad5403ebf207a28d5819982
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/cloudwatch-synthetics-sdk-nodejs-playwright
+  repository_id: 1113976715
+  url: https://github.com/aws/cloudwatch-synthetics-sdk-nodejs-playwright
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-16T19:50:00Z'
+  stars: 0
+  readme_url: https://github.com/aws/cloudwatch-synthetics-sdk-nodejs-playwright/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 84190770c10ce7cac4602a984c5dcf601a000eff
+  manifest_paths:
+  - package.json
+  - packages/synthetics-playwright/package.json
+  source_files_inspected:
+  - packages/synthetics-playwright/lib/index.d.ts
+  - packages/synthetics-playwright/test-d/index.test-d.ts
+  repository_tree:
+    status: captured
+    sha: dab4516cf21683fc7fe9593cacb38b35ba027ee7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: TypeScript type definitions for Amazon CloudWatch Synthetics syn-nodejs-playwright-* runtime.
+  why_used: TypeScript type definitions for Amazon CloudWatch Synthetics syn-nodejs-playwright-* runtime.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/node'
+    - playwright
+    - tsd
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/synthetics-playwright/lib/index.d.ts,
+    packages/synthetics-playwright/test-d/index.test-d.ts'
+  setup_and_usage:
+  - 'Installation: npm install @aws/synthetics-playwright'
+  - 'Usage: import { synthetics } from ''@aws/synthetics-playwright'';'
+  - 'Usage: import { Browser, Page } from ''playwright'';'
+  - 'Usage: const runCanary = async () => {'
+  - 'Usage: // Launch browser with default Synthetics options'
+  - 'Usage: const browser: Browser = await synthetics.launch();'
+  - 'Usage: // Create a new page with HAR recording'
+  - 'Usage: const page: Page = await synthetics.newPage(browser);'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/cloudwatch-synthetics-sdk-nodejs-playwright/blob/main/README.md
+  path: README.md
+  blob_sha: 84190770c10ce7cac4602a984c5dcf601a000eff
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: ceb1c5c444749a0ddecff41ec0980e91d691a45e
+  retrieved: true
+- type: manifest
+  path: packages/synthetics-playwright/package.json
+  blob_sha: 58a98612099786f38e4b87112c1a7bf4bf0cefd3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 2120
+- type: Git tree
+  status: captured
+  sha: dab4516cf21683fc7fe9593cacb38b35ba027ee7
+  truncated: false
+- type: source_file
+  path: packages/synthetics-playwright/lib/index.d.ts
+  blob_sha: a0058365b4100b355a7d971471ed2c951788970b
+  retrieved: true
+- type: source_file
+  path: packages/synthetics-playwright/test-d/index.test-d.ts
+  blob_sha: eab07603e5c2196f301b85f57e32b6d4bf38b833
+  retrieved: true

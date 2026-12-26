@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:41:07+00:00'
+evidence_fingerprint: 707391cdf08e7c12d8b7b5b54b6535e97c4d04da87766729934bb6ed4cf9f18f
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-opsworkscm-server-mgmt
+  repository_id: 131758550
+  url: https://github.com/awslabs/aws-opsworkscm-server-mgmt
+  description: aws-opsworkscm-server-mgmt sets up a pipeline that manages OpsWorks Configuration Manager server
+    instances (such as OpsWorks Chef Automate and/or OpsWorks Puppet Enterprise) based on a configuration file (opsworkscmconfig.json).
+    The pipeline can identify a "rogue" instances (defined by those instances that does not have an entry in the
+    opsworkscmconfig.json) and optionally remove the instances. The pipeline currently supports single account and
+    multi region for now but the effort is under way to support multi account and multi region instances.
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-06-15T12:12:49Z'
+  stars: 4
+  readme_url: https://github.com/awslabs/aws-opsworkscm-server-mgmt/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 41fc5d0c0c7e07361f935f8574b2f730930306fd
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 868e497548e3dc2a9116259da07c9d6a9ecf73d3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: aws-opsworkscm-server-mgmt sets up a pipeline that manages OpsWorks Configuration Manager server instances
+    (such as OpsWorks Chef Automate and/or OpsWorks Puppet Enterprise) based on a configuration file (opsworkscmconfig.json).
+    The pipeline can identify a "rogue" instances (defined by those instances that does not have an entry in the
+    opsworkscmconfig.json) and optionally remove the instances. The pipeline currently supports single account and
+    multi region for now but the effort is under way to support multi account and multi region instances.
+  why_used: aws-opsworkscm-server-mgmt sets up a pipeline that manages OpsWorks Configuration Manager server instances
+    (such as OpsWorks Chef Automate and/or OpsWorks Puppet Enterprise) based on a configuration file (opsworkscmconfig.json).
+    The pipeline can identify a "rogue" instances (defined by those instances that does not have an entry in the
+    opsworkscmconfig.json) and optionally remove the instances. The pipeline currently supports single account and
+    multi region for now but the effort is under way to support multi account and multi region instances.
+  core_features:
+  - name: Cross account provisioning support
+    description: Cross account provisioning support
+    evidence:
+    - README.md#Upcoming Features
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Pipeline Installation: ***Installation***: In order to deploy the pipeline, please execute the deploy-pipeline.sh
+    script:'
+  - 'Pipeline Installation: aws cloudformation create-stack --stack-name opsworkscm-stack1 \'
+  - 'Pipeline Installation: --template-body file://opsworkscm-server-mgmt-pipeline-cfn.yaml \'
+  - 'Pipeline Installation: --parameters file://opsworkscm-server-mgmt-pipeline-params.json \'
+  - 'Pipeline Installation: --capabilities CAPABILITY_IAM CAPABILITY_NAMED_IAM'
+  - 'Pipeline Uninstallation: aws cloudformation delete-stack --stack-name opsworkscm-stack1'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-opsworkscm-server-mgmt/blob/master/README.md
+  path: README.md
+  blob_sha: 41fc5d0c0c7e07361f935f8574b2f730930306fd
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 868e497548e3dc2a9116259da07c9d6a9ecf73d3
+  truncated: false

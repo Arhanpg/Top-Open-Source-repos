@@ -1,0 +1,135 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:41:56+00:00'
+evidence_fingerprint: 8e24b0bd558369a5b5e576dc204aa7d0121fb89d9906db91543e54942e08675c
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cortex-applayer
+  repository_id: 569933911
+  url: https://github.com/GoogleCloudPlatform/cortex-applayer
+  description: Application Layer collaboration repository for Google Cloud Cortex Framework
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-03-11T13:11:28Z'
+  stars: 2
+  readme_url: https://github.com/GoogleCloudPlatform/cortex-applayer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5a22a451aec9c0ad3df276029d93c362f74bd1b7
+  manifest_paths:
+  - apps/Cortex_Applayer_Sample/dal/Dockerfile
+  - apps/Cortex_Applayer_Sample/dal/package.json
+  - apps/Cortex_Applayer_Sample/listener/Dockerfile
+  - apps/Cortex_Applayer_Sample/listener/package.json
+  - apps/Cortex_Applayer_Sample/pubsub_out/Dockerfile
+  - apps/Cortex_Applayer_Sample/pubsub_out/package.json
+  source_files_inspected:
+  - apps/sfdc2bq/src/sfdc2bq/main.py
+  - apps/Cortex_Applayer_Sample/dal/index.js
+  - apps/Cortex_Applayer_Sample/listener/app.js
+  - apps/Cortex_Applayer_Sample/listener/index.js
+  repository_tree:
+    status: captured
+    sha: b209142deee1ff6dbcfdb71ee5fef9c81b25aa41
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**IMPORTANT: This repository will be deprecated on Mar 11, 2025. This solution will no longer be supported.**'
+  why_used: Application Layer collaboration repository for Google Cloud Cortex Framework
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - HCL
+    - JavaScript
+    - ABAP
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@google-cloud/bigquery'
+    - '@google-cloud/pubsub'
+    - eslint
+    - eslint-config-google
+    - express
+    - google-auth-library
+    - mocha
+    - url
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: apps/sfdc2bq/src/sfdc2bq/main.py,
+    apps/Cortex_Applayer_Sample/dal/index.js, apps/Cortex_Applayer_Sample/listener/app.js, apps/Cortex_Applayer_Sample/listener/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cortex-applayer/blob/main/README.md
+  path: README.md
+  blob_sha: 5a22a451aec9c0ad3df276029d93c362f74bd1b7
+  retrieved: true
+- type: manifest
+  path: apps/Cortex_Applayer_Sample/dal/Dockerfile
+  blob_sha: c3a0acc33517735bd738e2a3f0d5a21383575805
+  retrieved: true
+- type: manifest
+  path: apps/Cortex_Applayer_Sample/dal/package.json
+  blob_sha: 97a749e979ade35d3f5ffc875a5fda43dc30e628
+  retrieved: true
+- type: manifest
+  path: apps/Cortex_Applayer_Sample/listener/Dockerfile
+  blob_sha: a0e5a24d7ab0520e0a7175a7eaecdbad0a712789
+  retrieved: true
+- type: manifest
+  path: apps/Cortex_Applayer_Sample/listener/package.json
+  blob_sha: a942cd74e9c367bc7eba50847d5171f5fe841719
+  retrieved: true
+- type: manifest
+  path: apps/Cortex_Applayer_Sample/pubsub_out/Dockerfile
+  blob_sha: a0e5a24d7ab0520e0a7175a7eaecdbad0a712789
+  retrieved: true
+- type: manifest
+  path: apps/Cortex_Applayer_Sample/pubsub_out/package.json
+  blob_sha: 53c2435d6421cda67fc24b65166ae6f5e2f1b9ec
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 249842
+    Python: 116784
+    HCL: 14055
+    JavaScript: 9998
+    ABAP: 4718
+    Dockerfile: 3735
+    Shell: 2244
+- type: Git tree
+  status: captured
+  sha: b209142deee1ff6dbcfdb71ee5fef9c81b25aa41
+  truncated: false
+- type: source_file
+  path: apps/sfdc2bq/src/sfdc2bq/main.py
+  blob_sha: 5354db2d6fd7b5fea08818476c663ec773925fde
+  retrieved: true
+- type: source_file
+  path: apps/Cortex_Applayer_Sample/dal/index.js
+  blob_sha: f8e30ca215d4071607b2998272ef56f47dba9b4a
+  retrieved: true
+- type: source_file
+  path: apps/Cortex_Applayer_Sample/listener/app.js
+  blob_sha: e42ca9996322c950095acf071d993e61b3bdd1ef
+  retrieved: true
+- type: source_file
+  path: apps/Cortex_Applayer_Sample/listener/index.js
+  blob_sha: 3be076ffbf4730a59e0a3c078c45bea98cc8679c
+  retrieved: true

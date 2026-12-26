@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:37:07+00:00'
+evidence_fingerprint: d1a5bc40da571e85e5ddeadf4b5e2098eebb3623f8478141ff35bd14b4a97804
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/continuous-deployment-on-kubernetes
+  repository_id: 45876369
+  url: https://github.com/GoogleCloudPlatform/continuous-deployment-on-kubernetes
+  description: Get up and running with Jenkins on Google Kubernetes Engine
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-05-30T20:05:33Z'
+  stars: 1597
+  readme_url: https://github.com/GoogleCloudPlatform/continuous-deployment-on-kubernetes/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 40257059e70663630c53897dd21e60671af6d317
+  manifest_paths:
+  - sample-app/Dockerfile
+  source_files_inspected:
+  - sample-app/main.go
+  - sample-app/html.go
+  - sample-app/main_test.go
+  repository_tree:
+    status: captured
+    sha: 1218455d99813434b386770a920068824b021290
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: For a more in depth best practices guide, go to the solution posted here.
+  why_used: Get up and running with Jenkins on Google Kubernetes Engine
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Go
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: sample-app/main.go,
+    sample-app/html.go, sample-app/main_test.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/continuous-deployment-on-kubernetes/blob/master/README.md
+  path: README.md
+  blob_sha: 40257059e70663630c53897dd21e60671af6d317
+  retrieved: true
+- type: manifest
+  path: sample-app/Dockerfile
+  blob_sha: 47b31bea1c54920e14fd7ba07569058a9ea4363e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 9006
+    Go: 7330
+    Dockerfile: 672
+- type: Git tree
+  status: captured
+  sha: 1218455d99813434b386770a920068824b021290
+  truncated: false
+- type: source_file
+  path: sample-app/main.go
+  blob_sha: 06284a9b5d8733b60c725a513fa3f715234cb0d5
+  retrieved: true
+- type: source_file
+  path: sample-app/html.go
+  blob_sha: d2745135324b50cabf07cf5959de8da889cb1326
+  retrieved: true
+- type: source_file
+  path: sample-app/main_test.go
+  blob_sha: d45b202858b63fc4fe01e619533df913b75c4eda
+  retrieved: true

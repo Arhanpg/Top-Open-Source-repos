@@ -1,0 +1,128 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:25:48+00:00'
+evidence_fingerprint: 6c060092fc893af9f82ca7856c9a8e7f8893a286ff1d63f7fa21a7a932ba5e2f
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BUILD25-LAB331
+  repository_id: 972083267
+  url: https://github.com/microsoft/BUILD25-LAB331
+  description: This repository hosts the instructions and workshop materials for Lab 331 (Deep Research with Langchain
+    and DeepSeek R1) for Microsoft Build
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-06-05T01:53:03Z'
+  stars: 26
+  readme_url: https://github.com/microsoft/BUILD25-LAB331/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1a96617baacb20936d53b9a761f174cdbd771996
+  manifest_paths:
+  - src/Dockerfile
+  - src/requirements.txt
+  - src/setup.py
+  source_files_inspected:
+  - src/app/main.py
+  - src/app/static/js/main.js
+  - src/formatting.py
+  - src/lab1a_reasoning.py
+  repository_tree:
+    status: captured
+    sha: ad87afd24d27581a8a7a01d63cb2cd2335f80512
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: In this hands-on workshop, you'll learn how **Reasoning Models**, like DeepSeek R1 work and how to use
+    them for deep research.
+  why_used: This repository hosts the instructions and workshop materials for Lab 331 (Deep Research with Langchain
+    and DeepSeek R1) for Microsoft Build
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Bicep
+    - JavaScript
+    - HTML
+    - CSS
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - azure-ai-inference
+    - azure-mgmt-cognitiveservices
+    - fastapi
+    - ipython
+    - jinja2
+    - langchain-azure-ai
+    - langgraph
+    - markdownify
+    - pydantic
+    - python-dotenv
+    - python-multipart
+    - rich_click
+    - tavily-python
+    - uvicorn
+    - websockets
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/app/main.py, src/app/static/js/main.js,
+    src/formatting.py, src/lab1a_reasoning.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BUILD25-LAB331/blob/main/README.md
+  path: README.md
+  blob_sha: 1a96617baacb20936d53b9a761f174cdbd771996
+  retrieved: true
+- type: manifest
+  path: src/Dockerfile
+  blob_sha: ab044c952fcd9d3a8d91d212df9afe69e9d47254
+  retrieved: true
+- type: manifest
+  path: src/requirements.txt
+  blob_sha: 8424267a13da7e2f0d9214bd5994ca8d7b01a6e3
+  retrieved: true
+- type: manifest
+  path: src/setup.py
+  blob_sha: fbfedde9097d0e2b3d182ea7d878f9f7089634e8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 71756
+    Bicep: 31410
+    JavaScript: 15276
+    HTML: 4935
+    CSS: 2602
+    Dockerfile: 177
+- type: Git tree
+  status: captured
+  sha: ad87afd24d27581a8a7a01d63cb2cd2335f80512
+  truncated: false
+- type: source_file
+  path: src/app/main.py
+  blob_sha: 975b3badf8c5e973e4796a8a972c712fc25aab06
+  retrieved: true
+- type: source_file
+  path: src/app/static/js/main.js
+  blob_sha: 7e4bfd16f3b18761d94b32dcf2e0b48ea2541995
+  retrieved: true
+- type: source_file
+  path: src/formatting.py
+  blob_sha: 1de8977321328038e86a16de067ef93fa4f8440d
+  retrieved: true
+- type: source_file
+  path: src/lab1a_reasoning.py
+  blob_sha: 13610c29eac3ce1a820bf6b9af28c8c86043400c
+  retrieved: true

@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:41:48+00:00'
+evidence_fingerprint: 0d8d4b71ae99c6582edbcf954f4b51675b8ab93017fa8a43adc6d037a58f6f30
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/certificate-transparency-community-site
+  repository_id: 247658226
+  url: https://github.com/google/certificate-transparency-community-site
+  description: Certificate Transparency Community Website
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-24T11:23:32Z'
+  stars: 152
+  readme_url: https://github.com/google/certificate-transparency-community-site/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 7f86cea453b31b69814f341588bdc248f06f64fb
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - assets/js/site.js
+  - postcss.config.js
+  - scripts/download_google_logs.js
+  - scripts/get_latest_logs.js
+  repository_tree:
+    status: captured
+    sha: 17c26b3b8dc4900cbcf03cb39bd01845871c8475
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This website is built as a static site using [Hugo][hugo]. Stylesheets are written in SCSS.
+  why_used: Certificate Transparency Community Website
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - SCSS
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - autoprefixer
+    - csv-parse
+    - deepmerge
+    - lodash
+    - postcss-cli
+    - postcss-custom-media
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: assets/js/site.js,
+    postcss.config.js, scripts/download_google_logs.js, scripts/get_latest_logs.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/certificate-transparency-community-site/blob/master/README.md
+  path: README.md
+  blob_sha: 7f86cea453b31b69814f341588bdc248f06f64fb
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: a4372f191338fbebc79126900b731df8a48b252e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 52542
+    SCSS: 36251
+    JavaScript: 19276
+- type: Git tree
+  status: captured
+  sha: 17c26b3b8dc4900cbcf03cb39bd01845871c8475
+  truncated: false
+- type: source_file
+  path: assets/js/site.js
+  blob_sha: 9411c53c1c69d1612e6832ba460545888768db55
+  retrieved: true
+- type: source_file
+  path: postcss.config.js
+  blob_sha: fb0a75a5f12bcf3f3725871dd873a892ef63cded
+  retrieved: true
+- type: source_file
+  path: scripts/download_google_logs.js
+  blob_sha: 995ec4199f09f5ada027e4f08d57290240ff0577
+  retrieved: true
+- type: source_file
+  path: scripts/get_latest_logs.js
+  blob_sha: 9e939fccea2414260e96878dd0d26d092cd92fc9
+  retrieved: true

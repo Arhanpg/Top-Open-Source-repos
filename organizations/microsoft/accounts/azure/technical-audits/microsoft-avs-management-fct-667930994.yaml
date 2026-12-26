@@ -1,0 +1,68 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:26:51+00:00'
+evidence_fingerprint: 8993b30bda3dd104d5281d168a3a90036fc824b4b89d81d38af63b296311c6e4
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Microsoft.AVS.Management-FCT
+  repository_id: 667930994
+  url: https://github.com/Azure/Microsoft.AVS.Management-FCT
+  description: Public Azure Functional Pipeline for AVS.Management
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-26T17:51:58Z'
+  stars: 1
+  readme_url: https://github.com/Azure/Microsoft.AVS.Management-FCT/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3eca02c69cdc13d8dc89c0574b84a1e9806aa5cf
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 0082f65f246de0fccc3823243725c77aadee9fa8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project provides a publicly available functional testing pipeline for the Microsoft.AVS.Management
+    repository. You can use this as a template for continuous integration testing for scenarios that require running
+    an Azure VMware Solution (AVS) environment.
+  why_used: Public Azure Functional Pipeline for AVS.Management
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    - Bicep
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Microsoft.AVS.Management-FCT/blob/main/README.md
+  path: README.md
+  blob_sha: 3eca02c69cdc13d8dc89c0574b84a1e9806aa5cf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 25485
+    PowerShell: 7835
+    Bicep: 5280
+- type: Git tree
+  status: captured
+  sha: 0082f65f246de0fccc3823243725c77aadee9fa8
+  truncated: false

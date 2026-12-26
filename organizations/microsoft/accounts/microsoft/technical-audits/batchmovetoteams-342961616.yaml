@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:35:23+00:00'
+evidence_fingerprint: 12d213386ceb309dd66b6d34230bd2c15baad80d4bb294fcca9019cf681dcf23
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BatchMoveToTeams
+  repository_id: 342961616
+  url: https://github.com/microsoft/BatchMoveToTeams
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-10-21T02:56:31Z'
+  stars: 8
+  readme_url: https://github.com/microsoft/BatchMoveToTeams/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a73ef3403e70c43e69360c61730ae3441b5c1302
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 39e2ddd763b1fbe9ed17c6bc55cf357ea1eadd5b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This script is supposed to help large organizations to automate moving their Skype onprem users to Teams.
+    Optimized to work up to 20 times faster on a large number of users in a batch (several thousands users and more)
+    due to parallel processing. Eliminates most of manual work for Skype/Teams admin with auto retry logic for failed
+    users and comprehensive reporting.
+  why_used: This script is supposed to help large organizations to automate moving their Skype onprem users to Teams.
+    Optimized to work up to 20 times faster on a large number of users in a batch (several thousands users and more)
+    due to parallel processing. Eliminates most of manual work for Skype/Teams admin with auto retry logic for failed
+    users and comprehensive reporting.
+  core_features:
+  - name: '**Move speed 10-20x faster due to parallel processing**'
+    description: '**Move speed 10-20x faster due to parallel processing**'
+    evidence:
+    - README.md#Features
+  - name: '**Automatic re-try logic for failed to move users**'
+    description: '**Automatic re-try logic for failed to move users**'
+    evidence:
+    - README.md#Features
+  - name: '**Move prerequisite checks**'
+    description: '**Move prerequisite checks**'
+    evidence:
+    - README.md#Features
+  - name: '**Rich reporting capabilities**'
+    description: '**Rich reporting capabilities**'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations:
+  - 'Limitations: - The script will not work with o365 MFA enforced account'
+  - 'Limitations: - The script currently does not support enabling PSTN calling capabilities in Teams (through Calling
+    Plans or Direct Routing) for moved users.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BatchMoveToTeams/blob/main/README.md
+  path: README.md
+  blob_sha: a73ef3403e70c43e69360c61730ae3441b5c1302
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 19228
+- type: Git tree
+  status: captured
+  sha: 39e2ddd763b1fbe9ed17c6bc55cf357ea1eadd5b
+  truncated: false

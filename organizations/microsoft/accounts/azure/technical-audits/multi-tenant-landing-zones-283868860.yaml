@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:38:51+00:00'
+evidence_fingerprint: c21b4956683729b4cb9fbbda39a148c49c0ca7af312320f51a004748ad3e5d9f
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Multi-tenant-Landing-Zones
+  repository_id: 283868860
+  url: https://github.com/Azure/Multi-tenant-Landing-Zones
+  description: Reference architecture and reference implementation for a multi-tenant configuration approach to
+    Azure Landing Zones
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-02-08T19:28:25Z'
+  stars: 18
+  readme_url: https://github.com/Azure/Multi-tenant-Landing-Zones/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a1bae5924fa5e8ea48c93638f09c01987ad2c8fe
+  manifest_paths:
+  - Actions/Arm-ttk/Dockerfile
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 7cfe46c3b30ab4950ae13177b6bfe4978ba07f14
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo will house an indevelopment solution for multi-tenant Azure landing zones.
+  why_used: Reference architecture and reference implementation for a multi-tenant configuration approach to Azure
+    Landing Zones
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations:
+  - 'Security on workflows and pipeline: As Github does not currently offer a way to seperate secrets from repositories
+    - this means anyone with contributor access to your repository can potentially create a workflow that uses your
+    secret. Github enterprise can do secrets on organization level or on repository level only. Be aware of this
+    when you design and think around how you will mana'
+  - 'Security on workflows and pipeline: Azure DevOps provides pipeline security which currently are more granular.'
+  - 'Current known limitations: AzGovViz and Mermaid diagrams - The AzGovViz scanner together with the action compile
+    mermaid diagram sometimes hangs and stops responding in pipelines. This will cause the workflow to execute for
+    a very long time before terminating.'
+  - 'Current known limitations: - New subscription workflow is currently only mocked as a demo on how to enable
+    subscription democratization as code - regardsless of licensing model (EA, CSP, PAYG).'
+  - 'Current known limitations: - Uploading and approving artifacts of type scripts/DSC/Dashboards: As these would
+    normally require additionally testing or it''s own validation process - we have left the upload part out from
+    Upload-Artifacts.ps1. If your workflow will upload these to storage dirctly, you could choose to implement it
+    directly here.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Multi-tenant-Landing-Zones/blob/main/README.md
+  path: README.md
+  blob_sha: a1bae5924fa5e8ea48c93638f09c01987ad2c8fe
+  retrieved: true
+- type: manifest
+  path: Actions/Arm-ttk/Dockerfile
+  blob_sha: 2f759f84a3800db739c4ad1d9c0da28e35ac1f7d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 287071
+    Dockerfile: 803
+- type: Git tree
+  status: captured
+  sha: 7cfe46c3b30ab4950ae13177b6bfe4978ba07f14
+  truncated: false

@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-25T20:26:47+00:00
+Updated: 2026-12-26T00:45:38+00:00
 
 ## Status counts
 
-- evidence_only: 462
+- evidence_only: 484
 
 ## Repository dossiers
 
@@ -390,6 +390,28 @@ Updated: 2026-12-25T20:26:47+00:00
 | amazon-connect-dynamic-ivr-menus-348993182 | evidence_only | [amazon-connect-dynamic-ivr-menus-348993182.md](amazon-connect-dynamic-ivr-menus-348993182.md) | [amazon-connect-dynamic-ivr-menus-348993182.yaml](amazon-connect-dynamic-ivr-menus-348993182.yaml) |
 | amazon-connect-email-tasks-424313395 | evidence_only | [amazon-connect-email-tasks-424313395.md](amazon-connect-email-tasks-424313395.md) | [amazon-connect-email-tasks-424313395.yaml](amazon-connect-email-tasks-424313395.yaml) |
 | amazon-connect-encryption-553922454 | evidence_only | [amazon-connect-encryption-553922454.md](amazon-connect-encryption-553922454.md) | [amazon-connect-encryption-553922454.yaml](amazon-connect-encryption-553922454.yaml) |
+| amazon-connect-experience-builder-546426034 | evidence_only | [amazon-connect-experience-builder-546426034.md](amazon-connect-experience-builder-546426034.md) | [amazon-connect-experience-builder-546426034.yaml](amazon-connect-experience-builder-546426034.yaml) |
+| amazon-connect-gitlab-cicd-terraform-757767118 | evidence_only | [amazon-connect-gitlab-cicd-terraform-757767118.md](amazon-connect-gitlab-cicd-terraform-757767118.md) | [amazon-connect-gitlab-cicd-terraform-757767118.yaml](amazon-connect-gitlab-cicd-terraform-757767118.yaml) |
+| amazon-connect-global-resiliency-564806026 | evidence_only | [amazon-connect-global-resiliency-564806026.md](amazon-connect-global-resiliency-564806026.md) | [amazon-connect-global-resiliency-564806026.yaml](amazon-connect-global-resiliency-564806026.yaml) |
+| amazon-connect-instance-dashboard-572149433 | evidence_only | [amazon-connect-instance-dashboard-572149433.md](amazon-connect-instance-dashboard-572149433.md) | [amazon-connect-instance-dashboard-572149433.yaml](amazon-connect-instance-dashboard-572149433.yaml) |
+| amazon-connect-ivr-searchandplay-357370787 | evidence_only | [amazon-connect-ivr-searchandplay-357370787.md](amazon-connect-ivr-searchandplay-357370787.md) | [amazon-connect-ivr-searchandplay-357370787.yaml](amazon-connect-ivr-searchandplay-357370787.yaml) |
+| amazon-connect-java-cdk-665407072 | evidence_only | [amazon-connect-java-cdk-665407072.md](amazon-connect-java-cdk-665407072.md) | [amazon-connect-java-cdk-665407072.yaml](amazon-connect-java-cdk-665407072.yaml) |
+| amazon-connect-live-agent-translation-777456219 | evidence_only | [amazon-connect-live-agent-translation-777456219.md](amazon-connect-live-agent-translation-777456219.md) | [amazon-connect-live-agent-translation-777456219.yaml](amazon-connect-live-agent-translation-777456219.yaml) |
+| amazon-connect-migration-utilities-386713475 | evidence_only | [amazon-connect-migration-utilities-386713475.md](amazon-connect-migration-utilities-386713475.md) | [amazon-connect-migration-utilities-386713475.yaml](amazon-connect-migration-utilities-386713475.yaml) |
+| amazon-connect-monitor-phone-number-394459153 | evidence_only | [amazon-connect-monitor-phone-number-394459153.md](amazon-connect-monitor-phone-number-394459153.md) | [amazon-connect-monitor-phone-number-394459153.yaml](amazon-connect-monitor-phone-number-394459153.yaml) |
+| amazon-connect-omni-channel-estimated-wait-time-queue-702538436 | evidence_only | [amazon-connect-omni-channel-estimated-wait-time-queue-702538436.md](amazon-connect-omni-channel-estimated-wait-time-queue-702538436.md) | [amazon-connect-omni-channel-estimated-wait-time-queue-702538436.yaml](amazon-connect-omni-channel-estimated-wait-time-queue-702538436.yaml) |
+| amazon-connect-outbound-rate-limiting-725731978 | evidence_only | [amazon-connect-outbound-rate-limiting-725731978.md](amazon-connect-outbound-rate-limiting-725731978.md) | [amazon-connect-outbound-rate-limiting-725731978.yaml](amazon-connect-outbound-rate-limiting-725731978.yaml) |
+| amazon-connect-power-dialer-378040552 | evidence_only | [amazon-connect-power-dialer-378040552.md](amazon-connect-power-dialer-378040552.md) | [amazon-connect-power-dialer-378040552.yaml](amazon-connect-power-dialer-378040552.yaml) |
+| amazon-connect-real-time-opensearch-699423972 | evidence_only | [amazon-connect-real-time-opensearch-699423972.md](amazon-connect-real-time-opensearch-699423972.md) | [amazon-connect-real-time-opensearch-699423972.yaml](amazon-connect-real-time-opensearch-699423972.yaml) |
+| amazon-connect-rules-engine-491783200 | evidence_only | [amazon-connect-rules-engine-491783200.md](amazon-connect-rules-engine-491783200.md) | [amazon-connect-rules-engine-491783200.yaml](amazon-connect-rules-engine-491783200.yaml) |
+| amazon-connect-scim-user-management-559121848 | evidence_only | [amazon-connect-scim-user-management-559121848.md](amazon-connect-scim-user-management-559121848.md) | [amazon-connect-scim-user-management-559121848.yaml](amazon-connect-scim-user-management-559121848.yaml) |
+| amazon-connect-step-by-step-guides-module-library-615015068 | evidence_only | [amazon-connect-step-by-step-guides-module-library-615015068.md](amazon-connect-step-by-step-guides-module-library-615015068.md) | [amazon-connect-step-by-step-guides-module-library-615015068.yaml](amazon-connect-step-by-step-guides-module-library-615015068.yaml) |
+| amazon-connect-telemedicine-sample-319453809 | evidence_only | [amazon-connect-telemedicine-sample-319453809.md](amazon-connect-telemedicine-sample-319453809.md) | [amazon-connect-telemedicine-sample-319453809.yaml](amazon-connect-telemedicine-sample-319453809.yaml) |
+| amazon-connect-transcript-sender-507708566 | evidence_only | [amazon-connect-transcript-sender-507708566.md](amazon-connect-transcript-sender-507708566.md) | [amazon-connect-transcript-sender-507708566.yaml](amazon-connect-transcript-sender-507708566.yaml) |
+| amazon-connect-twitter-listener-425018392 | evidence_only | [amazon-connect-twitter-listener-425018392.md](amazon-connect-twitter-listener-425018392.md) | [amazon-connect-twitter-listener-425018392.yaml](amazon-connect-twitter-listener-425018392.yaml) |
+| amazon-connect-user-provision-with-okta-578477879 | evidence_only | [amazon-connect-user-provision-with-okta-578477879.md](amazon-connect-user-provision-with-okta-578477879.md) | [amazon-connect-user-provision-with-okta-578477879.yaml](amazon-connect-user-provision-with-okta-578477879.yaml) |
+| amazon-connect-virtual-credit-agent-470654622 | evidence_only | [amazon-connect-virtual-credit-agent-470654622.md](amazon-connect-virtual-credit-agent-470654622.md) | [amazon-connect-virtual-credit-agent-470654622.yaml](amazon-connect-virtual-credit-agent-470654622.yaml) |
+| amazon-connect-well-architected-lenses-639576034 | evidence_only | [amazon-connect-well-architected-lenses-639576034.md](amazon-connect-well-architected-lenses-639576034.md) | [amazon-connect-well-architected-lenses-639576034.yaml](amazon-connect-well-architected-lenses-639576034.yaml) |
 | amazon-eks-pod-logs-to-cloudtrail-lake-801303781 | evidence_only | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md) | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml) |
 | amazon-prometheus-bedrock-agent-example-842113150 | evidence_only | [amazon-prometheus-bedrock-agent-example-842113150.md](amazon-prometheus-bedrock-agent-example-842113150.md) | [amazon-prometheus-bedrock-agent-example-842113150.yaml](amazon-prometheus-bedrock-agent-example-842113150.yaml) |
 | amazon-s3-cache-with-amazon-elasticache-redis-175710154 | evidence_only | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.md](amazon-s3-cache-with-amazon-elasticache-redis-175710154.md) | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml](amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml) |

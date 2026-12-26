@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:32:19+00:00'
+evidence_fingerprint: a932e896068a46d4ba250245dca95a3f34a8d70bc24a1b2ff4a63b6534f20a6d
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/container-vm-guestbook-redis-python
+  repository_id: 19896092
+  url: https://github.com/GoogleCloudPlatform/container-vm-guestbook-redis-python
+  description: A simple guestbook example for Container VMs on GCE.  Uses Redis and Python/Flask.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2015-05-07T22:38:06Z'
+  stars: 39
+  readme_url: https://github.com/GoogleCloudPlatform/container-vm-guestbook-redis-python/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ab40fc7f8833cb3ead7025bc57ad94cedbcf9a83
+  manifest_paths:
+  - Dockerfile
+  source_files_inspected:
+  - app/app.py
+  - config.sh
+  - restart-containers.sh
+  - start-containers.sh
+  repository_tree:
+    status: captured
+    sha: 60dc215d7ff118d42721c3cae658819af7a2b99e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a sample on how to use container VMs for a simple guestbook. You can read more about containers
+    on GCE here.
+  why_used: A simple guestbook example for Container VMs on GCE.  Uses Redis and Python/Flask.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - HTML
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/app.py, config.sh,
+    restart-containers.sh, start-containers.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/container-vm-guestbook-redis-python/blob/master/README.md
+  path: README.md
+  blob_sha: ab40fc7f8833cb3ead7025bc57ad94cedbcf9a83
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: da6c3891e8118352b2c34ce1130f10f691bb57b9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 1872
+    HTML: 1036
+    Python: 1013
+- type: Git tree
+  status: captured
+  sha: 60dc215d7ff118d42721c3cae658819af7a2b99e
+  truncated: false
+- type: source_file
+  path: app/app.py
+  blob_sha: c4ab23160ebd8d4bcb6dcfb437dfaaef0907c3b8
+  retrieved: true
+- type: source_file
+  path: config.sh
+  blob_sha: ae99395aad7969a3edb85cc40f3d854dc4e738d2
+  retrieved: true
+- type: source_file
+  path: restart-containers.sh
+  blob_sha: 0c0f71a803f80cba3955ccffdac922a23a1e012e
+  retrieved: true
+- type: source_file
+  path: start-containers.sh
+  blob_sha: 26c12f2ce2fbb4d494596c7f1c27b515dbbfd716
+  retrieved: true

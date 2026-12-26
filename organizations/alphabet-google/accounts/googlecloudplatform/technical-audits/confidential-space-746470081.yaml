@@ -1,0 +1,168 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:22:48+00:00'
+evidence_fingerprint: 72a7a8e8091043df269bc5ef19d1f59eee513e8051b969888b8c6c357d1543c1
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/confidential-space
+  repository_id: 746470081
+  url: https://github.com/GoogleCloudPlatform/confidential-space
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-19T08:02:16Z'
+  stars: 21
+  readme_url: https://github.com/GoogleCloudPlatform/confidential-space/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2b8b0d3f0c4b8e19f25dbc52ac86a63cee014c1f
+  manifest_paths:
+  - deprecationchecker/go.mod
+  - server/go.mod
+  - codelabs/mig_cs_codelab/Dockerfile
+  - ovmf_extraction_tool/simulate_mrtd/go.mod
+  - codelabs/bank_data_analysis_codelab/src/Dockerfile
+  - codelabs/digital_asset_transaction_codelab/src/Dockerfile
+  source_files_inspected:
+  - codelabs/digital_asset_transaction_codelab/src/index.js
+  - codelabs/digital_asset_transaction_codelab/src/credential-config.js
+  - codelabs/digital_asset_transaction_codelab/src/kms-decrypt.js
+  - codelabs/digital_asset_transaction_codelab/src/mpc.js
+  repository_tree:
+    status: captured
+    sha: f1cfcbba5687b94ca1cfc3ddf0bb13437a8b1ee3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This directory contains the scripts for managing resources required for Confidential Space codelabs.
+    There will be multiple codelabs under codelabs directory and each of these codelabs will have some scripts under
+    scripts directory and sample workload code of that codelab under src folder.
+  why_used: This directory contains the scripts for managing resources required for Confidential Space codelabs.
+    There will be multiple codelabs under codelabs directory and each of these codelabs will have some scripts under
+    scripts directory and sample workload code of that codelab under src folder.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Python
+    - JavaScript
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - cloud.google.com/go/auth
+    - cloud.google.com/go/auth/oauth2adapt
+    - cloud.google.com/go/compute/metadata
+    - github.com/GoogleCloudPlatform/functions-framework-go
+    - github.com/cespare/xxhash/v2
+    - github.com/felixge/httpsnoop
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/golang-jwt/jwt/v5
+    - github.com/golang/glog
+    - github.com/google/go-cmp
+    - github.com/google/go-configfs-tsm
+    - github.com/google/go-eventlog
+    - github.com/google/go-sev-guest
+    - github.com/google/go-tdx-guest
+    - github.com/google/go-tpm
+    - github.com/google/go-tpm-tools
+    - github.com/google/logger
+    - github.com/google/platform-attestation/titan
+    - github.com/google/s2a-go
+    - github.com/google/uuid
+    - github.com/googleapis/enterprise-certificate-proxy
+    - github.com/googleapis/gax-go/v2
+    - github.com/tink-crypto/tink-go/v2
+    - go.opentelemetry.io/auto/sdk
+    - go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/trace
+    - go.uber.org/multierr
+    - golang.org/x/crypto
+    - golang.org/x/exp
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sys
+    - golang.org/x/text
+    - google.golang.org/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: codelabs/digital_asset_transaction_codelab/src/index.js,
+    codelabs/digital_asset_transaction_codelab/src/credential-config.js, codelabs/digital_asset_transaction_codelab/src/kms-decrypt.js,
+    codelabs/digital_asset_transaction_codelab/src/mpc.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/confidential-space/blob/main/README.md
+  path: README.md
+  blob_sha: 2b8b0d3f0c4b8e19f25dbc52ac86a63cee014c1f
+  retrieved: true
+- type: manifest
+  path: deprecationchecker/go.mod
+  blob_sha: bb8d720ff39ac53e40d49144786d0d27b3c65b1c
+  retrieved: true
+- type: manifest
+  path: server/go.mod
+  blob_sha: 8d1380debabfca9275da3916494fb8d0b1786320
+  retrieved: true
+- type: manifest
+  path: codelabs/mig_cs_codelab/Dockerfile
+  blob_sha: 5b992e1ebf6e1765612284894f706b2292a40b77
+  retrieved: true
+- type: manifest
+  path: ovmf_extraction_tool/simulate_mrtd/go.mod
+  blob_sha: 8bc0324a92059db9f4fc6876a4a3db86febddd63
+  retrieved: true
+- type: manifest
+  path: codelabs/bank_data_analysis_codelab/src/Dockerfile
+  blob_sha: 5bc98b217d63825072426c8ec6e8d34dc77db1a6
+  retrieved: true
+- type: manifest
+  path: codelabs/digital_asset_transaction_codelab/src/Dockerfile
+  blob_sha: 0b96090091057e2a3dc5c7fb21c0ff3d1a73826c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 222518
+    Shell: 194756
+    Python: 11628
+    JavaScript: 5666
+    Dockerfile: 3025
+- type: Git tree
+  status: captured
+  sha: f1cfcbba5687b94ca1cfc3ddf0bb13437a8b1ee3
+  truncated: false
+- type: source_file
+  path: codelabs/digital_asset_transaction_codelab/src/index.js
+  blob_sha: e2ead2a1fdbac2ae5c16d2d8c2ce147b9ae96ad0
+  retrieved: true
+- type: source_file
+  path: codelabs/digital_asset_transaction_codelab/src/credential-config.js
+  blob_sha: b1b985fbb8ce6135176c5e91eed421d6ee23f8b9
+  retrieved: true
+- type: source_file
+  path: codelabs/digital_asset_transaction_codelab/src/kms-decrypt.js
+  blob_sha: d3078846e2470380132329d283fe663f147228d7
+  retrieved: true
+- type: source_file
+  path: codelabs/digital_asset_transaction_codelab/src/mpc.js
+  blob_sha: 3c19deb1cf1b7a17b6c0f76c36c08eacb638e33d
+  retrieved: true

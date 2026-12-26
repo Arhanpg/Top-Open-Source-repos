@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:19:52+00:00'
+evidence_fingerprint: a583763b684f8b8aef8976fa30788f8156f32fb4c4762a6b28de7e7edb131b0b
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BITS-Manager
+  repository_id: 157477886
+  url: https://github.com/microsoft/BITS-Manager
+  description: The BITS Manager is a sample WPF C#/.NET utility to examine and control your BITS uploads and downloads
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-02T18:58:38Z'
+  stars: 83
+  readme_url: https://github.com/microsoft/BITS-Manager/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 14f75db9c9eca71a7d2df3335d15f02a69b5f0ac
+  manifest_paths: []
+  source_files_inspected:
+  - BITSManager/AddFileToJobWindow.xaml.cs
+  - BITSManager/App.xaml.cs
+  - BITSManager/BitsConversions.cs
+  - BITSManager/CreateNewJobWindow.xaml.cs
+  repository_tree:
+    status: captured
+    sha: fa85ab0133c6fe258f075dd30800df1233dc5547
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.microsoft.com.
+  why_used: The BITS Manager is a sample WPF C#/.NET utility to examine and control your BITS uploads and downloads
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: BITSManager/AddFileToJobWindow.xaml.cs,
+    BITSManager/App.xaml.cs, BITSManager/BitsConversions.cs, BITSManager/CreateNewJobWindow.xaml.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BITS-Manager/blob/master/README.md
+  path: README.md
+  blob_sha: 14f75db9c9eca71a7d2df3335d15f02a69b5f0ac
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 85771
+    PowerShell: 1458
+- type: Git tree
+  status: captured
+  sha: fa85ab0133c6fe258f075dd30800df1233dc5547
+  truncated: false
+- type: source_file
+  path: BITSManager/AddFileToJobWindow.xaml.cs
+  blob_sha: adc0784f540d46f81831aa9c71898a9c35b79487
+  retrieved: true
+- type: source_file
+  path: BITSManager/App.xaml.cs
+  blob_sha: 01c7e038ffa7a500327817c09a409ec4e364ca7f
+  retrieved: true
+- type: source_file
+  path: BITSManager/BitsConversions.cs
+  blob_sha: c8fa54e6a28eb09e073dfb7404f59a3f5c77dfd4
+  retrieved: true
+- type: source_file
+  path: BITSManager/CreateNewJobWindow.xaml.cs
+  blob_sha: 9015e64df24dc26555cc8867352570201d994bd0
+  retrieved: true

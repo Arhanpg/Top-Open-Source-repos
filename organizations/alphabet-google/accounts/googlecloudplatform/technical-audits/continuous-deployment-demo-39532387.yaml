@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:35:55+00:00'
+evidence_fingerprint: 45090452c1333944abad0b21b6f8b67d55e39aa6ef94c6ea553d83adc09a54c5
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/continuous-deployment-demo
+  repository_id: 39532387
+  url: https://github.com/GoogleCloudPlatform/continuous-deployment-demo
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-08-10T21:32:48Z'
+  stars: 63
+  readme_url: https://github.com/GoogleCloudPlatform/continuous-deployment-demo/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9ba06f23f377a0e5af32b58296f21967fa7ca8eb
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - main.py
+  - e2e_test.py
+  - test_main.py
+  repository_tree:
+    status: captured
+    sha: 7bfc6a2e4f0fe8b223132d179e84f68eb9178c0b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo demonstrates how to deploy to Google Cloud from a Travis file and run an end to end test (
+    in e2e_test.py) against a staging environment.
+  why_used: This repo demonstrates how to deploy to Google Cloud from a Travis file and run an end to end test (
+    in e2e_test.py) against a staging environment.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - flask
+    - requests
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, e2e_test.py,
+    test_main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/continuous-deployment-demo/blob/master/README.md
+  path: README.md
+  blob_sha: 9ba06f23f377a0e5af32b58296f21967fa7ca8eb
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: efe1d4d479ea1d441d0376474a5f1dbdcbe362ec
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 2884
+- type: Git tree
+  status: captured
+  sha: 7bfc6a2e4f0fe8b223132d179e84f68eb9178c0b
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: f535c00f938136efdcb276c4e70c28d3b21a1c4d
+  retrieved: true
+- type: source_file
+  path: e2e_test.py
+  blob_sha: ce490d6cc5b32a7d3b233bbbe5abc1909f616890
+  retrieved: true
+- type: source_file
+  path: test_main.py
+  blob_sha: d10df9f0259e659e04b20054381f0a3e897eb1a3
+  retrieved: true

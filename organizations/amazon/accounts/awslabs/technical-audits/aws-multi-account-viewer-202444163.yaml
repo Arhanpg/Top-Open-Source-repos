@@ -1,0 +1,131 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:36:19+00:00'
+evidence_fingerprint: 15c2a548105d710a8b50444fa1380120ac47877e3aed3a36732d7ee74ed9ba50
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-multi-account-viewer
+  repository_id: 202444163
+  url: https://github.com/awslabs/aws-multi-account-viewer
+  description: Serverless app designed for any customer with two or more accounts to view resources across accounts/regions
+    in simple single pane of glass website
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-18T01:51:08Z'
+  stars: 108
+  readme_url: https://github.com/awslabs/aws-multi-account-viewer/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 122fc024945e76a4c9ffc362bb1f89d8c398796f
+  manifest_paths:
+  - Front-End/package.json
+  - Back-End/lambdas/requirements.txt
+  source_files_inspected:
+  - Front-End/src/App.js
+  - Front-End/src/index.js
+  - Front-End/src/components/AmplifyTheme.js
+  - Front-End/src/components/Navigation.js
+  repository_tree:
+    status: captured
+    sha: 30c8ff5cc3f44a1bd95579761bb64eb05dd5ca60
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Serverless app designed for any customer with two or more accounts to view resources/tags across accounts/regions
+    in simple single pane of glass website. It''s split into 2 customizable parts:'
+  why_used: Serverless app designed for any customer with two or more accounts to view resources across accounts/regions
+    in simple single pane of glass website
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Python
+    - Shell
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-amplify
+    - aws-amplify-react
+    - bootstrap
+    - boto3
+    - botocore
+    - datatables.net
+    - docutils
+    - jmespath
+    - jquery
+    - python-dateutil
+    - react
+    - react-bootstrap
+    - react-bootstrap-table
+    - react-bootstrap-table-next
+    - react-bootstrap-table2-filter
+    - react-bootstrap-table2-overlay
+    - react-bootstrap-table2-paginator
+    - react-bootstrap-table2-toolkit
+    - react-dom
+    - react-router-dom
+    - react-scripts
+    - reactstrap
+    - s3transfer
+    - six
+    - urllib3
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Front-End/src/App.js,
+    Front-End/src/index.js, Front-End/src/components/AmplifyTheme.js, Front-End/src/components/Navigation.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-multi-account-viewer/blob/master/README.md
+  path: README.md
+  blob_sha: 122fc024945e76a4c9ffc362bb1f89d8c398796f
+  retrieved: true
+- type: manifest
+  path: Front-End/package.json
+  blob_sha: 787a3c1dae59d749d314697d3dfe290865689054
+  retrieved: true
+- type: manifest
+  path: Back-End/lambdas/requirements.txt
+  blob_sha: c637f9c19afbf6d635d6d19788d6cd377c20f8a9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 83091
+    Python: 49940
+    Shell: 4329
+    HTML: 1726
+    CSS: 308
+- type: Git tree
+  status: captured
+  sha: 30c8ff5cc3f44a1bd95579761bb64eb05dd5ca60
+  truncated: false
+- type: source_file
+  path: Front-End/src/App.js
+  blob_sha: c81d95270c6f9e3a2c949a33fc09a589648dd7d0
+  retrieved: true
+- type: source_file
+  path: Front-End/src/index.js
+  blob_sha: 5501b94ec6cabead08d498a8e86c2d0dd5f60092
+  retrieved: true
+- type: source_file
+  path: Front-End/src/components/AmplifyTheme.js
+  blob_sha: 2fb53aa1bb5d80f7ac9dd25e7866ba2c1b742f2d
+  retrieved: true
+- type: source_file
+  path: Front-End/src/components/Navigation.js
+  blob_sha: b217d92b30ba957a5672fefe834bb16b25cb0749
+  retrieved: true

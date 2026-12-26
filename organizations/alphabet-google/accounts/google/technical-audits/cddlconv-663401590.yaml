@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:28:36+00:00'
+evidence_fingerprint: 96a684b72cf5ab90a1abef5953cdff5a3cb8d5d71979d284a3386f7058042d06
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/cddlconv
+  repository_id: 663401590
+  url: https://github.com/google/cddlconv
+  description: A commandline utility for converting CDDL to various formats.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-07T12:58:14Z'
+  stars: 16
+  readme_url: https://github.com/google/cddlconv/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2b335be43ab25b9b9347b9ebc69625c8b722d34a
+  manifest_paths:
+  - Cargo.toml
+  source_files_inspected:
+  - src/lib.rs
+  - src/main.rs
+  - src/engines.rs
+  - src/engines/typescript.rs
+  repository_tree:
+    status: captured
+    sha: 8317a4969724b1b931b535891026ec0eed1c16a9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A commandline utility for converting CDDL to various formats.
+  why_used: A commandline utility for converting CDDL to various formats.
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - TypeScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - anyhow
+    - cddl
+    - clap
+    - convert_case
+    - insta
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/lib.rs, src/main.rs,
+    src/engines.rs, src/engines/typescript.rs'
+  setup_and_usage:
+  - 'Usage: 1. Clone this repo and cd into it.'
+  - 'Usage: 2. cargo run -- [--format ] path/to/file.cddl'
+  limitations:
+  - 'Limitations: 1. Only TypeScript (--format type-script) and Zod v4 (--format zod) are supported at the moment.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/cddlconv/blob/main/README.md
+  path: README.md
+  blob_sha: 2b335be43ab25b9b9347b9ebc69625c8b722d34a
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: abf2781a695b60add3fdf49fd2d8394df29e838f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 89270
+    TypeScript: 72361
+    Shell: 282
+- type: Git tree
+  status: captured
+  sha: 8317a4969724b1b931b535891026ec0eed1c16a9
+  truncated: false
+- type: source_file
+  path: src/lib.rs
+  blob_sha: ca7e7a75c9e902c77c6711c253c4290833c9bdfe
+  retrieved: true
+- type: source_file
+  path: src/main.rs
+  blob_sha: 738bb7d34471feac95f4f38d67cba257a2fe9337
+  retrieved: true
+- type: source_file
+  path: src/engines.rs
+  blob_sha: 389ac44eee55748bf9706bf0c3c35c0a31425a2b
+  retrieved: true
+- type: source_file
+  path: src/engines/typescript.rs
+  blob_sha: 3dd2e17ef3568435808b1af10b30b0013b7ed97d
+  retrieved: true

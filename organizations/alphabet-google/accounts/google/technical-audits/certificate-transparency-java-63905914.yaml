@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:44:11+00:00'
+evidence_fingerprint: 60c3f470ad143c4d6e16bfbc41c6a1d908ec791029abc891748d8fef3a4e15ce
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/certificate-transparency-java
+  repository_id: 63905914
+  url: https://github.com/google/certificate-transparency-java
+  description: Auditing for TLS certificates, Java code.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-01-20T16:33:33Z'
+  stars: 42
+  readme_url: https://github.com/google/certificate-transparency-java/blob/master/README.md
+  readme_path: README.md
+  readme_sha: fad5917c1c001756f1fd4d23d761534fa0f9bc8d
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/org/certificatetransparency/ctlog/CertificateInfo.java
+  - src/main/java/org/certificatetransparency/ctlog/CertificateTransparencyException.java
+  - src/main/java/org/certificatetransparency/ctlog/comm/HttpInvoker.java
+  - src/main/java/org/certificatetransparency/ctlog/comm/HttpLogClient.java
+  repository_tree:
+    status: captured
+    sha: f55458522a33201f9a1cfe7fe7bca1dbfeb7c9ae
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository is no longer actively maintained. See https://github.com/babylonhealth/certificate-transparency-android
+    for a Java CT client implementation.
+  why_used: Auditing for TLS certificates, Java code.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - bcpkix-jdk15on
+    - bcprov-jdk15on
+    - build-helper-maven-plugin
+    - common-junit48
+    - commons-codec
+    - commons-logging
+    - ctlog
+    - dependency-check-maven
+    - fmt-maven-plugin
+    - guava
+    - hamcrest-core
+    - httpclient
+    - httpcore
+    - json-simple
+    - junit
+    - maven-antrun-plugin
+    - maven-compiler-plugin
+    - maven-dependency-plugin
+    - maven-gpg-plugin
+    - maven-jar-plugin
+    - maven-javadoc-plugin
+    - maven-shade-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - mockito-core
+    - nexus-staging-maven-plugin
+    - os-maven-plugin
+    - protobuf-java
+    - protoc
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/org/certificatetransparency/ctlog/CertificateInfo.java,
+    src/main/java/org/certificatetransparency/ctlog/CertificateTransparencyException.java, src/main/java/org/certificatetransparency/ctlog/comm/HttpInvoker.java,
+    src/main/java/org/certificatetransparency/ctlog/comm/HttpLogClient.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/certificate-transparency-java/blob/master/README.md
+  path: README.md
+  blob_sha: fad5917c1c001756f1fd4d23d761534fa0f9bc8d
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 3ca3fdde6978da5ccf35f6bff1dcb4874c0e3f04
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 128755
+- type: Git tree
+  status: captured
+  sha: f55458522a33201f9a1cfe7fe7bca1dbfeb7c9ae
+  truncated: false
+- type: source_file
+  path: src/main/java/org/certificatetransparency/ctlog/CertificateInfo.java
+  blob_sha: d21481ca2c2ce4a06df2605f17d06376202d6d56
+  retrieved: true
+- type: source_file
+  path: src/main/java/org/certificatetransparency/ctlog/CertificateTransparencyException.java
+  blob_sha: 187063dcad78207d23fc205495acbef7c47f6031
+  retrieved: true
+- type: source_file
+  path: src/main/java/org/certificatetransparency/ctlog/comm/HttpInvoker.java
+  blob_sha: e13761ac7dd40f2bf1243a083311e0ad49a2ab3c
+  retrieved: true
+- type: source_file
+  path: src/main/java/org/certificatetransparency/ctlog/comm/HttpLogClient.java
+  blob_sha: 0e1a19d65419d1f0af4f9bd75124debaa32a1816
+  retrieved: true

@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:22:32+00:00'
+evidence_fingerprint: 5d116665e33428181da30fa60c3adf943eb57436058c0d81dacbf8068f10d199
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/flownet2-pytorch
+  repository_id: 111462767
+  url: https://github.com/NVIDIA/flownet2-pytorch
+  description: 'Pytorch implementation of FlowNet 2.0: Evolution of Optical Flow Estimation with Deep Networks'
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-30T19:34:57Z'
+  stars: 3291
+  readme_url: https://github.com/NVIDIA/flownet2-pytorch/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 484f9a2c108914ad7d3fa6c5a1ffd6ecdedcf523
+  manifest_paths:
+  - Dockerfile
+  - networks/channelnorm_package/setup.py
+  - networks/correlation_package/setup.py
+  - networks/resample2d_package/setup.py
+  source_files_inspected:
+  - main.py
+  - convert.py
+  - datasets.py
+  repository_tree:
+    status: captured
+    sha: b7c1411eaa6518e5b346d2c863a01d9f70604093
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Pytorch implementation of FlowNet 2.0: Evolution of Optical Flow Estimation with Deep Networks.'
+  why_used: 'Pytorch implementation of FlowNet 2.0: Evolution of Optical Flow Estimation with Deep Networks'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Cuda
+    - C++
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, __init__.py,
+    convert.py, datasets.py'
+  setup_and_usage:
+  - 'Installation: # get flownet2-pytorch source'
+  - 'Installation: git clone https://github.com/NVIDIA/flownet2-pytorch.git'
+  - 'Installation: # install custom layers'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/flownet2-pytorch/blob/master/README.md
+  path: README.md
+  blob_sha: 484f9a2c108914ad7d3fa6c5a1ffd6ecdedcf523
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: ff33db061be2349e72f3f9e4e32ed2745352d47a
+  retrieved: true
+- type: manifest
+  path: networks/channelnorm_package/setup.py
+  blob_sha: 5b9e86a4c9e60d43728fe477a06547d7a60910bd
+  retrieved: true
+- type: manifest
+  path: networks/correlation_package/setup.py
+  blob_sha: 48b7d73a5ff579a2bff83e9153452fcc7992eac9
+  retrieved: true
+- type: manifest
+  path: networks/resample2d_package/setup.py
+  blob_sha: bbedb25568962c6c19ac700822c368abecd6a5b0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 109415
+    Cuda: 41111
+    C++: 8185
+    Shell: 2485
+    Dockerfile: 1276
+- type: Git tree
+  status: captured
+  sha: b7c1411eaa6518e5b346d2c863a01d9f70604093
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: e17fae2455d0d35cb9a4f2ece9441b58b7cb4c9a
+  retrieved: true
+- type: source_file
+  path: __init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: convert.py
+  blob_sha: c91b7e7996c16e282234396a513b145b5c975a27
+  retrieved: true
+- type: source_file
+  path: datasets.py
+  blob_sha: ebb7bcc9074722f9a308e805dc13ffe1ca3b9f21
+  retrieved: true

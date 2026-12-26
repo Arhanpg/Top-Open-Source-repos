@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:43:39+00:00'
+evidence_fingerprint: f754bad6cb6d62d7d66fe427793131facdd8559b23d4699b861f19c2eae2fa5f
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/NetworkMonitoring
+  repository_id: 53154185
+  url: https://github.com/Azure/NetworkMonitoring
+  description: Open source Azure network monitoring tools repository.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-03-26T16:00:11Z'
+  stars: 114
+  readme_url: https://github.com/Azure/NetworkMonitoring/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3ab814e49dd0ab69ee77198e7fb4723756c95990
+  manifest_paths: []
+  source_files_inspected:
+  - AzureCT/Linux/glp.sh
+  - AzureCT/ServerSide/DisplayAvailability.js
+  - AzureCT/ServerSide/jquery.js
+  repository_tree:
+    status: captured
+    sha: 28925ee0cc49375cd47b157c7f1d2e5ef5ca087f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Azure / NetworkMonitoring** is a repository for open source Azure network monitoring tools. Each tool
+    or collection of tools lives in a folder under the main NetworkMonitoring repo.'
+  why_used: Open source Azure network monitoring tools repository.
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    - JavaScript
+    - Shell
+    - ASP.NET
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: AzureCT/Linux/glp.sh,
+    AzureCT/ServerSide/DisplayAvailability.js, AzureCT/ServerSide/jquery.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/NetworkMonitoring/blob/main/README.md
+  path: README.md
+  blob_sha: 3ab814e49dd0ab69ee77198e7fb4723756c95990
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 64270
+    JavaScript: 19225
+    Shell: 7569
+    ASP.NET: 3420
+    HTML: 2672
+    CSS: 2171
+- type: Git tree
+  status: captured
+  sha: 28925ee0cc49375cd47b157c7f1d2e5ef5ca087f
+  truncated: false
+- type: source_file
+  path: AzureCT/Linux/glp.sh
+  blob_sha: 6b0f03bb76aeb53854f959004f555d5ce9a837dc
+  retrieved: true
+- type: source_file
+  path: AzureCT/ServerSide/DisplayAvailability.js
+  blob_sha: ce9dde89b2aeed40e52cfe25ea7ad52ce66329f0
+  retrieved: true
+- type: source_file
+  path: AzureCT/ServerSide/jquery.js
+  blob_sha: 49990d6e14503798f142dcb0d5b23cb0c8f80244
+  retrieved: true

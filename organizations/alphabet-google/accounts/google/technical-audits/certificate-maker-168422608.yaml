@@ -1,0 +1,123 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:39:23+00:00'
+evidence_fingerprint: 5a045046029b898d98beac61fa01c281a5fe5d1beaf05a38d6dec05741df5c2a
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/certificate-maker
+  repository_id: 168422608
+  url: https://github.com/google/certificate-maker
+  description: An experimental tool for turning HTML templates into PDF files.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-03-03T13:59:01Z'
+  stars: 128
+  readme_url: https://github.com/google/certificate-maker/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 2e1b031b0fbc6c1255fa5cac32b92a98a9a7946a
+  manifest_paths:
+  - Dockerfile
+  - package.json
+  source_files_inspected:
+  - index.js
+  - data_source.js
+  - file_generator.js
+  - google_client.js
+  repository_tree:
+    status: captured
+    sha: 1803a307b4938e9e54886e8a0f99af3577a1729e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Certificate Maker is an experimental tool for turning HTML templates into PDF files. It pulls data from
+    a CSV or Google Sheet, updates the data source with references to the generated PDF files, and optionally uploads
+    the PDF files to Google Drive.
+  why_used: An experimental tool for turning HTML templates into PDF files.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Shell
+    - HTML
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - camelcase
+    - commander
+    - csv
+    - googleapis
+    - he
+    - npm
+    - nunjucks
+    - puppeteer
+    - puppeteer-core
+    - sanitize-filename
+    - yaml
+    - yarn
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: index.js, data_source.js,
+    file_generator.js, google_client.js'
+  setup_and_usage:
+  - 'Getting Started: If things are setup properly, you should be able to run the following command'
+  - 'Getting Started: ./index.js --csv_file docs/example.csv --no-upload'
+  - 'Getting Started: After you''ve configured Certificate Maker to connect with Google Drive, you can'
+  - 'Getting Started: issue commands such as:'
+  - 'Getting Started: ./index.js --google_sheet_id [...] --worksheet [...] --google_folder_id [...]'
+  - 'Getting Started: Once things are running, you can experiment with creating templates, and'
+  - 'Getting Started: adjusting configuration files!'
+  - 'Installation on Mac OS X: 1. Clone the repository into your local environment: git clone'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/certificate-maker/blob/master/README.md
+  path: README.md
+  blob_sha: 2e1b031b0fbc6c1255fa5cac32b92a98a9a7946a
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 3b0ce4f6314c2e5e1de1c4c17dbd9c310e5c646a
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: d6f7520d0efc3992a610273477be6035a295ff13
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 28203
+    Shell: 4378
+    HTML: 3674
+    Dockerfile: 253
+- type: Git tree
+  status: captured
+  sha: 1803a307b4938e9e54886e8a0f99af3577a1729e
+  truncated: false
+- type: source_file
+  path: index.js
+  blob_sha: b39fa7eb292d2dc506b480d2472084610f15b65b
+  retrieved: true
+- type: source_file
+  path: data_source.js
+  blob_sha: 1271b4d833cd14f5b2e6b4202246ffb9a2b144c6
+  retrieved: true
+- type: source_file
+  path: file_generator.js
+  blob_sha: 974eb64325cd4603e19a36f068bff9ed05f5321b
+  retrieved: true
+- type: source_file
+  path: google_client.js
+  blob_sha: 3c68513371086bddc56a622c97c4bf652ba01e0a
+  retrieved: true

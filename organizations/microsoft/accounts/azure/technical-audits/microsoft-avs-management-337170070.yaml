@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:25:40+00:00'
+evidence_fingerprint: dd9429a3fc3978ea476b7608cb10f56a711c91ede1dbdeb790da50acab1a7295
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Microsoft.AVS.Management
+  repository_id: 337170070
+  url: https://github.com/Azure/Microsoft.AVS.Management
+  description: AVS PowerCLI based Automation Tools for Administrators
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-15T01:34:27Z'
+  stars: 13
+  readme_url: https://github.com/Azure/Microsoft.AVS.Management/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cf155486e2d9dfaa1c58c6692a5583b5c3126af0
+  manifest_paths: []
+  source_files_inspected:
+  - samples/basic/Program.cs
+  - samples/reactive/fn/eventHandlers.cs
+  - samples/reactive/fn/fn.cs
+  - samples/reactive/fn/program.cs
+  repository_tree:
+    status: captured
+    sha: bd9e7d76dc23d852adeaa6d9da2fc1864d6edd32
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Azure VMware Solution - Powershell Functions for Administration of private VMware datacenters on Azure.
+  why_used: AVS PowerCLI based Automation Tools for Administrators
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: samples/basic/Program.cs,
+    samples/reactive/fn/eventHandlers.cs, samples/reactive/fn/fn.cs, samples/reactive/fn/program.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Microsoft.AVS.Management/blob/main/README.md
+  path: README.md
+  blob_sha: cf155486e2d9dfaa1c58c6692a5583b5c3126af0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 1033573
+- type: Git tree
+  status: captured
+  sha: bd9e7d76dc23d852adeaa6d9da2fc1864d6edd32
+  truncated: false
+- type: source_file
+  path: samples/basic/Program.cs
+  blob_sha: 2ed79ac38097e24886ed5e3c934304d857fd6621
+  retrieved: true
+- type: source_file
+  path: samples/reactive/fn/eventHandlers.cs
+  blob_sha: e29f5b735f1726df22d879b599210ba95024de2f
+  retrieved: true
+- type: source_file
+  path: samples/reactive/fn/fn.cs
+  blob_sha: 13ce598a479ac92c21d9f19229e85fa835b25033
+  retrieved: true
+- type: source_file
+  path: samples/reactive/fn/program.cs
+  blob_sha: 41cbd9160023219c5881e246e8e667ef084bd96e
+  retrieved: true

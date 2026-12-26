@@ -1,0 +1,266 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:30:20+00:00'
+evidence_fingerprint: 2db06c69bfc7a6e3f12a8061333f924108923c6c544a62c7b6ac56380c8630aa
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-media-replay-engine
+  repository_id: 429563291
+  url: https://github.com/awslabs/aws-media-replay-engine
+  description: Media Replay Engine (MRE) is a framework to build automated video clipping and replay (highlight)
+    generation pipelines for live and video-on-demand content.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-13T20:09:26Z'
+  stars: 115
+  readme_url: https://github.com/awslabs/aws-media-replay-engine/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 016ccf52b8528b417c4be8edfd2d79a921315c6a
+  manifest_paths:
+  - tests/requirements.txt
+  - deployment/lambda_layer_factory/Dockerfile
+  - docs/source/requirements.txt
+  - source/frontend/package.json
+  - source/gateway/requirements.txt
+  - source/shared/requirements.txt
+  source_files_inspected:
+  - samples/source/mre-fan-experience-frontend/src/App.js
+  - samples/source/mre-fan-experience-frontend/src/index.js
+  - samples/source/mre-live-news-segmenter/ui/src/api/index.ts
+  - samples/source/mre-live-news-segmenter/ui/src/components/BaseAccordion/index.ts
+  repository_tree:
+    status: captured
+    sha: 0ec6993208a536b937c748c30c7f59942467d64c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Media Replay Engine (MRE) is a framework for building automated video clipping and replay (highlight)
+    generation pipelines using AWS services for live and video-on-demand (VOD) content. With MRE, you can focus
+    on building the business logic around video clipping without worrying about pipeline orchestration, data movement
+    and persistence.
+  why_used: Media Replay Engine (MRE) is a framework to build automated video clipping and replay (highlight) generation
+    pipelines for live and video-on-demand content.
+  core_features:
+  - name: Event Data Export - Within Amazon EventBridge, enable the rule named **aws-mre-data-exporter-MREEventDataExportRule**
+    description: Event Data Export - Within Amazon EventBridge, enable the rule named **aws-mre-data-exporter-MREEventDataExportRule**
+    evidence:
+    - README.md#Enabling Optional Data Export Features
+  - name: EDL Export - Within Amazon EventBridge, enable the rule named **aws-mre-clip-generation-MREEventEndRule**
+    description: EDL Export - Within Amazon EventBridge, enable the rule named **aws-mre-clip-generation-MREEventEndRule**
+    evidence:
+    - README.md#Enabling Optional Data Export Features
+  technology_stack:
+    languages:
+    - Python
+    - JavaScript
+    - Shell
+    - CSS
+    - HTML
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-crypto/sha256-js'
+    - '@aws-sdk/protocol-http'
+    - '@aws-sdk/signature-v4'
+    - '@babel/plugin-proposal-private-property-in-object'
+    - '@emotion/react'
+    - '@emotion/styled'
+    - '@material-ui/core'
+    - '@material-ui/icons'
+    - '@material-ui/lab'
+    - '@tanstack/react-query'
+    - Babel
+    - Jinja2
+    - MarkupSafe
+    - PyJWT
+    - PyYAML
+    - Pygments
+    - Sphinx
+    - WebOb
+    - WebTest
+    - ajv
+    - alabaster
+    - attrs
+    - autodoc
+    - aws-amplify
+    - aws-cdk-lib
+    - aws-cdk.asset-awscli-v1
+    - aws-cdk.asset-kubectl-v20
+    - aws-cdk.asset-node-proxy-agent-v5
+    - aws-cloudfront-sign
+    - aws-lambda-powertools
+    - beautifulsoup4
+    - blessed
+    - boto3
+    - botocore
+    - cattrs
+    - cdk-nag
+    - certifi
+    - chalice
+    - chalicedoc
+    - charset-normalizer
+    - click
+    - clsx
+    - constructs
+    - decorator
+    - docutils
+    - execnet
+    - filelock
+    - history
+    - idna
+    - imagesize
+    - importlib-resources
+    - iniconfig
+    - inquirer
+    - jmespath
+    - jsii
+    - jsonschema
+    - lodash
+    - material-ui
+    - moment
+    - moment-duration-format
+    - opensearch-py
+    - packaging
+    - pluggy
+    - protocol-http
+    - publication
+    - py
+    - pyasn1
+    - pyrsistent
+    - pytest
+    - pytest-html
+    - pytest-metadata
+    - pytest-mock
+    - pytest-xdist
+    - python-dateutil
+    - python-editor
+    - randomcolor
+    - react
+    - react-datetime-picker
+    - react-diff-viewer
+    - react-dom
+    - react-hls-player
+    - react-player
+    - react-router-dom
+    - react-scripts
+    - readchar
+    - recharts
+    - requests
+    - requests-aws4auth
+    - rsa
+    - s3transfer
+    - signature-v4
+    - six
+    - snowballstemmer
+    - soupsieve
+    - sphinxcontrib-applehelp
+    - sphinxcontrib-devhelp
+    - sphinxcontrib-htmlhelp
+    - sphinxcontrib-jsmath
+    - sphinxcontrib-qthelp
+    - sphinxcontrib-serializinghtml
+    - typeguard
+    - typing_extensions
+    - urllib3
+    - uuid
+    - waitress
+    - wcwidth
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: samples/source/mre-fan-experience-frontend/src/App.js,
+    samples/source/mre-fan-experience-frontend/src/index.js, samples/source/mre-live-news-segmenter/ui/src/api/index.ts,
+    samples/source/mre-live-news-segmenter/ui/src/components/BaseAccordion/index.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security: MRE uses AWS_IAM to authorize REST API requests for both the Control and Data planes. The following
+    screenshot shows how to test authentication to the MRE Control plane API using Postman. Be sure to specify the
+    AccessKey and SecretKey for your own AWS environment.'
+  - 'Improve HTTPS viewer connection security: The CloudFront distribution deployed by MRE allows for SSLv3 or TLSv1
+    for HTTPS viewer connections.'
+  - 'Improve HTTPS viewer connection security: However, it is recommended that customers help protect viewer connections
+    by specifying a viewer certificate that enforces a minimum of TLSv1.2 in the security policy. In order to enforce
+    TLSv1.2 in the security policy, update the Cloudfront Distribution by specifying a CNAME and the location of
+    the SSL/TLS certificate. For more information on this'
+  - 'Limitations: * While MRE deploys all the relevant AWS resources to facilitate automated video clipping and
+    replay generation pipelines, you are still responsible for managing the service limits of those AWS resources
+    via either AWS Service Quotas or AWS Support Center.'
+  - 'Limitations: * MRE currently uses a custom resource provider (based on Lambda) to work around a known AWS CDK
+    limitation ( ) by creating the DynamoDB GSIs programmatically and polling them periodically to know when they
+    become active. As of today, the custom resource provider in CDK has a maximum timeout limit of 2 hours and in
+    some cases where the PluginResult'
+  - 'Limitations: * Delete old and unwanted Events via the MRE Frontend or DELETE /event/{name}/program/{program}
+    Controlplane API.'
+  - 'Limitations: * Backup existing PluginResult table, purge it, rerun the MRE installer, and then restore the
+    data from backup.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-media-replay-engine/blob/main/README.md
+  path: README.md
+  blob_sha: 016ccf52b8528b417c4be8edfd2d79a921315c6a
+  retrieved: true
+- type: manifest
+  path: tests/requirements.txt
+  blob_sha: b8bb70462cee135693113b135489c32d4c7f4dee
+  retrieved: true
+- type: manifest
+  path: deployment/lambda_layer_factory/Dockerfile
+  blob_sha: 45dc0a15fcc78c38735bb7098bf4a971c64410ed
+  retrieved: true
+- type: manifest
+  path: docs/source/requirements.txt
+  blob_sha: 5878874802107ce1982cf609eedc26e971c0f363
+  retrieved: true
+- type: manifest
+  path: source/frontend/package.json
+  blob_sha: 6a872030214971565e67feeac210db6feb0a8962
+  retrieved: true
+- type: manifest
+  path: source/gateway/requirements.txt
+  blob_sha: 5bf7a9c98396b6a961a885a24da70d80c00a37e9
+  retrieved: true
+- type: manifest
+  path: source/shared/requirements.txt
+  blob_sha: 4799beaa3c4df447b040d5eb2a3305e175e4257b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1710963
+    JavaScript: 598771
+    Shell: 69296
+    CSS: 6037
+    HTML: 2319
+    Dockerfile: 1648
+- type: Git tree
+  status: captured
+  sha: 0ec6993208a536b937c748c30c7f59942467d64c
+  truncated: false
+- type: source_file
+  path: samples/source/mre-fan-experience-frontend/src/App.js
+  blob_sha: 4db627ceb03a6f28bad54bbd1b45dab094fe1893
+  retrieved: true
+- type: source_file
+  path: samples/source/mre-fan-experience-frontend/src/index.js
+  blob_sha: 7be11bbb05265639b40eb03d3c035fe952f52ae7
+  retrieved: true
+- type: source_file
+  path: samples/source/mre-live-news-segmenter/ui/src/api/index.ts
+  blob_sha: 64d95886d77e7698b3358efac116ed3bdcbd16d2
+  retrieved: true
+- type: source_file
+  path: samples/source/mre-live-news-segmenter/ui/src/components/BaseAccordion/index.ts
+  blob_sha: efb81ead639027dbe7898247181001823597640f
+  retrieved: true

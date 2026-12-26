@@ -1,0 +1,314 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:43:32+00:00'
+evidence_fingerprint: 6514b78c5613eba6e2960dff05f5052dbb59e84948e619cea860cb2ee5a96b8e
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-orbit-workbench
+  repository_id: 302433568
+  url: https://github.com/awslabs/aws-orbit-workbench
+  description: A Data Platform built for AWS, powered by Kubernetes.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-24T13:47:33Z'
+  stars: 146
+  readme_url: https://github.com/awslabs/aws-orbit-workbench/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b17f7f4c68f30be692e33b0e684713900958cf07
+  manifest_paths:
+  - cli/pyproject.toml
+  - cli/requirements.txt
+  - cli/setup.py
+  - jupyterlab_orbit/package.json
+  - jupyterlab_orbit/pyproject.toml
+  - jupyterlab_orbit/requirements.txt
+  source_files_inspected:
+  - images/orbit-controller/src/orbit_controller/server.py
+  - jupyterlab_orbit/src/index.ts
+  - cli/aws_orbit/__main__.py
+  - jupyterlab_orbit/style/index.js
+  repository_tree:
+    status: captured
+    sha: 99f99bcfd2c1b948bae7e661a13fca137c5b3dcd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS Orbit Workbench is currently archived and is accessible via READ-ONLY means.
+  why_used: A Data Platform built for AWS, powered by Kubernetes.
+  core_features:
+  - name: Collaborative Team Spaces
+    description: Collaborative Team Spaces
+    evidence:
+    - README.md#Feature List **
+  - name: Isolated Team spaces with pre-provisioned access to data sources
+    description: Isolated Team spaces with pre-provisioned access to data sources
+    evidence:
+    - README.md#Feature List **
+  - name: Team isolation enforced by EKS Namespace as well as AWS constructs such as security groups and roles
+    description: Team isolation enforced by EKS Namespace as well as AWS constructs such as security groups and
+      roles
+    evidence:
+    - README.md#Feature List **
+  - name: Shared file system between team users via EFS
+    description: Shared file system between team users via EFS
+    evidence:
+    - README.md#Feature List **
+  - name: Scratch shared space for your team only on S3 with defined expiration time
+    description: Scratch shared space for your team only on S3 with defined expiration time
+    evidence:
+    - README.md#Feature List **
+  - name: Jupyter Plugin to support users with Kubernetes (Jobs, Pods, Volumes and more )
+    description: Jupyter Plugin to support users with Kubernetes (Jobs, Pods, Volumes and more )
+    evidence:
+    - README.md#Feature List **
+  - name: Build your own docker image using Orbit CLI on a remote AWS codebuild and into ECR Repository
+    description: Build your own docker image using Orbit CLI on a remote AWS codebuild and into ECR Repository
+    evidence:
+    - README.md#Feature List **
+  - name: Support for GPU Node pools
+    description: Support for GPU Node pools
+    evidence:
+    - README.md#Feature List **
+  - name: Support Dockers with GPU drivers for use of PyTorch, TensorFlow, and others
+    description: Support Dockers with GPU drivers for use of PyTorch, TensorFlow, and others
+    evidence:
+    - README.md#Feature List **
+  - name: Shared node pools for all teams with storage isolation
+    description: Shared node pools for all teams with storage isolation
+    evidence:
+    - README.md#Feature List **
+  - name: Auto-Scaling EKS Node pools (coming soon)
+    description: Auto-Scaling EKS Node pools (coming soon)
+    evidence:
+    - README.md#Feature List **
+  - name: Jupyter Hub integration with SSO Providers via Cognito
+    description: Jupyter Hub integration with SSO Providers via Cognito
+    evidence:
+    - README.md#Feature List **
+  - name: Ability to map SSO Group to a team to control authentication
+    description: Ability to map SSO Group to a team to control authentication
+    evidence:
+    - README.md#Feature List **
+  - name: Deployment of all AWS and EKS resources via a simple declarative manifest
+    description: Deployment of all AWS and EKS resources via a simple declarative manifest
+    evidence:
+    - README.md#Feature List **
+  - name: Ability to add and remove teams dynamically
+    description: Ability to add and remove teams dynamically
+    evidence:
+    - README.md#Feature List **
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - Shell
+    - Smarty
+    - Dockerfile
+    - Jupyter Notebook
+    - HTML
+    - CSS
+    - Mustache
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@ant-design/icons'
+    - '@jupyterlab/application'
+    - '@jupyterlab/builder'
+    - '@jupyterlab/coreutils'
+    - '@jupyterlab/launcher'
+    - '@jupyterlab/mainmenu'
+    - '@jupyterlab/services'
+    - '@jupyterlab/ui-components'
+    - '@langleyfoxall/react-dynamic-data-table'
+    - '@types/uuid'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - antd
+    - anyio
+    - appnope
+    - argon2-cffi
+    - attrs
+    - axios
+    - babel
+    - backcall
+    - bleach
+    - boto3
+    - botocore
+    - cachetools
+    - certifi
+    - cffi
+    - cfn-flip
+    - charset-normalizer
+    - click
+    - debugpy
+    - decorator
+    - defusedxml
+    - entrypoints
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-prettier
+    - google-auth
+    - idna
+    - importlib-resources
+    - ipykernel
+    - ipython
+    - ipython-genutils
+    - jedi
+    - jinja2
+    - jmespath
+    - json5
+    - jsonpath-ng
+    - jsonschema
+    - jupyter-client
+    - jupyter-core
+    - jupyter-server
+    - jupyterlab
+    - jupyterlab-pygments
+    - jupyterlab-server
+    - kubernetes
+    - markupsafe
+    - marshmallow
+    - marshmallow-dataclass
+    - marshmallow-enum
+    - matplotlib-inline
+    - mistune
+    - mkdirp
+    - mypy-extensions
+    - nbclassic
+    - nbclient
+    - nbconvert
+    - nbformat
+    - nest-asyncio
+    - notebook
+    - npm-run-all
+    - oauthlib
+    - packaging
+    - pandocfilters
+    - parso
+    - pexpect
+    - pickleshare
+    - ply
+    - prettier
+    - prometheus-client
+    - prompt-toolkit
+    - ptyprocess
+    - pyasn1
+    - pyasn1-modules
+    - pycparser
+    - pygments
+    - pyparsing
+    - pyrsistent
+    - python-dateutil
+    - python-slugify
+    - pytz
+    - pyyaml
+    - pyyaml-include
+    - pyzmq
+    - react-json-view
+    - react-table
+    - requests
+    - requests-oauthlib
+    - rimraf
+    - rsa
+    - s3transfer
+    - send2trash
+    - six
+    - sniffio
+    - terminado
+    - testpath
+    - text-unidecode
+    - tornado
+    - tqdm
+    - traitlets
+    - typeguard
+    - typescript
+    - typing-extensions
+    - typing-inspect
+    - urllib3
+    - uuid
+    - wcwidth
+    - webencodings
+    - websocket-client
+    - zipp
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: images/orbit-controller/src/orbit_controller/server.py,
+    jupyterlab_orbit/src/index.ts, cli/aws_orbit/__main__.py, jupyterlab_orbit/style/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-orbit-workbench/blob/main/README.md
+  path: README.md
+  blob_sha: b17f7f4c68f30be692e33b0e684713900958cf07
+  retrieved: true
+- type: manifest
+  path: cli/pyproject.toml
+  blob_sha: 9f06f908499bf33a76417bc29a253c5e192bf854
+  retrieved: true
+- type: manifest
+  path: cli/requirements.txt
+  blob_sha: bf1e9c3023a8026c65760fc1f8a44d6de12019cb
+  retrieved: true
+- type: manifest
+  path: cli/setup.py
+  blob_sha: 6fa00817b5bb6429b2e64555426823efd03206ff
+  retrieved: true
+- type: manifest
+  path: jupyterlab_orbit/package.json
+  blob_sha: 9674bc0193db020a5a624ebb7ccbf3c315dc54fb
+  retrieved: true
+- type: manifest
+  path: jupyterlab_orbit/pyproject.toml
+  blob_sha: 5f536843d5575862fee9850f1b9c35e70f8b1364
+  retrieved: true
+- type: manifest
+  path: jupyterlab_orbit/requirements.txt
+  blob_sha: 3dd8b581e421fe5569e3d3e7bb258d6cca5095b5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1081063
+    TypeScript: 98982
+    Shell: 65036
+    Smarty: 15487
+    Dockerfile: 9755
+    Jupyter Notebook: 8078
+    HTML: 7298
+    CSS: 2898
+    Mustache: 2130
+    JavaScript: 968
+- type: Git tree
+  status: captured
+  sha: 99f99bcfd2c1b948bae7e661a13fca137c5b3dcd
+  truncated: false
+- type: source_file
+  path: images/orbit-controller/src/orbit_controller/server.py
+  blob_sha: 21d308b7dc533bd8ff32d42deef7cff66fff6520
+  retrieved: true
+- type: source_file
+  path: jupyterlab_orbit/src/index.ts
+  blob_sha: be6467f1b9512ae0c422412826297d37927ed2c6
+  retrieved: true
+- type: source_file
+  path: cli/aws_orbit/__main__.py
+  blob_sha: 9ede7cedcfbe1581609f0217244039a186547a53
+  retrieved: true
+- type: source_file
+  path: jupyterlab_orbit/style/index.js
+  blob_sha: a028a76408bf46181259249b2e15e14a9bbdf7f1
+  retrieved: true

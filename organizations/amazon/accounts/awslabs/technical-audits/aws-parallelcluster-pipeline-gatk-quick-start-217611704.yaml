@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:44:43+00:00'
+evidence_fingerprint: a99e727c96ef998d49797a480cab505ae4e031f488e1ece1294c9b3c7912be06
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-parallelcluster-pipeline-gatk-quick-start
+  repository_id: 217611704
+  url: https://github.com/awslabs/aws-parallelcluster-pipeline-gatk-quick-start
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-03-06T13:48:25Z'
+  stars: 15
+  readme_url: https://github.com/awslabs/aws-parallelcluster-pipeline-gatk-quick-start/blob/master/README.md
+  readme_path: README.md
+  readme_sha: af2eb26d045973818b5c53b543d664c23bdd160f
+  manifest_paths: []
+  source_files_inspected:
+  - AMI/alinux.sh
+  - AMI/ubuntu.sh
+  - example/shell/command.sh
+  - example/shell/run.sh
+  repository_tree:
+    status: captured
+    sha: 71adb560b5726f145415e5f46bd82e05a43efdb8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '***相关基本介绍请参考Parallelcluster官方博客.***'
+  why_used: '***相关基本介绍请参考Parallelcluster官方博客.***'
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Nextflow
+    - WDL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: AMI/alinux.sh, AMI/ubuntu.sh,
+    example/shell/command.sh, example/shell/run.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-parallelcluster-pipeline-gatk-quick-start/blob/master/README.md
+  path: README.md
+  blob_sha: af2eb26d045973818b5c53b543d664c23bdd160f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 14610
+    Nextflow: 4290
+    WDL: 3995
+- type: Git tree
+  status: captured
+  sha: 71adb560b5726f145415e5f46bd82e05a43efdb8
+  truncated: false
+- type: source_file
+  path: AMI/alinux.sh
+  blob_sha: 91dee0465dd950b57264170c2a4613aed190d79a
+  retrieved: true
+- type: source_file
+  path: AMI/ubuntu.sh
+  blob_sha: 26c51e842d5d3033c1dcd8e39b4cbfee4054cd2a
+  retrieved: true
+- type: source_file
+  path: example/shell/command.sh
+  blob_sha: ae690b5f6cc34bf9c6a8a6caf14eb567d4b9f772
+  retrieved: true
+- type: source_file
+  path: example/shell/run.sh
+  blob_sha: 712006cce91020bfabb56bbc2f85de79b62221ef
+  retrieved: true

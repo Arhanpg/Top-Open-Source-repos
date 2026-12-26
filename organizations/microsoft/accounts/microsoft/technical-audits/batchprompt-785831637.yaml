@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:36:35+00:00'
+evidence_fingerprint: df2c2aeddbacbf39576fe14f62519747d894d754864bda6741766643c14e2b42
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BatchPrompt
+  repository_id: 785831637
+  url: https://github.com/microsoft/BatchPrompt
+  description: 'BatchPrompt: Accomplish more with less (paper link: https://arxiv.org/pdf/2309.00384.pdf)'
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-02T05:05:05Z'
+  stars: 7
+  readme_url: https://github.com/microsoft/BatchPrompt/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 411f0706eb756a2a1c9fb1559a22c68d66c708c1
+  manifest_paths: []
+  source_files_inspected:
+  - adaptive_batch_run.py
+  - gpt_inference.py
+  - gpt_model.py
+  - rte/run_full.sh
+  repository_tree:
+    status: captured
+    sha: 4d3ca46fb7cbe382f360ce21cad248ef5ea6a85c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo saves the code for BatchPrompt Project. Paper link:https://arxiv.org/abs/2309.00384#.
+  why_used: 'BatchPrompt: Accomplish more with less (paper link: https://arxiv.org/pdf/2309.00384.pdf)'
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: adaptive_batch_run.py,
+    gpt_inference.py, gpt_model.py, rte/run_full.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BatchPrompt/blob/main/README.md
+  path: README.md
+  blob_sha: 411f0706eb756a2a1c9fb1559a22c68d66c708c1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 473500
+    Python: 30820
+    Shell: 3754
+- type: Git tree
+  status: captured
+  sha: 4d3ca46fb7cbe382f360ce21cad248ef5ea6a85c
+  truncated: false
+- type: source_file
+  path: adaptive_batch_run.py
+  blob_sha: afb34249d027994004269f58978bfe4a5602f0d0
+  retrieved: true
+- type: source_file
+  path: gpt_inference.py
+  blob_sha: 0fd7484b6ace99f4e3413e9748e5de457cb8b026
+  retrieved: true
+- type: source_file
+  path: gpt_model.py
+  blob_sha: 2082dcf2b8b23ccc3f61b4a207901435629ebac8
+  retrieved: true
+- type: source_file
+  path: rte/run_full.sh
+  blob_sha: 17f233a129df5d7d7df0e2ee1b18b07409d4c666
+  retrieved: true

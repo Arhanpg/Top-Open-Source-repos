@@ -1,0 +1,179 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:36:04+00:00'
+evidence_fingerprint: 99f337b1c77da7d7cdb9d1c8f45695e469b9dd53c8c51cad85366bf48f42df6a
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/codecatalyst-blueprints
+  repository_id: 425037137
+  url: https://github.com/aws/codecatalyst-blueprints
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-01T19:48:56Z'
+  stars: 57
+  readme_url: https://github.com/aws/codecatalyst-blueprints/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b0560e3fcbed46180c954f05ae1398a80cfdb218
+  manifest_paths:
+  - package.json
+  - .yarn/sdks/eslint/package.json
+  - .yarn/sdks/typescript/package.json
+  - packages/blueprints/blueprint-builder/package.json
+  - packages/blueprints/blueprint/package.json
+  - packages/blueprints/gen-ai-chatbot/package.json
+  source_files_inspected:
+  - packages/blueprints/blueprint-builder/src/index.ts
+  - packages/blueprints/blueprint-builder/static-assets/standard-blueprint/src/index.ts
+  - packages/blueprints/blueprint/src/index.ts
+  - packages/blueprints/gen-ai-chatbot/src/index.ts
+  repository_tree:
+    status: captured
+    sha: 7ac1ba0efdd8dc14b05d22c300d4cf42d2d6c0ee
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS official Blueprints documentation and Wiki
+  why_used: AWS official Blueprints documentation and Wiki
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    - JavaScript
+    - Java
+    - Jupyter Notebook
+    - Shell
+    - Dockerfile
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@amazon-codecatalyst/blueprint-component.dev-environments'
+    - '@amazon-codecatalyst/blueprint-component.environments'
+    - '@amazon-codecatalyst/blueprint-component.issues'
+    - '@amazon-codecatalyst/blueprint-component.source-repositories'
+    - '@amazon-codecatalyst/blueprint-component.workflows'
+    - '@amazon-codecatalyst/blueprint-util.cli'
+    - '@amazon-codecatalyst/blueprint-util.projen-blueprint'
+    - '@amazon-codecatalyst/blueprints.blueprint'
+    - '@esbuild/linux-x64'
+    - '@types/diff-match-patch'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - camelcase
+    - decamelize
+    - diff-match-patch
+    - eslint
+    - eslint-config-airbnb
+    - eslint-config-node
+    - eslint-config-prettier
+    - eslint-import-resolver-node
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - eslint-plugin-jsx-a11y
+    - eslint-plugin-node
+    - eslint-plugin-prettier
+    - eslint-plugin-react
+    - eslint-plugin-react-hooks
+    - globule
+    - husky
+    - ipaddr.js
+    - jest
+    - jest-junit
+    - npm-check-updates
+    - prettier
+    - pretty-quick
+    - projen
+    - semver
+    - standard-version
+    - ts-jest
+    - ts-loader
+    - ts-node
+    - typescript
+    - webpack
+    - webpack-cli
+    - yaml
+    - yargs
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/blueprints/blueprint-builder/src/index.ts,
+    packages/blueprints/blueprint-builder/static-assets/standard-blueprint/src/index.ts, packages/blueprints/blueprint/src/index.ts,
+    packages/blueprints/gen-ai-chatbot/src/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/codecatalyst-blueprints/blob/main/README.md
+  path: README.md
+  blob_sha: b0560e3fcbed46180c954f05ae1398a80cfdb218
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 8ec87b01f2b19497842ce4bb3be224eab49afc64
+  retrieved: true
+- type: manifest
+  path: .yarn/sdks/eslint/package.json
+  blob_sha: 744a77321030e70effd7920451b1a395971435c8
+  retrieved: true
+- type: manifest
+  path: .yarn/sdks/typescript/package.json
+  blob_sha: 03b3aa3d0579b1dbeaa8baa64295f7cf1c6f4d62
+  retrieved: true
+- type: manifest
+  path: packages/blueprints/blueprint-builder/package.json
+  blob_sha: abb1f9276f634e9d767cb36dd454810245aa7164
+  retrieved: true
+- type: manifest
+  path: packages/blueprints/blueprint/package.json
+  blob_sha: 96dedc8ea6217d249adc481760f193b4f4a8ee30
+  retrieved: true
+- type: manifest
+  path: packages/blueprints/gen-ai-chatbot/package.json
+  blob_sha: 2e93a3f7023995f8615f831fab7315cdeda48bbd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 1068875
+    Python: 514815
+    JavaScript: 38832
+    Java: 10140
+    Jupyter Notebook: 3943
+    Shell: 3404
+    Dockerfile: 1899
+    HTML: 874
+    CSS: 274
+- type: Git tree
+  status: captured
+  sha: 7ac1ba0efdd8dc14b05d22c300d4cf42d2d6c0ee
+  truncated: false
+- type: source_file
+  path: packages/blueprints/blueprint-builder/src/index.ts
+  blob_sha: 366df3b2da576587c38a834fce9c7ab533f8c779
+  retrieved: true
+- type: source_file
+  path: packages/blueprints/blueprint-builder/static-assets/standard-blueprint/src/index.ts
+  blob_sha: 366df3b2da576587c38a834fce9c7ab533f8c779
+  retrieved: true
+- type: source_file
+  path: packages/blueprints/blueprint/src/index.ts
+  blob_sha: ee111f61204451a9f3b766616b2c6cbc2d77a163
+  retrieved: true
+- type: source_file
+  path: packages/blueprints/gen-ai-chatbot/src/index.ts
+  blob_sha: 366df3b2da576587c38a834fce9c7ab533f8c779
+  retrieved: true

@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:20:23+00:00'
+evidence_fingerprint: a47e725c6b667c4725a4237ae4cc7834ecb9493d257b4925102f8fa1de922a0e
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/compute-virtual-ethernet-windows
+  repository_id: 187116321
+  url: https://github.com/GoogleCloudPlatform/compute-virtual-ethernet-windows
+  description: Compute Engine Virtual Ethernet Windows driver.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-21T20:31:12Z'
+  stars: 13
+  readme_url: https://github.com/GoogleCloudPlatform/compute-virtual-ethernet-windows/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 388040708f38abaf56976922339354d8133d8cf2
+  manifest_paths: []
+  source_files_inspected:
+  - src/abi.h
+  - src/adapter.cpp
+  - src/adapter.h
+  - src/adapter_configuration.cpp
+  repository_tree:
+    status: captured
+    sha: fd2c56f82ba5029aef68750efca6d7860f387a30
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the source for building a NDIS miniport driver for the Compute Engine Virtual
+    Ethernet device.
+  why_used: Compute Engine Virtual Ethernet Windows driver.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - Batchfile
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/abi.h, src/adapter.cpp,
+    src/adapter.h, src/adapter_configuration.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/compute-virtual-ethernet-windows/blob/master/README.md
+  path: README.md
+  blob_sha: 388040708f38abaf56976922339354d8133d8cf2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 568028
+    C: 15471
+    Batchfile: 1168
+    PowerShell: 1040
+- type: Git tree
+  status: captured
+  sha: fd2c56f82ba5029aef68750efca6d7860f387a30
+  truncated: false
+- type: source_file
+  path: src/abi.h
+  blob_sha: e6b9808602226c20ebe0455d0663edde0da39ec3
+  retrieved: true
+- type: source_file
+  path: src/adapter.cpp
+  blob_sha: 4de6a0485869754ace89fe7574e6c2f2d6161ca2
+  retrieved: true
+- type: source_file
+  path: src/adapter.h
+  blob_sha: 2aea0d2152200707c1b81b637ce2ae12c3f5e967
+  retrieved: true
+- type: source_file
+  path: src/adapter_configuration.cpp
+  blob_sha: 98d6240cfa52f9825a314c97b656e78f3ee55dd7
+  retrieved: true

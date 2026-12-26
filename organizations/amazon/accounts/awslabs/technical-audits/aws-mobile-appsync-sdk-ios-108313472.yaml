@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:32:44+00:00'
+evidence_fingerprint: 5121fe9c63fa48e2c99cd0365200a2dc106a4941c4c3d98258ab2567caa0026f
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-mobile-appsync-sdk-ios
+  repository_id: 108313472
+  url: https://github.com/awslabs/aws-mobile-appsync-sdk-ios
+  description: iOS SDK for AWS AppSync.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-25T17:34:28Z'
+  stars: 265
+  readme_url: https://github.com/awslabs/aws-mobile-appsync-sdk-ios/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1b022d98b9740508b7f17e09b86e03559d07bdd0
+  manifest_paths:
+  - Gemfile
+  source_files_inspected:
+  - ApolloTests/BatchedLoadTests.swift
+  - ApolloTests/CacheKeyForFieldTests.swift
+  - ApolloTests/CachePersistenceTests.swift
+  - ApolloTests/DataLoaderTests.swift
+  repository_tree:
+    status: captured
+    sha: a35a5fdbc162141bb975fb9d53c2c3a00eedeed1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: For more information, including how to upgrade to using AWS Amplify API Category, see AWS Amplify > API
+    (GraphQL) > Upgrade guide from AppSync SDK
+  why_used: iOS SDK for AWS AppSync.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - Shell
+    - Ruby
+    - Objective-C
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ApolloTests/BatchedLoadTests.swift,
+    ApolloTests/CacheKeyForFieldTests.swift, ApolloTests/CachePersistenceTests.swift, ApolloTests/DataLoaderTests.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-mobile-appsync-sdk-ios/blob/main/README.md
+  path: README.md
+  blob_sha: 1b022d98b9740508b7f17e09b86e03559d07bdd0
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: 0f68291319fdb2696d5846f605e86d773d481be4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 1287959
+    Shell: 6969
+    Ruby: 1908
+    Objective-C: 1839
+    JavaScript: 397
+- type: Git tree
+  status: captured
+  sha: a35a5fdbc162141bb975fb9d53c2c3a00eedeed1
+  truncated: false
+- type: source_file
+  path: ApolloTests/BatchedLoadTests.swift
+  blob_sha: 81371eb08fe2921aa0920a1e41a9d9ad972b2252
+  retrieved: true
+- type: source_file
+  path: ApolloTests/CacheKeyForFieldTests.swift
+  blob_sha: 71f463c3f3b70b0850b42f912052082e800d34b3
+  retrieved: true
+- type: source_file
+  path: ApolloTests/CachePersistenceTests.swift
+  blob_sha: 205bc4f7f27a3d66f86972fff4ba6f15a01cd9cf
+  retrieved: true
+- type: source_file
+  path: ApolloTests/DataLoaderTests.swift
+  blob_sha: 060e6a0019e2a2d6498f8a74c191dc790eae0528
+  retrieved: true

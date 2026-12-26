@@ -1,0 +1,68 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:38:43+00:00'
+evidence_fingerprint: 3e82f88cbf034f9848d9279e9c91977847cb81f807b36461d4118dfa135d2c06
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-network-drivers
+  repository_id: 336120915
+  url: https://github.com/awslabs/aws-network-drivers
+  description: This is the AWS SFP I2C driver.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-03-05T02:58:23Z'
+  stars: 6
+  readme_url: https://github.com/awslabs/aws-network-drivers/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 75119f68c08464d0b950a1d75d7a0fe86f7109ee
+  manifest_paths: []
+  source_files_inspected:
+  - drivers/misc/sfp/amzn-sfp.c
+  repository_tree:
+    status: captured
+    sha: 28df95b698f99a256c69bd07c9f8675897ec8120
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Currently provides amzn-sfp, an i2c-based driver for SFP, QSFP+, QSFP28 and QSFPDD.
+  why_used: This is the AWS SFP I2C driver.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: drivers/misc/sfp/amzn-sfp.c'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-network-drivers/blob/main/README.md
+  path: README.md
+  blob_sha: 75119f68c08464d0b950a1d75d7a0fe86f7109ee
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 11982
+- type: Git tree
+  status: captured
+  sha: 28df95b698f99a256c69bd07c9f8675897ec8120
+  truncated: false
+- type: source_file
+  path: drivers/misc/sfp/amzn-sfp.c
+  blob_sha: b46214f182714bd00c69ebc8636abfe09dc129e8
+  retrieved: true

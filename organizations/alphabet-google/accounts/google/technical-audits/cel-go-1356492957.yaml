@@ -1,0 +1,151 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:33:24+00:00'
+evidence_fingerprint: 24b978d998fe2973178f00be119bc3e0125ef1dad46c2eecee746f81800a0b92
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/cel-go
+  repository_id: 1356492957
+  url: https://github.com/google/cel-go
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-10T01:50:55Z'
+  stars: 11
+  readme_url: https://github.com/google/cel-go/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 37d2af94c38d1ad3d631a542eccc4f0799624e0c
+  manifest_paths:
+  - go.mod
+  - codelab/go.mod
+  - conformance/go.mod
+  - policy/go.mod
+  - repl/go.mod
+  - tools/go.mod
+  source_files_inspected:
+  - repl/main/main.go
+  - cel/alias.go
+  - cel/alias_test.go
+  - cel/async/alias.go
+  repository_tree:
+    status: captured
+    sha: bb75a0cfb21c20b591d89722f91e51772310d7c5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!CAUTION] > # 🛑 READ-ONLY COMPATIBILITY REPOSITORY > > **This repository (github.com/google/cel-go)
+    is READ-ONLY and exists *exclusively* for the purposes of backward compatibility in diamond-dependency scenarios.**
+    > > **The canonical repository and source of truth is github.com/cel-expr/cel-go**, published under the canonical
+    vanity import path **cel.dev/cel-go**. > > --- > > ### How This Repository Works > This repository contains
+    **compatibility aliases** (Go type aliases, function forwarders, and variable bindings) that forward directly
+    to their canonical counterparts in cel.dev/cel-go. This architecture allows Go projects facing diamond-dependency
+    situations—where some upstream dependencies still import github.com/google/cel-go while others have updated
+    to cel.dev/cel-go—to compile and link seamlessly without type-mismatch errors. > > ### Use the Canonical Repository
+    > Developer'
+  why_used: '> [!CAUTION] > # 🛑 READ-ONLY COMPATIBILITY REPOSITORY > > **This repository (github.com/google/cel-go)
+    is READ-ONLY and exists *exclusively* for the purposes of backward compatibility in diamond-dependency scenarios.**
+    > > **The canonical repository and source of truth is github.com/cel-expr/cel-go**, published under the canonical
+    vanity import path **cel.dev/cel-go**. > > --- > > ### How This Repository Works > This repository contains
+    **compatibility aliases** (Go type aliases, function forwarders, and variable bindings) that forward directly
+    to their canonical counterparts in cel.dev/cel-go. This architecture allows Go projects facing diamond-dependency
+    situations—where some upstream dependencies still import github.com/google/cel-go while others have updated
+    to cel.dev/cel-go—to compile and link seamlessly without type-mismatch errors. > > ### Use the Canonical Repository
+    > Developer'
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Starlark
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - cel.dev/cel-go
+    - cel.dev/cel-go/policy
+    - cel.dev/cel-go/repl
+    - cel.dev/cel-go/tools
+    - cel.dev/expr
+    - github.com/antlr4-go/antlr/v4
+    - github.com/bazelbuild/rules_go
+    - github.com/chzyer/readline
+    - github.com/golang/glog
+    - github.com/google/go-cmp
+    - go.yaml.in/yaml/v3
+    - golang.org/x/exp
+    - golang.org/x/sys
+    - golang.org/x/text
+    - google.golang.org/genproto/googleapis/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/protobuf
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: repl/main/main.go,
+    cel/alias.go, cel/alias_test.go, cel/async/alias.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/cel-go/blob/main/README.md
+  path: README.md
+  blob_sha: 37d2af94c38d1ad3d631a542eccc4f0799624e0c
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: fce47e67911fe87e9701233aa5143ac730a4c6e4
+  retrieved: true
+- type: manifest
+  path: codelab/go.mod
+  blob_sha: 3c42c79d76ec2fe529eff51c5bee68611aabdb5a
+  retrieved: true
+- type: manifest
+  path: conformance/go.mod
+  blob_sha: cb9332817b9c2f5a180106801a69642abdac42d8
+  retrieved: true
+- type: manifest
+  path: policy/go.mod
+  blob_sha: 05bca00655517dc197a5fc953e48a55af40cd667
+  retrieved: true
+- type: manifest
+  path: repl/go.mod
+  blob_sha: 3307dc09d6e6c4a56ddbbfc780f9e72e7063cbf0
+  retrieved: true
+- type: manifest
+  path: tools/go.mod
+  blob_sha: ce666953f40bceb8ceb00c7fed882c70828bad09
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 100059
+    Starlark: 49629
+    Shell: 2089
+- type: Git tree
+  status: captured
+  sha: bb75a0cfb21c20b591d89722f91e51772310d7c5
+  truncated: false
+- type: source_file
+  path: repl/main/main.go
+  blob_sha: bfc00242fc8aa5a59f082975aa3b7fcacb3d4724
+  retrieved: true
+- type: source_file
+  path: cel/alias.go
+  blob_sha: d82a556bc9e07a2b37d7f87879f4530b6635e459
+  retrieved: true
+- type: source_file
+  path: cel/alias_test.go
+  blob_sha: 5fc79aa61906e64fff032bdf670204fd565419d4
+  retrieved: true
+- type: source_file
+  path: cel/async/alias.go
+  blob_sha: 950b0c45357fbbaac16a4c33058eac4407e60b65
+  retrieved: true

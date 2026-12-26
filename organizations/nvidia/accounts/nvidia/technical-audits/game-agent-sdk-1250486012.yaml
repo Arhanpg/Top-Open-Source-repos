@@ -1,0 +1,123 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:28:28+00:00'
+evidence_fingerprint: 22b8a3b44efbcafb973bf27d29758cb9b5ea0f9b76a74cfb5e11f06a6bf6a938
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/game-agent-sdk
+  repository_id: 1250486012
+  url: https://github.com/NVIDIA/game-agent-sdk
+  description: 'NVIDIA Game Agent SDK '
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-16T03:06:31Z'
+  stars: 35
+  readme_url: https://github.com/NVIDIA/game-agent-sdk/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0e9914920a35aa3679cfdc43343ff0e6d552542d
+  manifest_paths:
+  - docs/sphinx/Makefile
+  - external/cpp-httplib/CMakeLists.txt
+  - external/googletest-1.17.0/CMakeLists.txt
+  - external/tracy/CMakeLists.txt
+  - external/googletest-1.17.0/googlemock/CMakeLists.txt
+  - external/googletest-1.17.0/googletest/CMakeLists.txt
+  source_files_inspected:
+  - external/tracy/profiler/src/main.cpp
+  - external/googletest-1.17.0/googlemock/src/gmock-all.cc
+  - external/googletest-1.17.0/googlemock/src/gmock-cardinalities.cc
+  - external/googletest-1.17.0/googlemock/src/gmock-internal-utils.cc
+  repository_tree:
+    status: captured
+    sha: 21d780776954742fe493aa9dc1a24c0207e7fe63
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'The Game Agent SDK provides on-device building blocks for AI companions, with a C99 ABI and a thin C++
+    wrapper for natural integration into game engines and other native applications. A companion uses AI inferencing
+    locally on the end user''s GPU with a small language model (SLM). The SDK exposes three groups of APIs:'
+  why_used: NVIDIA Game Agent SDK
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - Batchfile
+    - Lua
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: external/tracy/profiler/src/main.cpp,
+    external/googletest-1.17.0/googlemock/src/gmock-all.cc, external/googletest-1.17.0/googlemock/src/gmock-cardinalities.cc,
+    external/googletest-1.17.0/googlemock/src/gmock-internal-utils.cc'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/game-agent-sdk/blob/main/README.md
+  path: README.md
+  blob_sha: 0e9914920a35aa3679cfdc43343ff0e6d552542d
+  retrieved: true
+- type: manifest
+  path: docs/sphinx/Makefile
+  blob_sha: d0c3cbf1020d5c292abdedf27627c6abe25e2293
+  retrieved: true
+- type: manifest
+  path: external/cpp-httplib/CMakeLists.txt
+  blob_sha: df4b9ecce3f25ac08dcc1e7d092573ccdb8eb5ac
+  retrieved: true
+- type: manifest
+  path: external/googletest-1.17.0/CMakeLists.txt
+  blob_sha: 9375debaaa7bb6cbd70a9d7765a2796c371c0232
+  retrieved: true
+- type: manifest
+  path: external/tracy/CMakeLists.txt
+  blob_sha: bef1298cf70b64542507cf84cbc4788b50df5551
+  retrieved: true
+- type: manifest
+  path: external/googletest-1.17.0/googlemock/CMakeLists.txt
+  blob_sha: ca0acebd2642c92e9054215239421064b9020ce3
+  retrieved: true
+- type: manifest
+  path: external/googletest-1.17.0/googletest/CMakeLists.txt
+  blob_sha: ec1e03d366a14cc00b110736d8d37d46806ff308
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 510832
+    C: 46754
+    Batchfile: 21681
+    Lua: 20919
+- type: Git tree
+  status: captured
+  sha: 21d780776954742fe493aa9dc1a24c0207e7fe63
+  truncated: false
+- type: source_file
+  path: external/tracy/profiler/src/main.cpp
+  blob_sha: b10a66800309960152f13bafcbff7de9ed3f97c1
+  retrieved: true
+- type: source_file
+  path: external/googletest-1.17.0/googlemock/src/gmock-all.cc
+  blob_sha: 1292197b33dd3aebaf2287fa368a9c86af7cd758
+  retrieved: true
+- type: source_file
+  path: external/googletest-1.17.0/googlemock/src/gmock-cardinalities.cc
+  blob_sha: 10581c28b7a080dea4ccf88ad5f6bd6f45b84b85
+  retrieved: true
+- type: source_file
+  path: external/googletest-1.17.0/googlemock/src/gmock-internal-utils.cc
+  blob_sha: 644c538d2a25c2acccf3e553b622871c0d1d0599
+  retrieved: true

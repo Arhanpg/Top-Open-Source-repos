@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:35:39+00:00'
+evidence_fingerprint: cc09deee2bb6e5b447f3e0a4fd87a91093805682c95d6194e9b328e91400b4bb
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/gds-nvidia-fs
+  repository_id: 318005034
+  url: https://github.com/NVIDIA/gds-nvidia-fs
+  description: NVIDIA GPUDirect Storage Driver
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-20T19:42:17Z'
+  stars: 395
+  readme_url: https://github.com/NVIDIA/gds-nvidia-fs/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 61d7379cdde580115306eee0aac2e03d0be8faa0
+  manifest_paths:
+  - src/Makefile
+  source_files_inspected:
+  - src/create_nv.symvers.sh
+  - src/nvfs-batch.c
+  - src/nvfs-batch.h
+  - src/nvfs-core.c
+  repository_tree:
+    status: captured
+    sha: d27d9e94171f9d1c0baff6d15157e357f2cc81b5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: GPUDirect Storage kernel driver to read/write data from supported storage using cufile APIs
+  why_used: NVIDIA GPUDirect Storage Driver
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Makefile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/create_nv.symvers.sh,
+    src/nvfs-batch.c, src/nvfs-batch.h, src/nvfs-core.c'
+  setup_and_usage:
+  - 'Build and installation: $ export CONFIG_MOFED_VERSION=$(ofed_info -s | cut -d ''-'' -f 2)'
+  - 'Build and installation: $ sudo insmod nvidia-fs.ko'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/gds-nvidia-fs/blob/master/README.md
+  path: README.md
+  blob_sha: 61d7379cdde580115306eee0aac2e03d0be8faa0
+  retrieved: true
+- type: manifest
+  path: src/Makefile
+  blob_sha: f6bd76ef616a6da256dc948c547775826c15fa5f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 326693
+    Makefile: 5099
+    Shell: 4923
+- type: Git tree
+  status: captured
+  sha: d27d9e94171f9d1c0baff6d15157e357f2cc81b5
+  truncated: false
+- type: source_file
+  path: src/create_nv.symvers.sh
+  blob_sha: 88759ebdbc99414272715d1cbc677db57fd600d5
+  retrieved: true
+- type: source_file
+  path: src/nvfs-batch.c
+  blob_sha: 79796b42ae2f04015d95beea20c905cccd06f4c9
+  retrieved: true
+- type: source_file
+  path: src/nvfs-batch.h
+  blob_sha: 5bdfc9aaaba017abdfb6e23a4ba77c7cdfff3c7a
+  retrieved: true
+- type: source_file
+  path: src/nvfs-core.c
+  blob_sha: d561328f5335a4a958c75044be5dba26d95db702
+  retrieved: true

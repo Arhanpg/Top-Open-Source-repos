@@ -1,0 +1,155 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:28:44+00:00'
+evidence_fingerprint: 04f901e2ff921239fa6373704491ea7351616d4ec29636632725c93932d558c2
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/container-developer-workshop
+  repository_id: 464575870
+  url: https://github.com/GoogleCloudPlatform/container-developer-workshop
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-01T14:58:36Z'
+  stars: 10
+  readme_url: https://github.com/GoogleCloudPlatform/container-developer-workshop/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ebb0b9f1f8c44583fe876face2ea5b9932e8ddef
+  manifest_paths:
+  - labs/python/complete/Dockerfile
+  - labs/python/complete/requirements.txt
+  - labs/spring-boot/sample-app-spring-boot-complete/Dockerfile
+  - labs/spring-boot/sample-app-spring-boot-complete/pom.xml
+  - sample-apps/java/hello-world-maven/pom.xml
+  - sample-apps/java/spring-boot/pom.xml
+  source_files_inspected:
+  - labs/python/complete/app.py
+  - labs/spring-boot/sample-app-spring-boot-complete/src/main/java/com/example/DemoApplication.java
+  - labs/spring-boot/sample-app-spring-boot-complete/src/main/java/com/example/HelloController.java
+  - labs/spring-boot/sample-app-spring-boot-complete/src/main/java/com/example/Quote.java
+  repository_tree:
+    status: captured
+    sha: 8eff28bc1c5a5d7f7d5cafdd44a3af6c24981c77
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Sample Applications
+  why_used: Sample Applications
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Java
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - demo-app
+    - exec-maven-plugin
+    - flyway-core
+    - google-cloud-spanner
+    - gunicorn
+    - h2
+    - jib-maven-plugin
+    - junit-jupiter
+    - junit-vintage-engine
+    - maven-assembly-plugin
+    - maven-jar-plugin
+    - postgresql
+    - ptvsd
+    - sample-app
+    - selenium
+    - selenium-java
+    - slf4j-simple
+    - spring-boot-devtools
+    - spring-boot-maven-plugin
+    - spring-boot-starter-actuator
+    - spring-boot-starter-data-jpa
+    - spring-boot-starter-parent
+    - spring-boot-starter-security
+    - spring-boot-starter-test
+    - spring-boot-starter-thymeleaf
+    - spring-boot-starter-web
+    - spring-cloud-dependencies
+    - spring-cloud-function-web
+    - spring-native
+    - testcontainers-bom
+    - thymeleaf-extras-springsecurity5
+    build_and_package_tools:
+    - Docker build configuration
+    - Maven project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: labs/python/complete/app.py,
+    labs/spring-boot/sample-app-spring-boot-complete/src/main/java/com/example/DemoApplication.java, labs/spring-boot/sample-app-spring-boot-complete/src/main/java/com/example/HelloController.java,
+    labs/spring-boot/sample-app-spring-boot-complete/src/main/java/com/example/Quote.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/container-developer-workshop/blob/main/README.md
+  path: README.md
+  blob_sha: ebb0b9f1f8c44583fe876face2ea5b9932e8ddef
+  retrieved: true
+- type: manifest
+  path: labs/python/complete/Dockerfile
+  blob_sha: b39bd01ad464a0eac55063727ecc33697c8cd50d
+  retrieved: true
+- type: manifest
+  path: labs/python/complete/requirements.txt
+  blob_sha: 2c77f53a9dc7dc8185986d0f160ef33614dff1ca
+  retrieved: true
+- type: manifest
+  path: labs/spring-boot/sample-app-spring-boot-complete/Dockerfile
+  blob_sha: 15a445318e61cae64b830a115a8c3fe1444234d3
+  retrieved: true
+- type: manifest
+  path: labs/spring-boot/sample-app-spring-boot-complete/pom.xml
+  blob_sha: a81a02754ac35167f49b9e204c90fec1ccc520fb
+  retrieved: true
+- type: manifest
+  path: sample-apps/java/hello-world-maven/pom.xml
+  blob_sha: 6899115cd5c7635c8a0b82b3e7ab237b9d86c366
+  retrieved: true
+- type: manifest
+  path: sample-apps/java/spring-boot/pom.xml
+  blob_sha: bc96fa91af9fcd748a07c2ff0e7d833c927cee7b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 27751
+    Java: 14112
+    Python: 4101
+    Dockerfile: 1024
+- type: Git tree
+  status: captured
+  sha: 8eff28bc1c5a5d7f7d5cafdd44a3af6c24981c77
+  truncated: false
+- type: source_file
+  path: labs/python/complete/app.py
+  blob_sha: 84e3d71bdc5e372e8d806c4fe14daeb8c9a799ed
+  retrieved: true
+- type: source_file
+  path: labs/spring-boot/sample-app-spring-boot-complete/src/main/java/com/example/DemoApplication.java
+  blob_sha: c9443634aee1e204536a4f6553c22aadbe7f84d4
+  retrieved: true
+- type: source_file
+  path: labs/spring-boot/sample-app-spring-boot-complete/src/main/java/com/example/HelloController.java
+  blob_sha: e042b7ef791e21e2e7aaa6411fbba3f3954f1609
+  retrieved: true
+- type: source_file
+  path: labs/spring-boot/sample-app-spring-boot-complete/src/main/java/com/example/Quote.java
+  blob_sha: f5b4e9f31700303f7b3927d46bfe04657a4c9efd
+  retrieved: true

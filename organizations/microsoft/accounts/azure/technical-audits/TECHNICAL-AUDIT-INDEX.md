@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-12-25T20:27:02+00:00
+Updated: 2026-12-26T00:45:42+00:00
 
 ## Status counts
 
-- evidence_only: 425
+- evidence_only: 447
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -428,12 +428,34 @@ Updated: 2026-12-25T20:27:02+00:00
 | mdti-solutions-558016128 | evidence_only | [mdti-solutions-558016128.md](mdti-solutions-558016128.md) | [mdti-solutions-558016128.yaml](mdti-solutions-558016128.yaml) |
 | mediaentertainment-265239156 | evidence_only | [mediaentertainment-265239156.md](mediaentertainment-265239156.md) | [mediaentertainment-265239156.yaml](mediaentertainment-265239156.yaml) |
 | medical-claims-processing-hackathon-687549969 | evidence_only | [medical-claims-processing-hackathon-687549969.md](medical-claims-processing-hackathon-687549969.md) | [medical-claims-processing-hackathon-687549969.yaml](medical-claims-processing-hackathon-687549969.yaml) |
+| medical-claims-transaction-processing-at-scale-666152035 | evidence_only | [medical-claims-transaction-processing-at-scale-666152035.md](medical-claims-transaction-processing-at-scale-666152035.md) | [medical-claims-transaction-processing-at-scale-666152035.yaml](medical-claims-transaction-processing-at-scale-666152035.yaml) |
+| metrics-advisor-for-equipment-504061767 | evidence_only | [metrics-advisor-for-equipment-504061767.md](metrics-advisor-for-equipment-504061767.md) | [metrics-advisor-for-equipment-504061767.yaml](metrics-advisor-for-equipment-504061767.yaml) |
+| metro-ai-powershell-948475911 | evidence_only | [metro-ai-powershell-948475911.md](metro-ai-powershell-948475911.md) | [metro-ai-powershell-948475911.yaml](metro-ai-powershell-948475911.yaml) |
+| microsoft-avs-management-337170070 | evidence_only | [microsoft-avs-management-337170070.md](microsoft-avs-management-337170070.md) | [microsoft-avs-management-337170070.yaml](microsoft-avs-management-337170070.yaml) |
+| microsoft-avs-management-fct-667930994 | evidence_only | [microsoft-avs-management-fct-667930994.md](microsoft-avs-management-fct-667930994.md) | [microsoft-avs-management-fct-667930994.yaml](microsoft-avs-management-fct-667930994.yaml) |
+| microsoft-azure-stackexchangeredis-636328113 | evidence_only | [microsoft-azure-stackexchangeredis-636328113.md](microsoft-azure-stackexchangeredis-636328113.md) | [microsoft-azure-stackexchangeredis-636328113.yaml](microsoft-azure-stackexchangeredis-636328113.yaml) |
+| microsoft-defender-for-cloud-184655500 | evidence_only | [microsoft-defender-for-cloud-184655500.md](microsoft-defender-for-cloud-184655500.md) | [microsoft-defender-for-cloud-184655500.yaml](microsoft-defender-for-cloud-184655500.yaml) |
 | microsoft-defender-for-iot-498780144 | evidence_only | [microsoft-defender-for-iot-498780144.md](microsoft-defender-for-iot-498780144.md) | [microsoft-defender-for-iot-498780144.yaml](microsoft-defender-for-iot-498780144.yaml) |
+| microsoft-extensions-caching-cosmos-174588906 | evidence_only | [microsoft-extensions-caching-cosmos-174588906.md](microsoft-extensions-caching-cosmos-174588906.md) | [microsoft-extensions-caching-cosmos-174588906.yaml](microsoft-extensions-caching-cosmos-174588906.yaml) |
+| microsoft-extensions-caching-postgres-975046506 | evidence_only | [microsoft-extensions-caching-postgres-975046506.md](microsoft-extensions-caching-postgres-975046506.md) | [microsoft-extensions-caching-postgres-975046506.yaml](microsoft-extensions-caching-postgres-975046506.yaml) |
+| microsoft-tdsp-68048392 | evidence_only | [microsoft-tdsp-68048392.md](microsoft-tdsp-68048392.md) | [microsoft-tdsp-68048392.yaml](microsoft-tdsp-68048392.yaml) |
+| microsoft365r-328714583 | evidence_only | [microsoft365r-328714583.md](microsoft365r-328714583.md) | [microsoft365r-328714583.yaml](microsoft365r-328714583.yaml) |
+| migratemodernizeskilling-1157322445 | evidence_only | [migratemodernizeskilling-1157322445.md](migratemodernizeskilling-1157322445.md) | [migratemodernizeskilling-1157322445.yaml](migratemodernizeskilling-1157322445.yaml) |
 | mlads2017ml-110762217 | evidence_only | [mlads2017ml-110762217.md](mlads2017ml-110762217.md) | [mlads2017ml-110762217.yaml](mlads2017ml-110762217.yaml) |
 | mlaksdeployment-140288411 | evidence_only | [mlaksdeployment-140288411.md](mlaksdeployment-140288411.md) | [mlaksdeployment-140288411.yaml](mlaksdeployment-140288411.yaml) |
 | mlopenhack-computervision-125356454 | evidence_only | [mlopenhack-computervision-125356454.md](mlopenhack-computervision-125356454.md) | [mlopenhack-computervision-125356454.yaml](mlopenhack-computervision-125356454.yaml) |
 | mlops-tdsp-template-169436841 | evidence_only | [mlops-tdsp-template-169436841.md](mlops-tdsp-template-169436841.md) | [mlops-tdsp-template-169436841.yaml](mlops-tdsp-template-169436841.yaml) |
 | mlworkbenchtemplate-258009037 | evidence_only | [mlworkbenchtemplate-258009037.md](mlworkbenchtemplate-258009037.md) | [mlworkbenchtemplate-258009037.yaml](mlworkbenchtemplate-258009037.yaml) |
+| modserve-1311296055 | evidence_only | [modserve-1311296055.md](modserve-1311296055.md) | [modserve-1311296055.yaml](modserve-1311296055.yaml) |
+| moneo-495542809 | evidence_only | [moneo-495542809.md](moneo-495542809.md) | [moneo-495542809.yaml](moneo-495542809.yaml) |
+| monitor-essential-859766247 | evidence_only | [monitor-essential-859766247.md](monitor-essential-859766247.md) | [monitor-essential-859766247.yaml](monitor-essential-859766247.yaml) |
+| moodle-118022427 | evidence_only | [moodle-118022427.md](moodle-118022427.md) | [moodle-118022427.yaml](moodle-118022427.yaml) |
 | ms-amp-595045697 | evidence_only | [ms-amp-595045697.md](ms-amp-595045697.md) | [ms-amp-595045697.yaml](ms-amp-595045697.yaml) |
 | ms-amp-examples-618306111 | evidence_only | [ms-amp-examples-618306111.md](ms-amp-examples-618306111.md) | [ms-amp-examples-618306111.yaml](ms-amp-examples-618306111.yaml) |
 | msmanagedcustomscripts-987484185 | evidence_only | [msmanagedcustomscripts-987484185.md](msmanagedcustomscripts-987484185.md) | [msmanagedcustomscripts-987484185.yaml](msmanagedcustomscripts-987484185.yaml) |
+| multi-tenant-landing-zones-283868860 | evidence_only | [multi-tenant-landing-zones-283868860.md](multi-tenant-landing-zones-283868860.md) | [multi-tenant-landing-zones-283868860.yaml](multi-tenant-landing-zones-283868860.yaml) |
+| multivariate-ad-293695605 | evidence_only | [multivariate-ad-293695605.md](multivariate-ad-293695605.md) | [multivariate-ad-293695605.yaml](multivariate-ad-293695605.yaml) |
+| mybuddy-1374154533 | evidence_only | [mybuddy-1374154533.md](mybuddy-1374154533.md) | [mybuddy-1374154533.yaml](mybuddy-1374154533.yaml) |
+| networking-210959975 | evidence_only | [networking-210959975.md](networking-210959975.md) | [networking-210959975.yaml](networking-210959975.yaml) |
+| networkmonitoring-53154185 | evidence_only | [networkmonitoring-53154185.md](networkmonitoring-53154185.md) | [networkmonitoring-53154185.yaml](networkmonitoring-53154185.yaml) |
+| nwpublicscripts-706023782 | evidence_only | [nwpublicscripts-706023782.md](nwpublicscripts-706023782.md) | [nwpublicscripts-706023782.yaml](nwpublicscripts-706023782.yaml) |

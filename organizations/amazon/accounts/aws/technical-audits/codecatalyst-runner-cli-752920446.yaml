@@ -1,0 +1,255 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:37:16+00:00'
+evidence_fingerprint: cd01932e54edd815aa5c799327d6d3bdd2edbce3385fae5fd7a6b1a1031db0f3
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/codecatalyst-runner-cli
+  repository_id: 752920446
+  url: https://github.com/aws/codecatalyst-runner-cli
+  description: CLI to run CodeCatalyst workflows locally 🧰
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-10T18:54:07Z'
+  stars: 4
+  readme_url: https://github.com/aws/codecatalyst-runner-cli/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4ce85c5d4d3be3d1002fcdb1a9f79622daf567f0
+  manifest_paths:
+  - Makefile
+  - codecatalyst-runner/go.mod
+  - codecatalyst-runner/Makefile
+  - command-runner/go.mod
+  - command-runner/Makefile
+  - codecatalyst-runner/pkg/workflows/testdata/exemplar-codecatalyst-action/package.json
+  source_files_inspected:
+  - codecatalyst-runner/pkg/workflows/testdata/exemplar-codecatalyst-action/lib/index.js
+  - codecatalyst-runner/pkg/workflows/testdata/exemplar-codecatalyst-action/lib/index.ts
+  - command-runner/pkg/runner/testdata/workingdir/basic/main.py
+  - codecatalyst-runner/main.go
+  repository_tree:
+    status: captured
+    sha: 5030f376356cba043b03ffa877fb547f5fdb95b9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**This repository has been archived, and no additional maintenance, development, bug fixes, or security
+    fixes should be expected. No issues or pull requests will be addressed on this repository going forward. This
+    repository remains visible for historical reference, but we do not support or recommend usage of the contents
+    of this repository. If you fork this repository, please be mindful to respect the licensing and copyright attribution
+    of its contents, as archiving the repository does not change the ownership or permissions of the contents.**'
+  why_used: CLI to run CodeCatalyst workflows locally 🧰
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    - Go Template
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws/codecatalyst-adk-core'
+    - '@aws/codecatalyst-adk-utils'
+    - '@aws/codecatalyst-project'
+    - '@aws/codecatalyst-run-summaries'
+    - '@aws/codecatalyst-space'
+    - '@tsconfig/node16'
+    - '@types/node'
+    - '@vercel/ncc'
+    - dario.cat/mergo
+    - github.com/Azure/go-ansiterm
+    - github.com/Microsoft/go-winio
+    - github.com/ProtonMail/go-crypto
+    - github.com/apparentlymart/go-textseg/v15
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/ini
+    - github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/ssooidc
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/codecatalyst-runner-cli/command-runner
+    - github.com/aws/smithy-go
+    - github.com/beorn7/perks
+    - github.com/cenkalti/backoff/v4
+    - github.com/cespare/xxhash/v2
+    - github.com/chzyer/readline
+    - github.com/cloudflare/circl
+    - github.com/containerd/containerd
+    - github.com/containerd/log
+    - github.com/cyphar/filepath-securejoin
+    - github.com/davecgh/go-spew
+    - github.com/distribution/reference
+    - github.com/docker/cli
+    - github.com/docker/distribution
+    - github.com/docker/docker
+    - github.com/docker/docker-credential-helpers
+    - github.com/docker/go
+    - github.com/docker/go-connections
+    - github.com/docker/go-metrics
+    - github.com/docker/go-units
+    - github.com/emirpasic/gods
+    - github.com/felixge/httpsnoop
+    - github.com/fvbommel/sortorder
+    - github.com/gdamore/encoding
+    - github.com/gdamore/tcell/v2
+    - github.com/go-git/gcfg
+    - github.com/go-git/go-billy/v5
+    - github.com/go-git/go-git/v5
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/gogo/protobuf
+    - github.com/golang/groupcache
+    - github.com/google/uuid
+    - github.com/gorilla/mux
+    - github.com/grpc-ecosystem/grpc-gateway/v2
+    - github.com/inconshreveable/mousetrap
+    - github.com/jbenet/go-context
+    - github.com/kballard/go-shellquote
+    - github.com/kevinburke/ssh_config
+    - github.com/klauspost/compress
+    - github.com/lucasb-eyer/go-colorful
+    - github.com/manifoldco/promptui
+    - github.com/mattn/go-colorable
+    - github.com/mattn/go-isatty
+    - github.com/mattn/go-runewidth
+    - github.com/miekg/pkcs11
+    - github.com/moby/docker-image-spec
+    - github.com/moby/patternmatcher
+    - github.com/moby/sys/sequential
+    - github.com/moby/sys/user
+    - github.com/moby/term
+    - github.com/morikuni/aec
+    - github.com/munnerz/goautoneg
+    - github.com/onsi/gomega
+    - github.com/opencontainers/go-digest
+    - github.com/opencontainers/image-spec
+    - github.com/opencontainers/selinux
+    - github.com/owenrumney/go-sarif
+    - github.com/pjbgf/sha1cd
+    - github.com/pkg/errors
+    - github.com/pmezard/go-difflib
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/rivo/tview
+    - github.com/rivo/uniseg
+    - github.com/rs/zerolog
+    - github.com/sergi/go-diff
+    - github.com/sirupsen/logrus
+    - github.com/skeema/knownhosts
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/stretchr/objx
+    - github.com/stretchr/testify
+    - github.com/theupdateframework/notary
+    - github.com/xanzy/ssh-agent
+    - github.com/zclconf/go-cty
+    - go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetricgrpc
+    - go.opentelemetry.io/otel/exporters/otlp/otlptrace
+    - go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc
+    - go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/sdk
+    - go.opentelemetry.io/otel/sdk/metric
+    - go.opentelemetry.io/otel/trace
+    - go.opentelemetry.io/proto/otlp
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    build_and_package_tools:
+    - Go module manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: codecatalyst-runner/pkg/workflows/testdata/exemplar-codecatalyst-action/lib/index.js,
+    codecatalyst-runner/pkg/workflows/testdata/exemplar-codecatalyst-action/lib/index.ts, command-runner/pkg/runner/testdata/workingdir/basic/main.py,
+    codecatalyst-runner/main.go'
+  setup_and_usage:
+  - 'Installation: To install with homebrew:'
+  - 'Installation: brew install aws/tap/codecatalyst-runner-cli'
+  - 'Installation: To install manually, we''re distributing binaries from our GitHub releases:'
+  - 'Installation: Instructions for installing for your platform'
+  - 'Installation: | OS | Platform | Command to install |'
+  - 'Installation: |----|----------|--------------------|'
+  - 'Installation: | MacOS | x86 (64-bit) | curl -sL https://github.com/aws/codecatalyst-runner-cli/releases/latest/download/ccr_Darwin_x86_64.tar.gz
+    -o - \| tar -zx ccr && sudo mv ccr /usr/local/bin/ccr && ccr --help |'
+  - 'Installation: | MacOS | ARM | curl -sL https://github.com/aws/codecatalyst-runner-cli/releases/latest/download/ccr_Darwin_arm64.tar.gz
+    -o - \| tar -zx ccr && sudo mv ccr /usr/local/bin/ccr && ccr --help |'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/codecatalyst-runner-cli/blob/main/README.md
+  path: README.md
+  blob_sha: 4ce85c5d4d3be3d1002fcdb1a9f79622daf567f0
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: fa88c564db57d987c1dc13c8669a983cf37c543a
+  retrieved: true
+- type: manifest
+  path: codecatalyst-runner/go.mod
+  blob_sha: c11a011332f11da1e5dcf912420f174ea13d4b40
+  retrieved: true
+- type: manifest
+  path: codecatalyst-runner/Makefile
+  blob_sha: 3506a2ee43c49bda92c1b73fe476cf230739675c
+  retrieved: true
+- type: manifest
+  path: command-runner/go.mod
+  blob_sha: c6a35d3b72f7582daa2c51af0197502856e98a11
+  retrieved: true
+- type: manifest
+  path: command-runner/Makefile
+  blob_sha: 9a47651e04a59af97abd58b413349f7519a6159c
+  retrieved: true
+- type: manifest
+  path: codecatalyst-runner/pkg/workflows/testdata/exemplar-codecatalyst-action/package.json
+  blob_sha: b731c9eff49d2e8b9a3a71dddb0cddff76498ea7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 282551
+    Makefile: 3337
+    Go Template: 85
+- type: Git tree
+  status: captured
+  sha: 5030f376356cba043b03ffa877fb547f5fdb95b9
+  truncated: false
+- type: source_file
+  path: codecatalyst-runner/pkg/workflows/testdata/exemplar-codecatalyst-action/lib/index.js
+  blob_sha: c04ceab2b57e78bf13047d76ece7b011504972d7
+  retrieved: true
+- type: source_file
+  path: codecatalyst-runner/pkg/workflows/testdata/exemplar-codecatalyst-action/lib/index.ts
+  blob_sha: b82cd7015168e99c4fb8786fa0e740d5988e7e88
+  retrieved: true
+- type: source_file
+  path: command-runner/pkg/runner/testdata/workingdir/basic/main.py
+  blob_sha: 665c637a360874ce43bf74018768a96d2d4d219a
+  retrieved: true
+- type: source_file
+  path: codecatalyst-runner/main.go
+  blob_sha: fe28ccc66d0d2496fea254a9ca14ffa23a944254
+  retrieved: true

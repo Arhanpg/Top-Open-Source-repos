@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:27:56+00:00'
+evidence_fingerprint: 757a6ab04986225336d0c88be108536b5561c6c8ef89ba8dca473df18db0cea7
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-marketplace-catalog-api-shapes-for-python
+  repository_id: 777454882
+  url: https://github.com/awslabs/aws-marketplace-catalog-api-shapes-for-python
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-19T21:22:33Z'
+  stars: 3
+  readme_url: https://github.com/awslabs/aws-marketplace-catalog-api-shapes-for-python/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 82df8f599adac2b3e605c89293d490f1146640d4
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - src/aws_marketplace_catalog_shapes_amiproduct_1_0_changetypes/models/access_endpoint_url.py
+  - src/aws_marketplace_catalog_shapes_amiproduct_1_0_changetypes/models/add_ami_delivery_option_details.py
+  repository_tree:
+    status: captured
+    sha: 691731fd8244fe8e1d014273431ece2ad9a8206c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS Marketplace Catalog API Shape Library for Python contains a collection of change type and entity
+    type shapes used in AWS Marketplace Catalog API, modeled using Python classes. You can use this library to serialize
+    to, and deserialize from the JSON payloads needed to programmatically call Catalog API.
+  why_used: AWS Marketplace Catalog API Shape Library for Python contains a collection of change type and entity
+    type shapes used in AWS Marketplace Catalog API, modeled using Python classes. You can use this library to serialize
+    to, and deserialize from the JSON payloads needed to programmatically call Catalog API.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - pydantic
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/aws_marketplace_catalog_shapes_amiproduct_1_0_changetypes/__init__.py,
+    src/aws_marketplace_catalog_shapes_amiproduct_1_0_changetypes/models/__init__.py, src/aws_marketplace_catalog_shapes_amiproduct_1_0_changetypes/models/access_endpoint_url.py,
+    src/aws_marketplace_catalog_shapes_amiproduct_1_0_changetypes/models/add_ami_delivery_option_details.py'
+  setup_and_usage:
+  - 'Usage with AWS SDK for Python (Boto3): This library is intended to be used with AWS SDK for Python. See the
+    link for'
+  - 'Usage with AWS SDK for Python (Boto3): documentations on how to download and use the SDK.'
+  - 'Usage with AWS SDK for Python (Boto3): Below is some sample code to make an StartChangeSet call with AddDeliveryOptions
+    change on an Ami product'
+  - 'Usage with AWS SDK for Python (Boto3): and to deserialize the results of a DescribeEntity call into an object:'
+  - 'Usage with AWS SDK for Python (Boto3): client = boto3.client("marketplace-catalog", region_name=''us-east-1'')'
+  - 'Usage with AWS SDK for Python (Boto3): def ami_add_delivery_options():'
+  - 'Usage with AWS SDK for Python (Boto3): from aws_marketplace_catalog_shapes_amiproduct_1_0_changetypes.models.add_delivery_options_change_detail
+    import AddDeliveryOptionsChangeDetail'
+  - 'Usage with AWS SDK for Python (Boto3): from aws_marketplace_catalog_shapes_amiproduct_1_0_changetypes.models.add_version
+    import AddVersion'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-marketplace-catalog-api-shapes-for-python/blob/main/README.md
+  path: README.md
+  blob_sha: 82df8f599adac2b3e605c89293d490f1146640d4
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: f2f711561b7b9f9fa410d57e6e82ddae08dcfb19
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: eb386640859319f595b3b48e851235041b5c8bf5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1765323
+- type: Git tree
+  status: captured
+  sha: 691731fd8244fe8e1d014273431ece2ad9a8206c
+  truncated: false
+- type: source_file
+  path: src/aws_marketplace_catalog_shapes_amiproduct_1_0_changetypes/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/aws_marketplace_catalog_shapes_amiproduct_1_0_changetypes/models/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/aws_marketplace_catalog_shapes_amiproduct_1_0_changetypes/models/access_endpoint_url.py
+  blob_sha: 330747f8d6b69ddd911a9c408dc8fa8419f712ea
+  retrieved: true
+- type: source_file
+  path: src/aws_marketplace_catalog_shapes_amiproduct_1_0_changetypes/models/add_ami_delivery_option_details.py
+  blob_sha: da39b7b2a182d00a0bab1f54a153675455a80d05
+  retrieved: true

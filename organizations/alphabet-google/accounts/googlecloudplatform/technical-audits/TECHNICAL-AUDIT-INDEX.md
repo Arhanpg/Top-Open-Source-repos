@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-25T20:26:57+00:00
+Updated: 2026-12-26T00:45:34+00:00
 
 ## Status counts
 
-- evidence_only: 439
+- evidence_only: 462
 - insufficient_evidence: 6
 
 ## Repository dossiers
@@ -434,6 +434,29 @@ Updated: 2026-12-25T20:26:57+00:00
 | compute-video-demo-puppet-20573124 | evidence_only | [compute-video-demo-puppet-20573124.md](compute-video-demo-puppet-20573124.md) | [compute-video-demo-puppet-20573124.yaml](compute-video-demo-puppet-20573124.yaml) |
 | compute-video-demo-salt-17379168 | evidence_only | [compute-video-demo-salt-17379168.md](compute-video-demo-salt-17379168.md) | [compute-video-demo-salt-17379168.yaml](compute-video-demo-salt-17379168.yaml) |
 | compute-virtual-ethernet-freebsd-593871859 | evidence_only | [compute-virtual-ethernet-freebsd-593871859.md](compute-virtual-ethernet-freebsd-593871859.md) | [compute-virtual-ethernet-freebsd-593871859.yaml](compute-virtual-ethernet-freebsd-593871859.yaml) |
+| compute-virtual-ethernet-linux-139756429 | evidence_only | [compute-virtual-ethernet-linux-139756429.md](compute-virtual-ethernet-linux-139756429.md) | [compute-virtual-ethernet-linux-139756429.yaml](compute-virtual-ethernet-linux-139756429.yaml) |
+| compute-virtual-ethernet-windows-187116321 | evidence_only | [compute-virtual-ethernet-windows-187116321.md](compute-virtual-ethernet-windows-187116321.md) | [compute-virtual-ethernet-windows-187116321.yaml](compute-virtual-ethernet-windows-187116321.yaml) |
+| compute-windows-drivers-30994515 | evidence_only | [compute-windows-drivers-30994515.md](compute-windows-drivers-30994515.md) | [compute-windows-drivers-30994515.yaml](compute-windows-drivers-30994515.yaml) |
+| confidential-space-746470081 | evidence_only | [confidential-space-746470081.md](confidential-space-746470081.md) | [confidential-space-746470081.yaml](confidential-space-746470081.yaml) |
+| config-validator-178277384 | evidence_only | [config-validator-178277384.md](config-validator-178277384.md) | [config-validator-178277384.yaml](config-validator-178277384.yaml) |
+| consul-docker-202310374 | evidence_only | [consul-docker-202310374.md](consul-docker-202310374.md) | [consul-docker-202310374.yaml](consul-docker-202310374.yaml) |
+| contact-center-ai-samples-462885956 | evidence_only | [contact-center-ai-samples-462885956.md](contact-center-ai-samples-462885956.md) | [contact-center-ai-samples-462885956.yaml](contact-center-ai-samples-462885956.yaml) |
+| container-definitions-165113564 | evidence_only | [container-definitions-165113564.md](container-definitions-165113564.md) | [container-definitions-165113564.yaml](container-definitions-165113564.yaml) |
+| container-developer-workshop-464575870 | evidence_only | [container-developer-workshop-464575870.md](container-developer-workshop-464575870.md) | [container-developer-workshop-464575870.yaml](container-developer-workshop-464575870.yaml) |
+| container-engine-accelerators-101113696 | evidence_only | [container-engine-accelerators-101113696.md](container-engine-accelerators-101113696.md) | [container-engine-accelerators-101113696.yaml](container-engine-accelerators-101113696.yaml) |
+| container-image-transfer-409482245 | evidence_only | [container-image-transfer-409482245.md](container-image-transfer-409482245.md) | [container-image-transfer-409482245.yaml](container-image-transfer-409482245.yaml) |
+| container-vm-guestbook-redis-python-19896092 | evidence_only | [container-vm-guestbook-redis-python-19896092.md](container-vm-guestbook-redis-python-19896092.md) | [container-vm-guestbook-redis-python-19896092.yaml](container-vm-guestbook-redis-python-19896092.yaml) |
+| continuous-deployment-bitbucket-70103682 | evidence_only | [continuous-deployment-bitbucket-70103682.md](continuous-deployment-bitbucket-70103682.md) | [continuous-deployment-bitbucket-70103682.yaml](continuous-deployment-bitbucket-70103682.yaml) |
+| continuous-deployment-circle-48258029 | evidence_only | [continuous-deployment-circle-48258029.md](continuous-deployment-circle-48258029.md) | [continuous-deployment-circle-48258029.yaml](continuous-deployment-circle-48258029.yaml) |
+| continuous-deployment-demo-39532387 | evidence_only | [continuous-deployment-demo-39532387.md](continuous-deployment-demo-39532387.md) | [continuous-deployment-demo-39532387.yaml](continuous-deployment-demo-39532387.yaml) |
+| continuous-deployment-on-kubernetes-45876369 | evidence_only | [continuous-deployment-on-kubernetes-45876369.md](continuous-deployment-on-kubernetes-45876369.md) | [continuous-deployment-on-kubernetes-45876369.yaml](continuous-deployment-on-kubernetes-45876369.yaml) |
+| conversational-analytics-prism-1444485051 | evidence_only | [conversational-analytics-prism-1444485051.md](conversational-analytics-prism-1444485051.md) | [conversational-analytics-prism-1444485051.yaml](conversational-analytics-prism-1444485051.yaml) |
+| conversational-insights-devkit-1009800136 | evidence_only | [conversational-insights-devkit-1009800136.md](conversational-insights-devkit-1009800136.md) | [conversational-insights-devkit-1009800136.yaml](conversational-insights-devkit-1009800136.yaml) |
+| core-solution-services-668783558 | evidence_only | [core-solution-services-668783558.md](core-solution-services-668783558.md) | [core-solution-services-668783558.yaml](core-solution-services-668783558.yaml) |
+| cortex-applayer-569933911 | evidence_only | [cortex-applayer-569933911.md](cortex-applayer-569933911.md) | [cortex-applayer-569933911.yaml](cortex-applayer-569933911.yaml) |
+| cortex-dag-generator-466278564 | evidence_only | [cortex-dag-generator-466278564.md](cortex-dag-generator-466278564.md) | [cortex-dag-generator-466278564.yaml](cortex-dag-generator-466278564.yaml) |
+| cortex-data-foundation-466278534 | evidence_only | [cortex-data-foundation-466278534.md](cortex-data-foundation-466278534.md) | [cortex-data-foundation-466278534.yaml](cortex-data-foundation-466278534.yaml) |
+| cortex-framework-1223847012 | evidence_only | [cortex-framework-1223847012.md](cortex-framework-1223847012.md) | [cortex-framework-1223847012.yaml](cortex-framework-1223847012.yaml) |
 | data-pipeline-14596461 | evidence_only | [data-pipeline-14596461.md](data-pipeline-14596461.md) | [data-pipeline-14596461.yaml](data-pipeline-14596461.yaml) |
 | dataflowjavasdk-27503425 | evidence_only | [dataflowjavasdk-27503425.md](dataflowjavasdk-27503425.md) | [dataflowjavasdk-27503425.yaml](dataflowjavasdk-27503425.yaml) |
 | dataflowpythonsdk-52123243 | evidence_only | [dataflowpythonsdk-52123243.md](dataflowpythonsdk-52123243.md) | [dataflowpythonsdk-52123243.yaml](dataflowpythonsdk-52123243.yaml) |

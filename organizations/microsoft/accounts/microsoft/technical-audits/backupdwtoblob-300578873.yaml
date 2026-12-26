@@ -1,0 +1,64 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:30:35+00:00'
+evidence_fingerprint: b7d933446659f218cdb21f32e60711bd6d17187ffbd9efb739c850066a855134
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BackupDwToBlob
+  repository_id: 300578873
+  url: https://github.com/microsoft/BackupDwToBlob
+  description: An Azure Data Factory pipeline with T-SQL and REST API to backup an Azure Synapse provisioned SQL
+    Pool to Azure BLOB storage.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-12-07T18:43:57Z'
+  stars: 15
+  readme_url: https://github.com/microsoft/BackupDwToBlob/blob/main/README.md
+  readme_path: README.md
+  readme_sha: acf193317847e9a5f7b72214744aa257e2d35268
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 6d0a8f955e8492f1f0fa660d5b3a1d5844f0e4e2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The inspiration for this was to create an Azure Data Factory set of pipelines to backup an Azure Synapse
+    Provisioned Pool database to Azure BLOB storage in such a way that the database will look the same when restored
+    and return the same result from the same query over the database, or as closely as is possible.
+  why_used: An Azure Data Factory pipeline with T-SQL and REST API to backup an Azure Synapse provisioned SQL Pool
+    to Azure BLOB storage.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BackupDwToBlob/blob/main/README.md
+  path: README.md
+  blob_sha: acf193317847e9a5f7b72214744aa257e2d35268
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 6d0a8f955e8492f1f0fa660d5b3a1d5844f0e4e2
+  truncated: false

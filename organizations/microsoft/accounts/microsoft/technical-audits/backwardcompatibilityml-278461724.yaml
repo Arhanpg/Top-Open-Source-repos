@@ -1,0 +1,195 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:31:48+00:00'
+evidence_fingerprint: 69161483c550e796a2edf0bed448efe2c6a52244aeca5ba4095f5bbbf250b489
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BackwardCompatibilityML
+  repository_id: 278461724
+  url: https://github.com/microsoft/BackwardCompatibilityML
+  description: Project for open sourcing research efforts on Backward Compatibility in Machine Learning
+  default_branch: dev
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-03T23:08:05Z'
+  stars: 75
+  readme_url: https://github.com/microsoft/BackwardCompatibilityML/blob/dev/README.md
+  readme_path: README.md
+  readme_sha: 3e4b315e801cf0661e05a251d8b70b0994c99ce8
+  manifest_paths:
+  - package.json
+  - requirements.txt
+  - setup.py
+  - docs/Makefile
+  source_files_inspected:
+  - development/compatibility-analysis/app.py
+  - development/model-comparison/app.py
+  - backwardcompatibilityml/__init__.py
+  - backwardcompatibilityml/comparison_management.py
+  repository_tree:
+    status: captured
+    sha: ca403ba7ef8513d63222267336e589a7bc522117
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Updates that may improve an AI system’s accuracy can also introduce new and unanticipated errors that
+    damage user trust. Updates that introduce new errors can also break trust between software components and machine
+    learning models, as these errors are propagated and compounded throughout larger integrated AI systems. The
+    Backward Compatibility ML library is an open-source project for evaluating AI system updates in a new way for
+    increasing system reliability and human trust in AI predictions for actions.
+  why_used: Project for open sourcing research efforts on Backward Compatibility in Machine Learning
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - Python
+    - TypeScript
+    - CSS
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/core'
+    - '@babel/preset-env'
+    - '@babel/preset-react'
+    - '@babel/preset-typescript'
+    - '@fluentui/react'
+    - '@pmmmwh/react-refresh-webpack-plugin'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@types/jest'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/react-redux'
+    - '@types/redux'
+    - Jinja2
+    - Pillow
+    - axios
+    - babel-core
+    - babel-jest
+    - babel-loader
+    - babel-minify-webpack-plugin
+    - babel-polyfill
+    - babel-preset-es2015
+    - babel-preset-stage-0
+    - cross-env
+    - css-loader
+    - d3
+    - file-loader
+    - greenlet
+    - html-webpack-plugin
+    - jest
+    - jquery
+    - lodash
+    - mini-css-extract-plugin
+    - mlflow
+    - numpy
+    - plotly.js-dist
+    - rai_core_flask
+    - react
+    - react-dom
+    - react-redux
+    - react-refresh
+    - react-test-renderer
+    - redux
+    - redux-logger
+    - redux-thunk
+    - request
+    - request-promise
+    - scikit-learn
+    - source-map-loader
+    - style-loader
+    - tensorboard
+    - tensorboard-plugin-wit
+    - tensorflow
+    - tensorflow-datasets
+    - tensorflow-estimator
+    - tensorflow-metadata
+    - torch
+    - ts-jest
+    - ts-loader
+    - ts-node
+    - typescript
+    - webpack
+    - webpack-cli
+    - webpack-dev-server
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: development/compatibility-analysis/app.py,
+    development/model-comparison/app.py, backwardcompatibilityml/__init__.py, backwardcompatibilityml/comparison_management.py'
+  setup_and_usage:
+  - 'Getting Started: 1. Setup a Python virtual environment or Conda environment and activate it.'
+  - 'Getting Started: 2. From within the root folder of this project do pip install -r requirements.txt'
+  - 'Getting Started: 3. From within the root folder do npm install'
+  - 'Getting Started: 4. From within the root folder of this project do npm run build && pip install -e . or NODE_ENV=production
+    npx webpack && pip install -e .'
+  - 'Getting Started: 5. You should now be able to import the backwardcompatibilityml module and use it.'
+  limitations:
+  - 'Compatibility Analysis Widget: - Open a new terminal and within the project root folder do FLASK_ENV=development
+    FLASK_APP=development/compatibility-analysis/app.py flask run --host 0.0.0.0 --port 5000 on Linux or set FLASK_ENV=development
+    && set FLASK_APP=development\compatibility-analysis\app.py && flask run --host 0.0.0.0 --port 5000 on Windows.
+    This will start the Flask serv'
+  - 'Compatibility Analysis Widget: - Open a new terminal, then from within the project root folder do npm run start-compatibility-analysis'
+  - 'Compatibility Analysis Widget: - Open your browser and point it to http:// :3000'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BackwardCompatibilityML/blob/dev/README.md
+  path: README.md
+  blob_sha: 3e4b315e801cf0661e05a251d8b70b0994c99ce8
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 18e7a221248dd884d9f28c2e676e53e0fca40030
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: ab39f1b18244b1e930d8560d83c83215feb74b42
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: a9820222fcf2a3db79613fb3490572dd3a04373f
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 6bd4cf3754fe032f5149b831e994185195094780
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 23091579
+    Python: 179355
+    TypeScript: 119922
+    CSS: 33108
+    JavaScript: 4385
+    Shell: 678
+- type: Git tree
+  status: captured
+  sha: ca403ba7ef8513d63222267336e589a7bc522117
+  truncated: false
+- type: source_file
+  path: development/compatibility-analysis/app.py
+  blob_sha: 911644bf267eb24e06940f0c8d0ab8bc0f55d40b
+  retrieved: true
+- type: source_file
+  path: development/model-comparison/app.py
+  blob_sha: dcb40f2cdec2fa691bc00e2ec577ce35850b8c99
+  retrieved: true
+- type: source_file
+  path: backwardcompatibilityml/__init__.py
+  blob_sha: b7c525821a811a09e77cfd652052fb83566f62c1
+  retrieved: true
+- type: source_file
+  path: backwardcompatibilityml/comparison_management.py
+  blob_sha: 3d037681fb6fd596604b50dfd2bb74c485a3e0c4
+  retrieved: true

@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:20:08+00:00'
+evidence_fingerprint: b6735d789791da4e4761ea305de01aac316d38999883c18398666ea68e1c437e
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/fleet-command
+  repository_id: 371779351
+  url: https://github.com/NVIDIA/fleet-command
+  description: NVIDIA Fleet Command is a hybrid-cloud platform for securely and remotely deploying, managing, and
+    scaling AI across dozens or up to thousands of servers or edge devices. For more info please refer to https://www.nvidia.com/en-us/data-center/products/fleet-command/
+  default_branch: master
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-07-20T18:57:02Z'
+  stars: 17
+  readme_url: https://github.com/NVIDIA/fleet-command/blob/master/readme.md
+  readme_path: readme.md
+  readme_sha: 7d8c144618648bc8116bff884a44c17072da4270
+  manifest_paths:
+  - azure-iot/azure-iot-read/Dockerfile
+  - azure-iot/azure-iot-read/requirements.txt
+  source_files_inspected:
+  - azure-iot/azure-iot-read/azure-send-message-deviceto-cloud.py
+  - azure-iot/azure-iot-read/read.py
+  - azure-iot/video-analytics-demo-old/config/create_config.py
+  - azure-iot/video-analytics-demo/config/create_config.py
+  repository_tree:
+    status: captured
+    sha: 145cd1eec6e1658849ecb3fc02144e5317703da7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NVIDIA Fleet Command is a hybrid-cloud platform for securely and remotely deploying, managing, and scaling
+    AI across dozens or up to thousands of servers or edge devices. Instead of spending weeks planning and executing
+    deployments, administrators can in minutes scale AI to retail stores, warehouses, hospitals, or city street
+    intersections. With the capability of an entire IT division in a single control plane, administrators can manage
+    the lifecycle of AI applications, update system software over the air, and remotely monitor and access systems.
+  why_used: NVIDIA Fleet Command is a hybrid-cloud platform for securely and remotely deploying, managing, and scaling
+    AI across dozens or up to thousands of servers or edge devices. For more info please refer to https://www.nvidia.com/en-us/data-center/products/fleet-command/
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    - Mustache
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - asyncio
+    - azure-eventhub
+    - azure-iot-device
+    - azure-iot-hub
+    - sh
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: azure-iot/azure-iot-read/azure-send-message-deviceto-cloud.py,
+    azure-iot/azure-iot-read/read.py, azure-iot/video-analytics-demo-old/config/create_config.py, azure-iot/video-analytics-demo/config/create_config.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/fleet-command/blob/master/readme.md
+  path: readme.md
+  blob_sha: 7d8c144618648bc8116bff884a44c17072da4270
+  retrieved: true
+- type: manifest
+  path: azure-iot/azure-iot-read/Dockerfile
+  blob_sha: 56f6f3a26be664ff7a8e2b121c9f5cda26e8d878
+  retrieved: true
+- type: manifest
+  path: azure-iot/azure-iot-read/requirements.txt
+  blob_sha: 1c4831c0eac0ab8250f6cfcc7cadba029ccc082b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 27882
+    HTML: 18844
+    Mustache: 18390
+    Dockerfile: 152
+- type: Git tree
+  status: captured
+  sha: 145cd1eec6e1658849ecb3fc02144e5317703da7
+  truncated: false
+- type: source_file
+  path: azure-iot/azure-iot-read/azure-send-message-deviceto-cloud.py
+  blob_sha: 6b37320345d372fedb325c257b106889443df256
+  retrieved: true
+- type: source_file
+  path: azure-iot/azure-iot-read/read.py
+  blob_sha: 99af33887bd5c23f985d33fe1a7809eddc7f14e7
+  retrieved: true
+- type: source_file
+  path: azure-iot/video-analytics-demo-old/config/create_config.py
+  blob_sha: 053c74ff876524c72fe4ab03f069c71bb27a84b9
+  retrieved: true
+- type: source_file
+  path: azure-iot/video-analytics-demo/config/create_config.py
+  blob_sha: bd7508bab9d6996bac7eea14013b7741963576fe
+  retrieved: true

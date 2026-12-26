@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:43:08+00:00'
+evidence_fingerprint: 83e859bfd29aff2f1742daff4a7b485eda67dd56d93399a5eb9822c5e184610d
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cortex-dag-generator
+  repository_id: 466278564
+  url: https://github.com/GoogleCloudPlatform/cortex-dag-generator
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-27T17:20:03Z'
+  stars: 21
+  readme_url: https://github.com/GoogleCloudPlatform/cortex-dag-generator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 549bad33d8cb72be6b01d93811676ed3943f114d
+  manifest_paths: []
+  source_files_inspected:
+  - src/config_reader.py
+  - src/copy.sh
+  - src/generate_query.py
+  repository_tree:
+    status: captured
+    sha: 4b8d2050a53cd9095e44fd04f7b03a7827597c35
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**IMPORTANT: This README file is obsolete and no longer receives updates.** For the most current and
+    reliable information, refer to the new documentation at Google Cloud Cortex Framework Overview.'
+  why_used: '**IMPORTANT: This README file is obsolete and no longer receives updates.** For the most current and
+    reliable information, refer to the new documentation at Google Cloud Cortex Framework Overview.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Jinja
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/config_reader.py,
+    src/copy.sh, src/generate_query.py, src/template_dag/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cortex-dag-generator/blob/main/README.md
+  path: README.md
+  blob_sha: 549bad33d8cb72be6b01d93811676ed3943f114d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 235742
+    Shell: 9049
+    Jinja: 3763
+- type: Git tree
+  status: captured
+  sha: 4b8d2050a53cd9095e44fd04f7b03a7827597c35
+  truncated: false
+- type: source_file
+  path: src/config_reader.py
+  blob_sha: 624cc18f8ec969a6357b5402ad32b87fad9995b0
+  retrieved: true
+- type: source_file
+  path: src/copy.sh
+  blob_sha: 2edf9a458a7a3bf3ff789550bc2f07f25bbe23c2
+  retrieved: true
+- type: source_file
+  path: src/generate_query.py
+  blob_sha: ca7b70489211b69d535c0827291ce3ac4d32b7a0
+  retrieved: true
+- type: source_file
+  path: src/template_dag/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

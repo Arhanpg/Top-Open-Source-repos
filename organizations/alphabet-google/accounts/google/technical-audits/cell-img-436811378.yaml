@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:35:47+00:00'
+evidence_fingerprint: abb876cdc61244d6f9cc51e9da4412128a0576ffa2990b92461f39a96a300db2
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/cell_img
+  repository_id: 436811378
+  url: https://github.com/google/cell_img
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-08-28T16:26:19Z'
+  stars: 8
+  readme_url: https://github.com/google/cell_img/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 548425c6ba4ce644af131d3943f415284530854f
+  manifest_paths:
+  - setup.py
+  - cell_img/image_grid/setup.py
+  - cell_img/malaria_liver/parasite_emb/setup.py
+  source_files_inspected:
+  - cell_img/__init__.py
+  - cell_img/analysis/activity_lib.py
+  - cell_img/analysis/anova.py
+  repository_tree:
+    status: captured
+    sha: 97a35eff8691d63d2d66d0dc0645d7c6fa2e1cea
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'The main steps for the code in this repository are:'
+  why_used: 'The main steps for the code in this repository are:'
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cell_img/__init__.py,
+    cell_img/analysis/__init__.py, cell_img/analysis/activity_lib.py, cell_img/analysis/anova.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/cell_img/blob/main/README.md
+  path: README.md
+  blob_sha: 548425c6ba4ce644af131d3943f415284530854f
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: c675d8e3df2c7515989ee3636f12a5955cef3b8c
+  retrieved: true
+- type: manifest
+  path: cell_img/image_grid/setup.py
+  blob_sha: c335c6fb4be587f89b3825360ba4e3fd8ad0fd12
+  retrieved: true
+- type: manifest
+  path: cell_img/malaria_liver/parasite_emb/setup.py
+  blob_sha: 94b6ff0716b67c9254f7e7204ace073755becd2a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 9612379
+    Python: 536973
+- type: Git tree
+  status: captured
+  sha: 97a35eff8691d63d2d66d0dc0645d7c6fa2e1cea
+  truncated: false
+- type: source_file
+  path: cell_img/__init__.py
+  blob_sha: 32c8956f47f2b670e4049d5d0424777e88808e39
+  retrieved: true
+- type: source_file
+  path: cell_img/analysis/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: cell_img/analysis/activity_lib.py
+  blob_sha: 9ba1b239f39e9a87fa9f57f9dd70c7fdb5d79919
+  retrieved: true
+- type: source_file
+  path: cell_img/analysis/anova.py
+  blob_sha: e7fa042bcb0be1dab757b093a9a16e6cbb0784f8
+  retrieved: true

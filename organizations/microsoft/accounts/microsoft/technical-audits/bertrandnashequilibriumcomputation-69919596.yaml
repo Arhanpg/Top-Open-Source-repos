@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:41:23+00:00'
+evidence_fingerprint: a956b83705668d4ab44f31da3732f9b6f2287ae2415933349309834d715e9e46
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BertrandNashEquilibriumComputation
+  repository_id: 69919596
+  url: https://github.com/microsoft/BertrandNashEquilibriumComputation
+  description: ' Algorithms to find Bertrand Nash equilibria in pricing games  '
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-11-28T19:12:35Z'
+  stars: 29
+  readme_url: https://github.com/microsoft/BertrandNashEquilibriumComputation/blob/master/Readme.md
+  readme_path: Readme.md
+  readme_sha: b57772a8a4e7c466352403273d0995a45be39e68
+  manifest_paths: []
+  source_files_inspected:
+  - LogitDemandEquilibriumComputation/config.py
+  - LogitDemandEquilibriumComputation/LogitDemandEquilibriumComputation.py
+  - LogitDemandEquilibriumComputation/Market.py
+  - LogitDemandEquilibriumComputation/Mixed_Logit_Best_Response_Dynamic.py
+  repository_tree:
+    status: captured
+    sha: 310cf713eb0bcbd95b0bf5063bd76f7f9ab06558
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a python library consisting of an implementation of different algorithms to compute a Bertrand-Nash
+    equilibrium of the price competition game for differentiated products, when the demand is a multinomial logit,
+    or a mixture of these. It also includes algorithms to compute equilibrium of an entry game with minimum profit
+    requirements. This would be of interest to econometricians who wish to do counter factual evaluation given mixed-logit
+    demand models. In order to use this library market.py must be imported in the code. Then an instance of market
+    has to be created and initiated.
+  why_used: Algorithms to find Bertrand Nash equilibria in pricing games
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: LogitDemandEquilibriumComputation/config.py,
+    LogitDemandEquilibriumComputation/LogitDemandEquilibriumComputation.py, LogitDemandEquilibriumComputation/Market.py,
+    LogitDemandEquilibriumComputation/Mixed_Logit_Best_Response_Dynamic.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BertrandNashEquilibriumComputation/blob/master/Readme.md
+  path: Readme.md
+  blob_sha: b57772a8a4e7c466352403273d0995a45be39e68
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 13266
+- type: Git tree
+  status: captured
+  sha: 310cf713eb0bcbd95b0bf5063bd76f7f9ab06558
+  truncated: false
+- type: source_file
+  path: LogitDemandEquilibriumComputation/config.py
+  blob_sha: 19545b0a5610b5fc057aaed20c55b73abbe49c23
+  retrieved: true
+- type: source_file
+  path: LogitDemandEquilibriumComputation/LogitDemandEquilibriumComputation.py
+  blob_sha: f8159f6951598fb8289489984ad518797ab518da
+  retrieved: true
+- type: source_file
+  path: LogitDemandEquilibriumComputation/Market.py
+  blob_sha: 1c6772bd82ff872c20aa9d4919a4edf57fa0e58b
+  retrieved: true
+- type: source_file
+  path: LogitDemandEquilibriumComputation/Mixed_Logit_Best_Response_Dynamic.py
+  blob_sha: db5b7836a2425357fc06541dfa3614339418478b
+  retrieved: true

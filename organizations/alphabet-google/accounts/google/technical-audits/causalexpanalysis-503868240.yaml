@@ -1,0 +1,71 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:21:27+00:00'
+evidence_fingerprint: 1216633a0d205066327c394662ce8c6ffd12f312d92811464e3dff0f7b928f21
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/causalexpanalysis
+  repository_id: 503868240
+  url: https://github.com/google/causalexpanalysis
+  description: Causal and Experiment Analysis
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-06-24T19:17:37Z'
+  stars: 19
+  readme_url: https://github.com/google/causalexpanalysis/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1e70fe41c11584264b39aaf481710615747168b7
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 76851229d46dbb1ba5b521f0b6d76b8d595554b5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The CausalExpAnalysis R package contains functions to perform causal and experiment analysis, i.e., analysis
+    for the causal inference of both experiments and observational studies, within a single framework, with a unifying
+    theme of evaluating covariate balance. Three kinds of samples can be created—unadjusted, weighted, and matched—and
+    two kinds of estimators of treatment effects—an analysis of variance (ANOVA) estimator, i.e., a simple difference-in-means
+    estimator, and an analysis of covariance (ANCOVA) estimator, i.e., a regression adjustment estimator, with either
+    equal or unequal slopes assumption for the covariates. Contains helper functions for statistical inference and
+    modeling, visualization of results, and data manipulation.
+  why_used: Causal and Experiment Analysis
+  core_features: []
+  technology_stack:
+    languages:
+    - R
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Installation: install.packages("devtools")'
+  - 'Installation: devtools::install_github("google/CausalExpAnalysis")'
+  - 'Installation: library(CausalExpAnalysis)'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/causalexpanalysis/blob/main/README.md
+  path: README.md
+  blob_sha: 1e70fe41c11584264b39aaf481710615747168b7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    R: 160551
+- type: Git tree
+  status: captured
+  sha: 76851229d46dbb1ba5b521f0b6d76b8d595554b5
+  truncated: false

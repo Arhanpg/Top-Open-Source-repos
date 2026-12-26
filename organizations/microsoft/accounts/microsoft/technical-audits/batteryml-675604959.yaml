@@ -1,0 +1,148 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:38:59+00:00'
+evidence_fingerprint: bbbe0b3c98b678f0efb68c44f8098634de71b1afd5c1a57ca67dd10281e6500d
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BatteryML
+  repository_id: 675604959
+  url: https://github.com/microsoft/BatteryML
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-12-18T08:01:43Z'
+  stars: 790
+  readme_url: https://github.com/microsoft/BatteryML/blob/main/README.md
+  readme_path: README.md
+  readme_sha: fa641861b0d240b9f95b7bea98dc3af2b762dbb1
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - batteryml/__init__.py
+  - batteryml/builders.py
+  - batteryml/data/__init__.py
+  - batteryml/data/battery_data.py
+  repository_tree:
+    status: captured
+    sha: f600e95b9fe23bfe7b247e16b3dfd6dca403d610
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Official code and data repository of BatteryML: An Open-Source Tool for Machine Learning on Battery
+    Degradation (ICLR 2024). Please star, watch, and fork BatteryML for the active updates! We appreciate any questions
+    and suggestions!'
+  why_used: 'Official code and data repository of BatteryML: An Open-Source Tool for Machine Learning on Battery
+    Degradation (ICLR 2024). Please star, watch, and fork BatteryML for the active updates! We appreciate any questions
+    and suggestions!'
+  core_features:
+  - name: '**Open-source and Community-driven:** BatteryML is an open-source project for battery degradation modeling,
+      encouraging contributions and collaboration from the'
+    description: '**Open-source and Community-driven:** BatteryML is an open-source project for battery degradation
+      modeling, encouraging contributions and collaboration from the communities of both computer science and battery
+      research to push the frontiers of this crucial field.'
+    evidence:
+    - 'README.md#Highlights:'
+  - name: '**A Comprehensive Dataset Collection:** BatteryML includes a comprehensive dataset collection, allowing
+      easy accesses to most publicly available battery data.'
+    description: '**A Comprehensive Dataset Collection:** BatteryML includes a comprehensive dataset collection,
+      allowing easy accesses to most publicly available battery data.'
+    evidence:
+    - 'README.md#Highlights:'
+  - name: '**Preprocessing and Feature Engineering:** Our tool offers built-in data preprocessing and feature engineering
+      capabilities, making it easier for researchers an'
+    description: '**Preprocessing and Feature Engineering:** Our tool offers built-in data preprocessing and feature
+      engineering capabilities, making it easier for researchers and developers to prepare ready-to-use battery
+      datasets for machine learning.'
+    evidence:
+    - 'README.md#Highlights:'
+  - name: '**A Wide Range of Models:** BatteryML already includes most classic models in the literature, enabling
+      developers to quickly compare and benchmark different app'
+    description: '**A Wide Range of Models:** BatteryML already includes most classic models in the literature,
+      enabling developers to quickly compare and benchmark different approaches.'
+    evidence:
+    - 'README.md#Highlights:'
+  - name: '**Extensible and Customizable:** BatteryML provides flexible interfaces to support further extensions
+      and customizations, making it a versatile tool for potenti'
+    description: '**Extensible and Customizable:** BatteryML provides flexible interfaces to support further extensions
+      and customizations, making it a versatile tool for potential applications in battery research.'
+    evidence:
+    - 'README.md#Highlights:'
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - addict
+    - fire
+    - h5py
+    - matplotlib
+    - numba
+    - numpy
+    - openpyxl
+    - pandas
+    - pyyaml
+    - requests
+    - scikit-learn
+    - scipy
+    - tqdm
+    - xgboost
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: batteryml/__init__.py,
+    batteryml/builders.py, batteryml/data/__init__.py, batteryml/data/battery_data.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BatteryML/blob/main/README.md
+  path: README.md
+  blob_sha: fa641861b0d240b9f95b7bea98dc3af2b762dbb1
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: e845452aa3c54482550f665e71a5db088ecffbd6
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 88757ec3314a99905a51fac971b4bef1036d20e3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 665985
+    Python: 184185
+    Shell: 1123
+- type: Git tree
+  status: captured
+  sha: f600e95b9fe23bfe7b247e16b3dfd6dca403d610
+  truncated: false
+- type: source_file
+  path: batteryml/__init__.py
+  blob_sha: 605ff4d9a9c2b1c65bb7dc8500d9b5534a9d2391
+  retrieved: true
+- type: source_file
+  path: batteryml/builders.py
+  blob_sha: c90b9666c3fb129063c5cd93b47a758eda90ee08
+  retrieved: true
+- type: source_file
+  path: batteryml/data/__init__.py
+  blob_sha: 452b43cf18424c7b85167d669fa6d5e068993b9d
+  retrieved: true
+- type: source_file
+  path: batteryml/data/battery_data.py
+  blob_sha: 02da81653c7b0097430fca17fdd1da683dfee0d7
+  retrieved: true

@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:40:11+00:00'
+evidence_fingerprint: 6098d7aa26d5a16eae5c60b54ec826f903dac6e4c05f6a41fa66016458d3224d
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BeanSpy
+  repository_id: 3085152
+  url: https://github.com/microsoft/BeanSpy
+  description: BeanSpy is an open source Java servlet technology provided by Microsoft to retrieve JMX information
+    from Java EE application servers
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-09-22T15:27:15Z'
+  stars: 28
+  readme_url: https://github.com/microsoft/BeanSpy/blob/master/README
+  readme_path: README
+  readme_sha: a8a7aa608607cb5168ebb7803346d987a068ca41
+  manifest_paths: []
+  source_files_inspected:
+  - source/code/JEE/Common/src/com/interopbridges/scx/configuration/Config.java
+  - source/code/JEE/Common/src/com/interopbridges/scx/configuration/ConfigBundle.java
+  - source/code/JEE/Common/src/com/interopbridges/scx/configuration/ConfigKey.java
+  - source/code/JEE/Common/src/com/interopbridges/scx/configuration/JMXFilterParameters.java
+  repository_tree:
+    status: captured
+    sha: 640df15f7a2b7d6c8d8ed5060bc457dc58923887
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: /** * * * */
+  why_used: BeanSpy is an open source Java servlet technology provided by Microsoft to retrieve JMX information
+    from Java EE application servers
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - XSLT
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/code/JEE/Common/src/com/interopbridges/scx/configuration/Config.java,
+    source/code/JEE/Common/src/com/interopbridges/scx/configuration/ConfigBundle.java, source/code/JEE/Common/src/com/interopbridges/scx/configuration/ConfigKey.java,
+    source/code/JEE/Common/src/com/interopbridges/scx/configuration/JMXFilterParameters.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BeanSpy/blob/master/README
+  path: README
+  blob_sha: a8a7aa608607cb5168ebb7803346d987a068ca41
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 1234233
+    XSLT: 4220
+- type: Git tree
+  status: captured
+  sha: 640df15f7a2b7d6c8d8ed5060bc457dc58923887
+  truncated: false
+- type: source_file
+  path: source/code/JEE/Common/src/com/interopbridges/scx/configuration/Config.java
+  blob_sha: 8643618ac3902fc35603e957866d9c9627e99abd
+  retrieved: true
+- type: source_file
+  path: source/code/JEE/Common/src/com/interopbridges/scx/configuration/ConfigBundle.java
+  blob_sha: 5b19808b05262c79063cd74b27553cf514b4cf1d
+  retrieved: true
+- type: source_file
+  path: source/code/JEE/Common/src/com/interopbridges/scx/configuration/ConfigKey.java
+  blob_sha: c1d158f1b56286d64f5f1d5170854635048546d6
+  retrieved: true
+- type: source_file
+  path: source/code/JEE/Common/src/com/interopbridges/scx/configuration/JMXFilterParameters.java
+  blob_sha: 970f7ce7b11750a84e652c0ecd808cada12da232
+  retrieved: true

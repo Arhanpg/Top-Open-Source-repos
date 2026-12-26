@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:41:15+00:00'
+evidence_fingerprint: 7b0d5223f2e892f0de10b44adaa9589f068c3159a32594138eaf0951f497cbd3
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/MyBuddy
+  repository_id: 1374154533
+  url: https://github.com/Azure/MyBuddy
+  description: null
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-18T11:10:57Z'
+  stars: 0
+  readme_url: https://github.com/Azure/MyBuddy/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7f17def20bfafeb196f27ff51abc25dca1af292f
+  manifest_paths: []
+  source_files_inspected:
+  - Buddy.Terminal.Native.cs
+  repository_tree:
+    status: captured
+    sha: 8b5898a2ed2248a49f6ccce05072ca2d94e63415
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Your work lives everywhere, your attention shouldn''t have to.**'
+  why_used: '**Your work lives everywhere, your attention shouldn''t have to.**'
+  core_features:
+  - name: Collects a concise view of work that may need your attention, using a scan window capped at the last seven
+      days.
+    description: Collects a concise view of work that may need your attention, using a scan window capped at the
+      last seven days.
+    evidence:
+    - README.md#What it does
+  - name: Retains work items across scans until you explicitly mark them done or dismiss them.
+    description: Retains work items across scans until you explicitly mark them done or dismiss them.
+    evidence:
+    - README.md#What it does
+  - name: Uses source checkpoints and receipts to reduce repeated triage; incomplete coverage is reported rather
+      than presented as complete.
+    description: Uses source checkpoints and receipts to reduce repeated triage; incomplete coverage is reported
+      rather than presented as complete.
+    evidence:
+    - README.md#What it does
+  - name: Hands an approved task to native Copilot CLI once, with your chosen checkout and available agent.
+    description: Hands an approved task to native Copilot CLI once, with your chosen checkout and available agent.
+    evidence:
+    - README.md#What it does
+  - name: Reopens or focuses the **same saved conversation** without resubmitting its original task.
+    description: Reopens or focuses the **same saved conversation** without resubmitting its original task.
+    evidence:
+    - README.md#What it does
+  - name: Separates task approval from approval to publish messages, comments, or code.
+    description: Separates task approval from approval to publish messages, comments, or code.
+    evidence:
+    - README.md#What it does
+  technology_stack:
+    languages:
+    - PowerShell
+    - JavaScript
+    - HTML
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Buddy.Terminal.Native.cs'
+  setup_and_usage: []
+  limitations:
+  - 'Known limitations and troubleshooting: | Symptom or limitation | What to do |'
+  - 'Known limitations and troubleshooting: | Copilot remains running after closing its tab | Windows app execution
+    aliases can escape the terminal''s cleanup job. **Automatic cleanup is not guaranteed.** Use /exit inside Copilot
+    and wait for shutdown before closing the tab. |'
+  - 'Known limitations and troubleshooting: | Continue reports a leftover process | Do not delete history or launch
+    a duplicate. Cleanup needs explicit approval and verification of the exact process/session identity. |'
+  - 'Known limitations and troubleshooting: | Mark as done is disabled | It stays blocked while a native runtime
+    is active, including when waiting for input. Exit the runtime first; closing it does not automatically complete
+    the work item. |'
+  - 'Known limitations and troubleshooting: | Microsoft 365 scan remains queued | Run the registered automation
+    using **Run now in Scout**. The portal has no supported direct Scout trigger. |'
+  - 'Known limitations and troubleshooting: | Setup reports an incompatible CLI | Use an organization-approved CLI
+    version with the required flags and extension SDK support. There is no hidden fallback or automatic permission
+    change. |'
+  - 'Known limitations and troubleshooting: | Important folder cannot be resolved | Resolve the exact folder in
+    your own mailbox with Scout. Do not substitute the whole inbox. |'
+  - 'Known limitations and troubleshooting: | Another installation owns the live portal | Use one installed Buddy
+    folder per Windows account. Do not run setup in a second source checkout just to inspect it. Stop your own portal
+    normally before moving or upgrading. |'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/MyBuddy/blob/main/README.md
+  path: README.md
+  blob_sha: 7f17def20bfafeb196f27ff51abc25dca1af292f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 263751
+    JavaScript: 75301
+    HTML: 48730
+    C#: 10931
+- type: Git tree
+  status: captured
+  sha: 8b5898a2ed2248a49f6ccce05072ca2d94e63415
+  truncated: false
+- type: source_file
+  path: Buddy.Terminal.Native.cs
+  blob_sha: 5ee956e7ef42b3acc8890faef8699a336a61f1b9
+  retrieved: true

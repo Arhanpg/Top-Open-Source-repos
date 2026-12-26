@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:45:24+00:00'
+evidence_fingerprint: 0eb9a51a621102c3bdd3b7654d6f968ef6d2f339121bd22e485114ba1ebf0f0d
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/certificate-transparency-rfcs
+  repository_id: 20069953
+  url: https://github.com/google/certificate-transparency-rfcs
+  description: Certificate Transparency RFC
+  default_branch: master
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-08-31T18:56:04Z'
+  stars: 81
+  readme_url: null
+  readme_path: null
+  readme_sha: null
+  manifest_paths:
+  - Makefile
+  - dns/Makefile
+  - redaction/Makefile
+  source_files_inspected:
+  - test_rfc_algorithms.py
+  repository_tree:
+    status: captured
+    sha: 75ab32c1ea1ac5061059356881d7e50682a3ba57
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Certificate Transparency RFC
+  why_used: Certificate Transparency RFC
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: test_rfc_algorithms.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: low
+evidence_sources:
+- type: README
+  url: null
+  path: null
+  blob_sha: null
+  retrieved: false
+- type: manifest
+  path: Makefile
+  blob_sha: 29ce7d0ec60181e45a4ae3f7863d140b0ede9cde
+  retrieved: true
+- type: manifest
+  path: dns/Makefile
+  blob_sha: c2957c94b052cca8aefa444b0d7a28e86feecaa2
+  retrieved: true
+- type: manifest
+  path: redaction/Makefile
+  blob_sha: ae222c8c42589a5735a7a8b35d73c286b9dcb5d5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 17645
+    Makefile: 1182
+- type: Git tree
+  status: captured
+  sha: 75ab32c1ea1ac5061059356881d7e50682a3ba57
+  truncated: false
+- type: source_file
+  path: test_rfc_algorithms.py
+  blob_sha: d1d7cfcb421b7ec899ae493a0a06fd7ea0deb0ab
+  retrieved: true

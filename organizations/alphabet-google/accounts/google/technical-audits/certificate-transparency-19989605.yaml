@@ -1,0 +1,137 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:40:36+00:00'
+evidence_fingerprint: ce9923289f8e2770a8c2c1cffaaa9c58b50582c9132c068137c04cead84b9d4d
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/certificate-transparency
+  repository_id: 19989605
+  url: https://github.com/google/certificate-transparency
+  description: Auditing for TLS certificates.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-08-02T10:33:41Z'
+  stars: 884
+  readme_url: https://github.com/google/certificate-transparency/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ace3d22a711586722ba23df59a14a0888101aa35
+  manifest_paths:
+  - python/Makefile
+  - python/requirements.txt
+  - python/setup.py
+  - test/Makefile
+  source_files_inspected:
+  - autogen.sh
+  - cpp/base/notification.cc
+  - cpp/base/notification.h
+  - cpp/base/notification_test.cc
+  repository_tree:
+    status: captured
+    sha: 45c436caf9dbc989ff352dc3e093c169e5c8719f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'certificate-transparency: Auditing for TLS certificates ======================================================='
+  why_used: Auditing for TLS certificates.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - Shell
+    - M4
+    - Makefile
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - Twisted
+    - absl-py
+    - bitstring
+    - cryptography
+    - dnspython
+    - ecdsa
+    - jsonschema
+    - mock
+    - protobuf
+    - requests
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: autogen.sh, cpp/base/notification.cc,
+    cpp/base/notification.h, cpp/base/notification_test.cc'
+  setup_and_usage: []
+  limitations:
+  - 'substitute gmake or gnumake below if that''s what your platform calls it:: make -C certificate-transparency
+    check # build the CT software & self-test'
+  - 'substitute gmake or gnumake below if that''s what your platform calls it:: The source code is generally arranged
+    according to implementation language, in'
+  - 'substitute gmake or gnumake below if that''s what your platform calls it:: the cpp and python subdirectories.
+    (Java'
+  - 'substitute gmake or gnumake below if that''s what your platform calls it:: code are in separate repositories.)'
+  - 'substitute gmake or gnumake below if that''s what your platform calls it:: The key subdirectories are:'
+  - 'substitute gmake or gnumake below if that''s what your platform calls it:: - For the main distributed CT Log
+    itself:'
+  - 'substitute gmake or gnumake below if that''s what your platform calls it:: - cpp/log: Main distributed CT Log
+    implementation.'
+  - 'substitute gmake or gnumake below if that''s what your platform calls it:: - cpp/merkletree: Merkle tree implementation.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/certificate-transparency/blob/master/README.md
+  path: README.md
+  blob_sha: ace3d22a711586722ba23df59a14a0888101aa35
+  retrieved: true
+- type: manifest
+  path: python/Makefile
+  blob_sha: 541c65d4a5afa02a8036695cbb14968c81d481cc
+  retrieved: true
+- type: manifest
+  path: python/requirements.txt
+  blob_sha: ef070ac9038f32071ca931ac35609783e54b0498
+  retrieved: true
+- type: manifest
+  path: python/setup.py
+  blob_sha: 8bb8ea1edea2bdb156e21cf452a09c94d0f10d77
+  retrieved: true
+- type: manifest
+  path: test/Makefile
+  blob_sha: 38b88a59e454510f2e90d7f2bc732d9ef43db45a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 777096
+    Python: 670964
+    Shell: 23098
+    M4: 19917
+    Makefile: 12335
+    HTML: 1195
+- type: Git tree
+  status: captured
+  sha: 45c436caf9dbc989ff352dc3e093c169e5c8719f
+  truncated: false
+- type: source_file
+  path: autogen.sh
+  blob_sha: ef9b9920f73f78c670bd8422f574289b5d36c54d
+  retrieved: true
+- type: source_file
+  path: cpp/base/notification.cc
+  blob_sha: 6517bc9cd0e09e19fa3860fd3ce5c51b4aa24860
+  retrieved: true
+- type: source_file
+  path: cpp/base/notification.h
+  blob_sha: 51a2b283b9912f2b64c5a65f500e39a0592fcc04
+  retrieved: true
+- type: source_file
+  path: cpp/base/notification_test.cc
+  blob_sha: 5559dc5afb2959db30eb5f3e471c82f57d477773
+  retrieved: true

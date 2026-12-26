@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:39:47+00:00'
+evidence_fingerprint: 027ebb47c13fe887694d8d9129c32b4544abd8f69c624804258947b92eda2cdb
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-connect-transcript-sender
+  repository_id: 507708566
+  url: https://github.com/aws-samples/amazon-connect-transcript-sender
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-06-27T21:48:09Z'
+  stars: 1
+  readme_url: https://github.com/aws-samples/amazon-connect-transcript-sender/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1a93af49ad7e657a025ff4f2200aca0ea1506d13
+  manifest_paths:
+  - boto3-latest/requirements.txt
+  - immediateSender/requirements.txt
+  - messageTriggeredSender/requirements.txt
+  source_files_inspected:
+  - immediateSender/lambda_function.py
+  - messageTriggeredSender/lambda_function.py
+  repository_tree:
+    status: captured
+    sha: a1a6434ba2986a617633664ec537b1d659de6cea
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This sample code shows a mechanism to send conversation transcripts to a user after the interaction completes.
+    Amazon Connnect Contact Lens generates the call transcription. Amazon Connect Chat functionality generates a
+    copy of the exchanged messages.
+  why_used: This sample code shows a mechanism to send conversation transcripts to a user after the interaction
+    completes. Amazon Connnect Contact Lens generates the call transcription. Amazon Connect Chat functionality
+    generates a copy of the exchanged messages.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: immediateSender/lambda_function.py,
+    messageTriggeredSender/lambda_function.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-connect-transcript-sender/blob/main/README.md
+  path: README.md
+  blob_sha: 1a93af49ad7e657a025ff4f2200aca0ea1506d13
+  retrieved: true
+- type: manifest
+  path: boto3-latest/requirements.txt
+  blob_sha: 1db657b6b33513004179265762389a4e67e19f9f
+  retrieved: true
+- type: manifest
+  path: immediateSender/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: messageTriggeredSender/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: GitHub Languages API
+  values:
+    Python: 15053
+- type: Git tree
+  status: captured
+  sha: a1a6434ba2986a617633664ec537b1d659de6cea
+  truncated: false
+- type: source_file
+  path: immediateSender/lambda_function.py
+  blob_sha: e4bfcf47fe4359bb32ef538818f3d52e6a6d61d9
+  retrieved: true
+- type: source_file
+  path: messageTriggeredSender/lambda_function.py
+  blob_sha: 6fa47a0bd7666d322a768edc56ee16ae522413a9
+  retrieved: true

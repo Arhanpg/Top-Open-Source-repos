@@ -1,0 +1,133 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:35:00+00:00'
+evidence_fingerprint: dbc698cf432fabc73d0c21d15aa17a6bdda68885a9294485eec811aba85965a0
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-connect-rules-engine
+  repository_id: 491783200
+  url: https://github.com/aws-samples/amazon-connect-rules-engine
+  description: Rules Engine for Amazon Connect  aims to deliver an engine sitting on top of Amazon Connect which
+    has the capability to build a hyper-personalised IVR experience for customers.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-03-28T00:47:28Z'
+  stars: 22
+  readme_url: https://github.com/aws-samples/amazon-connect-rules-engine/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b69ed3a6fae408296f5bd4237cf799643a25f7ba
+  manifest_paths:
+  - package.json
+  - lex/package.json
+  source_files_inspected:
+  - web/js/app.js
+  - env/example.sh
+  - lambda/BackupRulesetsAndTests.js
+  - lambda/BatchInferenceRunner.js
+  repository_tree:
+    status: captured
+    sha: dd50f556aa3121f0c18d010b6f17424014db954c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project aims to deliver an engine sitting on top of Amazon Connect which has the capability to build
+    a hyper-personalised IVR (DTMF and NLU) experience for your customers across voice and chat channels.
+  why_used: Rules Engine for Amazon Connect  aims to deliver an engine sitting on top of Amazon Connect which has
+    the capability to build a hyper-personalised IVR experience for customers.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Handlebars
+    - HTML
+    - Shell
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-sdk
+    - aws-sdk-mock
+    - axios
+    - chai
+    - handlebars
+    - lru-cache
+    - mocha
+    - moment
+    - moment-timezone
+    - node-gzip
+    - nyc
+    - papaparse
+    - rewire
+    - serverless
+    - serverless-prune-plugin
+    - sinon
+    - sprintf-js
+    - uuid
+    - weighted
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: web/js/app.js, env/example.sh,
+    lambda/BackupRulesetsAndTests.js, lambda/BatchInferenceRunner.js'
+  setup_and_usage: []
+  limitations:
+  - 'Security controls and review: Prior to any production deployment, AWS recommends undertaking an internal customer
+    security review and risk assessment which considers your organisation''s data classification and the logging,
+    storage and necessary security controls based on the sensitivity of capured and loaded data.'
+  - 'Security controls and review: Things to consider include but are not limited to:'
+  - 'Security controls and review: - Logging of PII data to AWS CloudWatch in integration AWS Lambda functions'
+  - 'Security controls and review: - Consideration of your organisation''s data classification and how this matches
+    data captured from your customers and loaded through integration functions'
+  - 'Security controls and review: - The potential need for encryption at rest for stored customer information in
+    the temporary Amazon DynamoDB state table'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-connect-rules-engine/blob/main/README.md
+  path: README.md
+  blob_sha: b69ed3a6fae408296f5bd4237cf799643a25f7ba
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 098bd29566aea2b8a4446a80137d3f2789197cfe
+  retrieved: true
+- type: manifest
+  path: lex/package.json
+  blob_sha: d5dd49f837e1549f1d188d869fc66bb61975beef
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 1088617
+    Handlebars: 562259
+    HTML: 11794
+    Shell: 7559
+    CSS: 6049
+- type: Git tree
+  status: captured
+  sha: dd50f556aa3121f0c18d010b6f17424014db954c
+  truncated: false
+- type: source_file
+  path: web/js/app.js
+  blob_sha: b3bc7f945b3f0760d7f257be400c83c8ae057b5f
+  retrieved: true
+- type: source_file
+  path: env/example.sh
+  blob_sha: 70e7be3d0e6add059a1e959fd20e85094e827a6d
+  retrieved: true
+- type: source_file
+  path: lambda/BackupRulesetsAndTests.js
+  blob_sha: e781eacd22c8a8a8c21e37b89d54b1a088c5c602
+  retrieved: true
+- type: source_file
+  path: lambda/BatchInferenceRunner.js
+  blob_sha: 3f07671cf2559b925742ee245df448c95805c1ef
+  retrieved: true

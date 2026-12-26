@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-25T20:26:39+00:00
+Updated: 2026-12-26T00:45:44+00:00
 
 ## Status counts
 
-- evidence_only: 346
+- evidence_only: 368
 - manual_reviewed: 38
 
 ## Repository dossiers
@@ -268,13 +268,35 @@ Updated: 2026-12-25T20:26:39+00:00
 | fastphotostyle-121539858 | manual_reviewed | [fastphotostyle-121539858.md](fastphotostyle-121539858.md) | [fastphotostyle-121539858.yaml](fastphotostyle-121539858.yaml) |
 | fission-211952632 | evidence_only | [fission-211952632.md](fission-211952632.md) | [fission-211952632.yaml](fission-211952632.yaml) |
 | flashdreams-1218835372 | evidence_only | [flashdreams-1218835372.md](flashdreams-1218835372.md) | [flashdreams-1218835372.yaml](flashdreams-1218835372.yaml) |
+| fleet-command-371779351 | evidence_only | [fleet-command-371779351.md](fleet-command-371779351.md) | [fleet-command-371779351.yaml](fleet-command-371779351.yaml) |
+| fleet-intelligence-client-1277259669 | evidence_only | [fleet-intelligence-client-1277259669.md](fleet-intelligence-client-1277259669.md) | [fleet-intelligence-client-1277259669.yaml](fleet-intelligence-client-1277259669.yaml) |
+| flownet2-pytorch-111462767 | evidence_only | [flownet2-pytorch-111462767.md](flownet2-pytorch-111462767.md) | [flownet2-pytorch-111462767.yaml](flownet2-pytorch-111462767.yaml) |
+| flowtron-260336664 | evidence_only | [flowtron-260336664.md](flowtron-260336664.md) | [flowtron-260336664.yaml](flowtron-260336664.yaml) |
 | forma-64423949 | evidence_only | [forma-64423949.md](forma-64423949.md) | [forma-64423949.yaml](forma-64423949.yaml) |
+| framework-reproducibility-176367517 | evidence_only | [framework-reproducibility-176367517.md](framework-reproducibility-176367517.md) | [framework-reproducibility-176367517.yaml](framework-reproducibility-176367517.yaml) |
+| free-threaded-python-841575965 | evidence_only | [free-threaded-python-841575965.md](free-threaded-python-841575965.md) | [free-threaded-python-841575965.yaml](free-threaded-python-841575965.yaml) |
+| fsi-samples-191777676 | evidence_only | [fsi-samples-191777676.md](fsi-samples-191777676.md) | [fsi-samples-191777676.yaml](fsi-samples-191777676.yaml) |
 | fuser-612216943 | manual_reviewed | [fuser-612216943.md](fuser-612216943.md) | [fuser-612216943.yaml](fuser-612216943.yaml) |
 | g-assist-917854168 | manual_reviewed | [g-assist-917854168.md](g-assist-917854168.md) | [g-assist-917854168.yaml](g-assist-917854168.yaml) |
+| game-agent-sdk-1250486012 | evidence_only | [game-agent-sdk-1250486012.md](game-agent-sdk-1250486012.md) | [game-agent-sdk-1250486012.yaml](game-agent-sdk-1250486012.yaml) |
+| garak-639097338 | evidence_only | [garak-639097338.md](garak-639097338.md) | [garak-639097338.yaml](garak-639097338.yaml) |
+| gbm-bench-197446555 | evidence_only | [gbm-bench-197446555.md](gbm-bench-197446555.md) | [gbm-bench-197446555.yaml](gbm-bench-197446555.yaml) |
+| gdbscripts-1303282861 | evidence_only | [gdbscripts-1303282861.md](gdbscripts-1303282861.md) | [gdbscripts-1303282861.yaml](gdbscripts-1303282861.yaml) |
+| gdn-cli-1284413064 | evidence_only | [gdn-cli-1284413064.md](gdn-cli-1284413064.md) | [gdn-cli-1284413064.yaml](gdn-cli-1284413064.yaml) |
+| gdrcopy-27734219 | evidence_only | [gdrcopy-27734219.md](gdrcopy-27734219.md) | [gdrcopy-27734219.yaml](gdrcopy-27734219.yaml) |
+| gds-nvidia-fs-318005034 | evidence_only | [gds-nvidia-fs-318005034.md](gds-nvidia-fs-318005034.md) | [gds-nvidia-fs-318005034.yaml](gds-nvidia-fs-318005034.yaml) |
+| gef-nsight-4290554 | evidence_only | [gef-nsight-4290554.md](gef-nsight-4290554.md) | [gef-nsight-4290554.yaml](gef-nsight-4290554.yaml) |
 | generativeaiexamples-707237272 | evidence_only | [generativeaiexamples-707237272.md](generativeaiexamples-707237272.md) | [generativeaiexamples-707237272.yaml](generativeaiexamples-707237272.yaml) |
 | geonemo-1465810002 | manual_reviewed | [geonemo-1465810002.md](geonemo-1465810002.md) | [geonemo-1465810002.yaml](geonemo-1465810002.yaml) |
 | gfmbench-api-1164561650 | evidence_only | [gfmbench-api-1164561650.md](gfmbench-api-1164561650.md) | [gfmbench-api-1164561650.yaml](gfmbench-api-1164561650.yaml) |
+| gitlab-answer-app-271661706 | evidence_only | [gitlab-answer-app-271661706.md](gitlab-answer-app-271661706.md) | [gitlab-answer-app-271661706.yaml](gitlab-answer-app-271661706.yaml) |
 | gmat-465077362 | evidence_only | [gmat-465077362.md](gmat-465077362.md) | [gmat-465077362.yaml](gmat-465077362.yaml) |
+| gmmts-lib-1263894558 | evidence_only | [gmmts-lib-1263894558.md](gmmts-lib-1263894558.md) | [gmmts-lib-1263894558.yaml](gmmts-lib-1263894558.yaml) |
+| go-dcgm-385388924 | evidence_only | [go-dcgm-385388924.md](go-dcgm-385388924.md) | [go-dcgm-385388924.yaml](go-dcgm-385388924.yaml) |
+| go-gpuallocator-190629056 | evidence_only | [go-gpuallocator-190629056.md](go-gpuallocator-190629056.md) | [go-gpuallocator-190629056.yaml](go-gpuallocator-190629056.yaml) |
+| go-nvfm-1277406185 | evidence_only | [go-nvfm-1277406185.md](go-nvfm-1277406185.md) | [go-nvfm-1277406185.yaml](go-nvfm-1277406185.yaml) |
+| go-nvlib-588278064 | evidence_only | [go-nvlib-588278064.md](go-nvlib-588278064.md) | [go-nvlib-588278064.yaml](go-nvlib-588278064.yaml) |
+| go-nvml-318004311 | evidence_only | [go-nvml-318004311.md](go-nvml-318004311.md) | [go-nvml-318004311.yaml](go-nvml-318004311.yaml) |
 | gpupowertest-500521872 | evidence_only | [gpupowertest-500521872.md](gpupowertest-500521872.md) | [gpupowertest-500521872.yaml](gpupowertest-500521872.yaml) |
 | gpustresstest-314058168 | evidence_only | [gpustresstest-314058168.md](gpustresstest-314058168.md) | [gpustresstest-314058168.yaml](gpustresstest-314058168.yaml) |
 | gr00t-dreams-999149797 | manual_reviewed | [gr00t-dreams-999149797.md](gr00t-dreams-999149797.md) | [gr00t-dreams-999149797.yaml](gr00t-dreams-999149797.yaml) |

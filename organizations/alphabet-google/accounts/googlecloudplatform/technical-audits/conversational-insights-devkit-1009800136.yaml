@@ -1,0 +1,176 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:39:32+00:00'
+evidence_fingerprint: dcbf26388264a79e1d3974c925b3aed30eabbe668cdf9b321cb31ce27c2fbce5
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/conversational-insights-devkit
+  repository_id: 1009800136
+  url: https://github.com/GoogleCloudPlatform/conversational-insights-devkit
+  description: A high level scripting API for Conversational Insights
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-24T13:20:58Z'
+  stars: 10
+  readme_url: https://github.com/GoogleCloudPlatform/conversational-insights-devkit/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 57382f1b2834dda80a1cea767856d4789136cbf7
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  - deploy/mcp-cloud-run/Dockerfile
+  - examples/terraform/cloud_run_function_ingest/function/requirements.txt
+  - src/cxidk/workflow/demo_artifacts/ui/Dockerfile
+  - src/cxidk/workflow/demo_artifacts/ui/requirements.txt
+  source_files_inspected:
+  - src/cxidk/ai/mcp/__main__.py
+  - src/cxidk/ai/mcp/server.py
+  - src/cxidk/workflow/demo_artifacts/runners/agentic_chat/main.py
+  - src/cxidk/workflow/demo_artifacts/runners/agentic_cxas_chat/main.py
+  repository_tree:
+    status: captured
+    sha: bac20fb85ce3b73e94c96b5530fdaa512c201bdb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The **Conversational Insights DevKit (cxidk)** is an AI-native Python library, Model Context Protocol
+    (**MCP**) server, and **Google Agent Development Kit (ADK)** integration for Google Cloud Conversational Insights
+    (formerly **Contact Center AI / CCAI Insights**, part of **Customer Engagement Suite**).
+  why_used: A high level scripting API for Conversational Insights
+  core_features:
+  - name: '**Read & Analytics APIs**: Token-budgeted conversation listing (BASIC view by'
+    description: '**Read & Analytics APIs**: Token-budgeted conversation listing (BASIC view by'
+    evidence:
+    - README.md#Key Features
+  - name: '**Guarded Configuration Promotion (ConfigOps)**: Atomic GCS bundle export,'
+    description: '**Guarded Configuration Promotion (ConfigOps)**: Atomic GCS bundle export,'
+    evidence:
+    - README.md#Key Features
+  - name: '**Vendor Transcript Onboarding**: Deterministic JSON Schema validation and'
+    description: '**Vendor Transcript Onboarding**: Deterministic JSON Schema validation and'
+    evidence:
+    - README.md#Key Features
+  - name: '**MCP Server (cxidk-mcp)**: Ready for Gemini CLI, Claude Code, Cursor, VS Code'
+    description: '**MCP Server (cxidk-mcp)**: Ready for Gemini CLI, Claude Code, Cursor, VS Code'
+    evidence:
+    - README.md#Key Features
+  - name: '**Google ADK Integration (cxidk.ai.adk)**: First-class FunctionTool (require_confirmation'
+    description: '**Google ADK Integration (cxidk.ai.adk)**: First-class FunctionTool (require_confirmation'
+    evidence:
+    - README.md#Key Features
+  technology_stack:
+    languages:
+    - Python
+    - JavaScript
+    - HTML
+    - CSS
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - Flask-Cors
+    - Werkzeug
+    - cloudevents
+    - cxidk
+    - functions-framework
+    - google-api-core
+    - google-auth
+    - google-cloud-contact-center-insights
+    - google-cloud-storage
+    - google-genai
+    - grpcio
+    - grpcio-status
+    - gunicorn
+    - jsonschema
+    - pydantic
+    - pyjwt
+    - python-dotenv
+    - requests
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/cxidk/ai/mcp/__main__.py,
+    src/cxidk/ai/mcp/server.py, src/cxidk/workflow/demo_artifacts/runners/agentic_chat/main.py, src/cxidk/workflow/demo_artifacts/runners/agentic_cxas_chat/main.py'
+  setup_and_usage:
+  - 'Requirements & Installation: Requires **Python 3.11+**.'
+  - 'Requirements & Installation: python3 -m venv .venv'
+  - 'Requirements & Installation: source .venv/bin/activate'
+  - 'Quickstart 1: Python SDK (CxContext & Read APIs): from cxidk import CxContext'
+  - 'Quickstart 1: Python SDK (CxContext & Read APIs): from cxidk.ai.tools import insights_calculate_stats, insights_list_conversations'
+  - 'Quickstart 1: Python SDK (CxContext & Read APIs): cx = CxContext(project_id="my-gcp-project", location="us-central1")'
+  - 'Quickstart 1: Python SDK (CxContext & Read APIs): stats = insights_calculate_stats(filter=''medium="PHONE_CALL"'',
+    cx=cx)'
+  - 'Quickstart 1: Python SDK (CxContext & Read APIs): page = insights_list_conversations(page_size=10, cx=cx)'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/conversational-insights-devkit/blob/main/README.md
+  path: README.md
+  blob_sha: 57382f1b2834dda80a1cea767856d4789136cbf7
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 7b5ce880449a288b7a47d167d33277f726ee1f9b
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: b1e9da1be2cfc8d8ce6026ee79b2e37d1213d011
+  retrieved: true
+- type: manifest
+  path: deploy/mcp-cloud-run/Dockerfile
+  blob_sha: b4589fc6f6eaa759de06f21fc0ee291f218f2e44
+  retrieved: true
+- type: manifest
+  path: examples/terraform/cloud_run_function_ingest/function/requirements.txt
+  blob_sha: 947cf0de70217a40f91b69e370195943825dad25
+  retrieved: true
+- type: manifest
+  path: src/cxidk/workflow/demo_artifacts/ui/Dockerfile
+  blob_sha: d6a3bcac6b5e3c99ce754c401917664fc1dde7f4
+  retrieved: true
+- type: manifest
+  path: src/cxidk/workflow/demo_artifacts/ui/requirements.txt
+  blob_sha: 17bebb3d43e2a9e306864f806723699547d9924d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1344584
+    JavaScript: 47393
+    HTML: 29754
+    CSS: 23876
+    Shell: 11577
+    Dockerfile: 9144
+- type: Git tree
+  status: captured
+  sha: bac20fb85ce3b73e94c96b5530fdaa512c201bdb
+  truncated: false
+- type: source_file
+  path: src/cxidk/ai/mcp/__main__.py
+  blob_sha: 06b3deeba8adfe29e3e570f60a6039efbeaaebfc
+  retrieved: true
+- type: source_file
+  path: src/cxidk/ai/mcp/server.py
+  blob_sha: 18ef068a833122ceb68b384a1efa381c6db358af
+  retrieved: true
+- type: source_file
+  path: src/cxidk/workflow/demo_artifacts/runners/agentic_chat/main.py
+  blob_sha: f5d0972b4a1bc29044c7f0166e79be8d28208133
+  retrieved: true
+- type: source_file
+  path: src/cxidk/workflow/demo_artifacts/runners/agentic_cxas_chat/main.py
+  blob_sha: a2c5d4806e36fa3d096da0870c58728a65073de2
+  retrieved: true

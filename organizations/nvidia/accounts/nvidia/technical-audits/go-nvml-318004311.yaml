@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:45:15+00:00'
+evidence_fingerprint: 54db0658386303b6895e1211bf809a96d698784874e8a12bbd0b7cb2e1266fdd
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/go-nvml
+  repository_id: 318004311
+  url: https://github.com/NVIDIA/go-nvml
+  description: Go Bindings for the NVIDIA Management Library (NVML)
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-16T17:40:28Z'
+  stars: 469
+  readme_url: https://github.com/NVIDIA/go-nvml/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d6be6bcbfb6597085d910522ff7e81d9b38d9143
+  manifest_paths:
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - pkg/dl/dl.go
+  - pkg/dl/dl_linux.go
+  - pkg/dl/dl_linux_test.go
+  - pkg/dl/dl_other.go
+  repository_tree:
+    status: captured
+    sha: 6fad3862c0154ea95c8c9213ce25768f6651ec2c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository provides Go bindings for the [NVIDIA Management Library API (NVML)](https://docs.nvidia.com/deploy/nvml-api/).
+  why_used: Go Bindings for the NVIDIA Management Library (NVML)
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Go
+    - Shell
+    - Makefile
+    - SmPL
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/google/uuid
+    - github.com/stretchr/testify
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: pkg/dl/dl.go, pkg/dl/dl_linux.go,
+    pkg/dl/dl_linux_test.go, pkg/dl/dl_other.go'
+  setup_and_usage:
+  - 'Quick Start: All you need is a simple import and a call to nvml.Init() to start using'
+  - 'Quick Start: The code below shows an example of using these bindings to query all of the'
+  - 'Quick Start: GPUs on your system and print out their UUIDs.'
+  - 'Quick Start: "github.com/NVIDIA/go-nvml/pkg/nvml"'
+  - 'Quick Start: if ret != nvml.SUCCESS {'
+  - 'Quick Start: log.Fatalf("Unable to initialize NVML: %v", nvml.ErrorString(ret))'
+  - 'Quick Start: ret := nvml.Shutdown()'
+  - 'Quick Start: if ret != nvml.SUCCESS {'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/go-nvml/blob/main/README.md
+  path: README.md
+  blob_sha: d6be6bcbfb6597085d910522ff7e81d9b38d9143
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: e090bed736bf5cde72b8fa66b3065072aff0c7d6
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 4f57e5f014ee179829242dcfcd4760c92331ef51
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 1814099
+    Go: 450248
+    Shell: 18011
+    Makefile: 10823
+    SmPL: 1491
+- type: Git tree
+  status: captured
+  sha: 6fad3862c0154ea95c8c9213ce25768f6651ec2c
+  truncated: false
+- type: source_file
+  path: pkg/dl/dl.go
+  blob_sha: 494ca82fdb60fb4a8f9731f7f37b159352c9c960
+  retrieved: true
+- type: source_file
+  path: pkg/dl/dl_linux.go
+  blob_sha: 23e447a7ecfefc9702f6e66769f85346e71799b3
+  retrieved: true
+- type: source_file
+  path: pkg/dl/dl_linux_test.go
+  blob_sha: b6cdb3cf029fc407e85a7c74ac7a4c157058d6ea
+  retrieved: true
+- type: source_file
+  path: pkg/dl/dl_other.go
+  blob_sha: c483437bc45e1a6a2aae319d50a4e95e015b3a7f
+  retrieved: true

@@ -1,0 +1,145 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:41:32+00:00'
+evidence_fingerprint: cd07e59f30dcc3598af1b1288ba39116a1932ce899268ce3f1320c7247df2c9c
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-secure-app-with-oidc-and-azure-ad
+  repository_id: 190272267
+  url: https://github.com/MicrosoftDocs/mslearn-secure-app-with-oidc-and-azure-ad
+  description: Sample code for the "Secure your application with OpenID Connect and Azure AD" Microsoft Learn module
+  default_branch: master
+  license_spdx: CC-BY-4.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-06-27T21:03:11Z'
+  stars: 14
+  readme_url: https://github.com/MicrosoftDocs/mslearn-secure-app-with-oidc-and-azure-ad/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 80ef5ab61935c997493de17ac25222470daa954b
+  manifest_paths:
+  - app/wwwroot/lib/bootstrap/Gemfile
+  - app/wwwroot/lib/bootstrap/package.json
+  - app/wwwroot/lib/jquery-validation/package.json
+  source_files_inspected:
+  - app/Controllers/AccountController.cs
+  - app/Controllers/HomeController.cs
+  - app/Models/ErrorViewModel.cs
+  - app/Program.cs
+  repository_tree:
+    status: captured
+    sha: 244b9a600d34c7c3293dc8b6fee3b461261f1ccb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.microsoft.com.
+  why_used: Sample code for the "Secure your application with OpenID Connect and Azure AD" Microsoft Learn module
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - C#
+    - Shell
+    - Ruby
+    - CSS
+    - PowerShell
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - btoa
+    - commitplease
+    - glob
+    - grunt
+    - grunt-autoprefixer
+    - grunt-contrib-clean
+    - grunt-contrib-compress
+    - grunt-contrib-concat
+    - grunt-contrib-connect
+    - grunt-contrib-copy
+    - grunt-contrib-csslint
+    - grunt-contrib-cssmin
+    - grunt-contrib-htmlmin
+    - grunt-contrib-jshint
+    - grunt-contrib-less
+    - grunt-contrib-pug
+    - grunt-contrib-qunit
+    - grunt-contrib-uglify
+    - grunt-contrib-watch
+    - grunt-csscomb
+    - grunt-exec
+    - grunt-html
+    - grunt-jekyll
+    - grunt-jscs
+    - grunt-saucelabs
+    - grunt-text-replace
+    - load-grunt-tasks
+    - markdown-it
+    - shelljs
+    - shx
+    - time-grunt
+    build_and_package_tools:
+    - Bundler manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/Controllers/AccountController.cs,
+    app/Controllers/HomeController.cs, app/Models/ErrorViewModel.cs, app/Program.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-secure-app-with-oidc-and-azure-ad/blob/master/README.md
+  path: README.md
+  blob_sha: 80ef5ab61935c997493de17ac25222470daa954b
+  retrieved: true
+- type: manifest
+  path: app/wwwroot/lib/bootstrap/Gemfile
+  blob_sha: 4e0f4390bc5950d4361e2e948235ef7ac4f7330d
+  retrieved: true
+- type: manifest
+  path: app/wwwroot/lib/bootstrap/package.json
+  blob_sha: fe4b31dea364a3f58a99fe32456730e538182569
+  retrieved: true
+- type: manifest
+  path: app/wwwroot/lib/jquery-validation/package.json
+  blob_sha: c7f49618b6eb78831f8b34cc25a50d6ffd2ed021
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 13938
+    C#: 7696
+    Shell: 1704
+    Ruby: 1365
+    CSS: 845
+    PowerShell: 471
+    JavaScript: 226
+- type: Git tree
+  status: captured
+  sha: 244b9a600d34c7c3293dc8b6fee3b461261f1ccb
+  truncated: false
+- type: source_file
+  path: app/Controllers/AccountController.cs
+  blob_sha: 8cd8b834511a6065732d25fc0b174f008dc40735
+  retrieved: true
+- type: source_file
+  path: app/Controllers/HomeController.cs
+  blob_sha: d7987091fbd8994ba33b2055b915dc9725878f37
+  retrieved: true
+- type: source_file
+  path: app/Models/ErrorViewModel.cs
+  blob_sha: 57800c33a0edffc1a02eef436c21c1acb851ae82
+  retrieved: true
+- type: source_file
+  path: app/Program.cs
+  blob_sha: 9099ca00682a0649912d761f205efbf723af703e
+  retrieved: true

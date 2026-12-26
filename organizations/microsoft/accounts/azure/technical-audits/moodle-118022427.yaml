@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:37:39+00:00'
+evidence_fingerprint: dc583b24c061c623920d41c2c29fdc7fab63f611d6a6fb04a9566755408d794a
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Moodle
+  repository_id: 118022427
+  url: https://github.com/Azure/Moodle
+  description: Tooling and guidance on deploying Scalable Moodle Clusters on Azure.
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-30T15:26:02Z'
+  stars: 187
+  readme_url: https://github.com/Azure/Moodle/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 3ae2fa124ce3a897aa2c6c8a8af130493b022a15
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - etc/changeBranchInURL.sh
+  - etc/checkBaseUrls.sh
+  - etc/keyvault.sh
+  - etc/travis.py
+  repository_tree:
+    status: captured
+    sha: a4e349f7b15f4a25b23a28da831173eb52e9385e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains guides and Azure Resource Manager templates designed to help you deploy and
+    manage a highly available and scalable Moodle cluster on Azure. In addition, the repository contains other useful
+    information relevant to running Moodle on Azure such as a listing of Azure-relevant Moodle plugins and information
+    on how to offer Moodle as a Managed Application on the Azure Marketplace or on an IT Service Catalog.
+  why_used: Tooling and guidance on deploying Scalable Moodle Clusters on Azure.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Python
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - grunt
+    - grunt-contrib-jshint
+    - load-grunt-tasks
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: etc/changeBranchInURL.sh,
+    etc/checkBaseUrls.sh, etc/keyvault.sh, etc/travis.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Moodle/blob/master/README.md
+  path: README.md
+  blob_sha: 3ae2fa124ce3a897aa2c6c8a8af130493b022a15
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 251a53f24239d61f38398370f1cf9fb1fc045398
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 175353
+    Python: 10448
+    JavaScript: 7628
+- type: Git tree
+  status: captured
+  sha: a4e349f7b15f4a25b23a28da831173eb52e9385e
+  truncated: false
+- type: source_file
+  path: etc/changeBranchInURL.sh
+  blob_sha: e8b4ecd8a1d65019a8c79765e94d8fe3d50fffba
+  retrieved: true
+- type: source_file
+  path: etc/checkBaseUrls.sh
+  blob_sha: c71dd6c407647281722bf8d972165de7ecdb9b0c
+  retrieved: true
+- type: source_file
+  path: etc/keyvault.sh
+  blob_sha: 82eba944ff753bc10c1d5809b1fd1376445c903c
+  retrieved: true
+- type: source_file
+  path: etc/travis.py
+  blob_sha: fc6d754d1cd42e25f4509faa049c0a394a28ddb7
+  retrieved: true

@@ -1,0 +1,148 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:43:15+00:00'
+evidence_fingerprint: d0e12db717fdf424fd3693fcec43393d9b591327a54d8e183724fcb44ca46e55
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/connect-rtc-js
+  repository_id: 86845236
+  url: https://github.com/aws/connect-rtc-js
+  description: Provide softphone support to AmazonConnect customers when they choose to directly integrate with
+    our API and not using our web app.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-04T23:56:06Z'
+  stars: 91
+  readme_url: https://github.com/aws/connect-rtc-js/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 785b1b8099cdc991ecbef39fcc8c97ec6b091011
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - demo/index.js
+  - src/call_session.js
+  - src/config/constants.js
+  - src/connect-rtc.js
+  repository_tree:
+    status: captured
+    sha: 14f222255c628c59bab15d10b888304a2bfb0357
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**connect-rtc.js** provides softphone support to AmazonConnect customers when they choose to directly
+    integrate with AmazonConnect API and not using AmazonConnect web application. It implements Amazon Connect WebRTC
+    signaling protocol and integrates with browser WebRTC APIs to provide a simple contact session interface which
+    can be integrated with Amazon Connect StreamJS seemlessly.'
+  why_used: Provide softphone support to AmazonConnect customers when they choose to directly integrate with our
+    API and not using our web app.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/core'
+    - '@babel/preset-env'
+    - '@citrix/ucsdk'
+    - '@citrix/ucsdk_4.1'
+    - '@euc-releases/horizon-webrtc-redir-sdk'
+    - '@roamhq/wrtc'
+    - '@salesforce/ts-sinon'
+    - '@types/chai'
+    - '@types/jsdom'
+    - '@types/mocha'
+    - '@types/node'
+    - '@types/node-turn'
+    - '@types/semver'
+    - '@types/sinon'
+    - '@types/sinon-chai'
+    - '@types/uuid'
+    - '@types/webrtc'
+    - babel-plugin-transform-runtime
+    - babel-polyfill
+    - babel-preset-env
+    - babelify
+    - chai
+    - eslint-config-webrtc
+    - faucet
+    - grunt
+    - grunt-browserify
+    - grunt-cli
+    - grunt-contrib-clean
+    - grunt-contrib-connect
+    - grunt-contrib-copy
+    - grunt-contrib-uglify
+    - grunt-contrib-uglify-es
+    - grunt-contrib-watch
+    - grunt-eslint
+    - grunt-githooks
+    - grunt-replace
+    - jsdom
+    - mocha
+    - node-turn
+    - nyc
+    - selenium-webdriver
+    - sinon
+    - sinon-chai
+    - tape
+    - travis-multirunner
+    - ts-node
+    - tsify
+    - typescript
+    - ua-parser-js
+    - uuid
+    - webpack
+    - webrtc-adapter
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: demo/index.js, src/call_session.js,
+    src/config/constants.js, src/connect-rtc.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/connect-rtc-js/blob/master/README.md
+  path: README.md
+  blob_sha: 785b1b8099cdc991ecbef39fcc8c97ec6b091011
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: b1dfba4dd2b11129d03e3b13483bc1586b5a137d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 702682
+    JavaScript: 412993
+- type: Git tree
+  status: captured
+  sha: 14f222255c628c59bab15d10b888304a2bfb0357
+  truncated: false
+- type: source_file
+  path: demo/index.js
+  blob_sha: 8b12f6007619d63517c0fdbc9e7ea37f19e4fbbd
+  retrieved: true
+- type: source_file
+  path: src/call_session.js
+  blob_sha: 678eaaf9d5d5ad5eea78e2fae29685971946b876
+  retrieved: true
+- type: source_file
+  path: src/config/constants.js
+  blob_sha: 47e2425d0ff4eab15481f5a88210a1e5c8797ac0
+  retrieved: true
+- type: source_file
+  path: src/connect-rtc.js
+  blob_sha: fa9711dba1a03f58b29322dc5bfe9a17841a78f3
+  retrieved: true

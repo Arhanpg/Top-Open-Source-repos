@@ -1,0 +1,129 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:36:11+00:00'
+evidence_fingerprint: 4299d941fb668ed0b4d086ffcf8f4ca91ac820f3fbea65fc104e2b3ba1f75948
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-connect-scim-user-management
+  repository_id: 559121848
+  url: https://github.com/aws-samples/amazon-connect-scim-user-management
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-02T03:43:34Z'
+  stars: 10
+  readme_url: https://github.com/aws-samples/amazon-connect-scim-user-management/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cd25d2bea227dacd908e94dac6ee9416ca67037f
+  manifest_paths:
+  - pyproject.toml
+  - cdk_source/package.json
+  source_files_inspected:
+  - cdk_source/lib/connect_user_management.ts
+  - cdk_source/bin/cdk_source.ts
+  - cdk_source/jest.config.js
+  - cdk_source/lambdas/custom_resource/api_token.py
+  repository_tree:
+    status: captured
+    sha: c17c80076b2669509aa00d506aa00ef08ba75ed8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The solution is recommened to be used in conjunction with an Amazon Connect instance deployed with SAML
+    authentication to manage users and security profiles that is integrated with an identity provider’s System for
+    Cross-domain Identity Management (SCIM) application. We will also walk through additional guardrails you need
+    to implement to ensure this solution controls CRUD of users and associated permissions within the Amazon Connect
+    instance.
+  why_used: The solution is recommened to be used in conjunction with an Amazon Connect instance deployed with SAML
+    authentication to manage users and security profiles that is integrated with an identity provider’s System for
+    Cross-domain Identity Management (SCIM) application. We will also walk through additional guardrails you need
+    to implement to ensure this solution controls CRUD of users and associated permissions within the Amazon Connect
+    instance.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - HCL
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/jest'
+    - '@types/node'
+    - aws-cdk
+    - aws-cdk-lib
+    - cdk-nag
+    - constructs
+    - jest
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cdk_source/lib/connect_user_management.ts,
+    cdk_source/bin/cdk_source.ts, cdk_source/jest.config.js, cdk_source/lambdas/custom_resource/api_token.py'
+  setup_and_usage: []
+  limitations:
+  - 'A note if you run a directory-level security scan: Scanners that walk directories tend to skip modules/ and
+    providers/, because those are the names of the caches terraform init creates under .terraform/. This repository
+    keeps its real Terraform source in Terraform/modules/, so a directory-level scan silently covers seven fewer
+    files than you would expect — including swaggerconnect.json, which defin'
+  - 'A note if you run a directory-level security scan: The Python tests run against an in-memory Amazon Connect
+    fake rather than mocking boto3 calls in order. The fake deliberately models the SearchUsers index lag: with
+    an instantly-consistent fake, a handler that reads membership back through SearchUsers immediately after a write
+    passes its tests and reports empty membership in production.'
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-connect-scim-user-management/blob/main/README.md
+  path: README.md
+  blob_sha: cd25d2bea227dacd908e94dac6ee9416ca67037f
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: c9a10f8bc928f6170e6b556c76e303754ed15ed6
+  retrieved: true
+- type: manifest
+  path: cdk_source/package.json
+  blob_sha: 906d2a0c34aec614ca0f18549a42dab65a8e8999
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 449269
+    TypeScript: 34881
+    HCL: 19272
+    JavaScript: 157
+- type: Git tree
+  status: captured
+  sha: c17c80076b2669509aa00d506aa00ef08ba75ed8
+  truncated: false
+- type: source_file
+  path: cdk_source/lib/connect_user_management.ts
+  blob_sha: a94c7d413fd849d5ac665b0360c0769378fdc45c
+  retrieved: true
+- type: source_file
+  path: cdk_source/bin/cdk_source.ts
+  blob_sha: e5ee4c5b4390dbeb62db4bc1d31db01ec4ecbd49
+  retrieved: true
+- type: source_file
+  path: cdk_source/jest.config.js
+  blob_sha: 08263b8954a4237f482c48466fa39295f5ac347b
+  retrieved: true
+- type: source_file
+  path: cdk_source/lambdas/custom_resource/api_token.py
+  blob_sha: 729d4eaae0aaa9a13b2912bb9dd59148062c0eb6
+  retrieved: true

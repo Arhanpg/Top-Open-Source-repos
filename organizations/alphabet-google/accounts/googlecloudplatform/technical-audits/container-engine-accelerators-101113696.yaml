@@ -1,0 +1,188 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:29:56+00:00'
+evidence_fingerprint: a7270e9bec3e937b2087d37ad6972d881a28b090b415c14224e68ffd4cd22bfd
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/container-engine-accelerators
+  repository_id: 101113696
+  url: https://github.com/GoogleCloudPlatform/container-engine-accelerators
+  description: Collection of tools and examples for managing Accelerated workloads in Kubernetes Engine
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T23:40:56Z'
+  stars: 255
+  readme_url: https://github.com/GoogleCloudPlatform/container-engine-accelerators/blob/master/README.md
+  readme_path: README.md
+  readme_sha: b1e095c2e499dcd495bf059858d6bc11a36da034
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  - nri_device_injector/Dockerfile
+  - nvidia-persistenced-installer/Dockerfile
+  - partition_gpu/Dockerfile
+  source_files_inspected:
+  - cmd/gpu_bug_report/main.go
+  - cmd/gpu_bug_report/deps_test.go
+  - cmd/gpu_bug_report/events.go
+  - cmd/gpu_bug_report/events_test.go
+  repository_tree:
+    status: captured
+    sha: e8e1f43fdcb31b54016bd5cba3affac762ca9f89
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository is a collection of installation recipes and integration utilities for consuming Hardware
+    Accelerators in Google Kubernetes Engine.
+  why_used: Collection of tools and examples for managing Accelerated workloads in Kubernetes Engine
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Python
+    - Shell
+    - Dockerfile
+    - Makefile
+    - C
+    frameworks_and_libraries: []
+    dependencies:
+    - cloud.google.com/go/compute/metadata
+    - github.com/NVIDIA/go-nvml
+    - github.com/NVIDIA/gpu-monitoring-tools
+    - github.com/beorn7/perks
+    - github.com/cespare/xxhash/v2
+    - github.com/containerd/nri
+    - github.com/containerd/ttrpc
+    - github.com/davecgh/go-spew
+    - github.com/emicklei/go-restful/v3
+    - github.com/evanphx/json-patch
+    - github.com/fsnotify/fsnotify
+    - github.com/go-logr/logr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/gogo/protobuf
+    - github.com/golang/glog
+    - github.com/golang/groupcache
+    - github.com/golang/protobuf
+    - github.com/google/gnostic
+    - github.com/google/go-cmp
+    - github.com/google/gofuzz
+    - github.com/google/uuid
+    - github.com/josharian/intern
+    - github.com/json-iterator/go
+    - github.com/mailru/easyjson
+    - github.com/matttproud/golang_protobuf_extensions
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/munnerz/goautoneg
+    - github.com/opencontainers/runtime-spec
+    - github.com/pkg/errors
+    - github.com/pmezard/go-difflib
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/sirupsen/logrus
+    - github.com/stretchr/testify
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - gopkg.in/inf.v0
+    - gopkg.in/yaml.v2
+    - gopkg.in/yaml.v3
+    - k8s.io/api
+    - k8s.io/apimachinery
+    - k8s.io/client-go
+    - k8s.io/cri-api
+    - k8s.io/klog/v2
+    - k8s.io/kube-openapi
+    - k8s.io/kubelet
+    - k8s.io/utils
+    - sigs.k8s.io/json
+    - sigs.k8s.io/structured-merge-diff/v4
+    - sigs.k8s.io/yaml
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/gpu_bug_report/main.go,
+    cmd/gpu_bug_report/deps_test.go, cmd/gpu_bug_report/events.go, cmd/gpu_bug_report/events_test.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/container-engine-accelerators/blob/master/README.md
+  path: README.md
+  blob_sha: b1e095c2e499dcd495bf059858d6bc11a36da034
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: a73442faac125677aafb6b87f46f1ada5f79b828
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 19f4b32836569f1b9373f4f1627d343f80dbd7f5
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: ede21e14a1f1d15c764090d17fdb8eaaab42058f
+  retrieved: true
+- type: manifest
+  path: nri_device_injector/Dockerfile
+  blob_sha: c7a651ecb33a26334120492d401f124cfa300b63
+  retrieved: true
+- type: manifest
+  path: nvidia-persistenced-installer/Dockerfile
+  blob_sha: 2315bbe77d94973865254c536dafcd438a5baf6e
+  retrieved: true
+- type: manifest
+  path: partition_gpu/Dockerfile
+  blob_sha: be12c39e3ce2f44f085f1c6d60e3bf60be96e376
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 316386
+    Python: 50426
+    Shell: 17222
+    Dockerfile: 8813
+    Makefile: 6108
+    C: 2015
+- type: Git tree
+  status: captured
+  sha: e8e1f43fdcb31b54016bd5cba3affac762ca9f89
+  truncated: false
+- type: source_file
+  path: cmd/gpu_bug_report/main.go
+  blob_sha: bd49589c658ff6f0cb2b84f7bbac3a9017534a63
+  retrieved: true
+- type: source_file
+  path: cmd/gpu_bug_report/deps_test.go
+  blob_sha: fafb6c89467b33933bac09c761da0eb5f3af666d
+  retrieved: true
+- type: source_file
+  path: cmd/gpu_bug_report/events.go
+  blob_sha: 0d5b532454dca45e99e37696e1e385889bfc6ed8
+  retrieved: true
+- type: source_file
+  path: cmd/gpu_bug_report/events_test.go
+  blob_sha: 97dbb79da0bf3bfad74ffb775e311ab2c660f877
+  retrieved: true

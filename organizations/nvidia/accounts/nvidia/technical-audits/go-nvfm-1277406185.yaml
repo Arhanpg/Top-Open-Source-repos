@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:42:52+00:00'
+evidence_fingerprint: 3d1122eb2f5eaa627b0c10cdbc26e97bf64bb2d8c893bad9df2522e508965fe9
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/go-nvfm
+  repository_id: 1277406185
+  url: https://github.com/NVIDIA/go-nvfm
+  description: Go Bindings for the NVIDIA Fabric Manager SDK (NVFM)
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-12T21:26:10Z'
+  stars: 2
+  readme_url: https://github.com/NVIDIA/go-nvfm/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 427475cca9413732daf01af069f04679825e0acd
+  manifest_paths:
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - pkg/dl/dl.go
+  - pkg/dl/dl_linux.go
+  - pkg/nvfm/api.go
+  - pkg/nvfm/bindings.go
+  repository_tree:
+    status: captured
+    sha: 13b902d0852c1682ffd5dcea1d36a2adb365f01e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Go Bindings for the NVIDIA Fabric Manager SDK (NVFM)
+  why_used: Go Bindings for the NVIDIA Fabric Manager SDK (NVFM)
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Go
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: pkg/dl/dl.go, pkg/dl/dl_linux.go,
+    pkg/nvfm/api.go, pkg/nvfm/bindings.go'
+  setup_and_usage:
+  - 'Quick Start: The code below shows an example of initializing the local NVFM client library,'
+  - 'Quick Start: connecting to Fabric Manager over a Unix domain socket, and querying the number'
+  - 'Quick Start: of supported fabric partitions.'
+  - 'Quick Start: "github.com/NVIDIA/go-nvfm/pkg/nvfm"'
+  - 'Quick Start: if ret != nvfm.SUCCESS {'
+  - 'Quick Start: log.Fatalf("unable to initialize NVFM: %v", nvfm.ErrorString(ret))'
+  - 'Quick Start: defer nvfm.Shutdown()'
+  - 'Quick Start: handle, ret := nvfm.Connect(nvfm.WithUnixSocket("/run/nvidia-fabricmanager/socket"))'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/go-nvfm/blob/main/README.md
+  path: README.md
+  blob_sha: 427475cca9413732daf01af069f04679825e0acd
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 48147d3379f2cca76b95a961ca12a2269a3454fb
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: e259ceb43774082bf0ac89263dcbea07f8f985eb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 59546
+    Go: 45157
+    Makefile: 5513
+- type: Git tree
+  status: captured
+  sha: 13b902d0852c1682ffd5dcea1d36a2adb365f01e
+  truncated: false
+- type: source_file
+  path: pkg/dl/dl.go
+  blob_sha: 6b4783a8dca1cf6644550bd35b3cd4a1b0924641
+  retrieved: true
+- type: source_file
+  path: pkg/dl/dl_linux.go
+  blob_sha: a76e1dfb819e760eec8a3b7819d9f6e1dbf36e52
+  retrieved: true
+- type: source_file
+  path: pkg/nvfm/api.go
+  blob_sha: 6ce5f86ae559d48c79b624f89655d7cd440378db
+  retrieved: true
+- type: source_file
+  path: pkg/nvfm/bindings.go
+  blob_sha: 796ceb9142d4d363ea720cea8fe8c2feb0259820
+  retrieved: true

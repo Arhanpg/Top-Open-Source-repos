@@ -1,0 +1,122 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:19:28+00:00'
+evidence_fingerprint: a0dfadc41c762ab7ae5b6919792f112092fc3e4b50d0e346cda2671b8bc90552
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-connect-experience-builder
+  repository_id: 546426034
+  url: https://github.com/aws-samples/amazon-connect-experience-builder
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-04-21T22:34:03Z'
+  stars: 5
+  readme_url: https://github.com/aws-samples/amazon-connect-experience-builder/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 16068b989f81929f59fc9d0855adf32c2cb297a9
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - lambdas/authenticate/index.js
+  - lambdas/authorizer/index.js
+  - lambdas/claim-number/index.js
+  - lambdas/create-contact-flows/index.js
+  repository_tree:
+    status: captured
+    sha: ab2b688fb9f5ddb008aab4880ae571d0a417c849
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project allows users to design and deploy customer experiences in their Amazon Connect instances
+    using a wizard interface.
+  why_used: This project allows users to design and deploy customer experiences in their Amazon Connect instances
+    using a wizard interface.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - CSS
+    - HTML
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-connect'
+    - '@aws-sdk/client-dynamodb'
+    - '@aws-sdk/client-sfn'
+    - '@awsui/components-react'
+    - '@awsui/global-styles'
+    - '@reduxjs/toolkit'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - axios
+    - react
+    - react-dom
+    - react-redux
+    - react-router
+    - react-router-dom
+    - react-scripts
+    - sass
+    - typescript
+    - web-vitals
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lambdas/authenticate/index.js,
+    lambdas/authorizer/index.js, lambdas/claim-number/index.js, lambdas/create-contact-flows/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-connect-experience-builder/blob/main/README.md
+  path: README.md
+  blob_sha: 16068b989f81929f59fc9d0855adf32c2cb297a9
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: d40c6af7857b41fff542ef787274ec045c5a8188
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 127105
+    JavaScript: 98599
+    CSS: 4457
+    HTML: 2878
+    Shell: 804
+- type: Git tree
+  status: captured
+  sha: ab2b688fb9f5ddb008aab4880ae571d0a417c849
+  truncated: false
+- type: source_file
+  path: lambdas/authenticate/index.js
+  blob_sha: 4baeaa658bad21173b9ce32d350688cb67cbb959
+  retrieved: true
+- type: source_file
+  path: lambdas/authorizer/index.js
+  blob_sha: aafa97fc19cc3d6f0d781ade93c375ee595d3407
+  retrieved: true
+- type: source_file
+  path: lambdas/claim-number/index.js
+  blob_sha: 00443b228f29e26acd8cfb00f253d311d2632d12
+  retrieved: true
+- type: source_file
+  path: lambdas/create-contact-flows/index.js
+  blob_sha: 35014de13ab262356696a412348d95fea71dc474
+  retrieved: true

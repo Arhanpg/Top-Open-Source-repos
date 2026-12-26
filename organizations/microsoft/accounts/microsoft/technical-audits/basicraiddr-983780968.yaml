@@ -1,0 +1,76 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:34:11+00:00'
+evidence_fingerprint: ec21a33075aa45477c3eeab7b991d17cd2e48b042edf10bf69d7c1ae02d86949
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BasicRAIDDR
+  repository_id: 983780968
+  url: https://github.com/microsoft/BasicRAIDDR
+  description: RAIDDR (RAID for DDR) error correction code
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-03T23:36:24Z'
+  stars: 6
+  readme_url: https://github.com/microsoft/BasicRAIDDR/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ee4eb6b72fff2a377f05ba3b50f1985fd2c77bce
+  manifest_paths: []
+  source_files_inspected:
+  - RaiddrBasic_InitRTL/raiddrinit.c
+  - RaiddrBasic_Validate/basicraiddr.c
+  repository_tree:
+    status: captured
+    sha: 88ddf67e3af95af9628297e654a9d1ae37794848
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Basic RAIDDR is a symbol-based error correction code that provides optimal correction and detection capability
+    for ECC-provisioned blocks of data.
+  why_used: RAIDDR (RAID for DDR) error correction code
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Verilog
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: RaiddrBasic_InitRTL/raiddrinit.c,
+    RaiddrBasic_Validate/basicraiddr.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BasicRAIDDR/blob/main/README.md
+  path: README.md
+  blob_sha: ee4eb6b72fff2a377f05ba3b50f1985fd2c77bce
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 49969
+    Verilog: 37462
+- type: Git tree
+  status: captured
+  sha: 88ddf67e3af95af9628297e654a9d1ae37794848
+  truncated: false
+- type: source_file
+  path: RaiddrBasic_InitRTL/raiddrinit.c
+  blob_sha: 8adf1ca49e5c656859324ffdb404f0fcec0d2f6f
+  retrieved: true
+- type: source_file
+  path: RaiddrBasic_Validate/basicraiddr.c
+  blob_sha: 11b25e7de54e6720574f21fa63f86cea436dffa5
+  retrieved: true

@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:19:19+00:00'
+evidence_fingerprint: beb6dc3279594953ca3f95c2b25e43760f5b22f481f221ad8f2301cd2b99c375
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/buyer-approval-sdk-agentcore-payments
+  repository_id: 1469339173
+  url: https://github.com/aws/buyer-approval-sdk-agentcore-payments
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-14T02:12:45Z'
+  stars: 0
+  readme_url: https://github.com/aws/buyer-approval-sdk-agentcore-payments/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2f4a7428f4f887366f602306f721d696a258d1eb
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/index.ts
+  - src/__tests__/capture-failures.spec.ts
+  - src/__tests__/capture.spec.ts
+  - src/__tests__/errors.spec.ts
+  repository_tree:
+    status: captured
+    sha: 30ca03b553bf4dfdacb76d4876e77e686520719b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '@aws/buyer-approval-sdk-agentcore-payments'
+  why_used: '@aws/buyer-approval-sdk-agentcore-payments'
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@arethetypeswrong/cli'
+    - '@tsconfig/node24'
+    - '@types/node'
+    - '@vitest/coverage-v8'
+    - jsdom
+    - publint
+    - tsup
+    - typescript
+    - vitest
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, src/__tests__/capture-failures.spec.ts,
+    src/__tests__/capture.spec.ts, src/__tests__/errors.spec.ts'
+  setup_and_usage:
+  - 'Usage: Create exactly one capture per user action and abort it during teardown. The'
+  - 'Usage: examples never print a real approval URL — obtain it from your backend.'
+  - 'Usage: Two rules every integration follows:'
+  - 'Usage: - **Don''t restart a live capture.** Start it once per approval URL, and don''t let'
+  - 'Usage: a re-render, a new callback, or a changed prop abort it and start another.'
+  - 'Usage: - **An abort is "no decision yet", not "no approval".** When a capture rejects'
+  - 'Usage: with AbortError, ask your backend for the PaymentIntent''s buyerApprovalStatus'
+  - 'Usage: (GetPaymentIntent) before you show the buyer a result or a new approval. Only'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/buyer-approval-sdk-agentcore-payments/blob/main/README.md
+  path: README.md
+  blob_sha: 2f4a7428f4f887366f602306f721d696a258d1eb
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 103a84094117c0379d24245eb4518b165fbb9460
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 94668
+- type: Git tree
+  status: captured
+  sha: 30ca03b553bf4dfdacb76d4876e77e686520719b
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: 99d3486af4da2fc4f170f5831daa3207bce89981
+  retrieved: true
+- type: source_file
+  path: src/__tests__/capture-failures.spec.ts
+  blob_sha: 03f676693b4475352db590ae487bbc71a92fdc0b
+  retrieved: true
+- type: source_file
+  path: src/__tests__/capture.spec.ts
+  blob_sha: 77bec90bbb6d759d6129a13ee73f415171cd7091
+  retrieved: true
+- type: source_file
+  path: src/__tests__/errors.spec.ts
+  blob_sha: 2931dfa0817a4c0728f3d97ffae1df7e3b5bf72a
+  retrieved: true

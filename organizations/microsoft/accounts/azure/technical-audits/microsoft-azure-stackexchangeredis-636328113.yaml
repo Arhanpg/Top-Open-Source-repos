@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:28:03+00:00'
+evidence_fingerprint: 92aadedbed9d3fb704eee0fbce6be263ac5cd516df10bd853ed445ab3a056bea
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Microsoft.Azure.StackExchangeRedis
+  repository_id: 636328113
+  url: https://github.com/Azure/Microsoft.Azure.StackExchangeRedis
+  description: Azure-specific wrapper for the StackExchange.Redis client library
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T21:55:00Z'
+  stars: 21
+  readme_url: https://github.com/Azure/Microsoft.Azure.StackExchangeRedis/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9d4494936b6bd8cb7e84053981cc64c1dc40c391
+  manifest_paths: []
+  source_files_inspected:
+  - src/AuthenticationOptions.cs
+  - src/AzureCacheForRedisConfiguration.cs
+  - src/AzureManagedRedisConfiguration.cs
+  - src/AzureRedis.cs
+  repository_tree:
+    status: captured
+    sha: 0f47d29771ff7834a7783684fbc42a15c6ee6653
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '--- ArtifactType: nupkg Documentation: https://learn.microsoft.com/azure/azure-cache-for-redis Language:
+    C# Tags: Redis,Cache,StackExchange.Redis,Microsoft,Azure ---'
+  why_used: Azure-specific wrapper for the StackExchange.Redis client library
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - ASP.NET
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/AuthenticationOptions.cs,
+    src/AzureCacheForRedisConfiguration.cs, src/AzureManagedRedisConfiguration.cs, src/AzureRedis.cs'
+  setup_and_usage:
+  - 'Usage: See sample/Sample.cs for detailed examples of how to use the extension for all supported authentication
+    scenarios.'
+  - 'Usage: High level instructions:'
+  - 'Usage: 1. Add a reference to the Microsoft.Azure.StackExchangeRedis NuGet package in your Redis client project.'
+  - 'Usage: 2. In your Redis connection code, first create a ConfigurationOptions instance. You can use the .Parse()
+    method to create an instance from a Redis connection string or the Redis host name alone.'
+  - 'Usage: var configurationOptions = ConfigurationOptions.Parse($"{redisHostName}:{redisPort}");'
+  - 'Usage: 3. Use one of the _ConfigureForAzure*_ extension methods supplied by this package to configure the authentication
+    options:'
+  - 'Usage: // DefaultAzureCredential'
+  - 'Usage: await configurationOptions.ConfigureForAzureWithTokenCredentialAsync(new DefaultAzureCredential());'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Microsoft.Azure.StackExchangeRedis/blob/main/README.md
+  path: README.md
+  blob_sha: 9d4494936b6bd8cb7e84053981cc64c1dc40c391
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 156569
+    ASP.NET: 6646
+- type: Git tree
+  status: captured
+  sha: 0f47d29771ff7834a7783684fbc42a15c6ee6653
+  truncated: false
+- type: source_file
+  path: src/AuthenticationOptions.cs
+  blob_sha: b6fb4dac1f4d106e61a88e6845c9534f0eb6bf5d
+  retrieved: true
+- type: source_file
+  path: src/AzureCacheForRedisConfiguration.cs
+  blob_sha: 6452b878567fe18ab1c8baf8ac3f94543231b0e2
+  retrieved: true
+- type: source_file
+  path: src/AzureManagedRedisConfiguration.cs
+  blob_sha: 2ffbc3b03dc0619bc1ff8a0a278d67d54cec3a18
+  retrieved: true
+- type: source_file
+  path: src/AzureRedis.cs
+  blob_sha: bb85f297ccdda4a7f4a54f584043dc90d1074eff
+  retrieved: true

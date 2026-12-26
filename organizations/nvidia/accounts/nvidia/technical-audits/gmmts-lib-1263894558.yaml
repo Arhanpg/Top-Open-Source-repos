@@ -1,0 +1,123 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:39:15+00:00'
+evidence_fingerprint: 7bb41c79d0480153269fc0197abfc9ab3eff5c8868875540caa48c5724b7c6dd
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/gmmts_lib
+  repository_id: 1263894558
+  url: https://github.com/NVIDIA/gmmts_lib
+  description: The official code for the paper GMMTS
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-09T11:18:40Z'
+  stars: 3
+  readme_url: https://github.com/NVIDIA/gmmts_lib/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0fc740286585c996ecb4d5793ede58f73d88493d
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - gmm_ts/__init__.py
+  - gmm_ts/data_provider/__init__.py
+  - gmm_ts/data_provider/data_factory.py
+  - gmm_ts/data_provider/data_loader.py
+  repository_tree:
+    status: captured
+    sha: 640079f1024ac22491ba4cb81532c5b4c5074bec
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A gating framework for multimodal time series forecasting that dynamically combines predictions from
+    multiple expert models—time-series foundation models and text/LLM-based models—to improve long-term forecast
+    accuracy.
+  why_used: The official code for the paper GMMTS
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - axial_positional_embedding
+    - einops
+    - local-attention
+    - matplotlib
+    - numpy
+    - pandas
+    - product-key-memory
+    - python-dateutil
+    - pytz
+    - reformer-pytorch
+    - sacremoses
+    - scikit-learn
+    - scipy
+    - sentencepiece
+    - sktime
+    - tokenizers
+    - torch
+    - tqdm
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: gmm_ts/__init__.py,
+    gmm_ts/data_provider/__init__.py, gmm_ts/data_provider/data_factory.py, gmm_ts/data_provider/data_loader.py'
+  setup_and_usage:
+  - 'Verify installation: python -c "from gmm_ts import GatingNet; print(''GMM-TS OK'')"'
+  - 'Verify installation: See the examples/ directory for batch experiment scripts covering daily, weekly, and monthly
+    forecasting configurations.'
+  limitations:
+  - 'Security: - Vulnerability disclosure: SECURITY.md'
+  - 'Security: - Do not file public issues for security reports.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/gmmts_lib/blob/main/README.md
+  path: README.md
+  blob_sha: 0fc740286585c996ecb4d5793ede58f73d88493d
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 07959d4ff29756a8d81482ff789f3bd9d0e7ed59
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: b98481d2fcf2714a28295cdaad03832c662869b0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 242101
+    Shell: 13342
+- type: Git tree
+  status: captured
+  sha: 640079f1024ac22491ba4cb81532c5b4c5074bec
+  truncated: false
+- type: source_file
+  path: gmm_ts/__init__.py
+  blob_sha: f73a8dd83893e94f4053e92074d3fd0e4b2c0775
+  retrieved: true
+- type: source_file
+  path: gmm_ts/data_provider/__init__.py
+  blob_sha: 8b137891791fe96927ad78e64b0aad7bded08bdc
+  retrieved: true
+- type: source_file
+  path: gmm_ts/data_provider/data_factory.py
+  blob_sha: 43b3fd34b4a92bc3aa827eb6d2909f34fcdd098a
+  retrieved: true
+- type: source_file
+  path: gmm_ts/data_provider/data_loader.py
+  blob_sha: 2934e5a8569226f2618cca33f4f33cfe9448e74f
+  retrieved: true

@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:42:43+00:00'
+evidence_fingerprint: 8d522c6391e04b0b5c369e52b8b1cee1895f2ecdee2d8144046a143c7faa9ac7
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-secure-aspnet-core-identity
+  repository_id: 472534171
+  url: https://github.com/MicrosoftDocs/mslearn-secure-aspnet-core-identity
+  description: Starter code for Secure a .NET web app with the ASP.NET Core Identity framework
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-18T23:14:14Z'
+  stars: 27
+  readme_url: https://github.com/MicrosoftDocs/mslearn-secure-aspnet-core-identity/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ff43c9e8bb66f724687570ad3ef290f0234ea858
+  manifest_paths:
+  - .devcontainer/Dockerfile
+  source_files_inspected:
+  - RazorPagesPizza/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+  - RazorPagesPizza/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js
+  - .devcontainer/scripts/installSQLtools.sh
+  - .devcontainer/scripts/postCreateCommand.sh
+  repository_tree:
+    status: captured
+    sha: 19632cd8d69cf0f06359ef89ede32f9dc1259dc3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the starter project for Secure a .NET web app with the ASP.NET Core Identity framework. A completed
+    version of the project is located on the solution branch.
+  why_used: Starter code for Secure a .NET web app with the ASP.NET Core Identity framework
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - C#
+    - Shell
+    - CSS
+    - Dockerfile
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: RazorPagesPizza/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js,
+    RazorPagesPizza/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js, .devcontainer/scripts/installSQLtools.sh,
+    .devcontainer/scripts/postCreateCommand.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-secure-aspnet-core-identity/blob/main/README.md
+  path: README.md
+  blob_sha: ff43c9e8bb66f724687570ad3ef290f0234ea858
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 4cfeb5a3eef985a11a3c7558a1415fdc3b51dae0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 6175
+    C#: 4796
+    Shell: 2209
+    CSS: 1053
+    Dockerfile: 965
+    JavaScript: 226
+- type: Git tree
+  status: captured
+  sha: 19632cd8d69cf0f06359ef89ede32f9dc1259dc3
+  truncated: false
+- type: source_file
+  path: RazorPagesPizza/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+  blob_sha: 73f5298394483947e1ce966c01630a32de962f4b
+  retrieved: true
+- type: source_file
+  path: RazorPagesPizza/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js
+  blob_sha: 553d427471b0fcada5b8b675e32701fd9276b79b
+  retrieved: true
+- type: source_file
+  path: .devcontainer/scripts/installSQLtools.sh
+  blob_sha: d45e44b2e970edeffe130b15269a1f22f9b77234
+  retrieved: true
+- type: source_file
+  path: .devcontainer/scripts/postCreateCommand.sh
+  blob_sha: 1911b2ef5a235a1c1318e1c94c6ee3ea9b97da30
+  retrieved: true

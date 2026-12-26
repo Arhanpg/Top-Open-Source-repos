@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:42:03+00:00'
+evidence_fingerprint: 7d84bea0d685b1a903698f6f94558e7b6dbf79e468d29858ce0801b3814e8fe4
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/common-io-ble
+  repository_id: 623709805
+  url: https://github.com/aws/common-io-ble
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-18T23:04:52Z'
+  stars: 4
+  readme_url: https://github.com/aws/common-io-ble/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c13439b693628675248bf1bbe9d79eb540dc6710
+  manifest_paths: []
+  source_files_inspected:
+  - source/include/bt_hal_avsrc_profile.h
+  - source/include/bt_hal_gatt_client.h
+  - source/include/bt_hal_gatt_server.h
+  - source/include/bt_hal_gatt_types.h
+  repository_tree:
+    status: captured
+    sha: 47c52559c5944064754cc9a3fcef7b0e6e657122
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Common IO - BLE provides an abstraction layer which offer a common set of APIs to control the device,
+    perform GAP and GATT operations.
+  why_used: Common IO - BLE provides an abstraction layer which offer a common set of APIs to control the device,
+    perform GAP and GATT operations.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/include/bt_hal_avsrc_profile.h,
+    source/include/bt_hal_gatt_client.h, source/include/bt_hal_gatt_server.h, source/include/bt_hal_gatt_types.h'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See SECURITY for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/common-io-ble/blob/main/README.md
+  path: README.md
+  blob_sha: c13439b693628675248bf1bbe9d79eb540dc6710
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 182493
+- type: Git tree
+  status: captured
+  sha: 47c52559c5944064754cc9a3fcef7b0e6e657122
+  truncated: false
+- type: source_file
+  path: source/include/bt_hal_avsrc_profile.h
+  blob_sha: 42ccb1794459a50854c6af05dc6767f2208d7c25
+  retrieved: true
+- type: source_file
+  path: source/include/bt_hal_gatt_client.h
+  blob_sha: 5fae5a2ea3d63fd7c79b448073e04fbeed970469
+  retrieved: true
+- type: source_file
+  path: source/include/bt_hal_gatt_server.h
+  blob_sha: d44944d93a2b1bcadc293104eea3a012f0207a6d
+  retrieved: true
+- type: source_file
+  path: source/include/bt_hal_gatt_types.h
+  blob_sha: cbd4db164f5df72dc8b106595dc6a8a441f007ad
+  retrieved: true

@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:41:39+00:00'
+evidence_fingerprint: 6c96ad7f3ec040ce611a97c9f9c80793fe12eb908155077fa2857eb248b3aaff
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/go-gpuallocator
+  repository_id: 190629056
+  url: https://github.com/NVIDIA/go-gpuallocator
+  description: Go Abstraction for Allocating NVIDIA GPUs with Custom Policies
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-12T07:48:45Z'
+  stars: 124
+  readme_url: https://github.com/NVIDIA/go-gpuallocator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e59cfc3461e7d1efec3dd6bee019ea0a9cdb0d7a
+  manifest_paths:
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - gpuallocator/allocator.go
+  - gpuallocator/allocator_test.go
+  - gpuallocator/besteffort_policy.go
+  - gpuallocator/besteffort_test.go
+  repository_tree:
+    status: captured
+    sha: 4ab8a332c9633945370cbbd645bd703497714976
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The gpuallocator package ----------------------- The gpuallocator package provides a generic abstraction
+    for performing GPU allocations independent of the larger system the gpuallocator is integrated with.
+  why_used: Go Abstraction for Allocating NVIDIA GPUs with Custom Policies
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/NVIDIA/go-nvlib
+    - github.com/NVIDIA/go-nvml
+    - github.com/davecgh/go-spew
+    - github.com/google/uuid
+    - github.com/pmezard/go-difflib
+    - github.com/stretchr/testify
+    - gopkg.in/yaml.v3
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: gpuallocator/allocator.go,
+    gpuallocator/allocator_test.go, gpuallocator/besteffort_policy.go, gpuallocator/besteffort_test.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/go-gpuallocator/blob/main/README.md
+  path: README.md
+  blob_sha: e59cfc3461e7d1efec3dd6bee019ea0a9cdb0d7a
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 3ac0a5989249bf1dc2b911716dbd7cea604c4d83
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: ffe1784711c2e1af535a74d668347a7d9ad2f57f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 71725
+    Shell: 11384
+    Makefile: 4585
+- type: Git tree
+  status: captured
+  sha: 4ab8a332c9633945370cbbd645bd703497714976
+  truncated: false
+- type: source_file
+  path: gpuallocator/allocator.go
+  blob_sha: 08e64ad2653452e7ea1cfb3f836d4717ace8dc76
+  retrieved: true
+- type: source_file
+  path: gpuallocator/allocator_test.go
+  blob_sha: 5deace95cc6cedf59f3f36091ba8999fa8232c1e
+  retrieved: true
+- type: source_file
+  path: gpuallocator/besteffort_policy.go
+  blob_sha: b0cb8505c5950ab1ab178ddfe03144224dcc0831
+  retrieved: true
+- type: source_file
+  path: gpuallocator/besteffort_test.go
+  blob_sha: 76564fa175f8add32f52941d1ce75496b73a1062
+  retrieved: true

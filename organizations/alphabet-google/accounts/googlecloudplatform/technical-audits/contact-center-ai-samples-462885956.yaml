@@ -1,0 +1,196 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T00:26:20+00:00'
+evidence_fingerprint: 2187a164b3818b912e546784eb621fd1c9e48c6117d3afa9d112377bc686af61
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/contact-center-ai-samples
+  repository_id: 462885956
+  url: https://github.com/GoogleCloudPlatform/contact-center-ai-samples
+  description: Samples, tutorials, and demos for Conversational AI on Google Cloud
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-16T19:25:38Z'
+  stars: 92
+  readme_url: https://github.com/GoogleCloudPlatform/contact-center-ai-samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 332290559f8efdff272c296afa9a4f4b616cedca
+  manifest_paths:
+  - package.json
+  - pyproject.toml
+  - conversation-design/requirements.txt
+  - dialogflow-cx-nodejs/package.json
+  - dialogflow-cx/requirements.txt
+  - export-data-from-genesys/requirements.txt
+  source_files_inspected:
+  - dialogflow-cx/vpc-sc-auth-server/server/app.py
+  - dialogflow-cx/vpc-sc-demo/frontend/src/App.js
+  - dialogflow-cx/vpc-sc-demo/frontend/src/index.js
+  - blood-donation-agent/site/app.js
+  repository_tree:
+    status: captured
+    sha: ff7d706ef0369becd3e8d000945e666bae1a1700
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Copyright 2022 Google LLC
+  why_used: Samples, tutorials, and demos for Conversational AI on Google Cloud
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - JavaScript
+    - HCL
+    - Shell
+    - HTML
+    - Svelte
+    - Dockerfile
+    - CSS
+    - TypeScript
+    - Procfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@google-cloud/dialogflow-cx'
+    - '@typescript-eslint/eslint-plugin'
+    - attrs
+    - axios
+    - blinker
+    - cachetools
+    - certifi
+    - chai
+    - charset-normalizer
+    - click
+    - commonmark
+    - configparser
+    - decorator
+    - entrypoints
+    - eslint
+    - eslint-config-prettier
+    - eslint-config-standard-with-typescript
+    - eslint-plugin-import
+    - eslint-plugin-json
+    - eslint-plugin-n
+    - eslint-plugin-node
+    - eslint-plugin-prettier
+    - eslint-plugin-promise
+    - eslint-plugin-react
+    - eslint-plugin-react-hooks
+    - exceptiongroup
+    - google-api-core
+    - google-auth
+    - google-cloud-contact-center-insights
+    - google-cloud-core
+    - google-cloud-dialogflow-cx
+    - google-cloud-dlp
+    - google-cloud-speech
+    - google-cloud-storage
+    - google-crc32c
+    - google-resumable-media
+    - googleapis-common-protos
+    - grpcio
+    - grpcio-status
+    - idna
+    - importlib-metadata
+    - joblib
+    - mkdocs
+    - mkdocs-material
+    - mocha
+    - mock
+    - pandas_gbq
+    - proto-plus
+    - protobuf
+    - pyasn1
+    - pyasn1-modules
+    - pymdown-extensions
+    - requests
+    - rsa
+    - six
+    - typescript
+    - typing-extensions
+    - urllib3
+    - uuid
+    - zipp
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dialogflow-cx/vpc-sc-auth-server/server/app.py,
+    dialogflow-cx/vpc-sc-demo/frontend/src/App.js, dialogflow-cx/vpc-sc-demo/frontend/src/index.js, blood-donation-agent/site/app.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/contact-center-ai-samples/blob/main/README.md
+  path: README.md
+  blob_sha: 332290559f8efdff272c296afa9a4f4b616cedca
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: f9d3765bed5b89be239c1af6c0895477fc89352a
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 8a3595693b43d72849fd89bd4b8df0c974d52698
+  retrieved: true
+- type: manifest
+  path: conversation-design/requirements.txt
+  blob_sha: c176ccd3801b46235fe2b44b33d8bfb1a37230e6
+  retrieved: true
+- type: manifest
+  path: dialogflow-cx-nodejs/package.json
+  blob_sha: afe00547080b4fb0e23d7e38743fecc2830389c8
+  retrieved: true
+- type: manifest
+  path: dialogflow-cx/requirements.txt
+  blob_sha: a89b9cc941c5f5973c23af20c5df002470986080
+  retrieved: true
+- type: manifest
+  path: export-data-from-genesys/requirements.txt
+  blob_sha: 14ceed6a68db641a261ce6138e3bdab5463a85ee
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 439428
+    Python: 426051
+    JavaScript: 188658
+    HCL: 76941
+    Shell: 44417
+    HTML: 24270
+    Svelte: 15221
+    Dockerfile: 8912
+    CSS: 2641
+    TypeScript: 1369
+    Procfile: 1325
+- type: Git tree
+  status: captured
+  sha: ff7d706ef0369becd3e8d000945e666bae1a1700
+  truncated: false
+- type: source_file
+  path: dialogflow-cx/vpc-sc-auth-server/server/app.py
+  blob_sha: a6634802e41d8ffee32abf99597773cb58a0175b
+  retrieved: true
+- type: source_file
+  path: dialogflow-cx/vpc-sc-demo/frontend/src/App.js
+  blob_sha: 031aae1b2ac94e460ed0fa9d78b3e147bdded9c0
+  retrieved: true
+- type: source_file
+  path: dialogflow-cx/vpc-sc-demo/frontend/src/index.js
+  blob_sha: 8af7cd3b807c6198889bb63de97cc738c8361370
+  retrieved: true
+- type: source_file
+  path: blood-donation-agent/site/app.js
+  blob_sha: 042bdb9d05826bf22a08ae509b30c963fd339165
+  retrieved: true
