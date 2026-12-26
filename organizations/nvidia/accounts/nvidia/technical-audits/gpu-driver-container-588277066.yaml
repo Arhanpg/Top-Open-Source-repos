@@ -1,0 +1,122 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T08:58:12+00:00'
+evidence_fingerprint: 86327f6dd2bded0683011eacdb6aa81b696685007eee6fd202e94869031e31f9
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/gpu-driver-container
+  repository_id: 588277066
+  url: https://github.com/NVIDIA/gpu-driver-container
+  description: The NVIDIA GPU driver container allows the provisioning of the NVIDIA driver through the use of containers.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T03:43:23Z'
+  stars: 200
+  readme_url: https://github.com/NVIDIA/gpu-driver-container/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ccd260f0c16d1d5e1bea87ebfb66973f6c27ed84
+  manifest_paths:
+  - Makefile
+  - base/Dockerfile
+  - ci/Dockerfile
+  - rhel10/Dockerfile
+  - rhel8/Dockerfile
+  - rhel9/Dockerfile
+  source_files_inspected:
+  - vgpu/src/vgpu-util.go
+  - .github/scripts/merge-oci-archives.sh
+  - .github/scripts/test-verify-manifest-match.sh
+  - .github/scripts/verify-manifest-match.sh
+  repository_tree:
+    status: captured
+    sha: 006ffc41b227fa15c2135327caa6428f7439b1a1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The NVIDIA GPU driver container allows the provisioning of the NVIDIA driver through the use of containers.
+  why_used: The NVIDIA GPU driver container allows the provisioning of the NVIDIA driver through the use of containers.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Dockerfile
+    - Makefile
+    - Go
+    - HCL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: vgpu/src/vgpu-util.go,
+    .github/scripts/merge-oci-archives.sh, .github/scripts/test-verify-manifest-match.sh, .github/scripts/verify-manifest-match.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/gpu-driver-container/blob/main/README.md
+  path: README.md
+  blob_sha: ccd260f0c16d1d5e1bea87ebfb66973f6c27ed84
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: d60e3b35ed04c8e7f4ea19df5fa7a7bed0eb3a41
+  retrieved: true
+- type: manifest
+  path: base/Dockerfile
+  blob_sha: 25c5dec9001a9256e3c04be1031cb498507d8259
+  retrieved: true
+- type: manifest
+  path: ci/Dockerfile
+  blob_sha: f3819926c7947348ea6bb7bb504d1bb9c1e1695d
+  retrieved: true
+- type: manifest
+  path: rhel10/Dockerfile
+  blob_sha: 7620dcf8311d3d959e9811c4a75437249d2d7baf
+  retrieved: true
+- type: manifest
+  path: rhel8/Dockerfile
+  blob_sha: 245384e993c539b7fe27051d5a5bb597e598f0ef
+  retrieved: true
+- type: manifest
+  path: rhel9/Dockerfile
+  blob_sha: 5c25a34888286b48f1d552c8f0a51b73998bacbc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 560196
+    Dockerfile: 88651
+    Makefile: 28695
+    Go: 26745
+    HCL: 2706
+- type: Git tree
+  status: captured
+  sha: 006ffc41b227fa15c2135327caa6428f7439b1a1
+  truncated: false
+- type: source_file
+  path: vgpu/src/vgpu-util.go
+  blob_sha: d89f5d8ace58fd87e035a102fe5a43974a0a7a6b
+  retrieved: true
+- type: source_file
+  path: .github/scripts/merge-oci-archives.sh
+  blob_sha: 7e22d5337b94c73474e8bac66ca8dcda265d298d
+  retrieved: true
+- type: source_file
+  path: .github/scripts/test-verify-manifest-match.sh
+  blob_sha: bc85a3bb8311996dd34421c0c14666f382b3c038
+  retrieved: true
+- type: source_file
+  path: .github/scripts/verify-manifest-match.sh
+  blob_sha: a20ebc2d41efb4684ef97a87736189f44b3bbed8
+  retrieved: true

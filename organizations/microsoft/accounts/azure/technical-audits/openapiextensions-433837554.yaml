@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T08:56:35+00:00'
+evidence_fingerprint: bd69fba178931b8defc8b84deeff78eca317b8b7630737991c6d022f2161d2a7
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/OpenApiExtensions
+  repository_id: 433837554
+  url: https://github.com/Azure/OpenApiExtensions
+  description: Open Api (swagger) extensions to make your WebApi generate an AutoRest rich and compliant swagger
+    documents.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-12-08T16:30:23Z'
+  stars: 0
+  readme_url: https://github.com/Azure/OpenApiExtensions/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6a477ee2352915a5012eebc4d2bef94b2ebf764e
+  manifest_paths:
+  - samples/BasicWebAppDemo/Dockerfile
+  source_files_inspected:
+  - src/OpenApiExtensions/Attributes/ApiVersionRangeAttribute.cs
+  - src/OpenApiExtensions/Attributes/AzureResourceAttribute.cs
+  - src/OpenApiExtensions/Attributes/ClientFlattenAttribute.cs
+  - src/OpenApiExtensions/Attributes/CustomSwaggerSchemaAttribute.cs
+  repository_tree:
+    status: captured
+    sha: c45c312bc474f12e7532fd3e43fbe5c58dd1d5f0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: OpenApiExtensions ================== OpenApiExtensions Nuget Package is providing out of the box, generating
+    rich Swagger files out of your Aspnet Api code. The Generated Swagger file is enriched by decorating your code
+    with Attributes and comments, and therefore is able to generated a fully autorest compliant Swagger file (and
+    request/response Example files). the generation process is relying on Swashbuckle
+  why_used: Open Api (swagger) extensions to make your WebApi generate an AutoRest rich and compliant swagger documents.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/OpenApiExtensions/Attributes/ApiVersionRangeAttribute.cs,
+    src/OpenApiExtensions/Attributes/AzureResourceAttribute.cs, src/OpenApiExtensions/Attributes/ClientFlattenAttribute.cs,
+    src/OpenApiExtensions/Attributes/CustomSwaggerSchemaAttribute.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/OpenApiExtensions/blob/main/README.md
+  path: README.md
+  blob_sha: 6a477ee2352915a5012eebc4d2bef94b2ebf764e
+  retrieved: true
+- type: manifest
+  path: samples/BasicWebAppDemo/Dockerfile
+  blob_sha: 8500c678c1c61b1ef43086fca597e501a8341763
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 164737
+- type: Git tree
+  status: captured
+  sha: c45c312bc474f12e7532fd3e43fbe5c58dd1d5f0
+  truncated: false
+- type: source_file
+  path: src/OpenApiExtensions/Attributes/ApiVersionRangeAttribute.cs
+  blob_sha: 72c6b324eb71822f82395d4a010cd8220a43fcec
+  retrieved: true
+- type: source_file
+  path: src/OpenApiExtensions/Attributes/AzureResourceAttribute.cs
+  blob_sha: e25ae545c899b696cd942bf72b7e80a7d3cb264c
+  retrieved: true
+- type: source_file
+  path: src/OpenApiExtensions/Attributes/ClientFlattenAttribute.cs
+  blob_sha: 0fac28191e5485b9eaef92835538997502a32d98
+  retrieved: true
+- type: source_file
+  path: src/OpenApiExtensions/Attributes/CustomSwaggerSchemaAttribute.cs
+  blob_sha: 502b8748b3d5210ac28b9183ac50e5f2f76de340
+  retrieved: true

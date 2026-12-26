@@ -1,0 +1,146 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:02:28+00:00'
+evidence_fingerprint: 1e12b7b99e89ba782e15b31c5a92266db114d87bd555e89f6cb1d372112690ec
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-s3-transfer-manager-rs
+  repository_id: 829445267
+  url: https://github.com/awslabs/aws-s3-transfer-manager-rs
+  description: A high performance Amazon S3 transfer manager, a high-level transfer utility, for Rust.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T21:35:36Z'
+  stars: 69
+  readme_url: https://github.com/awslabs/aws-s3-transfer-manager-rs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 24b498defb0fb12fb7e168ee1b10a448d6f06bc9
+  manifest_paths:
+  - Cargo.toml
+  - benches/Cargo.toml
+  - fuzz/Cargo.toml
+  - integration-tests/Cargo.toml
+  - wasm32-wasi-tests/Cargo.toml
+  - crates/aws-s3-transfer-ext/Cargo.toml
+  source_files_inspected:
+  - crates/aws-s3-transfer-ext/src/lib.rs
+  - crates/aws-s3-transfer/src/lib.rs
+  - crates/aws-s3-transfer/src/model/mod.rs
+  - crates/aws-s3-transfer/src/sdk_v1/mod.rs
+  repository_tree:
+    status: captured
+    sha: 407d0fc7e5229d3acd68b3e6a894b74c1f40d304
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Transfer Manager for Amazon S3 is a high-performance data plane client for uploading and downloading
+    objects and directories between your application and Amazon S3. It splits large uploads and downloads into concurrent
+    part requests, retries failed parts individually, and transfers whole directories in one call.
+  why_used: A high performance Amazon S3 transfer manager, a high-level transfer utility, for Rust.
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - Kotlin
+    - Python
+    - Smithy
+    - Just
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-config
+    - aws-credential-types
+    - aws-s3-transfer
+    - aws-s3-transfer-ext
+    - aws-sdk-s3
+    - aws-smithy-checksums
+    - aws-smithy-execution
+    - aws-smithy-http-client
+    - aws-smithy-managed-http
+    - aws-smithy-runtime-api
+    - aws-smithy-types
+    - aws-types
+    - bytes
+    - criterion
+    - crossbeam-skiplist
+    - libfuzzer-sys
+    - s3-mock-server
+    - tempfile
+    - tokio
+    - tracing-subscriber
+    - uuid
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: crates/aws-s3-transfer-ext/src/lib.rs,
+    crates/aws-s3-transfer/src/lib.rs, crates/aws-s3-transfer/src/model/mod.rs, crates/aws-s3-transfer/src/sdk_v1/mod.rs'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-s3-transfer-manager-rs/blob/main/README.md
+  path: README.md
+  blob_sha: 24b498defb0fb12fb7e168ee1b10a448d6f06bc9
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: 8615b70968b2f2c0b2cbcc59da460d5407f60aea
+  retrieved: true
+- type: manifest
+  path: benches/Cargo.toml
+  blob_sha: f49f16d09d814bbff7ae47a83b246668a4cc6a6a
+  retrieved: true
+- type: manifest
+  path: fuzz/Cargo.toml
+  blob_sha: b4d483f6d1a2db38aab29a5d782fd2e3d299485d
+  retrieved: true
+- type: manifest
+  path: integration-tests/Cargo.toml
+  blob_sha: abd2f99505f7dd12685ff0499239317a5a48bd91
+  retrieved: true
+- type: manifest
+  path: wasm32-wasi-tests/Cargo.toml
+  blob_sha: cf85dfbe96078e90360c8cf3db163eac3d48815c
+  retrieved: true
+- type: manifest
+  path: crates/aws-s3-transfer-ext/Cargo.toml
+  blob_sha: 5aacd12ca4293a1dadf97e679b8d4772d731acc0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 6813979
+    Kotlin: 246598
+    Python: 88786
+    Smithy: 5615
+    Just: 2386
+- type: Git tree
+  status: captured
+  sha: 407d0fc7e5229d3acd68b3e6a894b74c1f40d304
+  truncated: false
+- type: source_file
+  path: crates/aws-s3-transfer-ext/src/lib.rs
+  blob_sha: c7ab8ee0a750481c7625335c66c81a53f359603c
+  retrieved: true
+- type: source_file
+  path: crates/aws-s3-transfer/src/lib.rs
+  blob_sha: 49dafb7d5fa7556d97c2774a9ec844d68a6b9881
+  retrieved: true
+- type: source_file
+  path: crates/aws-s3-transfer/src/model/mod.rs
+  blob_sha: 3a3769c71c1c6f2655aa6c5a28d1ca8920fb015d
+  retrieved: true
+- type: source_file
+  path: crates/aws-s3-transfer/src/sdk_v1/mod.rs
+  blob_sha: f18f91edc7c42f58c8b1849af0a010a148843ce4
+  retrieved: true

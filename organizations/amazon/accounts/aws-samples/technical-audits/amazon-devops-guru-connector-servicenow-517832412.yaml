@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:09:32+00:00'
+evidence_fingerprint: ae974b541affc212d540f9120afaca078643dda2b0a40ca8d8bac1307f609b41
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-devops-guru-connector-servicenow
+  repository_id: 517832412
+  url: https://github.com/aws-samples/amazon-devops-guru-connector-servicenow
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-16T16:44:06Z'
+  stars: 4
+  readme_url: https://github.com/aws-samples/amazon-devops-guru-connector-servicenow/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c0fd991a5649e5b6c075f15e688aad25a02bdacf
+  manifest_paths:
+  - Functions/pom.xml
+  source_files_inspected:
+  - Functions/src/main/java/aws/devopsguru/partner/servicenow/AlertType.java
+  - Functions/src/main/java/aws/devopsguru/partner/servicenow/InsightHandler.java
+  - Functions/src/main/java/aws/devopsguru/partner/servicenow/model/Incident.java
+  - Functions/src/main/java/aws/devopsguru/partner/servicenow/model/ServiceNowResult.java
+  repository_tree:
+    status: captured
+    sha: 1579cecf4c01c73dcfdc195a2eba31d0981b4dac
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project contains source code and supporting files for a serverless application that you can deploy
+    with the SAM CLI. It includes the following files and folders.
+  why_used: This project contains source code and supporting files for a serverless application that you can deploy
+    with the SAM CLI. It includes the following files and folders.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - ServiceNow
+    - aws-java-sdk-devopsguru
+    - aws-java-sdk-secretsmanager
+    - aws-lambda-java-core
+    - json
+    - junit
+    - lombok
+    - maven-compiler-plugin
+    - maven-shade-plugin
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Functions/src/main/java/aws/devopsguru/partner/servicenow/AlertType.java,
+    Functions/src/main/java/aws/devopsguru/partner/servicenow/InsightHandler.java, Functions/src/main/java/aws/devopsguru/partner/servicenow/model/Incident.java,
+    Functions/src/main/java/aws/devopsguru/partner/servicenow/model/ServiceNowResult.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-devops-guru-connector-servicenow/blob/main/README.md
+  path: README.md
+  blob_sha: c0fd991a5649e5b6c075f15e688aad25a02bdacf
+  retrieved: true
+- type: manifest
+  path: Functions/pom.xml
+  blob_sha: 1d0817bcd46f2d3eb0a0649e89ad8b27aa2d8f4e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 31436
+- type: Git tree
+  status: captured
+  sha: 1579cecf4c01c73dcfdc195a2eba31d0981b4dac
+  truncated: false
+- type: source_file
+  path: Functions/src/main/java/aws/devopsguru/partner/servicenow/AlertType.java
+  blob_sha: 551705ca6a45561fa3bc2fc1234b62a9ee46b574
+  retrieved: true
+- type: source_file
+  path: Functions/src/main/java/aws/devopsguru/partner/servicenow/InsightHandler.java
+  blob_sha: 97edfc5cfcb938ee113f06a4b7a0098e1d70a72a
+  retrieved: true
+- type: source_file
+  path: Functions/src/main/java/aws/devopsguru/partner/servicenow/model/Incident.java
+  blob_sha: 4863d89c9d635b1536db6452ee5745eadd7ab629
+  retrieved: true
+- type: source_file
+  path: Functions/src/main/java/aws/devopsguru/partner/servicenow/model/ServiceNowResult.java
+  blob_sha: 1225a48e5fe9d0c63402c8edb06218a9f7a95dd0
+  retrieved: true

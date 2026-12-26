@@ -1,0 +1,129 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:11:09+00:00'
+evidence_fingerprint: 81583d7580a24c0c559d95eb1437ae428c1c334574a2417932aa0fc69d721acb
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BingMapsNativeModules
+  repository_id: 261583399
+  url: https://github.com/microsoft/BingMapsNativeModules
+  description: Modules for Bing Map native map control
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-30T20:20:08Z'
+  stars: 4
+  readme_url: https://github.com/microsoft/BingMapsNativeModules/blob/master/README.md
+  readme_path: README.md
+  readme_sha: cc1947e31dfed6d60e52365dd8b7d67d344affd8
+  manifest_paths:
+  - Android/Samples/build.gradle
+  - Android/Samples/app/build.gradle
+  - Android/Samples/libraries/geojson/build.gradle
+  - Android/Samples/libraries/kml/build.gradle
+  - Android/Samples/libraries/moduletools/build.gradle
+  - Android/Samples/libraries/moduletoolstest/build.gradle
+  source_files_inspected:
+  - Android/Samples/app/src/main/java/com/microsoft/modules/MainActivity.java
+  - Android/Samples/libraries/geojson/src/main/java/com/microsoft/maps/geojson/GeoJsonParseException.java
+  - Android/Samples/libraries/geojson/src/main/java/com/microsoft/maps/geojson/GeoJsonParser.java
+  - Android/Samples/libraries/geojson/src/main/java/com/microsoft/maps/geojson/MapGeoJsonLayer.java
+  repository_tree:
+    status: captured
+    sha: 91fd6e927756d2d73fe3b74cf94b14440fe90f40
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!WARNING] > **Bing Maps for Enterprise is deprecated and will be retired** > * Enterprise account
+    customers can continue to use Bing Maps for Enterprise services **until June 30th, 2028**. > * Free (Basic)
+    account customers can continue to use Bing Maps for Enterprise services until **June 30th, 2025**. > * To avoid
+    service disruptions, all implementations using Bing Maps for Enterprise REST APIs and SDKs will need to be updated
+    to use Azure Maps by the retirement date that applies to your Bing Maps for Enterprise account type. > * For
+    migration documentation, please see Bing Maps Migration Overview. > * For more details on the retirement, see
+    the announcement on the Bing Maps Blog.'
+  why_used: Modules for Bing Map native map control
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Objective-C
+    - Swift
+    - Ruby
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Android/Samples/app/src/main/java/com/microsoft/modules/MainActivity.java,
+    Android/Samples/libraries/geojson/src/main/java/com/microsoft/maps/geojson/GeoJsonParseException.java, Android/Samples/libraries/geojson/src/main/java/com/microsoft/maps/geojson/GeoJsonParser.java,
+    Android/Samples/libraries/geojson/src/main/java/com/microsoft/maps/geojson/MapGeoJsonLayer.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BingMapsNativeModules/blob/master/README.md
+  path: README.md
+  blob_sha: cc1947e31dfed6d60e52365dd8b7d67d344affd8
+  retrieved: true
+- type: manifest
+  path: Android/Samples/build.gradle
+  blob_sha: 763e98640dd62aad81308cdf15ce91e3afa96ef2
+  retrieved: true
+- type: manifest
+  path: Android/Samples/app/build.gradle
+  blob_sha: ff393647908cc4246389b11654333acc79444135
+  retrieved: true
+- type: manifest
+  path: Android/Samples/libraries/geojson/build.gradle
+  blob_sha: 196dc902a28b5074956e3878888900fe79df03dc
+  retrieved: true
+- type: manifest
+  path: Android/Samples/libraries/kml/build.gradle
+  blob_sha: d658b6f045db66df5035bebc6996f64aa8d29833
+  retrieved: true
+- type: manifest
+  path: Android/Samples/libraries/moduletools/build.gradle
+  blob_sha: 76a7da83720f52a526e94afd1a8658220ab1f078
+  retrieved: true
+- type: manifest
+  path: Android/Samples/libraries/moduletoolstest/build.gradle
+  blob_sha: e2bea4623f3230c272f12c8b8821ed67b9852404
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 253793
+    Objective-C: 88189
+    Swift: 10140
+    Ruby: 1839
+    Shell: 119
+- type: Git tree
+  status: captured
+  sha: 91fd6e927756d2d73fe3b74cf94b14440fe90f40
+  truncated: false
+- type: source_file
+  path: Android/Samples/app/src/main/java/com/microsoft/modules/MainActivity.java
+  blob_sha: d29daae5926d1572a35edccd2b641f3c083ceeb3
+  retrieved: true
+- type: source_file
+  path: Android/Samples/libraries/geojson/src/main/java/com/microsoft/maps/geojson/GeoJsonParseException.java
+  blob_sha: f3950bd1f7989c2478fc6973d29474caecd53093
+  retrieved: true
+- type: source_file
+  path: Android/Samples/libraries/geojson/src/main/java/com/microsoft/maps/geojson/GeoJsonParser.java
+  blob_sha: 6680dcd7d1884215d34d13766f3e2a4f950eefe4
+  retrieved: true
+- type: source_file
+  path: Android/Samples/libraries/geojson/src/main/java/com/microsoft/maps/geojson/MapGeoJsonLayer.java
+  blob_sha: 0f9eed615dc2ef87b24e4c6b9d39683928007281
+  retrieved: true

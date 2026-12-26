@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T08:58:03+00:00'
+evidence_fingerprint: dddc0bb6bb6c4296a960bd3f7bec0f9760a70d6ef940d438f624f47e309665f2
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-store-access-data-cosmos-table-api
+  repository_id: 184303678
+  url: https://github.com/MicrosoftDocs/mslearn-store-access-data-cosmos-table-api
+  description: Sample code for the module Store and access NoSQL data with Cosmos DB and the Table Storage API
+  default_branch: master
+  license_spdx: CC-BY-4.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-10T23:39:27Z'
+  stars: 5
+  readme_url: https://github.com/MicrosoftDocs/mslearn-store-access-data-cosmos-table-api/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 80ef5ab61935c997493de17ac25222470daa954b
+  manifest_paths:
+  - node/package.json
+  source_files_inspected:
+  - node/app.js
+  - dotnet/Program.cs
+  repository_tree:
+    status: captured
+    sha: aa8313ddc67b5d2e1e19deb92c234bfb2bfcfab9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.microsoft.com.
+  why_used: Sample code for the module Store and access NoSQL data with Cosmos DB and the Table Storage API
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@azure/data-tables'
+    - dotenv
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: node/app.js, dotnet/Program.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-store-access-data-cosmos-table-api/blob/master/README.md
+  path: README.md
+  blob_sha: 80ef5ab61935c997493de17ac25222470daa954b
+  retrieved: true
+- type: manifest
+  path: node/package.json
+  blob_sha: c896222975910980783ab75a1957964661416a2a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 4361
+    JavaScript: 2387
+    Shell: 60
+- type: Git tree
+  status: captured
+  sha: aa8313ddc67b5d2e1e19deb92c234bfb2bfcfab9
+  truncated: false
+- type: source_file
+  path: node/app.js
+  blob_sha: 9d4e44eabde3dac2442a67ab4ea56f45bd48c2b5
+  retrieved: true
+- type: source_file
+  path: dotnet/Program.cs
+  blob_sha: 802dc4140c82849179a2262298b75105fc6d0378
+  retrieved: true

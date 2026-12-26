@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T08:51:23+00:00'
+evidence_fingerprint: 1531fe01e472468b243eee8e8900b71b8710d06e586349404846881de7cc5033
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/constructs-go
+  repository_id: 332034844
+  url: https://github.com/aws/constructs-go
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-03T15:27:43Z'
+  stars: 14
+  readme_url: https://github.com/aws/constructs-go/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 42e849c840b3c33f3ebb17f06843f960fb9eff9a
+  manifest_paths:
+  - constructs/go.mod
+  source_files_inspected:
+  - constructs/main.go
+  - constructs/Construct.go
+  - constructs/Construct__checks.go
+  - constructs/Construct__no_checks.go
+  repository_tree:
+    status: captured
+    sha: 6c574abaa48377c10d7bd6e0f2fe96a78e91d136
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Golang bindings for constructs
+  why_used: Golang bindings for constructs
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/aws/jsii-runtime-go
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: constructs/main.go,
+    constructs/Construct.go, constructs/Construct__checks.go, constructs/Construct__no_checks.go'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/constructs-go/blob/main/README.md
+  path: README.md
+  blob_sha: 42e849c840b3c33f3ebb17f06843f960fb9eff9a
+  retrieved: true
+- type: manifest
+  path: constructs/go.mod
+  blob_sha: 741f153db84e11e5d07fef097fed65d3d13de42f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 42433
+- type: Git tree
+  status: captured
+  sha: 6c574abaa48377c10d7bd6e0f2fe96a78e91d136
+  truncated: false
+- type: source_file
+  path: constructs/main.go
+  blob_sha: f60911514da375d40791f5179754c38dee65e06a
+  retrieved: true
+- type: source_file
+  path: constructs/Construct.go
+  blob_sha: 3f224eab9f4bba8031c9f440f63e83f967590cb0
+  retrieved: true
+- type: source_file
+  path: constructs/Construct__checks.go
+  blob_sha: 7b86f709d75c1aa50863dcba4ad74ada2e9e81d0
+  retrieved: true
+- type: source_file
+  path: constructs/Construct__no_checks.go
+  blob_sha: 91224478537909cfb237b4b5d1ea9efaf444e5f9
+  retrieved: true

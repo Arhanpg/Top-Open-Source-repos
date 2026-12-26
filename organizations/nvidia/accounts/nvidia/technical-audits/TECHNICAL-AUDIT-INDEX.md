@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-26T00:45:44+00:00
+Updated: 2026-12-26T09:17:46+00:00
 
 ## Status counts
 
-- evidence_only: 368
+- evidence_only: 390
 - manual_reviewed: 38
 
 ## Repository dossiers
@@ -297,13 +297,35 @@ Updated: 2026-12-26T00:45:44+00:00
 | go-nvfm-1277406185 | evidence_only | [go-nvfm-1277406185.md](go-nvfm-1277406185.md) | [go-nvfm-1277406185.yaml](go-nvfm-1277406185.yaml) |
 | go-nvlib-588278064 | evidence_only | [go-nvlib-588278064.md](go-nvlib-588278064.md) | [go-nvlib-588278064.yaml](go-nvlib-588278064.yaml) |
 | go-nvml-318004311 | evidence_only | [go-nvml-318004311.md](go-nvml-318004311.md) | [go-nvml-318004311.yaml](go-nvml-318004311.yaml) |
+| go-ratelimit-1075852411 | evidence_only | [go-ratelimit-1075852411.md](go-ratelimit-1075852411.md) | [go-ratelimit-1075852411.yaml](go-ratelimit-1075852411.yaml) |
+| go-tfdata-261531098 | evidence_only | [go-tfdata-261531098.md](go-tfdata-261531098.md) | [go-tfdata-261531098.yaml](go-tfdata-261531098.yaml) |
+| goggles-action-1095979419 | evidence_only | [goggles-action-1095979419.md](goggles-action-1095979419.md) | [goggles-action-1095979419.yaml](goggles-action-1095979419.yaml) |
+| gontainer-684777481 | evidence_only | [gontainer-684777481.md](gontainer-684777481.md) | [gontainer-684777481.yaml](gontainer-684777481.yaml) |
+| gpu-admin-tools-733662895 | evidence_only | [gpu-admin-tools-733662895.md](gpu-admin-tools-733662895.md) | [gpu-admin-tools-733662895.yaml](gpu-admin-tools-733662895.yaml) |
+| gpu-affinity-716148910 | evidence_only | [gpu-affinity-716148910.md](gpu-affinity-716148910.md) | [gpu-affinity-716148910.yaml](gpu-affinity-716148910.yaml) |
+| gpu-driver-container-588277066 | evidence_only | [gpu-driver-container-588277066.md](gpu-driver-container-588277066.md) | [gpu-driver-container-588277066.yaml](gpu-driver-container-588277066.yaml) |
+| gpu-feature-discovery-183288831 | evidence_only | [gpu-feature-discovery-183288831.md](gpu-feature-discovery-183288831.md) | [gpu-feature-discovery-183288831.yaml](gpu-feature-discovery-183288831.yaml) |
+| gpu-monitoring-tools-134182484 | evidence_only | [gpu-monitoring-tools-134182484.md](gpu-monitoring-tools-134182484.md) | [gpu-monitoring-tools-134182484.yaml](gpu-monitoring-tools-134182484.yaml) |
+| gpu-operator-172803655 | evidence_only | [gpu-operator-172803655.md](gpu-operator-172803655.md) | [gpu-operator-172803655.yaml](gpu-operator-172803655.yaml) |
+| gpu-rest-engine-52628688 | evidence_only | [gpu-rest-engine-52628688.md](gpu-rest-engine-52628688.md) | [gpu-rest-engine-52628688.yaml](gpu-rest-engine-52628688.yaml) |
+| gpu-usage-monitor-1149611511 | evidence_only | [gpu-usage-monitor-1149611511.md](gpu-usage-monitor-1149611511.md) | [gpu-usage-monitor-1149611511.yaml](gpu-usage-monitor-1149611511.yaml) |
 | gpupowertest-500521872 | evidence_only | [gpupowertest-500521872.md](gpupowertest-500521872.md) | [gpupowertest-500521872.yaml](gpupowertest-500521872.yaml) |
 | gpustresstest-314058168 | evidence_only | [gpustresstest-314058168.md](gpustresstest-314058168.md) | [gpustresstest-314058168.yaml](gpustresstest-314058168.yaml) |
 | gr00t-dreams-999149797 | manual_reviewed | [gr00t-dreams-999149797.md](gr00t-dreams-999149797.md) | [gr00t-dreams-999149797.yaml](gr00t-dreams-999149797.yaml) |
+| grace-cpu-benchmarking-guide-690740545 | evidence_only | [grace-cpu-benchmarking-guide-690740545.md](grace-cpu-benchmarking-guide-690740545.md) | [grace-cpu-benchmarking-guide-690740545.yaml](grace-cpu-benchmarking-guide-690740545.yaml) |
+| grace-kernel-603178437 | evidence_only | [grace-kernel-603178437.md](grace-kernel-603178437.md) | [grace-kernel-603178437.yaml](grace-kernel-603178437.yaml) |
+| graphics-overlay-nix-835098273 | evidence_only | [graphics-overlay-nix-835098273.md](graphics-overlay-nix-835098273.md) | [graphics-overlay-nix-835098273.yaml](graphics-overlay-nix-835098273.yaml) |
 | graphqsat-304430716 | evidence_only | [graphqsat-304430716.md](graphqsat-304430716.md) | [graphqsat-304430716.yaml](graphqsat-304430716.yaml) |
+| grcuda-203615014 | evidence_only | [grcuda-203615014.md](grcuda-203615014.md) | [grcuda-203615014.yaml](grcuda-203615014.yaml) |
 | greenlit-1197020770 | evidence_only | [greenlit-1197020770.md](greenlit-1197020770.md) | [greenlit-1197020770.yaml](greenlit-1197020770.yaml) |
 | gtc-2021-a31202-code-426425282 | evidence_only | [gtc-2021-a31202-code-426425282.md](gtc-2021-a31202-code-426425282.md) | [gtc-2021-a31202-code-426425282.yaml](gtc-2021-a31202-code-426425282.yaml) |
 | gusli-1052843997 | evidence_only | [gusli-1052843997.md](gusli-1052843997.md) | [gusli-1052843997.yaml](gusli-1052843997.yaml) |
+| gvdb-voxels-90279612 | evidence_only | [gvdb-voxels-90279612.md](gvdb-voxels-90279612.md) | [gvdb-voxels-90279612.yaml](gvdb-voxels-90279612.yaml) |
+| halos-outside-in-safety-1256887864 | evidence_only | [halos-outside-in-safety-1256887864.md](halos-outside-in-safety-1256887864.md) | [halos-outside-in-safety-1256887864.yaml](halos-outside-in-safety-1256887864.yaml) |
+| halos-safe-1490443965 | evidence_only | [halos-safe-1490443965.md](halos-safe-1490443965.md) | [halos-safe-1490443965.yaml](halos-safe-1490443965.yaml) |
+| harbor-reef-operator-1139812742 | evidence_only | [harbor-reef-operator-1139812742.md](harbor-reef-operator-1139812742.md) | [harbor-reef-operator-1139812742.yaml](harbor-reef-operator-1139812742.yaml) |
+| harmonizer-1243714244 | evidence_only | [harmonizer-1243714244.md](harmonizer-1243714244.md) | [harmonizer-1243714244.yaml](harmonizer-1243714244.yaml) |
+| healthcare-on-tap-trt-triton-demo-291838998 | evidence_only | [healthcare-on-tap-trt-triton-demo-291838998.md](healthcare-on-tap-trt-triton-demo-291838998.md) | [healthcare-on-tap-trt-triton-demo-291838998.yaml](healthcare-on-tap-trt-triton-demo-291838998.yaml) |
 | hmm-sample-code-674660449 | evidence_only | [hmm-sample-code-674660449.md](hmm-sample-code-674660449.md) | [hmm-sample-code-674660449.yaml](hmm-sample-code-674660449.yaml) |
 | imageinary-308750502 | evidence_only | [imageinary-308750502.md](imageinary-308750502.md) | [imageinary-308750502.yaml](imageinary-308750502.yaml) |
 | isaac-gr00t-946829547 | evidence_only | [isaac-gr00t-946829547.md](isaac-gr00t-946829547.md) | [isaac-gr00t-946829547.yaml](isaac-gr00t-946829547.yaml) |

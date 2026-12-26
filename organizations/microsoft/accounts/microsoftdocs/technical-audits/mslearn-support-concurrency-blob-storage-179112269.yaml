@@ -1,0 +1,80 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:01:39+00:00'
+evidence_fingerprint: f0fa061ab283f44e0f53448413c55bde6677eaff4c9e5f87b6409e0624c31e02
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-support-concurrency-blob-storage
+  repository_id: 179112269
+  url: https://github.com/MicrosoftDocs/mslearn-support-concurrency-blob-storage
+  description: Sample code for MS Learn illustrating concurrency support in Azure Blob Storage
+  default_branch: master
+  license_spdx: CC-BY-4.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-28T06:14:21Z'
+  stars: 3
+  readme_url: https://github.com/MicrosoftDocs/mslearn-support-concurrency-blob-storage/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 80ef5ab61935c997493de17ac25222470daa954b
+  manifest_paths: []
+  source_files_inspected:
+  - src/NewsEditor/Program.cs
+  - src/OptimisticNewsEditor/Program.cs
+  - src/PessimisticNewsEditor/Program.cs
+  repository_tree:
+    status: captured
+    sha: 941f194d65b11781ec6bfe4ef3c7fbf2c4564e7d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.microsoft.com.
+  why_used: Sample code for MS Learn illustrating concurrency support in Azure Blob Storage
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/NewsEditor/Program.cs,
+    src/OptimisticNewsEditor/Program.cs, src/PessimisticNewsEditor/Program.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-support-concurrency-blob-storage/blob/master/README.md
+  path: README.md
+  blob_sha: 80ef5ab61935c997493de17ac25222470daa954b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 21974
+- type: Git tree
+  status: captured
+  sha: 941f194d65b11781ec6bfe4ef3c7fbf2c4564e7d
+  truncated: false
+- type: source_file
+  path: src/NewsEditor/Program.cs
+  blob_sha: 664bf760c9e5c80c51f5f38ab3dde3d0c74f4101
+  retrieved: true
+- type: source_file
+  path: src/OptimisticNewsEditor/Program.cs
+  blob_sha: 2c1691aa6ed6480bfc6cdf87a96050ace2b85166
+  retrieved: true
+- type: source_file
+  path: src/PessimisticNewsEditor/Program.cs
+  blob_sha: ddd2a049c02d2349b21da094547b89656c2f5074
+  retrieved: true

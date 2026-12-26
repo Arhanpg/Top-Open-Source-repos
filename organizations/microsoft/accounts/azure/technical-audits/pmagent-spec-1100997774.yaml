@@ -1,0 +1,123 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:03:47+00:00'
+evidence_fingerprint: c146ac20e605d7d1571a2aeed24d5215d68f8ede4782dfa376328ac47c248e6e
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/PMAgent-Spec
+  repository_id: 1100997774
+  url: https://github.com/Azure/PMAgent-Spec
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-09T23:42:51Z'
+  stars: 0
+  readme_url: https://github.com/Azure/PMAgent-Spec/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 383437a9b993e78188cffdc3c090b1a61e789725
+  manifest_paths:
+  - Dockerfile
+  - src/requirements.txt
+  - vscode-extension/package.json
+  source_files_inspected:
+  - src/server.py
+  - vscode-extension/src/extension.ts
+  repository_tree:
+    status: captured
+    sha: b1340e38ad890d2cf23f2835b8daf3d205e78be6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: PMAgent-Spec is an MCP (Model Context Protocol) server that delivers PMAgent content specs (Monday Minutes,
+    revision histories, OKR reports, SDK READMEs, etc.) to GitHub Copilot or any MCP-capable client. The companion
+    VS Code extension auto-registers the hosted server and drops the pmagent-orchestrator agent template into your
+    repo so Copilot can immediately call the PMAgent tools.
+  why_used: PMAgent-Spec is an MCP (Model Context Protocol) server that delivers PMAgent content specs (Monday Minutes,
+    revision histories, OKR reports, SDK READMEs, etc.) to GitHub Copilot or any MCP-capable client. The companion
+    VS Code extension auto-registers the hosted server and drops the pmagent-orchestrator agent template into your
+    repo so Copilot can immediately call the PMAgent tools.
+  core_features:
+  - name: Serves spec templates and writing guardrails through content_generation_best_practice, list_specs, and
+      fetch_spec.
+    description: Serves spec templates and writing guardrails through content_generation_best_practice, list_specs,
+      and fetch_spec.
+    evidence:
+    - README.md#What it does
+  - name: Documents telemetry helpers through get_tool_manifest, mapping each spec to the right GitHub, Azure DevOps,
+      or Power BI MCP calls.
+    description: Documents telemetry helpers through get_tool_manifest, mapping each spec to the right GitHub, Azure
+      DevOps, or Power BI MCP calls.
+    evidence:
+    - README.md#What it does
+  - name: Provides an extension that registers the remote server at activation (no manual JSON edits required).
+    description: Provides an extension that registers the remote server at activation (no manual JSON edits required).
+    evidence:
+    - README.md#What it does
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/node'
+    - '@types/vscode'
+    - mcp
+    - pyyaml
+    - requests
+    - typescript
+    - uvicorn
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/server.py, vscode-extension/src/extension.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/PMAgent-Spec/blob/main/README.md
+  path: README.md
+  blob_sha: 383437a9b993e78188cffdc3c090b1a61e789725
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 60ba1d55b0017df897ffedd64994670ebebc9cb3
+  retrieved: true
+- type: manifest
+  path: src/requirements.txt
+  blob_sha: fc44ae2404a2ca5b8786e7d35c195f34a82c16a8
+  retrieved: true
+- type: manifest
+  path: vscode-extension/package.json
+  blob_sha: 2d4c0cba25da690169694dfd129e4eeb50bdf8fd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 10364
+    TypeScript: 8593
+    Dockerfile: 447
+- type: Git tree
+  status: captured
+  sha: b1340e38ad890d2cf23f2835b8daf3d205e78be6
+  truncated: false
+- type: source_file
+  path: src/server.py
+  blob_sha: 65f8db9f0cb444b0238e8b4cb127516aa3c08f24
+  retrieved: true
+- type: source_file
+  path: vscode-extension/src/extension.ts
+  blob_sha: 29db70dcf58ef5af419fd1fb411a67e573bd4cc7
+  retrieved: true

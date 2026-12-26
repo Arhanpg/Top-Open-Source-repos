@@ -1,0 +1,130 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:11:25+00:00'
+evidence_fingerprint: a037e844e6404cd76d2efde249e9623bd17301568af225a79dcfeb856443b5d8
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/gvdb-voxels
+  repository_id: 90279612
+  url: https://github.com/NVIDIA/gvdb-voxels
+  description: Sparse volume compute and rendering on NVIDIA GPUs
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-10-31T07:10:47Z'
+  stars: 719
+  readme_url: https://github.com/NVIDIA/gvdb-voxels/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 8359e21871a36f06554c6213b24f9489300aa1c5
+  manifest_paths:
+  - CMakeLists.txt
+  - source/g3DPrint/CMakeLists.txt
+  - source/gDepthMap/CMakeLists.txt
+  - source/gFluidSurface/CMakeLists.txt
+  - source/gImportVDB/CMakeLists.txt
+  - source/gInteractiveGL/CMakeLists.txt
+  source_files_inspected:
+  - source/gvdb_library/src/app_perf.cpp
+  - source/gvdb_library/src/app_perf.h
+  - source/gvdb_library/src/gvdb.h
+  - source/gvdb_library/src/gvdb_allocator.cpp
+  repository_tree:
+    status: captured
+    sha: fc989237b2f8aee78315e8022264022fca6fa543
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NVIDIA® GVDB VOXELS Release 1.1.1
+  why_used: Sparse volume compute and rendering on NVIDIA GPUs
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - C++
+    - Cuda
+    - CMake
+    - GLSL
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/gvdb_library/src/app_perf.cpp,
+    source/gvdb_library/src/app_perf.h, source/gvdb_library/src/gvdb.h, source/gvdb_library/src/gvdb_allocator.cpp'
+  setup_and_usage:
+  - 'SAMPLE USAGE: All interactive samples use the following user interface:'
+  - 'SAMPLE USAGE: * Camera rotation -> move mouse'
+  - 'SAMPLE USAGE: * Change orientation -> left mouse click'
+  - 'SAMPLE USAGE: * Zoom -> right mouse click'
+  - 'SAMPLE USAGE: * Panning -> hold middle button'
+  - 'SAMPLE USAGE: A few samples have on-screen GUIs with features that can be toggled by clicking on them.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/gvdb-voxels/blob/master/README.md
+  path: README.md
+  blob_sha: 8359e21871a36f06554c6213b24f9489300aa1c5
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 6a092bc1ccbe8f5192cb7f13e01a8a355f8351af
+  retrieved: true
+- type: manifest
+  path: source/g3DPrint/CMakeLists.txt
+  blob_sha: a17a33d248101ce2e02c94022ddbfb580268bb15
+  retrieved: true
+- type: manifest
+  path: source/gDepthMap/CMakeLists.txt
+  blob_sha: 6a46169870fbdc24e913aae64660fdab7047535b
+  retrieved: true
+- type: manifest
+  path: source/gFluidSurface/CMakeLists.txt
+  blob_sha: 336b162f9ea5d9f98cda60f2b6d30991ff4d29b1
+  retrieved: true
+- type: manifest
+  path: source/gImportVDB/CMakeLists.txt
+  blob_sha: 403ce51a5377e05f77bc67e5aee7a433a2d38feb
+  retrieved: true
+- type: manifest
+  path: source/gInteractiveGL/CMakeLists.txt
+  blob_sha: 867ff0d83f804535bbce4b5a2cf190af8840567e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 5162100
+    C++: 1446380
+    Cuda: 271329
+    CMake: 124022
+    GLSL: 9873
+    Python: 2321
+- type: Git tree
+  status: captured
+  sha: fc989237b2f8aee78315e8022264022fca6fa543
+  truncated: false
+- type: source_file
+  path: source/gvdb_library/src/app_perf.cpp
+  blob_sha: 2269d05e12b7b47505607766fbeb63f98379d89e
+  retrieved: true
+- type: source_file
+  path: source/gvdb_library/src/app_perf.h
+  blob_sha: 4408c74fb0741b9395a35697cf2b546ebc4b1deb
+  retrieved: true
+- type: source_file
+  path: source/gvdb_library/src/gvdb.h
+  blob_sha: dfe3dac1c0ccdce41ca5cc3c5d0dd64a1a5ce66b
+  retrieved: true
+- type: source_file
+  path: source/gvdb_library/src/gvdb_allocator.cpp
+  blob_sha: 68fdc92c9f72ebf680c1b1dffceab76dd429a538
+  retrieved: true

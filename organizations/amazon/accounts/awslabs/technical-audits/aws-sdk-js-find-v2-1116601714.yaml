@@ -1,0 +1,140 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:14:28+00:00'
+evidence_fingerprint: da41e6bf77935443a0a6b0f87fa6d21e13371666bcd1e960a82b4a45678ef562
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-sdk-js-find-v2
+  repository_id: 1116601714
+  url: https://github.com/awslabs/aws-sdk-js-find-v2
+  description: CLI to find resources which call AWS using JavaScript SDK v2
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-31T20:05:57Z'
+  stars: 3
+  readme_url: https://github.com/awslabs/aws-sdk-js-find-v2/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1820d809c5b023262ac3b4810a7c9d0649c72485
+  manifest_paths:
+  - package.json
+  - scripts/Dockerfile
+  source_files_inspected:
+  - src/utils/__fixtures__/v2/index.js
+  - src/utils/__fixtures__/v3/index.js
+  - src/cli.spec.ts
+  - src/cli.ts
+  repository_tree:
+    status: captured
+    sha: eed1b956047faf61975707507763410f67f4fd57
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: CLI to find resources which call AWS using JavaScript SDK v2
+  why_used: CLI to find resources which call AWS using JavaScript SDK v2
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - TypeScript
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-lambda'
+    - '@aws-sdk/client-sts'
+    - '@changesets/cli'
+    - '@rollup/plugin-commonjs'
+    - '@rollup/plugin-json'
+    - '@rollup/plugin-node-resolve'
+    - '@rollup/plugin-terser'
+    - '@rspack/cli'
+    - '@rspack/core'
+    - '@tsconfig/node-ts'
+    - '@tsconfig/node20'
+    - '@types/node'
+    - aws-sdk
+    - cli-table3
+    - commander
+    - compare-versions
+    - esbuild
+    - husky
+    - lint-staged
+    - node-stream-zip
+    - oxc-parser
+    - oxfmt
+    - oxlint
+    - p-limit
+    - rolldown
+    - rollup
+    - typescript
+    - vitest
+    - webpack
+    - webpack-cli
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/utils/__fixtures__/v2/index.js,
+    src/utils/__fixtures__/v3/index.js, src/cli.spec.ts, src/cli.ts'
+  setup_and_usage:
+  - 'Usage: Running npx @aws-sdk/find-v2 returns help information.'
+  - 'Usage: $ npx @aws-sdk/find-v2'
+  - 'Usage: Usage: @aws-sdk/find-v2 [options] [command]'
+  - 'Usage: CLI to find resources which call AWS using JavaScript SDK v2'
+  - 'Usage: -v, --version output the version number'
+  - 'Usage: -h, --help display help for command'
+  - 'Usage: lambda Scans Lambda Node.js Functions for JavaScript SDK v2.'
+  - 'Usage: help [command] display help for command'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-sdk-js-find-v2/blob/main/README.md
+  path: README.md
+  blob_sha: 1820d809c5b023262ac3b4810a7c9d0649c72485
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 236e091a9e2237ab3dc1cc8b1de3e78bb33a565e
+  retrieved: true
+- type: manifest
+  path: scripts/Dockerfile
+  blob_sha: 0c8ce0b2b940353ca434631afcf14761bfe26de2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 23461621
+    TypeScript: 116285
+    Dockerfile: 168
+    Shell: 106
+- type: Git tree
+  status: captured
+  sha: eed1b956047faf61975707507763410f67f4fd57
+  truncated: false
+- type: source_file
+  path: src/utils/__fixtures__/v2/index.js
+  blob_sha: 2cfb2018b7fd53ae0613c2cc3bb84fd12e476e50
+  retrieved: true
+- type: source_file
+  path: src/utils/__fixtures__/v3/index.js
+  blob_sha: 9275f82afe3d1bf229396f1a010935b0e4dcf2a2
+  retrieved: true
+- type: source_file
+  path: src/cli.spec.ts
+  blob_sha: 67df787aaa1a790aa87eae8d9aef8527bcdba009
+  retrieved: true
+- type: source_file
+  path: src/cli.ts
+  blob_sha: 314f2aed7099bccee6e9710f43e7d83935f28e74
+  retrieved: true

@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:03:16+00:00'
+evidence_fingerprint: 455abbadb05c0b96bdb7ed624faf42ec829756dc064f03408eff3d6544b34a90
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cpp-samples
+  repository_id: 72026876
+  url: https://github.com/GoogleCloudPlatform/cpp-samples
+  description: C++ code samples for using Google Cloud Platform
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-09T22:13:38Z'
+  stars: 178
+  readme_url: https://github.com/GoogleCloudPlatform/cpp-samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a36fe4bb3a2f4865469f2ecd43fdcbc4febf64e3
+  manifest_paths:
+  - CMakeLists.txt
+  - cloud-run-hello-world/CMakeLists.txt
+  - cloud-run-hello-world/Dockerfile
+  - gcs-fast-transfers/CMakeLists.txt
+  - getting-started/CMakeLists.txt
+  - getting-started/Dockerfile
+  source_files_inspected:
+  - batch/cpp_application/application/src/main.cc
+  - batch/parallel/application/src/finsim.cc
+  - .cmake-format.py
+  - batch/cpp_application/driver.cc
+  repository_tree:
+    status: captured
+    sha: 0bb5ac5a2e5fb3e5958ea0a1155da18e26a761c9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A small collection of samples that demonstrate how to call Google Cloud services from C++.
+  why_used: C++ code samples for using Google Cloud Platform
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    - Shell
+    - Dockerfile
+    - C
+    - Python
+    - Starlark
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: batch/cpp_application/application/src/main.cc,
+    batch/parallel/application/src/finsim.cc, .cmake-format.py, batch/cpp_application/driver.cc'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cpp-samples/blob/main/README.md
+  path: README.md
+  blob_sha: a36fe4bb3a2f4865469f2ecd43fdcbc4febf64e3
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: cf9729a31b988fd341df2c995d6d7ea421651402
+  retrieved: true
+- type: manifest
+  path: cloud-run-hello-world/CMakeLists.txt
+  blob_sha: a571f3e2045dd034ce3696c6e2a27086043e3f86
+  retrieved: true
+- type: manifest
+  path: cloud-run-hello-world/Dockerfile
+  blob_sha: b417ea12c0ec01bff7c3ab15ede3b5923558dd73
+  retrieved: true
+- type: manifest
+  path: gcs-fast-transfers/CMakeLists.txt
+  blob_sha: 041a1e6055f4cfb89efce55a70937e5fc09af588
+  retrieved: true
+- type: manifest
+  path: getting-started/CMakeLists.txt
+  blob_sha: e3251e8a45213cafab53a5061e30ac346b80ec0d
+  retrieved: true
+- type: manifest
+  path: getting-started/Dockerfile
+  blob_sha: 2cfcbe0a383e77c93c8af423f2281e3e40de9fd6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 158099
+    CMake: 27026
+    Shell: 19733
+    Dockerfile: 13559
+    C: 12039
+    Python: 8629
+    Starlark: 6700
+- type: Git tree
+  status: captured
+  sha: 0bb5ac5a2e5fb3e5958ea0a1155da18e26a761c9
+  truncated: false
+- type: source_file
+  path: batch/cpp_application/application/src/main.cc
+  blob_sha: 89db220a5c9212a9ebfe65fadd1ca732306521ad
+  retrieved: true
+- type: source_file
+  path: batch/parallel/application/src/finsim.cc
+  blob_sha: 9d104ef491b92de53e607f260580f47d2d3c5ece
+  retrieved: true
+- type: source_file
+  path: .cmake-format.py
+  blob_sha: ff4f4c0cd77b3a032de60189612c0c1d6c62e468
+  retrieved: true
+- type: source_file
+  path: batch/cpp_application/driver.cc
+  blob_sha: 1ad7eda4fc487117baefd9a9769778aa37e17b5b
+  retrieved: true

@@ -1,0 +1,179 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:07:32+00:00'
+evidence_fingerprint: fe9e9bbaeafbc17ad77c18d070a41ae1245252ed116d3ec57ac139493402645f
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Bing-Maps-Fleet-Tracker
+  repository_id: 111595323
+  url: https://github.com/microsoft/Bing-Maps-Fleet-Tracker
+  description: The Bing Maps Fleet Tracker is a tracking solution for small to medium sized teams. Easily track
+    vehicles and mobile devices. Previously known as "Project Hurghada".
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-08T11:51:04Z'
+  stars: 232
+  readme_url: https://github.com/microsoft/Bing-Maps-Fleet-Tracker/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 1d6e5f9d7d8f9e3ff7afe9d5137b21777c80475c
+  manifest_paths:
+  - Frontend/package.json
+  - MobileClient/package.json
+  source_files_inspected:
+  - Backend/src/System.Device/Location/CivicAddress.cs
+  - Backend/src/System.Device/Location/CivicAddressResolver.cs
+  - Backend/src/System.Device/Location/GeoCoordinate.cs
+  - Backend/src/System.Device/Location/GeoCoordinateWatcher.cs
+  repository_tree:
+    status: captured
+    sha: d3c677346c29578ca18f534542fca0c9f1a0a965
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Bing Maps Fleet Tracker is a fleet management solution based on the Bing Maps APIs. It offers functionalities
+    that enable tracking and managing a fleet of vehicles in real time. For more details, read this blog post.
+  why_used: The Bing Maps Fleet Tracker is a tracking solution for small to medium sized teams. Easily track vehicles
+    and mobile devices. Previously known as "Project Hurghada".
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - TypeScript
+    - HTML
+    - CSS
+    - JavaScript
+    - SCSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@angular-devkit/build-angular'
+    - '@angular/animations'
+    - '@angular/cdk'
+    - '@angular/cli'
+    - '@angular/common'
+    - '@angular/compiler'
+    - '@angular/compiler-cli'
+    - '@angular/core'
+    - '@angular/forms'
+    - '@angular/http'
+    - '@angular/material'
+    - '@angular/platform-browser'
+    - '@angular/platform-browser-dynamic'
+    - '@angular/platform-server'
+    - '@angular/router'
+    - '@aspnet/signalr'
+    - '@ionic/app-scripts'
+    - '@ionic/storage'
+    - '@ngui/datetime-picker'
+    - '@types/jasmine'
+    - '@types/node'
+    - angular-mydatepicker
+    - angular2-logger
+    - angular2-toaster
+    - angular2-uuid
+    - bingmaps
+    - buffer
+    - codelyzer
+    - cordova-android
+    - cordova-plugin-androidx
+    - cordova-plugin-androidx-adapter
+    - cordova-plugin-console
+    - cordova-plugin-device
+    - cordova-plugin-device-name
+    - cordova-plugin-hockeyapp
+    - cordova-plugin-mauron85-background-geolocation
+    - cordova-plugin-network-information
+    - cordova-plugin-splashscreen
+    - cordova-plugin-statusbar
+    - cordova-plugin-whitelist
+    - cordova-sqlite-storage
+    - core-js
+    - ionic
+    - ionic-angular
+    - ionic-native
+    - ionic-plugin-keyboard
+    - ionicons
+    - jasmine-core
+    - jasmine-spec-reporter
+    - jetifier
+    - karma
+    - karma-chrome-launcher
+    - karma-cli
+    - karma-jasmine
+    - ng2-charts
+    - ngx-pagination
+    - phonegap-plugin-barcodescanner
+    - process
+    - protractor
+    - rxjs
+    - sw-toolbox
+    - tar
+    - ts-helpers
+    - ts-node
+    - tslib
+    - tslint
+    - typescript
+    - zone.js
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Backend/src/System.Device/Location/CivicAddress.cs,
+    Backend/src/System.Device/Location/CivicAddressResolver.cs, Backend/src/System.Device/Location/GeoCoordinate.cs,
+    Backend/src/System.Device/Location/GeoCoordinateWatcher.cs'
+  setup_and_usage:
+  - 'Getting Started: There are two parts to the set-up process:'
+  - 'Getting Started: 1. Set up the back-end services and administration portal;'
+  - 'Getting Started: 2. Set up the mobile client.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Bing-Maps-Fleet-Tracker/blob/master/README.md
+  path: README.md
+  blob_sha: 1d6e5f9d7d8f9e3ff7afe9d5137b21777c80475c
+  retrieved: true
+- type: manifest
+  path: Frontend/package.json
+  blob_sha: 5e2b3b693500f54a45c3b0cee4df348db5e37a99
+  retrieved: true
+- type: manifest
+  path: MobileClient/package.json
+  blob_sha: 720fb57090a6033de64172deb1312657d451ceec
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 614093
+    TypeScript: 225904
+    HTML: 58764
+    CSS: 10708
+    JavaScript: 5767
+    SCSS: 3576
+- type: Git tree
+  status: captured
+  sha: d3c677346c29578ca18f534542fca0c9f1a0a965
+  truncated: false
+- type: source_file
+  path: Backend/src/System.Device/Location/CivicAddress.cs
+  blob_sha: 624f9bacb599b3bbc062a5a9a3e556c58ad03e47
+  retrieved: true
+- type: source_file
+  path: Backend/src/System.Device/Location/CivicAddressResolver.cs
+  blob_sha: 749ed84c23cc2c51c4919ed0175c54c71e494a7e
+  retrieved: true
+- type: source_file
+  path: Backend/src/System.Device/Location/GeoCoordinate.cs
+  blob_sha: 4828d10f45d84cb2ced71d3f1df3d2a0c6007c88
+  retrieved: true
+- type: source_file
+  path: Backend/src/System.Device/Location/GeoCoordinateWatcher.cs
+  blob_sha: 1a6a76e0b8462156f1cf934deb8822e7aa86015e
+  retrieved: true

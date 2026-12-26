@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:00:11+00:00'
+evidence_fingerprint: 00391b742af9611c892ef3d26612ef36de2a05d7a6e3febad813080c111061fb
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/OperationContainer
+  repository_id: 892250912
+  url: https://github.com/Azure/OperationContainer
+  description: A client to handle long running operation state.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-01T17:52:17Z'
+  stars: 1
+  readme_url: https://github.com/Azure/OperationContainer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 98613a45d0b0ca7c35174b50570167f217ae791f
+  manifest_paths:
+  - api/go.mod
+  - api/v1/Makefile
+  source_files_inspected:
+  - api/v1/client/client.go
+  - api/v1/client/client_suite_test.go
+  - api/v1/client/client_test.go
+  - api/v1/mock/mock_client.go
+  repository_tree:
+    status: captured
+    sha: 326f44b13305b82f3b4ef297fdce7369fbbaf0d0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The OperationContainer is the api that defines the functions required to run CRUD operations in any async
+    or longrunning operations in your system. The api is already generated in go, and mocks are available for use
+    in testing.
+  why_used: A client to handle long running operation state.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - buf.build/gen/go/bufbuild/protovalidate/protocolbuffers/go
+    - buf.build/gen/go/service-hub/loggable/protocolbuffers/go
+    - github.com/Azure/aks-middleware
+    - github.com/antlr4-go/antlr/v4
+    - github.com/bufbuild/protovalidate-go
+    - github.com/go-logr/logr
+    - github.com/go-task/slim-sprig
+    - github.com/google/cel-go
+    - github.com/google/go-cmp
+    - github.com/google/pprof
+    - github.com/grpc-ecosystem/go-grpc-middleware/v2
+    - github.com/grpc-ecosystem/grpc-gateway/v2
+    - github.com/onsi/ginkgo/v2
+    - github.com/onsi/gomega
+    - github.com/stoewer/go-strcase
+    - go.uber.org/mock
+    - golang.org/x/exp
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sys
+    - golang.org/x/text
+    - golang.org/x/tools
+    - google.golang.org/genproto/googleapis/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - gopkg.in/yaml.v3
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: api/v1/client/client.go,
+    api/v1/client/client_suite_test.go, api/v1/client/client_test.go, api/v1/mock/mock_client.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/OperationContainer/blob/main/README.md
+  path: README.md
+  blob_sha: 98613a45d0b0ca7c35174b50570167f217ae791f
+  retrieved: true
+- type: manifest
+  path: api/go.mod
+  blob_sha: c98c115c86a076183ee9bf9cf8f963515738fbcb
+  retrieved: true
+- type: manifest
+  path: api/v1/Makefile
+  blob_sha: 6e26a0393133406d50943ebae5121dce0c394380
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 32596
+    Shell: 2177
+    Makefile: 1204
+- type: Git tree
+  status: captured
+  sha: 326f44b13305b82f3b4ef297fdce7369fbbaf0d0
+  truncated: false
+- type: source_file
+  path: api/v1/client/client.go
+  blob_sha: 43446a52f787401b257fd70b9abf82dd5a134b58
+  retrieved: true
+- type: source_file
+  path: api/v1/client/client_suite_test.go
+  blob_sha: 78b821c2397fd3d711b52b370d39d4b83d04f693
+  retrieved: true
+- type: source_file
+  path: api/v1/client/client_test.go
+  blob_sha: c11edb29db4c019b001ea92c622a675d0ca4b77b
+  retrieved: true
+- type: source_file
+  path: api/v1/mock/mock_client.go
+  blob_sha: b3e9806b6b263ad4022699ee7d63a947be38f2d8
+  retrieved: true

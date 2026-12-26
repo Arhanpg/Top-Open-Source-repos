@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:13:32+00:00'
+evidence_fingerprint: 6db38da0f4c26991a8233ae504f5c4e3d56cac70e3d47ac1e94995e05d392f9e
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BingMapsSDSToolkit
+  repository_id: 91385710
+  url: https://github.com/microsoft/BingMapsSDSToolkit
+  description: This toolkit makes it easy to use the Bing Maps Spatial Data Services (SDS) in .NET
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-24T07:41:05Z'
+  stars: 47
+  readme_url: https://github.com/microsoft/BingMapsSDSToolkit/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 43ee99c3b7108aeeb576f5b1f0cef6d7dea15e06
+  manifest_paths: []
+  source_files_inspected:
+  - Samples/Console/SDSToolkitConsoleApp.Core/Program.cs
+  - Samples/Console/SDSToolkitConsoleApp/Program.cs
+  - Samples/Console/SDSToolkitConsoleApp/Properties/AssemblyInfo.cs
+  - Samples/WPF/BingSDSTestApp/App.xaml.cs
+  repository_tree:
+    status: captured
+    sha: 66da70ba956bb77dc3efd1ae5b04220234d1baaa
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!WARNING] > **Bing Maps for Enterprise is deprecated and will be retired** > * Enterprise account
+    customers can continue to use Bing Maps for Enterprise services **until June 30th, 2028**. > * Free (Basic)
+    account customers can continue to use Bing Maps for Enterprise services until **June 30th, 2025**. > * To avoid
+    service disruptions, all implementations using Bing Maps for Enterprise REST APIs and SDKs will need to be updated
+    to use Azure Maps by the retirement date that applies to your Bing Maps for Enterprise account type. > * For
+    migration documentation, please see Bing Maps Migration Overview. > * For more details on the retirement, see
+    the announcement on the Bing Maps Blog.'
+  why_used: This toolkit makes it easy to use the Bing Maps Spatial Data Services (SDS) in .NET
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Samples/Console/SDSToolkitConsoleApp.Core/Program.cs,
+    Samples/Console/SDSToolkitConsoleApp/Program.cs, Samples/Console/SDSToolkitConsoleApp/Properties/AssemblyInfo.cs,
+    Samples/WPF/BingSDSTestApp/App.xaml.cs'
+  setup_and_usage: []
+  limitations:
+  - 'Supported Platforms: * .NET Framework 4.5+'
+  - 'Supported Platforms: * Universal Windows Platform (UWP)'
+  - 'Supported Platforms: * Xamarin.iOS (Classic)'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BingMapsSDSToolkit/blob/master/README.md
+  path: README.md
+  blob_sha: 43ee99c3b7108aeeb576f5b1f0cef6d7dea15e06
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 443098
+- type: Git tree
+  status: captured
+  sha: 66da70ba956bb77dc3efd1ae5b04220234d1baaa
+  truncated: false
+- type: source_file
+  path: Samples/Console/SDSToolkitConsoleApp.Core/Program.cs
+  blob_sha: 1a152856ddddb2d1d3474ec14a19ada8733a4978
+  retrieved: true
+- type: source_file
+  path: Samples/Console/SDSToolkitConsoleApp/Program.cs
+  blob_sha: cc77b3c749244dc03adee72ca889116486ff3a84
+  retrieved: true
+- type: source_file
+  path: Samples/Console/SDSToolkitConsoleApp/Properties/AssemblyInfo.cs
+  blob_sha: 3053aa58e2d05c21714df5b53a000db658639fc8
+  retrieved: true
+- type: source_file
+  path: Samples/WPF/BingSDSTestApp/App.xaml.cs
+  blob_sha: 6bfadf333d69152ca9fb8c5a09019c4c4317976e
+  retrieved: true

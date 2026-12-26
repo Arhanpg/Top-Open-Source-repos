@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:08:36+00:00'
+evidence_fingerprint: e65e9eb4a1e3bb4209726f2f7b9652e1830cfeaa1f8a756bbb5acb71287bbc3b
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/PSRule.Rules.Azure
+  repository_id: 184154668
+  url: https://github.com/Azure/PSRule.Rules.Azure
+  description: Rules to validate Azure resources and infrastructure as code (IaC) using PSRule.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T15:22:20Z'
+  stars: 452
+  readme_url: https://github.com/Azure/PSRule.Rules.Azure/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6ef65a1537e64f178af49fb58f1b7d7cc9c81bce
+  manifest_paths:
+  - packages/bicep-syntax/pyproject.toml
+  source_files_inspected:
+  - src/PSRule.Rules.Azure.Benchmark/Program.cs
+  - src/PSRule.Rules.Azure.Benchmark/PSRule.cs
+  - src/PSRule.Rules.Azure.BuildTool/ClientBuilder.cs
+  - src/PSRule.Rules.Azure.BuildTool/Models/AvailabilityZoneMapping.cs
+  repository_tree:
+    status: captured
+    sha: 060d52bbae66a6226b8a42cce871f3b026be2184
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A suite of rules to test Azure resources and Infrastructure as Code (IaC) using PSRule. The built-in
+    rules test the configuration of Azure resources for security, reliability, and much more. Rules can be created
+    to enforce your own policies and standards.
+  why_used: Rules to validate Azure resources and infrastructure as code (IaC) using PSRule.
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    - C#
+    - Bicep
+    - HTML
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - pygments
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/PSRule.Rules.Azure.Benchmark/Program.cs,
+    src/PSRule.Rules.Azure.Benchmark/PSRule.cs, src/PSRule.Rules.Azure.BuildTool/ClientBuilder.cs, src/PSRule.Rules.Azure.BuildTool/Models/AvailabilityZoneMapping.cs'
+  setup_and_usage:
+  - 'Getting started: PSRule for Azure provides two methods for analyzing Azure resources:'
+  - 'Getting started: - _Pre-flight_ - Before resources are deployed from Azure Resource Manager templates.'
+  - 'Getting started: - _In-flight_ - After resources are deployed to an Azure subscription.'
+  - 'Getting started: For specific use cases see scenarios.'
+  - 'Getting started: For additional details see the [FAQ][12].'
+  - 'Getting started: To get started with a sample repository, see [PSRule for Azure Quick Start][13] on GitHub.'
+  - 'Getting started: [12]: https://azure.github.io/PSRule.Rules.Azure/faq/'
+  - 'Getting started: [13]: https://github.com/Azure/PSRule.Rules.Azure-quickstart'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/PSRule.Rules.Azure/blob/main/README.md
+  path: README.md
+  blob_sha: 6ef65a1537e64f178af49fb58f1b7d7cc9c81bce
+  retrieved: true
+- type: manifest
+  path: packages/bicep-syntax/pyproject.toml
+  blob_sha: 0ced050a603e8b6e8851d0abe26fe18e4d0c3f5e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 1622893
+    C#: 1467609
+    Bicep: 106571
+    HTML: 17438
+    Python: 4608
+- type: Git tree
+  status: captured
+  sha: 060d52bbae66a6226b8a42cce871f3b026be2184
+  truncated: false
+- type: source_file
+  path: src/PSRule.Rules.Azure.Benchmark/Program.cs
+  blob_sha: 2f7db6c6fd2398e207312e9fbdd776303fe31dd3
+  retrieved: true
+- type: source_file
+  path: src/PSRule.Rules.Azure.Benchmark/PSRule.cs
+  blob_sha: ec7d87995231e2f17996522716f1b20f36fccf0c
+  retrieved: true
+- type: source_file
+  path: src/PSRule.Rules.Azure.BuildTool/ClientBuilder.cs
+  blob_sha: 995be86a7682bc8bcdc524e7e45750375d25cc58
+  retrieved: true
+- type: source_file
+  path: src/PSRule.Rules.Azure.BuildTool/Models/AvailabilityZoneMapping.cs
+  blob_sha: ad1187ebf4f38fad33da9ca71ac027f129e1dcc5
+  retrieved: true

@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:08:44+00:00'
+evidence_fingerprint: 5d43bd6f07ea86d9fd7e9a824ea0688f97dd4ade774843832fbc454bfa1fd2fc
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Bing-Maps-V8-TypeScript-Definitions
+  repository_id: 64176104
+  url: https://github.com/microsoft/Bing-Maps-V8-TypeScript-Definitions
+  description: This project contains the TypeScript definitions for the Bing Maps V8 Web Control.
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-24T07:49:04Z'
+  stars: 38
+  readme_url: https://github.com/microsoft/Bing-Maps-V8-TypeScript-Definitions/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 8ec6ac50a4c0325fc18a9ed7d2202ab75da8134e
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - index.js
+  - Example.ts
+  - types/MicrosoftMaps/ConfigurationDrivenMaps.d.ts
+  - types/MicrosoftMaps/CustomMapStyles.d.ts
+  repository_tree:
+    status: captured
+    sha: 957fe817d527d980ff9def4ba8f21ec5c45299b6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!WARNING] > **Bing Maps for Enterprise is deprecated and will be retired** > * Enterprise account
+    customers can continue to use Bing Maps for Enterprise services **until June 30th, 2028**. > * Free (Basic)
+    account customers can continue to use Bing Maps for Enterprise services until **June 30th, 2025**. > * To avoid
+    service disruptions, all implementations using Bing Maps for Enterprise REST APIs and SDKs will need to be updated
+    to use Azure Maps by the retirement date that applies to your Bing Maps for Enterprise account type. > * For
+    migration documentation, please see Bing Maps Migration Overview. > * For more details on the retirement, see
+    the announcement on the Bing Maps Blog.'
+  why_used: This project contains the TypeScript definitions for the Bing Maps V8 Web Control.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: index.js, Example.ts,
+    types/MicrosoftMaps/ConfigurationDrivenMaps.d.ts, types/MicrosoftMaps/CustomMapStyles.d.ts'
+  setup_and_usage:
+  - 'Usage: If using Visual Studio, you can add a reference to the core Bing Maps V8 functionality by adding the
+    following to the top of your TypeScript file.'
+  - 'Usage: If you want to also use some of the Bing Maps modules, you can either update the above reference to
+    the following:'
+  - 'Usage: or you can add a reference to the individual module definitions.'
+  - 'Usage: |---------------------------------------------------------------------------------|----------------------------------------------------------|'
+  - 'Usage: | Autosuggest | types/MicrosoftMaps/Modules/Autosuggest.d.ts |'
+  - 'Usage: | Clustering | types/MicrosoftMaps/Modules/Clustering.d.ts |'
+  - 'Usage: | Contour | types/MicrosoftMaps/Modules/Contour.d.ts |'
+  - 'Usage: | Data Binning | types/MicrosoftMaps/Modules/DataBinning.d.ts |'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Bing-Maps-V8-TypeScript-Definitions/blob/master/README.md
+  path: README.md
+  blob_sha: 8ec6ac50a4c0325fc18a9ed7d2202ab75da8134e
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: c0dc86bae09d279e32d7193b9e499e2574033100
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 5895
+    JavaScript: 67
+- type: Git tree
+  status: captured
+  sha: 957fe817d527d980ff9def4ba8f21ec5c45299b6
+  truncated: false
+- type: source_file
+  path: index.js
+  blob_sha: a22854fb7885ea8052760acc6734edc06834c3d2
+  retrieved: true
+- type: source_file
+  path: Example.ts
+  blob_sha: 728dfe43afc0187daf8e763d31729236d9c924a6
+  retrieved: true
+- type: source_file
+  path: types/MicrosoftMaps/ConfigurationDrivenMaps.d.ts
+  blob_sha: 330930ac163d917459315c5fcc9df6e9c1766c8d
+  retrieved: true
+- type: source_file
+  path: types/MicrosoftMaps/CustomMapStyles.d.ts
+  blob_sha: 97a5f9c6605861def4c722254ccb0d41f39a8477
+  retrieved: true

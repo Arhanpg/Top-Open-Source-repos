@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T08:55:15+00:00'
+evidence_fingerprint: c54d9e4e17489ad030eaef16cf7ae6f914fd5fc80b13dafca54d61302274e0b1
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-rails-provisioner
+  repository_id: 196289604
+  url: https://github.com/awslabs/aws-rails-provisioner
+  description: Define and deploy containerized Ruby on Rails Applications on AWS
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-22T22:11:08Z'
+  stars: 200
+  readme_url: https://github.com/awslabs/aws-rails-provisioner/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 27845ee779ed838e545d2674ba26bbcb562d5c19
+  manifest_paths:
+  - Gemfile
+  source_files_inspected:
+  - lib/aws-rails-provisioner.rb
+  - lib/aws-rails-provisioner/build.rb
+  - lib/aws-rails-provisioner/cdk_builder.rb
+  - lib/aws-rails-provisioner/cdk_code_builder.rb
+  repository_tree:
+    status: captured
+    sha: 70580f04936a340f6329178ce4a082e872cd7ce5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This tool is deprecated. We cannot guarantee that it will work.
+  why_used: Define and deploy containerized Ruby on Rails Applications on AWS
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    - Mustache
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/aws-rails-provisioner.rb,
+    lib/aws-rails-provisioner/build.rb, lib/aws-rails-provisioner/cdk_builder.rb, lib/aws-rails-provisioner/cdk_code_builder.rb'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-rails-provisioner/blob/main/README.md
+  path: README.md
+  blob_sha: 27845ee779ed838e545d2674ba26bbcb562d5c19
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: c00d82082069452a3fc190278a959780b299e20f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 66776
+    Mustache: 17081
+    JavaScript: 1072
+    HTML: 1067
+- type: Git tree
+  status: captured
+  sha: 70580f04936a340f6329178ce4a082e872cd7ce5
+  truncated: false
+- type: source_file
+  path: lib/aws-rails-provisioner.rb
+  blob_sha: b06854f77f87b7bc11b6dcd8e87fe3fcd4223f89
+  retrieved: true
+- type: source_file
+  path: lib/aws-rails-provisioner/build.rb
+  blob_sha: 346efafaca3bb6606feed49ea5a1259333e5755a
+  retrieved: true
+- type: source_file
+  path: lib/aws-rails-provisioner/cdk_builder.rb
+  blob_sha: f27da00ab5014a12475eb202267991fbbac60c8d
+  retrieved: true
+- type: source_file
+  path: lib/aws-rails-provisioner/cdk_code_builder.rb
+  blob_sha: 8ed58781cc8f12bed1a115e302e80d3e1d342450
+  retrieved: true

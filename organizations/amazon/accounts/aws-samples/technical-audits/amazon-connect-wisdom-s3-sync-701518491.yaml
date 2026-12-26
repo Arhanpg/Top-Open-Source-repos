@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T08:53:54+00:00'
+evidence_fingerprint: 4cb1018c7e33346d77e865ffd7ee177b0166b284616f9fd22c540a92aa1203ab
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-connect-wisdom-s3-sync
+  repository_id: 701518491
+  url: https://github.com/aws-samples/amazon-connect-wisdom-s3-sync
+  description: '[DEPRECATED] Amazon Connect Wisdom - S3 Sync: Quickly deploy all of necessary resources to create
+    a Wisdom Knowledge Base using Amazon S3 as its data source. Contact center administrators can easily create,
+    update, and remove knowledge content using familiar Amazon S3 object actions.'
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-04-03T21:41:00Z'
+  stars: 3
+  readme_url: https://github.com/aws-samples/amazon-connect-wisdom-s3-sync/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 355a7bbd78c2f1239f7fcb9e75d2572faf114c4c
+  manifest_paths: []
+  source_files_inspected:
+  - components/1-wisdom-integration/amazon-connect-wisdom-integration.py
+  - components/2-wisdom-s3-sync/amazon-connect-wisdom-s3-sync.py
+  repository_tree:
+    status: captured
+    sha: 3a757d94ac0fefc2fa05d05e5655f828e716492e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> As of April 1st, 2024 this repository Amazon Connect - Wisdom S3 Sync has been **archived and is not
+    currently supported.**'
+  why_used: '[DEPRECATED] Amazon Connect Wisdom - S3 Sync: Quickly deploy all of necessary resources to create a
+    Wisdom Knowledge Base using Amazon S3 as its data source. Contact center administrators can easily create, update,
+    and remove knowledge content using familiar Amazon S3 object actions.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: components/1-wisdom-integration/amazon-connect-wisdom-integration.py,
+    components/2-wisdom-s3-sync/amazon-connect-wisdom-s3-sync.py'
+  setup_and_usage:
+  - 'Getting Started: The following instructions will detail deploying the amazon-connect-wisdom-s3-sync-template.yaml
+    template on your AWS Account.'
+  - 'Getting Started: - For in-depth guidance, please visit:'
+  - 'Getting Started: - Amazon Connect Wisdom Workshop - Module 2.1'
+  - 'Getting Started: - Introduction to Amazon Connect - Module 3 - Set up Wisdom'
+  - 'Getting Started: - Agent Empowerment Suite on Amazon Connect - Enabling Wisdom'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-connect-wisdom-s3-sync/blob/main/README.md
+  path: README.md
+  blob_sha: 355a7bbd78c2f1239f7fcb9e75d2572faf114c4c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 27291
+- type: Git tree
+  status: captured
+  sha: 3a757d94ac0fefc2fa05d05e5655f828e716492e
+  truncated: false
+- type: source_file
+  path: components/1-wisdom-integration/amazon-connect-wisdom-integration.py
+  blob_sha: cdf3e409eefa994337714608c6024ad5d26c88f6
+  retrieved: true
+- type: source_file
+  path: components/2-wisdom-s3-sync/amazon-connect-wisdom-s3-sync.py
+  blob_sha: cd1727cc7b6edde5113177a706c7bbb0c93bd6f2
+  retrieved: true

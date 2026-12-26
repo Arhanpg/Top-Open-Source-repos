@@ -1,0 +1,82 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T08:58:43+00:00'
+evidence_fingerprint: 416b105ec110f4252d901b75d1897a6ec641728e1e8642299d6d736489b89f59
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-convert-sqoopcodes-to-emr-sample
+  repository_id: 542288344
+  url: https://github.com/aws-samples/amazon-convert-sqoopcodes-to-emr-sample
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-19T16:10:50Z'
+  stars: 1
+  readme_url: https://github.com/aws-samples/amazon-convert-sqoopcodes-to-emr-sample/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d969eaf596300ffb88a72d321646d346db2c31f0
+  manifest_paths: []
+  source_files_inspected:
+  - bootstrap.sh
+  - hadoop-vault.py
+  - sqoop-test.py
+  repository_tree:
+    status: captured
+    sha: affdb2f078fb08a1e94f103a474a13bc9a246f86
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '***'
+  why_used: '***'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bootstrap.sh, hadoop-vault.py,
+    sqoop-test.py'
+  setup_and_usage: []
+  limitations:
+  - 'Limitations: This solution is able to convert around 500 script file at the same time. If you need to convert
+    more than it, please execute in parts.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-convert-sqoopcodes-to-emr-sample/blob/main/README.md
+  path: README.md
+  blob_sha: d969eaf596300ffb88a72d321646d346db2c31f0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 832
+    Shell: 805
+- type: Git tree
+  status: captured
+  sha: affdb2f078fb08a1e94f103a474a13bc9a246f86
+  truncated: false
+- type: source_file
+  path: bootstrap.sh
+  blob_sha: 14f2537a1a196fb5c6e13b35f5d0a49bc0764d24
+  retrieved: true
+- type: source_file
+  path: hadoop-vault.py
+  blob_sha: 52c59fb74455a313117cc194ae8bebb245e3682b
+  retrieved: true
+- type: source_file
+  path: sqoop-test.py
+  blob_sha: 087f341394bcfce3e531a737c18404ad3c689ddf
+  retrieved: true

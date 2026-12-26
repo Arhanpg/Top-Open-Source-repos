@@ -1,0 +1,130 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:12:20+00:00'
+evidence_fingerprint: 23f520ced3c13ef55eed7d454f1de0a909cce837c48af1475903c13f785164ca
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BingMapsRESTToolkit
+  repository_id: 76265413
+  url: https://github.com/microsoft/BingMapsRESTToolkit
+  description: This is a portable class library which makes it easy to access the Bing Maps REST services from .NET.
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-24T07:42:34Z'
+  stars: 183
+  readme_url: https://github.com/microsoft/BingMapsRESTToolkit/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c14d2a6aaae3517fa0b8990492e287ff81207c0b
+  manifest_paths: []
+  source_files_inspected:
+  - Samples/Console/RESTToolkitTestConsoleApp.NetStandard/Program.cs
+  - Samples/Console/RESTToolkitTestConsoleApp.NetStandard/Properties/AssemblyInfo.cs
+  - Samples/Console/RESTToolkitTestConsoleApp/Program.cs
+  - Samples/Console/RESTToolkitTestConsoleApp/Properties/AssemblyInfo.cs
+  repository_tree:
+    status: captured
+    sha: 91ac5893206f67f578c4a535abe4f177143a083d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!WARNING] > **Bing Maps for Enterprise is deprecated and will be retired** > * Enterprise account
+    customers can continue to use Bing Maps for Enterprise services **until June 30th, 2028**. > * Free (Basic)
+    account customers can continue to use Bing Maps for Enterprise services until **June 30th, 2025**. > * To avoid
+    service disruptions, all implementations using Bing Maps for Enterprise REST APIs and SDKs will need to be updated
+    to use Azure Maps by the retirement date that applies to your Bing Maps for Enterprise account type. > * For
+    migration documentation, please see Bing Maps Migration Overview. > * For more details on the retirement, see
+    the announcement on the Bing Maps Blog.'
+  why_used: This is a portable class library which makes it easy to access the Bing Maps REST services from .NET.
+  core_features:
+  - name: Uses HTTPS by default.
+    description: Uses HTTPS by default.
+    evidence:
+    - README.md#Toolkit Features
+  - name: Implements the documented best practices for Bing Maps. For example, it automatically encodes query parameters.
+      A commonly overlooked stepped which greatly redu
+    description: Implements the documented best practices for Bing Maps. For example, it automatically encodes query
+      parameters. A commonly overlooked stepped which greatly reduces the chances of invalid queries being sent
+      to the service.
+    evidence:
+    - README.md#Toolkit Features
+  - name: Handles errors and rate limiting by catching exception and returning response with error message.
+    description: Handles errors and rate limiting by catching exception and returning response with error message.
+    evidence:
+    - README.md#Toolkit Features
+  - name: Automatically determines when a POST request should be made instead of a GET request.
+    description: Automatically determines when a POST request should be made instead of a GET request.
+    evidence:
+    - README.md#Toolkit Features
+  - name: Fast indexed lookups of Distance Matrix results.
+    description: Fast indexed lookups of Distance Matrix results.
+    evidence:
+    - README.md#Toolkit Features
+  - name: Supports calculating driving, truck, walking and transit routes that have more than 25 waypoints.
+    description: Supports calculating driving, truck, walking and transit routes that have more than 25 waypoints.
+    evidence:
+    - README.md#Toolkit Features
+  - name: '**Travelling Salesmen** algorithms that tie into the distance matrix API documentation.'
+    description: '**Travelling Salesmen** algorithms that tie into the distance matrix API documentation.'
+    evidence:
+    - README.md#Toolkit Features
+  - name: '**Truck routing based Distance Matricies** - The Bing Maps distance matric API does not support truck
+      routing based matricies. This library adds support for thi'
+    description: '**Truck routing based Distance Matricies** - The Bing Maps distance matric API does not support
+      truck routing based matricies. This library adds support for this by wrapping the truck routing API.'
+    evidence:
+    - README.md#Toolkit Features
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Samples/Console/RESTToolkitTestConsoleApp.NetStandard/Program.cs,
+    Samples/Console/RESTToolkitTestConsoleApp.NetStandard/Properties/AssemblyInfo.cs, Samples/Console/RESTToolkitTestConsoleApp/Program.cs,
+    Samples/Console/RESTToolkitTestConsoleApp/Properties/AssemblyInfo.cs'
+  setup_and_usage: []
+  limitations:
+  - 'Supported Platforms: * .NET Framework 4.5+'
+  - 'Supported Platforms: * Universal Windows Platform (UWP)'
+  - 'Supported Platforms: * Xamarin.iOS (Classic)'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BingMapsRESTToolkit/blob/master/README.md
+  path: README.md
+  blob_sha: c14d2a6aaae3517fa0b8990492e287ff81207c0b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 688916
+- type: Git tree
+  status: captured
+  sha: 91ac5893206f67f578c4a535abe4f177143a083d
+  truncated: false
+- type: source_file
+  path: Samples/Console/RESTToolkitTestConsoleApp.NetStandard/Program.cs
+  blob_sha: 5f984f7dd546367708a4164d7c37bc38529b75bc
+  retrieved: true
+- type: source_file
+  path: Samples/Console/RESTToolkitTestConsoleApp.NetStandard/Properties/AssemblyInfo.cs
+  blob_sha: ec8cb6f9d2756072d27c64793ac0d64915236fc0
+  retrieved: true
+- type: source_file
+  path: Samples/Console/RESTToolkitTestConsoleApp/Program.cs
+  blob_sha: 5bd87ff267d3b49ff385c166bc5565fca1566a97
+  retrieved: true
+- type: source_file
+  path: Samples/Console/RESTToolkitTestConsoleApp/Properties/AssemblyInfo.cs
+  blob_sha: de44303d2425e6f3faf4348ed64b8b8186e68f42
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-26T00:45:48+00:00
+Updated: 2026-12-26T09:17:44+00:00
 
 ## Status counts
 
-- evidence_only: 474
+- evidence_only: 496
 - insufficient_evidence: 11
 
 ## Repository dossiers
@@ -407,6 +407,28 @@ Updated: 2026-12-26T00:45:48+00:00
 | mslearn-secure-aspnet-core-identity-472534171 | evidence_only | [mslearn-secure-aspnet-core-identity-472534171.md](mslearn-secure-aspnet-core-identity-472534171.md) | [mslearn-secure-aspnet-core-identity-472534171.yaml](mslearn-secure-aspnet-core-identity-472534171.yaml) |
 | mslearn-security-ops-sentinel-322677531 | evidence_only | [mslearn-security-ops-sentinel-322677531.md](mslearn-security-ops-sentinel-322677531.md) | [mslearn-security-ops-sentinel-322677531.yaml](mslearn-security-ops-sentinel-322677531.yaml) |
 | mslearn-send-crop-weather-alerts-261859898 | evidence_only | [mslearn-send-crop-weather-alerts-261859898.md](mslearn-send-crop-weather-alerts-261859898.md) | [mslearn-send-crop-weather-alerts-261859898.yaml](mslearn-send-crop-weather-alerts-261859898.yaml) |
+| mslearn-sql-server-discovery-using-map-264869056 | evidence_only | [mslearn-sql-server-discovery-using-map-264869056.md](mslearn-sql-server-discovery-using-map-264869056.md) | [mslearn-sql-server-discovery-using-map-264869056.yaml](mslearn-sql-server-discovery-using-map-264869056.yaml) |
+| mslearn-staticwebapp-254466227 | evidence_only | [mslearn-staticwebapp-254466227.md](mslearn-staticwebapp-254466227.md) | [mslearn-staticwebapp-254466227.yaml](mslearn-staticwebapp-254466227.yaml) |
+| mslearn-staticwebapp-authentication-337162685 | evidence_only | [mslearn-staticwebapp-authentication-337162685.md](mslearn-staticwebapp-authentication-337162685.md) | [mslearn-staticwebapp-authentication-337162685.yaml](mslearn-staticwebapp-authentication-337162685.yaml) |
+| mslearn-staticwebapp-authorization-337163758 | evidence_only | [mslearn-staticwebapp-authorization-337163758.md](mslearn-staticwebapp-authorization-337163758.md) | [mslearn-staticwebapp-authorization-337163758.yaml](mslearn-staticwebapp-authorization-337163758.yaml) |
+| mslearn-staticwebapp-dotnet-291579538 | evidence_only | [mslearn-staticwebapp-dotnet-291579538.md](mslearn-staticwebapp-dotnet-291579538.md) | [mslearn-staticwebapp-dotnet-291579538.yaml](mslearn-staticwebapp-dotnet-291579538.yaml) |
+| mslearn-store-access-data-cosmos-table-api-184303678 | evidence_only | [mslearn-store-access-data-cosmos-table-api-184303678.md](mslearn-store-access-data-cosmos-table-api-184303678.md) | [mslearn-store-access-data-cosmos-table-api-184303678.yaml](mslearn-store-access-data-cosmos-table-api-184303678.yaml) |
+| mslearn-store-data-in-azure-147580212 | evidence_only | [mslearn-store-data-in-azure-147580212.md](mslearn-store-data-in-azure-147580212.md) | [mslearn-store-data-in-azure-147580212.yaml](mslearn-store-data-in-azure-147580212.yaml) |
+| mslearn-streaming-in-azure-databricks-169459880 | evidence_only | [mslearn-streaming-in-azure-databricks-169459880.md](mslearn-streaming-in-azure-databricks-169459880.md) | [mslearn-streaming-in-azure-databricks-169459880.yaml](mslearn-streaming-in-azure-databricks-169459880.yaml) |
+| mslearn-support-concurrency-blob-storage-179112269 | evidence_only | [mslearn-support-concurrency-blob-storage-179112269.md](mslearn-support-concurrency-blob-storage-179112269.md) | [mslearn-support-concurrency-blob-storage-179112269.yaml](mslearn-support-concurrency-blob-storage-179112269.yaml) |
+| mslearn-tailspin-spacegame-web-automate-218367932 | evidence_only | [mslearn-tailspin-spacegame-web-automate-218367932.md](mslearn-tailspin-spacegame-web-automate-218367932.md) | [mslearn-tailspin-spacegame-web-automate-218367932.yaml](mslearn-tailspin-spacegame-web-automate-218367932.yaml) |
+| mslearn-tailspin-spacegame-web-azure-functions-244717115 | evidence_only | [mslearn-tailspin-spacegame-web-azure-functions-244717115.md](mslearn-tailspin-spacegame-web-azure-functions-244717115.md) | [mslearn-tailspin-spacegame-web-azure-functions-244717115.yaml](mslearn-tailspin-spacegame-web-azure-functions-244717115.yaml) |
+| mslearn-tailspin-spacegame-web-docker-248584334 | evidence_only | [mslearn-tailspin-spacegame-web-docker-248584334.md](mslearn-tailspin-spacegame-web-docker-248584334.md) | [mslearn-tailspin-spacegame-web-docker-248584334.yaml](mslearn-tailspin-spacegame-web-docker-248584334.yaml) |
+| mslearn-tailspin-spacegame-web-kubernetes-248582337 | evidence_only | [mslearn-tailspin-spacegame-web-kubernetes-248582337.md](mslearn-tailspin-spacegame-web-kubernetes-248582337.md) | [mslearn-tailspin-spacegame-web-kubernetes-248582337.yaml](mslearn-tailspin-spacegame-web-kubernetes-248582337.yaml) |
+| mslearn-test-bicep-code-using-azure-pipelines-400630670 | evidence_only | [mslearn-test-bicep-code-using-azure-pipelines-400630670.md](mslearn-test-bicep-code-using-azure-pipelines-400630670.md) | [mslearn-test-bicep-code-using-azure-pipelines-400630670.yaml](mslearn-test-bicep-code-using-azure-pipelines-400630670.yaml) |
+| mslearn-test-bicep-code-using-github-actions-415819597 | evidence_only | [mslearn-test-bicep-code-using-github-actions-415819597.md](mslearn-test-bicep-code-using-github-actions-415819597.md) | [mslearn-test-bicep-code-using-github-actions-415819597.yaml](mslearn-test-bicep-code-using-github-actions-415819597.yaml) |
+| mslearn-test-in-deployment-with-production-slots-197813109 | evidence_only | [mslearn-test-in-deployment-with-production-slots-197813109.md](mslearn-test-in-deployment-with-production-slots-197813109.md) | [mslearn-test-in-deployment-with-production-slots-197813109.yaml](mslearn-test-in-deployment-with-production-slots-197813109.yaml) |
+| mslearn-test-optimize-sql-server-databases-using-dea-246599567 | evidence_only | [mslearn-test-optimize-sql-server-databases-using-dea-246599567.md](mslearn-test-optimize-sql-server-databases-using-dea-246599567.md) | [mslearn-test-optimize-sql-server-databases-using-dea-246599567.yaml](mslearn-test-optimize-sql-server-databases-using-dea-246599567.yaml) |
+| mslearn-text-analytics-165763175 | evidence_only | [mslearn-text-analytics-165763175.md](mslearn-text-analytics-165763175.md) | [mslearn-text-analytics-165763175.yaml](mslearn-text-analytics-165763175.yaml) |
+| mslearn-the-mojifier-148548574 | evidence_only | [mslearn-the-mojifier-148548574.md](mslearn-the-mojifier-148548574.md) | [mslearn-the-mojifier-148548574.yaml](mslearn-the-mojifier-148548574.yaml) |
+| mslearn-train-package-module-iot-edge-287059364 | evidence_only | [mslearn-train-package-module-iot-edge-287059364.md](mslearn-train-package-module-iot-edge-287059364.md) | [mslearn-train-package-module-iot-edge-287059364.yaml](mslearn-train-package-module-iot-edge-287059364.yaml) |
+| mslearn-troubleshoot-azure-network-infrastructure-213968232 | evidence_only | [mslearn-troubleshoot-azure-network-infrastructure-213968232.md](mslearn-troubleshoot-azure-network-infrastructure-213968232.md) | [mslearn-troubleshoot-azure-network-infrastructure-213968232.yaml](mslearn-troubleshoot-azure-network-infrastructure-213968232.yaml) |
+| mslearn-troubleshoot-connectivity-issues-virtual-machines-474888241 | evidence_only | [mslearn-troubleshoot-connectivity-issues-virtual-machines-474888241.md](mslearn-troubleshoot-connectivity-issues-virtual-machines-474888241.md) | [mslearn-troubleshoot-connectivity-issues-virtual-machines-474888241.yaml](mslearn-troubleshoot-connectivity-issues-virtual-machines-474888241.yaml) |
 | objectivec-ref-template-115095508 | evidence_only | [objectivec-ref-template-115095508.md](objectivec-ref-template-115095508.md) | [objectivec-ref-template-115095508.yaml](objectivec-ref-template-115095508.yaml) |
 | odata-docs-168217431 | evidence_only | [odata-docs-168217431.md](odata-docs-168217431.md) | [odata-docs-168217431.yaml](odata-docs-168217431.yaml) |
 | office365dsc-185458381 | evidence_only | [office365dsc-185458381.md](office365dsc-185458381.md) | [office365dsc-185458381.yaml](office365dsc-185458381.yaml) |

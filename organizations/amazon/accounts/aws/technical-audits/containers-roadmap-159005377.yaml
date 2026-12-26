@@ -1,0 +1,77 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T08:53:46+00:00'
+evidence_fingerprint: 3f7572de8d3ed8883eb3b564fc878dad530b219a3a8f789e1831aeb1aedfac2e
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/containers-roadmap
+  repository_id: 159005377
+  url: https://github.com/aws/containers-roadmap
+  description: 'This is the public roadmap for AWS container services (ECS, ECR, Fargate, and EKS). '
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-03-25T18:13:16Z'
+  stars: 5354
+  readme_url: https://github.com/aws/containers-roadmap/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f268235acc825c78daeafc15ce958e3ebeaa4d9e
+  manifest_paths: []
+  source_files_inspected:
+  - preview-programs/zz_archive/eks-windows-preview/webhook-create-signed-cert.sh
+  - preview-programs/zz_archive/eks-windows-preview/webhook-patch-ca-bundle.sh
+  repository_tree:
+    status: captured
+    sha: 89ee2f251c89689c47a0be2ed24602360497f475
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the public roadmap for AWS container services (ECS, ECR, Fargate, and EKS).
+  why_used: This is the public roadmap for AWS container services (ECS, ECR, Fargate, and EKS).
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: preview-programs/zz_archive/eks-windows-preview/webhook-create-signed-cert.sh,
+    preview-programs/zz_archive/eks-windows-preview/webhook-patch-ca-bundle.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Security disclosures: If you think you’ve found a potential security issue, please do not post it in the Issues.
+    Instead, please follow the instructions here or email AWS security directly.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/containers-roadmap/blob/master/README.md
+  path: README.md
+  blob_sha: f268235acc825c78daeafc15ce958e3ebeaa4d9e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 5010
+    PowerShell: 4815
+- type: Git tree
+  status: captured
+  sha: 89ee2f251c89689c47a0be2ed24602360497f475
+  truncated: false
+- type: source_file
+  path: preview-programs/zz_archive/eks-windows-preview/webhook-create-signed-cert.sh
+  blob_sha: 5b1e891091da334892cca1c2fd69422a14742c6c
+  retrieved: true
+- type: source_file
+  path: preview-programs/zz_archive/eks-windows-preview/webhook-patch-ca-bundle.sh
+  blob_sha: 4530e7192ed6df9e7c73dc63382440a71d3bccfa
+  retrieved: true

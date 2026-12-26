@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:13:40+00:00'
+evidence_fingerprint: 995bfe1f074de8217ecef5bb8b7834f7d08bc3bb9b03ee0a9540444b2a537beb
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-the-mojifier
+  repository_id: 148548574
+  url: https://github.com/MicrosoftDocs/mslearn-the-mojifier
+  description: Code used for The Mojifier module
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-08T04:56:42Z'
+  stars: 22
+  readme_url: https://github.com/MicrosoftDocs/mslearn-the-mojifier/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f88d52f73515ae9a26d7a03ab73ed6eea076e184
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - shared/faceapi/index.ts
+  - shared/models/index.ts
+  - shared/models/emotivePoint.ts
+  - shared/models/faces.ts
+  repository_tree:
+    status: captured
+    sha: a33d3b4643aa18efecde7895ab65ddd396267865
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.microsoft.com.
+  why_used: Code used for The Mojifier module
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/dotenv'
+    - '@types/node'
+    - '@types/node-fetch'
+    - dotenv
+    - emoji-dictionary
+    - euclidean-distance
+    - jimp
+    - node-fetch
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: shared/faceapi/index.ts,
+    shared/models/index.ts, shared/models/emotivePoint.ts, shared/models/faces.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-the-mojifier/blob/master/README.md
+  path: README.md
+  blob_sha: f88d52f73515ae9a26d7a03ab73ed6eea076e184
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 9cfebb9e2cb50f4e334345a8491113520cc9b8ba
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 11251
+- type: Git tree
+  status: captured
+  sha: a33d3b4643aa18efecde7895ab65ddd396267865
+  truncated: false
+- type: source_file
+  path: shared/faceapi/index.ts
+  blob_sha: 66c9016d0e2fecbae28908a96aa2e62bfb26378d
+  retrieved: true
+- type: source_file
+  path: shared/models/index.ts
+  blob_sha: bf7dcb68b0a4162f8b72dded9b4d2d30a439ffa2
+  retrieved: true
+- type: source_file
+  path: shared/models/emotivePoint.ts
+  blob_sha: fa1d00526120271deb8e660159af974e8d393e9a
+  retrieved: true
+- type: source_file
+  path: shared/models/faces.ts
+  blob_sha: c85edc3eb85e9e84c441cb4064b60dd8981ef880
+  retrieved: true

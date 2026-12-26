@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:00:59+00:00'
+evidence_fingerprint: 01a73a365c11c7b0aab188b70a1db4d715e4f734423a34504ac2b1159467b85f
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/csi-components
+  repository_id: 1032046360
+  url: https://github.com/aws/csi-components
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-19T17:18:15Z'
+  stars: 4
+  readme_url: https://github.com/aws/csi-components/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 34f44f8815b0e210614b6f71e4a4eb7e96d70fe7
+  manifest_paths:
+  - Dockerfile
+  - Makefile
+  source_files_inspected:
+  - hack/build-binary.sh
+  - hack/build-image.sh
+  - hack/bump-versions.sh
+  - hack/e2e.sh
+  repository_tree:
+    status: captured
+    sha: 551acec71e1ef3ab9c389f59b79f94755d922bb1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the tooling used to build minimal Amazon Linux based versions of the Kubernetes
+    CSI Sidecars (and other related components such as the Kubernetes CSI snapshot-controller image).
+  why_used: This repository contains the tooling used to build minimal Amazon Linux based versions of the Kubernetes
+    CSI Sidecars (and other related components such as the Kubernetes CSI snapshot-controller image).
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Makefile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: hack/build-binary.sh,
+    hack/build-image.sh, hack/bump-versions.sh, hack/e2e.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Contributing and Security: See CONTRIBUTING.md for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/csi-components/blob/main/README.md
+  path: README.md
+  blob_sha: 34f44f8815b0e210614b6f71e4a4eb7e96d70fe7
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 6f693608cbdcc5ea5fd4e867f3d17d27495aae20
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: e12633976bda962200d974e66657efded7b1588d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 13701
+    Makefile: 4378
+    Dockerfile: 3492
+- type: Git tree
+  status: captured
+  sha: 551acec71e1ef3ab9c389f59b79f94755d922bb1
+  truncated: false
+- type: source_file
+  path: hack/build-binary.sh
+  blob_sha: 3f4973f18954abf6f6cb31cdb172f7026f7d2d61
+  retrieved: true
+- type: source_file
+  path: hack/build-image.sh
+  blob_sha: 53102edd9cad409465269ec5170ccbf34bd1a569
+  retrieved: true
+- type: source_file
+  path: hack/bump-versions.sh
+  blob_sha: acf660be09814841c7f8cb38a33e9128ffb53679
+  retrieved: true
+- type: source_file
+  path: hack/e2e.sh
+  blob_sha: 2671be9626744931a3b7343824ddd8f275af514b
+  retrieved: true

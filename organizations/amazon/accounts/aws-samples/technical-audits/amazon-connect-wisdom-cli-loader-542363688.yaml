@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T08:52:43+00:00'
+evidence_fingerprint: ceefb253629d88a6fd3176e244db1afec0788e622a76f38fd28def943e436611
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-connect-wisdom-cli-loader
+  repository_id: 542363688
+  url: https://github.com/aws-samples/amazon-connect-wisdom-cli-loader
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-10T21:12:12Z'
+  stars: 0
+  readme_url: https://github.com/aws-samples/amazon-connect-wisdom-cli-loader/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e493e34fda76b98d2875608e2a43aa75adf0ef73
+  manifest_paths:
+  - presigner/requirements.txt
+  - wisdom-association/requirements.txt
+  - axios-layer/nodejs/package.json
+  source_files_inspected:
+  - wisdom-load/index.js
+  - presigner/lambda_function.py
+  - s3upload.sh
+  - wisdom-association/lambda_function.py
+  repository_tree:
+    status: captured
+    sha: fa86ba82e831e8d1420ddd69b8b6c74fb105e804
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This sample code shows a mechanism to upload content to a Wisdom Knowledge Base. The project is composed
+    of a set of resources for automating content loading to a Knowledge Base and a shell script to be used with
+    BASH CLIs.
+  why_used: This sample code shows a mechanism to upload content to a Wisdom Knowledge Base. The project is composed
+    of a set of resources for automating content loading to a Knowledge Base and a shell script to be used with
+    BASH CLIs.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - JavaScript
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - axios
+    - crhelper
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: wisdom-load/index.js,
+    presigner/lambda_function.py, s3upload.sh, wisdom-association/lambda_function.py'
+  setup_and_usage:
+  - 'Usage: 1. From a linux/Mac OS terminal, change permissions on file s3upload.sh:'
+  - 'Usage: 1. Upload specific files:'
+  - 'Usage: ./s3upload.sh -a -r -b -f'
+  - 'Usage: Replace the parameters produced while deploying the solution.'
+  - 'Usage: BUCKET: Destination bucket.'
+  - 'Usage: REGION: Region where bucket is located.'
+  - 'Usage: API_ID: API ID for signing requests.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-connect-wisdom-cli-loader/blob/main/README.md
+  path: README.md
+  blob_sha: e493e34fda76b98d2875608e2a43aa75adf0ef73
+  retrieved: true
+- type: manifest
+  path: presigner/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: wisdom-association/requirements.txt
+  blob_sha: aa484ff9d04c6f7ca41a353d057ab1cce68fe75c
+  retrieved: true
+- type: manifest
+  path: axios-layer/nodejs/package.json
+  blob_sha: b91b9750b89d3149488563724b91e12e02773df5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 4871
+    JavaScript: 2996
+    Python: 2944
+- type: Git tree
+  status: captured
+  sha: fa86ba82e831e8d1420ddd69b8b6c74fb105e804
+  truncated: false
+- type: source_file
+  path: wisdom-load/index.js
+  blob_sha: d56a9f6a4590e89c7017561b522641c24782a72b
+  retrieved: true
+- type: source_file
+  path: presigner/lambda_function.py
+  blob_sha: e3b69f82fc10722d6d53d2d29ecbe1c743c7e42c
+  retrieved: true
+- type: source_file
+  path: s3upload.sh
+  blob_sha: eebae7e4924264fafe6f60c40f58318fc182151d
+  retrieved: true
+- type: source_file
+  path: wisdom-association/lambda_function.py
+  blob_sha: 260db6d5a12ea3b04fa987d600c7f8eb84028c96
+  retrieved: true

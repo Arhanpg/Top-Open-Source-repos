@@ -1,0 +1,129 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:10:13+00:00'
+evidence_fingerprint: bc1e2323d4ad5b3cec01efd4c82664f8239da6cf55f95a36494f43bef89cf163
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/grcuda
+  repository_id: 203615014
+  url: https://github.com/NVIDIA/grcuda
+  description: Polyglot CUDA integration for the GraalVM
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-19T07:32:31Z'
+  stars: 229
+  readme_url: https://github.com/NVIDIA/grcuda/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 22b16f390574faf2e73209aecc67ea0f19bfe7da
+  manifest_paths:
+  - tensorrt/CMakeLists.txt
+  - examples/mandelbrot/package.json
+  - projects/com.nvidia.grcuda.parser.antlr/Makefile
+  - examples/tensorrt/cpp/CMakeLists.txt
+  source_files_inspected:
+  - projects/com.nvidia.grcuda/src/com/nvidia/grcuda/Binding.java
+  - projects/com.nvidia.grcuda/src/com/nvidia/grcuda/cublas/CUBLASRegistry.java
+  - projects/com.nvidia.grcuda/src/com/nvidia/grcuda/cuml/CUMLRegistry.java
+  - projects/com.nvidia.grcuda/src/com/nvidia/grcuda/DeviceArray.java
+  repository_tree:
+    status: captured
+    sha: f8ab6de9dc11a0c423a81eb67e220d716cfd5b3a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This Truffle language exposes GPUs to the polyglot GraalVM. The goal is to
+  why_used: Polyglot CUDA integration for the GraalVM
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - ANTLR
+    - Python
+    - C
+    - C++
+    - CMake
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - express
+    - standard
+    build_and_package_tools:
+    - CMake configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: projects/com.nvidia.grcuda/src/com/nvidia/grcuda/Binding.java,
+    projects/com.nvidia.grcuda/src/com/nvidia/grcuda/cublas/CUBLASRegistry.java, projects/com.nvidia.grcuda/src/com/nvidia/grcuda/cuml/CUMLRegistry.java,
+    projects/com.nvidia.grcuda/src/com/nvidia/grcuda/DeviceArray.java'
+  setup_and_usage:
+  - 'Installation: grCUDA can be downloaded as a binary JAR from grcuda/releases and manually copied into a GraalVM
+    installation.'
+  - 'Installation: 1. Download GraalVM CE 20.0.0 for Linux graalvm-ce-java8-linux-amd64-20.0.0.tar.gz'
+  - 'Installation: from GitHub and untar it in your'
+  - 'Installation: installation directory.'
+  - 'Installation: tar xfz graalvm-ce-java8-linux-amd64-20.0.0.tar.gz'
+  - 'Installation: export GRAALVM_DIR=pwd/graalvm-ce-java8-20.0.0'
+  - 'Installation: 2. Download the grCUDA JAR from grcuda/releases'
+  - 'Installation: cd $GRAALVM_DIR/jre/languages'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/grcuda/blob/master/README.md
+  path: README.md
+  blob_sha: 22b16f390574faf2e73209aecc67ea0f19bfe7da
+  retrieved: true
+- type: manifest
+  path: tensorrt/CMakeLists.txt
+  blob_sha: 74eb7609eea057d8b411aa16f08ea3bc9458719d
+  retrieved: true
+- type: manifest
+  path: examples/mandelbrot/package.json
+  blob_sha: 4337e9ecc43adecfa8796b9ae668d8e6e30c4fd4
+  retrieved: true
+- type: manifest
+  path: projects/com.nvidia.grcuda.parser.antlr/Makefile
+  blob_sha: d48adddb82a00109b843f4eb91a8998ab7dba18d
+  retrieved: true
+- type: manifest
+  path: examples/tensorrt/cpp/CMakeLists.txt
+  blob_sha: 29a20502f1d699715b73f32d3d4e76c36bc34c85
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 556033
+    ANTLR: 15574
+    Python: 12916
+    C: 10025
+    C++: 6523
+    CMake: 4689
+    Makefile: 2548
+- type: Git tree
+  status: captured
+  sha: f8ab6de9dc11a0c423a81eb67e220d716cfd5b3a
+  truncated: false
+- type: source_file
+  path: projects/com.nvidia.grcuda/src/com/nvidia/grcuda/Binding.java
+  blob_sha: 508a44f81cfa0b2c61fcba5f97f84fa1d1cf76ca
+  retrieved: true
+- type: source_file
+  path: projects/com.nvidia.grcuda/src/com/nvidia/grcuda/cublas/CUBLASRegistry.java
+  blob_sha: 8620ccc469dc4daf6e929dba996cd9953d0979c7
+  retrieved: true
+- type: source_file
+  path: projects/com.nvidia.grcuda/src/com/nvidia/grcuda/cuml/CUMLRegistry.java
+  blob_sha: 662d3faadb0b47dbb684fe585b572a1b63d935b8
+  retrieved: true
+- type: source_file
+  path: projects/com.nvidia.grcuda/src/com/nvidia/grcuda/DeviceArray.java
+  blob_sha: 4e58d604a710e29a27b95fa81c868dec26b0be0a
+  retrieved: true

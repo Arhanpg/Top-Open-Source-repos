@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:07:07+00:00'
+evidence_fingerprint: 5c95c288f54cfff7285e0cd262b87954680d0afdd3b30996ef3b1462e5b81044
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-devops-guru-connector-datadog
+  repository_id: 517833235
+  url: https://github.com/aws-samples/amazon-devops-guru-connector-datadog
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-01-23T16:47:24Z'
+  stars: 0
+  readme_url: https://github.com/aws-samples/amazon-devops-guru-connector-datadog/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7f9220474bb6af7e8a1768aa94de6b8718280372
+  manifest_paths:
+  - DataDogFunctions/Functions/pom.xml
+  source_files_inspected:
+  - DataDogFunctions/Functions/src/main/java/aws/devopsguru/partner/datadog/App.java
+  - DataDogFunctions/Functions/src/main/java/aws/devopsguru/partner/datadog/Constants.java
+  - DataDogFunctions/Functions/src/main/java/aws/devopsguru/partner/datadog/events/DataDogEvent.java
+  - DataDogFunctions/Functions/src/main/java/aws/devopsguru/partner/datadog/events/DataDogEventType.java
+  repository_tree:
+    status: captured
+    sha: 951ef3b048262d5ac0ff0336974cf2b50568e1b4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'TODO: Fill this README out!'
+  why_used: 'TODO: Fill this README out!'
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - Amazon_DevOps_Guru_DataDog_Connector
+    - aws-java-sdk-secretsmanager
+    - aws-lambda-java-core
+    - aws-lambda-java-events
+    - datadog-api-client
+    - json
+    - junit
+    - maven-clean-plugin
+    - maven-compiler-plugin
+    - maven-deploy-plugin
+    - maven-install-plugin
+    - maven-jar-plugin
+    - maven-resources-plugin
+    - maven-shade-plugin
+    - maven-site-plugin
+    - maven-surefire-plugin
+    - slf4j-api
+    - spring-core
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: DataDogFunctions/Functions/src/main/java/aws/devopsguru/partner/datadog/App.java,
+    DataDogFunctions/Functions/src/main/java/aws/devopsguru/partner/datadog/Constants.java, DataDogFunctions/Functions/src/main/java/aws/devopsguru/partner/datadog/events/DataDogEvent.java,
+    DataDogFunctions/Functions/src/main/java/aws/devopsguru/partner/datadog/events/DataDogEventType.java'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-devops-guru-connector-datadog/blob/main/README.md
+  path: README.md
+  blob_sha: 7f9220474bb6af7e8a1768aa94de6b8718280372
+  retrieved: true
+- type: manifest
+  path: DataDogFunctions/Functions/pom.xml
+  blob_sha: 7e667f301b24c4cb8bde772c78e308104ba5ca82
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 16377
+- type: Git tree
+  status: captured
+  sha: 951ef3b048262d5ac0ff0336974cf2b50568e1b4
+  truncated: false
+- type: source_file
+  path: DataDogFunctions/Functions/src/main/java/aws/devopsguru/partner/datadog/App.java
+  blob_sha: c0fa7e54a687f8806b5922e541baa6152bf6f3ad
+  retrieved: true
+- type: source_file
+  path: DataDogFunctions/Functions/src/main/java/aws/devopsguru/partner/datadog/Constants.java
+  blob_sha: 879bbb40d2605eb510f7cc408af3b4fc615b4ffe
+  retrieved: true
+- type: source_file
+  path: DataDogFunctions/Functions/src/main/java/aws/devopsguru/partner/datadog/events/DataDogEvent.java
+  blob_sha: a2296cfe14bdc0da1b298eacfb378023564f95a2
+  retrieved: true
+- type: source_file
+  path: DataDogFunctions/Functions/src/main/java/aws/devopsguru/partner/datadog/events/DataDogEventType.java
+  blob_sha: 86be901ea6a4ddbe43321acd84814e81fa78fb4f
+  retrieved: true

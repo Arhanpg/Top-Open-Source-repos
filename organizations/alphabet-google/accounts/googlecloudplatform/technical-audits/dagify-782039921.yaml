@@ -1,0 +1,141 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:16:28+00:00'
+evidence_fingerprint: 0aa59dce1b380c73db4bab864cfc4f995e36b037c48eb2324e3ce1a3b429d120
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/dagify
+  repository_id: 782039921
+  url: https://github.com/GoogleCloudPlatform/dagify
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-16T19:05:11Z'
+  stars: 31
+  readme_url: https://github.com/GoogleCloudPlatform/dagify/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 61745351378960eca416ff6a7c930d38983cba6d
+  manifest_paths:
+  - Dockerfile
+  - Makefile
+  - requirements.txt
+  - dagify/setup.py
+  source_files_inspected:
+  - ui/app.py
+  - DAGify.py
+  - dagify/__init__.py
+  - dagify/converter/__init__.py
+  repository_tree:
+    status: captured
+    sha: 04c56f3272428225527bf92fccbcdb1ee3cd30b0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**DAGify Overview** **Running Locally** **DAG Dividers** **Templates** **Rules Engine** **Supported
+    Features** **Supported Schedulers** **Generate Report** **Run DAGify with an interactive UI**'
+  why_used: '**DAGify Overview** **Running Locally** **DAG Dividers** **Templates** **Rules Engine** **Supported
+    Features** **Supported Schedulers** **Generate Report** **Run DAGify with an interactive UI**'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    - Shell
+    - Makefile
+    - Go Template
+    - CSS
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - Jinja2
+    - MarkupSafe
+    - PyYAML
+    - autopep8
+    - click
+    - fastapi
+    - flake8
+    - lxml
+    - mccabe
+    - numpy
+    - pandas
+    - prettytable
+    - pycodestyle
+    - pyflakes
+    - python-dateutil
+    - python-multipart
+    - pytz
+    - requests
+    - six
+    - tzdata
+    - uvicorn
+    - yamale
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ui/app.py, DAGify.py,
+    dagify/__init__.py, dagify/converter/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/dagify/blob/main/README.md
+  path: README.md
+  blob_sha: 61745351378960eca416ff6a7c930d38983cba6d
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 5a9555a788785ec486dbf7e3bc551aebb486fa69
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: a8c56bf5aae74143ef5540e72fc7c52e988c4134
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: e14d42c2346fe0fa711a22acc6902404f137b22a
+  retrieved: true
+- type: manifest
+  path: dagify/setup.py
+  blob_sha: b97050bec96e2ab21387de32de9530084652305d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 87164
+    HTML: 8308
+    Shell: 3802
+    Makefile: 2151
+    Go Template: 1814
+    CSS: 1554
+    Dockerfile: 234
+- type: Git tree
+  status: captured
+  sha: 04c56f3272428225527bf92fccbcdb1ee3cd30b0
+  truncated: false
+- type: source_file
+  path: ui/app.py
+  blob_sha: cc2971c9fdf7605af2896157d034b6acc8892e7d
+  retrieved: true
+- type: source_file
+  path: DAGify.py
+  blob_sha: 25fe166d6ad8b41e249e5dea28be64b63933e10d
+  retrieved: true
+- type: source_file
+  path: dagify/__init__.py
+  blob_sha: 6d5e14bcf4a07baa23f2633cccb835e632303670
+  retrieved: true
+- type: source_file
+  path: dagify/converter/__init__.py
+  blob_sha: 1c4c217f0e245ac435187fea0cfa0d012ee4948f
+  retrieved: true

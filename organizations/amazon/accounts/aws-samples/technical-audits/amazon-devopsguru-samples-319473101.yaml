@@ -1,0 +1,82 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:14:19+00:00'
+evidence_fingerprint: 916a3df6e17270590e257070a17506699202d91e2eabd2917eafc3f0a4f93f55
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-devopsguru-samples
+  repository_id: 319473101
+  url: https://github.com/aws-samples/amazon-devopsguru-samples
+  description: 'Amazon DevOps Guru applies machine learning to analyze your operational data and application metrics
+    and events to identify behaviors that deviate from normal operating patterns. For each issue, DevOps Guru presents
+    intelligent recommendations to address current and predicted future operational issues. '
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-08-22T20:52:49Z'
+  stars: 10
+  readme_url: https://github.com/aws-samples/amazon-devopsguru-samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 75a6b5e494ebd459d3a51b649f8cc18c343a2da4
+  manifest_paths: []
+  source_files_inspected:
+  - generate-devopsguru-insights/sendAPIRequest.py
+  - generate-lambda-devopsguru-insights/lambda-code.py
+  repository_tree:
+    status: captured
+    sha: 657162f89b4c67b9a7be410c2e1cce5d2225779c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon DevOps Guru is a machine learning (ML) powered service that gives you a simpler way to improve
+    an application’s availability and reduce expensive downtime. Without involving any complex configuration setup,
+    DevOps Guru automatically ingests operational data in your AWS cloud. When DevOps Guru identifies a critical
+    issue, it automatically alerts you with a summary of related anomalies, the likely root cause, and context on
+    when and where the issue occurred. DevOps Guru also, when possible, provides prescriptive recommendations on
+    how to remediate the issue.
+  why_used: Amazon DevOps Guru applies machine learning to analyze your operational data and application metrics
+    and events to identify behaviors that deviate from normal operating patterns. For each issue, DevOps Guru presents
+    intelligent recommendations to address current and predicted future operational issues.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: generate-devopsguru-insights/sendAPIRequest.py,
+    generate-lambda-devopsguru-insights/lambda-code.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-devopsguru-samples/blob/main/README.md
+  path: README.md
+  blob_sha: 75a6b5e494ebd459d3a51b649f8cc18c343a2da4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 720
+- type: Git tree
+  status: captured
+  sha: 657162f89b4c67b9a7be410c2e1cce5d2225779c
+  truncated: false
+- type: source_file
+  path: generate-devopsguru-insights/sendAPIRequest.py
+  blob_sha: 5cf4451b52cb3009c37df3f2f1ecf2b0693efbdf
+  retrieved: true
+- type: source_file
+  path: generate-lambda-devopsguru-insights/lambda-code.py
+  blob_sha: ea224d81f2f33c84ffe2fa5f2474960b27de1d19
+  retrieved: true

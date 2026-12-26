@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T08:52:19+00:00'
+evidence_fingerprint: 224a5426aa6092ea21bf1fdf776299aa0345a97e1e4d30708241f2c94b67dce4
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/ceviche-challenges
+  repository_id: 475076627
+  url: https://github.com/google/ceviche-challenges
+  description: A suite of photonic inverse design challenge problems for topology optimization benchmarking
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-01-20T18:04:58Z'
+  stars: 125
+  readme_url: https://github.com/google/ceviche-challenges/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f70431c56ffd1ca86a237a3ebdd1b0aa85579d90
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - ceviche_challenges/__init__.py
+  - ceviche_challenges/beam_splitter/__init__.py
+  - ceviche_challenges/beam_splitter/model.py
+  - ceviche_challenges/beam_splitter/model_test.py
+  repository_tree:
+    status: captured
+    sha: b253108bd8de6b6e598a440b9760564cc56c7242
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The ceviche_challenges module contains a suite of photonic inverse design challenge problems, backed
+    by the open source ceviche finite difference frequency domain (FDFD) simulator, and packaged into a standard
+    API for calculating scattering parameters and fields. Gradients and automatic differentiation capabilities are
+    provided by HIPS autograd.
+  why_used: A suite of photonic inverse design challenge problems for topology optimization benchmarking
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ceviche_challenges/__init__.py,
+    ceviche_challenges/beam_splitter/__init__.py, ceviche_challenges/beam_splitter/model.py, ceviche_challenges/beam_splitter/model_test.py'
+  setup_and_usage:
+  - 'Installation: ceviche_challenges can be installed via pip:'
+  - 'Installation: pip install ceviche_challenges'
+  - 'Usage: ceviche_challenges provides several "prefab" component configurations, which'
+  - 'Usage: live in the following submodules:'
+  - 'Usage: * ceviche_challenges.beam_splitter.prefabs'
+  - 'Usage: * ceviche_challenges.mode_converter.prefabs'
+  - 'Usage: * ceviche_challenges.waveguide_bend.prefabs'
+  - 'Usage: * ceviche_challenges.wdm.prefabs'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/ceviche-challenges/blob/main/README.md
+  path: README.md
+  blob_sha: f70431c56ffd1ca86a237a3ebdd1b0aa85579d90
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 41c19e512553036914252d3caca6c9e1c1c39d5d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 154738
+- type: Git tree
+  status: captured
+  sha: b253108bd8de6b6e598a440b9760564cc56c7242
+  truncated: false
+- type: source_file
+  path: ceviche_challenges/__init__.py
+  blob_sha: e92fd39471cb8a8082c1f25fea03e807a19882db
+  retrieved: true
+- type: source_file
+  path: ceviche_challenges/beam_splitter/__init__.py
+  blob_sha: d4997b37c997d5e8806a5a3c00cb0e2570352fa0
+  retrieved: true
+- type: source_file
+  path: ceviche_challenges/beam_splitter/model.py
+  blob_sha: 2d502388405bf482be9d7950b33dce4485647e30
+  retrieved: true
+- type: source_file
+  path: ceviche_challenges/beam_splitter/model_test.py
+  blob_sha: 8c5ed5455b0487a263a720da185ca33884a1fe39
+  retrieved: true

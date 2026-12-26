@@ -1,0 +1,119 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:13:08+00:00'
+evidence_fingerprint: 3c56fecaf79a018b8828c1577165e976a59b2abb6dab02c6366cad86ab915151
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-devopsguru-cdk-samples
+  repository_id: 382218904
+  url: https://github.com/aws-samples/amazon-devopsguru-cdk-samples
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-08-28T09:18:55Z'
+  stars: 7
+  readme_url: https://github.com/aws-samples/amazon-devopsguru-cdk-samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 492497971171781fea5a204f6bbd0ffdbe9fa909
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - lib/cdk-devopsguru-multi-acc-reg-spec-stack.ts
+  - lib/cdk-devopsguru-multi-acc-reg-stack.ts
+  - lib/cdk-devopsguru-org-uni-stack.ts
+  - lib/cdk-stackset-admin-role-stack.ts
+  repository_tree:
+    status: captured
+    sha: 7e30ccce897465b722e8c6e4d3cfede2ac31386e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon DevOps Guru is a machine learning (ML) powered service that gives you a simpler way to improve
+    an application’s availability and reduce expensive downtime. Without involving any complex configuration setup,
+    DevOps Guru automatically ingests operational data in your AWS cloud. When DevOps Guru identifies a critical
+    issue, it automatically alerts you with a summary of related anomalies, the likely root cause, and context on
+    when and where the issue occurred. DevOps Guru also, when possible, provides prescriptive recommendations on
+    how to remediate the issue.
+  why_used: Amazon DevOps Guru is a machine learning (ML) powered service that gives you a simpler way to improve
+    an application’s availability and reduce expensive downtime. Without involving any complex configuration setup,
+    DevOps Guru automatically ingests operational data in your AWS cloud. When DevOps Guru identifies a critical
+    issue, it automatically alerts you with a summary of related anomalies, the likely root cause, and context on
+    when and where the issue occurred. DevOps Guru also, when possible, provides prescriptive recommendations on
+    how to remediate the issue.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/assert'
+    - '@aws-cdk/aws-apigateway'
+    - '@aws-cdk/aws-cloudformation'
+    - '@aws-cdk/aws-devopsguru'
+    - '@aws-cdk/aws-dynamodb'
+    - '@aws-cdk/aws-sns-subscriptions'
+    - '@aws-cdk/core'
+    - '@types/jest'
+    - '@types/node'
+    - aws-cdk
+    - jest
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/cdk-devopsguru-multi-acc-reg-spec-stack.ts,
+    lib/cdk-devopsguru-multi-acc-reg-stack.ts, lib/cdk-devopsguru-org-uni-stack.ts, lib/cdk-stackset-admin-role-stack.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-devopsguru-cdk-samples/blob/main/README.md
+  path: README.md
+  blob_sha: 492497971171781fea5a204f6bbd0ffdbe9fa909
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 5b6da4d6bc30b715220dabb232ab7ef1819edf62
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 15121
+    JavaScript: 1808
+    Python: 451
+- type: Git tree
+  status: captured
+  sha: 7e30ccce897465b722e8c6e4d3cfede2ac31386e
+  truncated: false
+- type: source_file
+  path: lib/cdk-devopsguru-multi-acc-reg-spec-stack.ts
+  blob_sha: c2930d7d04b6c7c6f8919b5ff19e41db90f9c056
+  retrieved: true
+- type: source_file
+  path: lib/cdk-devopsguru-multi-acc-reg-stack.ts
+  blob_sha: 3cd92100cdd392989e6830d90f01509546d549cf
+  retrieved: true
+- type: source_file
+  path: lib/cdk-devopsguru-org-uni-stack.ts
+  blob_sha: 218cf8ca81cc40c3a565b44ce0e055363c032b21
+  retrieved: true
+- type: source_file
+  path: lib/cdk-stackset-admin-role-stack.ts
+  blob_sha: 0d3a87013a1fe02b645c51810828d9f0a36a6a47
+  retrieved: true

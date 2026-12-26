@@ -1,0 +1,74 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:13:23+00:00'
+evidence_fingerprint: 9e0fb283b962f216975da51dfefd2ce5b20a8b00cdefcbc9bf50b997cec4ce5b
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Production-MCP-Agent-Architecture-on-Azure
+  repository_id: 1284138842
+  url: https://github.com/Azure/Production-MCP-Agent-Architecture-on-Azure
+  description: Bicep template for deploying a production-ready MCP (Model Context Protocol) server on Azure, following
+    the reference architecture from Building AI Agents on Azure with MCP.
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-29T19:49:18Z'
+  stars: 0
+  readme_url: https://github.com/Azure/Production-MCP-Agent-Architecture-on-Azure/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4974625723b7140ba8321d42ad0bc9a7fa3ef273
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 821690df0b422ba18af0b27478a3ae372f5311d0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Bicep template for deploying a production-ready MCP (Model Context Protocol) server on Azure, following
+    the reference architecture from *Building AI Agents on Azure with MCP*.
+  why_used: Bicep template for deploying a production-ready MCP (Model Context Protocol) server on Azure, following
+    the reference architecture from Building AI Agents on Azure with MCP.
+  core_features: []
+  technology_stack:
+    languages:
+    - Bicep
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations:
+  - 'Security notes: - The MCP server has no public IP or public ingress — APIM is the only external entry point'
+  - 'Security notes: - All secrets are stored in Key Vault; the MCP server accesses them via Managed Identity at
+    runtime'
+  - 'Security notes: - APIM validates Entra ID JWT tokens before any request reaches the MCP server'
+  - 'Security notes: - Rate limiting is enforced at APIM (100 requests/minute per client IP by default — adjust
+    in the policy)'
+  - 'Security notes: - Key Vault network ACLs deny all public access; only the MCP subnet has access'
+  - 'Security notes: - Log Analytics retains 30 days of logs by default — increase retentionInDays for compliance
+    requirements'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Production-MCP-Agent-Architecture-on-Azure/blob/main/README.md
+  path: README.md
+  blob_sha: 4974625723b7140ba8321d42ad0bc9a7fa3ef273
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Bicep: 13832
+- type: Git tree
+  status: captured
+  sha: 821690df0b422ba18af0b27478a3ae372f5311d0
+  truncated: false

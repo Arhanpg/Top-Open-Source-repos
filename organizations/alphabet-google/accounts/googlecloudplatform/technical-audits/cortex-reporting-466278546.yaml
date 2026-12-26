@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T08:54:51+00:00'
+evidence_fingerprint: 66c7ad08e9c1b4dd0c2f9ed0a0517a9fda15def391fc0c7f531b73f306880998
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cortex-reporting
+  repository_id: 466278546
+  url: https://github.com/GoogleCloudPlatform/cortex-reporting
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-27T17:23:48Z'
+  stars: 36
+  readme_url: https://github.com/GoogleCloudPlatform/cortex-reporting/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a7e98dc5bbca974a62e540f9e428c3524dd008e4
+  manifest_paths: []
+  source_files_inspected:
+  - common/__init__.py
+  - common/annotations_loader.py
+  - common/create_test_harness.py
+  - common/init_deployment_config.py
+  repository_tree:
+    status: captured
+    sha: 8e6b2d2da6c873fe5be3379bc5c59155e0ce0425
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**IMPORTANT: This README file is obsolete and no longer receives updates.** For the most current and
+    reliable information, refer to the new documentation at Google Cloud Cortex Framework Overview.'
+  why_used: '**IMPORTANT: This README file is obsolete and no longer receives updates.** For the most current and
+    reliable information, refer to the new documentation at Google Cloud Cortex Framework Overview.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Jinja
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: common/__init__.py,
+    common/annotations_loader.py, common/create_test_harness.py, common/init_deployment_config.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cortex-reporting/blob/main/README.md
+  path: README.md
+  blob_sha: a7e98dc5bbca974a62e540f9e428c3524dd008e4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 249610
+    Shell: 7308
+    Jinja: 3763
+- type: Git tree
+  status: captured
+  sha: 8e6b2d2da6c873fe5be3379bc5c59155e0ce0425
+  truncated: false
+- type: source_file
+  path: common/__init__.py
+  blob_sha: 5678014ca9551f37d1c6db5d2859775e15cd6b54
+  retrieved: true
+- type: source_file
+  path: common/annotations_loader.py
+  blob_sha: 5f0dc8fd1fb7af0268bbc51956ebe3fa4c202856
+  retrieved: true
+- type: source_file
+  path: common/create_test_harness.py
+  blob_sha: e6b81df525e56faf784ca50ed516a7d9bae00c12
+  retrieved: true
+- type: source_file
+  path: common/init_deployment_config.py
+  blob_sha: 9de0bfc262cf288414881e805002812f1f814b05
+  retrieved: true

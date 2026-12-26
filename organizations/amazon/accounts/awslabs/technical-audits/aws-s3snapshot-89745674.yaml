@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:03:39+00:00'
+evidence_fingerprint: abb3e796b183c6a6d0f0143aa6ff901e24ddb8aa88186a971fe834700b642cbc
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-s3snapshot
+  repository_id: 89745674
+  url: https://github.com/awslabs/aws-s3snapshot
+  description: S3 Snapshot script to run from command-line or scheduled in Lambda.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-05-07T20:10:26Z'
+  stars: 27
+  readme_url: https://github.com/awslabs/aws-s3snapshot/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c7c0703ba25d60618152d10ea4ecac6adbdd37d9
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - s3snapshot/cli.py
+  - build.sh
+  - lambda_handler.py
+  - s3snapshot/__init__.py
+  repository_tree:
+    status: captured
+    sha: 8e3ae1a08a779bc82b48d0563596bf14113685a4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: pip install s3snapshot-X.Y.Z.tar.gz
+  why_used: S3 Snapshot script to run from command-line or scheduled in Lambda.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: s3snapshot/cli.py,
+    build.sh, lambda_handler.py, s3snapshot/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-s3snapshot/blob/master/README.md
+  path: README.md
+  blob_sha: c7c0703ba25d60618152d10ea4ecac6adbdd37d9
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 5511982f2618d703378aeda7277f943ff5d1a3d9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 25647
+    Shell: 2432
+- type: Git tree
+  status: captured
+  sha: 8e3ae1a08a779bc82b48d0563596bf14113685a4
+  truncated: false
+- type: source_file
+  path: s3snapshot/cli.py
+  blob_sha: 9c08a9528039087b7cbf46bac8c1ade698939b52
+  retrieved: true
+- type: source_file
+  path: build.sh
+  blob_sha: 5052c9b32af4763b2e4fd808c4611087b8996252
+  retrieved: true
+- type: source_file
+  path: lambda_handler.py
+  blob_sha: c670d4c851241d4390ca61df1ebf4c9b913daecb
+  retrieved: true
+- type: source_file
+  path: s3snapshot/__init__.py
+  blob_sha: 6de7e42d0f3f9c8e890af19d96a6b659d8c86bd9
+  retrieved: true

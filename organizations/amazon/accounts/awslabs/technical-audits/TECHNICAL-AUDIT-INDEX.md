@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-26T00:45:40+00:00
+Updated: 2026-12-26T09:17:43+00:00
 
 ## Status counts
 
-- evidence_only: 441
+- evidence_only: 463
 
 ## Repository dossiers
 
@@ -419,6 +419,28 @@ Updated: 2026-12-26T00:45:40+00:00
 | aws-oracle-to-oracle-object-postmigration-sanity-561255816 | evidence_only | [aws-oracle-to-oracle-object-postmigration-sanity-561255816.md](aws-oracle-to-oracle-object-postmigration-sanity-561255816.md) | [aws-oracle-to-oracle-object-postmigration-sanity-561255816.yaml](aws-oracle-to-oracle-object-postmigration-sanity-561255816.yaml) |
 | aws-orbit-workbench-302433568 | evidence_only | [aws-orbit-workbench-302433568.md](aws-orbit-workbench-302433568.md) | [aws-orbit-workbench-302433568.yaml](aws-orbit-workbench-302433568.yaml) |
 | aws-parallelcluster-pipeline-gatk-quick-start-217611704 | evidence_only | [aws-parallelcluster-pipeline-gatk-quick-start-217611704.md](aws-parallelcluster-pipeline-gatk-quick-start-217611704.md) | [aws-parallelcluster-pipeline-gatk-quick-start-217611704.yaml](aws-parallelcluster-pipeline-gatk-quick-start-217611704.yaml) |
+| aws-postgresql-jdbc-344971526 | evidence_only | [aws-postgresql-jdbc-344971526.md](aws-postgresql-jdbc-344971526.md) | [aws-postgresql-jdbc-344971526.yaml](aws-postgresql-jdbc-344971526.yaml) |
+| aws-powershell-extensions-121475787 | evidence_only | [aws-powershell-extensions-121475787.md](aws-powershell-extensions-121475787.md) | [aws-powershell-extensions-121475787.yaml](aws-powershell-extensions-121475787.yaml) |
+| aws-proton-plugins-for-backstage-472925237 | evidence_only | [aws-proton-plugins-for-backstage-472925237.md](aws-proton-plugins-for-backstage-472925237.md) | [aws-proton-plugins-for-backstage-472925237.yaml](aws-proton-plugins-for-backstage-472925237.yaml) |
+| aws-rails-provisioner-196289604 | evidence_only | [aws-rails-provisioner-196289604.md](aws-rails-provisioner-196289604.md) | [aws-rails-provisioner-196289604.yaml](aws-rails-provisioner-196289604.yaml) |
+| aws-rds-indexmaintenance-job-example-558554216 | evidence_only | [aws-rds-indexmaintenance-job-example-558554216.md](aws-rds-indexmaintenance-job-example-558554216.md) | [aws-rds-indexmaintenance-job-example-558554216.yaml](aws-rds-indexmaintenance-job-example-558554216.yaml) |
+| aws-refarch-cross-account-pipeline-91381430 | evidence_only | [aws-refarch-cross-account-pipeline-91381430.md](aws-refarch-cross-account-pipeline-91381430.md) | [aws-refarch-cross-account-pipeline-91381430.yaml](aws-refarch-cross-account-pipeline-91381430.yaml) |
+| aws-repository-status-monitor-288562395 | evidence_only | [aws-repository-status-monitor-288562395.md](aws-repository-status-monitor-288562395.md) | [aws-repository-status-monitor-288562395.yaml](aws-repository-status-monitor-288562395.yaml) |
+| aws-reserved-instance-expiration-notification-186068363 | evidence_only | [aws-reserved-instance-expiration-notification-186068363.md](aws-reserved-instance-expiration-notification-186068363.md) | [aws-reserved-instance-expiration-notification-186068363.yaml](aws-reserved-instance-expiration-notification-186068363.yaml) |
+| aws-ros-client-library-microcontrollers-154869467 | evidence_only | [aws-ros-client-library-microcontrollers-154869467.md](aws-ros-client-library-microcontrollers-154869467.md) | [aws-ros-client-library-microcontrollers-154869467.yaml](aws-ros-client-library-microcontrollers-154869467.yaml) |
+| aws-s3-transfer-manager-rs-829445267 | evidence_only | [aws-s3-transfer-manager-rs-829445267.md](aws-s3-transfer-manager-rs-829445267.md) | [aws-s3-transfer-manager-rs-829445267.yaml](aws-s3-transfer-manager-rs-829445267.yaml) |
+| aws-s3snapshot-89745674 | evidence_only | [aws-s3snapshot-89745674.md](aws-s3snapshot-89745674.md) | [aws-s3snapshot-89745674.yaml](aws-s3snapshot-89745674.yaml) |
+| aws-saas-boost-357358127 | evidence_only | [aws-saas-boost-357358127.md](aws-saas-boost-357358127.md) | [aws-saas-boost-357358127.yaml](aws-saas-boost-357358127.yaml) |
+| aws-sagemaker-emr-tutorial-132794577 | evidence_only | [aws-sagemaker-emr-tutorial-132794577.md](aws-sagemaker-emr-tutorial-132794577.md) | [aws-sagemaker-emr-tutorial-132794577.yaml](aws-sagemaker-emr-tutorial-132794577.yaml) |
+| aws-sam-codebuild-ci-207398266 | evidence_only | [aws-sam-codebuild-ci-207398266.md](aws-sam-codebuild-ci-207398266.md) | [aws-sam-codebuild-ci-207398266.yaml](aws-sam-codebuild-ci-207398266.yaml) |
+| aws-sam-codepipeline-cd-206383640 | evidence_only | [aws-sam-codepipeline-cd-206383640.md](aws-sam-codepipeline-cd-206383640.md) | [aws-sam-codepipeline-cd-206383640.yaml](aws-sam-codepipeline-cd-206383640.yaml) |
+| aws-sap-automation-654623002 | evidence_only | [aws-sap-automation-654623002.md](aws-sap-automation-654623002.md) | [aws-sap-automation-654623002.yaml](aws-sap-automation-654623002.yaml) |
+| aws-sdk-android-samples-11980431 | evidence_only | [aws-sdk-android-samples-11980431.md](aws-sdk-android-samples-11980431.md) | [aws-sdk-android-samples-11980431.yaml](aws-sdk-android-samples-11980431.yaml) |
+| aws-sdk-api-changes-239785293 | evidence_only | [aws-sdk-api-changes-239785293.md](aws-sdk-api-changes-239785293.md) | [aws-sdk-api-changes-239785293.yaml](aws-sdk-api-changes-239785293.yaml) |
+| aws-sdk-ios-samples-28098764 | evidence_only | [aws-sdk-ios-samples-28098764.md](aws-sdk-ios-samples-28098764.md) | [aws-sdk-ios-samples-28098764.yaml](aws-sdk-ios-samples-28098764.yaml) |
+| aws-sdk-js-find-v2-1116601714 | evidence_only | [aws-sdk-js-find-v2-1116601714.md](aws-sdk-js-find-v2-1116601714.md) | [aws-sdk-js-find-v2-1116601714.yaml](aws-sdk-js-find-v2-1116601714.yaml) |
+| aws-sdk-net-samples-39041757 | evidence_only | [aws-sdk-net-samples-39041757.md](aws-sdk-net-samples-39041757.md) | [aws-sdk-net-samples-39041757.yaml](aws-sdk-net-samples-39041757.yaml) |
+| aws-sdk-php-resources-27793122 | evidence_only | [aws-sdk-php-resources-27793122.md](aws-sdk-php-resources-27793122.md) | [aws-sdk-php-resources-27793122.yaml](aws-sdk-php-resources-27793122.yaml) |
 | awscodepipeline-jenkins-awscodedeploy-windows-38643531 | evidence_only | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.md](awscodepipeline-jenkins-awscodedeploy-windows-38643531.md) | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml](awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml) |
 | chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204 | evidence_only | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md) | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml) |
 | clear-1200842024 | evidence_only | [clear-1200842024.md](clear-1200842024.md) | [clear-1200842024.yaml](clear-1200842024.yaml) |

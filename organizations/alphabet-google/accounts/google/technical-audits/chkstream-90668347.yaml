@@ -1,0 +1,133 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:13:56+00:00'
+evidence_fingerprint: 892e5076fe6fef92bcb98dabbd5f5080b7afa0df9346af2df897f6fd804d8cb2
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/chkstream
+  repository_id: 90668347
+  url: https://github.com/google/chkstream
+  description: Checked exception support in Java 8 streams via decorator.
+  default_branch: master
+  license_spdx: GPL-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-05-09T06:45:04Z'
+  stars: 19
+  readme_url: https://github.com/google/chkstream/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 8e9a5e40fec919a7cd60fd48df47e1bbe13377c8
+  manifest_paths:
+  - build.gradle
+  - third_party/openjdk/common/build.gradle
+  - third_party/openjdk/java8/build.gradle
+  - third_party/openjdk/streamsupport/build.gradle
+  source_files_inspected:
+  - genlib/gen.py
+  - genlib/mako_template.py
+  repository_tree:
+    status: captured
+    sha: e2460ec0b203158fb787e1a96e2474a020b48053
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Checked Exception Streams** (ChkStreams) adds checked exception support to the Java 8 Stream API.'
+  why_used: Checked exception support in Java 8 streams via decorator.
+  core_features:
+  - name: Adds checked exception support to the familiar Streams API!
+    description: Adds checked exception support to the familiar Streams API!
+    evidence:
+    - README.md#Features
+  - name: Exceptions are enforced by the compiler in the usual way, and need only be
+    description: Exceptions are enforced by the compiler in the usual way, and need only be
+    evidence:
+    - README.md#Features
+  - name: Can be converted to/from regular Java Streams (See ChkStreams#of(Stream)
+    description: Can be converted to/from regular Java Streams (See ChkStreams#of(Stream)
+    evidence:
+    - README.md#Features
+  - name: All primitive specializations of Stream are supported without boxing (See
+    description: All primitive specializations of Stream are supported without boxing (See
+    evidence:
+    - README.md#Features
+  - name: (Optional) support for the
+    description: (Optional) support for the
+    evidence:
+    - README.md#Features
+  - name: May cause you to barf rainbows.
+    description: May cause you to barf rainbows.
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: genlib/__init__.py,
+    genlib/gen.py, genlib/mako_template.py'
+  setup_and_usage:
+  - 'Usage: ChkStreams extends the existing Java 8 Stream API. To use it, simply:'
+  - 'Usage: 1. Wrap any Stream using ChkStreams.of(Stream) to get a ChkStream.'
+  - 'Usage: 2. Declare one or more checked exceptions by calling'
+  - 'Usage: ChkStream#canThrow(Exception), so that subsequent stream operations will'
+  - 'Usage: allow that Exception.'
+  - 'Usage: 3. Use the same Stream API you''re used to (except now your lambdas can throw the'
+  - 'Usage: declared exceptions!)'
+  - 'Usage: 4. Handle the checked exceptions in the usual way (catch or declare thrown) in'
+  limitations:
+  - 'Limitations: * A maximum of 5 checked exceptions may be added to a ChkStream.'
+  - 'Limitations: * No interfaces in common with Stream or between ChkStreams with different'
+  - 'Limitations: numbers of exceptions.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/chkstream/blob/master/README.md
+  path: README.md
+  blob_sha: 8e9a5e40fec919a7cd60fd48df47e1bbe13377c8
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 459c540b7b847bb7671d0b510f81ae2e81995f6a
+  retrieved: true
+- type: manifest
+  path: third_party/openjdk/common/build.gradle
+  blob_sha: a5a2ff6efa5acaaefb9d38ca91adb9b4b046c55b
+  retrieved: true
+- type: manifest
+  path: third_party/openjdk/java8/build.gradle
+  blob_sha: 2d9fdeadc36065c133219470395c37bd6ecec914
+  retrieved: true
+- type: manifest
+  path: third_party/openjdk/streamsupport/build.gradle
+  blob_sha: 2de8fe09fdaac3032a81106dd1d2cf6c8b3197db
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 5683
+- type: Git tree
+  status: captured
+  sha: e2460ec0b203158fb787e1a96e2474a020b48053
+  truncated: false
+- type: source_file
+  path: genlib/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: genlib/gen.py
+  blob_sha: 2dbad75f98e00f6de1a4916bd177ec172b925aee
+  retrieved: true
+- type: source_file
+  path: genlib/mako_template.py
+  blob_sha: fc27f80ed4ec00004642fe2ea3c623ff7e57d5c6
+  retrieved: true

@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T08:56:19+00:00'
+evidence_fingerprint: 9d82794e528d2069fbfa16d99fdb9bd29005d4390b75a7a42b768edaf993a19a
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-connect-with-bankid-integration
+  repository_id: 493192548
+  url: https://github.com/aws-samples/amazon-connect-with-bankid-integration
+  description: This code will set up a contact flow/IVR for real time authentication with Mobile BankID and can
+    be deployed in minutes.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-25T20:31:34Z'
+  stars: 7
+  readme_url: https://github.com/aws-samples/amazon-connect-with-bankid-integration/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 48e59877aec41f6728d0dd96e4eb586430ee1a08
+  manifest_paths:
+  - code/bankid-auth/requirements.txt
+  - code/deploy-contact-flow/requirements.txt
+  source_files_inspected:
+  - code/bankid-auth/lambda_function.py
+  - code/deploy-contact-flow/lambda_function.py
+  - get-latest-bankid-test-certificates.sh
+  repository_tree:
+    status: captured
+    sha: ae2ec036f9c0aa99c8ed0179f04bea59d8303921
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Securely identifying customers during an inbound call can be a legal requirement for many contact centers,
+    especially in the financial industry. BankID is by far the largest electronic identification system in Sweden,
+    with a current usage rate of 94% among smartphone users. With BankID, you get a stable and secure solution that
+    the vast majority of your customers already use and trust. With Amazon Connect, you can build high-quality omnichannel
+    voice and interactive chat experiences to support your customers from anywhere.
+  why_used: This code will set up a contact flow/IVR for real time authentication with Mobile BankID and can be
+    deployed in minutes.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - Jinja2
+    - MarkupSafe
+    - certifi
+    - cfnresponse
+    - charset-normalizer
+    - idna
+    - pybankid
+    - requests
+    - six
+    - urllib3
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: code/bankid-auth/lambda_function.py,
+    code/deploy-contact-flow/lambda_function.py, get-latest-bankid-test-certificates.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-connect-with-bankid-integration/blob/main/README.md
+  path: README.md
+  blob_sha: 48e59877aec41f6728d0dd96e4eb586430ee1a08
+  retrieved: true
+- type: manifest
+  path: code/bankid-auth/requirements.txt
+  blob_sha: 06507c3805fa0a5c44767959014d591c17ad3295
+  retrieved: true
+- type: manifest
+  path: code/deploy-contact-flow/requirements.txt
+  blob_sha: 1850bfd8b48c4418e3f8ab11725d4417685a4e81
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 6301
+    Shell: 1582
+- type: Git tree
+  status: captured
+  sha: ae2ec036f9c0aa99c8ed0179f04bea59d8303921
+  truncated: false
+- type: source_file
+  path: code/bankid-auth/lambda_function.py
+  blob_sha: cab33caf8c4b9541825904948760e31a76dedc81
+  retrieved: true
+- type: source_file
+  path: code/deploy-contact-flow/lambda_function.py
+  blob_sha: 40dcf43ae28ab47dd5960d3fda94ecbc3c05799a
+  retrieved: true
+- type: source_file
+  path: get-latest-bankid-test-certificates.sh
+  blob_sha: b5719ca86080a619cc527442f6680b19b1abf8e8
+  retrieved: true

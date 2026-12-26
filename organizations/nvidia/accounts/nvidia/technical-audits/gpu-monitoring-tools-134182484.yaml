@@ -1,0 +1,145 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:00:36+00:00'
+evidence_fingerprint: ae74f52728aa8e051c7fa2ed98a88d93ea273139dfb467767b94bd0e04c6db36
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/gpu-monitoring-tools
+  repository_id: 134182484
+  url: https://github.com/NVIDIA/gpu-monitoring-tools
+  description: 'Tools for monitoring NVIDIA GPUs on Linux '
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-11-02T12:55:46Z'
+  stars: 1070
+  readme_url: https://github.com/NVIDIA/gpu-monitoring-tools/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 5cdd9be6db80d833d0d7c7d2e36bef89d47b7506
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - pkg/Dockerfile
+  - pkg/go.mod
+  - bindings/go/dcgm/go.mod
+  - vendor/github.com/gorilla/mux/go.mod
+  source_files_inspected:
+  - pkg/main.go
+  - bindings/go/samples/dcgm/deviceInfo/main.go
+  - bindings/go/samples/dcgm/dmon/main.go
+  - bindings/go/samples/dcgm/health/main.go
+  repository_tree:
+    status: captured
+    sha: ad2a4e2e05f75c89cb311cf9d68261447838ced1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository has been deprecated with the underlying components moved to their own repositories as
+    noted below. The repository has also been archived; setting it to readonly.
+  why_used: Tools for monitoring NVIDIA GPUs on Linux
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Go
+    - Shell
+    - Makefile
+    - Mustache
+    - Dockerfile
+    - HCL
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/Masterminds/semver
+    - github.com/NVIDIA/gpu-monitoring-tools/bindings/go/dcgm
+    - github.com/gorilla/mux
+    - github.com/sirupsen/logrus
+    - github.com/stretchr/testify
+    - github.com/urfave/cli/v2
+    - google.golang.org/grpc
+    - k8s.io/kubelet
+    - k8s.io/kubernetes
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: pkg/main.go, bindings/go/samples/dcgm/deviceInfo/main.go,
+    bindings/go/samples/dcgm/dmon/main.go, bindings/go/samples/dcgm/health/main.go'
+  setup_and_usage:
+  - 'Quickstart: To gather metrics on a GPU node, simply start the dcgm-exporter container:'
+  - 'Quickstart: $ docker run -d --gpus all --rm -p 9400:9400 nvcr.io/nvidia/k8s/dcgm-exporter:2.0.13-2.1.2-ubuntu18.04'
+  - 'Quickstart: $ curl localhost:9400/metrics'
+  - 'Quickstart on Kubernetes: Note: Consider using the NVIDIA GPU Operator rather than DCGM-Exporter directly.'
+  - 'Quickstart on Kubernetes: Ensure you have already setup your cluster with the default runtime as NVIDIA.'
+  - 'Quickstart on Kubernetes: The recommended way to install DCGM-Exporter is to use the Helm chart:'
+  - 'Quickstart on Kubernetes: $ helm repo add gpu-helm-charts \'
+  - 'Quickstart on Kubernetes: https://nvidia.github.io/gpu-monitoring-tools/helm-charts'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/gpu-monitoring-tools/blob/master/README.md
+  path: README.md
+  blob_sha: 5cdd9be6db80d833d0d7c7d2e36bef89d47b7506
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: e3a8020de1d25aafb227299b8245b8015de5865a
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 10ddb3a550194d29b8c3b2c6c376dfd03c1a2e6f
+  retrieved: true
+- type: manifest
+  path: pkg/Dockerfile
+  blob_sha: e217c07b00e1d92f5bdcd0527df02877afcc2b26
+  retrieved: true
+- type: manifest
+  path: pkg/go.mod
+  blob_sha: 4d90fc70e90a59b1e984b36fb7cad1eaaf3c3362
+  retrieved: true
+- type: manifest
+  path: bindings/go/dcgm/go.mod
+  blob_sha: 6da14c2442d8393418290a213f77df5123d5aa30
+  retrieved: true
+- type: manifest
+  path: vendor/github.com/gorilla/mux/go.mod
+  blob_sha: df170a3994039cc1eec4706d616c9443a4c0dcc8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 705254
+    Go: 257661
+    Shell: 6956
+    Makefile: 3037
+    Mustache: 1907
+    Dockerfile: 567
+    HCL: 113
+- type: Git tree
+  status: captured
+  sha: ad2a4e2e05f75c89cb311cf9d68261447838ced1
+  truncated: false
+- type: source_file
+  path: pkg/main.go
+  blob_sha: 44d6a8e2e7ac7833fe2f26c569e3b65e65506caf
+  retrieved: true
+- type: source_file
+  path: bindings/go/samples/dcgm/deviceInfo/main.go
+  blob_sha: 29d5941d0580f5ca18c7816e9ee8c0b68f727f6c
+  retrieved: true
+- type: source_file
+  path: bindings/go/samples/dcgm/dmon/main.go
+  blob_sha: 3ea99df5bb26b35d8e47edaff1b3bd2aa846e298
+  retrieved: true
+- type: source_file
+  path: bindings/go/samples/dcgm/health/main.go
+  blob_sha: 2d57d98687296bb7af2dfe9c2789ee93b137ec77
+  retrieved: true

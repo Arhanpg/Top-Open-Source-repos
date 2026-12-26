@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:10:44+00:00'
+evidence_fingerprint: 920549faf79ca5773b71d9e5025fe11b397148ff6601fe7bc4dd5e68bb184496
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-devops-guru-rds
+  repository_id: 474037487
+  url: https://github.com/aws-samples/amazon-devops-guru-rds
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-04-04T19:41:08Z'
+  stars: 3
+  readme_url: https://github.com/aws-samples/amazon-devops-guru-rds/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 259d36c8d82655f6ea3f9eef343843b9f1a88d34
+  manifest_paths: []
+  source_files_inspected:
+  - scripts/batch_autocommit.py
+  - scripts/connect.sh
+  - scripts/ct.py
+  - scripts/locking_scenario.py
+  repository_tree:
+    status: captured
+    sha: de9d7076487feb76fd32de2e10d10090441643eb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains CloudFromation template, some scripts and guidance how to use these resources
+    on your own for creating and exploring DevOps Guru insights.
+  why_used: This repository contains CloudFromation template, some scripts and guidance how to use these resources
+    on your own for creating and exploring DevOps Guru insights.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/batch_autocommit.py,
+    scripts/connect.sh, scripts/ct.py, scripts/locking_scenario.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-devops-guru-rds/blob/main/README.md
+  path: README.md
+  blob_sha: 259d36c8d82655f6ea3f9eef343843b9f1a88d34
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 5261
+    Shell: 4079
+- type: Git tree
+  status: captured
+  sha: de9d7076487feb76fd32de2e10d10090441643eb
+  truncated: false
+- type: source_file
+  path: scripts/batch_autocommit.py
+  blob_sha: 6a3fde3262b9a204c39693f197c23f523adb4446
+  retrieved: true
+- type: source_file
+  path: scripts/connect.sh
+  blob_sha: be59fbbab4e657f15c9d56efa34a89816bf47c5d
+  retrieved: true
+- type: source_file
+  path: scripts/ct.py
+  blob_sha: 89dae53dcfc1766c202b04ac0c188c24f8994cd4
+  retrieved: true
+- type: source_file
+  path: scripts/locking_scenario.py
+  blob_sha: 69e519b8c28dec381bf3f1cfbf451cf513b7d0d4
+  retrieved: true

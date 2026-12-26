@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:03:07+00:00'
+evidence_fingerprint: a64998dea012421db7add1fc1e748453cc921edd356b04189c73949feed2a322
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/chatbase-node
+  repository_id: 90279413
+  url: https://github.com/google/chatbase-node
+  description: Quickly integrate your Node.js chatbot with Chatbase Analytics
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-02-24T17:36:02Z'
+  stars: 79
+  readme_url: https://github.com/google/chatbase-node/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 35c6ae8b3aa89d7cad41029bcb382036f4a8945d
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - index.js
+  - lib/ApplicationInterface.js
+  - lib/logger.js
+  - lib/MessageFactory.js
+  repository_tree:
+    status: captured
+    sha: 6f0bdd3a1fbb1a47cedabbe4ad6f4b7f1a02c424
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> This is not an official Google Product'
+  why_used: Quickly integrate your Node.js chatbot with Chatbase Analytics
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - ava
+    - debug
+    - eslint
+    - got
+    - lodash.every
+    - lodash.has
+    - lodash.isboolean
+    - lodash.isempty
+    - lodash.isfunction
+    - lodash.isnull
+    - lodash.isnumber
+    - lodash.isstring
+    - lodash.last
+    - lodash.merge
+    - lodash.omit
+    - lodash.omitby
+    - lodash.pick
+    - lodash.pickby
+    - lodash.transform
+    - nock
+    - nyc
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: index.js, lib/ApplicationInterface.js,
+    lib/logger.js, lib/MessageFactory.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/chatbase-node/blob/master/README.md
+  path: README.md
+  blob_sha: 35c6ae8b3aa89d7cad41029bcb382036f4a8945d
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 776785d352e797d828d70ba15691e9f178ccf302
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 137021
+- type: Git tree
+  status: captured
+  sha: 6f0bdd3a1fbb1a47cedabbe4ad6f4b7f1a02c424
+  truncated: false
+- type: source_file
+  path: index.js
+  blob_sha: aa0c0d9b78b8e3d8cf25102997bd7436db7fd0b0
+  retrieved: true
+- type: source_file
+  path: lib/ApplicationInterface.js
+  blob_sha: b0f3d9010a30243ddfae4e4b4b83b5327e04f56e
+  retrieved: true
+- type: source_file
+  path: lib/logger.js
+  blob_sha: 831a214a885777020588aa859d1f07bf03b4bb5d
+  retrieved: true
+- type: source_file
+  path: lib/MessageFactory.js
+  blob_sha: 79c193db388a07f08267e96e2426b7f4933b67b2
+  retrieved: true

@@ -1,0 +1,118 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:01:16+00:00'
+evidence_fingerprint: 90a583a1dc1eb0811d1a2683105ee3f7c13926f4f752ac9e1e1e94c25f158d64
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-ros-client-library-microcontrollers
+  repository_id: 154869467
+  url: https://github.com/awslabs/aws-ros-client-library-microcontrollers
+  description: A ROS Client Library targeted at microcontrollers that will connect to the ROS network using DDS-XRCE.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2018-11-07T21:59:25Z'
+  stars: 13
+  readme_url: https://github.com/awslabs/aws-ros-client-library-microcontrollers/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 6974da10ed0d32671a9d0c8caca89e3c9da76869
+  manifest_paths:
+  - rcluc/CMakeLists.txt
+  - rcluc/src/CMakeLists.txt
+  - rcluc/src/examples/CMakeLists.txt
+  - rcluc/src/rcluc/CMakeLists.txt
+  - rcluc/src/examples/HelloWorldMessage/CMakeLists.txt
+  - rcluc/src/examples/HelloWorldPublisher/CMakeLists.txt
+  source_files_inspected:
+  - rcluc/src/rcluc/rcluc.c
+  - rcluc/src/rcluc/rmwu_micrortps.c
+  - rcluc/include/rcluc/rcluc.h
+  - rcluc/include/rcluc/rcluc_default_configs.h
+  repository_tree:
+    status: captured
+    sha: 94c97b811019e6dd098ac93daaa4a897dc28ff6d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a ROS2 client for micro controllers. It strives to provide the same programming paradigms offered
+    by the ROS RCL interface while also taking into account the limitations on resource constrained devices. It
+    is meant to be a generic interface that can have the DDS/DDS-XRCE implementation swapped out underneath.
+  why_used: A ROS Client Library targeted at microcontrollers that will connect to the ROS network using DDS-XRCE.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: rcluc/src/rcluc/rcluc.c,
+    rcluc/src/rcluc/rmwu_micrortps.c, rcluc/include/rcluc/rcluc.h, rcluc/include/rcluc/rcluc_default_configs.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-ros-client-library-microcontrollers/blob/master/README.md
+  path: README.md
+  blob_sha: 6974da10ed0d32671a9d0c8caca89e3c9da76869
+  retrieved: true
+- type: manifest
+  path: rcluc/CMakeLists.txt
+  blob_sha: ccb19001b194be181f1d58239f1fa654ca6d677b
+  retrieved: true
+- type: manifest
+  path: rcluc/src/CMakeLists.txt
+  blob_sha: 3beb07c9df3790ff657bc5b3bbfa430aee30bb4e
+  retrieved: true
+- type: manifest
+  path: rcluc/src/examples/CMakeLists.txt
+  blob_sha: 06a86d7f881db51cc7644996bc5153b30d7523e8
+  retrieved: true
+- type: manifest
+  path: rcluc/src/rcluc/CMakeLists.txt
+  blob_sha: ba5d907db43c937dbea86efac26fbadc82273e7c
+  retrieved: true
+- type: manifest
+  path: rcluc/src/examples/HelloWorldMessage/CMakeLists.txt
+  blob_sha: b7db55d6077fe1027bc4b5d67fbb322128df4ff6
+  retrieved: true
+- type: manifest
+  path: rcluc/src/examples/HelloWorldPublisher/CMakeLists.txt
+  blob_sha: f528e9fe7b5394d4e6a73be57ebe50036be57b1f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 53735
+    CMake: 1737
+- type: Git tree
+  status: captured
+  sha: 94c97b811019e6dd098ac93daaa4a897dc28ff6d
+  truncated: false
+- type: source_file
+  path: rcluc/src/rcluc/rcluc.c
+  blob_sha: 0a38e64c5daa81e4b3d718d33d7055f7e76a8927
+  retrieved: true
+- type: source_file
+  path: rcluc/src/rcluc/rmwu_micrortps.c
+  blob_sha: aa897b8d967977dc9a1c7e442539fb05b6299a7b
+  retrieved: true
+- type: source_file
+  path: rcluc/include/rcluc/rcluc.h
+  blob_sha: aaa4e218a2b98deddffdb519106a3ed6144f7c46
+  retrieved: true
+- type: source_file
+  path: rcluc/include/rcluc/rcluc_default_configs.h
+  blob_sha: c20123d627c973b7d168c7526a2bdd9780672199
+  retrieved: true

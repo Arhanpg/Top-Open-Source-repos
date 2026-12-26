@@ -1,0 +1,160 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:14:05+00:00'
+evidence_fingerprint: a5b645f9f9f6e3eb6980a41eaac0d8ae8c858baa7604f75bd1fe3ad1281c9abb
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cymbal-eats
+  repository_id: 586998941
+  url: https://github.com/GoogleCloudPlatform/cymbal-eats
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-02T14:48:28Z'
+  stars: 35
+  readme_url: https://github.com/GoogleCloudPlatform/cymbal-eats/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b8a6133970adc7d7aebce765bd7ea8028d8cd348
+  manifest_paths:
+  - cleanup-service/Dockerfile
+  - customer-service/Dockerfile
+  - customer-service/pom.xml
+  - customer-ui/Dockerfile
+  - customer-ui/package.json
+  - employee-ui/package.json
+  source_files_inspected:
+  - customer-ui/src/router/index.js
+  - customer-ui/src/store/index.js
+  - customer-ui/src/utils/Server.js
+  - employee-ui/src/router/index.js
+  repository_tree:
+    status: captured
+    sha: 5854fc80abfa8737946c7f7c6c6515cbfbbf4c30
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: If you would like to learn more about Google Cloud serverless technologies, please send an email to esw-request@google.com
+    to request workshop delivery.
+  why_used: If you would like to learn more about Google Cloud serverless technologies, please send an email to
+    esw-request@google.com to request workshop delivery.
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - Shell
+    - JavaScript
+    - Vue
+    - Java
+    - Go Template
+    - Go
+    - Dockerfile
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - ${quarkus.platform.artifact-id}
+    - '@quasar/app'
+    - '@quasar/extras'
+    - '@quasar/quasar-app-extension-dotenv'
+    - '@vueuse/core'
+    - core-js
+    - customer-service
+    - firebase
+    - jib-maven-plugin
+    - jib-quarkus-extension-maven
+    - maven-compiler-plugin
+    - maven-failsafe-plugin
+    - maven-surefire-plugin
+    - quarkus-arc
+    - quarkus-container-image-jib
+    - quarkus-hibernate-orm-panache
+    - quarkus-jdbc-postgresql
+    - quarkus-junit5
+    - quarkus-maven-plugin
+    - quarkus-resteasy
+    - quarkus-resteasy-jsonb
+    - quasar
+    - rest-assured
+    - vue
+    - vue-router
+    - vuex
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: customer-ui/src/router/index.js,
+    customer-ui/src/store/index.js, customer-ui/src/utils/Server.js, employee-ui/src/router/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cymbal-eats/blob/main/README.md
+  path: README.md
+  blob_sha: b8a6133970adc7d7aebce765bd7ea8028d8cd348
+  retrieved: true
+- type: manifest
+  path: cleanup-service/Dockerfile
+  blob_sha: 3444ea3a7e547fa9e9407e533b868c590142c33f
+  retrieved: true
+- type: manifest
+  path: customer-service/Dockerfile
+  blob_sha: 17eda3ebcb4187ca29ab9e5cf9a3e45e9c8cfa5b
+  retrieved: true
+- type: manifest
+  path: customer-service/pom.xml
+  blob_sha: cf87a705b2c044b838b692c9d79b4c3d8dca8ae7
+  retrieved: true
+- type: manifest
+  path: customer-ui/Dockerfile
+  blob_sha: edc34aa31fe877f42596cf7b22374c99861b256a
+  retrieved: true
+- type: manifest
+  path: customer-ui/package.json
+  blob_sha: f6028ff0639a21ac6c831f1411429519fb2b63e8
+  retrieved: true
+- type: manifest
+  path: employee-ui/package.json
+  blob_sha: cee602e9a1beffd9bf1c83e6559bb8c5355fdf02
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 587601
+    Shell: 65145
+    JavaScript: 56388
+    Vue: 41692
+    Java: 10975
+    Go Template: 10816
+    Go: 10522
+    Dockerfile: 4607
+    CSS: 1236
+- type: Git tree
+  status: captured
+  sha: 5854fc80abfa8737946c7f7c6c6515cbfbbf4c30
+  truncated: false
+- type: source_file
+  path: customer-ui/src/router/index.js
+  blob_sha: d3ea4d5bd23a1fde916e879b2c9054e503cee54f
+  retrieved: true
+- type: source_file
+  path: customer-ui/src/store/index.js
+  blob_sha: 5dc418be9c5f29ff9e7ade9fe961ea3cf7dcce57
+  retrieved: true
+- type: source_file
+  path: customer-ui/src/utils/Server.js
+  blob_sha: 92a2b53bfd348b75a06277e31a5ac2b4d3f37b4c
+  retrieved: true
+- type: source_file
+  path: employee-ui/src/router/index.js
+  blob_sha: d3ea4d5bd23a1fde916e879b2c9054e503cee54f
+  retrieved: true

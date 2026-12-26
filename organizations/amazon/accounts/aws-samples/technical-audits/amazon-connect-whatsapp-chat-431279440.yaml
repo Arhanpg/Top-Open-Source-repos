@@ -1,0 +1,125 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T08:51:32+00:00'
+evidence_fingerprint: 6b7a46eee6f88f00e86cccbd158967fde2d541fd3b432f368bc34a8252800161
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-connect-whatsapp-chat
+  repository_id: 431279440
+  url: https://github.com/aws-samples/amazon-connect-whatsapp-chat
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-11-27T16:05:54Z'
+  stars: 15
+  readme_url: https://github.com/aws-samples/amazon-connect-whatsapp-chat/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c0f8d5334aeb08413bf3b9416d3bcb66055558ec
+  manifest_paths:
+  - callback-dial/requirements.txt
+  - cloudapi-processExternal/requirements.txt
+  - dependencies/requirements.txt
+  - getAvailableAgents/requirements.txt
+  - healthcheck/requirements.txt
+  - processConnectMessage/requirements.txt
+  source_files_inspected:
+  - callback-dial/lambda_function.py
+  - cloudapi-processExternal/lambda_function.py
+  - getAvailableAgents/lambda_function.py
+  - healthcheck/lambda_function.py
+  repository_tree:
+    status: captured
+    sha: cfdcf50bd6cab137251946582c310e8368c87fd5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project contains source code and supporting files for supporting whatsapp chat direct integration
+    using WhatsApp's Cloud API (using API V.14)or Twilio as message broker. Conversations can be escalated from
+    chat to voice.
+  why_used: This project contains source code and supporting files for supporting whatsapp chat direct integration
+    using WhatsApp's Cloud API (using API V.14)or Twilio as message broker. Conversations can be escalated from
+    chat to voice.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - requests
+    - twilio
+    - urllib3
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: callback-dial/lambda_function.py,
+    cloudapi-processExternal/lambda_function.py, getAvailableAgents/lambda_function.py, healthcheck/lambda_function.py'
+  setup_and_usage:
+  - 'Usage: 1. Initiate conversations from whatsapp using the designated number (for instance the sandbox defined
+    one).'
+  - 'Usage: 2. Messages will be converted to Amazon Connect chat messages and placed on the associated queue.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-connect-whatsapp-chat/blob/main/README.md
+  path: README.md
+  blob_sha: c0f8d5334aeb08413bf3b9416d3bcb66055558ec
+  retrieved: true
+- type: manifest
+  path: callback-dial/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: cloudapi-processExternal/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: dependencies/requirements.txt
+  blob_sha: 300aa05fbb3cf205b73072424c4e9b8feaf31ae9
+  retrieved: true
+- type: manifest
+  path: getAvailableAgents/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: healthcheck/requirements.txt
+  blob_sha: 1e2071a390f695ed55582558b038fdd9b66e44e1
+  retrieved: true
+- type: manifest
+  path: processConnectMessage/requirements.txt
+  blob_sha: ed26b4caba5dee080fce9873ae73edf2c1745391
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 50416
+- type: Git tree
+  status: captured
+  sha: cfdcf50bd6cab137251946582c310e8368c87fd5
+  truncated: false
+- type: source_file
+  path: callback-dial/lambda_function.py
+  blob_sha: 5ebce5780293e12a9000d7b667401565358240a0
+  retrieved: true
+- type: source_file
+  path: cloudapi-processExternal/lambda_function.py
+  blob_sha: 2193789b6c07e2a90ee963836733d21871e18ccf
+  retrieved: true
+- type: source_file
+  path: getAvailableAgents/lambda_function.py
+  blob_sha: ad788308d206a0dbc98fdf8e913fa454adee14eb
+  retrieved: true
+- type: source_file
+  path: healthcheck/lambda_function.py
+  blob_sha: bdf9b1e417a8c1d9e22a261953974dad82f52d08
+  retrieved: true

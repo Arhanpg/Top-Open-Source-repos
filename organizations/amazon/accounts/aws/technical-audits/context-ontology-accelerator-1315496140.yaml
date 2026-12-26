@@ -1,0 +1,168 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T08:55:00+00:00'
+evidence_fingerprint: 09d2c0a919b03727af614a9d247c48baa95744b1d1666d731a5a5c0eef5cb5de
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/context-ontology-accelerator
+  repository_id: 1315496140
+  url: https://github.com/aws/context-ontology-accelerator
+  description: An open-source, ontology-based semantic context accelerator that enables AI agents to make more accurate,
+    consistent, and explainable decisions.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-19T01:57:48Z'
+  stars: 1510
+  readme_url: https://github.com/aws/context-ontology-accelerator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4d8283e4bb4db6f5ef2f057eedfff24fe55303a1
+  manifest_paths:
+  - Makefile
+  - package.json
+  - pyproject.toml
+  - connectors/package.json
+  - connectors/pom.xml
+  - external-docs/package.json
+  source_files_inspected:
+  - coa-ai/workflow-agents/src/coa_workflow_agents/__main__.py
+  - coa-ai/workflow-agents/src/coa_workflow_agents/server.py
+  - connectors/cdk-toolkit/src/index.ts
+  - external-docs/src/pages/index.ts
+  repository_tree:
+    status: captured
+    sha: 626789ba951090f5f2cbe474f757ec2169ecb295
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: An open-source semantic context layer for AWS that combines knowledge graphs, formal ontologies, and
+    rule-based systems with modern AI — enabling agents to retrieve context, validate it against business logic,
+    and determine correct actions.
+  why_used: An open-source, ontology-based semantic context accelerator that enables AI agents to make more accurate,
+    consistent, and explainable decisions.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - Java
+    - Smithy
+    - Shell
+    - JavaScript
+    - Dockerfile
+    - Makefile
+    - CSS
+    - Cedar
+    - HTML
+    - Lua
+    - TeX
+    frameworks_and_libraries: []
+    dependencies:
+    - '@scalar/api-reference-react'
+    - '@tailwindcss/vite'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@vitejs/plugin-react'
+    - aws-athena-federation-sdk
+    - coa-connector-toolkit
+    - connectors
+    - guava
+    - jackson-bom
+    - junit-jupiter
+    - maven-enforcer-plugin
+    - maven-shade-plugin
+    - maven-surefire-plugin
+    - mermaid
+    - nx
+    - pnpm
+    - react
+    - react-dom
+    - react-markdown
+    - remark-gfm
+    - tailwindcss
+    - typescript
+    - vite
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Maven project manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: coa-ai/workflow-agents/src/coa_workflow_agents/__main__.py,
+    coa-ai/workflow-agents/src/coa_workflow_agents/server.py, connectors/cdk-toolkit/src/index.ts, external-docs/src/pages/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/context-ontology-accelerator/blob/main/README.md
+  path: README.md
+  blob_sha: 4d8283e4bb4db6f5ef2f057eedfff24fe55303a1
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: cce45e9a6115b97fab4b21ed9de766c9dfecdf90
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 55c76c29bed932d62586dbd73e5e8f8356b06baf
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 40abc81885006efef8652cb7a7ddd690b952538f
+  retrieved: true
+- type: manifest
+  path: connectors/package.json
+  blob_sha: 530487467b874ab45d98a8de0d739b64d8adaa81
+  retrieved: true
+- type: manifest
+  path: connectors/pom.xml
+  blob_sha: 0ab5a516dc73ba86cfe27bd22c097ce2dacc7b05
+  retrieved: true
+- type: manifest
+  path: external-docs/package.json
+  blob_sha: 778b37baf8b6ea707ecb456df87f1416bb247482
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 33288553
+    TypeScript: 9011018
+    Java: 768514
+    Smithy: 679596
+    Shell: 316482
+    JavaScript: 48402
+    Dockerfile: 34991
+    Makefile: 15828
+    CSS: 15804
+    Cedar: 9055
+    HTML: 1250
+    Lua: 1133
+    TeX: 848
+- type: Git tree
+  status: captured
+  sha: 626789ba951090f5f2cbe474f757ec2169ecb295
+  truncated: false
+- type: source_file
+  path: coa-ai/workflow-agents/src/coa_workflow_agents/__main__.py
+  blob_sha: cc178477267fab107825eccd556139a5e92748d8
+  retrieved: true
+- type: source_file
+  path: coa-ai/workflow-agents/src/coa_workflow_agents/server.py
+  blob_sha: 11ae5209f0c47c5902b2f663006968dfeaf21f25
+  retrieved: true
+- type: source_file
+  path: connectors/cdk-toolkit/src/index.ts
+  blob_sha: dbf79e86a124d18b4bbb998d325a15c159541f2c
+  retrieved: true
+- type: source_file
+  path: external-docs/src/pages/index.ts
+  blob_sha: 2008800fd886563298599a1966c22b25f49b9eb9
+  retrieved: true

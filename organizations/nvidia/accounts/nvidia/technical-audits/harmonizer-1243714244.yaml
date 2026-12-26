@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:16:12+00:00'
+evidence_fingerprint: 52ed77f8488c890db64e24c7793d6a85f6af27bc8d950bb46f096fb0cc014589
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/harmonizer
+  repository_id: 1243714244
+  url: https://github.com/NVIDIA/harmonizer
+  description: NVIDIA Harmonizer enhances Omniverse NuRec renderings through artifact correction and temporally
+    consistent appearance and lighting harmonization.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-26T10:14:50Z'
+  stars: 116
+  readme_url: https://github.com/NVIDIA/harmonizer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b90863912668d757f9c3a977cc6668ab8416fbd9
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - src/evaluate_test_dataset.py
+  - src/inference_exported_model.py
+  - src/inference_pix2pix_turbo_harmonizer.py
+  - src/inference_pretrained_model.py
+  repository_tree:
+    status: captured
+    sha: 12a304f9663070293b225a20a9df1af3853917fb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Harmonizer: Bridging Neural Reconstruction and Photorealistic Simulation with Online Diffusion Enhancer**
+    Yuxuan Zhang*, Katarína Tóthová*, Zian Wang, Kangxue Yin, Haithem Turki, Riccardo de Lutio, Yen-Yu Chang, Or
+    Litany, Sanja Fidler, Zan Gojcic _(* equal contribution)_ CVPR 2026 Project Page | Paper'
+  why_used: NVIDIA Harmonizer enhances Omniverse NuRec renderings through artifact correction and temporally consistent
+    appearance and lighting harmonization.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - lpips
+    - natsort
+    - vision-aided-loss
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/evaluate_test_dataset.py,
+    src/inference_exported_model.py, src/inference_pix2pix_turbo_harmonizer.py, src/inference_pretrained_model.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/harmonizer/blob/main/README.md
+  path: README.md
+  blob_sha: b90863912668d757f9c3a977cc6668ab8416fbd9
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: dd3dfcaa805c97f3dcf47137c1a198dfe745402d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 326811
+    Shell: 11370
+- type: Git tree
+  status: captured
+  sha: 12a304f9663070293b225a20a9df1af3853917fb
+  truncated: false
+- type: source_file
+  path: src/evaluate_test_dataset.py
+  blob_sha: 8423189a4877fe0c0e7afe056f6165ca98ebc18b
+  retrieved: true
+- type: source_file
+  path: src/inference_exported_model.py
+  blob_sha: 591f9896ccdcf26cb1359a5f3f5b8117ea48985c
+  retrieved: true
+- type: source_file
+  path: src/inference_pix2pix_turbo_harmonizer.py
+  blob_sha: 9268f6e6aa4776e6f44ff897db6acdae52962ce9
+  retrieved: true
+- type: source_file
+  path: src/inference_pretrained_model.py
+  blob_sha: 410ccce5c755c9cbd46c6147d54a69256a7c1991
+  retrieved: true

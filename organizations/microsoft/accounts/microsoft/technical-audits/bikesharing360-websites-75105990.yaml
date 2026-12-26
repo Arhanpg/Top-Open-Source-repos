@@ -1,0 +1,143 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:01:32+00:00'
+evidence_fingerprint: e67924ccb55f918abb34fa72e8ae45edb9ee0a65121f988e9edd6847964c711b
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BikeSharing360_Websites
+  repository_id: 75105990
+  url: https://github.com/microsoft/BikeSharing360_Websites
+  description: BikeSharing360 Demo Apps Websites
+  default_branch: master
+  license_spdx: MPL-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-17T17:36:24Z'
+  stars: 111
+  readme_url: https://github.com/microsoft/BikeSharing360_Websites/blob/master/README.md
+  readme_path: README.md
+  readme_sha: af35fd065cb255531cd2a4fa7c038589025f231d
+  manifest_paths:
+  - PrivateWebSite/src/BikeSharing_Private_Web_Site/package.json
+  - PublicWeb/src/BikeSharing.Web/package.json
+  - PublicWebSite_NetCore/src/BikeSharing.Web.NetCore/package.json
+  - VS2017-NetCoreTools-Demo/NETCoreDemo_done/src/BikeSharing.Web/package.json
+  - VS2017-NetCoreTools-Demo/NETCoreDemo_reset/src/BikeSharing.Web/package.json
+  - VS2017-NetCoreTools-Demo/NETCoreDemo_start/src/BikeSharing.Web/package.json
+  source_files_inspected:
+  - PrivateWebSite/src/BikeSharing_Private_Web_Site/Configuration/ApiSettings.cs
+  - PrivateWebSite/src/BikeSharing_Private_Web_Site/Controllers/AccountController.cs
+  - PrivateWebSite/src/BikeSharing_Private_Web_Site/Controllers/IssueController.cs
+  - PrivateWebSite/src/BikeSharing_Private_Web_Site/Controllers/ManageController.cs
+  repository_tree:
+    status: captured
+    sha: 6c2fb44670519f1563f3790561418b1d6ed902a0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: During our Connect(); event this year we presented 15 demos in Scott Guthrie’s and Scott Hanselman’s
+    keynotes. If you missed the keynotes, you can watch the recording in Channel 9.
+  why_used: BikeSharing360 Demo Apps Websites
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - SCSS
+    - C#
+    - HTML
+    - TypeScript
+    - ASP.NET
+    frameworks_and_libraries: []
+    dependencies:
+    - bootstrap
+    - del
+    - gulp
+    - gulp-autoprefixer
+    - gulp-concat
+    - gulp-load-plugins
+    - gulp-plugins
+    - gulp-sass
+    - gulp-typescript
+    - gulp-uglify
+    - jquery
+    - jquery-validation
+    - picturefill
+    - rimraf
+    - tether
+    - typescript
+    - waypoints
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: PrivateWebSite/src/BikeSharing_Private_Web_Site/Configuration/ApiSettings.cs,
+    PrivateWebSite/src/BikeSharing_Private_Web_Site/Controllers/AccountController.cs, PrivateWebSite/src/BikeSharing_Private_Web_Site/Controllers/IssueController.cs,
+    PrivateWebSite/src/BikeSharing_Private_Web_Site/Controllers/ManageController.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BikeSharing360_Websites/blob/master/README.md
+  path: README.md
+  blob_sha: af35fd065cb255531cd2a4fa7c038589025f231d
+  retrieved: true
+- type: manifest
+  path: PrivateWebSite/src/BikeSharing_Private_Web_Site/package.json
+  blob_sha: e87d93d2c64f0d2c48b6d81ea0e181e98a6f26d7
+  retrieved: true
+- type: manifest
+  path: PublicWeb/src/BikeSharing.Web/package.json
+  blob_sha: b95866b1b9f7df44353b0874fee52959ab1791d5
+  retrieved: true
+- type: manifest
+  path: PublicWebSite_NetCore/src/BikeSharing.Web.NetCore/package.json
+  blob_sha: 085584dfe985a24e45676bbdda2d7598d611a15d
+  retrieved: true
+- type: manifest
+  path: VS2017-NetCoreTools-Demo/NETCoreDemo_done/src/BikeSharing.Web/package.json
+  blob_sha: aa376554bc6bccf495a295a4a93a9eec058834f6
+  retrieved: true
+- type: manifest
+  path: VS2017-NetCoreTools-Demo/NETCoreDemo_reset/src/BikeSharing.Web/package.json
+  blob_sha: aa376554bc6bccf495a295a4a93a9eec058834f6
+  retrieved: true
+- type: manifest
+  path: VS2017-NetCoreTools-Demo/NETCoreDemo_start/src/BikeSharing.Web/package.json
+  blob_sha: aa376554bc6bccf495a295a4a93a9eec058834f6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 512785
+    SCSS: 261237
+    C#: 140158
+    HTML: 123593
+    TypeScript: 11715
+    ASP.NET: 106
+- type: Git tree
+  status: captured
+  sha: 6c2fb44670519f1563f3790561418b1d6ed902a0
+  truncated: false
+- type: source_file
+  path: PrivateWebSite/src/BikeSharing_Private_Web_Site/Configuration/ApiSettings.cs
+  blob_sha: 2f1d2bd7f23423561d8f9ea3f75d99e718567648
+  retrieved: true
+- type: source_file
+  path: PrivateWebSite/src/BikeSharing_Private_Web_Site/Controllers/AccountController.cs
+  blob_sha: 834e4be174b0316a2a37fac21e5e8e6cc69ba120
+  retrieved: true
+- type: source_file
+  path: PrivateWebSite/src/BikeSharing_Private_Web_Site/Controllers/IssueController.cs
+  blob_sha: bd52fa967e7ec1e1d30dad9eba82d663f58cf525
+  retrieved: true
+- type: source_file
+  path: PrivateWebSite/src/BikeSharing_Private_Web_Site/Controllers/ManageController.cs
+  blob_sha: da25bc2e13c4cc1ba9d47fea44e8599ec0d2d3be
+  retrieved: true

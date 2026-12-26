@@ -1,0 +1,130 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:12:04+00:00'
+evidence_fingerprint: 485f6b4aadb3831ab50a997144ed145479f739f497c7b2e3cd8600e789b4932c
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-sdk-api-changes
+  repository_id: 239785293
+  url: https://github.com/awslabs/aws-sdk-api-changes
+  description: aws sdk api changes published as a static site
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-13T15:00:55Z'
+  stars: 17
+  readme_url: https://github.com/awslabs/aws-sdk-api-changes/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 3c42d4b1a9710e0deebf1b0918282dbbb73afc5d
+  manifest_paths:
+  - Dockerfile
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - apichanges/cli.py
+  - apichanges/__init__.py
+  - apichanges/icons.py
+  - apichanges/model.py
+  repository_tree:
+    status: captured
+    sha: 3f6082419505018957a1f3607bfeb2a469c3768d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Think of it as developer centric AWS what's new site, ie. just tell me what's changing in the apis, with
+    field level changes highlighted on updated apis.
+  why_used: aws sdk api changes published as a static site
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Python
+    - CSS
+    - Jinja
+    - HCL
+    - Just
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - Click
+    - Jinja2
+    - MarkupSafe
+    - arrow
+    - awscli
+    - boto3
+    - botocore
+    - cffi
+    - dataclasses_json
+    - docutils
+    - feedgen
+    - jmespath
+    - pycparser
+    - pygit2
+    - python-dateutil
+    - six
+    - urllib3
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: apichanges/cli.py,
+    apichanges/__init__.py, apichanges/icons.py, apichanges/model.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-sdk-api-changes/blob/master/README.md
+  path: README.md
+  blob_sha: 3c42d4b1a9710e0deebf1b0918282dbbb73afc5d
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 6bd8d1da763ebbd5c27305ce115dc5a261549f37
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 2f8eb8f1ad88f98cd65827b4a9b024729c1380b0
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: db7ab66e322584cfe4d8c74dee3c312d3e423e6b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 342960
+    Python: 57106
+    CSS: 14656
+    Jinja: 10452
+    HCL: 10217
+    Just: 2638
+    Dockerfile: 1200
+- type: Git tree
+  status: captured
+  sha: 3f6082419505018957a1f3607bfeb2a469c3768d
+  truncated: false
+- type: source_file
+  path: apichanges/cli.py
+  blob_sha: ad7b7ae76fbb4e5158f93b6ee796bcc028e988bb
+  retrieved: true
+- type: source_file
+  path: apichanges/__init__.py
+  blob_sha: 792d6005489ebee62cde02066f19c5521e620451
+  retrieved: true
+- type: source_file
+  path: apichanges/icons.py
+  blob_sha: a558dc4914982ff488aad4552cfd1d42e650b0c3
+  retrieved: true
+- type: source_file
+  path: apichanges/model.py
+  blob_sha: 7a9d23a594b04c3a076e2660149d554fe612bc34
+  retrieved: true

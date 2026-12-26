@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T08:57:55+00:00'
+evidence_fingerprint: c8beb7fea71cc7417c5e7d571a4629ebfbdd47d31d4e0e673f9d9b213f6bded4
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BikeSharing360_MultiContainer
+  repository_id: 75651451
+  url: https://github.com/microsoft/BikeSharing360_MultiContainer
+  description: BikeSharing360 Multi Container Demo
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-17T17:59:22Z'
+  stars: 36
+  readme_url: https://github.com/microsoft/BikeSharing360_MultiContainer/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 22a3437747f34a097cea922eddebccc0e84fc69a
+  manifest_paths:
+  - Bikesharing.Campaign/Dockerfile
+  - Email.Api/Dockerfile
+  - Feedback.Api/Dockerfile
+  - Profile.Api/Dockerfile
+  source_files_inspected:
+  - Bikesharing.Campaign/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+  - Bikesharing.Campaign/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js
+  - Core/Models/Profile.cs
+  - Bikesharing.Campaign/Controllers/HomeController.cs
+  repository_tree:
+    status: captured
+    sha: a249645e9fd5cbaec1c6c464197967c6efe4fdb4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: During our Visual Studio 2017 Launch event this year, Scott Hanselman presented our Dockder Tooling experiences.
+  why_used: BikeSharing360 Multi Container Demo
+  core_features: []
+  technology_stack:
+    languages:
+    - CSS
+    - C#
+    - HTML
+    - JavaScript
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Bikesharing.Campaign/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js,
+    Bikesharing.Campaign/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js, Core/Models/Profile.cs,
+    Bikesharing.Campaign/Controllers/HomeController.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BikeSharing360_MultiContainer/blob/master/README.md
+  path: README.md
+  blob_sha: 22a3437747f34a097cea922eddebccc0e84fc69a
+  retrieved: true
+- type: manifest
+  path: Bikesharing.Campaign/Dockerfile
+  blob_sha: 8468eaf6961dc1f2acb7a3b0a8cce91de5f0ffe8
+  retrieved: true
+- type: manifest
+  path: Email.Api/Dockerfile
+  blob_sha: b3efeb094cc7d1b1b5b1b5c41deeed88aedc7878
+  retrieved: true
+- type: manifest
+  path: Feedback.Api/Dockerfile
+  blob_sha: 5cb4654143e3bdd62b3de3af4084802e7b611d9e
+  retrieved: true
+- type: manifest
+  path: Profile.Api/Dockerfile
+  blob_sha: 18535d468c215ff5a13300da0fef607500522bae
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    CSS: 81149
+    C#: 19045
+    HTML: 9290
+    JavaScript: 1884
+    Dockerfile: 612
+- type: Git tree
+  status: captured
+  sha: a249645e9fd5cbaec1c6c464197967c6efe4fdb4
+  truncated: false
+- type: source_file
+  path: Bikesharing.Campaign/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+  blob_sha: 1b0de12496131b2f845ea06a3b5adc0f8f050c99
+  retrieved: true
+- type: source_file
+  path: Bikesharing.Campaign/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js
+  blob_sha: be9a38a4cfce80e5889936027710102e3773cf1e
+  retrieved: true
+- type: source_file
+  path: Core/Models/Profile.cs
+  blob_sha: 71bdf7b43079e5870da04615e78307b271c7ab72
+  retrieved: true
+- type: source_file
+  path: Bikesharing.Campaign/Controllers/HomeController.cs
+  blob_sha: ec3137ced49441e8595cb6a1444126a2dfc03a70
+  retrieved: true

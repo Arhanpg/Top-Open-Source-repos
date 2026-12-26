@@ -1,0 +1,133 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:12:52+00:00'
+evidence_fingerprint: 4dce2db51f909d4baf6bfdefd60ad304a0145033045e225b25719b5fee5c5afc
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cymbal-air-toolbox-demo
+  repository_id: 683109534
+  url: https://github.com/GoogleCloudPlatform/cymbal-air-toolbox-demo
+  description: Demo of a customer service agent (Cymbal Air) using LangGraph, Tools, and RAG to interact with Google
+    Cloud Databases via MCP Toolbox.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T21:08:46Z'
+  stars: 350
+  readme_url: https://github.com/GoogleCloudPlatform/cymbal-air-toolbox-demo/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0b4fd1403bfe9a63ad46943f69bbf0e581b62972
+  manifest_paths:
+  - Dockerfile
+  - pyproject.toml
+  - requirements.txt
+  source_files_inspected:
+  - app.py
+  - static/index.js
+  - agent/__init__.py
+  - agent/agent.py
+  repository_tree:
+    status: captured
+    sha: da60ee552b4927d913e08d1c06eb266dad244015
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!NOTE] > This project is for demonstration only and is not an officially supported > Google product.
+    > > If you''re a Googler using this demo, please fill up this > form. If you''re interested in using our > hosted
+    version, please fill up this > form.'
+  why_used: Demo of a customer service agent (Cymbal Air) using LangGraph, Tools, and RAG to interact with Google
+    Cloud Databases via MCP Toolbox.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - JavaScript
+    - CSS
+    - HTML
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - fastapi
+    - google-auth
+    - google-cloud-aiplatform
+    - google-genai
+    - itsdangerous
+    - jinja2
+    - langchain
+    - langchain-core
+    - langchain-google-vertexai
+    - langgraph
+    - markdown
+    - pandas
+    - pandas-stubs
+    - pydantic
+    - python-multipart
+    - pytz
+    - toolbox-langchain
+    - types-Markdown
+    - types-pytz
+    - uvicorn
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app.py, static/index.js,
+    agent/__init__.py, agent/agent.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cymbal-air-toolbox-demo/blob/main/README.md
+  path: README.md
+  blob_sha: 0b4fd1403bfe9a63ad46943f69bbf0e581b62972
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: bc3068d6ddaa49dc7ec53af952d673724ac5d65f
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 5e0dcf9e618bdc840c96d3b63343155b3e3d2149
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 0c9ae3e5f3fe33c0754bb4cb523807259dee2545
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 67089
+    JavaScript: 13964
+    CSS: 8971
+    HTML: 5112
+    Dockerfile: 1041
+- type: Git tree
+  status: captured
+  sha: da60ee552b4927d913e08d1c06eb266dad244015
+  truncated: false
+- type: source_file
+  path: app.py
+  blob_sha: 5cd6cb6ebf1d41000cb6601ead15fdec23caf40f
+  retrieved: true
+- type: source_file
+  path: static/index.js
+  blob_sha: 333150bf7414abe34dba8618aecfd986c1775784
+  retrieved: true
+- type: source_file
+  path: agent/__init__.py
+  blob_sha: 05ba37457fb443f8dd81399a8f7d64bb41a79c0f
+  retrieved: true
+- type: source_file
+  path: agent/agent.py
+  blob_sha: 2e913546d2ab9c5bce1c49d7d05cde693b4fc0b0
+  retrieved: true

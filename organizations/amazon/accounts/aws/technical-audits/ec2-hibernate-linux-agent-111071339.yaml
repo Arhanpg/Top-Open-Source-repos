@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:16:35+00:00'
+evidence_fingerprint: a9ce8d76b68dfa168965800cb07f4bcca7ec7164b5a733a20531aebd0a7654b3
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/ec2-hibernate-linux-agent
+  repository_id: 111071339
+  url: https://github.com/aws/ec2-hibernate-linux-agent
+  description: A Hibernating Agent for Linux on Amazon EC2
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-12-28T20:52:47Z'
+  stars: 35
+  readme_url: https://github.com/aws/ec2-hibernate-linux-agent/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 4fb6907e59361415756b35403fcca6be127ef7f2
+  manifest_paths:
+  - Makefile
+  - setup.py
+  source_files_inspected:
+  - setup.py
+  repository_tree:
+    status: captured
+    sha: 4cfde39b0863228efa41eb14d081dc4b3584b553
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> With the release of a new generation of Spot Hibernation, this repo has entered legacy status > >
+    Please refer to the hibinit-agent repo now used for Spot Hibernation > > Related Documentation: > * Instructions
+    to enable Spot Hibernation | Link'
+  why_used: A Hibernating Agent for Linux on Amazon EC2
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: setup.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/ec2-hibernate-linux-agent/blob/master/README.md
+  path: README.md
+  blob_sha: 4fb6907e59361415756b35403fcca6be127ef7f2
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 2f9f116b12891a7628f1e7bf3f3960c68fac42a6
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: a4778f45ad95c3fe8bdc6076b1a1cc2b1d272079
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 33844
+    Shell: 1630
+    Makefile: 67
+- type: Git tree
+  status: captured
+  sha: 4cfde39b0863228efa41eb14d081dc4b3584b553
+  truncated: false
+- type: source_file
+  path: setup.py
+  blob_sha: a4778f45ad95c3fe8bdc6076b1a1cc2b1d272079
+  retrieved: true

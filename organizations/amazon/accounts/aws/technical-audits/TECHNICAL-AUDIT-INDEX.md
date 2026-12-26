@@ -1,10 +1,10 @@
 # Technical audits — aws
 
-Updated: 2026-12-26T00:45:50+00:00
+Updated: 2026-12-26T09:17:55+00:00
 
 ## Status counts
 
-- evidence_only: 384
+- evidence_only: 406
 - insufficient_evidence: 1
 - manual_reviewed: 12
 
@@ -399,8 +399,30 @@ Updated: 2026-12-26T00:45:50+00:00
 | common-io-ble-623709805 | evidence_only | [common-io-ble-623709805.md](common-io-ble-623709805.md) | [common-io-ble-623709805.yaml](common-io-ble-623709805.yaml) |
 | connect-rtc-js-86845236 | evidence_only | [connect-rtc-js-86845236.md](connect-rtc-js-86845236.md) | [connect-rtc-js-86845236.yaml](connect-rtc-js-86845236.yaml) |
 | constructs-231674050 | evidence_only | [constructs-231674050.md](constructs-231674050.md) | [constructs-231674050.yaml](constructs-231674050.yaml) |
+| constructs-go-332034844 | evidence_only | [constructs-go-332034844.md](constructs-go-332034844.md) | [constructs-go-332034844.yaml](constructs-go-332034844.yaml) |
+| containerized-test-runner-for-aws-lambda-960398155 | evidence_only | [containerized-test-runner-for-aws-lambda-960398155.md](containerized-test-runner-for-aws-lambda-960398155.md) | [containerized-test-runner-for-aws-lambda-960398155.yaml](containerized-test-runner-for-aws-lambda-960398155.yaml) |
+| containers-roadmap-159005377 | evidence_only | [containers-roadmap-159005377.md](containers-roadmap-159005377.md) | [containers-roadmap-159005377.yaml](containers-roadmap-159005377.yaml) |
+| context-ontology-accelerator-1315496140 | evidence_only | [context-ontology-accelerator-1315496140.md](context-ontology-accelerator-1315496140.md) | [context-ontology-accelerator-1315496140.yaml](context-ontology-accelerator-1315496140.yaml) |
+| copilot-cli-202018792 | evidence_only | [copilot-cli-202018792.md](copilot-cli-202018792.md) | [copilot-cli-202018792.yaml](copilot-cli-202018792.yaml) |
+| credential-daemon-1431233361 | evidence_only | [credential-daemon-1431233361.md](credential-daemon-1431233361.md) | [credential-daemon-1431233361.yaml](credential-daemon-1431233361.yaml) |
+| credentials-fetcher-530317838 | evidence_only | [credentials-fetcher-530317838.md](credentials-fetcher-530317838.md) | [credentials-fetcher-530317838.yaml](credentials-fetcher-530317838.yaml) |
+| crypto-tools-203635724 | evidence_only | [crypto-tools-203635724.md](crypto-tools-203635724.md) | [crypto-tools-203635724.yaml](crypto-tools-203635724.yaml) |
+| csi-components-1032046360 | evidence_only | [csi-components-1032046360.md](csi-components-1032046360.md) | [csi-components-1032046360.yaml](csi-components-1032046360.yaml) |
+| cta-320632288 | evidence_only | [cta-320632288.md](cta-320632288.md) | [cta-320632288.yaml](cta-320632288.yaml) |
+| dcv-access-console-921872840 | evidence_only | [dcv-access-console-921872840.md](dcv-access-console-921872840.md) | [dcv-access-console-921872840.yaml](dcv-access-console-921872840.yaml) |
+| dcv-color-primitives-220572580 | evidence_only | [dcv-color-primitives-220572580.md](dcv-color-primitives-220572580.md) | [dcv-color-primitives-220572580.yaml](dcv-color-primitives-220572580.yaml) |
+| dcv-gnome-shell-extension-504442131 | evidence_only | [dcv-gnome-shell-extension-504442131.md](dcv-gnome-shell-extension-504442131.md) | [dcv-gnome-shell-extension-504442131.yaml](dcv-gnome-shell-extension-504442131.yaml) |
+| deep-learning-containers-234634164 | evidence_only | [deep-learning-containers-234634164.md](deep-learning-containers-234634164.md) | [deep-learning-containers-234634164.yaml](deep-learning-containers-234634164.yaml) |
+| developer-toolkit-elasticache-1316061103 | evidence_only | [developer-toolkit-elasticache-1316061103.md](developer-toolkit-elasticache-1316061103.md) | [developer-toolkit-elasticache-1316061103.yaml](developer-toolkit-elasticache-1316061103.yaml) |
+| device-connect-devicefarm-1462097483 | evidence_only | [device-connect-devicefarm-1462097483.md](device-connect-devicefarm-1462097483.md) | [device-connect-devicefarm-1462097483.yaml](device-connect-devicefarm-1462097483.yaml) |
 | device-defender-for-aws-iot-embedded-sdk-295881054 | evidence_only | [device-defender-for-aws-iot-embedded-sdk-295881054.md](device-defender-for-aws-iot-embedded-sdk-295881054.md) | [device-defender-for-aws-iot-embedded-sdk-295881054.yaml](device-defender-for-aws-iot-embedded-sdk-295881054.yaml) |
 | device-shadow-for-aws-iot-embedded-sdk-292416858 | evidence_only | [device-shadow-for-aws-iot-embedded-sdk-292416858.md](device-shadow-for-aws-iot-embedded-sdk-292416858.md) | [device-shadow-for-aws-iot-embedded-sdk-292416858.yaml](device-shadow-for-aws-iot-embedded-sdk-292416858.yaml) |
+| device-storelibrary-cpp-842220749 | evidence_only | [device-storelibrary-cpp-842220749.md](device-storelibrary-cpp-842220749.md) | [device-storelibrary-cpp-842220749.yaml](device-storelibrary-cpp-842220749.yaml) |
+| dotnet-154745415 | evidence_only | [dotnet-154745415.md](dotnet-154745415.md) | [dotnet-154745415.yaml](dotnet-154745415.yaml) |
+| dotnet-foss-601801699 | evidence_only | [dotnet-foss-601801699.md](dotnet-foss-601801699.md) | [dotnet-foss-601801699.yaml](dotnet-foss-601801699.yaml) |
+| duckdb-athena-1448839345 | evidence_only | [duckdb-athena-1448839345.md](duckdb-athena-1448839345.md) | [duckdb-athena-1448839345.yaml](duckdb-athena-1448839345.yaml) |
+| duckdb-redshift-1448570015 | evidence_only | [duckdb-redshift-1448570015.md](duckdb-redshift-1448570015.md) | [duckdb-redshift-1448570015.yaml](duckdb-redshift-1448570015.yaml) |
+| ec2-hibernate-linux-agent-111071339 | evidence_only | [ec2-hibernate-linux-agent-111071339.md](ec2-hibernate-linux-agent-111071339.md) | [ec2-hibernate-linux-agent-111071339.yaml](ec2-hibernate-linux-agent-111071339.yaml) |
 | fleet-provisioning-for-aws-iot-embedded-sdk-356429788 | evidence_only | [fleet-provisioning-for-aws-iot-embedded-sdk-356429788.md](fleet-provisioning-for-aws-iot-embedded-sdk-356429788.md) | [fleet-provisioning-for-aws-iot-embedded-sdk-356429788.yaml](fleet-provisioning-for-aws-iot-embedded-sdk-356429788.yaml) |
 | github-171341606 | insufficient_evidence | [github-171341606.md](github-171341606.md) | [github-171341606.yaml](github-171341606.yaml) |
 | interconnect-1021739901 | evidence_only | [interconnect-1021739901.md](interconnect-1021739901.md) | [interconnect-1021739901.yaml](interconnect-1021739901.yaml) |

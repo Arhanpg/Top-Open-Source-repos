@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-12-26T00:45:42+00:00
+Updated: 2026-12-26T09:17:48+00:00
 
 ## Status counts
 
-- evidence_only: 447
+- evidence_only: 469
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -458,4 +458,26 @@ Updated: 2026-12-26T00:45:42+00:00
 | mybuddy-1374154533 | evidence_only | [mybuddy-1374154533.md](mybuddy-1374154533.md) | [mybuddy-1374154533.yaml](mybuddy-1374154533.yaml) |
 | networking-210959975 | evidence_only | [networking-210959975.md](networking-210959975.md) | [networking-210959975.yaml](networking-210959975.yaml) |
 | networkmonitoring-53154185 | evidence_only | [networkmonitoring-53154185.md](networkmonitoring-53154185.md) | [networkmonitoring-53154185.yaml](networkmonitoring-53154185.yaml) |
+| non-time-series-anomaly-detection-528265551 | evidence_only | [non-time-series-anomaly-detection-528265551.md](non-time-series-anomaly-detection-528265551.md) | [non-time-series-anomaly-detection-528265551.yaml](non-time-series-anomaly-detection-528265551.yaml) |
 | nwpublicscripts-706023782 | evidence_only | [nwpublicscripts-706023782.md](nwpublicscripts-706023782.md) | [nwpublicscripts-706023782.yaml](nwpublicscripts-706023782.yaml) |
+| objectdetectionusingcntk-70264450 | evidence_only | [objectdetectionusingcntk-70264450.md](objectdetectionusingcntk-70264450.md) | [objectdetectionusingcntk-70264450.yaml](objectdetectionusingcntk-70264450.yaml) |
+| omslabs-96992840 | evidence_only | [omslabs-96992840.md](omslabs-96992840.md) | [omslabs-96992840.yaml](omslabs-96992840.yaml) |
+| onboardvminsights-140773086 | evidence_only | [onboardvminsights-140773086.md](onboardvminsights-140773086.md) | [onboardvminsights-140773086.yaml](onboardvminsights-140773086.yaml) |
+| openapiextensions-433837554 | evidence_only | [openapiextensions-433837554.md](openapiextensions-433837554.md) | [openapiextensions-433837554.yaml](openapiextensions-433837554.yaml) |
+| opendatasetsnotebooks-180114099 | evidence_only | [opendatasetsnotebooks-180114099.md](opendatasetsnotebooks-180114099.md) | [opendatasetsnotebooks-180114099.yaml](opendatasetsnotebooks-180114099.yaml) |
+| openshift-150135694 | evidence_only | [openshift-150135694.md](openshift-150135694.md) | [openshift-150135694.yaml](openshift-150135694.yaml) |
+| operationcontainer-892250912 | evidence_only | [operationcontainer-892250912.md](operationcontainer-892250912.md) | [operationcontainer-892250912.yaml](operationcontainer-892250912.yaml) |
+| oracle-ai-database-at-azure-1267506353 | evidence_only | [oracle-ai-database-at-azure-1267506353.md](oracle-ai-database-at-azure-1267506353.md) | [oracle-ai-database-at-azure-1267506353.yaml](oracle-ai-database-at-azure-1267506353.yaml) |
+| oracle-workloads-for-azure-456974498 | evidence_only | [oracle-workloads-for-azure-456974498.md](oracle-workloads-for-azure-456974498.md) | [oracle-workloads-for-azure-456974498.yaml](oracle-workloads-for-azure-456974498.yaml) |
+| performance-efficiency-scripts-sap-ora-586015403 | evidence_only | [performance-efficiency-scripts-sap-ora-586015403.md](performance-efficiency-scripts-sap-ora-586015403.md) | [performance-efficiency-scripts-sap-ora-586015403.yaml](performance-efficiency-scripts-sap-ora-586015403.yaml) |
+| perks-net-80452041 | evidence_only | [perks-net-80452041.md](perks-net-80452041.md) | [perks-net-80452041.yaml](perks-net-80452041.yaml) |
+| pmagent-onboarding-1048215071 | evidence_only | [pmagent-onboarding-1048215071.md](pmagent-onboarding-1048215071.md) | [pmagent-onboarding-1048215071.yaml](pmagent-onboarding-1048215071.yaml) |
+| pmagent-spec-1100997774 | evidence_only | [pmagent-spec-1100997774.md](pmagent-spec-1100997774.md) | [pmagent-spec-1100997774.yaml](pmagent-spec-1100997774.yaml) |
+| production-mcp-agent-architecture-on-azure-1284138842 | evidence_only | [production-mcp-agent-architecture-on-azure-1284138842.md](production-mcp-agent-architecture-on-azure-1284138842.md) | [production-mcp-agent-architecture-on-azure-1284138842.yaml](production-mcp-agent-architecture-on-azure-1284138842.yaml) |
+| project-cerberus-243408002 | evidence_only | [project-cerberus-243408002.md](project-cerberus-243408002.md) | [project-cerberus-243408002.yaml](project-cerberus-243408002.yaml) |
+| project-cerberus-manifest-244720244 | evidence_only | [project-cerberus-manifest-244720244.md](project-cerberus-manifest-244720244.md) | [project-cerberus-manifest-244720244.yaml](project-cerberus-manifest-244720244.yaml) |
+| projectautotemplates-1302022677 | evidence_only | [projectautotemplates-1302022677.md](projectautotemplates-1302022677.md) | [projectautotemplates-1302022677.yaml](projectautotemplates-1302022677.yaml) |
+| psdocs-azure-317488850 | evidence_only | [psdocs-azure-317488850.md](psdocs-azure-317488850.md) | [psdocs-azure-317488850.yaml](psdocs-azure-317488850.yaml) |
+| psdocs-azure-quickstart-387448393 | evidence_only | [psdocs-azure-quickstart-387448393.md](psdocs-azure-quickstart-387448393.md) | [psdocs-azure-quickstart-387448393.yaml](psdocs-azure-quickstart-387448393.yaml) |
+| psrule-rules-azure-184154668 | evidence_only | [psrule-rules-azure-184154668.md](psrule-rules-azure-184154668.md) | [psrule-rules-azure-184154668.yaml](psrule-rules-azure-184154668.yaml) |
+| psrule-rules-azure-quickstart-421026959 | evidence_only | [psrule-rules-azure-quickstart-421026959.md](psrule-rules-azure-quickstart-421026959.md) | [psrule-rules-azure-quickstart-421026959.yaml](psrule-rules-azure-quickstart-421026959.yaml) |

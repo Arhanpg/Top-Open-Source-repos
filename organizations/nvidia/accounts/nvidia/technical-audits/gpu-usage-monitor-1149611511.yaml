@@ -1,0 +1,75 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:04:10+00:00'
+evidence_fingerprint: f1c02141579ff0a7ca03aab7316a29fc46e0df6c2b3b0f1b8b04d7e91fcd31ad
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/gpu-usage-monitor
+  repository_id: 1149611511
+  url: https://github.com/NVIDIA/gpu-usage-monitor
+  description: A comprehensive Helm chart for monitoring GPU resources in Kubernetes clusters. This tool provides
+    real-time visibility into GPU allocation, utilization, memory usage, and pod status through an integrated Prometheus
+    and Grafana monitoring stack.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-26T13:14:46Z'
+  stars: 37
+  readme_url: https://github.com/NVIDIA/gpu-usage-monitor/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f55213bfd0d268ba4909bdd3dc625c2d29f42d1f
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: f8932bd4ae2cb9ef077774cf18ac2e9dd0b3a624
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A comprehensive Helm chart for monitoring GPU resources in Kubernetes clusters. This tool provides real-time
+    visibility into GPU allocation, utilization, memory usage, and pod status through an integrated Prometheus and
+    Grafana monitoring stack.
+  why_used: A comprehensive Helm chart for monitoring GPU resources in Kubernetes clusters. This tool provides real-time
+    visibility into GPU allocation, utilization, memory usage, and pod status through an integrated Prometheus and
+    Grafana monitoring stack.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'GPU Usage Monitor: A comprehensive Helm chart for monitoring GPU resources in Kubernetes clusters. This tool
+    provides real-time visibility into GPU allocation, utilization, memory usage, and pod status through an integrated
+    Prometheus and Grafana monitoring stack.'
+  - 'Uninstallation: To remove the GPU Usage Monitor:'
+  - 'Uninstallation: helm uninstall gpu-usage-monitor --namespace gpu-usage-monitor'
+  - 'Uninstallation: To also remove the namespace:'
+  - 'Uninstallation: kubectl delete namespace gpu-usage-monitor'
+  limitations:
+  - 'Security: - Vulnerability disclosure: SECURITY.md'
+  - 'Security: - Do not file public issues for security reports.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/gpu-usage-monitor/blob/main/README.md
+  path: README.md
+  blob_sha: f55213bfd0d268ba4909bdd3dc625c2d29f42d1f
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: f8932bd4ae2cb9ef077774cf18ac2e9dd0b3a624
+  truncated: false

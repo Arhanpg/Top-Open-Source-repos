@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:17:32+00:00'
+evidence_fingerprint: 02ae97701934bc9aa47fe6bf987b5ca6ccfcec204234298fc827e95edb705828
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/chrome-language-immersion
+  repository_id: 20902835
+  url: https://github.com/google/chrome-language-immersion
+  description: Experience a new language while you browse the web.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2015-05-04T16:12:52Z'
+  stars: 44
+  readme_url: https://github.com/google/chrome-language-immersion/blob/master/README
+  readme_path: README
+  readme_sha: efa5f197be152a311e663daa7eac07859d0f11e8
+  manifest_paths: []
+  source_files_inspected:
+  - js/background.js
+  - js/lit.js
+  - js/popup.js
+  - js/welcome.js
+  repository_tree:
+    status: captured
+    sha: b73d8c2f5a67d900b4b3728b28d2b60291b34551
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Language Immersion for Chrome is an experimental extension that aims to simulate the experience of being
+    immersed in a foreign language. By switching certain words and phrases from English into a language of your
+    choice, the websites you already visit can provide a way to experience the world from a different perspective.
+  why_used: Experience a new language while you browse the web.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - CSS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: js/background.js,
+    js/lit.js, js/popup.js, js/welcome.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/chrome-language-immersion/blob/master/README
+  path: README
+  blob_sha: efa5f197be152a311e663daa7eac07859d0f11e8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 293076
+    CSS: 22645
+- type: Git tree
+  status: captured
+  sha: b73d8c2f5a67d900b4b3728b28d2b60291b34551
+  truncated: false
+- type: source_file
+  path: js/background.js
+  blob_sha: 0c79aa7c11b70684badb08e92de4d81e21433310
+  retrieved: true
+- type: source_file
+  path: js/lit.js
+  blob_sha: 6baf435db737a915d305059d4af1d2a9be977531
+  retrieved: true
+- type: source_file
+  path: js/popup.js
+  blob_sha: bf1f1ff8940404799005b8b3a10baf4bd3fea9ad
+  retrieved: true
+- type: source_file
+  path: js/welcome.js
+  blob_sha: 66b7b97a6d7e4755ff3d9b9214beda46b3d09cb0
+  retrieved: true

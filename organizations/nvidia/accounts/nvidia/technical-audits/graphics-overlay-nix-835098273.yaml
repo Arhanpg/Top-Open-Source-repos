@@ -1,0 +1,75 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:08:59+00:00'
+evidence_fingerprint: 36fb660cea590177fdc7415fcf816154d63ee1afe49cd5522cced1fd850a62e4
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/graphics-overlay.nix
+  repository_id: 835098273
+  url: https://github.com/NVIDIA/graphics-overlay.nix
+  description: Custom Nix packaging of NVIDIA drivers
+  default_branch: trunk
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-02T06:34:10Z'
+  stars: 2
+  readme_url: https://github.com/NVIDIA/graphics-overlay.nix/blob/trunk/README.org
+  readme_path: README.org
+  readme_sha: 11091a0e51f4e6122e2d1af456ab77cce1f4b087
+  manifest_paths: []
+  source_files_inspected:
+  - .github/scripts/update-drivers.py
+  - builder.sh
+  repository_tree:
+    status: captured
+    sha: 4900beca384ed9fcb79db8979938db74b7eed187
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '[[https://develop.spacemacs.org][file:https://cdn.rawgit.com/syl20bnr/spacemacs/442d025779da2f62fc86c2082703697714db6514/assets/spacemacs-badge.svg]]'
+  why_used: Custom Nix packaging of NVIDIA drivers
+  core_features: []
+  technology_stack:
+    languages:
+    - Nix
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/scripts/update-drivers.py,
+    builder.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/graphics-overlay.nix/blob/trunk/README.org
+  path: README.org
+  blob_sha: 11091a0e51f4e6122e2d1af456ab77cce1f4b087
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Nix: 9491
+    Shell: 8058
+- type: Git tree
+  status: captured
+  sha: 4900beca384ed9fcb79db8979938db74b7eed187
+  truncated: false
+- type: source_file
+  path: .github/scripts/update-drivers.py
+  blob_sha: 60741596a7bf8c299c415c7d2880ee49026b9ef2
+  retrieved: true
+- type: source_file
+  path: builder.sh
+  blob_sha: e1533a5602cf98f863b456e43ebcf893547c5982
+  retrieved: true

@@ -1,0 +1,144 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:01:07+00:00'
+evidence_fingerprint: fb131a746ca6f1ca4ada89cdb8f0d2ba40092bd82280882aa0253cd61c4714a6
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-datazone-cdk-example
+  repository_id: 816488471
+  url: https://github.com/aws-samples/amazon-datazone-cdk-example
+  description: 'An example CDK app demonstrating how CDK can be utilized to create Amazon DataZone Resources. '
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-04-01T01:53:16Z'
+  stars: 7
+  readme_url: https://github.com/aws-samples/amazon-datazone-cdk-example/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e7fc797cb11a19ec25dcdf6925171ea9073ed8ed
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - bin/app.ts
+  - lib/constants.ts
+  - lib/data-zone-pre-req-stack.ts
+  - lib/helper/common.ts
+  repository_tree:
+    status: captured
+    sha: 5e65d8ecc915241c1cebb4ecc5760fff3f614c10
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'An example CDK app demonstrating how CDK can be utilized to create Amazon DataZone Resources. In addition
+    to the publicly available DZ Resources (Documentation), this package also includes custom code to allow creation
+    of:'
+  why_used: An example CDK app demonstrating how CDK can be utilized to create Amazon DataZone Resources.
+  core_features:
+  - name: Creating a domain.
+    description: Creating a domain.
+    evidence:
+    - README.md#Current capabilities
+  - name: Enabling Blueprints for the Data Lake and Data Warehouse.
+    description: Enabling Blueprints for the Data Lake and Data Warehouse.
+    evidence:
+    - README.md#Current capabilities
+  - name: Creating projects for the domain and adding project members to the same.
+    description: Creating projects for the domain and adding project members to the same.
+    evidence:
+    - README.md#Current capabilities
+  - name: Creating Glossary and Glossary Terms for the project. Adding **TermRelations** is **Not Supported** currently
+    description: Creating Glossary and Glossary Terms for the project. Adding **TermRelations** is **Not Supported**
+      currently
+    evidence:
+    - README.md#Current capabilities
+  - name: Creating Metadata Forms for the project.
+    description: Creating Metadata Forms for the project.
+    evidence:
+    - README.md#Current capabilities
+  - name: Creating Environment Profiles and Environments.
+    description: Creating Environment Profiles and Environments.
+    evidence:
+    - README.md#Current capabilities
+  - name: Creating Data Sources for the environments.
+    description: Creating Data Sources for the environments.
+    evidence:
+    - README.md#Current capabilities
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/jest'
+    - '@types/node'
+    - '@types/uuid'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@typescript-eslint/visitor-keys'
+    - aws-cdk
+    - aws-cdk-lib
+    - constructs
+    - csv
+    - eslint
+    - eslint-plugin-import
+    - glob
+    - jest
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bin/app.ts, lib/constants.ts,
+    lib/data-zone-pre-req-stack.ts, lib/helper/common.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-datazone-cdk-example/blob/main/README.md
+  path: README.md
+  blob_sha: e7fc797cb11a19ec25dcdf6925171ea9073ed8ed
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 07e0ade62c0d64d3ae3788f2d5a65a92c185bf13
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 69801
+    Python: 19339
+    JavaScript: 3824
+    Shell: 1679
+- type: Git tree
+  status: captured
+  sha: 5e65d8ecc915241c1cebb4ecc5760fff3f614c10
+  truncated: false
+- type: source_file
+  path: bin/app.ts
+  blob_sha: 5d703b097bf90da7942ac8f8c71b2f5d8ca03d6a
+  retrieved: true
+- type: source_file
+  path: lib/constants.ts
+  blob_sha: af5ee4239e74bd801e13cd4c4df69e36513d9b47
+  retrieved: true
+- type: source_file
+  path: lib/data-zone-pre-req-stack.ts
+  blob_sha: 172502d15ed688a272001194dfe63005e39cde47
+  retrieved: true
+- type: source_file
+  path: lib/helper/common.ts
+  blob_sha: 7587906c595b399e37a72e47aaa8cbf0d5d26b03
+  retrieved: true

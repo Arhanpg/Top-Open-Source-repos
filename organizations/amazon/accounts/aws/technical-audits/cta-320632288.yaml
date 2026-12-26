@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:02:11+00:00'
+evidence_fingerprint: c920a409c9c1bfcab5676f5b288ef489650750a20b2389ee42054a39ef7b2fd9
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/cta
+  repository_id: 320632288
+  url: https://github.com/aws/cta
+  description: Code translation assistance, a feature of Porting Assistant for .NET, helps users automate some aspects
+    of their porting experience using a set of predefined rules and actions.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-02-26T16:13:07Z'
+  stars: 37
+  readme_url: https://github.com/aws/cta/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bd39157b6eb068ebfc5007dacb366276be51fd0b
+  manifest_paths: []
+  source_files_inspected:
+  - src/CTA.FeatureDetection.AuthType/CompiledFeatures/FederatedAuthenticationFeature.cs
+  - src/CTA.FeatureDetection.AuthType/CompiledFeatures/FormsAuthenticationFeature.cs
+  - src/CTA.FeatureDetection.AuthType/CompiledFeatures/FormsAuthenticationWithMembershipFeature.cs
+  - src/CTA.FeatureDetection.AuthType/CompiledFeatures/IISConfigFeature.cs
+  repository_tree:
+    status: captured
+    sha: 20d637f582035a37004a722ab73b63df7eae6596
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Porting Assistant for .NET is an analysis tool that scans .NET Framework applications and generates a
+    .NET Core compatibility assessment, helping customers port their applications to Linux faster.
+  why_used: Code translation assistance, a feature of Porting Assistant for .NET, helps users automate some aspects
+    of their porting experience using a set of predefined rules and actions.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - ASP.NET
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/CTA.FeatureDetection.AuthType/CompiledFeatures/FederatedAuthenticationFeature.cs,
+    src/CTA.FeatureDetection.AuthType/CompiledFeatures/FormsAuthenticationFeature.cs, src/CTA.FeatureDetection.AuthType/CompiledFeatures/FormsAuthenticationWithMembershipFeature.cs,
+    src/CTA.FeatureDetection.AuthType/CompiledFeatures/IISConfigFeature.cs'
+  setup_and_usage:
+  - 'Getting Started: * Clone the Git repository.'
+  - 'Getting Started: * Load the solution CTA.Rules.sln using Visual Studio or Rider.'
+  - 'Getting Started: * Create a "Run/Debug" Configuration for the "CTA.Rules.PortCore" project.'
+  - 'Getting Started: * The project will pre-load rules for porting your framework solution to .net core if you
+    use the argument -d true to load these rules'
+  - 'Getting Started: * Provide command line arguments for a solution and output path, then run the application.
+    List of arguments below:'
+  - 'Getting Started: * -p (project-path): Path to a project (or solution file)'
+  - 'Getting Started: * -s (solution-path): Path to a solution file'
+  - 'Getting Started: * -r (rules-input-file): Path to directory containing custom rule files to be applied'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/cta/blob/main/README.md
+  path: README.md
+  blob_sha: bd39157b6eb068ebfc5007dacb366276be51fd0b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 2261110
+    ASP.NET: 9401
+    Shell: 182
+- type: Git tree
+  status: captured
+  sha: 20d637f582035a37004a722ab73b63df7eae6596
+  truncated: false
+- type: source_file
+  path: src/CTA.FeatureDetection.AuthType/CompiledFeatures/FederatedAuthenticationFeature.cs
+  blob_sha: 47297cbc3fff6bdc590457e2897f16bd5dda737a
+  retrieved: true
+- type: source_file
+  path: src/CTA.FeatureDetection.AuthType/CompiledFeatures/FormsAuthenticationFeature.cs
+  blob_sha: 13417706946fca1ecaef896aaccd445a22df28b8
+  retrieved: true
+- type: source_file
+  path: src/CTA.FeatureDetection.AuthType/CompiledFeatures/FormsAuthenticationWithMembershipFeature.cs
+  blob_sha: 69fc28da862587e7de649c3236878eeb64d68b62
+  retrieved: true
+- type: source_file
+  path: src/CTA.FeatureDetection.AuthType/CompiledFeatures/IISConfigFeature.cs
+  blob_sha: 8c1f5ec22cbcbafcb1e1b4c931b7462e5c7370a9
+  retrieved: true

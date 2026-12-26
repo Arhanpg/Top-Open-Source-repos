@@ -1,0 +1,122 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T08:52:35+00:00'
+evidence_fingerprint: 03b482571ee6b86de75ebf73070a4138a7b209616b94c386e0e39147f6601469
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/containerized-test-runner-for-aws-lambda
+  repository_id: 960398155
+  url: https://github.com/aws/containerized-test-runner-for-aws-lambda
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-14T09:06:29Z'
+  stars: 1
+  readme_url: https://github.com/aws/containerized-test-runner-for-aws-lambda/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 417e03fa8af3ad422a341b42684290ace56cd8ce
+  manifest_paths:
+  - Dockerfile
+  - Makefile
+  - pyproject.toml
+  source_files_inspected:
+  - src/containerized_test_runner/cli.py
+  - src/containerized_test_runner/main.py
+  - src/containerized_test_runner/__init__.py
+  - src/containerized_test_runner/docker.py
+  repository_tree:
+    status: captured
+    sha: 648db4bd8a6b8e577c8ed088f9eb9c6face0e057
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This action runs containerized tests. This is useful for testing how the Runtime Interface Client responds
+    to different events. This action is used by public runtimes.
+  why_used: This action runs containerized tests. This is useful for testing how the Runtime Interface Client responds
+    to different events. This action is used by public runtimes.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Makefile
+    - JavaScript
+    - Dockerfile
+    - Hurl
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - jq
+    - requests
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/containerized_test_runner/cli.py,
+    src/containerized_test_runner/main.py, src/containerized_test_runner/__init__.py, src/containerized_test_runner/docker.py'
+  setup_and_usage:
+  - 'Usage: To use this action in your GitHub workflow, add the following step:'
+  - 'Usage: uses: aws/containerized-test-runner-for-aws-lambda@v1-rc1'
+  - 'Usage: suiteFileArray: ''["./test/suites/*.json"]'''
+  - 'Usage: dockerImageName: ''local/test'''
+  - 'Usage: taskFolder: ''./test/dockerized/tasks'''
+  - 'Usage: Use the --scenario-dir option to specify a directory containing Python scenario files:'
+  - 'Usage: python -m containerized_test_runner.cli --test-image my-lambda:latest --scenario-dir ./scenarios'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/containerized-test-runner-for-aws-lambda/blob/main/README.md
+  path: README.md
+  blob_sha: 417e03fa8af3ad422a341b42684290ace56cd8ce
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: f0b0e03fddd61aa3ecf527815a48bbe610ed347e
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 8e99ec1192faa8c429f5cf1e3cbfba0c0d8690cd
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 83bc7b764031cc465e6638fb92ed01092932ad0d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 119567
+    Makefile: 1269
+    JavaScript: 1045
+    Dockerfile: 451
+    Hurl: 248
+    Shell: 61
+- type: Git tree
+  status: captured
+  sha: 648db4bd8a6b8e577c8ed088f9eb9c6face0e057
+  truncated: false
+- type: source_file
+  path: src/containerized_test_runner/cli.py
+  blob_sha: 85d600b2ffe7d002ac5cd58ab69fcd8575a26350
+  retrieved: true
+- type: source_file
+  path: src/containerized_test_runner/main.py
+  blob_sha: 8cb77486b1bc74542493a8a992c90d3c0b1529f7
+  retrieved: true
+- type: source_file
+  path: src/containerized_test_runner/__init__.py
+  blob_sha: 06ef9abc273384f5e5f499df7b2ea355d3c0674e
+  retrieved: true
+- type: source_file
+  path: src/containerized_test_runner/docker.py
+  blob_sha: d92988724c72f29d49ae2f53e821a3eec834d96d
+  retrieved: true

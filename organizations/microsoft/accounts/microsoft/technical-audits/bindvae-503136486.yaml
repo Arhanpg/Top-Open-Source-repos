@@ -1,0 +1,169 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:05:07+00:00'
+evidence_fingerprint: 9868c86e9ae78d4e8e654e8a8d26e1e5762d421ad1fb0d5d1cc24df1938fa064
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BindVAE
+  repository_id: 503136486
+  url: https://github.com/microsoft/BindVAE
+  description: Variational Auto Encoders for learning binding signatures of transcription factors
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-03-14T05:25:16Z'
+  stars: 15
+  readme_url: https://github.com/microsoft/BindVAE/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 503fb88fef2e65b2309b9bc275d6c781e0ae1ead
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - src/dataset.py
+  - src/model.py
+  - src/run.py
+  - scripts/dumpTopicKmers.py
+  repository_tree:
+    status: captured
+    sha: 2227fd486002ea8aa373ecf2a4f9e20e7599c479
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Source code of BindVAE paper on Variational Auto Encoders for learning binding signatures of transcription
+    factors.
+  why_used: Variational Auto Encoders for learning binding signatures of transcription factors
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - R
+    frameworks_and_libraries: []
+    dependencies:
+    - Keras-Preprocessing
+    - Markdown
+    - PyJWT
+    - PySocks
+    - Werkzeug
+    - absl-py
+    - aiohttp
+    - aiosignal
+    - astunparse
+    - async-timeout
+    - asynctest
+    - attrs
+    - blinker
+    - brotlipy
+    - cached-property
+    - cachetools
+    - certifi
+    - cffi
+    - charset-normalizer
+    - click
+    - cloudpickle
+    - cryptography
+    - decorator
+    - dm-tree
+    - flatbuffers
+    - frozenlist
+    - gast
+    - google-auth
+    - google-auth-oauthlib
+    - google-pasta
+    - grpcio
+    - h5py
+    - idna
+    - importlib-metadata
+    - keras
+    - multidict
+    - numpy
+    - oauthlib
+    - opt-einsum
+    - pandas
+    - pip
+    - protobuf
+    - pyOpenSSL
+    - pyasn1
+    - pyasn1-modules
+    - pycparser
+    - python-dateutil
+    - pytz
+    - pyu2f
+    - requests
+    - requests-oauthlib
+    - rsa
+    - scipy
+    - setuptools
+    - six
+    - tensorboard
+    - tensorboard-data-server
+    - tensorboard-plugin-wit
+    - tensorflow
+    - tensorflow-estimator
+    - tensorflow-probability
+    - termcolor
+    - typing_extensions
+    - umap
+    - urllib3
+    - wheel
+    - wrapt
+    - yarl
+    - zipp
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/dataset.py, src/model.py,
+    src/run.py, scripts/dumpTopicKmers.py'
+  setup_and_usage:
+  - 'Installation: 1. Installation process for the machine learning model'
+  - 'Installation: Please create a conda environment as shown below OR using the yaml file: tfp.yaml'
+  - 'Installation: Using the supplied yaml file:'
+  - 'Installation: conda env create --name tfp --file=tfp.yaml'
+  - 'Installation: If you have most of the dependencies already installed, the following simpler setup will suffice:'
+  - 'Installation: conda create -n tfp python=3.7'
+  - 'Installation: conda install tensorflow-gpu'
+  - 'Installation: conda install tensorflow-probability'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BindVAE/blob/main/README.md
+  path: README.md
+  blob_sha: 503fb88fef2e65b2309b9bc275d6c781e0ae1ead
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 60e9b4cd1b9759eff1e5e7a5f12c1348466a9bcc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 24723
+    R: 8636
+- type: Git tree
+  status: captured
+  sha: 2227fd486002ea8aa373ecf2a4f9e20e7599c479
+  truncated: false
+- type: source_file
+  path: src/dataset.py
+  blob_sha: b93f5c5f5f81db871897b2c4236a1c53a7008009
+  retrieved: true
+- type: source_file
+  path: src/model.py
+  blob_sha: 15d1d8394c712f710904645cc9d47ebf07d6164c
+  retrieved: true
+- type: source_file
+  path: src/run.py
+  blob_sha: 51fb6644d57fedcbef7e69707c16ab5ee1b9f0c7
+  retrieved: true
+- type: source_file
+  path: scripts/dumpTopicKmers.py
+  blob_sha: 35dd1281c30844d4506be9b77e2bb283cadc78cb
+  retrieved: true

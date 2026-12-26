@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:00:51+00:00'
+evidence_fingerprint: 260e1bbfcf9165df514ca7f67412c45c4ae3d82b3433e304dabd8bb907611b42
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/covid-19-open-data
+  repository_id: 282079576
+  url: https://github.com/GoogleCloudPlatform/covid-19-open-data
+  description: Datasets of daily time-series data related to COVID-19 for over 20,000 distinct locations around
+    the world.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-10-23T22:26:29Z'
+  stars: 489
+  readme_url: https://github.com/GoogleCloudPlatform/covid-19-open-data/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3972db1911fac00958dc5e2c80439b6ca5263b88
+  manifest_paths:
+  - src/Dockerfile
+  - src/requirements.txt
+  source_files_inspected:
+  - src/__init__.py
+  - src/appengine.py
+  - src/england_data/constants.py
+  - src/england_data/copy_to_gcs.sh
+  repository_tree:
+    status: captured
+    sha: a0736beb3269a71b2f5b13cafe8fb5e7f6f540f4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Please refer to the official site for this repository for visualizations and other relevant information:
+    https://health.google.com/covid-19/open-data/'
+  why_used: Datasets of daily time-series data related to COVID-19 for over 20,000 distinct locations around the
+    world.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - PyYAML
+    - Scrapy
+    - Unidecode
+    - beautifulsoup4
+    - gevent
+    - google-api-python-client
+    - google-cloud-firestore
+    - google-cloud-scheduler
+    - google-cloud-secret-manager
+    - google-cloud-storage
+    - gunicorn
+    - markupsafe
+    - odfpy
+    - openpyxl
+    - pandas
+    - protobuf
+    - requests
+    - scipy
+    - tqdm
+    - uk-covid19
+    - xlrd
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/__init__.py, src/appengine.py,
+    src/england_data/constants.py, src/england_data/copy_to_gcs.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/covid-19-open-data/blob/main/README.md
+  path: README.md
+  blob_sha: 3972db1911fac00958dc5e2c80439b6ca5263b88
+  retrieved: true
+- type: manifest
+  path: src/Dockerfile
+  blob_sha: 5b263db8a37b2db721b2d04c229fe43bf3daae9e
+  retrieved: true
+- type: manifest
+  path: src/requirements.txt
+  blob_sha: 62436294743e89c93e5e1ba495ae44a27a6613be
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 901210
+    Shell: 10370
+    Dockerfile: 1839
+- type: Git tree
+  status: captured
+  sha: a0736beb3269a71b2f5b13cafe8fb5e7f6f540f4
+  truncated: false
+- type: source_file
+  path: src/__init__.py
+  blob_sha: 6913f02e364263186c2e097b1e3690d55fb04155
+  retrieved: true
+- type: source_file
+  path: src/appengine.py
+  blob_sha: c525f1313d294fd552881b2d5156a21c20f0111f
+  retrieved: true
+- type: source_file
+  path: src/england_data/constants.py
+  blob_sha: 80b3e66ef5da7b8c1849d85af2b54bfc4126e35d
+  retrieved: true
+- type: source_file
+  path: src/england_data/copy_to_gcs.sh
+  blob_sha: 9d1c28897bd0e6612b12deb8384da10838c548b6
+  retrieved: true

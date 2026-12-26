@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:05:15+00:00'
+evidence_fingerprint: e9098d01922a5033b46c012eca56bf7bf871aadc64c916da93f48b982a88334c
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-tailspin-spacegame-web-docker
+  repository_id: 248584334
+  url: https://github.com/MicrosoftDocs/mslearn-tailspin-spacegame-web-docker
+  description: Code used in Microsoft Learn modules to support Azure DevOps
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-05-22T15:52:19Z'
+  stars: 18
+  readme_url: https://github.com/MicrosoftDocs/mslearn-tailspin-spacegame-web-docker/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e0884a759dbf67a05c3ef79af0195292e70f46dd
+  manifest_paths:
+  - package.json
+  - Tailspin.SpaceGame.Web/Dockerfile
+  source_files_inspected:
+  - Tailspin.SpaceGame.Web/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+  - Tailspin.SpaceGame.Web/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js
+  - gulpfile.js
+  - Tailspin.SpaceGame.Web/Controllers/HomeController.cs
+  repository_tree:
+    status: captured
+    sha: a1610f7f6ba4cf38d9a22ee2b90e01b503e1bab4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.microsoft.com.
+  why_used: Code used in Microsoft Learn modules to support Azure DevOps
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - C#
+    - SCSS
+    - CSS
+    - JavaScript
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - gulp
+    - gulp-clean-css
+    - gulp-concat
+    - gulp-uglify
+    - node-sass
+    - rimraf
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Tailspin.SpaceGame.Web/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js,
+    Tailspin.SpaceGame.Web/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js, gulpfile.js,
+    Tailspin.SpaceGame.Web/Controllers/HomeController.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-tailspin-spacegame-web-docker/blob/main/README.md
+  path: README.md
+  blob_sha: e0884a759dbf67a05c3ef79af0195292e70f46dd
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 6bb1bab54d7a66012d70185045af8a0393533bb6
+  retrieved: true
+- type: manifest
+  path: Tailspin.SpaceGame.Web/Dockerfile
+  blob_sha: affad266708e0090b677c93f0ddf5cc314283a19
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 19802
+    C#: 16469
+    SCSS: 4579
+    CSS: 3812
+    JavaScript: 1515
+    Dockerfile: 783
+- type: Git tree
+  status: captured
+  sha: a1610f7f6ba4cf38d9a22ee2b90e01b503e1bab4
+  truncated: false
+- type: source_file
+  path: Tailspin.SpaceGame.Web/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+  blob_sha: 6af3efad07803f24e47c9255afd95ac702eebe37
+  retrieved: true
+- type: source_file
+  path: Tailspin.SpaceGame.Web/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js
+  blob_sha: 5f6e039b62e1c1c9f6583a11608bdc8ec8bf9d6c
+  retrieved: true
+- type: source_file
+  path: gulpfile.js
+  blob_sha: b2cf3b28707232cdfbe5133c627bfffd02725dd4
+  retrieved: true
+- type: source_file
+  path: Tailspin.SpaceGame.Web/Controllers/HomeController.cs
+  blob_sha: e4c0dbad3f926338fd09e2ef1b531db830ceee85
+  retrieved: true

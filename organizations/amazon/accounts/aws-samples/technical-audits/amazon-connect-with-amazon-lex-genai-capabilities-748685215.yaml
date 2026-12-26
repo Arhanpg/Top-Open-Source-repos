@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T08:55:07+00:00'
+evidence_fingerprint: f906e4eb15ce78f801661e91105d64613cc418a61ce1460fc50151e7925d5763
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-connect-with-amazon-lex-genai-capabilities
+  repository_id: 748685215
+  url: https://github.com/aws-samples/amazon-connect-with-amazon-lex-genai-capabilities
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-03-24T16:53:13Z'
+  stars: 14
+  readme_url: https://github.com/aws-samples/amazon-connect-with-amazon-lex-genai-capabilities/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e389f0f3467a43d917f63fd0275c3bad24e630f5
+  manifest_paths:
+  - Dockerfile
+  - dependencies/requirements.txt
+  source_files_inspected:
+  - app/lambda_function.py
+  - scripts/build.sh
+  - scripts/cleanup.sh
+  - scripts/deploy.sh
+  repository_tree:
+    status: captured
+    sha: f9c74e4770addfe877598c334c42c5df980b2516
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: In this solution, we showcase a practical application of Amazon Connect integration with Amazon Lex and
+    Amazon Bedrock/Titan to improve the understanding of intents.
+  why_used: In this solution, we showcase a practical application of Amazon Connect integration with Amazon Lex
+    and Amazon Bedrock/Titan to improve the understanding of intents.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - langchain
+    - pandas
+    - transformers
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/lambda_function.py,
+    scripts/build.sh, scripts/cleanup.sh, scripts/deploy.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-connect-with-amazon-lex-genai-capabilities/blob/main/README.md
+  path: README.md
+  blob_sha: e389f0f3467a43d917f63fd0275c3bad24e630f5
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 56f6c78211db363e2d05201d1a06044cee82e143
+  retrieved: true
+- type: manifest
+  path: dependencies/requirements.txt
+  blob_sha: f5be220738b6f6dc639e25b5c19a810fea9529a0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 13757
+    Shell: 6833
+    Dockerfile: 229
+- type: Git tree
+  status: captured
+  sha: f9c74e4770addfe877598c334c42c5df980b2516
+  truncated: false
+- type: source_file
+  path: app/lambda_function.py
+  blob_sha: b5abb672f3fddebe4719f8df4fc95023d1bbd802
+  retrieved: true
+- type: source_file
+  path: scripts/build.sh
+  blob_sha: a87c8f3f67ad5a347b23b4a500c06bb735720795
+  retrieved: true
+- type: source_file
+  path: scripts/cleanup.sh
+  blob_sha: 52c280d361b2937a7d89cf2eec06226a80546b66
+  retrieved: true
+- type: source_file
+  path: scripts/deploy.sh
+  blob_sha: 095d48fb9d015b5773a4ead3084bb244a6db1464
+  retrieved: true

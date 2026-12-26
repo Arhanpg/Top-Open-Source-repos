@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:04:27+00:00'
+evidence_fingerprint: c5ebb5fc969eb3882408a2a645e04170b6d67754e96f2ac0bf12045a5ea74576
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/crashlytics-logs-to-datadog
+  repository_id: 360699869
+  url: https://github.com/GoogleCloudPlatform/crashlytics-logs-to-datadog
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-04-27T07:35:20Z'
+  stars: 3
+  readme_url: https://github.com/GoogleCloudPlatform/crashlytics-logs-to-datadog/blob/main/README.md
+  readme_path: README.md
+  readme_sha: fcfe79bbce44024e98411a46e3b5a152f138831f
+  manifest_paths:
+  - build.gradle
+  source_files_inspected:
+  - src/main/java/com/google/cloud/solutions/bqtodatadog/accumulator/GroupByBatchSize.java
+  - src/main/java/com/google/cloud/solutions/bqtodatadog/BigQueryToDatadogPipeline.java
+  - src/main/java/com/google/cloud/solutions/bqtodatadog/BigQueryToDatadogPipelineOptions.java
+  - src/main/java/com/google/cloud/solutions/bqtodatadog/SendBigQueryTableRowToDatadog.java
+  repository_tree:
+    status: captured
+    sha: aa5edb014acfa10dac732f45ff03a066c96826b2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This document discusses how to export Firebase Crashlytics logs from BigQuery tables to Datadog.
+  why_used: This document discusses how to export Firebase Crashlytics logs from BigQuery tables to Datadog.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/google/cloud/solutions/bqtodatadog/accumulator/GroupByBatchSize.java,
+    src/main/java/com/google/cloud/solutions/bqtodatadog/BigQueryToDatadogPipeline.java, src/main/java/com/google/cloud/solutions/bqtodatadog/BigQueryToDatadogPipelineOptions.java,
+    src/main/java/com/google/cloud/solutions/bqtodatadog/SendBigQueryTableRowToDatadog.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/crashlytics-logs-to-datadog/blob/main/README.md
+  path: README.md
+  blob_sha: fcfe79bbce44024e98411a46e3b5a152f138831f
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 6712d11159016bc9a0413ad04a34ce4bee87fb41
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 43744
+    Shell: 1714
+- type: Git tree
+  status: captured
+  sha: aa5edb014acfa10dac732f45ff03a066c96826b2
+  truncated: false
+- type: source_file
+  path: src/main/java/com/google/cloud/solutions/bqtodatadog/accumulator/GroupByBatchSize.java
+  blob_sha: 9342af017c85d1018352be389912644bc859c172
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/cloud/solutions/bqtodatadog/BigQueryToDatadogPipeline.java
+  blob_sha: e66bafad1c3c1d2a743df529775dcdae8e659c30
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/cloud/solutions/bqtodatadog/BigQueryToDatadogPipelineOptions.java
+  blob_sha: b28d6a48c1b9e097fc8144e89bd90f5905cdebc3
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/cloud/solutions/bqtodatadog/SendBigQueryTableRowToDatadog.java
+  blob_sha: 867a0bcd90df122153818075c16938076b1c86a4
+  retrieved: true

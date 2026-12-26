@@ -1,0 +1,158 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:07:51+00:00'
+evidence_fingerprint: d8fd067bbf32e6bc32feb81f386772217e56d2e995f2d8c31851d4642f62c12a
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/grace-kernel
+  repository_id: 603178437
+  url: https://github.com/NVIDIA/grace-kernel
+  description: Upstream Kernel with Grace upstream pending patches for partners. Patches include any bug fixes during
+    Grace production while they await upstreaming.
+  default_branch: grace-kernel-6.1.y
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-29T21:21:47Z'
+  stars: 16
+  readme_url: https://github.com/NVIDIA/grace-kernel/blob/grace-kernel-6.1.y/README.md
+  readme_path: README.md
+  readme_sha: 32493dd10ad338b41f023c48fb8818009c67b460
+  manifest_paths:
+  - Makefile
+  - block/Makefile
+  - certs/Makefile
+  - crypto/Makefile
+  - Documentation/Makefile
+  - drivers/Makefile
+  source_files_inspected:
+  - drivers/net/ethernet/mellanox/mlx5/core/main.c
+  - arch/alpha/boot/main.c
+  - arch/powerpc/boot/main.c
+  - arch/riscv/kvm/main.c
+  repository_tree:
+    status: captured
+    sha: b3b97b23bc37051e74caa05d39bc6b7266704281
+    truncated: true
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!IMPORTANT] > As of 2026-10-15 this repository is deprecated and is no longer maintained. > It was
+    published to share Grace bring-up patches while they were awaiting > upstream. It has not been updated since
+    July 2023. > > Do not use this tree for new work. For NVIDIA server / BaseOS linux-nvidia > kernels, see https://github.com/NVIDIA/NV-Kernels.
+    For current Grace support, > use upstream Linux. > > This repository will be archived (read-only).'
+  why_used: Upstream Kernel with Grace upstream pending patches for partners. Patches include any bug fixes during
+    Grace production while they await upstreaming.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Assembly
+    - Shell
+    - Makefile
+    - Python
+    - Perl
+    - Rust
+    - C++
+    - SmPL
+    - Yacc
+    - Roff
+    - Lex
+    - Awk
+    - UnrealScript
+    - Linker Script
+    - Gherkin
+    - M4
+    - MATLAB
+    - Clojure
+    - XS
+    - sed
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: drivers/net/ethernet/mellanox/mlx5/core/main.c,
+    arch/alpha/boot/main.c, arch/powerpc/boot/main.c, arch/riscv/kvm/main.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/grace-kernel/blob/grace-kernel-6.1.y/README.md
+  path: README.md
+  blob_sha: 32493dd10ad338b41f023c48fb8818009c67b460
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 57c891b8b13cc16e73a9bec0bf2bafbd2ee0e5f0
+  retrieved: true
+- type: manifest
+  path: block/Makefile
+  blob_sha: 4e01bb71ad6e07b7176caf277724a35b54fa4056
+  retrieved: true
+- type: manifest
+  path: certs/Makefile
+  blob_sha: 799ad7b9e68a0f684794a472c77ffdd706eef292
+  retrieved: true
+- type: manifest
+  path: crypto/Makefile
+  blob_sha: 303b21c43df05a5e4784b355150daadbd9ec8d66
+  retrieved: true
+- type: manifest
+  path: Documentation/Makefile
+  blob_sha: 64d44c1ecad314968feaf4e45c8f892e4764c7e7
+  retrieved: true
+- type: manifest
+  path: drivers/Makefile
+  blob_sha: bdf1c66141c9bd5e8241a32233b768587e630504
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 1173854823
+    Assembly: 9591743
+    Shell: 3857630
+    Makefile: 2394713
+    Python: 1346378
+    Perl: 1205953
+    Rust: 346584
+    C++: 306539
+    SmPL: 160139
+    Yacc: 126384
+    Roff: 86740
+    Lex: 63495
+    Awk: 52554
+    UnrealScript: 17732
+    Linker Script: 9655
+    Gherkin: 9542
+    M4: 3325
+    MATLAB: 2482
+    Clojure: 2044
+    XS: 1239
+    sed: 379
+- type: Git tree
+  status: captured
+  sha: b3b97b23bc37051e74caa05d39bc6b7266704281
+  truncated: true
+- type: source_file
+  path: drivers/net/ethernet/mellanox/mlx5/core/main.c
+  blob_sha: 077204929fe4a6fedc010211381e5697f7f98c9f
+  retrieved: true
+- type: source_file
+  path: arch/alpha/boot/main.c
+  blob_sha: e5347a08000867816c67ec542a0e31a5c4de15d9
+  retrieved: true
+- type: source_file
+  path: arch/powerpc/boot/main.c
+  blob_sha: cae31a6e8f029db10660dd45806036326d5fb47c
+  retrieved: true
+- type: source_file
+  path: arch/riscv/kvm/main.c
+  blob_sha: 62eedad7ec09586aaf5e0e72a333d11b616d9934
+  retrieved: true

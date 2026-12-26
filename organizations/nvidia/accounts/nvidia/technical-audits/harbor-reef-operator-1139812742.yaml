@@ -1,0 +1,206 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:15:00+00:00'
+evidence_fingerprint: c54b75d732b7d56be851527715308a17f602f19f0f90dacdb011ccfffc1083f0
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/harbor-reef-operator
+  repository_id: 1139812742
+  url: https://github.com/NVIDIA/harbor-reef-operator
+  description: Kubernetes Operator for Harbor Reef Image Cache
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-07T19:40:22Z'
+  stars: 3
+  readme_url: https://github.com/NVIDIA/harbor-reef-operator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1d5d7e7b77b4a69c5969c0ca22265d9130583377
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - main.go
+  - pkg/apis/v1alpha1/groupversion_info.go
+  - pkg/apis/v1alpha1/types.go
+  - pkg/apis/v1alpha1/zz_generated.deepcopy.go
+  repository_tree:
+    status: captured
+    sha: 13bb3b13efacf7b71b520164ac148dbacb8e0b76
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Kubernetes operator for the Harbor Reef image caching system. It provides two controllers:'
+  why_used: Kubernetes Operator for Harbor Reef Image Cache
+  core_features:
+  - name: Watches Pods using controller-runtime informers
+    description: Watches Pods using controller-runtime informers
+    evidence:
+    - README.md#Features
+  - name: Controller caches pod status and uses event handling to watch pod events
+    description: Controller caches pod status and uses event handling to watch pod events
+    evidence:
+    - README.md#Features
+  - name: '**Selective patching**: Only patches containers that are actually in ImagePullBackOff/ErrImagePull state,
+      preventing unnecessary restarts of healthy containers'
+    description: '**Selective patching**: Only patches containers that are actually in ImagePullBackOff/ErrImagePull
+      state, preventing unnecessary restarts of healthy containers'
+    evidence:
+    - README.md#Features
+  - name: '**Incremental patching**: Can re-process pods when new containers enter ImagePullBackOff (e.g., main
+      containers after init containers complete)'
+    description: '**Incremental patching**: Can re-process pods when new containers enter ImagePullBackOff (e.g.,
+      main containers after init containers complete)'
+    evidence:
+    - README.md#Features
+  - name: '**Per-container idempotency**: Tracks which containers have been patched in harbor-reef/patched-containers
+      annotation to ensure each container is only patched o'
+    description: '**Per-container idempotency**: Tracks which containers have been patched in harbor-reef/patched-containers
+      annotation to ensure each container is only patched once (prevents loops)'
+    evidence:
+    - README.md#Features
+  - name: Adds audit annotation harbor-reef/patched with timestamp for logging purposes
+    description: Adds audit annotation harbor-reef/patched with timestamp for logging purposes
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    - Go Template
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/beorn7/perks
+    - github.com/cespare/xxhash/v2
+    - github.com/davecgh/go-spew
+    - github.com/emicklei/go-restful/v3
+    - github.com/evanphx/json-patch/v5
+    - github.com/fsnotify/fsnotify
+    - github.com/fxamacker/cbor/v2
+    - github.com/go-logr/logr
+    - github.com/go-logr/zapr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/go-openapi/swag/cmdutils
+    - github.com/go-openapi/swag/conv
+    - github.com/go-openapi/swag/fileutils
+    - github.com/go-openapi/swag/jsonname
+    - github.com/go-openapi/swag/jsonutils
+    - github.com/go-openapi/swag/loading
+    - github.com/go-openapi/swag/mangling
+    - github.com/go-openapi/swag/netutils
+    - github.com/go-openapi/swag/stringutils
+    - github.com/go-openapi/swag/typeutils
+    - github.com/go-openapi/swag/yamlutils
+    - github.com/gogo/protobuf
+    - github.com/google/btree
+    - github.com/google/gnostic-models
+    - github.com/google/go-cmp
+    - github.com/google/uuid
+    - github.com/json-iterator/go
+    - github.com/kylelemons/godebug
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/munnerz/goautoneg
+    - github.com/pmezard/go-difflib
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/spf13/pflag
+    - github.com/x448/float16
+    - go.uber.org/multierr
+    - go.uber.org/zap
+    - go.yaml.in/yaml/v2
+    - go.yaml.in/yaml/v3
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    - golang.org/x/tools
+    - gomodules.xyz/jsonpatch/v2
+    - google.golang.org/protobuf
+    - gopkg.in/evanphx/json-patch.v4
+    - gopkg.in/inf.v0
+    - k8s.io/api
+    - k8s.io/apiextensions-apiserver
+    - k8s.io/apimachinery
+    - k8s.io/client-go
+    - k8s.io/klog/v2
+    - k8s.io/kube-openapi
+    - k8s.io/utils
+    - sigs.k8s.io/controller-runtime
+    - sigs.k8s.io/json
+    - sigs.k8s.io/randfill
+    - sigs.k8s.io/structured-merge-diff/v6
+    - sigs.k8s.io/yaml
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.go, pkg/apis/v1alpha1/groupversion_info.go,
+    pkg/apis/v1alpha1/types.go, pkg/apis/v1alpha1/zz_generated.deepcopy.go'
+  setup_and_usage: []
+  limitations:
+  - 'Security: - Vulnerability disclosure: SECURITY.md'
+  - 'Security: - Do not file public issues for security reports.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/harbor-reef-operator/blob/main/README.md
+  path: README.md
+  blob_sha: 1d5d7e7b77b4a69c5969c0ca22265d9130583377
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 0607dbb03fe805d4cb94c4fb0c2ca96122f6349b
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 939101a4e91d06b7b8c9f3018422eb62358f995e
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: f772711902e6627666396958eb401fb422f1edf6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 116318
+    Makefile: 3029
+    Go Template: 1538
+    Dockerfile: 551
+- type: Git tree
+  status: captured
+  sha: 13bb3b13efacf7b71b520164ac148dbacb8e0b76
+  truncated: false
+- type: source_file
+  path: main.go
+  blob_sha: 5990fe51042df6bfbbd4b1efaef7dd4fbfa22086
+  retrieved: true
+- type: source_file
+  path: pkg/apis/v1alpha1/groupversion_info.go
+  blob_sha: 42e096503ca069b709089dc0a8b2c08379f95623
+  retrieved: true
+- type: source_file
+  path: pkg/apis/v1alpha1/types.go
+  blob_sha: 9922515870d24111ccb94ac00e3b4e86217f54d9
+  retrieved: true
+- type: source_file
+  path: pkg/apis/v1alpha1/zz_generated.deepcopy.go
+  blob_sha: 4624064961ff304fca369622cbc65ec89456ca1e
+  retrieved: true

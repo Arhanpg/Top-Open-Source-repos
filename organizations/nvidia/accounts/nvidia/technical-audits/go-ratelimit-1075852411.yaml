@@ -1,0 +1,167 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T08:52:11+00:00'
+evidence_fingerprint: 2246ef8b123902b324094109c7889f3db8c842fa12729c4749a1eafad7db40ba
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/go-ratelimit
+  repository_id: 1075852411
+  url: https://github.com/NVIDIA/go-ratelimit
+  description: High-performance distributed rate limiting library for Go with Redis backend, sliding window algorithm,
+    and dynamic configuration support
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-11-13T05:29:01Z'
+  stars: 31
+  readme_url: https://github.com/NVIDIA/go-ratelimit/blob/main/README.md
+  readme_path: README.md
+  readme_sha: acb53ed8e1823a5d2949dc05ba9eaef96548c8e7
+  manifest_paths:
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - cmd/server/main.go
+  - main.go
+  - pkg/api/admin_handler.go
+  - pkg/api/api_test.go
+  repository_tree:
+    status: captured
+    sha: e94433f4919d85062b353535823fc2958de09a0a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NVIDIA® go-ratelimit is a comprehensive, Redis-based rate limiting library for Go HTTP services. It provides
+    high-performance, distributed rate limiting with support for both request count and bandwidth (bytes served)
+    limits, making it ideal for protecting APIs and managing resource consumption in cloud-native applications.
+  why_used: High-performance distributed rate limiting library for Go with Redis backend, sliding window algorithm,
+    and dynamic configuration support
+  core_features:
+  - name: '**Dual Rate Limiting**: Limits both request count and response size (bytes served)'
+    description: '**Dual Rate Limiting**: Limits both request count and response size (bytes served)'
+    evidence:
+    - README.md#Features
+  - name: '**Sliding Window Algorithm**: More accurate than fixed windows, prevents traffic spikes at window boundaries'
+    description: '**Sliding Window Algorithm**: More accurate than fixed windows, prevents traffic spikes at window
+      boundaries'
+    evidence:
+    - README.md#Features
+  - name: '**Redis-Based**: Works across multiple server instances in a distributed environment'
+    description: '**Redis-Based**: Works across multiple server instances in a distributed environment'
+    evidence:
+    - README.md#Features
+  - name: '**Resilient Fallback**: Maintains rate limits in memory if Redis becomes unavailable'
+    description: '**Resilient Fallback**: Maintains rate limits in memory if Redis becomes unavailable'
+    evidence:
+    - README.md#Features
+  - name: '**Dynamic Per-Client Configuration**: Customize rate limits for each client at runtime'
+    description: '**Dynamic Per-Client Configuration**: Customize rate limits for each client at runtime'
+    evidence:
+    - README.md#Features
+  - name: '**RFC Compliant Headers**: Returns standard rate limit headers for client awareness'
+    description: '**RFC Compliant Headers**: Returns standard rate limit headers for client awareness'
+    evidence:
+    - README.md#Features
+  - name: '**Customizable Key Generation**: Limit by client ID, IP address, route, or any combination'
+    description: '**Customizable Key Generation**: Limit by client ID, IP address, route, or any combination'
+    evidence:
+    - README.md#Features
+  - name: '**Header-Based Rate Limiting**: Rate limit by any HTTP header (API key, tenant ID, custom fields, etc.)'
+    description: '**Header-Based Rate Limiting**: Rate limit by any HTTP header (API key, tenant ID, custom fields,
+      etc.)'
+    evidence:
+    - README.md#Features
+  - name: '**Advanced Header Options**: Sanitizers, prefixes, fallbacks, and composite keys from multiple headers'
+    description: '**Advanced Header Options**: Sanitizers, prefixes, fallbacks, and composite keys from multiple
+      headers'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/cespare/xxhash/v2
+    - github.com/davecgh/go-spew
+    - github.com/dgryski/go-rendezvous
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/pmezard/go-difflib
+    - github.com/redis/go-redis/v9
+    - github.com/stretchr/testify
+    - github.com/uptrace/opentelemetry-go-extra/otelutil
+    - github.com/uptrace/opentelemetry-go-extra/otelzap
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/log
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/trace
+    - go.uber.org/multierr
+    - go.uber.org/zap
+    - gopkg.in/yaml.v2
+    - gopkg.in/yaml.v3
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/server/main.go,
+    main.go, pkg/api/admin_handler.go, pkg/api/api_test.go'
+  setup_and_usage:
+  - 'Installation: go get github.com/NVIDIA/go-ratelimit/pkg/ratelimit'
+  - 'Quick Start: "github.com/NVIDIA/go-ratelimit/pkg/ratelimit"'
+  - 'Quick Start: "github.com/redis/go-redis/v9"'
+  - 'Quick Start: // Create Redis client'
+  - 'Quick Start: rdb := redis.NewClient(&redis.Options{'
+  - 'Quick Start: Addr: "localhost:6379",'
+  - 'Quick Start: // Create rate limiter with default options'
+  - 'Quick Start: options := ratelimit.DefaultOptions(rdb)'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/go-ratelimit/blob/main/README.md
+  path: README.md
+  blob_sha: acb53ed8e1823a5d2949dc05ba9eaef96548c8e7
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 1be3125cdb21d4b749b8cb95805b19e231f39178
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 3a88d21f4db57aebf15465aa7b4a063d29585591
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 282924
+    Makefile: 4973
+    Shell: 3780
+- type: Git tree
+  status: captured
+  sha: e94433f4919d85062b353535823fc2958de09a0a
+  truncated: false
+- type: source_file
+  path: cmd/server/main.go
+  blob_sha: 799dca1aa3eafcdb40d3525a7b8cdcddd132205e
+  retrieved: true
+- type: source_file
+  path: main.go
+  blob_sha: b7d6eb8a6f2030e0920a713a8ca0673f5f872e7d
+  retrieved: true
+- type: source_file
+  path: pkg/api/admin_handler.go
+  blob_sha: 70a3650adf6c6721aaa2144dda7cd124921d5081
+  retrieved: true
+- type: source_file
+  path: pkg/api/api_test.go
+  blob_sha: 079abf4e7434fcb4858220423584c235574ea2de
+  retrieved: true

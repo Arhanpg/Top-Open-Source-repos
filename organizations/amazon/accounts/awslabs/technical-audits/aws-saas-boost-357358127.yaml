@@ -1,0 +1,175 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:04:52+00:00'
+evidence_fingerprint: 8bb11340fa727e141cfd22340d7216c877bfa4bc0584464628d67b8ee125a690
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-saas-boost
+  repository_id: 357358127
+  url: https://github.com/awslabs/aws-saas-boost
+  description: AWS SaaS Boost is a ready-to-use toolset that removes the complexity of successfully running SaaS
+    workloads in the AWS cloud.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-13T18:27:26Z'
+  stars: 972
+  readme_url: https://github.com/awslabs/aws-saas-boost/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1f6a35491438e26a1bea5c41ffaa5279eebd5129
+  manifest_paths:
+  - pom.xml
+  - functions/pom.xml
+  - installer/pom.xml
+  - layers/pom.xml
+  - metering-billing/pom.xml
+  - metrics-analytics/pom.xml
+  source_files_inspected:
+  - client/web/src/api/index.js
+  - client/web/src/App.js
+  - client/web/src/billing/api/index.js
+  - client/web/src/billing/ducks/index.js
+  repository_tree:
+    status: captured
+    sha: a101adb481a2e326d306042150eecf865813373d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS SaaS Boost provides organizations with ready-to-use core software elements for successfully running
+    SaaS workloads in the cloud. Software builders can focus on preserving core intellectual property by removing
+    the complexities of building SaaS solutions using AWS SaaS Boost.
+  why_used: AWS SaaS Boost is a ready-to-use toolset that removes the complexity of successfully running SaaS workloads
+    in the AWS cloud.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - JavaScript
+    - Shell
+    - SCSS
+    - Python
+    - PowerShell
+    - CSS
+    - HTML
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - SaaSBoostInstall
+    - Utils
+    - acm
+    - apigateway
+    - aws-lambda-java-core
+    - aws-lambda-java-events
+    - aws-lambda-java-log4j2
+    - cloudformation
+    - ecr
+    - git-commit-id-maven-plugin
+    - iam
+    - jackson-databind
+    - jackson-dataformat-yaml
+    - junit
+    - lambda
+    - log4j-api
+    - log4j-core
+    - log4j-slf4j-impl
+    - maven-assembly-plugin
+    - maven-checkstyle-plugin
+    - maven-compiler-plugin
+    - maven-project-info-reports-plugin
+    - maven-shade-plugin
+    - maven-surefire-plugin
+    - mockito-core
+    - quicksight
+    - route53
+    - s3
+    - saasboost
+    - saasboost-functions
+    - saasboost-layers
+    - saasboost-metering-billing
+    - saasboost-metrics-analytics
+    - secretsmanager
+    - slf4j-api
+    - slf4j-nop
+    - spotbugs-maven-plugin
+    - ssm
+    - sts
+    - url-connection-client
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: client/web/src/api/index.js,
+    client/web/src/App.js, client/web/src/billing/api/index.js, client/web/src/billing/ducks/index.js'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-saas-boost/blob/main/README.md
+  path: README.md
+  blob_sha: 1f6a35491438e26a1bea5c41ffaa5279eebd5129
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 248786ca3f897a0c429c945d6ae4e53397f202ae
+  retrieved: true
+- type: manifest
+  path: functions/pom.xml
+  blob_sha: 2ac954754389989e3594564f7bcdca545cb37ac1
+  retrieved: true
+- type: manifest
+  path: installer/pom.xml
+  blob_sha: 99327ec7b1b72a8466fa281adb8f417ec32d6605
+  retrieved: true
+- type: manifest
+  path: layers/pom.xml
+  blob_sha: ea4ac1b93079d5212d53104b2d63bd259ec5e674
+  retrieved: true
+- type: manifest
+  path: metering-billing/pom.xml
+  blob_sha: af71676f04e727c98146c93e3e669e86b3d6e6d1
+  retrieved: true
+- type: manifest
+  path: metrics-analytics/pom.xml
+  blob_sha: de108f8eeb6a011f32aeffede4aa9bc28e3f104a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 1568934
+    JavaScript: 505128
+    Shell: 91441
+    SCSS: 86203
+    Python: 18529
+    PowerShell: 4602
+    CSS: 2688
+    HTML: 2630
+    Dockerfile: 1782
+- type: Git tree
+  status: captured
+  sha: a101adb481a2e326d306042150eecf865813373d
+  truncated: false
+- type: source_file
+  path: client/web/src/api/index.js
+  blob_sha: cbd67b7b9d6cda6b101c7d3d6696be2812c98930
+  retrieved: true
+- type: source_file
+  path: client/web/src/App.js
+  blob_sha: 0cc98e2c6957cb4243c2ce27c3af8f7fbf45b747
+  retrieved: true
+- type: source_file
+  path: client/web/src/billing/api/index.js
+  blob_sha: e9c52ff3e1cb9bc09db8f98c99f396a277a4eb56
+  retrieved: true
+- type: source_file
+  path: client/web/src/billing/ducks/index.js
+  blob_sha: 703e3df27f7fad0e7ffe117ac46602c8776c9183
+  retrieved: true

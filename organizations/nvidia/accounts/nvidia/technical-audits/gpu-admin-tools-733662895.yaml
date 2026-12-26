@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T08:56:59+00:00'
+evidence_fingerprint: b9266d85296c60d5e054b4ee8d941340edd8e9368a9c081f7de91187355dce1c
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/gpu-admin-tools
+  repository_id: 733662895
+  url: https://github.com/NVIDIA/gpu-admin-tools
+  description: GPU Admin Tools. Includes Confidential Computing controls for H100, and other functionality
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T04:36:36Z'
+  stars: 108
+  readme_url: https://github.com/NVIDIA/gpu-admin-tools/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 64461e2e58360194568926ac07e8f8b605695547
+  manifest_paths: []
+  source_files_inspected:
+  - cli/main.py
+  - cli/__init__.py
+  - cli/core.py
+  - cli/no_device.py
+  repository_tree:
+    status: captured
+    sha: 1293dc9a092860ad963d0919af72705a409ee396
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This utility is used for various configuration including the Confidential Computing (CC) and Bare Metal
+    Secure AI (BMSAI) modes of supported GPUs as well as some debug/test tasks. It is designed to be run as a privileged
+    python3 command.
+  why_used: GPU Admin Tools. Includes Confidential Computing controls for H100, and other functionality
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cli/main.py, cli/__init__.py,
+    cli/core.py, cli/no_device.py'
+  setup_and_usage:
+  - 'Usage: sudo python3 nvidia_gpu_tools.py --help'
+  - 'Usage: NVIDIA GPU Tools version v2025.03.26o'
+  - 'Usage: Command line arguments: [''nvidia_gpu_tools.py'', ''--help'']'
+  - 'Usage: usage: nvidia_gpu_tools.py [-h] [--devices DEVICES] [--gpu GPU]'
+  - 'Usage: [--gpu-bdf GPU_BDF] [--gpu-name GPU_NAME]'
+  - 'Usage: [--log {debug,info,warning,error,critical}]'
+  - 'Usage: [--mmio-access-type {devmem,sysfs,mods,vfio}]'
+  - 'Usage: [--recover-broken-gpu]'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/gpu-admin-tools/blob/main/README.md
+  path: README.md
+  blob_sha: 64461e2e58360194568926ac07e8f8b605695547
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 9504795
+- type: Git tree
+  status: captured
+  sha: 1293dc9a092860ad963d0919af72705a409ee396
+  truncated: false
+- type: source_file
+  path: cli/main.py
+  blob_sha: c4e7be041653e0760c37dc3e5afc48a321a758ce
+  retrieved: true
+- type: source_file
+  path: cli/__init__.py
+  blob_sha: 88d0bd00ad88fc64d31927d0d21cd64a0fd62615
+  retrieved: true
+- type: source_file
+  path: cli/core.py
+  blob_sha: b87304689fca1a805938996aa727d79381e1ed31
+  retrieved: true
+- type: source_file
+  path: cli/no_device.py
+  blob_sha: 8f9844463c22bbe87a9be13df32f298f15feaf96
+  retrieved: true

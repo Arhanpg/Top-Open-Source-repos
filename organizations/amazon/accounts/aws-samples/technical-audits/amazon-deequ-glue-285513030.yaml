@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:04:43+00:00'
+evidence_fingerprint: ae0fcedefc86f006d2d423f2dcd2cf4ae22a93430d68115c3f7c195488aebe44
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-deequ-glue
+  repository_id: 285513030
+  url: https://github.com/aws-samples/amazon-deequ-glue
+  description: Automated data quality suggestions and analysis with Deequ on AWS Glue
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-12-29T18:30:28Z'
+  stars: 93
+  readme_url: https://github.com/aws-samples/amazon-deequ-glue/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e035d441b63bf76d1d5d9a342fc9a3ba0c581c5f
+  manifest_paths:
+  - src/deequ-constraints/package.json
+  source_files_inspected:
+  - src/deequ-constraints/src/App.js
+  - src/deequ-constraints/src/index.js
+  - src/deequ-constraints/src/App.test.js
+  - src/deequ-constraints/src/components/Analyzer.js
+  repository_tree:
+    status: captured
+    sha: e581fbcae8ccdd58669e983ccd8590db84413c1b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Read our AWS Big Data Blog for an in-depth look at this solution.
+  why_used: Automated data quality suggestions and analysis with Deequ on AWS Glue
+  core_features: []
+  technology_stack:
+    languages:
+    - Scala
+    - JavaScript
+    - Velocity Template Language
+    - Shell
+    - Python
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@emotion/core'
+    - '@emotion/styled'
+    - '@reach/tabs'
+    - '@rebass/emotion'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - aws-amplify
+    - aws-amplify-react
+    - normalize.css
+    - react
+    - react-dom
+    - react-icons
+    - react-scripts
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/deequ-constraints/src/App.js,
+    src/deequ-constraints/src/index.js, src/deequ-constraints/src/App.test.js, src/deequ-constraints/src/components/Analyzer.js'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-deequ-glue/blob/master/README.md
+  path: README.md
+  blob_sha: e035d441b63bf76d1d5d9a342fc9a3ba0c581c5f
+  retrieved: true
+- type: manifest
+  path: src/deequ-constraints/package.json
+  blob_sha: edffbcb95c225c750138460ecfdf4c691d19f948
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Scala: 43118
+    JavaScript: 34131
+    Velocity Template Language: 23558
+    Shell: 6601
+    Python: 5119
+    HTML: 1744
+    CSS: 700
+- type: Git tree
+  status: captured
+  sha: e581fbcae8ccdd58669e983ccd8590db84413c1b
+  truncated: false
+- type: source_file
+  path: src/deequ-constraints/src/App.js
+  blob_sha: ce5380f2dde218209c4c64a35d148a3becba2335
+  retrieved: true
+- type: source_file
+  path: src/deequ-constraints/src/index.js
+  blob_sha: 3efe9bb7f45d4833098f292f5d6ab269a828a3b8
+  retrieved: true
+- type: source_file
+  path: src/deequ-constraints/src/App.test.js
+  blob_sha: 4db7ebc25c2d066cd254805af5dda1ed1d2bc819
+  retrieved: true
+- type: source_file
+  path: src/deequ-constraints/src/components/Analyzer.js
+  blob_sha: 5254ebb48593baf4c0163b8bb348f355bb674b8b
+  retrieved: true

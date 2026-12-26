@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:15:56+00:00'
+evidence_fingerprint: 16098e9ceb18a1174662d03182ee5baad171f67c4a5b87fb99e982644e5c809b
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Bingo
+  repository_id: 1034365347
+  url: https://github.com/microsoft/Bingo
+  description: '[Preprint''25] Code and data repo of the paper "BINGO: Boosting Efficient Reasoning of LLMs via
+    Dynamic and Significance-based Reinforcement Learning"'
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-13T16:01:12Z'
+  stars: 6
+  readme_url: https://github.com/microsoft/Bingo/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 77d057ceb5d94e3babeef39752508c8ef959faec
+  manifest_paths: []
+  source_files_inspected:
+  - compressor_client.py
+  - compressor_server.py
+  - data_preprocess/aime.py
+  - data_preprocess/gsm8k.py
+  repository_tree:
+    status: captured
+    sha: d4c81311da0b0b0b7dcbd54b62d88132b19dfa6b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'We propose **Bingo**, an RL framework that enhances efficient reasoning in LLMs through advanced length-based
+    reward design. It incorporates two key mechanisms: a significance-aware length reward that gradually guides
+    the model to reduce only insignificant tokens, and a dynamic length reward that initially encourages elaborate
+    reasoning for hard questions but decays over time. This approach achieves a favorable trade-off between accuracy
+    and efficiency, outperforming vanilla rewards and other length-based reward baselines.'
+  why_used: '[Preprint''25] Code and data repo of the paper "BINGO: Boosting Efficient Reasoning of LLMs via Dynamic
+    and Significance-based Reinforcement Learning"'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: compressor_client.py,
+    compressor_server.py, data_preprocess/aime.py, data_preprocess/gsm8k.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Bingo/blob/main/README.md
+  path: README.md
+  blob_sha: 77d057ceb5d94e3babeef39752508c8ef959faec
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 71620
+    Shell: 4509
+- type: Git tree
+  status: captured
+  sha: d4c81311da0b0b0b7dcbd54b62d88132b19dfa6b
+  truncated: false
+- type: source_file
+  path: compressor_client.py
+  blob_sha: 9cc92b5e31b12d69360b0354c0b1133ca5ed92a2
+  retrieved: true
+- type: source_file
+  path: compressor_server.py
+  blob_sha: e2c4a38ce46b00778b90447a2895ea832fed56c2
+  retrieved: true
+- type: source_file
+  path: data_preprocess/aime.py
+  blob_sha: 98e35e82d7f5f26ac07a4e550f177d27a03d7446
+  retrieved: true
+- type: source_file
+  path: data_preprocess/gsm8k.py
+  blob_sha: 7db57e925273ee4b2246726f32856bb2b1249e41
+  retrieved: true

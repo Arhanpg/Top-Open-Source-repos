@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T08:54:11+00:00'
+evidence_fingerprint: b3f870c7f7cfec6c9917f60c613a80570dd0bc58be6d85c6b7fdb6b86fafeb6a
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/ObjectDetectionUsingCntk
+  repository_id: 70264450
+  url: https://github.com/Azure/ObjectDetectionUsingCntk
+  description: Fast R-CNN Object Detection on Azure using CNTK
+  default_branch: master
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-09-07T13:57:00Z'
+  stars: 130
+  readme_url: https://github.com/Azure/ObjectDetectionUsingCntk/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 6205715f2513b785778fb80672064a0e3efb3a60
+  manifest_paths:
+  - resources/python35_64bit_requirements/requirements.txt
+  source_files_inspected:
+  - 1_computeRois.py
+  - 2_cntkGenerateInputs.py
+  - 3_runCntk.py
+  - 4_trainSvm.py
+  repository_tree:
+    status: captured
+    sha: 54d7a67511c5a05f4e5d9fdb761ae5a45507cd23
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Fast R-CNN Object Detection Tutorial for Microsoft Cognitive Toolkit (CNTK) ==============
+  why_used: Fast R-CNN Object Detection on Azure using CNTK
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - EasyDict
+    - Pillow
+    - dlib
+    - future
+    - scikit-learn
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: 1_computeRois.py,
+    2_cntkGenerateInputs.py, 3_runCntk.py, 4_trainSvm.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/ObjectDetectionUsingCntk/blob/master/README.md
+  path: README.md
+  blob_sha: 6205715f2513b785778fb80672064a0e3efb3a60
+  retrieved: true
+- type: manifest
+  path: resources/python35_64bit_requirements/requirements.txt
+  blob_sha: 30800fb51c772088adbfdbd0219b1836b2098fca
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 172220
+- type: Git tree
+  status: captured
+  sha: 54d7a67511c5a05f4e5d9fdb761ae5a45507cd23
+  truncated: false
+- type: source_file
+  path: 1_computeRois.py
+  blob_sha: d76504aa6ae3b982e918ddab7c756b88175de247
+  retrieved: true
+- type: source_file
+  path: 2_cntkGenerateInputs.py
+  blob_sha: 4da5c884282dae38291b71e4e00e08037a5feb47
+  retrieved: true
+- type: source_file
+  path: 3_runCntk.py
+  blob_sha: 961ec6136289bd6793405d65799a7d9587f3ac8b
+  retrieved: true
+- type: source_file
+  path: 4_trainSvm.py
+  blob_sha: 81beae24a412d2576d527f1ff4adb5afb9fd0efa
+  retrieved: true

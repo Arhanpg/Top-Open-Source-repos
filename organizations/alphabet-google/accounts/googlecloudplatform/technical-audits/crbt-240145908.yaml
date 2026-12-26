@@ -1,0 +1,138 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:05:40+00:00'
+evidence_fingerprint: 275d56693c7ade0a077bd710500adbdcc7d5d2024535c59560427b800d2f8903
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/crbt
+  repository_id: 240145908
+  url: https://github.com/GoogleCloudPlatform/crbt
+  description: Cloud Run Bootstrap Tool
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-17T03:33:09Z'
+  stars: 10
+  readme_url: https://github.com/GoogleCloudPlatform/crbt/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 6b3e68b34e1a693f5a29babad29b6049f46ef925
+  manifest_paths:
+  - package.json
+  - templates/cloudrun/api-expressjs-datafiles/Dockerfile
+  - templates/cloudrun/api-expressjs-datafiles/package.json
+  - templates/cloudrun/backend-gcloud-dataflow/Dockerfile
+  - templates/cloudrun/backend-gcloud-dataflow/package.json
+  - templates/cloudrun/web-expressjs-fancystore/Dockerfile
+  source_files_inspected:
+  - customize/domain/index.js
+  - customize/envvars/index.js
+  - deploy/index.js
+  - destroy/cloudbuild/index.js
+  repository_tree:
+    status: captured
+    sha: 449f654872067cd7bb56c5405401df936083cc3f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Note: This tool is not officially part of the Cloud Run product and provided as-is as a convenience
+    utility for getting started. Google does not guarantee long-term maintenance for this project.**'
+  why_used: Cloud Run Bootstrap Tool
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - EJS
+    - Dockerfile
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - cli-color
+    - cli-spinner
+    - commander
+    - cors
+    - express
+    - fs-extra
+    - inquirer
+    - ncp
+    - pkg
+    - prettyjson
+    - timediff
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: customize/domain/index.js,
+    customize/envvars/index.js, deploy/index.js, destroy/cloudbuild/index.js'
+  setup_and_usage:
+  - 'Usage: The command crbt --help lists the available commands and crbt --help shows more details for an individual
+    command.'
+  - 'Usage: Below is a brief list of the available commands and their function:'
+  limitations:
+  - 'Known Issues: - Handling existing resource conflicts may cause overwriting existing resources, or initialization
+    to fail and require rollback with crbt destroy and in some cases manual cleanup of deployed services.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/crbt/blob/master/README.md
+  path: README.md
+  blob_sha: 6b3e68b34e1a693f5a29babad29b6049f46ef925
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: c6534bb7c98e3a4946e373e2bdef0af7aa85c67f
+  retrieved: true
+- type: manifest
+  path: templates/cloudrun/api-expressjs-datafiles/Dockerfile
+  blob_sha: 7fbe4e49493269a8a54d181f7b43c5d7e61ed4db
+  retrieved: true
+- type: manifest
+  path: templates/cloudrun/api-expressjs-datafiles/package.json
+  blob_sha: 452e1c42d99d6463a08eff5b11c214d0eb0ff1ce
+  retrieved: true
+- type: manifest
+  path: templates/cloudrun/backend-gcloud-dataflow/Dockerfile
+  blob_sha: d2eb2e88ef05e8d9842405570c7d51f86c6e8824
+  retrieved: true
+- type: manifest
+  path: templates/cloudrun/backend-gcloud-dataflow/package.json
+  blob_sha: 3433d02a5adfab45c4815f68e7670a08b3cff485
+  retrieved: true
+- type: manifest
+  path: templates/cloudrun/web-expressjs-fancystore/Dockerfile
+  blob_sha: 4d78fc6296046f838b2181d0db52fbc318c40a39
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 178307
+    EJS: 12347
+    Dockerfile: 4113
+    CSS: 2413
+- type: Git tree
+  status: captured
+  sha: 449f654872067cd7bb56c5405401df936083cc3f
+  truncated: false
+- type: source_file
+  path: customize/domain/index.js
+  blob_sha: df69c25a6867554db779bb8740ae49f7494ee470
+  retrieved: true
+- type: source_file
+  path: customize/envvars/index.js
+  blob_sha: 25f2fc6aea39d2939c9c0d58a712f872779c15a6
+  retrieved: true
+- type: source_file
+  path: deploy/index.js
+  blob_sha: d94251fd922b61f05b83b9bcd42159a7f9d40f8a
+  retrieved: true
+- type: source_file
+  path: destroy/cloudbuild/index.js
+  blob_sha: c7ae48968b02b33d332ef45eb140ca2598e4b9e3
+  retrieved: true

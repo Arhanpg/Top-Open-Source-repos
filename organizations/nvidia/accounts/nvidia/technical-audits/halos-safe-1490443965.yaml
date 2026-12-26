@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:13:48+00:00'
+evidence_fingerprint: 87a6a1678a5b2d0380d41f4223e1c4a65f653ec2e1219afb80976ecad000a32b
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/halos-safe
+  repository_id: 1490443965
+  url: https://github.com/NVIDIA/halos-safe
+  description: NVIDIA Halos SAFE is a safety evaluation framework that accelerates autonomous vehicle validation
+    with simulation-based NCAP, DCAS, and SOTIF test suites.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-10T16:51:42Z'
+  stars: 15
+  readme_url: https://github.com/NVIDIA/halos-safe/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e17124a995db0f84aec50f67efe3c5d711238641
+  manifest_paths:
+  - pyproject.toml
+  - plugins/qwen_drive/pyproject.toml
+  source_files_inspected:
+  - src/halos_safe/evaluators/closed_loop/reasoner/server.py
+  - dashboards/reasoner/app.js
+  repository_tree:
+    status: captured
+    sha: 2293f81ca9e4d3e5f9a3da1f98fe47fd889148e1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NVIDIA Halos SAFE (Safety Assurance Framework for Evaluation) is a safety evaluation framework that accelerates
+    autonomous vehicle validation with simulation-based NCAP, DCAS, and SOTIF test suites. It evaluates driving
+    performance and simulation credibility separately, producing evidence to support AV testing and certification.
+  why_used: NVIDIA Halos SAFE is a safety evaluation framework that accelerates autonomous vehicle validation with
+    simulation-based NCAP, DCAS, and SOTIF test suites.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - JavaScript
+    - CSS
+    - HTML
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - hydra-core
+    - omegaconf
+    - pyyaml
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/halos_safe/evaluators/closed_loop/reasoner/server.py,
+    dashboards/reasoner/app.js, plugins/qwen_drive/src/halos_qwen_drive/__init__.py, plugins/qwen_drive/src/halos_qwen_drive/configs/__init__.py'
+  setup_and_usage:
+  - 'Getting Started: Run and evaluate driving policies with AlpaSim, Halos Scenario Transfer,'
+  - 'Getting Started: Halos Safety Reasoner, and Halos Data Science. The Python package is halos_safe.'
+  - 'Getting Started: Follow the setup below, then choose a workflow guide.'
+  - 'Getting Started: **NOTICE AND DISCLAIMER:** This software automatically retrieves, accesses'
+  - 'Getting Started: or interacts with external materials. Those retrieved materials are not'
+  - 'Getting Started: distributed with this software and are governed solely by separate terms,'
+  - 'Getting Started: conditions and licenses. You are solely responsible for finding, reviewing and'
+  - 'Getting Started: complying with all applicable terms, conditions, and licenses, and for verifying'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/halos-safe/blob/main/README.md
+  path: README.md
+  blob_sha: e17124a995db0f84aec50f67efe3c5d711238641
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 61084966ed50be5d450de195a2ee941ff18ff49c
+  retrieved: true
+- type: manifest
+  path: plugins/qwen_drive/pyproject.toml
+  blob_sha: 3dd49d77af65d706d116e6d6384082ae4607b8b1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 734893
+    JavaScript: 10738
+    CSS: 7818
+    HTML: 4747
+    Shell: 1516
+- type: Git tree
+  status: captured
+  sha: 2293f81ca9e4d3e5f9a3da1f98fe47fd889148e1
+  truncated: false
+- type: source_file
+  path: src/halos_safe/evaluators/closed_loop/reasoner/server.py
+  blob_sha: 8faeef3f72fb2a3fbece360ef5145deaee5c622e
+  retrieved: true
+- type: source_file
+  path: dashboards/reasoner/app.js
+  blob_sha: e619ba7b51cdf4f007fd4eafb6fcb609102eba49
+  retrieved: true
+- type: source_file
+  path: plugins/qwen_drive/src/halos_qwen_drive/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: plugins/qwen_drive/src/halos_qwen_drive/configs/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

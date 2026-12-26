@@ -1,0 +1,161 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:15:16+00:00'
+evidence_fingerprint: 7e5700a37b485803fc0defbc5e42eb4785283277b161c3799063735a34958e0e
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cymbal-superstore
+  repository_id: 727435006
+  url: https://github.com/GoogleCloudPlatform/cymbal-superstore
+  description: 🍎 Sample app for AI-assisted development on Google Cloud.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-19T17:05:34Z'
+  stars: 91
+  readme_url: https://github.com/GoogleCloudPlatform/cymbal-superstore/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c1a56d7a28908ca709bb985b962ab0f2bf66a826
+  manifest_paths:
+  - backend/Dockerfile
+  - backend/package.json
+  - frontend/package.json
+  - workstations/Dockerfile
+  source_files_inspected:
+  - frontend/src/App.js
+  - frontend/src/index.js
+  - backend/index.ts
+  - frontend/src/App.test.js
+  repository_tree:
+    status: captured
+    sha: b2393a69245b4beaada14550713b3920b91b1179
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Cymbal Superstore is sample grocery store web application, built with React.js and Node.js. This sample
+    was built to showcase Gemini AI Code Assist, including AI-assisted development, operations, and analytics.
+  why_used: 🍎 Sample app for AI-assisted development on Google Cloud.
+  core_features: []
+  technology_stack:
+    languages:
+    - CSS
+    - HCL
+    - JavaScript
+    - TypeScript
+    - Shell
+    - HTML
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/preset-env'
+    - '@babel/preset-typescript'
+    - '@google-cloud/aiplatform'
+    - '@google-cloud/firestore'
+    - '@google-cloud/storage'
+    - '@jest/globals'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@types/express'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/supertest'
+    - babel-jest
+    - bootstrap-icons
+    - concurrently
+    - cors
+    - dotenv
+    - express
+    - jest
+    - jest-environment-jsdom
+    - nodemon
+    - react
+    - react-dom
+    - react-router-dom
+    - react-scripts
+    - supertest
+    - ts-jest
+    - typescript
+    - web-vitals
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: frontend/src/App.js,
+    frontend/src/index.js, backend/index.ts, frontend/src/App.test.js'
+  setup_and_usage:
+  - 'Getting Started: To deploy this sample to a Google Cloud project, you will need: - A Google Cloud'
+  - 'Getting Started: project with billing enabled - Owner permissions in your project - Gemini Code'
+  - 'Getting Started: Assist activated in your project.'
+  - 'Getting Started: (Learn more) - Security'
+  - 'Getting Started: Command Center (Premium) activated in your project.'
+  - 'Getting Started: Then, follow these steps:'
+  limitations:
+  - 'Security Command Center: Inside the Cloud Console, search for "Security Overview." Open Security Command'
+  - 'Security Command Center: Center, then click **Findings** on the left side.'
+  - 'Security Command Center: Click on any individual finding, then view an AI-generated summary of the'
+  - 'Security Command Center: security recommendation.'
+  - 'Security Command Center: Note - Security Command Center works best if you wait 1-2 days after activation,'
+  - 'Security Command Center: so it can gather and surface findings. If you don''t have any security findings'
+  - 'Security Command Center: in your project yet, wait a few hours then try again.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cymbal-superstore/blob/main/README.md
+  path: README.md
+  blob_sha: c1a56d7a28908ca709bb985b962ab0f2bf66a826
+  retrieved: true
+- type: manifest
+  path: backend/Dockerfile
+  blob_sha: f0f7edd60906a4124ffb7a56bc4333e735a92e2d
+  retrieved: true
+- type: manifest
+  path: backend/package.json
+  blob_sha: e02d61637c831a02730f4f0ada77d03ceb8666af
+  retrieved: true
+- type: manifest
+  path: frontend/package.json
+  blob_sha: 36e2d0cbf1c6745c3963b8ceb6eaa23dc144e9a9
+  retrieved: true
+- type: manifest
+  path: workstations/Dockerfile
+  blob_sha: eef4b33637fe05a220f8c47683d2cd938ec45bc8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    CSS: 141418
+    HCL: 25677
+    JavaScript: 17361
+    TypeScript: 10017
+    Shell: 3249
+    HTML: 1949
+    Dockerfile: 1269
+- type: Git tree
+  status: captured
+  sha: b2393a69245b4beaada14550713b3920b91b1179
+  truncated: false
+- type: source_file
+  path: frontend/src/App.js
+  blob_sha: fc8a906337fa3a470a01c58e927d11ed36ccf7aa
+  retrieved: true
+- type: source_file
+  path: frontend/src/index.js
+  blob_sha: 8f54a2be4b6a8b4a16fc7508c576fd326ffdbe57
+  retrieved: true
+- type: source_file
+  path: backend/index.ts
+  blob_sha: 5ff06994862feeb33641bef28153099575a85e73
+  retrieved: true
+- type: source_file
+  path: frontend/src/App.test.js
+  blob_sha: 74cd3a61533d2e8a6d7de8fc682653c128e24a2f
+  retrieved: true

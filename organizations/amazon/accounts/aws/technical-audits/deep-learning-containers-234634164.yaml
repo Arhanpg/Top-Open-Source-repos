@@ -1,0 +1,157 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:07:00+00:00'
+evidence_fingerprint: 9fdb88809c88a8ad944ec393d2343a0ba1e9afdd629952d3f57effcc73a05ea8
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/deep-learning-containers
+  repository_id: 234634164
+  url: https://github.com/aws/deep-learning-containers
+  description: ' One stop shop for running AI/ML on AWS.'
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T23:23:32Z'
+  stars: 1214
+  readme_url: https://github.com/aws/deep-learning-containers/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9d4402e6210edfc2eb012fd523141e224e32426d
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  - docs/requirements.txt
+  - test/requirements.txt
+  - docker/autogluon/Dockerfile
+  - docker/lambda/Dockerfile
+  source_files_inspected:
+  - scripts/docker/autogluon/server.py
+  - scripts/docker/whisperx/server.py
+  - .github/actions/build-image/buildkitd.sh
+  - .github/actions/build-image/compute_ci_tag.sh
+  repository_tree:
+    status: captured
+    sha: 7dca62c11ed729b47ab7c3bd34a93bf7f9c074a2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Built, tested on real hardware, and security-patched by AWS. Free to use.
+  why_used: One stop shop for running AI/ML on AWS.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    - JavaScript
+    - Jinja
+    - C
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - botocore
+    - fabric
+    - jinja2
+    - mkdocs-autorefs
+    - mkdocs-awesome-nav
+    - mkdocs-macros-plugin
+    - mkdocs-material
+    - omegaconf
+    - packaging
+    - pre-commit
+    - pytest
+    - six
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/docker/autogluon/server.py,
+    scripts/docker/whisperx/server.py, .github/actions/build-image/buildkitd.sh, .github/actions/build-image/compute_ci_tag.sh'
+  setup_and_usage:
+  - 'Quick Start: Pull from ECR Public with no AWS credentials, and serve an LLM on any GPU machine:'
+  - 'Quick Start: docker run --gpus all -p 8000:8000 \'
+  - 'Quick Start: public.ecr.aws/deep-learning-containers/vllm:server-cuda \'
+  - 'Quick Start: --model openai/gpt-oss-20b'
+  - 'Quick Start: curl http://localhost:8000/v1/chat/completions \'
+  - 'Quick Start: -H "Content-Type: application/json" \'
+  - 'Quick Start: -d ''{"model": "openai/gpt-oss-20b", "messages": [{"role": "user", "content": "Hello!"}]}'''
+  - 'Quick Start: Deploy the same model to an Amazon SageMaker AI endpoint'
+  limitations:
+  - 'Security and Support: - **Patching:** supported images are rebuilt about weekly. CVEs are fixed within 14 days
+    (Critical), 28 days (High), or 180 days (Medium) of a fix'
+  - 'Security and Support: becoming available. See the CVE Patching SLA.'
+  - 'Security and Support: - **Lifecycle:** the Support Policy lists each framework version''s'
+  - 'Security and Support: - **Ubuntu images:** we cannot guarantee security patching on Ubuntu-based vLLM and SGLang
+    images due to the lack of Ubuntu Pro licensing.'
+  - 'Security and Support: Customers may continue using these images at their own discretion and risk. We recommend
+    migrating to our Amazon Linux-based images.'
+  - 'Security and Support: - **Reporting a vulnerability:** use the AWS vulnerability reporting page. Do not'
+  - 'Security and Support: open a public GitHub issue.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/deep-learning-containers/blob/main/README.md
+  path: README.md
+  blob_sha: 9d4402e6210edfc2eb012fd523141e224e32426d
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: eba227af168053ba1065069c68279a45862bb951
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 416634f5288f7f60a9b9f68eb63afd0bed3443a2
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: 5a3f4d5fac1401d10231538a58ba1145daa0fdd8
+  retrieved: true
+- type: manifest
+  path: test/requirements.txt
+  blob_sha: 6057c7b28c895e96cde2c2b0ef3131129409405c
+  retrieved: true
+- type: manifest
+  path: docker/autogluon/Dockerfile
+  blob_sha: e81dc01c13fc50ff1fba6fa26b6b20f7fd2ea36d
+  retrieved: true
+- type: manifest
+  path: docker/lambda/Dockerfile
+  blob_sha: b1e00c73d7a7ed494015efeceb5670cbdde10a7d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1627611
+    Shell: 448793
+    Dockerfile: 166367
+    JavaScript: 8358
+    Jinja: 625
+    C: 620
+- type: Git tree
+  status: captured
+  sha: 7dca62c11ed729b47ab7c3bd34a93bf7f9c074a2
+  truncated: false
+- type: source_file
+  path: scripts/docker/autogluon/server.py
+  blob_sha: 4152fb3975820f2976405a660b5d463a4e9b23be
+  retrieved: true
+- type: source_file
+  path: scripts/docker/whisperx/server.py
+  blob_sha: 23d6f3ef1d5cdc3e4086f47bbcd957f699a6427d
+  retrieved: true
+- type: source_file
+  path: .github/actions/build-image/buildkitd.sh
+  blob_sha: 8a82d51ae6f4c670063c7d90bc2df8dcb92fd4a4
+  retrieved: true
+- type: source_file
+  path: .github/actions/build-image/compute_ci_tag.sh
+  blob_sha: 6a368b81746c3ed6bf4fdfffdc345f8aa2d14bd0
+  retrieved: true

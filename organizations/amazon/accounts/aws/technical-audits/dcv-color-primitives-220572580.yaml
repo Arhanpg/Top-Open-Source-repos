@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:04:35+00:00'
+evidence_fingerprint: 9fd0771437baeb14318697d76c72bce437f7a9b49e90b779a020e8dabf571849
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/dcv-color-primitives
+  repository_id: 220572580
+  url: https://github.com/aws/dcv-color-primitives
+  description: DCV Color Primitives Library
+  default_branch: master
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-09T16:46:37Z'
+  stars: 38
+  readme_url: https://github.com/aws/dcv-color-primitives/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d080fe553b1e39f07942ec480b2bbaedbaa8e9c3
+  manifest_paths:
+  - Cargo.toml
+  source_files_inspected:
+  - src/convert_image/mod.rs
+  - src/lib.rs
+  - src/color_space.rs
+  - src/convert_image/avx2.rs
+  repository_tree:
+    status: captured
+    sha: 3e33f3d8478da668ac0f671aa3310507fbebcf44
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: DCV Color Primitives is a library to perform image color model conversion.
+  why_used: DCV Color Primitives Library
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - C
+    - Meson
+    - PowerShell
+    - Shell
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - criterion
+    - itertools
+    - pastey
+    - rand
+    - spin
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/convert_image/mod.rs,
+    src/lib.rs, src/color_space.rs, src/convert_image/avx2.rs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/dcv-color-primitives/blob/master/README.md
+  path: README.md
+  blob_sha: d080fe553b1e39f07942ec480b2bbaedbaa8e9c3
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: 31b3f1d675854e85fb491cb75d39d5343d5616ef
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 390066
+    C: 95809
+    Meson: 5451
+    PowerShell: 2793
+    Shell: 1793
+    Python: 303
+- type: Git tree
+  status: captured
+  sha: 3e33f3d8478da668ac0f671aa3310507fbebcf44
+  truncated: false
+- type: source_file
+  path: src/convert_image/mod.rs
+  blob_sha: e6f743a212177e6016530df05040b61110bdee67
+  retrieved: true
+- type: source_file
+  path: src/lib.rs
+  blob_sha: bfe4bd87c6bca27c9a3e78f89364e16ac5daab5c
+  retrieved: true
+- type: source_file
+  path: src/color_space.rs
+  blob_sha: 4c58830fcc696864c0aa3c1792c6f2adef510147
+  retrieved: true
+- type: source_file
+  path: src/convert_image/avx2.rs
+  blob_sha: 0de8e9e95d70f576d5b64d337a0a9611bb5d75a4
+  retrieved: true

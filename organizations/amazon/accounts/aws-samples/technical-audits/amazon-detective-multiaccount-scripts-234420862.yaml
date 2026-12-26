@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:05:55+00:00'
+evidence_fingerprint: 2760dbee0d3dfc1b6fefd44a4def4df217616886e4ddcbf69e8f9070383f678d
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-detective-multiaccount-scripts
+  repository_id: 234420862
+  url: https://github.com/aws-samples/amazon-detective-multiaccount-scripts
+  description: interact with Amazon Detective in multiple accounts and regions
+  default_branch: mainline
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-08-31T15:24:39Z'
+  stars: 31
+  readme_url: https://github.com/aws-samples/amazon-detective-multiaccount-scripts/blob/mainline/README.md
+  readme_path: README.md
+  readme_sha: 43ee8c759362662927a86a20e56b5b1f83b332f5
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - src/amazon_detective_multiaccount_scripts/__init__.py
+  - src/amazon_detective_multiaccount_scripts/amazon_detective_multiaccount_utilities.py
+  - src/amazon_detective_multiaccount_scripts/disableDetective.py
+  - src/amazon_detective_multiaccount_scripts/enableDetective.py
+  repository_tree:
+    status: captured
+    sha: e53c869e80a33d7f125bb687023502b78cfdcf88
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon Detective provides a set of open-source Python scripts in this repository. The scripts require
+    Python 3.
+  why_used: interact with Amazon Detective in multiple accounts and regions
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - botocore
+    - pytest
+    - setuptools
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/amazon_detective_multiaccount_scripts/__init__.py,
+    src/amazon_detective_multiaccount_scripts/amazon_detective_multiaccount_utilities.py, src/amazon_detective_multiaccount_scripts/disableDetective.py,
+    src/amazon_detective_multiaccount_scripts/enableDetective.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-detective-multiaccount-scripts/blob/mainline/README.md
+  path: README.md
+  blob_sha: 43ee8c759362662927a86a20e56b5b1f83b332f5
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 83367ba2e5725f09eeae2464c2afef02d90a339a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 84508
+- type: Git tree
+  status: captured
+  sha: e53c869e80a33d7f125bb687023502b78cfdcf88
+  truncated: false
+- type: source_file
+  path: src/amazon_detective_multiaccount_scripts/__init__.py
+  blob_sha: 97fa08f7610c2c4a8b9f392e95b3e3e98c306967
+  retrieved: true
+- type: source_file
+  path: src/amazon_detective_multiaccount_scripts/amazon_detective_multiaccount_utilities.py
+  blob_sha: e2d87e6221e758ea9f847631990817c6de5e4f0f
+  retrieved: true
+- type: source_file
+  path: src/amazon_detective_multiaccount_scripts/disableDetective.py
+  blob_sha: 9970c08b7b94a2ed286111df000a9e52d397e11c
+  retrieved: true
+- type: source_file
+  path: src/amazon_detective_multiaccount_scripts/enableDetective.py
+  blob_sha: 4c00db75ccbcbae2d6cb5768f840ccbcb2ad0ee0
+  retrieved: true

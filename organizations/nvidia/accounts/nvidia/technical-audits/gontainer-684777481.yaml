@@ -1,0 +1,141 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T08:55:47+00:00'
+evidence_fingerprint: d12f8bb18c06c826f691a1a4863af84fd3cab862d8565af8dbfb50aceeeea56a
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/gontainer
+  repository_id: 684777481
+  url: https://github.com/NVIDIA/gontainer
+  description: Simple but powerful dependency injection container for Go projects!
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T13:57:50Z'
+  stars: 157
+  readme_url: https://github.com/NVIDIA/gontainer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 470f86a4595da9fe5e48d7e0935ce5096d48bde2
+  manifest_paths:
+  - go.mod
+  - examples/01_console_command/go.mod
+  - examples/02_daemon_service/go.mod
+  - examples/03_complete_webapp/go.mod
+  - examples/04_transient_services/go.mod
+  source_files_inspected:
+  - container.go
+  - container_test.go
+  - errors.go
+  - errors_test.go
+  repository_tree:
+    status: captured
+    sha: 49107ccdd33bc4812c57ba0dc8ccd5961e786cca
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Simple but powerful dependency injection container for Go projects!
+  why_used: Simple but powerful dependency injection container for Go projects!
+  core_features:
+  - name: 🎯 Automatic dependency injection based on function signatures.
+    description: 🎯 Automatic dependency injection based on function signatures.
+    evidence:
+    - README.md#Features
+  - name: ✨ Super simple interface to register and run services.
+    description: ✨ Super simple interface to register and run services.
+    evidence:
+    - README.md#Features
+  - name: 🚀 Lazy service creation only when actually needed.
+    description: 🚀 Lazy service creation only when actually needed.
+    evidence:
+    - README.md#Features
+  - name: 🔄 Lifecycle management with proper cleanup in reverse order.
+    description: 🔄 Lifecycle management with proper cleanup in reverse order.
+    evidence:
+    - README.md#Features
+  - name: 🤖 Clean and tested implementation using reflection and generics.
+    description: 🤖 Clean and tested implementation using reflection and generics.
+    evidence:
+    - README.md#Features
+  - name: 🧩 No external packages, no code generation, zero dependencies.
+    description: 🧩 No external packages, no code generation, zero dependencies.
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Go
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: container.go, container_test.go,
+    errors.go, errors_test.go'
+  setup_and_usage:
+  - 'Quick Start: The example shows how to build the simplest app using service container.'
+  - 'Quick Start: "github.com/NVIDIA/gontainer/v2"'
+  - 'Quick Start: type Database struct{ connString string }'
+  - 'Quick Start: type UserService struct{ db *Database }'
+  - 'Quick Start: err := gontainer.Run('
+  - 'Quick Start: // Register Database.'
+  - 'Quick Start: gontainer.NewFactory(func() *Database {'
+  - 'Quick Start: return &Database{connString: "postgres://localhost/myapp"}'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/gontainer/blob/main/README.md
+  path: README.md
+  blob_sha: 470f86a4595da9fe5e48d7e0935ce5096d48bde2
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 23b2f6cc3947bd25cda4951740e86bd699e817b2
+  retrieved: true
+- type: manifest
+  path: examples/01_console_command/go.mod
+  blob_sha: 10ca5044f998cc45c41c949b77ed89c9cca4f2da
+  retrieved: true
+- type: manifest
+  path: examples/02_daemon_service/go.mod
+  blob_sha: 6469c7c953927340faa01844dde163a8e6a0ac6b
+  retrieved: true
+- type: manifest
+  path: examples/03_complete_webapp/go.mod
+  blob_sha: f84d410437b157fae3edf9a8554ec5b1a3df982f
+  retrieved: true
+- type: manifest
+  path: examples/04_transient_services/go.mod
+  blob_sha: df48a56b5931c1a5414ea8f40c64b71b86ca2857
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 147552
+- type: Git tree
+  status: captured
+  sha: 49107ccdd33bc4812c57ba0dc8ccd5961e786cca
+  truncated: false
+- type: source_file
+  path: container.go
+  blob_sha: 7599c62dd26542f1e9524829f5e1b1b5290dfbde
+  retrieved: true
+- type: source_file
+  path: container_test.go
+  blob_sha: b737330b8556811ce406780f2a8d9b60616f0718
+  retrieved: true
+- type: source_file
+  path: errors.go
+  blob_sha: 50af03add11c1c4d1115d5ea923803fb08331874
+  retrieved: true
+- type: source_file
+  path: errors_test.go
+  blob_sha: 1bddc0aa39a2ac3fb57abef6ffb1305e9564183d
+  retrieved: true

@@ -1,0 +1,244 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T08:56:12+00:00'
+evidence_fingerprint: 0f17155b78448a2f6073dbd3defe2fb308d76ff3df6c033eef9306997db1ae35
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/copilot-cli
+  repository_id: 202018792
+  url: https://github.com/aws/copilot-cli
+  description: AWS Copilot CLI will reach end-of-support on June 12, 2026.
+  default_branch: mainline
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-11T00:23:45Z'
+  stars: 3721
+  readme_url: https://github.com/aws/copilot-cli/blob/mainline/README.md
+  readme_path: README.md
+  readme_sha: e1cf04ebbc75bf81e40b9e7572cd34047933c8d2
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  - requirements.txt
+  - cf-custom-resources/package.json
+  - e2e/Dockerfile
+  source_files_inspected:
+  - cmd/copilot/main.go
+  - e2e/app-with-domain/src/index.js
+  - e2e/apprunner/back-end/main.go
+  - e2e/apprunner/front-end/main.go
+  repository_tree:
+    status: captured
+    sha: 04b250df10fddd18f399058561c595dee3ed4c6f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS Copilot CLI will reach end-of-support on June 12, 2026. After this date, the tool will no longer
+    receive updates, security patches, or technical support. We recommend migrating to alternative solutions as
+    soon as possible to ensure continued support and access to the latest features. For more information, refer
+    to our blogpost.
+  why_used: AWS Copilot CLI will reach end-of-support on June 12, 2026.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - JavaScript
+    - HTML
+    - Makefile
+    - Dockerfile
+    - TypeScript
+    - Python
+    - Shell
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-acm'
+    - '@aws-sdk/client-apprunner'
+    - '@aws-sdk/client-cloudformation'
+    - '@aws-sdk/client-ecs'
+    - '@aws-sdk/client-elastic-load-balancing-v2'
+    - '@aws-sdk/client-resource-groups-tagging-api'
+    - '@aws-sdk/client-route-53'
+    - '@aws-sdk/client-s3'
+    - '@aws-sdk/client-sfn'
+    - '@aws-sdk/client-sqs'
+    - '@aws-sdk/core'
+    - '@aws-sdk/credential-providers'
+    - ansi-regex
+    - aws-sdk-client-mock
+    - axios
+    - babel-minify
+    - eslint
+    - eslint-config-standard
+    - eslint-plugin-import
+    - eslint-plugin-node
+    - eslint-plugin-promise
+    - eslint-plugin-standard
+    - github.com/AlecAivazis/survey/v2
+    - github.com/Netflix/go-expect
+    - github.com/agext/levenshtein
+    - github.com/aws/aws-sdk-go
+    - github.com/briandowns/spinner
+    - github.com/containerd/typeurl/v2
+    - github.com/davecgh/go-spew
+    - github.com/docker/docker
+    - github.com/docker/go-connections
+    - github.com/docker/go-units
+    - github.com/dustin/go-humanize
+    - github.com/fatih/color
+    - github.com/fatih/structs
+    - github.com/fsnotify/fsnotify
+    - github.com/go-logr/logr
+    - github.com/go-task/slim-sprig/v3
+    - github.com/gogo/protobuf
+    - github.com/golang/mock
+    - github.com/google/go-cmp
+    - github.com/google/pprof
+    - github.com/google/shlex
+    - github.com/google/uuid
+    - github.com/hinshun/vt10x
+    - github.com/imdario/mergo
+    - github.com/inconshreveable/mousetrap
+    - github.com/jmespath/go-jmespath
+    - github.com/kballard/go-shellquote
+    - github.com/lnquy/cron
+    - github.com/mattn/go-colorable
+    - github.com/mattn/go-isatty
+    - github.com/mgutz/ansi
+    - github.com/moby/buildkit
+    - github.com/moby/patternmatcher
+    - github.com/onsi/ginkgo/v2
+    - github.com/onsi/gomega
+    - github.com/opencontainers/go-digest
+    - github.com/opencontainers/image-spec
+    - github.com/pkg/errors
+    - github.com/pmezard/go-difflib
+    - github.com/robfig/cron/v3
+    - github.com/spf13/afero
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/stretchr/testify
+    - github.com/xlab/treeprint
+    - glob-parent
+    - golang.org/x/exp
+    - golang.org/x/mod
+    - golang.org/x/net
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/tools
+    - google.golang.org/protobuf
+    - gopkg.in/ini.v1
+    - gopkg.in/yaml.v3
+    - gotest.tools/v3
+    - jest
+    - json-schema
+    - lambda-tester
+    - minimatch
+    - minimist
+    - mkdocs-macros-plugin
+    - mkdocs-redirects
+    - mkdocs-static-i18n
+    - nock
+    - set-value
+    - sinon
+    - tmpl
+    - ts-jest
+    - ws
+    - yargs-parser
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/copilot/main.go,
+    e2e/app-with-domain/src/index.js, e2e/apprunner/back-end/main.go, e2e/apprunner/front-end/main.go'
+  setup_and_usage:
+  - 'Installation: To install with homebrew:'
+  - 'Installation: $ brew install aws/tap/copilot-cli'
+  - 'Installation: To install manually, we''re distributing binaries from our GitHub releases:'
+  - 'Installation: Instructions for installing Copilot for your platform'
+  - 'Installation: | Platform | Command to install |'
+  - 'Installation: | macOS | curl -Lo copilot https://github.com/aws/copilot-cli/releases/latest/download/copilot-darwin
+    && chmod +x copilot && sudo mv copilot /usr/local/bin/copilot && copilot --help |'
+  - 'Installation: | Linux x86 (64-bit) | curl -Lo copilot https://github.com/aws/copilot-cli/releases/latest/download/copilot-linux
+    && chmod +x copilot && sudo mv copilot /usr/local/bin/copilot && copilot --help |'
+  - 'Installation: | Linux (ARM) | curl -Lo copilot https://github.com/aws/copilot-cli/releases/latest/download/copilot-linux-arm64
+    && chmod +x copilot && sudo mv copilot /usr/local/bin/copilot && copilot --help |'
+  limitations:
+  - 'Security disclosures: If you think you’ve found a potential security issue, please do not post it in the Issues.
+    Instead, please follow the instructions here or email AWS security directly at aws-security@amazon.com.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/copilot-cli/blob/mainline/README.md
+  path: README.md
+  blob_sha: e1cf04ebbc75bf81e40b9e7572cd34047933c8d2
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 6ca9bfa331bd163f44f4e9c5a3d7b141783545f6
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 11e1d74ab401594692483bab4d429344ce1c1e56
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 5bf47f26df4de283f5319b6e9c8ad8f9c37bb4b2
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: e4c0cce2cedcb1d818a66f70ec42181a5fdcc36b
+  retrieved: true
+- type: manifest
+  path: cf-custom-resources/package.json
+  blob_sha: 882b44b7589c0ac6e761234dc5571114fff5ce15
+  retrieved: true
+- type: manifest
+  path: e2e/Dockerfile
+  blob_sha: 2d8ac06f2b204cb4c319072ecd31785819fe62b2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 6534480
+    JavaScript: 466234
+    HTML: 60546
+    Makefile: 16483
+    Dockerfile: 11432
+    TypeScript: 1476
+    Python: 1451
+    Shell: 1367
+    CSS: 629
+- type: Git tree
+  status: captured
+  sha: 04b250df10fddd18f399058561c595dee3ed4c6f
+  truncated: false
+- type: source_file
+  path: cmd/copilot/main.go
+  blob_sha: e628d88b62e2330416f63ad518d03098087b19e1
+  retrieved: true
+- type: source_file
+  path: e2e/app-with-domain/src/index.js
+  blob_sha: b9966d422c05f791a658915c372b53f9dd95bb50
+  retrieved: true
+- type: source_file
+  path: e2e/apprunner/back-end/main.go
+  blob_sha: 83a85babbf83456a19ca60c003cc51529f0e9c4b
+  retrieved: true
+- type: source_file
+  path: e2e/apprunner/front-end/main.go
+  blob_sha: 281a1827e07a13ffb5e75a01a5cc9c977b3025d2
+  retrieved: true

@@ -1,0 +1,118 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T08:59:47+00:00'
+evidence_fingerprint: 837c2ac5de5f2b6efcbec514f0e15e8c95d4daa289aca524b2a828bbfe40fb19
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/crypto-tools
+  repository_id: 203635724
+  url: https://github.com/aws/crypto-tools
+  description: AWS Crypto Tools Team
+  default_branch: master
+  license_spdx: CC-BY-SA-4.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-05-19T19:45:52Z'
+  stars: 35
+  readme_url: https://github.com/aws/crypto-tools/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 04b0b54cf2fd693d417bac69ca90b11b81eec011
+  manifest_paths:
+  - project-templates/python/{{cookiecutter.github_name}}/requirements.txt
+  - project-templates/python/{{cookiecutter.github_name}}/setup.py
+  - project-templates/python/{{cookiecutter.github_name}}/doc/requirements.txt
+  - project-templates/python/{{cookiecutter.github_name}}/test/requirements.txt
+  source_files_inspected:
+  - project-templates/python/{{cookiecutter.github_name}}/src/{{cookiecutter.module_name}}/__init__.py
+  - project-templates/python/{{cookiecutter.github_name}}/src/{{cookiecutter.module_name}}/identifiers.py
+  - project-templates/python/{{cookiecutter.github_name}}/src/{{cookiecutter.module_name}}/internal/__init__.py
+  - .ci/prettify.sh
+  repository_tree:
+    status: captured
+    sha: 82de7970b46206f0ff94353fe264f31d4fe08a64
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '[//]: # "Copyright Amazon.com Inc. or its affiliates. All Rights Reserved." [//]: # "SPDX-License-Identifier:
+    CC-BY-SA-4.0"'
+  why_used: AWS Crypto Tools Team
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - mock
+    - pytest
+    - pytest-cov
+    - pytest-mock
+    - sphinx
+    - sphinx_rtd_theme
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: project-templates/python/{{cookiecutter.github_name}}/src/{{cookiecutter.module_name}}/__init__.py,
+    project-templates/python/{{cookiecutter.github_name}}/src/{{cookiecutter.module_name}}/identifiers.py, project-templates/python/{{cookiecutter.github_name}}/src/{{cookiecutter.module_name}}/internal/__init__.py,
+    .ci/prettify.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Security Issue Notifications: If you identify a potential security issue in one of these projects please immediately
+    notify AWS/Amazon Security'
+  - 'Security Issue Notifications: via our vulnerability reporting page.'
+  - 'Security Issue Notifications: Please do **not** create a public Github issue.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/crypto-tools/blob/master/README.md
+  path: README.md
+  blob_sha: 04b0b54cf2fd693d417bac69ca90b11b81eec011
+  retrieved: true
+- type: manifest
+  path: project-templates/python/{{cookiecutter.github_name}}/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: project-templates/python/{{cookiecutter.github_name}}/setup.py
+  blob_sha: 66c337ce62259388d9a4019ce40531cc0bd12c3b
+  retrieved: true
+- type: manifest
+  path: project-templates/python/{{cookiecutter.github_name}}/doc/requirements.txt
+  blob_sha: 9a54370d6217e6b4b086661d4f3191313d0398fa
+  retrieved: true
+- type: manifest
+  path: project-templates/python/{{cookiecutter.github_name}}/test/requirements.txt
+  blob_sha: 152b5dbf42c9dc86fcdcad7fa461066bfd0cbf3b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 7216
+    Shell: 1295
+- type: Git tree
+  status: captured
+  sha: 82de7970b46206f0ff94353fe264f31d4fe08a64
+  truncated: false
+- type: source_file
+  path: project-templates/python/{{cookiecutter.github_name}}/src/{{cookiecutter.module_name}}/__init__.py
+  blob_sha: 55ad3feff3262a9e353105d1cdeb129714bb359e
+  retrieved: true
+- type: source_file
+  path: project-templates/python/{{cookiecutter.github_name}}/src/{{cookiecutter.module_name}}/identifiers.py
+  blob_sha: 523f2a0a3f3b07065ee6db533da775cddcd6efbe
+  retrieved: true
+- type: source_file
+  path: project-templates/python/{{cookiecutter.github_name}}/src/{{cookiecutter.module_name}}/internal/__init__.py
+  blob_sha: e044f58f802a59d99a1f16c114dad22ac253326c
+  retrieved: true
+- type: source_file
+  path: .ci/prettify.sh
+  blob_sha: 8ecf6faec8b58d4f8a6d0cc54c734301fe0863ed
+  retrieved: true

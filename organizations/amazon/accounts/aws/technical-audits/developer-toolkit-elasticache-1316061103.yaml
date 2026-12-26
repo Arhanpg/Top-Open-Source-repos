@@ -1,0 +1,153 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:08:12+00:00'
+evidence_fingerprint: 3e7d97e6fc66c5ea288dde6f66e01c87f20f7f113113ca2a2016947ad1d6211b
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/developer-toolkit-elasticache
+  repository_id: 1316061103
+  url: https://github.com/aws/developer-toolkit-elasticache
+  description: This repository contains tools to work with Amazon ElastiCache.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T16:15:00Z'
+  stars: 3
+  readme_url: https://github.com/aws/developer-toolkit-elasticache/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ff71530ae189738782e8ab269dcd75005424499e
+  manifest_paths:
+  - java/pom.xml
+  - node/package.json
+  - python/pyproject.toml
+  - java/examples/pom.xml
+  - java/integration-tests/pom.xml
+  source_files_inspected:
+  - node/src/index.ts
+  - python/src/developer_toolkit_elasticache/cli.py
+  - java/src/main/java/software/amazon/elasticache/auth/ConfigurationException.java
+  - java/src/main/java/software/amazon/elasticache/auth/ElastiCacheIamAuthTokenManager.java
+  repository_tree:
+    status: captured
+    sha: 1d4e016ace4018fb9160270daa37ec6fd01dcfb7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains libraries and tools for working with Amazon ElastiCache.
+  why_used: This repository contains tools to work with Amazon ElastiCache.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Java
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/credential-providers'
+    - '@eslint/js'
+    - '@smithy/core'
+    - '@smithy/hash-node'
+    - '@smithy/signature-v4'
+    - '@smithy/types'
+    - '@types/node'
+    - auth
+    - bom
+    - botocore
+    - central-publishing-maven-plugin
+    - developer-toolkit-elasticache
+    - developer-toolkit-elasticache-examples
+    - developer-toolkit-elasticache-integration-tests
+    - eslint
+    - exec-maven-plugin
+    - http-auth-aws
+    - http-auth-spi
+    - http-client-spi
+    - identity-spi
+    - junit-jupiter-api
+    - junit-jupiter-engine
+    - lettuce-core
+    - maven-compiler-plugin
+    - maven-dependency-plugin
+    - maven-gpg-plugin
+    - maven-jar-plugin
+    - maven-javadoc-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - prettier
+    - regions
+    - sdk-core
+    - typescript
+    - typescript-eslint
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Maven project manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: node/src/index.ts,
+    python/src/developer_toolkit_elasticache/cli.py, java/src/main/java/software/amazon/elasticache/auth/ConfigurationException.java,
+    java/src/main/java/software/amazon/elasticache/auth/ElastiCacheIamAuthTokenManager.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/developer-toolkit-elasticache/blob/main/README.md
+  path: README.md
+  blob_sha: ff71530ae189738782e8ab269dcd75005424499e
+  retrieved: true
+- type: manifest
+  path: java/pom.xml
+  blob_sha: ea3637787d78db03e3ae9b0d104cb2d2912d27e6
+  retrieved: true
+- type: manifest
+  path: node/package.json
+  blob_sha: 4f7ac3ef21f28e76290663f2fc96f9e37fd296a6
+  retrieved: true
+- type: manifest
+  path: python/pyproject.toml
+  blob_sha: fa4d7834335c6d942cdbc71d996a34df91efcdbd
+  retrieved: true
+- type: manifest
+  path: java/examples/pom.xml
+  blob_sha: 93169d299100c8356fbb39700cd51c2c667f4b7d
+  retrieved: true
+- type: manifest
+  path: java/integration-tests/pom.xml
+  blob_sha: ce403fa8a548c0ef425e9c3326ec5a8afec73b7e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 111022
+    Java: 103612
+    TypeScript: 77909
+    JavaScript: 10633
+- type: Git tree
+  status: captured
+  sha: 1d4e016ace4018fb9160270daa37ec6fd01dcfb7
+  truncated: false
+- type: source_file
+  path: node/src/index.ts
+  blob_sha: bc723ac66b733fc38be485d6d723cdc18ef8c326
+  retrieved: true
+- type: source_file
+  path: python/src/developer_toolkit_elasticache/cli.py
+  blob_sha: 146373d2485fa3bc59f496ca38390947258d8e24
+  retrieved: true
+- type: source_file
+  path: java/src/main/java/software/amazon/elasticache/auth/ConfigurationException.java
+  blob_sha: bc46be10527df2ab02afef069a395866764f3199
+  retrieved: true
+- type: source_file
+  path: java/src/main/java/software/amazon/elasticache/auth/ElastiCacheIamAuthTokenManager.java
+  blob_sha: 2f70e9d55ba50b3edb3c779743556936e7089435
+  retrieved: true

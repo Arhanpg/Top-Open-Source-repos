@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:08:20+00:00'
+evidence_fingerprint: 84c53b15bfb571455df6a78c33b10d87bc5a8cec0a73589ce07e30781f0d7679
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-devops-guru-connector-opsgenie
+  repository_id: 515436555
+  url: https://github.com/aws-samples/amazon-devops-guru-connector-opsgenie
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-01T23:59:35Z'
+  stars: 0
+  readme_url: https://github.com/aws-samples/amazon-devops-guru-connector-opsgenie/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a0b435305adc21510d7ea713638c909764e8fd7e
+  manifest_paths:
+  - OpsGenieServerlessTemplate/Functions/pom.xml
+  source_files_inspected:
+  - OpsGenieServerlessTemplate/Functions/src/main/java/aws/devopsguru/partner/opsgenie/AlertType.java
+  - OpsGenieServerlessTemplate/Functions/src/main/java/aws/devopsguru/partner/opsgenie/Constants.java
+  - OpsGenieServerlessTemplate/Functions/src/main/java/aws/devopsguru/partner/opsgenie/OpsGenie.java
+  repository_tree:
+    status: captured
+    sha: b370eaacd5b0247bf0c0227eaa6a8937b0137380
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'DESCRIPTION: SAM app integration for creating OpsGenie Alerts when DevOpsGuru creates an Insight'
+  why_used: 'DESCRIPTION: SAM app integration for creating OpsGenie Alerts when DevOpsGuru creates an Insight'
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - Functions
+    - aws-lambda-java-core
+    - aws-lambda-java-events
+    - httpclient
+    - httpcore
+    - httpmime
+    - jackson-annotations
+    - jackson-core
+    - jackson-databind
+    - junit
+    - maven-clean-plugin
+    - maven-compiler-plugin
+    - maven-deploy-plugin
+    - maven-install-plugin
+    - maven-jar-plugin
+    - maven-project-info-reports-plugin
+    - maven-resources-plugin
+    - maven-shade-plugin
+    - maven-site-plugin
+    - maven-surefire-plugin
+    - opsgenie-aws-core
+    - opsgenie-core
+    - sdk
+    - sdk-swagger
+    - slf4j-api
+    - slf4j-simple
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: OpsGenieServerlessTemplate/Functions/src/main/java/aws/devopsguru/partner/opsgenie/AlertType.java,
+    OpsGenieServerlessTemplate/Functions/src/main/java/aws/devopsguru/partner/opsgenie/Constants.java, OpsGenieServerlessTemplate/Functions/src/main/java/aws/devopsguru/partner/opsgenie/OpsGenie.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-devops-guru-connector-opsgenie/blob/main/README.md
+  path: README.md
+  blob_sha: a0b435305adc21510d7ea713638c909764e8fd7e
+  retrieved: true
+- type: manifest
+  path: OpsGenieServerlessTemplate/Functions/pom.xml
+  blob_sha: 224d4840bd90026a2eb2ded3fdca1c7c5b6c9595
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 25574
+- type: Git tree
+  status: captured
+  sha: b370eaacd5b0247bf0c0227eaa6a8937b0137380
+  truncated: false
+- type: source_file
+  path: OpsGenieServerlessTemplate/Functions/src/main/java/aws/devopsguru/partner/opsgenie/AlertType.java
+  blob_sha: 352c90fd9fb9ddf69c44953ef91bd24e6a9b71fa
+  retrieved: true
+- type: source_file
+  path: OpsGenieServerlessTemplate/Functions/src/main/java/aws/devopsguru/partner/opsgenie/Constants.java
+  blob_sha: b478e0d085cf8f0d6cfd25bb3273774fff39bd13
+  retrieved: true
+- type: source_file
+  path: OpsGenieServerlessTemplate/Functions/src/main/java/aws/devopsguru/partner/opsgenie/OpsGenie.java
+  blob_sha: 3ddb1128136f995a0bb0f4094c4f31997b70d658
+  retrieved: true

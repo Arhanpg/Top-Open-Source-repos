@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-26T00:45:46+00:00
+Updated: 2026-12-26T09:17:41+00:00
 
 ## Status counts
 
-- evidence_only: 442
+- evidence_only: 464
 - insufficient_evidence: 1
 - manual_reviewed: 3
 
@@ -445,7 +445,29 @@ Updated: 2026-12-26T00:45:46+00:00
 | bertrandnashequilibriumcomputation-69919596 | evidence_only | [bertrandnashequilibriumcomputation-69919596.md](bertrandnashequilibriumcomputation-69919596.md) | [bertrandnashequilibriumcomputation-69919596.yaml](bertrandnashequilibriumcomputation-69919596.yaml) |
 | bestpractice-deploy-scripts-1279681189 | evidence_only | [bestpractice-deploy-scripts-1279681189.md](bestpractice-deploy-scripts-1279681189.md) | [bestpractice-deploy-scripts-1279681189.yaml](bestpractice-deploy-scripts-1279681189.yaml) |
 | bidr-464333403 | evidence_only | [bidr-464333403.md](bidr-464333403.md) | [bidr-464333403.yaml](bidr-464333403.yaml) |
+| bikesharing360-backendservices-75105431 | evidence_only | [bikesharing360-backendservices-75105431.md](bikesharing360-backendservices-75105431.md) | [bikesharing360-backendservices-75105431.yaml](bikesharing360-backendservices-75105431.yaml) |
+| bikesharing360-botapps-75106587 | evidence_only | [bikesharing360-botapps-75106587.md](bikesharing360-botapps-75106587.md) | [bikesharing360-botapps-75106587.yaml](bikesharing360-botapps-75106587.yaml) |
+| bikesharing360-botbuilderapps-79606925 | evidence_only | [bikesharing360-botbuilderapps-79606925.md](bikesharing360-botbuilderapps-79606925.md) | [bikesharing360-botbuilderapps-79606925.yaml](bikesharing360-botbuilderapps-79606925.yaml) |
+| bikesharing360-cognitiveserviceskioskapp-75106250 | evidence_only | [bikesharing360-cognitiveserviceskioskapp-75106250.md](bikesharing360-cognitiveserviceskioskapp-75106250.md) | [bikesharing360-cognitiveserviceskioskapp-75106250.yaml](bikesharing360-cognitiveserviceskioskapp-75106250.yaml) |
+| bikesharing360-mobileapps-75105683 | evidence_only | [bikesharing360-mobileapps-75105683.md](bikesharing360-mobileapps-75105683.md) | [bikesharing360-mobileapps-75105683.yaml](bikesharing360-mobileapps-75105683.yaml) |
+| bikesharing360-multicontainer-75651451 | evidence_only | [bikesharing360-multicontainer-75651451.md](bikesharing360-multicontainer-75651451.md) | [bikesharing360-multicontainer-75651451.yaml](bikesharing360-multicontainer-75651451.yaml) |
+| bikesharing360-productivity-85102983 | evidence_only | [bikesharing360-productivity-85102983.md](bikesharing360-productivity-85102983.md) | [bikesharing360-productivity-85102983.yaml](bikesharing360-productivity-85102983.yaml) |
+| bikesharing360-singlecontainer-75651248 | evidence_only | [bikesharing360-singlecontainer-75651248.md](bikesharing360-singlecontainer-75651248.md) | [bikesharing360-singlecontainer-75651248.yaml](bikesharing360-singlecontainer-75651248.yaml) |
+| bikesharing360-websites-75105990 | evidence_only | [bikesharing360-websites-75105990.md](bikesharing360-websites-75105990.md) | [bikesharing360-websites-75105990.yaml](bikesharing360-websites-75105990.yaml) |
 | bimodalaudioseparation-744272904 | evidence_only | [bimodalaudioseparation-744272904.md](bimodalaudioseparation-744272904.md) | [bimodalaudioseparation-744272904.yaml](bimodalaudioseparation-744272904.yaml) |
+| binaryshield-1302968982 | evidence_only | [binaryshield-1302968982.md](binaryshield-1302968982.md) | [binaryshield-1302968982.yaml](binaryshield-1302968982.yaml) |
+| binaural-localizer-demos-417344360 | evidence_only | [binaural-localizer-demos-417344360.md](binaural-localizer-demos-417344360.md) | [binaural-localizer-demos-417344360.yaml](binaural-localizer-demos-417344360.yaml) |
+| bindvae-503136486 | evidence_only | [bindvae-503136486.md](bindvae-503136486.md) | [bindvae-503136486.yaml](bindvae-503136486.yaml) |
+| bing-covid-19-data-254529753 | evidence_only | [bing-covid-19-data-254529753.md](bing-covid-19-data-254529753.md) | [bing-covid-19-data-254529753.yaml](bing-covid-19-data-254529753.yaml) |
+| bing-maps-fleet-tracker-111595323 | evidence_only | [bing-maps-fleet-tracker-111595323.md](bing-maps-fleet-tracker-111595323.md) | [bing-maps-fleet-tracker-111595323.yaml](bing-maps-fleet-tracker-111595323.yaml) |
+| bing-maps-v8-typescript-definitions-64176104 | evidence_only | [bing-maps-v8-typescript-definitions-64176104.md](bing-maps-v8-typescript-definitions-64176104.md) | [bing-maps-v8-typescript-definitions-64176104.yaml](bing-maps-v8-typescript-definitions-64176104.yaml) |
+| bingcoronavirusqueryset-256614267 | evidence_only | [bingcoronavirusqueryset-256614267.md](bingcoronavirusqueryset-256614267.md) | [bingcoronavirusqueryset-256614267.yaml](bingcoronavirusqueryset-256614267.yaml) |
+| bingmapsnativemodules-261583399 | evidence_only | [bingmapsnativemodules-261583399.md](bingmapsnativemodules-261583399.md) | [bingmapsnativemodules-261583399.yaml](bingmapsnativemodules-261583399.yaml) |
+| bingmapsresttoolkit-76265413 | evidence_only | [bingmapsresttoolkit-76265413.md](bingmapsresttoolkit-76265413.md) | [bingmapsresttoolkit-76265413.yaml](bingmapsresttoolkit-76265413.yaml) |
+| bingmapssdstoolkit-91385710 | evidence_only | [bingmapssdstoolkit-91385710.md](bingmapssdstoolkit-91385710.md) | [bingmapssdstoolkit-91385710.yaml](bingmapssdstoolkit-91385710.yaml) |
+| bingmapsv8codesamples-80563923 | evidence_only | [bingmapsv8codesamples-80563923.md](bingmapsv8codesamples-80563923.md) | [bingmapsv8codesamples-80563923.yaml](bingmapsv8codesamples-80563923.yaml) |
+| bingo-1034365347 | evidence_only | [bingo-1034365347.md](bingo-1034365347.md) | [bingo-1034365347.yaml](bingo-1034365347.yaml) |
+| binha-332300871 | evidence_only | [binha-332300871.md](binha-332300871.md) | [binha-332300871.yaml](binha-332300871.yaml) |
 | bipia-738936550 | evidence_only | [bipia-738936550.md](bipia-738936550.md) | [bipia-738936550.yaml](bipia-738936550.yaml) |
 | bits-manager-157477886 | evidence_only | [bits-manager-157477886.md](bits-manager-157477886.md) | [bits-manager-157477886.yaml](bits-manager-157477886.yaml) |
 | blas-on-flash-136537259 | evidence_only | [blas-on-flash-136537259.md](blas-on-flash-136537259.md) | [blas-on-flash-136537259.yaml](blas-on-flash-136537259.yaml) |

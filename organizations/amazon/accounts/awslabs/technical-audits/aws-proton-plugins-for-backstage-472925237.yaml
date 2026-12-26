@@ -1,0 +1,163 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T08:54:03+00:00'
+evidence_fingerprint: d010b56c789e26ecd901b1523d29eabefe0a5f3d9e06662e9c68867ffef46285
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-proton-plugins-for-backstage
+  repository_id: 472925237
+  url: https://github.com/awslabs/aws-proton-plugins-for-backstage
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-03-04T19:50:00Z'
+  stars: 48
+  readme_url: https://github.com/awslabs/aws-proton-plugins-for-backstage/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 861ce428b7893f05691e4bfc82325f94b080ce6b
+  manifest_paths:
+  - package.json
+  - plugins/aws-proton-backend/package.json
+  - plugins/aws-proton/package.json
+  - docs/tutorial-assets/fargate-nginx-template/skeleton/repo-contents/Dockerfile
+  source_files_inspected:
+  - plugins/aws-proton-backend/src/actions/create/index.ts
+  - plugins/aws-proton-backend/src/actions/index.ts
+  - plugins/aws-proton-backend/src/api/index.ts
+  - plugins/aws-proton-backend/src/index.ts
+  repository_tree:
+    status: captured
+    sha: 4d8fcd319410e576d357ea22a90aca8e674206e5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains a set of Backstage plugins for interacting with AWS Proton.
+  why_used: This repository contains a set of Backstage plugins for interacting with AWS Proton.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-proton'
+    - '@aws-sdk/util-arn-parser'
+    - '@backstage/backend-common'
+    - '@backstage/catalog-model'
+    - '@backstage/cli'
+    - '@backstage/config'
+    - '@backstage/core-app-api'
+    - '@backstage/core-components'
+    - '@backstage/core-plugin-api'
+    - '@backstage/dev-utils'
+    - '@backstage/errors'
+    - '@backstage/integration-aws-node'
+    - '@backstage/plugin-catalog-react'
+    - '@backstage/plugin-scaffolder-backend'
+    - '@backstage/test-utils'
+    - '@backstage/theme'
+    - '@material-ui/core'
+    - '@material-ui/icons'
+    - '@material-ui/lab'
+    - '@spotify/prettier-config'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@types/express'
+    - '@types/fs-extra'
+    - '@types/glob'
+    - '@types/jest'
+    - '@types/mock-fs'
+    - '@types/node'
+    - '@types/react'
+    - '@types/supertest'
+    - aws-sdk-client-mock
+    - cross-fetch
+    - express
+    - express-promise-router
+    - fs-extra
+    - lerna
+    - mock-fs
+    - moment
+    - msw
+    - prettier
+    - react
+    - react-dom
+    - react-router
+    - react-router-dom
+    - react-use
+    - supertest
+    - typescript
+    - winston
+    - yarn-audit-fix
+    - yn
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: plugins/aws-proton-backend/src/actions/create/index.ts,
+    plugins/aws-proton-backend/src/actions/index.ts, plugins/aws-proton-backend/src/api/index.ts, plugins/aws-proton-backend/src/index.ts'
+  setup_and_usage:
+  - 'Installation: See AWS Proton plugins for Backstage installation guide.'
+  - 'Usage: For information about using the Proton plugins, see the following documents:'
+  - 'Usage: - AWS Proton plugins for Backstage reference'
+  - 'Usage: - Tutorial: using the AWS Proton plugins for Backstage'
+  limitations:
+  - 'Security: For information about contributing and reporting security issues, see CONTRIBUTING.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-proton-plugins-for-backstage/blob/main/README.md
+  path: README.md
+  blob_sha: 861ce428b7893f05691e4bfc82325f94b080ce6b
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 6786bdea98fdb5cf74453699e2fe0de9f152920e
+  retrieved: true
+- type: manifest
+  path: plugins/aws-proton-backend/package.json
+  blob_sha: 1aa4d4ba6de66a812b1b8a321b069aba6fd7a922
+  retrieved: true
+- type: manifest
+  path: plugins/aws-proton/package.json
+  blob_sha: 7b77d3f50631cd43603cdecab4ccae26763f198d
+  retrieved: true
+- type: manifest
+  path: docs/tutorial-assets/fargate-nginx-template/skeleton/repo-contents/Dockerfile
+  blob_sha: 4fe66738e3709437b32a7f4232e4314a54b0a68b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 66693
+    JavaScript: 154
+- type: Git tree
+  status: captured
+  sha: 4d8fcd319410e576d357ea22a90aca8e674206e5
+  truncated: false
+- type: source_file
+  path: plugins/aws-proton-backend/src/actions/create/index.ts
+  blob_sha: 7141909cbbf7f2e289721e5164176788dc3596f3
+  retrieved: true
+- type: source_file
+  path: plugins/aws-proton-backend/src/actions/index.ts
+  blob_sha: 30f3b7c36125d866ce3b16399e7651ff31ec6af9
+  retrieved: true
+- type: source_file
+  path: plugins/aws-proton-backend/src/api/index.ts
+  blob_sha: 3b463514c831157a3b54a32a925cb037e5ffa9a1
+  retrieved: true
+- type: source_file
+  path: plugins/aws-proton-backend/src/index.ts
+  blob_sha: 85b1021708a74a7f60e0f710d3ba43cb7b2d7bde
+  retrieved: true

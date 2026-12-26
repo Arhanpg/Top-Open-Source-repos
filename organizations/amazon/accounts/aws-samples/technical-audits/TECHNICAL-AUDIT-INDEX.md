@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-26T00:45:38+00:00
+Updated: 2026-12-26T09:17:53+00:00
 
 ## Status counts
 
-- evidence_only: 484
+- evidence_only: 506
 
 ## Repository dossiers
 
@@ -412,6 +412,28 @@ Updated: 2026-12-26T00:45:38+00:00
 | amazon-connect-user-provision-with-okta-578477879 | evidence_only | [amazon-connect-user-provision-with-okta-578477879.md](amazon-connect-user-provision-with-okta-578477879.md) | [amazon-connect-user-provision-with-okta-578477879.yaml](amazon-connect-user-provision-with-okta-578477879.yaml) |
 | amazon-connect-virtual-credit-agent-470654622 | evidence_only | [amazon-connect-virtual-credit-agent-470654622.md](amazon-connect-virtual-credit-agent-470654622.md) | [amazon-connect-virtual-credit-agent-470654622.yaml](amazon-connect-virtual-credit-agent-470654622.yaml) |
 | amazon-connect-well-architected-lenses-639576034 | evidence_only | [amazon-connect-well-architected-lenses-639576034.md](amazon-connect-well-architected-lenses-639576034.md) | [amazon-connect-well-architected-lenses-639576034.yaml](amazon-connect-well-architected-lenses-639576034.yaml) |
+| amazon-connect-whatsapp-chat-431279440 | evidence_only | [amazon-connect-whatsapp-chat-431279440.md](amazon-connect-whatsapp-chat-431279440.md) | [amazon-connect-whatsapp-chat-431279440.yaml](amazon-connect-whatsapp-chat-431279440.yaml) |
+| amazon-connect-wisdom-cli-loader-542363688 | evidence_only | [amazon-connect-wisdom-cli-loader-542363688.md](amazon-connect-wisdom-cli-loader-542363688.md) | [amazon-connect-wisdom-cli-loader-542363688.yaml](amazon-connect-wisdom-cli-loader-542363688.yaml) |
+| amazon-connect-wisdom-s3-sync-701518491 | evidence_only | [amazon-connect-wisdom-s3-sync-701518491.md](amazon-connect-wisdom-s3-sync-701518491.md) | [amazon-connect-wisdom-s3-sync-701518491.yaml](amazon-connect-wisdom-s3-sync-701518491.yaml) |
+| amazon-connect-with-amazon-lex-genai-capabilities-748685215 | evidence_only | [amazon-connect-with-amazon-lex-genai-capabilities-748685215.md](amazon-connect-with-amazon-lex-genai-capabilities-748685215.md) | [amazon-connect-with-amazon-lex-genai-capabilities-748685215.yaml](amazon-connect-with-amazon-lex-genai-capabilities-748685215.yaml) |
+| amazon-connect-with-bankid-integration-493192548 | evidence_only | [amazon-connect-with-bankid-integration-493192548.md](amazon-connect-with-bankid-integration-493192548.md) | [amazon-connect-with-bankid-integration-493192548.yaml](amazon-connect-with-bankid-integration-493192548.yaml) |
+| amazon-connect-workshop-216939363 | evidence_only | [amazon-connect-workshop-216939363.md](amazon-connect-workshop-216939363.md) | [amazon-connect-workshop-216939363.yaml](amazon-connect-workshop-216939363.yaml) |
+| amazon-convert-sqoopcodes-to-emr-sample-542288344 | evidence_only | [amazon-convert-sqoopcodes-to-emr-sample-542288344.md](amazon-convert-sqoopcodes-to-emr-sample-542288344.md) | [amazon-convert-sqoopcodes-to-emr-sample-542288344.yaml](amazon-convert-sqoopcodes-to-emr-sample-542288344.yaml) |
+| amazon-custom-entity-recognition-textract-comprehend-277606404 | evidence_only | [amazon-custom-entity-recognition-textract-comprehend-277606404.md](amazon-custom-entity-recognition-textract-comprehend-277606404.md) | [amazon-custom-entity-recognition-textract-comprehend-277606404.yaml](amazon-custom-entity-recognition-textract-comprehend-277606404.yaml) |
+| amazon-datazone-cdk-example-816488471 | evidence_only | [amazon-datazone-cdk-example-816488471.md](amazon-datazone-cdk-example-816488471.md) | [amazon-datazone-cdk-example-816488471.yaml](amazon-datazone-cdk-example-816488471.yaml) |
+| amazon-datazone-examples-822436426 | evidence_only | [amazon-datazone-examples-822436426.md](amazon-datazone-examples-822436426.md) | [amazon-datazone-examples-822436426.yaml](amazon-datazone-examples-822436426.yaml) |
+| amazon-dax-lambda-nodejs-sample-126534636 | evidence_only | [amazon-dax-lambda-nodejs-sample-126534636.md](amazon-dax-lambda-nodejs-sample-126534636.md) | [amazon-dax-lambda-nodejs-sample-126534636.yaml](amazon-dax-lambda-nodejs-sample-126534636.yaml) |
+| amazon-deequ-glue-285513030 | evidence_only | [amazon-deequ-glue-285513030.md](amazon-deequ-glue-285513030.md) | [amazon-deequ-glue-285513030.yaml](amazon-deequ-glue-285513030.yaml) |
+| amazon-detective-multiaccount-scripts-234420862 | evidence_only | [amazon-detective-multiaccount-scripts-234420862.md](amazon-detective-multiaccount-scripts-234420862.md) | [amazon-detective-multiaccount-scripts-234420862.yaml](amazon-detective-multiaccount-scripts-234420862.yaml) |
+| amazon-devops-guru-connector-datadog-517833235 | evidence_only | [amazon-devops-guru-connector-datadog-517833235.md](amazon-devops-guru-connector-datadog-517833235.md) | [amazon-devops-guru-connector-datadog-517833235.yaml](amazon-devops-guru-connector-datadog-517833235.yaml) |
+| amazon-devops-guru-connector-opsgenie-515436555 | evidence_only | [amazon-devops-guru-connector-opsgenie-515436555.md](amazon-devops-guru-connector-opsgenie-515436555.md) | [amazon-devops-guru-connector-opsgenie-515436555.yaml](amazon-devops-guru-connector-opsgenie-515436555.yaml) |
+| amazon-devops-guru-connector-servicenow-517832412 | evidence_only | [amazon-devops-guru-connector-servicenow-517832412.md](amazon-devops-guru-connector-servicenow-517832412.md) | [amazon-devops-guru-connector-servicenow-517832412.yaml](amazon-devops-guru-connector-servicenow-517832412.yaml) |
+| amazon-devops-guru-rds-474037487 | evidence_only | [amazon-devops-guru-rds-474037487.md](amazon-devops-guru-rds-474037487.md) | [amazon-devops-guru-rds-474037487.yaml](amazon-devops-guru-rds-474037487.yaml) |
+| amazon-devopsguru-brickwall-maker-418470059 | evidence_only | [amazon-devopsguru-brickwall-maker-418470059.md](amazon-devopsguru-brickwall-maker-418470059.md) | [amazon-devopsguru-brickwall-maker-418470059.yaml](amazon-devopsguru-brickwall-maker-418470059.yaml) |
+| amazon-devopsguru-cdk-samples-382218904 | evidence_only | [amazon-devopsguru-cdk-samples-382218904.md](amazon-devopsguru-cdk-samples-382218904.md) | [amazon-devopsguru-cdk-samples-382218904.yaml](amazon-devopsguru-cdk-samples-382218904.yaml) |
+| amazon-devopsguru-samples-319473101 | evidence_only | [amazon-devopsguru-samples-319473101.md](amazon-devopsguru-samples-319473101.md) | [amazon-devopsguru-samples-319473101.yaml](amazon-devopsguru-samples-319473101.yaml) |
+| amazon-dms-guid-uuid-blog-442966638 | evidence_only | [amazon-dms-guid-uuid-blog-442966638.md](amazon-dms-guid-uuid-blog-442966638.md) | [amazon-dms-guid-uuid-blog-442966638.yaml](amazon-dms-guid-uuid-blog-442966638.yaml) |
+| amazon-documentdb-and-amazon-elacticache-caching-for-performance-example-263969130 | evidence_only | [amazon-documentdb-and-amazon-elacticache-caching-for-performance-example-263969130.md](amazon-documentdb-and-amazon-elacticache-caching-for-performance-example-263969130.md) | [amazon-documentdb-and-amazon-elacticache-caching-for-performance-example-263969130.yaml](amazon-documentdb-and-amazon-elacticache-caching-for-performance-example-263969130.yaml) |
 | amazon-eks-pod-logs-to-cloudtrail-lake-801303781 | evidence_only | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md) | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml) |
 | amazon-prometheus-bedrock-agent-example-842113150 | evidence_only | [amazon-prometheus-bedrock-agent-example-842113150.md](amazon-prometheus-bedrock-agent-example-842113150.md) | [amazon-prometheus-bedrock-agent-example-842113150.yaml](amazon-prometheus-bedrock-agent-example-842113150.yaml) |
 | amazon-s3-cache-with-amazon-elasticache-redis-175710154 | evidence_only | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.md](amazon-s3-cache-with-amazon-elasticache-redis-175710154.md) | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml](amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml) |

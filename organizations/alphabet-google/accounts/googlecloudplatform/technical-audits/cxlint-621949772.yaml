@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:11:40+00:00'
+evidence_fingerprint: 59ddfc362026ae6409fffa3a85b12cd6b0fdb012ee3961d884bf075ce191ef35
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cxlint
+  repository_id: 621949772
+  url: https://github.com/GoogleCloudPlatform/cxlint
+  description: Automated Quality Control for Dialogflow CX Agents
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-03T14:57:53Z'
+  stars: 14
+  readme_url: https://github.com/GoogleCloudPlatform/cxlint/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 223eabd117d211a904cfe362ff6eb69d342fdf0c
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - src/cxlint/common.py
+  - src/cxlint/cxlint.py
+  - src/cxlint/gcs_utils.py
+  repository_tree:
+    status: captured
+    sha: 41c312afdf298db7a53917cb0abe225d47d97e56
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: \ Similar to code linting), Dialogflow CX Agents can benefit from an automated linter to catch various
+    common design defects when developing Agents. The primary goal is to minimize common defects shipped to production
+    by proactively catching and fixing them.
+  why_used: Automated Quality Control for Dialogflow CX Agents
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - dataclasses
+    - google-cloud-storage
+    - rich
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/cxlint/__init__.py,
+    src/cxlint/common.py, src/cxlint/cxlint.py, src/cxlint/gcs_utils.py'
+  setup_and_usage:
+  - 'Quick Start: In order to use this library, you first need to go through the following steps:'
+  - 'Quick Start: 1. Select or create a Cloud Platform project.'
+  - 'Quick Start: 2. Enable billing for your project.'
+  - 'Quick Start: 3. Setup Authentication.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cxlint/blob/main/README.md
+  path: README.md
+  blob_sha: 223eabd117d211a904cfe362ff6eb69d342fdf0c
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: e64129960be29462a46c0778bc6da281208cfa8e
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 65c7bde0a684169aaebbd2ba1f4ff1fc5f5a6232
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 139219
+- type: Git tree
+  status: captured
+  sha: 41c312afdf298db7a53917cb0abe225d47d97e56
+  truncated: false
+- type: source_file
+  path: src/cxlint/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/cxlint/common.py
+  blob_sha: 927403c4f6ddcab4a086df4ab748bae65e24d84e
+  retrieved: true
+- type: source_file
+  path: src/cxlint/cxlint.py
+  blob_sha: 2296b90c8716a46886639b7dd81c4eb6a0d6cb78
+  retrieved: true
+- type: source_file
+  path: src/cxlint/gcs_utils.py
+  blob_sha: c3daff893ef3efd675fef92bd8666e2ff22254c7
+  retrieved: true

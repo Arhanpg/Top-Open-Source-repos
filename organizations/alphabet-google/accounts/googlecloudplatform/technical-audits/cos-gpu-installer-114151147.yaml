@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T08:58:27+00:00'
+evidence_fingerprint: ee82d2c236b232c98d14596a3102cf6e66a1c77035a2a6845646dc3619023175
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cos-gpu-installer
+  repository_id: 114151147
+  url: https://github.com/GoogleCloudPlatform/cos-gpu-installer
+  description: Scripts to build and use a container to install GPU drivers on Container-Optimized OS images
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-10-01T00:36:53Z'
+  stars: 89
+  readme_url: https://github.com/GoogleCloudPlatform/cos-gpu-installer/blob/master/README.md
+  readme_path: README.md
+  readme_sha: fd8660c68c5a07e7339cdaa8e7b14d81c45eb560
+  manifest_paths:
+  - cos-gpu-installer-docker/Dockerfile
+  source_files_inspected:
+  - cos-gpu-installer-docker/driver_signature_lib.sh
+  - cos-gpu-installer-docker/entrypoint.sh
+  - cos-gpu-installer-docker/gpu_installer_url_lib.sh
+  - cos-gpu-installer-docker/sign_gpu_driver.sh
+  repository_tree:
+    status: captured
+    sha: e95bc52cec8c1a18696bd927400fdba1d8cc3488
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Note: This is not an official Google product.'
+  why_used: Scripts to build and use a container to install GPU drivers on Container-Optimized OS images
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cos-gpu-installer-docker/driver_signature_lib.sh,
+    cos-gpu-installer-docker/entrypoint.sh, cos-gpu-installer-docker/gpu_installer_url_lib.sh, cos-gpu-installer-docker/sign_gpu_driver.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cos-gpu-installer/blob/master/README.md
+  path: README.md
+  blob_sha: fd8660c68c5a07e7339cdaa8e7b14d81c45eb560
+  retrieved: true
+- type: manifest
+  path: cos-gpu-installer-docker/Dockerfile
+  blob_sha: aca2170325563d11a9ca39a1999c5aeb6d197e26
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 31294
+    Dockerfile: 1444
+- type: Git tree
+  status: captured
+  sha: e95bc52cec8c1a18696bd927400fdba1d8cc3488
+  truncated: false
+- type: source_file
+  path: cos-gpu-installer-docker/driver_signature_lib.sh
+  blob_sha: acb17b6a1637d6f3d354cac243adc11974762fb2
+  retrieved: true
+- type: source_file
+  path: cos-gpu-installer-docker/entrypoint.sh
+  blob_sha: 464e2e94e13e98031e20ed25cfaa510dcc500fc6
+  retrieved: true
+- type: source_file
+  path: cos-gpu-installer-docker/gpu_installer_url_lib.sh
+  blob_sha: 68fbf1438a0755833d7209374f793ed181a13b1f
+  retrieved: true
+- type: source_file
+  path: cos-gpu-installer-docker/sign_gpu_driver.sh
+  blob_sha: 0036d18239e83f5aec74232c2e063fc07402150a
+  retrieved: true

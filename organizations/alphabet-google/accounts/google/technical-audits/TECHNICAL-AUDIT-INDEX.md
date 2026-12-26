@@ -1,10 +1,10 @@
 # Technical audits — google
 
-Updated: 2026-12-26T00:45:36+00:00
+Updated: 2026-12-26T09:17:50+00:00
 
 ## Status counts
 
-- evidence_only: 468
+- evidence_only: 491
 - insufficient_evidence: 12
 - manual_reviewed: 8
 
@@ -418,9 +418,32 @@ Updated: 2026-12-26T00:45:36+00:00
 | certificate-transparency-go-90636971 | evidence_only | [certificate-transparency-go-90636971.md](certificate-transparency-go-90636971.md) | [certificate-transparency-go-90636971.yaml](certificate-transparency-go-90636971.yaml) |
 | certificate-transparency-java-63905914 | evidence_only | [certificate-transparency-java-63905914.md](certificate-transparency-java-63905914.md) | [certificate-transparency-java-63905914.yaml](certificate-transparency-java-63905914.yaml) |
 | certificate-transparency-rfcs-20069953 | evidence_only | [certificate-transparency-rfcs-20069953.md](certificate-transparency-rfcs-20069953.md) | [certificate-transparency-rfcs-20069953.yaml](certificate-transparency-rfcs-20069953.yaml) |
+| certtostore-109188018 | evidence_only | [certtostore-109188018.md](certtostore-109188018.md) | [certtostore-109188018.yaml](certtostore-109188018.yaml) |
+| ceviche-challenges-475076627 | evidence_only | [ceviche-challenges-475076627.md](ceviche-challenges-475076627.md) | [ceviche-challenges-475076627.yaml](ceviche-challenges-475076627.yaml) |
 | cfu-playground-346151420 | evidence_only | [cfu-playground-346151420.md](cfu-playground-346151420.md) | [cfu-playground-346151420.yaml](cfu-playground-346151420.yaml) |
+| chained-promise-49025922 | evidence_only | [chained-promise-49025922.md](chained-promise-49025922.md) | [chained-promise-49025922.yaml](chained-promise-49025922.yaml) |
+| channel-id-enclave-60884201 | evidence_only | [channel-id-enclave-60884201.md](channel-id-enclave-60884201.md) | [channel-id-enclave-60884201.yaml](channel-id-enclave-60884201.yaml) |
 | channelplate-5511393 | evidence_only | [channelplate-5511393.md](channelplate-5511393.md) | [channelplate-5511393.yaml](channelplate-5511393.yaml) |
+| chaps-linux-26278433 | evidence_only | [chaps-linux-26278433.md](chaps-linux-26278433.md) | [chaps-linux-26278433.yaml](chaps-linux-26278433.yaml) |
+| charted-22396761 | evidence_only | [charted-22396761.md](charted-22396761.md) | [charted-22396761.yaml](charted-22396761.yaml) |
+| chartjs-dart-46298225 | evidence_only | [chartjs-dart-46298225.md](chartjs-dart-46298225.md) | [chartjs-dart-46298225.yaml](chartjs-dart-46298225.yaml) |
+| charts-124510032 | evidence_only | [charts-124510032.md](charts-124510032.md) | [charts-124510032.yaml](charts-124510032.yaml) |
+| chat-enhanced-630700116 | evidence_only | [chat-enhanced-630700116.md](chat-enhanced-630700116.md) | [chat-enhanced-630700116.yaml](chat-enhanced-630700116.yaml) |
+| chatbase-dotnet-100193473 | evidence_only | [chatbase-dotnet-100193473.md](chatbase-dotnet-100193473.md) | [chatbase-dotnet-100193473.yaml](chatbase-dotnet-100193473.yaml) |
+| chatbase-node-90279413 | evidence_only | [chatbase-node-90279413.md](chatbase-node-90279413.md) | [chatbase-node-90279413.yaml](chatbase-node-90279413.yaml) |
+| chatbase-python-100191820 | evidence_only | [chatbase-python-100191820.md](chatbase-python-100191820.md) | [chatbase-python-100191820.yaml](chatbase-python-100191820.yaml) |
+| checkers-44192992 | evidence_only | [checkers-44192992.md](checkers-44192992.md) | [checkers-44192992.yaml](checkers-44192992.yaml) |
+| checkers-classic-46878551 | evidence_only | [checkers-classic-46878551.md](checkers-classic-46878551.md) | [checkers-classic-46878551.yaml](checkers-classic-46878551.yaml) |
+| chicago-brick-50162607 | evidence_only | [chicago-brick-50162607.md](chicago-brick-50162607.md) | [chicago-brick-50162607.yaml](chicago-brick-50162607.yaml) |
+| chiplets-cost-model-483660777 | evidence_only | [chiplets-cost-model-483660777.md](chiplets-cost-model-483660777.md) | [chiplets-cost-model-483660777.yaml](chiplets-cost-model-483660777.yaml) |
+| chisel-1417578673 | evidence_only | [chisel-1417578673.md](chisel-1417578673.md) | [chisel-1417578673.yaml](chisel-1417578673.yaml) |
+| chive-prosody-244675525 | evidence_only | [chive-prosody-244675525.md](chive-prosody-244675525.md) | [chive-prosody-244675525.yaml](chive-prosody-244675525.yaml) |
+| chive-varying-prosody-icml-2019-187171423 | evidence_only | [chive-varying-prosody-icml-2019-187171423.md](chive-varying-prosody-icml-2019-187171423.md) | [chive-varying-prosody-icml-2019-187171423.yaml](chive-varying-prosody-icml-2019-187171423.yaml) |
+| chkstream-90668347 | evidence_only | [chkstream-90668347.md](chkstream-90668347.md) | [chkstream-90668347.yaml](chkstream-90668347.yaml) |
+| chord-47435970 | evidence_only | [chord-47435970.md](chord-47435970.md) | [chord-47435970.yaml](chord-47435970.yaml) |
 | chrome-docs-41880252 | evidence_only | [chrome-docs-41880252.md](chrome-docs-41880252.md) | [chrome-docs-41880252.yaml](chrome-docs-41880252.yaml) |
+| chrome-enterprise-premium-mcp-1197751104 | evidence_only | [chrome-enterprise-premium-mcp-1197751104.md](chrome-enterprise-premium-mcp-1197751104.md) | [chrome-enterprise-premium-mcp-1197751104.yaml](chrome-enterprise-premium-mcp-1197751104.yaml) |
+| chrome-language-immersion-20902835 | evidence_only | [chrome-language-immersion-20902835.md](chrome-language-immersion-20902835.md) | [chrome-language-immersion-20902835.yaml](chrome-language-immersion-20902835.yaml) |
 | chromebrowserenterprise-419020781 | evidence_only | [chromebrowserenterprise-419020781.md](chromebrowserenterprise-419020781.md) | [chromebrowserenterprise-419020781.yaml](chromebrowserenterprise-419020781.yaml) |
 | codecity-75521723 | evidence_only | [codecity-75521723.md](codecity-75521723.md) | [codecity-75521723.yaml](codecity-75521723.yaml) |
 | comma-997602476 | evidence_only | [comma-997602476.md](comma-997602476.md) | [comma-997602476.yaml](comma-997602476.yaml) |

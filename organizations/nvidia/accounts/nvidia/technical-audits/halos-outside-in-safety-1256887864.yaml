@@ -1,0 +1,140 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:12:37+00:00'
+evidence_fingerprint: 197977f451b452f047cead303447d34c2a4411b27640a6ad7ff19b8d00e33472
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/halos-outside-in-safety
+  repository_id: 1256887864
+  url: https://github.com/NVIDIA/halos-outside-in-safety
+  description: 'NVIDIA Halos Outside-In Safety Blueprint extends robot perception beyond on-board sensors by using
+    external infrastructure cameras and AI agents to dynamically control robot behavior and perform at maximum efficiency. '
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-13T20:11:42Z'
+  stars: 90
+  readme_url: https://github.com/NVIDIA/halos-outside-in-safety/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7ae974a64e316dde17be4ca40b0de3259e8c5df8
+  manifest_paths:
+  - safety-core/CMakeLists.txt
+  - closed-loop-testing/comm-layer/Dockerfile
+  - closed-loop-testing/forklift-controller/Dockerfile
+  - closed-loop-testing/isaac-sim/Dockerfile
+  - safety-core/adapters/CMakeLists.txt
+  - safety-core/components/CMakeLists.txt
+  source_files_inspected:
+  - safety-core/adapters/vss/mdx-client/src/main.cpp
+  - tools/srr-debug-viewer/app.js
+  - closed-loop-testing/comm-layer/src/comm_layer/common/__init__.py
+  - closed-loop-testing/comm-layer/src/comm_layer/common/config.py
+  repository_tree:
+    status: captured
+    sha: 38c7512f501a94b9f75e6bab01f40a85203f5d5f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> **Open-source on-ramp for physical AI safety.** > Built for prototyping, evaluation, and integration
+    development — not for production use in safety-related systems without your own certified safety layer. > See
+    SAFETY_NOTICE.md.'
+  why_used: NVIDIA Halos Outside-In Safety Blueprint extends robot perception beyond on-board sensors by using external
+    infrastructure cameras and AI agents to dynamically control robot behavior and perform at maximum efficiency.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - C
+    - Shell
+    - JavaScript
+    - Jupyter Notebook
+    - CMake
+    - Cuda
+    - CSS
+    - Dockerfile
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: safety-core/adapters/vss/mdx-client/src/main.cpp,
+    tools/srr-debug-viewer/app.js, closed-loop-testing/comm-layer/src/comm_layer/common/__init__.py, closed-loop-testing/comm-layer/src/comm_layer/common/config.py'
+  setup_and_usage:
+  - 'Quickstart Guide: Deploy the perception backend (VSS Blueprint) first, then a Halos profile.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/halos-outside-in-safety/blob/main/README.md
+  path: README.md
+  blob_sha: 7ae974a64e316dde17be4ca40b0de3259e8c5df8
+  retrieved: true
+- type: manifest
+  path: safety-core/CMakeLists.txt
+  blob_sha: 3688da81e3271098cb0163f147b8e18690802eaa
+  retrieved: true
+- type: manifest
+  path: closed-loop-testing/comm-layer/Dockerfile
+  blob_sha: ac8d181eaf75d094c572e2f1347f7e88e9d67562
+  retrieved: true
+- type: manifest
+  path: closed-loop-testing/forklift-controller/Dockerfile
+  blob_sha: 21aeb065e3032dc8023b544a792219a071a63dfe
+  retrieved: true
+- type: manifest
+  path: closed-loop-testing/isaac-sim/Dockerfile
+  blob_sha: 01823edc5e60e049c7251ca7ea0c010656fc695f
+  retrieved: true
+- type: manifest
+  path: safety-core/adapters/CMakeLists.txt
+  blob_sha: 110c64085cd4bdb7707f3864dd9b8b5a737f46b3
+  retrieved: true
+- type: manifest
+  path: safety-core/components/CMakeLists.txt
+  blob_sha: 031594574c5e1f05e97b80e2d1951180d897adf2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 3827196
+    Python: 1158663
+    C: 334774
+    Shell: 192238
+    JavaScript: 155965
+    Jupyter Notebook: 77053
+    CMake: 58223
+    Cuda: 43652
+    CSS: 33149
+    Dockerfile: 11797
+    HTML: 716
+- type: Git tree
+  status: captured
+  sha: 38c7512f501a94b9f75e6bab01f40a85203f5d5f
+  truncated: false
+- type: source_file
+  path: safety-core/adapters/vss/mdx-client/src/main.cpp
+  blob_sha: c10b8bb7e45be337936c7d648ee38fecff1d3788
+  retrieved: true
+- type: source_file
+  path: tools/srr-debug-viewer/app.js
+  blob_sha: f7efaf1c4088dcb8c83dba38b760c2c5c52f4dc8
+  retrieved: true
+- type: source_file
+  path: closed-loop-testing/comm-layer/src/comm_layer/common/__init__.py
+  blob_sha: e47ca50cb9e40c7f88f4af7b546b8641d1d326ec
+  retrieved: true
+- type: source_file
+  path: closed-loop-testing/comm-layer/src/comm_layer/common/config.py
+  blob_sha: 493f33051815bfc400204a050701633a7398627d
+  retrieved: true

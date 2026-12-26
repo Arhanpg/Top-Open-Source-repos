@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:10:36+00:00'
+evidence_fingerprint: 62ab05bb0dcd812a6665548b0e112b79c84aebab2b8b5980cfa55433d96bfe32
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/device-storelibrary-cpp
+  repository_id: 842220749
+  url: https://github.com/aws/device-storelibrary-cpp
+  description: The device-storelibrary-cpp Stream Store and KV Store encapsulate best practices for reliable data
+    persistence including handling all types of data corruption that happens to edge devices. The database also
+    provides simple primitives enabling reliable data upload by offering persistent iterators to track what is successfully
+    uploaded or not.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-09-24T20:59:27Z'
+  stars: 5
+  readme_url: https://github.com/aws/device-storelibrary-cpp/blob/main/README.md
+  readme_path: README.md
+  readme_sha: aba5c04d39701c8e4f514e2516d44b91c6c2afd5
+  manifest_paths:
+  - CMakeLists.txt
+  - test/CMakeLists.txt
+  source_files_inspected:
+  - src/main.cpp
+  - src/kv/kv.cpp
+  - src/stream/fileSegment.cpp
+  - src/stream/fileStream.cpp
+  repository_tree:
+    status: captured
+    sha: 8c59e8bf3e8c7838a62c61d52bef0507d368c657
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The device-storelibrary-cpp Stream Store and KV Store encapsulate best practices for reliable data persistence
+    including handling all types of data corruption that happens to edge devices. The database also provides simple
+    primitives enabling reliable data upload by offering persistent iterators to track what is successfully uploaded
+    or not.
+  why_used: The device-storelibrary-cpp Stream Store and KV Store encapsulate best practices for reliable data persistence
+    including handling all types of data corruption that happens to edge devices. The database also provides simple
+    primitives enabling reliable data upload by offering persistent iterators to track what is successfully uploaded
+    or not.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main.cpp, src/kv/kv.cpp,
+    src/stream/fileSegment.cpp, src/stream/fileStream.cpp'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/device-storelibrary-cpp/blob/main/README.md
+  path: README.md
+  blob_sha: aba5c04d39701c8e4f514e2516d44b91c6c2afd5
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: d4f09bc8f40f11a459078fedaae42655f7f551bc
+  retrieved: true
+- type: manifest
+  path: test/CMakeLists.txt
+  blob_sha: d6efe85f7059a6b3b23c1153eb24bef6699c477f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 164682
+    CMake: 15434
+- type: Git tree
+  status: captured
+  sha: 8c59e8bf3e8c7838a62c61d52bef0507d368c657
+  truncated: false
+- type: source_file
+  path: src/main.cpp
+  blob_sha: 5296296dd8f3824ac80056bc5b9ad75cb89f45d0
+  retrieved: true
+- type: source_file
+  path: src/kv/kv.cpp
+  blob_sha: 2b3b5f5305656e1a7332a031fd9df493266a86f7
+  retrieved: true
+- type: source_file
+  path: src/stream/fileSegment.cpp
+  blob_sha: f12af3941284302fe74125d3a32d02836820d5c7
+  retrieved: true
+- type: source_file
+  path: src/stream/fileStream.cpp
+  blob_sha: e057a4e6ec9546cd7195bad53e7412010ef3e16a
+  retrieved: true

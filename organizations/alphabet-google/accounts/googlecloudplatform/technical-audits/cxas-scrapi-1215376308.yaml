@@ -1,0 +1,173 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:10:29+00:00'
+evidence_fingerprint: c15bf74096e4f6281df5adeb518f745f732bed5429a3f2de45fa24b2c04fdc16
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cxas-scrapi
+  repository_id: 1215376308
+  url: https://github.com/GoogleCloudPlatform/cxas-scrapi
+  description: A powerful Python API, CLI, and set of Agent Skills for CX Agent Studio to automate, evaluate, and
+    scale your agents with ease.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T17:30:30Z'
+  stars: 125
+  readme_url: https://github.com/GoogleCloudPlatform/cxas-scrapi/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5ce9feeb310d635a1815fa691eb757bcddb85d64
+  manifest_paths:
+  - pyproject.toml
+  - .agents/skills/cxas-cuj-report-generator/resources/test_inputs/build.gradle
+  - .agents/skills/cxas-vector-steering/resources/cloud_function/Dockerfile
+  - .agents/skills/cxas-vector-steering/resources/cloud_function/requirements.txt
+  - .agents/skills/cxas-cuj-report-generator/protocols/task-coverage-protocol/evals/cases/add_items_1032/setup.py
+  - .agents/skills/cxas-cuj-report-generator/protocols/task-coverage-protocol/evals/cases/add_items_10423/setup.py
+  source_files_inspected:
+  - src/cxas_scrapi/cli/app.py
+  - .agents/skills/cxas-cuj-report-generator/resources/test_inputs/app.py
+  - .agents/skills/cxas-vector-steering/resources/cloud_function/main.py
+  - src/cxas_scrapi/__init__.py
+  repository_tree:
+    status: captured
+    sha: 99b9334d0b86cfbf3b3bdb97662c437955f5ac9c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'A powerful Python API, CLI, and set of Agent Skills for CX Agent Studio to automate, evaluate, and scale
+    your agents with ease. Important Links:'
+  why_used: A powerful Python API, CLI, and set of Agent Skills for CX Agent Studio to automate, evaluate, and scale
+    your agents with ease.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    - JavaScript
+    - CSS
+    - Shell
+    - Jinja
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - InquirerPy
+    - PyYAML
+    - absl-py
+    - audioop-lts
+    - certifi
+    - functions-framework
+    - google-auth
+    - google-cloud-aiplatform
+    - google-cloud-bigquery
+    - google-cloud-ces
+    - google-cloud-dialogflow-cx
+    - google-cloud-logging
+    - google-cloud-secret-manager
+    - google-cloud-storage
+    - google-cloud-texttospeech
+    - google-genai
+    - graphviz
+    - gspread
+    - gspread-dataframe
+    - ipython
+    - jinja2
+    - json5
+    - jsonpath-ng
+    - nest_asyncio
+    - pandas
+    - pandas-gbq
+    - protobuf
+    - pydantic
+    - pydub
+    - pytest
+    - ratelimit
+    - requests
+    - rich
+    - scikit-learn
+    - tenacity
+    - websocket-client
+    build_and_package_tools:
+    - Gradle build file
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/cxas_scrapi/cli/app.py,
+    .agents/skills/cxas-cuj-report-generator/resources/test_inputs/app.py, .agents/skills/cxas-vector-steering/resources/cloud_function/main.py,
+    src/cxas_scrapi/__init__.py'
+  setup_and_usage:
+  - 'Usage: To run a simple bit of code you can do the following:'
+  - 'Usage: - Import a Class from cxas_scrapi'
+  - 'Usage: - Define your GCP Project and Location'
+  - 'Usage: from cxas_scrapi import Apps'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cxas-scrapi/blob/main/README.md
+  path: README.md
+  blob_sha: 5ce9feeb310d635a1815fa691eb757bcddb85d64
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 0f877ca465ccc7e099baf95af0e2efc1b0bb8904
+  retrieved: true
+- type: manifest
+  path: .agents/skills/cxas-cuj-report-generator/resources/test_inputs/build.gradle
+  blob_sha: 893dfb7fb3de635f7d966992c1cb53d49758c3a8
+  retrieved: true
+- type: manifest
+  path: .agents/skills/cxas-vector-steering/resources/cloud_function/Dockerfile
+  blob_sha: b28242fcb571542ed543b06a214f9d528a42ef88
+  retrieved: true
+- type: manifest
+  path: .agents/skills/cxas-vector-steering/resources/cloud_function/requirements.txt
+  blob_sha: 13a03408dd4a58227da264310facef4b1d534ba6
+  retrieved: true
+- type: manifest
+  path: .agents/skills/cxas-cuj-report-generator/protocols/task-coverage-protocol/evals/cases/add_items_1032/setup.py
+  blob_sha: 98360d9a8a65f12b645e43a1c5a24aa725804ef4
+  retrieved: true
+- type: manifest
+  path: .agents/skills/cxas-cuj-report-generator/protocols/task-coverage-protocol/evals/cases/add_items_10423/setup.py
+  blob_sha: c18afd9106ba736d8ae2a49daaa79186a82d95da
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 8831224
+    HTML: 303479
+    JavaScript: 94441
+    CSS: 74651
+    Shell: 22983
+    Jinja: 12368
+    Dockerfile: 878
+- type: Git tree
+  status: captured
+  sha: 99b9334d0b86cfbf3b3bdb97662c437955f5ac9c
+  truncated: false
+- type: source_file
+  path: src/cxas_scrapi/cli/app.py
+  blob_sha: ed9f28621e8c5b8ca4ee13635881d9489d785160
+  retrieved: true
+- type: source_file
+  path: .agents/skills/cxas-cuj-report-generator/resources/test_inputs/app.py
+  blob_sha: ad8459b619d7850f83b91df0f1d68d98d4e2bd4e
+  retrieved: true
+- type: source_file
+  path: .agents/skills/cxas-vector-steering/resources/cloud_function/main.py
+  blob_sha: 9f0d14119f147e4a47899bd7da08c7cae1761034
+  retrieved: true
+- type: source_file
+  path: src/cxas_scrapi/__init__.py
+  blob_sha: abeac0090cff9f0ac249f1e9eda22861361fb622
+  retrieved: true

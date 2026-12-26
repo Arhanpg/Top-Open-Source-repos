@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-26T00:45:34+00:00
+Updated: 2026-12-26T09:17:52+00:00
 
 ## Status counts
 
-- evidence_only: 462
+- evidence_only: 485
 - insufficient_evidence: 6
 
 ## Repository dossiers
@@ -457,6 +457,29 @@ Updated: 2026-12-26T00:45:34+00:00
 | cortex-dag-generator-466278564 | evidence_only | [cortex-dag-generator-466278564.md](cortex-dag-generator-466278564.md) | [cortex-dag-generator-466278564.yaml](cortex-dag-generator-466278564.yaml) |
 | cortex-data-foundation-466278534 | evidence_only | [cortex-data-foundation-466278534.md](cortex-data-foundation-466278534.md) | [cortex-data-foundation-466278534.yaml](cortex-data-foundation-466278534.yaml) |
 | cortex-framework-1223847012 | evidence_only | [cortex-framework-1223847012.md](cortex-framework-1223847012.md) | [cortex-framework-1223847012.yaml](cortex-framework-1223847012.yaml) |
+| cortex-framework-extended-content-1487100828 | evidence_only | [cortex-framework-extended-content-1487100828.md](cortex-framework-extended-content-1487100828.md) | [cortex-framework-extended-content-1487100828.yaml](cortex-framework-extended-content-1487100828.yaml) |
+| cortex-marketing-663670893 | evidence_only | [cortex-marketing-663670893.md](cortex-marketing-663670893.md) | [cortex-marketing-663670893.yaml](cortex-marketing-663670893.yaml) |
+| cortex-ml-models-466278556 | evidence_only | [cortex-ml-models-466278556.md](cortex-ml-models-466278556.md) | [cortex-ml-models-466278556.yaml](cortex-ml-models-466278556.yaml) |
+| cortex-reporting-466278546 | evidence_only | [cortex-reporting-466278546.md](cortex-reporting-466278546.md) | [cortex-reporting-466278546.yaml](cortex-reporting-466278546.yaml) |
+| cortex-salesforce-569933920 | evidence_only | [cortex-salesforce-569933920.md](cortex-salesforce-569933920.md) | [cortex-salesforce-569933920.yaml](cortex-salesforce-569933920.yaml) |
+| cos-customizer-178917748 | evidence_only | [cos-customizer-178917748.md](cos-customizer-178917748.md) | [cos-customizer-178917748.yaml](cos-customizer-178917748.yaml) |
+| cos-gpu-installer-114151147 | evidence_only | [cos-gpu-installer-114151147.md](cos-gpu-installer-114151147.md) | [cos-gpu-installer-114151147.yaml](cos-gpu-installer-114151147.yaml) |
+| cos-toolbox-93181579 | evidence_only | [cos-toolbox-93181579.md](cos-toolbox-93181579.md) | [cos-toolbox-93181579.yaml](cos-toolbox-93181579.yaml) |
+| covid-19-open-data-282079576 | evidence_only | [covid-19-open-data-282079576.md](covid-19-open-data-282079576.md) | [covid-19-open-data-282079576.yaml](covid-19-open-data-282079576.yaml) |
+| cpe-partner-solution-accelerators-778283681 | evidence_only | [cpe-partner-solution-accelerators-778283681.md](cpe-partner-solution-accelerators-778283681.md) | [cpe-partner-solution-accelerators-778283681.yaml](cpe-partner-solution-accelerators-778283681.yaml) |
+| cpp-samples-72026876 | evidence_only | [cpp-samples-72026876.md](cpp-samples-72026876.md) | [cpp-samples-72026876.yaml](cpp-samples-72026876.yaml) |
+| crashlytics-logs-to-datadog-360699869 | evidence_only | [crashlytics-logs-to-datadog-360699869.md](crashlytics-logs-to-datadog-360699869.md) | [crashlytics-logs-to-datadog-360699869.yaml](crashlytics-logs-to-datadog-360699869.yaml) |
+| crbt-240145908 | evidence_only | [crbt-240145908.md](crbt-240145908.md) | [crbt-240145908.yaml](crbt-240145908.yaml) |
+| csi-node-cache-635081543 | evidence_only | [csi-node-cache-635081543.md](csi-node-cache-635081543.md) | [csi-node-cache-635081543.yaml](csi-node-cache-635081543.yaml) |
+| csp-config-management-170250391 | evidence_only | [csp-config-management-170250391.md](csp-config-management-170250391.md) | [csp-config-management-170250391.yaml](csp-config-management-170250391.yaml) |
+| customer-experience-modernization-725109880 | evidence_only | [customer-experience-modernization-725109880.md](customer-experience-modernization-725109880.md) | [customer-experience-modernization-725109880.yaml](customer-experience-modernization-725109880.yaml) |
+| cxas-scrapi-1215376308 | evidence_only | [cxas-scrapi-1215376308.md](cxas-scrapi-1215376308.md) | [cxas-scrapi-1215376308.yaml](cxas-scrapi-1215376308.yaml) |
+| cxlint-621949772 | evidence_only | [cxlint-621949772.md](cxlint-621949772.md) | [cxlint-621949772.yaml](cxlint-621949772.yaml) |
+| cymbal-air-toolbox-demo-683109534 | evidence_only | [cymbal-air-toolbox-demo-683109534.md](cymbal-air-toolbox-demo-683109534.md) | [cymbal-air-toolbox-demo-683109534.yaml](cymbal-air-toolbox-demo-683109534.yaml) |
+| cymbal-eats-586998941 | evidence_only | [cymbal-eats-586998941.md](cymbal-eats-586998941.md) | [cymbal-eats-586998941.yaml](cymbal-eats-586998941.yaml) |
+| cymbal-superstore-727435006 | evidence_only | [cymbal-superstore-727435006.md](cymbal-superstore-727435006.md) | [cymbal-superstore-727435006.yaml](cymbal-superstore-727435006.yaml) |
+| dagify-782039921 | evidence_only | [dagify-782039921.md](dagify-782039921.md) | [dagify-782039921.yaml](dagify-782039921.yaml) |
+| dart-samples-330015229 | evidence_only | [dart-samples-330015229.md](dart-samples-330015229.md) | [dart-samples-330015229.yaml](dart-samples-330015229.yaml) |
 | data-pipeline-14596461 | evidence_only | [data-pipeline-14596461.md](data-pipeline-14596461.md) | [data-pipeline-14596461.yaml](data-pipeline-14596461.yaml) |
 | dataflowjavasdk-27503425 | evidence_only | [dataflowjavasdk-27503425.md](dataflowjavasdk-27503425.md) | [dataflowjavasdk-27503425.yaml](dataflowjavasdk-27503425.yaml) |
 | dataflowpythonsdk-52123243 | evidence_only | [dataflowpythonsdk-52123243.md](dataflowpythonsdk-52123243.md) | [dataflowpythonsdk-52123243.yaml](dataflowpythonsdk-52123243.yaml) |

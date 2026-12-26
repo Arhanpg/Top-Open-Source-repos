@@ -1,0 +1,168 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:02:03+00:00'
+evidence_fingerprint: 45f568da212aac00858ea5eef76d9f8aa905eafc04a2e6018264dcbc8c053831
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cpe-partner-solution-accelerators
+  repository_id: 778283681
+  url: https://github.com/GoogleCloudPlatform/cpe-partner-solution-accelerators
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-18T11:28:45Z'
+  stars: 6
+  readme_url: https://github.com/GoogleCloudPlatform/cpe-partner-solution-accelerators/blob/main/README.md
+  readme_path: README.md
+  readme_sha: abe8abf66177f564513474a4f739451f80f68393
+  manifest_paths:
+  - analytics-hub/snippets/create_listing_golang/go.mod
+  - analytics-hub/snippets/create_listing_python/requirements.txt
+  - analytics-hub/snippets/request-access/requirements.txt
+  - bq-ah-provider-projects/src/keycloak/Dockerfile
+  source_files_inspected:
+  - analytics-hub/snippets/create_listing_golang/main.go
+  - analytics-hub/snippets/create_listing_python/main.py
+  - analytics-hub/snippets/request-access/main.py
+  - analytics-hub/helper_scripts/cleanup-access-levels-perimeters-policies.sh
+  repository_tree:
+    status: captured
+    sha: 9bf638b9ebbcbc64a546749d7fa052b53739c18f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project is no longer actively developed or maintained.
+  why_used: This project is no longer actively developed or maintained.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Shell
+    - Python
+    - Go Template
+    - Go
+    - PowerShell
+    - Smarty
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - cloud.google.com/go
+    - cloud.google.com/go/auth
+    - cloud.google.com/go/auth/oauth2adapt
+    - cloud.google.com/go/bigquery
+    - cloud.google.com/go/compute/metadata
+    - cloud.google.com/go/iam
+    - cloud.google.com/go/longrunning
+    - github.com/apache/arrow-go/v18
+    - github.com/cespare/xxhash/v2
+    - github.com/felixge/httpsnoop
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/goccy/go-json
+    - github.com/google/flatbuffers
+    - github.com/google/s2a-go
+    - github.com/google/uuid
+    - github.com/googleapis/enterprise-certificate-proxy
+    - github.com/googleapis/gax-go/v2
+    - github.com/klauspost/compress
+    - github.com/klauspost/cpuid/v2
+    - github.com/pierrec/lz4/v4
+    - github.com/zeebo/xxh3
+    - go.opentelemetry.io/auto/sdk
+    - go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc
+    - go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/log
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/trace
+    - golang.org/x/crypto
+    - golang.org/x/exp
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/text
+    - golang.org/x/time
+    - google-cloud-bigquery
+    - google-cloud-bigquery-analyticshub
+    - google-cloud-firestore
+    - google.golang.org/api
+    - google.golang.org/genproto
+    - google.golang.org/genproto/googleapis/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - streamlit
+    - validators
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: analytics-hub/snippets/create_listing_golang/main.go,
+    analytics-hub/snippets/create_listing_python/main.py, analytics-hub/snippets/request-access/main.py, analytics-hub/helper_scripts/cleanup-access-levels-perimeters-policies.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cpe-partner-solution-accelerators/blob/main/README.md
+  path: README.md
+  blob_sha: abe8abf66177f564513474a4f739451f80f68393
+  retrieved: true
+- type: manifest
+  path: analytics-hub/snippets/create_listing_golang/go.mod
+  blob_sha: 9e65ff0faa9c364519f5d104b646a6acf25ca2d2
+  retrieved: true
+- type: manifest
+  path: analytics-hub/snippets/create_listing_python/requirements.txt
+  blob_sha: 0c2f2f1f3d9bbbebbabba5460fa8a74cea50a9e9
+  retrieved: true
+- type: manifest
+  path: analytics-hub/snippets/request-access/requirements.txt
+  blob_sha: 2675239f667ef7c9547cc8c3f5c47c4011dd6c1c
+  retrieved: true
+- type: manifest
+  path: bq-ah-provider-projects/src/keycloak/Dockerfile
+  blob_sha: b5534e843b5ea2fce89b49af8be69f403df83827
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 416739
+    Shell: 53336
+    Python: 20340
+    Go Template: 20322
+    Go: 19738
+    PowerShell: 9066
+    Smarty: 5575
+    Dockerfile: 1213
+- type: Git tree
+  status: captured
+  sha: 9bf638b9ebbcbc64a546749d7fa052b53739c18f
+  truncated: false
+- type: source_file
+  path: analytics-hub/snippets/create_listing_golang/main.go
+  blob_sha: df38128ad606ee81920ca6272cdf17288a8f8a99
+  retrieved: true
+- type: source_file
+  path: analytics-hub/snippets/create_listing_python/main.py
+  blob_sha: bf738cb03f3f9fa09f59ff5cd83a7c76925f0ba3
+  retrieved: true
+- type: source_file
+  path: analytics-hub/snippets/request-access/main.py
+  blob_sha: 501b93f43c9566a32e2f169f7617fb8f8cde2e33
+  retrieved: true
+- type: source_file
+  path: analytics-hub/helper_scripts/cleanup-access-levels-perimeters-policies.sh
+  blob_sha: 5b5ee09d2d1efec0cdea8828bfbb075cfd9a15d2
+  retrieved: true

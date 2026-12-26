@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T08:56:03+00:00'
+evidence_fingerprint: d7486d95fcd7f270c8f2774bf25fcfb004bb352b376a217e3e1130a0fb75ed48
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cortex-salesforce
+  repository_id: 569933920
+  url: https://github.com/GoogleCloudPlatform/cortex-salesforce
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-11T15:32:21Z'
+  stars: 13
+  readme_url: https://github.com/GoogleCloudPlatform/cortex-salesforce/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2f8bad9d05721d215fd20eb43f1f48f463a4316a
+  manifest_paths: []
+  source_files_inspected:
+  - src/cdc_dag_generator/generate_dags.py
+  - src/cdc_dag_generator/generate_views.py
+  - src/cdc_dag_generator/templates/airflow_dag_raw_to_cdc.py
+  - src/common/__init__.py
+  repository_tree:
+    status: captured
+    sha: fda4565fb326a759b8d968bb915597b21b8a0eec
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**IMPORTANT: This README file is obsolete and no longer receives updates.** For the most current and
+    reliable information, refer to the new documentation at Google Cloud Cortex Framework Overview.'
+  why_used: '**IMPORTANT: This README file is obsolete and no longer receives updates.** For the most current and
+    reliable information, refer to the new documentation at Google Cloud Cortex Framework Overview.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Jinja
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/cdc_dag_generator/generate_dags.py,
+    src/cdc_dag_generator/generate_views.py, src/cdc_dag_generator/templates/airflow_dag_raw_to_cdc.py, src/common/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cortex-salesforce/blob/main/README.md
+  path: README.md
+  blob_sha: 2f8bad9d05721d215fd20eb43f1f48f463a4316a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 281038
+    Shell: 8692
+    Jinja: 3763
+- type: Git tree
+  status: captured
+  sha: fda4565fb326a759b8d968bb915597b21b8a0eec
+  truncated: false
+- type: source_file
+  path: src/cdc_dag_generator/generate_dags.py
+  blob_sha: 0f9956f639ee79d14363988c9bccfb8c127724ee
+  retrieved: true
+- type: source_file
+  path: src/cdc_dag_generator/generate_views.py
+  blob_sha: 2cca3959caa314c6957477f40d6d5b9ab0500140
+  retrieved: true
+- type: source_file
+  path: src/cdc_dag_generator/templates/airflow_dag_raw_to_cdc.py
+  blob_sha: 036b330f5bf9bfb91c45f2542ad571c39fac4b54
+  retrieved: true
+- type: source_file
+  path: src/common/__init__.py
+  blob_sha: 5678014ca9551f37d1c6db5d2859775e15cd6b54
+  retrieved: true

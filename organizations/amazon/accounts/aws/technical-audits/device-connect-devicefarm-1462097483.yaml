@@ -1,0 +1,153 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T09:09:24+00:00'
+evidence_fingerprint: 667828e1f6025a15b6b1d7b34d193c6f39b799837f58dde1c2bc1c8e47ad6926
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/device-connect-devicefarm
+  repository_id: 1462097483
+  url: https://github.com/aws/device-connect-devicefarm
+  description: Device Connect makes AWS Device Farm devices available locally as though they were plugged in over
+    USB.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-19T19:28:47Z'
+  stars: 10
+  readme_url: https://github.com/aws/device-connect-devicefarm/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7bc14e943ba90015b7a227ac16de0d107a7b243d
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  source_files_inspected:
+  - cmd/devicefarm-connect/main.go
+  - install/install.sh
+  - internal/adbwire/doc.go
+  - internal/adbwire/forward.go
+  repository_tree:
+    status: captured
+    sha: 75ca137d7b29fc9364657b18cee98a9ea996fe05
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'text .-----. .----------. .--( )--. .-----. / :::::::::: \ | ___ | ''--------------'' ''-----'''
+  why_used: Device Connect makes AWS Device Farm devices available locally as though they were plugged in over USB.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - PowerShell
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/ini
+    - github.com/aws/aws-sdk-go-v2/service/devicefarm
+    - github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/ssooidc
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/smithy-go
+    - github.com/davecgh/go-spew
+    - github.com/inconshreveable/mousetrap
+    - github.com/pmezard/go-difflib
+    - github.com/santhosh-tekuri/jsonschema/v6
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/stretchr/testify
+    - golang.org/x/net
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - gopkg.in/yaml.v3
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/devicefarm-connect/main.go,
+    install/install.sh, internal/adbwire/doc.go, internal/adbwire/forward.go'
+  setup_and_usage:
+  - 'Quick start: You need the following:'
+  - 'Quick start: - adb from Android SDK Platform-Tools 29.0.0 or later. adb version must print version 1.0.41.'
+  - 'Quick start: Alternatively, you can use Device Connect fully from within Android Studio using any modern version
+    of'
+  - 'Quick start: - AWS credentials that allow devicefarm:GetRemoteAccessSession on the session. Device Connect
+    finds your'
+  - 'Quick start: credentials the same way that the AWS Command Line Interface (AWS CLI) does. In most cases, if
+    aws'
+  - 'Quick start: commands work in your terminal, Device Connect works there too. For all of the ways to provide'
+  - 'Quick start: AWS SDKs and Tools standardized credential providers.'
+  - 'Quick start: - The AWS CLI or the Device Farm console, to create and stop the session.'
+  limitations:
+  - 'Security notes: Like a normal adb server, the bridge does not authenticate adb clients. Any program that any
+    user runs on your'
+  - 'Security notes: computer can use the attached device if the program reaches the bridge''s port. Only your user
+    can attach or'
+  - 'Security notes: detach a device or stop the bridge. By default, the bridge listens on 127.0.0.1, a loopback
+    address. Forward'
+  - 'Security notes: rules always listen on 127.0.0.1. For more information, see'
+  - 'Security notes: Infrastructure security for Device Connect.'
+  - 'Security notes: The bridge needs one AWS permission, devicefarm:GetRemoteAccessSession, and stores no credentials.
+    The'
+  - 'Security notes: program sends no telemetry. Its outbound traffic is the Device Farm API call, the traffic of
+    your credential'
+  - 'Security notes: source, and WebSocket connections to the session endpoint over TLS. The API call respects any
+    local'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/device-connect-devicefarm/blob/main/README.md
+  path: README.md
+  blob_sha: 7bc14e943ba90015b7a227ac16de0d107a7b243d
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 800e648c369cff9cf1a817c7d9767e5fd5f4b7b2
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 767406bc2426324854c5e26574bc5b0cccdf2af6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 1880841
+    PowerShell: 17106
+    Shell: 12813
+    Dockerfile: 2018
+- type: Git tree
+  status: captured
+  sha: 75ca137d7b29fc9364657b18cee98a9ea996fe05
+  truncated: false
+- type: source_file
+  path: cmd/devicefarm-connect/main.go
+  blob_sha: 6c0b29c2c36768491318a03d15001f08d7efcd87
+  retrieved: true
+- type: source_file
+  path: install/install.sh
+  blob_sha: 7310099c8658c6020ba8ccbccc540c25b6fd9516
+  retrieved: true
+- type: source_file
+  path: internal/adbwire/doc.go
+  blob_sha: 77065ac12f889e5a2d6e0993298466b7b612c648
+  retrieved: true
+- type: source_file
+  path: internal/adbwire/forward.go
+  blob_sha: e9a13ec608be7e34a492fb128b4d75250250a9e9
+  retrieved: true
