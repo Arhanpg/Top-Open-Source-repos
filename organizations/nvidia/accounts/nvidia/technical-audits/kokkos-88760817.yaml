@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:03:17+00:00'
+evidence_fingerprint: 3d0d8342aa4174f538c41f4c51643f9ccc07ad82a299e75aaa3a4bbfce2d59eb
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/kokkos
+  repository_id: 88760817
+  url: https://github.com/NVIDIA/kokkos
+  description: Core repository for Kokkos software
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2017-10-04T22:07:07Z'
+  stars: 3
+  readme_url: https://github.com/NVIDIA/kokkos/blob/master/README
+  readme_path: README
+  readme_sha: 7ebde23a1fdbc0bff5f62c025e890b204edec591
+  manifest_paths:
+  - CMakeLists.txt
+  - algorithms/CMakeLists.txt
+  - containers/CMakeLists.txt
+  - core/CMakeLists.txt
+  - example/CMakeLists.txt
+  - algorithms/src/CMakeLists.txt
+  source_files_inspected:
+  - benchmarks/bytes_and_flops/main.cpp
+  - benchmarks/gather/main.cpp
+  - example/feint/main.cpp
+  - example/fenl/main.cpp
+  repository_tree:
+    status: captured
+    sha: 02f4b5c8ed9c6b1ee4e1b43b04d3ec962748216b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Kokkos implements a programming model in C++ for writing performance portable applications targeting
+    all major HPC platforms. For that purpose it provides abstractions for both parallel execution of code and data
+    management. Kokkos is designed to target complex node architectures with N-level memory hierarchies and multiple
+    types of execution resources. It currently can use OpenMP, Pthreads and CUDA as backend programming models.
+  why_used: Core repository for Kokkos software
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Shell
+    - CMake
+    - Makefile
+    - Python
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: benchmarks/bytes_and_flops/main.cpp,
+    benchmarks/gather/main.cpp, example/feint/main.cpp, example/fenl/main.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/kokkos/blob/master/README
+  path: README
+  blob_sha: 7ebde23a1fdbc0bff5f62c025e890b204edec591
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 16854c839a044e5da9084d2a1a7eeb4360ab0327
+  retrieved: true
+- type: manifest
+  path: algorithms/CMakeLists.txt
+  blob_sha: 7853184a5418a5a4d3247cc1b64190719c251635
+  retrieved: true
+- type: manifest
+  path: containers/CMakeLists.txt
+  blob_sha: 894935fa0110efc132b9a9680bb54c2cf9b11415
+  retrieved: true
+- type: manifest
+  path: core/CMakeLists.txt
+  blob_sha: 42fce6b2f210a73befefbb6c2a768fca5f9440df
+  retrieved: true
+- type: manifest
+  path: example/CMakeLists.txt
+  blob_sha: 3809cc2ea57a26ba1b3003a2e706fee912ccabc9
+  retrieved: true
+- type: manifest
+  path: algorithms/src/CMakeLists.txt
+  blob_sha: dfbf3323c2d51953a12d8e82371d9f971aaa1e13
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 5112903
+    Shell: 144818
+    CMake: 78296
+    Makefile: 74363
+    Python: 21301
+    C: 7806
+- type: Git tree
+  status: captured
+  sha: 02f4b5c8ed9c6b1ee4e1b43b04d3ec962748216b
+  truncated: false
+- type: source_file
+  path: benchmarks/bytes_and_flops/main.cpp
+  blob_sha: f545247212ab6057baca8bfb39463daa760747db
+  retrieved: true
+- type: source_file
+  path: benchmarks/gather/main.cpp
+  blob_sha: 161c6f20919639845adecd96d74d978c65ea952f
+  retrieved: true
+- type: source_file
+  path: example/feint/main.cpp
+  blob_sha: bfafc81fbbd3a1323af02bc6a5aa67166c2bd62f
+  retrieved: true
+- type: source_file
+  path: example/fenl/main.cpp
+  blob_sha: d79c6d8992ee60c8d81726d6d0a22144f2b0112e
+  retrieved: true

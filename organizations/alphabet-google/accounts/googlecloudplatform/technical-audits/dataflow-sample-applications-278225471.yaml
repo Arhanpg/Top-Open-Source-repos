@@ -1,0 +1,135 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:02:21+00:00'
+evidence_fingerprint: b7aa381f7abbf3d9a5174d44b04e06764e50962ea9f388ce42626c956cabddd1
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/dataflow-sample-applications
+  repository_id: 278225471
+  url: https://github.com/GoogleCloudPlatform/dataflow-sample-applications
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-04-24T23:31:53Z'
+  stars: 131
+  readme_url: https://github.com/GoogleCloudPlatform/dataflow-sample-applications/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 5f0a828105006038084f7a8e16c4a58da103e626
+  manifest_paths:
+  - beam-cpp-example/Dockerfile
+  - beam-cpp-example/requirements.txt
+  - beam-cpp-example/setup.py
+  - retail/retail-java-applications/build.gradle
+  - timeseries-streaming/timeseries-java-applications/build.gradle
+  - timeseries-streaming/timeseries-python-applications/setup.py
+  source_files_inspected:
+  - retail/retail-clickstream-application/cloud-run-pubsub-proxy/app.js
+  - retail/retail-clickstream-application/cloud-run-pubsub-proxy/index.js
+  - retail/retail-java-applications/data-engineering-dept/business-logic/src/main/java/com/google/dataflow/sample/retail/businesslogic/core/DeploymentAnnotations.java
+  - retail/retail-java-applications/data-engineering-dept/business-logic/src/main/java/com/google/dataflow/sample/retail/businesslogic/core/options/RetailPipelineAggregationOptions.java
+  repository_tree:
+    status: captured
+    sha: b51bd302a32f0cf0ce46ca10f4ccd4961d87868c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Dataflow sample applications are intended to provide blueprints to building pipelines.
+  why_used: Dataflow sample applications are intended to provide blueprints to building pipelines.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Jupyter Notebook
+    - Python
+    - HCL
+    - JavaScript
+    - Go
+    - Cython
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - apache-beam
+    - cython
+    - matplotlib
+    - pyparsing
+    build_and_package_tools:
+    - Gradle build file
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: retail/retail-clickstream-application/cloud-run-pubsub-proxy/app.js,
+    retail/retail-clickstream-application/cloud-run-pubsub-proxy/index.js, retail/retail-java-applications/data-engineering-dept/business-logic/src/main/java/com/google/dataflow/sample/retail/businesslogic/core/DeploymentAnnotations.java,
+    retail/retail-java-applications/data-engineering-dept/business-logic/src/main/java/com/google/dataflow/sample/retail/businesslogic/core/options/RetailPipelineAggregationOptions.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/dataflow-sample-applications/blob/master/README.md
+  path: README.md
+  blob_sha: 5f0a828105006038084f7a8e16c4a58da103e626
+  retrieved: true
+- type: manifest
+  path: beam-cpp-example/Dockerfile
+  blob_sha: d3087071d16fbb3a1bbeae6ca6a204cbc75d0d4c
+  retrieved: true
+- type: manifest
+  path: beam-cpp-example/requirements.txt
+  blob_sha: 58dacea5d13f33d3d44ebdbea296282bd9496399
+  retrieved: true
+- type: manifest
+  path: beam-cpp-example/setup.py
+  blob_sha: 703be5ad50510e0fabb1a99a25edb1c1cfe76fa3
+  retrieved: true
+- type: manifest
+  path: retail/retail-java-applications/build.gradle
+  blob_sha: 52dc00a8af0af92c24e5327eaab7f8dc8426f15a
+  retrieved: true
+- type: manifest
+  path: timeseries-streaming/timeseries-java-applications/build.gradle
+  blob_sha: 1eb7f3f5ce755da11b75cb89846fd84722f83ee9
+  retrieved: true
+- type: manifest
+  path: timeseries-streaming/timeseries-python-applications/setup.py
+  blob_sha: 7630fdb3bcf75628cc6287ec6b900d199f22c676
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 1055688
+    Jupyter Notebook: 199543
+    Python: 68826
+    HCL: 21115
+    JavaScript: 4210
+    Go: 3356
+    Cython: 2427
+    Dockerfile: 983
+- type: Git tree
+  status: captured
+  sha: b51bd302a32f0cf0ce46ca10f4ccd4961d87868c
+  truncated: false
+- type: source_file
+  path: retail/retail-clickstream-application/cloud-run-pubsub-proxy/app.js
+  blob_sha: d912a2463a7208bc1a4e568aa1eb0b8bea9f24ff
+  retrieved: true
+- type: source_file
+  path: retail/retail-clickstream-application/cloud-run-pubsub-proxy/index.js
+  blob_sha: 58f8e2b34a17540d6e1154b8c60d6d031071da07
+  retrieved: true
+- type: source_file
+  path: retail/retail-java-applications/data-engineering-dept/business-logic/src/main/java/com/google/dataflow/sample/retail/businesslogic/core/DeploymentAnnotations.java
+  blob_sha: 0af7e0ba42cfa4012095897d1d633885b0a249b2
+  retrieved: true
+- type: source_file
+  path: retail/retail-java-applications/data-engineering-dept/business-logic/src/main/java/com/google/dataflow/sample/retail/businesslogic/core/options/RetailPipelineAggregationOptions.java
+  blob_sha: 41f53236f570c2dc1b9ff6143238ff8967884d4d
+  retrieved: true

@@ -1,0 +1,253 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T23:53:41+00:00'
+evidence_fingerprint: 6afb1717d6b22929521030eca5f4d7fb28078d4eff2ca7942f2263e6a269c42c
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/k8s-nim-operator
+  repository_id: 835839990
+  url: https://github.com/NVIDIA/k8s-nim-operator
+  description: An Operator for deployment and maintenance of NVIDIA NIMs and NeMo microservices in a Kubernetes
+    environment.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T22:39:33Z'
+  stars: 165
+  readme_url: https://github.com/NVIDIA/k8s-nim-operator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7e22f0b04337f21fd2fcc2e66177b5ba9390b8fe
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - tools/go.mod
+  - deployments/container/Dockerfile
+  - deployments/container/Makefile
+  - deployments/devel/Dockerfile
+  source_files_inspected:
+  - cmd/main.go
+  - hack/docs-release/main.go
+  - .agents/skills/nim-operator-install/scripts/validate-nim-operator-install.sh
+  - .agents/skills/nim-operator-uninstall/scripts/validate-nim-operator-uninstall.sh
+  repository_tree:
+    status: captured
+    sha: 5b0a2ba5a59784d86ff6164cd89f5de0419972ea
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'SPDX-FileCopyrightText: Copyright (c) 2024-2025 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+    SPDX-License-Identifier: Apache-2.0 -->'
+  why_used: An Operator for deployment and maintenance of NVIDIA NIMs and NeMo microservices in a Kubernetes environment.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - MDX
+    - Jupyter Notebook
+    - Shell
+    - Jinja
+    - Makefile
+    - Dockerfile
+    - Go Template
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - cel.dev/expr
+    - cloud.google.com/go
+    - cloud.google.com/go/auth
+    - cloud.google.com/go/auth/oauth2adapt
+    - cloud.google.com/go/compute/metadata
+    - cloud.google.com/go/iam
+    - cloud.google.com/go/monitoring
+    - cloud.google.com/go/storage
+    - dario.cat/mergo
+    - github.com/Azure/azure-sdk-for-go/sdk/azcore
+    - github.com/Azure/azure-sdk-for-go/sdk/azidentity
+    - github.com/Azure/azure-sdk-for-go/sdk/internal
+    - github.com/Azure/azure-sdk-for-go/sdk/storage/azblob
+    - github.com/Azure/go-ansiterm
+    - github.com/AzureAD/microsoft-authentication-library-for-go
+    - github.com/BurntSushi/toml
+    - github.com/GoogleCloudPlatform/opentelemetry-operations-go/detectors/gcp
+    - github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric
+    - github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping
+    - github.com/MakeNowJust/heredoc
+    - github.com/Masterminds/goutils
+    - github.com/Masterminds/semver/v3
+    - github.com/Masterminds/sprig/v3
+    - github.com/Masterminds/squirrel
+    - github.com/Microsoft/go-winio
+    - github.com/NVIDIA/k8s-test-infra
+    - github.com/ProtonMail/go-crypto
+    - github.com/antlr4-go/antlr/v4
+    - github.com/asaskevich/govalidator
+    - github.com/aws/aws-sdk-go
+    - github.com/beorn7/perks
+    - github.com/blang/semver/v4
+    - github.com/blendle/zapdriver
+    - github.com/cenkalti/backoff/v5
+    - github.com/cespare/xxhash/v2
+    - github.com/chai2010/gettext-go
+    - github.com/cloudflare/circl
+    - github.com/cncf/xds/go
+    - github.com/containerd/containerd
+    - github.com/containerd/errdefs
+    - github.com/containerd/log
+    - github.com/containerd/platforms
+    - github.com/cyphar/filepath-securejoin
+    - github.com/davecgh/go-spew
+    - github.com/distribution/distribution/v3
+    - github.com/emicklei/go-restful/v3
+    - github.com/emirpasic/gods
+    - github.com/envoyproxy/go-control-plane/envoy
+    - github.com/envoyproxy/protoc-gen-validate
+    - github.com/evanphx/json-patch
+    - github.com/evanphx/json-patch/v5
+    - github.com/exponent-io/jsonpath
+    - github.com/fatih/color
+    - github.com/felixge/httpsnoop
+    - github.com/fsnotify/fsnotify
+    - github.com/fxamacker/cbor/v2
+    - github.com/go-errors/errors
+    - github.com/go-git/gcfg
+    - github.com/go-git/go-billy/v5
+    - github.com/go-git/go-git/v5
+    - github.com/go-gorp/gorp/v3
+    - github.com/go-jose/go-jose/v4
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/go-logr/zapr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/go-openapi/swag/cmdutils
+    - github.com/go-openapi/swag/conv
+    - github.com/go-openapi/swag/fileutils
+    - github.com/go-openapi/swag/jsonname
+    - github.com/go-openapi/swag/jsonutils
+    - github.com/go-openapi/swag/loading
+    - github.com/go-openapi/swag/mangling
+    - github.com/go-openapi/swag/netutils
+    - github.com/go-openapi/swag/stringutils
+    - github.com/go-openapi/swag/typeutils
+    - github.com/go-openapi/swag/yamlutils
+    - github.com/go-playground/locales
+    - github.com/go-playground/universal-translator
+    - github.com/go-sql-driver/mysql
+    - github.com/go-task/slim-sprig/v3
+    - github.com/gobuffalo/flect
+    - github.com/gobwas/glob
+    - github.com/gogo/protobuf
+    - github.com/golang-jwt/jwt/v5
+    - github.com/golang/groupcache
+    - github.com/google/btree
+    - github.com/google/cel-go
+    - github.com/google/gnostic-models
+    - github.com/google/go-cmp
+    - github.com/google/go-containerregistry
+    - github.com/google/go-licenses/v2
+    - github.com/google/gofuzz
+    - github.com/google/licenseclassifier/v2
+    - github.com/google/pprof
+    - github.com/google/s2a-go
+    - github.com/google/uuid
+    - github.com/googleapis/enterprise-certificate-proxy
+    - github.com/googleapis/gax-go/v2
+    - github.com/googleapis/google-cloud-go-testing
+    - github.com/gorilla/websocket
+    - github.com/gosuri/uitable
+    - github.com/inconshreveable/mousetrap
+    - github.com/josharian/intern
+    - github.com/json-iterator/go
+    - github.com/mailru/easyjson
+    - github.com/mattn/go-colorable
+    - github.com/mattn/go-isatty
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/monochromegane/go-gitignore
+    - github.com/otiai10/copy
+    - github.com/sergi/go-diff
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/x448/float16
+    - github.com/xlab/treeprint
+    - go.opencensus.io
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/main.go, hack/docs-release/main.go,
+    .agents/skills/nim-operator-install/scripts/validate-nim-operator-install.sh, .agents/skills/nim-operator-uninstall/scripts/validate-nim-operator-uninstall.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/k8s-nim-operator/blob/main/README.md
+  path: README.md
+  blob_sha: 7e22f0b04337f21fd2fcc2e66177b5ba9390b8fe
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: bc44e682c5f18798dec60e2e92384c8df80a7d8d
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: ef6f3fa3ff253ceb46a5f696ad093019fdf1fe54
+  retrieved: true
+- type: manifest
+  path: tools/go.mod
+  blob_sha: fbe58ba3794f6a509558beec09f856f42a0b2632
+  retrieved: true
+- type: manifest
+  path: deployments/container/Dockerfile
+  blob_sha: 96af86d32fa7f908cb4921647df45ac5c6cf26fc
+  retrieved: true
+- type: manifest
+  path: deployments/container/Makefile
+  blob_sha: 586518186b3cdd5d9ff02883110c8ce2e42731c7
+  retrieved: true
+- type: manifest
+  path: deployments/devel/Dockerfile
+  blob_sha: 89a17fd6d9368d69b836bb5605d194f3f958ae1e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 1730577
+    MDX: 1168064
+    Jupyter Notebook: 142529
+    Shell: 35611
+    Jinja: 25832
+    Makefile: 21166
+    Dockerfile: 4464
+    Go Template: 2620
+    Python: 1072
+- type: Git tree
+  status: captured
+  sha: 5b0a2ba5a59784d86ff6164cd89f5de0419972ea
+  truncated: false
+- type: source_file
+  path: cmd/main.go
+  blob_sha: fd51306e774ec359c2461e19b4db358b8eeb9567
+  retrieved: true
+- type: source_file
+  path: hack/docs-release/main.go
+  blob_sha: c27ef3ebb65e1f9ae357e42b45a1b33b209a97ad
+  retrieved: true
+- type: source_file
+  path: .agents/skills/nim-operator-install/scripts/validate-nim-operator-install.sh
+  blob_sha: 31c785ac6f30ae794a87233ea50535de8312fbac
+  retrieved: true
+- type: source_file
+  path: .agents/skills/nim-operator-uninstall/scripts/validate-nim-operator-uninstall.sh
+  blob_sha: 008c457462fe3ea66b08e808a961aed1bb81d565
+  retrieved: true

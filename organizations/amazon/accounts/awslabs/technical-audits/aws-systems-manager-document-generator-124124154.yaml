@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:08:40+00:00'
+evidence_fingerprint: 007baa006e3bf1f9b84ee7fafc7f2f0a2c9cc15be1a205dd10a91804ea7cf7ee
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-systems-manager-document-generator
+  repository_id: 124124154
+  url: https://github.com/awslabs/aws-systems-manager-document-generator
+  description: A utility to convert your Python or Bash programs into SSM documents (and optionally - CloudFormation
+    templates, containing those documents).
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2018-11-04T12:27:45Z'
+  stars: 63
+  readme_url: https://github.com/awslabs/aws-systems-manager-document-generator/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a8cf6033206ee0de1973cea38b615bb62b0d154c
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - src/ssm_document_generator/main.py
+  - src/ssm_document_generator/build_tools/ssm_generator.py
+  repository_tree:
+    status: captured
+    sha: 97b827ddf260dfc8a2725e66359e3625af84b7d1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A library + DSL that allows you to easily define SSM documents and convert you your Python or Bash programs
+    into SSM documents (and optionally - CloudFormation templates, containing those documents).
+  why_used: A utility to convert your Python or Bash programs into SSM documents (and optionally - CloudFormation
+    templates, containing those documents).
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/ssm_document_generator/main.py,
+    src/ssm_document_generator/__init__.py, src/ssm_document_generator/build_tools/__init__.py, src/ssm_document_generator/build_tools/ssm_generator.py'
+  setup_and_usage:
+  - 'Command usage:: usage: main.py [-h] [-cf] [--indent INDENT] input output'
+  - 'Command usage:: positional arguments:'
+  - 'Command usage:: input A definition file or a directory containing multiple definition files.'
+  - 'Command usage:: output Output file or directory. Should match to input (e.g.'
+  - 'Command usage:: if input is a file - this expected to be a file,'
+  - 'Command usage:: correspondingly if input is directory - this is'
+  - 'Command usage:: expected to be a directory).'
+  - 'Command usage:: -h, --help show this help message and exit'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-systems-manager-document-generator/blob/master/README.md
+  path: README.md
+  blob_sha: a8cf6033206ee0de1973cea38b615bb62b0d154c
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: e105c3b733bc2eb958b27dd01869e60e05c7db9d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 39058
+    Shell: 2355
+- type: Git tree
+  status: captured
+  sha: 97b827ddf260dfc8a2725e66359e3625af84b7d1
+  truncated: false
+- type: source_file
+  path: src/ssm_document_generator/main.py
+  blob_sha: 5ed92b9e7b5985572a5e2e53aaa4cd493d4b9be1
+  retrieved: true
+- type: source_file
+  path: src/ssm_document_generator/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/ssm_document_generator/build_tools/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/ssm_document_generator/build_tools/ssm_generator.py
+  blob_sha: d629f5820dd674db07650fad3c8666cd30f32fe2
+  retrieved: true

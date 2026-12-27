@@ -1,0 +1,130 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:16:05+00:00'
+evidence_fingerprint: ce6aa96a00057adcf29806bd6ba3a482667c837706e9366e2d2686fd608ba888
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/libnst
+  repository_id: 1463421126
+  url: https://github.com/NVIDIA/libnst
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T06:38:31Z'
+  stars: 5
+  readme_url: https://github.com/NVIDIA/libnst/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1e56fbedb68e90911fa31576bb601f7d69065293
+  manifest_paths:
+  - CMakeLists.txt
+  - examples/CMakeLists.txt
+  - schema_db/CMakeLists.txt
+  - src/CMakeLists.txt
+  - tests/CMakeLists.txt
+  - tools/CMakeLists.txt
+  source_files_inspected:
+  - tools/nstoscope/src/main.cpp
+  - extensions/openbmc/main.cpp
+  - tools/actuate/main.cpp
+  - tools/gateway/main.cpp
+  repository_tree:
+    status: captured
+    sha: 3965907ae866e48ea333b1c1177c515024948caa
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'libnst is the NVIDIA Streaming Telemetry (NST) client library: the C and C++ API that producers use
+    to publish telemetry to the NST pipeline. NST is an implementation (with extensions) of a work-in-progress (WIP)
+    Open Compute Project (OCP) GPU streaming telemetry specification. OCP references and implementation may change
+    based on a future OCP released specification.'
+  why_used: 'libnst is the NVIDIA Streaming Telemetry (NST) client library: the C and C++ API that producers use
+    to publish telemetry to the NST pipeline. NST is an implementation (with extensions) of a work-in-progress (WIP)
+    Open Compute Project (OCP) GPU streaming telemetry specification. OCP references and implementation may change
+    based on a future OCP released specification.'
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Shell
+    - CMake
+    - C
+    - Python
+    - BitBake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: tools/nstoscope/src/main.cpp,
+    extensions/openbmc/main.cpp, tools/actuate/main.cpp, tools/gateway/main.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/libnst/blob/main/README.md
+  path: README.md
+  blob_sha: 1e56fbedb68e90911fa31576bb601f7d69065293
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 52c43a0cfe573ababfddf42195df7fc634a28df8
+  retrieved: true
+- type: manifest
+  path: examples/CMakeLists.txt
+  blob_sha: f8c37c7875293b8d167b0566470640ae6f7bc2c0
+  retrieved: true
+- type: manifest
+  path: schema_db/CMakeLists.txt
+  blob_sha: 6ce11164a7fae353a171dc045165dda635cad859
+  retrieved: true
+- type: manifest
+  path: src/CMakeLists.txt
+  blob_sha: f873e6fb28062527a9c03c01e75c29416edcb39e
+  retrieved: true
+- type: manifest
+  path: tests/CMakeLists.txt
+  blob_sha: c65fd6ecf86520d8218a8b5e8442d57a09ec31d9
+  retrieved: true
+- type: manifest
+  path: tools/CMakeLists.txt
+  blob_sha: 1428c17f6dd34d91be7da02d23aab4e900cb34a9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 2386614
+    Shell: 126675
+    CMake: 100953
+    C: 73852
+    Python: 34552
+    BitBake: 1407
+- type: Git tree
+  status: captured
+  sha: 3965907ae866e48ea333b1c1177c515024948caa
+  truncated: false
+- type: source_file
+  path: tools/nstoscope/src/main.cpp
+  blob_sha: 731d1768ec213f60a2524d14efb65ec754e0704f
+  retrieved: true
+- type: source_file
+  path: extensions/openbmc/main.cpp
+  blob_sha: 4306526958dda882a43a7c45d4e737a4f2e87ca4
+  retrieved: true
+- type: source_file
+  path: tools/actuate/main.cpp
+  blob_sha: bc4c18378f980aabb354e1bbe2d46bf22135bc49
+  retrieved: true
+- type: source_file
+  path: tools/gateway/main.cpp
+  blob_sha: e6ec8dc3fd3f60367fdd683af1a1d2616ecfa8d2
+  retrieved: true

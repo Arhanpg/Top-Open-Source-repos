@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-12-26T19:26:23+00:00
+Updated: 2026-12-27T00:16:51+00:00
 
 ## Status counts
 
-- evidence_only: 488
+- evidence_only: 510
 - insufficient_evidence: 4
 
 ## Repository dossiers
@@ -502,4 +502,26 @@ Updated: 2026-12-26T19:26:23+00:00
 | rsl-120963670 | evidence_only | [rsl-120963670.md](rsl-120963670.md) | [rsl-120963670.yaml](rsl-120963670.yaml) |
 | rvtoolsanalyzer-1236221100 | evidence_only | [rvtoolsanalyzer-1236221100.md](rvtoolsanalyzer-1236221100.md) | [rvtoolsanalyzer-1236221100.yaml](rvtoolsanalyzer-1236221100.yaml) |
 | s3toadl-133632779 | evidence_only | [s3toadl-133632779.md](s3toadl-133632779.md) | [s3toadl-133632779.yaml](s3toadl-133632779.yaml) |
+| saas-private-connectivity-351398301 | evidence_only | [saas-private-connectivity-351398301.md](saas-private-connectivity-351398301.md) | [saas-private-connectivity-351398301.yaml](saas-private-connectivity-351398301.yaml) |
 | sai-msft-905514905 | insufficient_evidence | [sai-msft-905514905.md](sai-msft-905514905.md) | [sai-msft-905514905.yaml](sai-msft-905514905.yaml) |
+| sail-1061965296 | evidence_only | [sail-1061965296.md](sail-1061965296.md) | [sail-1061965296.yaml](sail-1061965296.yaml) |
+| samplerramtest-174051549 | evidence_only | [samplerramtest-174051549.md](samplerramtest-174051549.md) | [samplerramtest-174051549.yaml](samplerramtest-174051549.yaml) |
+| samplevisionapi-174051352 | evidence_only | [samplevisionapi-174051352.md](samplevisionapi-174051352.md) | [samplevisionapi-174051352.yaml](samplevisionapi-174051352.yaml) |
+| sap-automation-samples-538474852 | evidence_only | [sap-automation-samples-538474852.md](sap-automation-samples-538474852.md) | [sap-automation-samples-538474852.yaml](sap-automation-samples-538474852.yaml) |
+| sap-on-azure-documentation-1256463793 | evidence_only | [sap-on-azure-documentation-1256463793.md](sap-on-azure-documentation-1256463793.md) | [sap-on-azure-documentation-1256463793.yaml](sap-on-azure-documentation-1256463793.yaml) |
+| sap-on-azure-scripts-and-utilities-212518769 | evidence_only | [sap-on-azure-scripts-and-utilities-212518769.md](sap-on-azure-scripts-and-utilities-212518769.md) | [sap-on-azure-scripts-and-utilities-212518769.yaml](sap-on-azure-scripts-and-utilities-212518769.yaml) |
+| saponazure-caf-solutionfactory-300691984 | evidence_only | [saponazure-caf-solutionfactory-300691984.md](saponazure-caf-solutionfactory-300691984.md) | [saponazure-caf-solutionfactory-300691984.yaml](saponazure-caf-solutionfactory-300691984.yaml) |
+| secure-cross-tenant-azure-app-access-with-private-endpoints-588246909 | evidence_only | [secure-cross-tenant-azure-app-access-with-private-endpoints-588246909.md](secure-cross-tenant-azure-app-access-with-private-endpoints-588246909.md) | [secure-cross-tenant-azure-app-access-with-private-endpoints-588246909.yaml](secure-cross-tenant-azure-app-access-with-private-endpoints-588246909.yaml) |
+| secured-saas-wallet-110434090 | evidence_only | [secured-saas-wallet-110434090.md](secured-saas-wallet-110434090.md) | [secured-saas-wallet-110434090.yaml](secured-saas-wallet-110434090.yaml) |
+| security-and-responsible-ai-guide-773938238 | evidence_only | [security-and-responsible-ai-guide-773938238.md](security-and-responsible-ai-guide-773938238.md) | [security-and-responsible-ai-guide-773938238.yaml](security-and-responsible-ai-guide-773938238.yaml) |
+| security-copilot-761281854 | evidence_only | [security-copilot-761281854.md](security-copilot-761281854.md) | [security-copilot-761281854.yaml](security-copilot-761281854.yaml) |
+| serverlesslibrary-81237052 | evidence_only | [serverlesslibrary-81237052.md](serverlesslibrary-81237052.md) | [serverlesslibrary-81237052.yaml](serverlesslibrary-81237052.yaml) |
+| servermigration-caf-solutionfactory-285175265 | evidence_only | [servermigration-caf-solutionfactory-285175265.md](servermigration-caf-solutionfactory-285175265.md) | [servermigration-caf-solutionfactory-285175265.yaml](servermigration-caf-solutionfactory-285175265.yaml) |
+| service-fabric-troubleshooting-guides-138772059 | evidence_only | [service-fabric-troubleshooting-guides-138772059.md](service-fabric-troubleshooting-guides-138772059.md) | [service-fabric-troubleshooting-guides-138772059.yaml](service-fabric-troubleshooting-guides-138772059.yaml) |
+| serviceconnector-688745724 | evidence_only | [serviceconnector-688745724.md](serviceconnector-688745724.md) | [serviceconnector-688745724.yaml](serviceconnector-688745724.yaml) |
+| sfnuget-102531579 | evidence_only | [sfnuget-102531579.md](sfnuget-102531579.md) | [sfnuget-102531579.yaml](sfnuget-102531579.yaml) |
+| sql-caf-solutionfactory-280460561 | evidence_only | [sql-caf-solutionfactory-280460561.md](sql-caf-solutionfactory-280460561.md) | [sql-caf-solutionfactory-280460561.yaml](sql-caf-solutionfactory-280460561.yaml) |
+| sql-connectivity-checker-234126763 | evidence_only | [sql-connectivity-checker-234126763.md](sql-connectivity-checker-234126763.md) | [sql-connectivity-checker-234126763.yaml](sql-connectivity-checker-234126763.yaml) |
+| sql-migration-azuresql-poc-579065525 | evidence_only | [sql-migration-azuresql-poc-579065525.md](sql-migration-azuresql-poc-579065525.md) | [sql-migration-azuresql-poc-579065525.yaml](sql-migration-azuresql-poc-579065525.yaml) |
+| sql-modernisation-hack-753021303 | evidence_only | [sql-modernisation-hack-753021303.md](sql-modernisation-hack-753021303.md) | [sql-modernisation-hack-753021303.yaml](sql-modernisation-hack-753021303.yaml) |
+| swimdataingestion-469510325 | evidence_only | [swimdataingestion-469510325.md](swimdataingestion-469510325.md) | [swimdataingestion-469510325.yaml](swimdataingestion-469510325.yaml) |

@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:03:40+00:00'
+evidence_fingerprint: bc9fbf6e76a7ffae0a462957a9f64cfe0e7ad71e50b2813ce9ffb5b390b989c0
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/git-remote-codecommit
+  repository_id: 126545859
+  url: https://github.com/aws/git-remote-codecommit
+  description: An implementation of Git Remote Helper that makes it easier to interact with AWS CodeCommit
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-18T14:12:10Z'
+  stars: 296
+  readme_url: https://github.com/aws/git-remote-codecommit/blob/master/README.rst
+  readme_path: README.rst
+  readme_sha: 9dd110b323d43ffa5d261cc75a3d407e48ef18b8
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - git_remote_codecommit/__init__.py
+  - setup.py
+  repository_tree:
+    status: captured
+    sha: 430aab3a5c5e2a390559f9e93f38d4995b6a88af
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: git-remote-codecommit =====================
+  why_used: An implementation of Git Remote Helper that makes it easier to interact with AWS CodeCommit
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - awscli
+    - botocore
+    - flake8
+    - mock
+    - tox
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: git_remote_codecommit/__init__.py,
+    setup.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/git-remote-codecommit/blob/master/README.rst
+  path: README.rst
+  blob_sha: 9dd110b323d43ffa5d261cc75a3d407e48ef18b8
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 1b0da7e0b5b8ce80a419bcadb9436895e46ef235
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 2a33156805b7b03245832497b0d07e6db1b836c8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 23084
+- type: Git tree
+  status: captured
+  sha: 430aab3a5c5e2a390559f9e93f38d4995b6a88af
+  truncated: false
+- type: source_file
+  path: git_remote_codecommit/__init__.py
+  blob_sha: 8994699e1b8fe6fcdbd127b65f441a797bfc396d
+  retrieved: true
+- type: source_file
+  path: setup.py
+  blob_sha: 2a33156805b7b03245832497b0d07e6db1b836c8
+  retrieved: true

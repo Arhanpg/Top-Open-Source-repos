@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:13:08+00:00'
+evidence_fingerprint: 120ce96981350601f54ad43563bfd8fdc7d252b40e3ab77315c485fc0fe99596
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-transit-vpc
+  repository_id: 63368719
+  url: https://github.com/awslabs/aws-transit-vpc
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-05-12T17:28:18Z'
+  stars: 77
+  readme_url: https://github.com/awslabs/aws-transit-vpc/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 627bd75eea43aeea67cd2d52ade5b58a62e70c6b
+  manifest_paths:
+  - source/transit-vpc-push-cisco-config/setup.py
+  - source/transit-vpc-solution-helper/setup.py
+  source_files_inspected:
+  - deployment/build-s3-dist.sh
+  - source/transit-vpc-poller/transit-vpc-poller.py
+  - source/transit-vpc-push-cisco-config/__init__.py
+  - source/transit-vpc-push-cisco-config/lambda_function.py
+  repository_tree:
+    status: captured
+    sha: 2876157adcfdfc493aa6e5655495bbb2496fcfe2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'A solution for creating a transit VPC with Cisco CSR instances. These templates rely on the following
+    AWS Marketplace listings: BYOL https://aws.amazon.com/marketplace/pp/B00NF48FI2'
+  why_used: 'A solution for creating a transit VPC with Cisco CSR instances. These templates rely on the following
+    AWS Marketplace listings: BYOL https://aws.amazon.com/marketplace/pp/B00NF48FI2'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: deployment/build-s3-dist.sh,
+    source/transit-vpc-poller/transit-vpc-poller.py, source/transit-vpc-push-cisco-config/__init__.py, source/transit-vpc-push-cisco-config/lambda_function.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-transit-vpc/blob/master/README.md
+  path: README.md
+  blob_sha: 627bd75eea43aeea67cd2d52ade5b58a62e70c6b
+  retrieved: true
+- type: manifest
+  path: source/transit-vpc-push-cisco-config/setup.py
+  blob_sha: 913386d3d10845ec8579c9fb4dbc8af22f3f207d
+  retrieved: true
+- type: manifest
+  path: source/transit-vpc-solution-helper/setup.py
+  blob_sha: fd60ed7e1c361ca08d5f925400de174f490c3386
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 65410
+    Shell: 4364
+- type: Git tree
+  status: captured
+  sha: 2876157adcfdfc493aa6e5655495bbb2496fcfe2
+  truncated: false
+- type: source_file
+  path: deployment/build-s3-dist.sh
+  blob_sha: 27d6daf8b933449d09373d092f32ba09594e9375
+  retrieved: true
+- type: source_file
+  path: source/transit-vpc-poller/transit-vpc-poller.py
+  blob_sha: 05d27ed77bc3991bec1540050d3de02e998dd134
+  retrieved: true
+- type: source_file
+  path: source/transit-vpc-push-cisco-config/__init__.py
+  blob_sha: c6bf7affe97bf510f51d77bc27433e44d3391556
+  retrieved: true
+- type: source_file
+  path: source/transit-vpc-push-cisco-config/lambda_function.py
+  blob_sha: 8c7e7565be49a4658f8bb9e30f97605fd475e3dd
+  retrieved: true

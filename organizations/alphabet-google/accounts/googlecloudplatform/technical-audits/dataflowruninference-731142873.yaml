@@ -1,0 +1,145 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:11:36+00:00'
+evidence_fingerprint: fc014e4b7030cd41246fa6137115933dec17ba6363dfd812e391f558b9ea9951
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/dataflowruninference
+  repository_id: 731142873
+  url: https://github.com/GoogleCloudPlatform/dataflowruninference
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-10T19:31:11Z'
+  stars: 6
+  readme_url: https://github.com/GoogleCloudPlatform/dataflowruninference/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 89b617d404dc7f3b04737b005cc082c84f6b5495
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - main.py
+  - runinferenceutil/infra.py
+  - runinferenceutil/load_data_frombq_pubsub.py
+  repository_tree:
+    status: captured
+    sha: 56fc577091617c2e34b7a093fb13947eeb36e6be
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository and its contents are not an officially supported Google product.
+  why_used: This repository and its contents are not an officially supported Google product.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - apache-beam
+    - cachetools
+    - certifi
+    - charset-normalizer
+    - cloudpickle
+    - crcmod
+    - dill
+    - docopt
+    - fastavro
+    - fasteners
+    - google-api-core
+    - google-apitools
+    - google-auth
+    - google-auth-httplib2
+    - google-crc32c
+    - google-resumable-media
+    - googleapis-common-protos
+    - grpc-google-iam-v1
+    - grpcio
+    - grpcio-status
+    - hdfs
+    - httplib2
+    - idna
+    - mpmath
+    - numpy
+    - oauth2client
+    - objsize
+    - orjson
+    - overrides
+    - packaging
+    - proto-plus
+    - protobuf
+    - pyarrow
+    - pyasn1
+    - pyasn1-modules
+    - pydot
+    - pymongo
+    - pyparsing
+    - python-dateutil
+    - pytz
+    - regex
+    - requests
+    - rsa
+    - six
+    - sqlparse
+    - torch
+    - typing_extensions
+    - urllib3
+    - zstandard
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, runinferenceutil/__init__.py,
+    runinferenceutil/infra.py, runinferenceutil/load_data_frombq_pubsub.py'
+  setup_and_usage:
+  - 'Usage: Use examples liberally, and show the expected output if you can. It''s helpful to have inline the smallest
+    example of usage that you can demonstrate, while providing links to more sophisticated examples if they are
+    too long to reasonably include in the README.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/dataflowruninference/blob/main/README.md
+  path: README.md
+  blob_sha: 89b617d404dc7f3b04737b005cc082c84f6b5495
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 15d0b1f8270c8dbd7ba0dd8a09b57737fd787a41
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 750d568520010b1adfcd10bf03fc2d623b2f2152
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 17135
+- type: Git tree
+  status: captured
+  sha: 56fc577091617c2e34b7a093fb13947eeb36e6be
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: 620ea1cf0d4d4114a85b492b0194d38c3ae6a7db
+  retrieved: true
+- type: source_file
+  path: runinferenceutil/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: runinferenceutil/infra.py
+  blob_sha: eaf548a7d836b3265b856845d28e09b4a8894ebf
+  retrieved: true
+- type: source_file
+  path: runinferenceutil/load_data_frombq_pubsub.py
+  blob_sha: f84a2095bb1844f0e53cf3677e810d12c098fb2a
+  retrieved: true

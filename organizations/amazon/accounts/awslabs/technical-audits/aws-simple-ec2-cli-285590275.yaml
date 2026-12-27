@@ -1,0 +1,173 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T23:56:45+00:00'
+evidence_fingerprint: 9d6986f2351d5784ea24d3f481a6cacc038094d2037aaacabd830905dd67285f
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-simple-ec2-cli
+  repository_id: 285590275
+  url: https://github.com/awslabs/aws-simple-ec2-cli
+  description: A CLI tool that simplifies the process of launching, connecting and terminating an EC2 instance.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-06-02T22:32:34Z'
+  stars: 100
+  readme_url: https://github.com/awslabs/aws-simple-ec2-cli/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 27838e29c8f6d1f8d84d5463786494983c6f390f
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  - test/license-test/Dockerfile
+  source_files_inspected:
+  - main.go
+  - cmd/connect.go
+  - cmd/flags.go
+  - cmd/launch.go
+  repository_tree:
+    status: captured
+    sha: 0ace8b9daa9edb97232ecabd6beffc60e43e589d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS is no longer actively developing this project, and will archive this repository on 06/02/2025. If
+    you have questions about this change, please raise a customer issue.
+  why_used: A CLI tool that simplifies the process of launching, connecting and terminating an EC2 instance.
+  core_features:
+  - name: Launch an instance using single command
+    description: Launch an instance using single command
+    evidence:
+    - README.md#Major Features
+  - name: Connect to an instance using single command
+    description: Connect to an instance using single command
+    evidence:
+    - README.md#Major Features
+  - name: Terminate an instance using single command
+    description: Terminate an instance using single command
+    evidence:
+    - README.md#Major Features
+  - name: Interactive mode that help users to decide parameters to use
+    description: Interactive mode that help users to decide parameters to use
+    evidence:
+    - README.md#Major Features
+  - name: Config file for more convenient launch
+    description: Config file for more convenient launch
+    evidence:
+    - README.md#Major Features
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Makefile
+    - Dockerfile
+    - HCL
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/atotto/clipboard
+    - github.com/aws/amazon-ec2-instance-selector/v2
+    - github.com/aws/aws-sdk-go
+    - github.com/blang/semver/v4
+    - github.com/briandowns/spinner
+    - github.com/charmbracelet/bubbles
+    - github.com/charmbracelet/bubbletea
+    - github.com/charmbracelet/lipgloss
+    - github.com/containerd/console
+    - github.com/evertras/bubble-table
+    - github.com/fatih/color
+    - github.com/google/uuid
+    - github.com/imdario/mergo
+    - github.com/inconshreveable/mousetrap
+    - github.com/jmespath/go-jmespath
+    - github.com/lucasb-eyer/go-colorful
+    - github.com/mattn/go-colorable
+    - github.com/mattn/go-isatty
+    - github.com/mattn/go-localereader
+    - github.com/mattn/go-runewidth
+    - github.com/mitchellh/go-homedir
+    - github.com/muesli/ansi
+    - github.com/muesli/cancelreader
+    - github.com/muesli/reflow
+    - github.com/muesli/termenv
+    - github.com/olekukonko/tablewriter
+    - github.com/oliveagle/jsonpath
+    - github.com/patrickmn/go-cache
+    - github.com/rivo/uniseg
+    - github.com/sahilm/fuzzy
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - go.uber.org/atomic
+    - go.uber.org/multierr
+    - golang.org/x/crypto
+    - golang.org/x/exp
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.go, cmd/connect.go,
+    cmd/flags.go, cmd/launch.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-simple-ec2-cli/blob/main/README.md
+  path: README.md
+  blob_sha: 27838e29c8f6d1f8d84d5463786494983c6f390f
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 2fbd80cd2f1d40e146cbec6390dbb74f7b4696aa
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: adf80fbe78309a8de0e36860d450a054291589fa
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 1c953f6b8fefc11ccb40fe7d0ad8fad79afe6b18
+  retrieved: true
+- type: manifest
+  path: test/license-test/Dockerfile
+  blob_sha: 9deb20a38549b7260c570c246b49ab50072b8d25
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 349369
+    Shell: 33293
+    Makefile: 6387
+    Dockerfile: 956
+    HCL: 336
+- type: Git tree
+  status: captured
+  sha: 0ace8b9daa9edb97232ecabd6beffc60e43e589d
+  truncated: false
+- type: source_file
+  path: main.go
+  blob_sha: 72859d1ce5eb89b8b919891050763d67cb931d40
+  retrieved: true
+- type: source_file
+  path: cmd/connect.go
+  blob_sha: efaae6f9cd3cc4fe4938de2ebb0f1a5b4f5b4a3e
+  retrieved: true
+- type: source_file
+  path: cmd/flags.go
+  blob_sha: d59914c4960254285dc3db5b0013c2553fe23e55
+  retrieved: true
+- type: source_file
+  path: cmd/launch.go
+  blob_sha: 859f472c821a1d5a5d502625b3341e53c513ce7b
+  retrieved: true

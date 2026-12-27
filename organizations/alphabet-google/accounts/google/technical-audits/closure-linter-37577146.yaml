@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T23:56:12+00:00'
+evidence_fingerprint: bc83f1cf5ec6abc54ccc41632ea966dabea957661862ff616aa852ee5a2a41dc
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/closure-linter
+  repository_id: 37577146
+  url: https://github.com/google/closure-linter
+  description: Automatically exported from code.google.com/p/closure-linter
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-12-03T15:08:03Z'
+  stars: 114
+  readme_url: https://github.com/google/closure-linter/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f98992396aaa1fad8dee06dcfb13913260c7a527
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - closure_linter/__init__.py
+  - closure_linter/aliaspass.py
+  - closure_linter/aliaspass_test.py
+  - closure_linter/checker.py
+  repository_tree:
+    status: captured
+    sha: 76a5e368fc3a734096ef79a2786ca2761173fe59
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Please note that the **closure linter is deprecated**. Esp. if you use ES6 features, the tool will not
+    work for you.
+  why_used: Automatically exported from code.google.com/p/closure-linter
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: closure_linter/__init__.py,
+    closure_linter/aliaspass.py, closure_linter/aliaspass_test.py, closure_linter/checker.py'
+  setup_and_usage:
+  - 'Installation: To install the application, run python ./setup.py install'
+  - 'Installation: After installing, you get two helper applications installed into /usr/local/bin:'
+  - 'Installation: * gjslint.py - runs the linter and checks for errors'
+  - 'Installation: * fixjsstyle.py - tries to fix errors automatically'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/closure-linter/blob/master/README.md
+  path: README.md
+  blob_sha: f98992396aaa1fad8dee06dcfb13913260c7a527
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 52bf566a9fcff77feaa289bbde0237028434e77c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 492925
+    JavaScript: 124663
+    HTML: 4979
+- type: Git tree
+  status: captured
+  sha: 76a5e368fc3a734096ef79a2786ca2761173fe59
+  truncated: false
+- type: source_file
+  path: closure_linter/__init__.py
+  blob_sha: 1798c8cfff57fa26878bf4bae928c73aba8de078
+  retrieved: true
+- type: source_file
+  path: closure_linter/aliaspass.py
+  blob_sha: bb37bfa07b2d9087ecff365dceb91a6dadfac3c2
+  retrieved: true
+- type: source_file
+  path: closure_linter/aliaspass_test.py
+  blob_sha: 7042e5348763cb471b3c49ba056a5e7369ff5100
+  retrieved: true
+- type: source_file
+  path: closure_linter/checker.py
+  blob_sha: 1c984173b06639d30721e564496e87e18d72a938
+  retrieved: true

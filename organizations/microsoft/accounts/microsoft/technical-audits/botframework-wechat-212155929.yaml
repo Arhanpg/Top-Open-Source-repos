@@ -1,0 +1,131 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:07:44+00:00'
+evidence_fingerprint: 16c62ad3caa9518c6d8cc17a79497c3e80846ad732786b8036bb47fe2e941149
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BotFramework-WeChat
+  repository_id: 212155929
+  url: https://github.com/microsoft/BotFramework-WeChat
+  description: WeChat Adapter for BotFramework
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-11T02:14:15Z'
+  stars: 69
+  readme_url: https://github.com/microsoft/BotFramework-WeChat/blob/master/README.md
+  readme_path: README.md
+  readme_sha: fb7393450fa55f660590844f09673818699c7e74
+  manifest_paths:
+  - libraries/typescript/Microsoft.Bot.Builder.Adapters.WeChat/package.json
+  - samples/typescript/Microsoft.Bot.Builder.Adapters.WeChat.TestBot/package.json
+  source_files_inspected:
+  - libraries/typescript/Microsoft.Bot.Builder.Adapters.WeChat/src/index.ts
+  - samples/typescript/Microsoft.Bot.Builder.Adapters.WeChat.TestBot/src/index.ts
+  - libraries/typescript/Microsoft.Bot.Builder.Adapters.WeChat/src/accessTokenStorage.ts
+  - libraries/typescript/Microsoft.Bot.Builder.Adapters.WeChat/src/attachmentHash.ts
+  repository_tree:
+    status: captured
+    sha: c8599cfc0012626edaf88e34ac26ee6d3ebc705e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.opensource.microsoft.com.
+  why_used: WeChat Adapter for BotFramework
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - TypeScript
+    - JavaScript
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@azure/ms-rest-js'
+    - '@types/dotenv'
+    - '@types/form-data'
+    - '@types/mocha'
+    - '@types/node'
+    - '@types/node-fetch'
+    - '@types/restify'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - adaptivecards
+    - botbuilder
+    - botbuilder-core
+    - botbuilder-dialogs
+    - botframework-wechat
+    - coveralls
+    - dotenv
+    - eslint
+    - eslint-plugin-only-warn
+    - form-data
+    - mocha
+    - node-fetch
+    - nodemon
+    - nyc
+    - restify
+    - ts-node
+    - tslint
+    - typescript
+    - xml2js
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: libraries/typescript/Microsoft.Bot.Builder.Adapters.WeChat/src/index.ts,
+    samples/typescript/Microsoft.Bot.Builder.Adapters.WeChat.TestBot/src/index.ts, libraries/typescript/Microsoft.Bot.Builder.Adapters.WeChat/src/accessTokenStorage.ts,
+    libraries/typescript/Microsoft.Bot.Builder.Adapters.WeChat/src/attachmentHash.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BotFramework-WeChat/blob/master/README.md
+  path: README.md
+  blob_sha: fb7393450fa55f660590844f09673818699c7e74
+  retrieved: true
+- type: manifest
+  path: libraries/typescript/Microsoft.Bot.Builder.Adapters.WeChat/package.json
+  blob_sha: 2125a4962fbb30c40a3ae5d38424711d07fe943e
+  retrieved: true
+- type: manifest
+  path: samples/typescript/Microsoft.Bot.Builder.Adapters.WeChat.TestBot/package.json
+  blob_sha: 18cd918d9877ac421461332aba5075373beb07bb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 321872
+    TypeScript: 91011
+    JavaScript: 34421
+    PowerShell: 2147
+- type: Git tree
+  status: captured
+  sha: c8599cfc0012626edaf88e34ac26ee6d3ebc705e
+  truncated: false
+- type: source_file
+  path: libraries/typescript/Microsoft.Bot.Builder.Adapters.WeChat/src/index.ts
+  blob_sha: 2812c570ae7fc6d93483f67a99f5591fbcab0970
+  retrieved: true
+- type: source_file
+  path: samples/typescript/Microsoft.Bot.Builder.Adapters.WeChat.TestBot/src/index.ts
+  blob_sha: 34cca6321e16d87b771ed9379d69ec318ab7eb19
+  retrieved: true
+- type: source_file
+  path: libraries/typescript/Microsoft.Bot.Builder.Adapters.WeChat/src/accessTokenStorage.ts
+  blob_sha: af248a8d4d882bf2cfe2bccda942fc30688c7f69
+  retrieved: true
+- type: source_file
+  path: libraries/typescript/Microsoft.Bot.Builder.Adapters.WeChat/src/attachmentHash.ts
+  blob_sha: d09372c39021c369d33d4bc539b95aa1915dfcc1
+  retrieved: true

@@ -1,0 +1,171 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T23:58:29+00:00'
+evidence_fingerprint: b74141f08a3cfe46b365c82012f49e9c9a5926c47b596570f0240e7bd7a3f817
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/kata-containers
+  repository_id: 787076205
+  url: https://github.com/NVIDIA/kata-containers
+  description: Kata containers is an implementation of lightweight Virtual Machines (VMs) that feel and perform
+    like containers, but provide the workload isolation and security advantages of VMs.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-10-08T19:07:05Z'
+  stars: 9
+  readme_url: https://github.com/NVIDIA/kata-containers/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2e6c3ab5dc3d42e6934c724c5de99553a9091870
+  manifest_paths:
+  - Cargo.toml
+  - Makefile
+  - docs/Dockerfile
+  - docs/Makefile
+  - docs/requirements.txt
+  - tests/go.mod
+  source_files_inspected:
+  - src/agent/policy/src/lib.rs
+  - src/agent/rustjail/src/cgroups/fs/mod.rs
+  - src/agent/rustjail/src/cgroups/mod.rs
+  - src/agent/rustjail/src/cgroups/systemd/interface/mod.rs
+  repository_tree:
+    status: captured
+    sha: 0673db91c6c4a2423dfe2b89de400973939f8e66
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Welcome to Kata Containers!
+  why_used: Kata containers is an implementation of lightweight Virtual Machines (VMs) that feel and perform like
+    containers, but provide the workload isolation and security advantages of VMs.
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - Go
+    - Shell
+    - Logos
+    - Makefile
+    - Go Template
+    - Open Policy Agent
+    - Dockerfile
+    - Python
+    - C
+    frameworks_and_libraries: []
+    dependencies:
+    - CairoSVG
+    - click
+    - github.com/cpuguy83/go-md2man
+    - github.com/davecgh/go-spew
+    - github.com/mattn/go-runewidth
+    - github.com/olekukonko/tablewriter
+    - github.com/pmezard/go-difflib
+    - github.com/rivo/uniseg
+    - github.com/russross/blackfriday
+    - github.com/russross/blackfriday/v2
+    - github.com/sirupsen/logrus
+    - github.com/stretchr/testify
+    - github.com/urfave/cli
+    - golang.org/x/sys
+    - gopkg.in/yaml.v2
+    - gopkg.in/yaml.v3
+    - idna
+    - mkdocs-awesome-nav
+    - mkdocs-glightbox
+    - mkdocs-macros-plugin
+    - mkdocs-materialx
+    - mkdocs-open-in-new-tab
+    - mkdocs-redirects
+    - pillow
+    - pymdown-extensions
+    build_and_package_tools:
+    - Cargo manifest
+    - Docker build configuration
+    - Go module manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/agent/policy/src/lib.rs,
+    src/agent/rustjail/src/cgroups/fs/mod.rs, src/agent/rustjail/src/cgroups/mod.rs, src/agent/rustjail/src/cgroups/systemd/interface/mod.rs'
+  setup_and_usage:
+  - 'Getting started: New to Kata Containers? Start with the'
+  - 'Getting started: Quick Start Guide to learn the basics and run your'
+  - 'Getting started: first workload, then see the installation guide.'
+  limitations:
+  - 'Platform support: Kata Containers currently runs on 64-bit systems supporting the following'
+  - 'Platform support: | Architecture | Virtualization technology |'
+  - 'Platform support: | x86_64, amd64 | Intel VT-x, AMD SVM |'
+  - 'Platform support: | aarch64 ("arm64")| ARM Hyp |'
+  - 'Platform support: | ppc64le | IBM Power |'
+  - 'Platform support: | s390x | IBM Z & LinuxONE SIE |'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/kata-containers/blob/main/README.md
+  path: README.md
+  blob_sha: 2e6c3ab5dc3d42e6934c724c5de99553a9091870
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: 3ec3ca8b63193d417e4e1888ae53e3a79236c2b1
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 712f03cb5a3095e1c8eb89a4291f0338781a4467
+  retrieved: true
+- type: manifest
+  path: docs/Dockerfile
+  blob_sha: 03d7235a2fc66c8d8ba8f748d8930ea20d5adf67
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 0d17ea7288390ac2d26909fc029a97db7e731aaa
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: 26bc44a27e1bd5aa430b79f894fab69219d65324
+  retrieved: true
+- type: manifest
+  path: tests/go.mod
+  blob_sha: 71b6024fdf9197da44f1c069f3908b35519a8944
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 8960915
+    Go: 3154219
+    Shell: 1566120
+    Logos: 698626
+    Makefile: 148936
+    Go Template: 90456
+    Open Policy Agent: 64837
+    Dockerfile: 33225
+    Python: 19028
+    C: 3764
+- type: Git tree
+  status: captured
+  sha: 0673db91c6c4a2423dfe2b89de400973939f8e66
+  truncated: false
+- type: source_file
+  path: src/agent/policy/src/lib.rs
+  blob_sha: 994f67969ead99cd9debc62afd599c5eed6dcb70
+  retrieved: true
+- type: source_file
+  path: src/agent/rustjail/src/cgroups/fs/mod.rs
+  blob_sha: 1a82aff3cbb13c0a4fd8302f95c3070ee3c4056f
+  retrieved: true
+- type: source_file
+  path: src/agent/rustjail/src/cgroups/mod.rs
+  blob_sha: e90424f38e8f173833a68c32f633e4483e6f6580
+  retrieved: true
+- type: source_file
+  path: src/agent/rustjail/src/cgroups/systemd/interface/mod.rs
+  blob_sha: d0ac621116a6f04694e1d4064eb28001f51e140a
+  retrieved: true

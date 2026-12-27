@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:14:04+00:00'
+evidence_fingerprint: 08237e9badf50344965682d83a61fd065fd93dfc1ea75bef338dfb840322abd0
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/iot-atlas
+  repository_id: 149206827
+  url: https://github.com/aws/iot-atlas
+  description: The content of the IoT Atlas
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-02T19:57:54Z'
+  stars: 130
+  readme_url: https://github.com/aws/iot-atlas/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 10a55d8b19ae1edea362c566a9f2684b8585a450
+  manifest_paths:
+  - src/Dockerfile
+  source_files_inspected:
+  - src/hugo/content/en-us/implementations/aws/device_bootstrap/provisioning_jitp/jitp_device.py
+  - src/hugo/content/es-es/implementations/aws/device_bootstrap/provisioning_jitp/jitp_device.py
+  - src/hugo/static/code/implementations/aws/command/command1/application.py
+  - src/hugo/static/code/implementations/aws/command/command1/client.py
+  repository_tree:
+    status: captured
+    sha: 66c4f9d005c876d7da2dcfee7e5ab01008407346
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the content of the IoT Atlas
+  why_used: The content of the IoT Atlas
+  core_features: []
+  technology_stack:
+    languages:
+    - CSS
+    - HTML
+    - Python
+    - JavaScript
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/hugo/content/en-us/implementations/aws/device_bootstrap/provisioning_jitp/jitp_device.py,
+    src/hugo/content/es-es/implementations/aws/device_bootstrap/provisioning_jitp/jitp_device.py, src/hugo/static/code/implementations/aws/command/command1/application.py,
+    src/hugo/static/code/implementations/aws/command/command1/client.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/iot-atlas/blob/main/README.md
+  path: README.md
+  blob_sha: 10a55d8b19ae1edea362c566a9f2684b8585a450
+  retrieved: true
+- type: manifest
+  path: src/Dockerfile
+  blob_sha: 6a22416c96c4a9471396866aaff63dc58f019990
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    CSS: 70377
+    HTML: 47585
+    Python: 36774
+    JavaScript: 35621
+    Shell: 4807
+    Dockerfile: 1311
+- type: Git tree
+  status: captured
+  sha: 66c4f9d005c876d7da2dcfee7e5ab01008407346
+  truncated: false
+- type: source_file
+  path: src/hugo/content/en-us/implementations/aws/device_bootstrap/provisioning_jitp/jitp_device.py
+  blob_sha: 9bd021f666d49b34492c315998d981e65ffc597c
+  retrieved: true
+- type: source_file
+  path: src/hugo/content/es-es/implementations/aws/device_bootstrap/provisioning_jitp/jitp_device.py
+  blob_sha: 9bd021f666d49b34492c315998d981e65ffc597c
+  retrieved: true
+- type: source_file
+  path: src/hugo/static/code/implementations/aws/command/command1/application.py
+  blob_sha: a35e808992f4d8a655a2f9aae058a6315c67e0b8
+  retrieved: true
+- type: source_file
+  path: src/hugo/static/code/implementations/aws/command/command1/client.py
+  blob_sha: a4fc95d62b7e598d67a3c9e478b7fab8a0eba972
+  retrieved: true

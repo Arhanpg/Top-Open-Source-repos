@@ -1,0 +1,67 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T23:53:16+00:00'
+evidence_fingerprint: ad37c12c297bffecfc55676a77109ef7bb159c8f01b0802208a482b4c52b8a6f
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/SAP-on-Azure-Documentation
+  repository_id: 1256463793
+  url: https://github.com/Azure/SAP-on-Azure-Documentation
+  description: Repository to store code references used on https://learn.microsoft.com/en-us/azure/sap/
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-02T17:22:02Z'
+  stars: 1
+  readme_url: https://github.com/Azure/SAP-on-Azure-Documentation/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 19362efe762a2f946a05e2be0879df8b563cac1f
+  manifest_paths: []
+  source_files_inspected:
+  - Snippets/sap-ha-configuration.sh
+  repository_tree:
+    status: captured
+    sha: 08d6ec4cec268a8227875b4d29c00015a806d9f5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains code reference examples used in SAP-on-Azure Documentation.
+  why_used: Repository to store code references used on https://learn.microsoft.com/en-us/azure/sap/
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Snippets/sap-ha-configuration.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/SAP-on-Azure-Documentation/blob/main/README.md
+  path: README.md
+  blob_sha: 19362efe762a2f946a05e2be0879df8b563cac1f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 25330
+- type: Git tree
+  status: captured
+  sha: 08d6ec4cec268a8227875b4d29c00015a806d9f5
+  truncated: false
+- type: source_file
+  path: Snippets/sap-ha-configuration.sh
+  blob_sha: e7afd44f2d5c09ac2ae636af039a73c644bfcd2c
+  retrieved: true

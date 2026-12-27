@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T23:53:49+00:00'
+evidence_fingerprint: 732df82129d02e397422bd5148a686784ce18b3b6759ac6ce528df77c01d15e9
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/closure-compiler-npm
+  repository_id: 46283752
+  url: https://github.com/google/closure-compiler-npm
+  description: Package for managing and documenting closure-compiler for use via npm
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-09-18T17:03:54Z'
+  stars: 332
+  readme_url: https://github.com/google/closure-compiler-npm/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 757a0e4a76d927d1e0c047e9f1aa4e0fc1c4aa68
+  manifest_paths:
+  - package.json
+  - packages/google-closure-compiler-java/package.json
+  - packages/google-closure-compiler-linux-arm64/package.json
+  - packages/google-closure-compiler-linux/package.json
+  - packages/google-closure-compiler-macos/package.json
+  - packages/google-closure-compiler-windows/package.json
+  source_files_inspected:
+  - packages/google-closure-compiler/lib/grunt/index.js
+  - packages/google-closure-compiler/lib/gulp/index.js
+  - packages/google-closure-compiler/lib/node/index.js
+  - packages/google-closure-compiler-java/index.js
+  repository_tree:
+    status: captured
+    sha: 2970fddf5de08c1fec14fcc4b06140657f71a0d0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo has moved to https://github.com/chadkillingsworth/closure-compiler-npm
+  why_used: Package for managing and documenting closure-compiler for use via npm
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - chalk
+    - glob
+    - graphlib
+    - jasmine
+    - jasmine-console-reporter
+    - minimist
+    - ncp
+    - semver
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/google-closure-compiler/lib/grunt/index.js,
+    packages/google-closure-compiler/lib/gulp/index.js, packages/google-closure-compiler/lib/node/index.js, packages/google-closure-compiler-java/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/closure-compiler-npm/blob/master/README.md
+  path: README.md
+  blob_sha: 757a0e4a76d927d1e0c047e9f1aa4e0fc1c4aa68
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: a1f72ab27ba51a48bc98a5f1bf746030a0076850
+  retrieved: true
+- type: manifest
+  path: packages/google-closure-compiler-java/package.json
+  blob_sha: 713c71a741eb0c638676da02f570c2b3cf93aee7
+  retrieved: true
+- type: manifest
+  path: packages/google-closure-compiler-linux-arm64/package.json
+  blob_sha: 25a693c146c776b4f5c0c18ef827f718cb05b69e
+  retrieved: true
+- type: manifest
+  path: packages/google-closure-compiler-linux/package.json
+  blob_sha: 86da21093a075a752ba01ad272598fc79375e467
+  retrieved: true
+- type: manifest
+  path: packages/google-closure-compiler-macos/package.json
+  blob_sha: d67770827b45c89d9f03695e3244a18cf77862ac
+  retrieved: true
+- type: manifest
+  path: packages/google-closure-compiler-windows/package.json
+  blob_sha: 832918300fba7ce65b5d97933269d34ed8021b37
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 115503
+    Shell: 1381
+- type: Git tree
+  status: captured
+  sha: 2970fddf5de08c1fec14fcc4b06140657f71a0d0
+  truncated: false
+- type: source_file
+  path: packages/google-closure-compiler/lib/grunt/index.js
+  blob_sha: 908f8721025fa6aa904545ed36d3316b3927a104
+  retrieved: true
+- type: source_file
+  path: packages/google-closure-compiler/lib/gulp/index.js
+  blob_sha: 9e783cbc4471c0fc93aa9fd2492688beddc4ff21
+  retrieved: true
+- type: source_file
+  path: packages/google-closure-compiler/lib/node/index.js
+  blob_sha: b12ad5216d0b25d0bab8eea57578e1671f515ae2
+  retrieved: true
+- type: source_file
+  path: packages/google-closure-compiler-java/index.js
+  blob_sha: 7e06fa6bf71e3e50a201ab049535b54178df9004
+  retrieved: true

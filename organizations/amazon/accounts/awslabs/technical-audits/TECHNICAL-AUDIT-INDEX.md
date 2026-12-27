@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-26T19:26:25+00:00
+Updated: 2026-12-27T00:16:44+00:00
 
 ## Status counts
 
-- evidence_only: 485
+- evidence_only: 507
 
 ## Repository dossiers
 
@@ -463,6 +463,28 @@ Updated: 2026-12-26T19:26:25+00:00
 | aws-servicebroker-125404208 | evidence_only | [aws-servicebroker-125404208.md](aws-servicebroker-125404208.md) | [aws-servicebroker-125404208.yaml](aws-servicebroker-125404208.yaml) |
 | aws-servicebroker-documentation-111019740 | evidence_only | [aws-servicebroker-documentation-111019740.md](aws-servicebroker-documentation-111019740.md) | [aws-servicebroker-documentation-111019740.yaml](aws-servicebroker-documentation-111019740.yaml) |
 | aws-servicebroker-redshift-111019104 | evidence_only | [aws-servicebroker-redshift-111019104.md](aws-servicebroker-redshift-111019104.md) | [aws-servicebroker-redshift-111019104.yaml](aws-servicebroker-redshift-111019104.yaml) |
+| aws-sfn-resume-from-any-state-105328283 | evidence_only | [aws-sfn-resume-from-any-state-105328283.md](aws-sfn-resume-from-any-state-105328283.md) | [aws-sfn-resume-from-any-state-105328283.yaml](aws-sfn-resume-from-any-state-105328283.yaml) |
+| aws-sha256-agentcs-41691735 | evidence_only | [aws-sha256-agentcs-41691735.md](aws-sha256-agentcs-41691735.md) | [aws-sha256-agentcs-41691735.yaml](aws-sha256-agentcs-41691735.yaml) |
+| aws-shell-43388350 | evidence_only | [aws-shell-43388350.md](aws-shell-43388350.md) | [aws-shell-43388350.yaml](aws-shell-43388350.yaml) |
+| aws-sigv4-proxy-153829273 | evidence_only | [aws-sigv4-proxy-153829273.md](aws-sigv4-proxy-153829273.md) | [aws-sigv4-proxy-153829273.yaml](aws-sigv4-proxy-153829273.yaml) |
+| aws-simple-cicd-255683907 | evidence_only | [aws-simple-cicd-255683907.md](aws-simple-cicd-255683907.md) | [aws-simple-cicd-255683907.yaml](aws-simple-cicd-255683907.yaml) |
+| aws-simple-ec2-cli-285590275 | evidence_only | [aws-simple-ec2-cli-285590275.md](aws-simple-ec2-cli-285590275.md) | [aws-simple-ec2-cli-285590275.yaml](aws-simple-ec2-cli-285590275.yaml) |
+| aws-solutions-assembler-274722255 | evidence_only | [aws-solutions-assembler-274722255.md](aws-solutions-assembler-274722255.md) | [aws-solutions-assembler-274722255.yaml](aws-solutions-assembler-274722255.yaml) |
+| aws-solutions-constructs-248605700 | evidence_only | [aws-solutions-constructs-248605700.md](aws-solutions-constructs-248605700.md) | [aws-solutions-constructs-248605700.yaml](aws-solutions-constructs-248605700.yaml) |
+| aws-soter-310475824 | evidence_only | [aws-soter-310475824.md](aws-soter-310475824.md) | [aws-soter-310475824.yaml](aws-soter-310475824.yaml) |
+| aws-streamer-323406556 | evidence_only | [aws-streamer-323406556.md](aws-streamer-323406556.md) | [aws-streamer-323406556.yaml](aws-streamer-323406556.yaml) |
+| aws-streaming-media-analytics-183087684 | evidence_only | [aws-streaming-media-analytics-183087684.md](aws-streaming-media-analytics-183087684.md) | [aws-streaming-media-analytics-183087684.yaml](aws-streaming-media-analytics-183087684.yaml) |
+| aws-supply-chain-development-toolkit-752763673 | evidence_only | [aws-supply-chain-development-toolkit-752763673.md](aws-supply-chain-development-toolkit-752763673.md) | [aws-supply-chain-development-toolkit-752763673.yaml](aws-supply-chain-development-toolkit-752763673.yaml) |
+| aws-support-tools-75030045 | evidence_only | [aws-support-tools-75030045.md](aws-support-tools-75030045.md) | [aws-support-tools-75030045.yaml](aws-support-tools-75030045.yaml) |
+| aws-sync-routes-191229076 | evidence_only | [aws-sync-routes-191229076.md](aws-sync-routes-191229076.md) | [aws-sync-routes-191229076.yaml](aws-sync-routes-191229076.yaml) |
+| aws-systems-manager-87671731 | evidence_only | [aws-systems-manager-87671731.md](aws-systems-manager-87671731.md) | [aws-systems-manager-87671731.yaml](aws-systems-manager-87671731.yaml) |
+| aws-systems-manager-document-generator-124124154 | evidence_only | [aws-systems-manager-document-generator-124124154.md](aws-systems-manager-document-generator-124124154.md) | [aws-systems-manager-document-generator-124124154.yaml](aws-systems-manager-document-generator-124124154.yaml) |
+| aws-terraform-dev-container-550729194 | evidence_only | [aws-terraform-dev-container-550729194.md](aws-terraform-dev-container-550729194.md) | [aws-terraform-dev-container-550729194.yaml](aws-terraform-dev-container-550729194.yaml) |
+| aws-tools-for-vmware-180245058 | evidence_only | [aws-tools-for-vmware-180245058.md](aws-tools-for-vmware-180245058.md) | [aws-tools-for-vmware-180245058.yaml](aws-tools-for-vmware-180245058.yaml) |
+| aws-track-and-trace-171732287 | evidence_only | [aws-track-and-trace-171732287.md](aws-track-and-trace-171732287.md) | [aws-track-and-trace-171732287.yaml](aws-track-and-trace-171732287.yaml) |
+| aws-transit-vpc-63368719 | evidence_only | [aws-transit-vpc-63368719.md](aws-transit-vpc-63368719.md) | [aws-transit-vpc-63368719.yaml](aws-transit-vpc-63368719.yaml) |
+| aws-trusted-advisor-explorer-253882573 | evidence_only | [aws-trusted-advisor-explorer-253882573.md](aws-trusted-advisor-explorer-253882573.md) | [aws-trusted-advisor-explorer-253882573.yaml](aws-trusted-advisor-explorer-253882573.yaml) |
+| aws-verification-model-for-libcrypto-290330746 | evidence_only | [aws-verification-model-for-libcrypto-290330746.md](aws-verification-model-for-libcrypto-290330746.md) | [aws-verification-model-for-libcrypto-290330746.yaml](aws-verification-model-for-libcrypto-290330746.yaml) |
 | awscodepipeline-jenkins-awscodedeploy-windows-38643531 | evidence_only | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.md](awscodepipeline-jenkins-awscodedeploy-windows-38643531.md) | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml](awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml) |
 | chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204 | evidence_only | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md) | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml) |
 | clear-1200842024 | evidence_only | [clear-1200842024.md](clear-1200842024.md) | [clear-1200842024.yaml](clear-1200842024.yaml) |

@@ -1,0 +1,140 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:04:09+00:00'
+evidence_fingerprint: 2445a1dbf08527e555a159bd3ca38be1a6baae06e95ec32f80e76f5802cc8a94
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BotFramework-FunctionalTests
+  repository_id: 238794308
+  url: https://github.com/microsoft/BotFramework-FunctionalTests
+  description: Functional Tests, run nightly, to drive quality of the Microsoft Bot Framework
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-04-02T15:28:46Z'
+  stars: 33
+  readme_url: https://github.com/microsoft/BotFramework-FunctionalTests/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4aaedf9b2661986812dbe3cc4d7225d3b5eedb92
+  manifest_paths:
+  - Bots/JavaScript/Dockerfile
+  - Bots/JavaScript/package.json
+  - Bots/Python/Dockerfile
+  - Bots/Python/requirements.txt
+  - Bots/JavaScript/EchoSkillBot-v3/Dockerfile
+  - Bots/JavaScript/EchoSkillBot-v3/package.json
+  source_files_inspected:
+  - Bots/JavaScript/EchoSkillBot-v3/index.js
+  - Bots/JavaScript/EchoSkillBot/index.js
+  - Bots/JavaScript/SimpleHostBot/index.js
+  - Bots/JavaScript/WaterfallHostBot/index.js
+  repository_tree:
+    status: captured
+    sha: 01c232f10dfd2156a54b87ed121630b9b0a29886
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains functional tests for the different Bot Framework SDK tools.
+  why_used: Functional Tests, run nightly, to drive quality of the Microsoft Bot Framework
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - HTML
+    - Python
+    - JavaScript
+    - PowerShell
+    - Shell
+    - Dockerfile
+    - ASP.NET
+    frameworks_and_libraries: []
+    dependencies:
+    - botbuilder
+    - botbuilder-dialogs
+    - botbuilder-integration-aiohttp
+    - chrono-node
+    - dotenv
+    - emoji
+    - python-dotenv
+    - restify
+    - rimraf
+    - semistandard
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Bots/JavaScript/EchoSkillBot-v3/index.js,
+    Bots/JavaScript/EchoSkillBot/index.js, Bots/JavaScript/SimpleHostBot/index.js, Bots/JavaScript/WaterfallHostBot/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BotFramework-FunctionalTests/blob/main/README.md
+  path: README.md
+  blob_sha: 4aaedf9b2661986812dbe3cc4d7225d3b5eedb92
+  retrieved: true
+- type: manifest
+  path: Bots/JavaScript/Dockerfile
+  blob_sha: a3d58e8992cb22b356c51a8f0be89a972c9ac05d
+  retrieved: true
+- type: manifest
+  path: Bots/JavaScript/package.json
+  blob_sha: a7b9a0e9e0a8a7b2b9084566468a286e2448f7c4
+  retrieved: true
+- type: manifest
+  path: Bots/Python/Dockerfile
+  blob_sha: e25d2689c8cc6f37e05387f99280256a6ce1b084
+  retrieved: true
+- type: manifest
+  path: Bots/Python/requirements.txt
+  blob_sha: 470ad40af3e9486aea317b5e7f274d19435c6723
+  retrieved: true
+- type: manifest
+  path: Bots/JavaScript/EchoSkillBot-v3/Dockerfile
+  blob_sha: 9ce8e9fe6563f358bd9dc4020b2159e8b7b3ddb1
+  retrieved: true
+- type: manifest
+  path: Bots/JavaScript/EchoSkillBot-v3/package.json
+  blob_sha: 2e7d0bb7d3ca4f1091ea9ec1215e40bc6b2a472f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 510506
+    HTML: 190771
+    Python: 174532
+    JavaScript: 156543
+    PowerShell: 41352
+    Shell: 4495
+    Dockerfile: 1690
+    ASP.NET: 150
+- type: Git tree
+  status: captured
+  sha: 01c232f10dfd2156a54b87ed121630b9b0a29886
+  truncated: false
+- type: source_file
+  path: Bots/JavaScript/EchoSkillBot-v3/index.js
+  blob_sha: b9c52c891d3a76c960ac4eeb5d599559737f2693
+  retrieved: true
+- type: source_file
+  path: Bots/JavaScript/EchoSkillBot/index.js
+  blob_sha: b993854b32e92d13da510185c89b7ab33855990d
+  retrieved: true
+- type: source_file
+  path: Bots/JavaScript/SimpleHostBot/index.js
+  blob_sha: 31269de293e77a62c699d9d53a28c0c78219d2f2
+  retrieved: true
+- type: source_file
+  path: Bots/JavaScript/WaterfallHostBot/index.js
+  blob_sha: 2410b159e05030eb9533c225e8361f4a15b6c06a
+  retrieved: true

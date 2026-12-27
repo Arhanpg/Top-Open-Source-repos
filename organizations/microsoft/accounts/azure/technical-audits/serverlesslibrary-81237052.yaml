@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:13:16+00:00'
+evidence_fingerprint: 5317108f7876c2c0dfca0b199caafb0e62a737a0fa18f2866a240d4cbc80ab7f
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/ServerlessLibrary
+  repository_id: 81237052
+  url: https://github.com/Azure/ServerlessLibrary
+  description: Source code for the Azure Serverless Community Library
+  default_branch: dev-react
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-19T13:23:23Z'
+  stars: 128
+  readme_url: https://github.com/Azure/ServerlessLibrary/blob/dev-react/README.md
+  readme_path: README.md
+  readme_sha: 72e71996008dfcd57d71572e81197abd9f583d97
+  manifest_paths:
+  - ServerlessLibraryAPI/ClientApp/package.json
+  source_files_inspected:
+  - ServerlessLibraryAPI/ClientApp/src/App.js
+  - ServerlessLibraryAPI/ClientApp/src/helpers/index.js
+  - ServerlessLibraryAPI/ClientApp/src/index.js
+  - ServerlessLibraryAPI/ClientApp/src/reducers/index.js
+  repository_tree:
+    status: captured
+    sha: 549b9872533fd29baadb3130bcaf6bee0c9a457c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A gallery of samples that people have built with serverless technology on Azure.
+  why_used: Source code for the Azure Serverless Community Library
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - C#
+    - PowerShell
+    - HTML
+    - SCSS
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@uifabric/styling'
+    - markdown-to-jsx
+    - office-ui-fabric-react
+    - react
+    - react-app-polyfill
+    - react-dom
+    - react-redux
+    - react-router-dom
+    - react-scripts
+    - redux
+    - rimraf
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ServerlessLibraryAPI/ClientApp/src/App.js,
+    ServerlessLibraryAPI/ClientApp/src/helpers/index.js, ServerlessLibraryAPI/ClientApp/src/index.js, ServerlessLibraryAPI/ClientApp/src/reducers/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/ServerlessLibrary/blob/dev-react/README.md
+  path: README.md
+  blob_sha: 72e71996008dfcd57d71572e81197abd9f583d97
+  retrieved: true
+- type: manifest
+  path: ServerlessLibraryAPI/ClientApp/package.json
+  blob_sha: 0bced41c2f9a76d0360e0f0635f216b4a23b8de5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 66040
+    C#: 53484
+    PowerShell: 6934
+    HTML: 3833
+    SCSS: 3449
+    CSS: 2309
+- type: Git tree
+  status: captured
+  sha: 549b9872533fd29baadb3130bcaf6bee0c9a457c
+  truncated: false
+- type: source_file
+  path: ServerlessLibraryAPI/ClientApp/src/App.js
+  blob_sha: 3dc676d92397dec94f51bb6058713f8af3e77b79
+  retrieved: true
+- type: source_file
+  path: ServerlessLibraryAPI/ClientApp/src/helpers/index.js
+  blob_sha: 5addf0b1889c44f66a7f7b767d120788d1660874
+  retrieved: true
+- type: source_file
+  path: ServerlessLibraryAPI/ClientApp/src/index.js
+  blob_sha: bb386b767667439d07e1438db53d67aa73f4aae8
+  retrieved: true
+- type: source_file
+  path: ServerlessLibraryAPI/ClientApp/src/reducers/index.js
+  blob_sha: d526a1553a106c24a46ede11d2d4592baf686d54
+  retrieved: true

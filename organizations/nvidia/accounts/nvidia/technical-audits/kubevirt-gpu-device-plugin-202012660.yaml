@@ -1,0 +1,170 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:06:49+00:00'
+evidence_fingerprint: 855478e81e0c3f5f01c9f9e29dda3d0ff24418e23a7ba6eb29a161f29828737a
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/kubevirt-gpu-device-plugin
+  repository_id: 202012660
+  url: https://github.com/NVIDIA/kubevirt-gpu-device-plugin
+  description: NVIDIA k8s device plugin for Kubevirt
+  default_branch: master
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-10T12:43:13Z'
+  stars: 296
+  readme_url: https://github.com/NVIDIA/kubevirt-gpu-device-plugin/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 68c68d58e86aa0626592757ae7ee78654598ae95
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - tools/go.mod
+  - deployments/container/Makefile
+  - vendor/google.golang.org/grpc/Makefile
+  - vendor/github.com/Masterminds/semver/v3/Makefile
+  source_files_inspected:
+  - cmd/main.go
+  - pkg/device_plugin/device_plugin.go
+  - pkg/device_plugin/device_plugin_suite_test.go
+  - pkg/device_plugin/device_plugin_test.go
+  repository_tree:
+    status: captured
+    sha: 4fb52e62fe4d3e561ca2a8c638b297694ed4690b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> Starting from v1.1.0, we will only be supporting KubeVirt v0.36.0 or newer. Please use v1.0.1 for
+    compatibility with older KubeVirt versions.'
+  why_used: NVIDIA k8s device plugin for Kubevirt
+  core_features:
+  - name: Discovers Nvidia GPUs which are bound to VFIO-PCI driver and exposes them as devices available to be attached
+      to VM in passthrough mode.
+    description: Discovers Nvidia GPUs which are bound to VFIO-PCI driver and exposes them as devices available
+      to be attached to VM in passthrough mode.
+    evidence:
+    - README.md#Features
+  - name: Discovers Nvidia vGPUs configured on a kubernetes node and exposes them to be attached to KubeVirt VMs
+    description: Discovers Nvidia vGPUs configured on a kubernetes node and exposes them to be attached to KubeVirt
+      VMs
+    evidence:
+    - README.md#Features
+  - name: Performs basic health checks on the GPU on a kubernetes node.
+    description: Performs basic health checks on the GPU on a kubernetes node.
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Makefile
+    - Go Template
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/Masterminds/semver/v3
+    - github.com/NVIDIA/gpu-monitoring-tools
+    - github.com/davecgh/go-spew
+    - github.com/fsnotify/fsnotify
+    - github.com/go-logr/logr
+    - github.com/go-task/slim-sprig/v3
+    - github.com/golang/groupcache
+    - github.com/google/go-cmp
+    - github.com/google/licenseclassifier/v2
+    - github.com/google/pprof
+    - github.com/inconshreveable/mousetrap
+    - github.com/onsi/ginkgo/v2
+    - github.com/onsi/gomega
+    - github.com/otiai10/copy
+    - github.com/rogpeppe/go-internal
+    - github.com/sergi/go-diff
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - go.opencensus.io
+    - go.yaml.in/yaml/v3
+    - golang.org/x/mod
+    - golang.org/x/net
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/text
+    - golang.org/x/tools
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - gopkg.in/check.v1
+    - k8s.io/klog/v2
+    - k8s.io/kubelet
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/main.go, pkg/device_plugin/device_plugin.go,
+    pkg/device_plugin/device_plugin_suite_test.go, pkg/device_plugin/device_plugin_test.go'
+  setup_and_usage:
+  - 'Quick Start: Before starting the device plug, the GPUs on a kubernetes node need to be configured to be in
+    GPU passthrough mode or vGPU mode'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/kubevirt-gpu-device-plugin/blob/master/README.md
+  path: README.md
+  blob_sha: 68c68d58e86aa0626592757ae7ee78654598ae95
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: e75b626e97afbaae98c10f5b1e1b68e76b60da15
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 6d3814fb445ef481556c55a9ee2d0de285a0caec
+  retrieved: true
+- type: manifest
+  path: tools/go.mod
+  blob_sha: 34cf7b234ac5e52a29ddee6afce5e372f09dad4d
+  retrieved: true
+- type: manifest
+  path: deployments/container/Makefile
+  blob_sha: 19d461c36e0f28cd8be7f184c522ff1629b3c3e9
+  retrieved: true
+- type: manifest
+  path: vendor/google.golang.org/grpc/Makefile
+  blob_sha: be38384ff6fe20c959b3e9a63b635de8af1fe62b
+  retrieved: true
+- type: manifest
+  path: vendor/github.com/Masterminds/semver/v3/Makefile
+  blob_sha: 9ca87a2c79ea255c5caa41880e506f5604abfdce
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 95979
+    Shell: 33752
+    Makefile: 8394
+    Go Template: 1108
+- type: Git tree
+  status: captured
+  sha: 4fb52e62fe4d3e561ca2a8c638b297694ed4690b
+  truncated: false
+- type: source_file
+  path: cmd/main.go
+  blob_sha: f81c1692ebba83280a9a9dcd562886df273da790
+  retrieved: true
+- type: source_file
+  path: pkg/device_plugin/device_plugin.go
+  blob_sha: 9ca7b95a7f608c5e335665a6ecb8ae203c7c2207
+  retrieved: true
+- type: source_file
+  path: pkg/device_plugin/device_plugin_suite_test.go
+  blob_sha: dc46fed9ca7c5ab668acb0140c2c45eac8d66658
+  retrieved: true
+- type: source_file
+  path: pkg/device_plugin/device_plugin_test.go
+  blob_sha: e0b538247be50732d7e8565daa98f62965513aec
+  retrieved: true

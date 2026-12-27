@@ -1,0 +1,186 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T23:51:17+00:00'
+evidence_fingerprint: 02be764a0fb166b2fcf35b5bdbe6478ed065e1c1b343d472c0ebaf671f9a39fc
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/k8s-kata-manager
+  repository_id: 652602717
+  url: https://github.com/NVIDIA/k8s-kata-manager
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-26T19:47:25Z'
+  stars: 22
+  readme_url: https://github.com/NVIDIA/k8s-kata-manager/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2b082389512f92624d09658e588d6213f7d604d5
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - deployments/container/Dockerfile
+  - deployments/container/Makefile
+  - deployments/devel/Dockerfile
+  - vendor/sigs.k8s.io/json/Makefile
+  source_files_inspected:
+  - cmd/k8s-kata-manager/main.go
+  - cmd/kata-manager/main.go
+  - cmd/kata-manager/containerd/containerd.go
+  - cmd/kata-manager/pull/pull.go
+  repository_tree:
+    status: captured
+    sha: f44fce4db850595c2709db6fb595e91ecce00699
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The k8s-kata-manager project provides tools for configuring Kata runtime classes with OCI container runtimes
+    on Kubernetes.
+  why_used: The k8s-kata-manager project provides tools for configuring Kata runtime classes with OCI container
+    runtimes on Kubernetes.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/BurntSushi/toml
+    - github.com/NVIDIA/go-nvlib
+    - github.com/NVIDIA/go-nvml
+    - github.com/NVIDIA/nvidia-container-toolkit
+    - github.com/cpuguy83/go-md2man/v2
+    - github.com/davecgh/go-spew
+    - github.com/emicklei/go-restful/v3
+    - github.com/fsnotify/fsnotify
+    - github.com/fxamacker/cbor/v2
+    - github.com/go-logr/logr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/gogo/protobuf
+    - github.com/google/gnostic-models
+    - github.com/google/uuid
+    - github.com/josharian/intern
+    - github.com/json-iterator/go
+    - github.com/mailru/easyjson
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/munnerz/goautoneg
+    - github.com/opencontainers/go-digest
+    - github.com/opencontainers/image-spec
+    - github.com/opencontainers/runtime-spec
+    - github.com/opencontainers/runtime-tools
+    - github.com/pelletier/go-toml
+    - github.com/pkg/errors
+    - github.com/pmezard/go-difflib
+    - github.com/russross/blackfriday/v2
+    - github.com/sirupsen/logrus
+    - github.com/stretchr/testify
+    - github.com/syndtr/gocapability
+    - github.com/urfave/cli/v2
+    - github.com/x448/float16
+    - github.com/xrash/smetrics
+    - go.yaml.in/yaml/v2
+    - go.yaml.in/yaml/v3
+    - golang.org/x/mod
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    - google.golang.org/protobuf
+    - gopkg.in/evanphx/json-patch.v4
+    - gopkg.in/inf.v0
+    - gopkg.in/yaml.v3
+    - k8s.io/api
+    - k8s.io/apimachinery
+    - k8s.io/client-go
+    - k8s.io/klog/v2
+    - k8s.io/kube-openapi
+    - k8s.io/utils
+    - oras.land/oras-go/v2
+    - sigs.k8s.io/json
+    - sigs.k8s.io/randfill
+    - sigs.k8s.io/structured-merge-diff/v6
+    - sigs.k8s.io/yaml
+    - tags.cncf.io/container-device-interface
+    - tags.cncf.io/container-device-interface/specs-go
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/k8s-kata-manager/main.go,
+    cmd/kata-manager/main.go, cmd/kata-manager/containerd/containerd.go, cmd/kata-manager/pull/pull.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/k8s-kata-manager/blob/main/README.md
+  path: README.md
+  blob_sha: 2b082389512f92624d09658e588d6213f7d604d5
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 951321a139c5019252fd0262e3451d4925501bd0
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 8e452d9434e5edc0b753ffcff3d4f2636553ba4d
+  retrieved: true
+- type: manifest
+  path: deployments/container/Dockerfile
+  blob_sha: 7e11f51521031f0f30de8661332a5aa2c32e9aa5
+  retrieved: true
+- type: manifest
+  path: deployments/container/Makefile
+  blob_sha: 4cfc8c488a3910c462a321cce10fbceaa0c09101
+  retrieved: true
+- type: manifest
+  path: deployments/devel/Dockerfile
+  blob_sha: c809d9e86df078208fa67bcad0e82a6739b27a3d
+  retrieved: true
+- type: manifest
+  path: vendor/sigs.k8s.io/json/Makefile
+  blob_sha: fb6cf040f5c81b6814ee8d3e40322a23a9c572c7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 81862
+    Makefile: 8581
+    Dockerfile: 1666
+    Shell: 839
+- type: Git tree
+  status: captured
+  sha: f44fce4db850595c2709db6fb595e91ecce00699
+  truncated: false
+- type: source_file
+  path: cmd/k8s-kata-manager/main.go
+  blob_sha: 2eeb9ee336b50f1ce52733df9aeb13ca88dc0df3
+  retrieved: true
+- type: source_file
+  path: cmd/kata-manager/main.go
+  blob_sha: f08d3eb6babf6c1849bdd4d6216d73b8401ec84a
+  retrieved: true
+- type: source_file
+  path: cmd/kata-manager/containerd/containerd.go
+  blob_sha: 10975ab759a62bcfb9fbfb5cd27a55d28dd7aff0
+  retrieved: true
+- type: source_file
+  path: cmd/kata-manager/pull/pull.go
+  blob_sha: 16c79a112a353dfe523b1b595afbd8b112020afe
+  retrieved: true

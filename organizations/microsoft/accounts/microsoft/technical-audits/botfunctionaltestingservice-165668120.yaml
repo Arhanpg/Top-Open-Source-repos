@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:10:04+00:00'
+evidence_fingerprint: 00cc883a372964ef53a20aa79c66d61e10a6814f50d8e3931c259fb9e82bcb29
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BotFunctionalTestingService
+  repository_id: 165668120
+  url: https://github.com/microsoft/BotFunctionalTestingService
+  description: A service for end-to-end (functional) testing of a bot. Programmatically simulate a user’s back-and-forth
+    conversation with a bot, to test whether the bot behaves as expected.
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-02T13:14:23Z'
+  stars: 19
+  readme_url: https://github.com/microsoft/BotFunctionalTestingService/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ec4d00ffdc59eb41e9edd05eb55644b84b50b5c6
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - app.js
+  - auth.js
+  - context.js
+  - directlineclient.js
+  repository_tree:
+    status: captured
+    sha: 0b8aa86cd3d0b2ac2fdc7d4a20f8f9a3af4bf053
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A service to enable functional testing of a Microsoft Bot Framework bot. A call to this service programmatically
+    simulates a user’s back-and-forth conversation with a bot, to test whether the bot behaves as expected.
+  why_used: A service for end-to-end (functional) testing of a bot. Programmatically simulate a user’s back-and-forth
+    conversation with a bot, to test whether the bot behaves as expected.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - applicationinsights
+    - axios
+    - body-parser
+    - chai
+    - deep-object-diff
+    - dotenv
+    - express
+    - sanitize-filename
+    - underscore
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app.js, auth.js, context.js,
+    directlineclient.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BotFunctionalTestingService/blob/master/README.md
+  path: README.md
+  blob_sha: ec4d00ffdc59eb41e9edd05eb55644b84b50b5c6
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 4888aff20a8b8823f08cf40d905f2ba5b9034b77
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 44720
+- type: Git tree
+  status: captured
+  sha: 0b8aa86cd3d0b2ac2fdc7d4a20f8f9a3af4bf053
+  truncated: false
+- type: source_file
+  path: app.js
+  blob_sha: f8dafa9511c1e0671241c30011bfde7fdb766c28
+  retrieved: true
+- type: source_file
+  path: auth.js
+  blob_sha: 8c6ee408f3baa350d7efe50c1ed6841f7491df30
+  retrieved: true
+- type: source_file
+  path: context.js
+  blob_sha: e22b2e6ad6d6303a96f472b829f496630113ffc5
+  retrieved: true
+- type: source_file
+  path: directlineclient.js
+  blob_sha: 6ae566dfefcd801c3c841ddcad5133a029415e82
+  retrieved: true

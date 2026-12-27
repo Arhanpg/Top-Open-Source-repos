@@ -1,0 +1,144 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:07:05+00:00'
+evidence_fingerprint: 61da7c7ec640289fe9906ad3795a3ceb4e9022bab94a5d266146563157498811
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/dataflow-video-analysis
+  repository_id: 314069969
+  url: https://github.com/GoogleCloudPlatform/dataflow-video-analysis
+  description: This repository contains the Video Analysis (VIA) Framework, a collection of Google Cloud services
+    that you can use to transcribe video.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-11-19T00:10:20Z'
+  stars: 6
+  readme_url: https://github.com/GoogleCloudPlatform/dataflow-video-analysis/blob/master/README.md
+  readme_path: README.md
+  readme_sha: cb8e5961dc60e5207047bc23cd7fbc77494d8036
+  manifest_paths:
+  - via-longrun-job-dataflow-extended/requirements.txt
+  - via-longrun-job-dataflow/requirements.txt
+  - via-longrun-job-function/package.json
+  - via-web/package.json
+  source_files_inspected:
+  - via-web/src/App.js
+  - via-web/src/index.js
+  - via-longrun-job-function/index.js
+  - via-web/src/Components/Video.js
+  repository_tree:
+    status: captured
+    sha: cee5ecadc6ca9cea1e56929d33c74ba5dddc6e8d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the Video Analysis (VIA) Framework, a collection of Google Cloud services that
+    you can use to transcribe video.
+  why_used: This repository contains the Video Analysis (VIA) Framework, a collection of Google Cloud services that
+    you can use to transcribe video.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Python
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@date-io/moment'
+    - '@elastic/app-search-javascript'
+    - '@elastic/react-search-ui'
+    - '@elastic/search-ui-app-search-connector'
+    - '@ffmpeg-installer/ffmpeg'
+    - '@google-cloud/pubsub'
+    - '@google-cloud/storage'
+    - '@google-cloud/video-intelligence'
+    - '@material-ui/core'
+    - '@material-ui/icons'
+    - '@material-ui/lab'
+    - bootstrap
+    - dangerously-set-html-content
+    - dateparser
+    - elastic_app_search
+    - fluent-ffmpeg
+    - google-api-python-client
+    - history
+    - material-ui-icons
+    - moment
+    - perfect-scrollbar
+    - react
+    - react-dom
+    - react-perfect-scrollbar
+    - react-router-dom
+    - react-scripts
+    - react-scrollbars-custom
+    - stopword
+    - uniqid
+    - video.js
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: via-web/src/App.js,
+    via-web/src/index.js, via-longrun-job-function/index.js, via-web/src/Components/Video.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/dataflow-video-analysis/blob/master/README.md
+  path: README.md
+  blob_sha: cb8e5961dc60e5207047bc23cd7fbc77494d8036
+  retrieved: true
+- type: manifest
+  path: via-longrun-job-dataflow-extended/requirements.txt
+  blob_sha: 268b5c42665b2f076c9a50121c07ca4d1bb9c35f
+  retrieved: true
+- type: manifest
+  path: via-longrun-job-dataflow/requirements.txt
+  blob_sha: 526a25916a569a7b0fb1bfbeb491cf29f93fad31
+  retrieved: true
+- type: manifest
+  path: via-longrun-job-function/package.json
+  blob_sha: 784da08626919c51e63d266a52e479a0ab7c21d8
+  retrieved: true
+- type: manifest
+  path: via-web/package.json
+  blob_sha: 777ebbdfc695f55dfd61e40e5a7f2157aa042586
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 29650
+    Python: 16189
+    HTML: 2183
+    CSS: 2048
+- type: Git tree
+  status: captured
+  sha: cee5ecadc6ca9cea1e56929d33c74ba5dddc6e8d
+  truncated: false
+- type: source_file
+  path: via-web/src/App.js
+  blob_sha: c5e800a7c92401afec7495dd1c17c0da7b068aec
+  retrieved: true
+- type: source_file
+  path: via-web/src/index.js
+  blob_sha: 254add3db3d585c3b6b447b44fc3e26e3e064c2b
+  retrieved: true
+- type: source_file
+  path: via-longrun-job-function/index.js
+  blob_sha: de695e7d407778cac83735aa3f868e1e33684e95
+  retrieved: true
+- type: source_file
+  path: via-web/src/Components/Video.js
+  blob_sha: 67d7119f9f9e7a096f656a54d6e3c2ada8917331
+  retrieved: true

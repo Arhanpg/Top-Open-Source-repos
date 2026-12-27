@@ -1,0 +1,139 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:13:33+00:00'
+evidence_fingerprint: 9e81d209de3196e346633b472a640f3dc799e81a0c0f2de257008b3ed4666089
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/node-essentials
+  repository_id: 278117471
+  url: https://github.com/MicrosoftDocs/node-essentials
+  description: MS Learn Node Essentials sample code
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-09T12:52:32Z'
+  stars: 117
+  readme_url: https://github.com/MicrosoftDocs/node-essentials/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1266f9e26d77ece25e173725dadbe7785ba1dfe5
+  manifest_paths:
+  - package.json
+  - async-iterators/package.json
+  - node-dependencies/package.json
+  - nodejs-debug/package.json
+  - nodejs-files/package.json
+  - nodejs-http/package.json
+  source_files_inspected:
+  - node-dependencies/3-exercise-package-json/src/index.js
+  - node-dependencies/3-final-solution-exercise-package-json/src/index.js
+  - test-with-jest/src/mock-function/index.ts
+  - test-with-node-testrunner/src/index.ts
+  repository_tree:
+    status: captured
+    sha: ff08dc29435fb906f6519bf618dde8e9ed68a95a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '--- page_type: sample name: Build JavaScript applications with Node.js languages: products: ---'
+  why_used: MS Learn Node Essentials sample code
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@azure/identity'
+    - '@azure/storage-blob'
+    - '@babel/eslint-parser'
+    - '@eslint/js'
+    - '@types/node'
+    - '@types/uuid'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - dotenv
+    - eslint
+    - eslint-config-airbnb-base
+    - eslint-config-prettier
+    - eslint-plugin-import
+    - eslint-plugin-jest
+    - eslint-plugin-prettier
+    - husky
+    - jest
+    - prettier
+    - typescript
+    - uuid
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: node-dependencies/3-exercise-package-json/src/index.js,
+    node-dependencies/3-final-solution-exercise-package-json/src/index.js, test-with-jest/src/mock-function/index.ts,
+    test-with-node-testrunner/src/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/node-essentials/blob/main/README.md
+  path: README.md
+  blob_sha: 1266f9e26d77ece25e173725dadbe7785ba1dfe5
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: e4529ab6a79c2d9cc3a3ca02ce50b41bd2152393
+  retrieved: true
+- type: manifest
+  path: async-iterators/package.json
+  blob_sha: 6b2b90815274339760511f47c2260b58640dca58
+  retrieved: true
+- type: manifest
+  path: node-dependencies/package.json
+  blob_sha: e7c484dee37485feb286191d5d7ff59127cd95f9
+  retrieved: true
+- type: manifest
+  path: nodejs-debug/package.json
+  blob_sha: c3aca0b4494e226d393a6bab50dbc3c9bfdc09af
+  retrieved: true
+- type: manifest
+  path: nodejs-files/package.json
+  blob_sha: 8061bc425b9ad666271ef6f49edefcad3a41b189
+  retrieved: true
+- type: manifest
+  path: nodejs-http/package.json
+  blob_sha: f597dad6f380053582335d5dc06031c0e3335a2c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 64349
+    JavaScript: 34630
+    Shell: 16714
+- type: Git tree
+  status: captured
+  sha: ff08dc29435fb906f6519bf618dde8e9ed68a95a
+  truncated: false
+- type: source_file
+  path: node-dependencies/3-exercise-package-json/src/index.js
+  blob_sha: 05746c99b539635723c106f55735c81103840461
+  retrieved: true
+- type: source_file
+  path: node-dependencies/3-final-solution-exercise-package-json/src/index.js
+  blob_sha: abf73f58fee30cd2feef56289a2b60d8a39644f3
+  retrieved: true
+- type: source_file
+  path: test-with-jest/src/mock-function/index.ts
+  blob_sha: 56f811f1c5a3932630e54042059d05b6200fb518
+  retrieved: true
+- type: source_file
+  path: test-with-node-testrunner/src/index.ts
+  blob_sha: caa628bee77afffcb32aafa4d0d1b5816e01c5d3
+  retrieved: true

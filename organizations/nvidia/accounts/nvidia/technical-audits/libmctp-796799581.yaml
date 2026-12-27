@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:14:53+00:00'
+evidence_fingerprint: 69bc3e96abc2ebc0075ab9ac5909ab0fd5a252dac725640255c64daa30af218a
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/libmctp
+  repository_id: 796799581
+  url: https://github.com/NVIDIA/libmctp
+  description: null
+  default_branch: develop
+  license_spdx: NOASSERTION
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-12-14T19:23:13Z'
+  stars: 11
+  readme_url: https://github.com/NVIDIA/libmctp/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: aff174cf5eb633d2515c4a93a64f6c7686dcf9f3
+  manifest_paths:
+  - CMakeLists.txt
+  - docs/bindings/Makefile
+  - tests/mctp-fuzzer/Dockerfile
+  - tests/drivers/aspeed_mctp/Makefile
+  - tests/drivers/smbus/Makefile
+  - tests/drivers/spidev/Makefile
+  source_files_inspected:
+  - alloc.c
+  - astlpc.c
+  - astpcie.c
+  - astpcie.h
+  repository_tree:
+    status: captured
+    sha: e8b7c458fa6f7b8d22123ded1762d59cf10442d3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'libmctp: Implementation of MCTP (DTMF DSP0236) =============================================='
+  why_used: 'libmctp: Implementation of MCTP (DTMF DSP0236) =============================================='
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Shell
+    - Meson
+    - Makefile
+    - Python
+    - Dockerfile
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: alloc.c, astlpc.c,
+    astpcie.c, astpcie.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/libmctp/blob/develop/README.md
+  path: README.md
+  blob_sha: aff174cf5eb633d2515c4a93a64f6c7686dcf9f3
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 10d4aec61c1dc6a0887c6ad515ad33e8c623e845
+  retrieved: true
+- type: manifest
+  path: docs/bindings/Makefile
+  blob_sha: cdf82b543ca4f3b8a4ef32dc0a4f4c9542b58827
+  retrieved: true
+- type: manifest
+  path: tests/mctp-fuzzer/Dockerfile
+  blob_sha: 34308a7df34879594c2b32f9af94de1b2cbfddca
+  retrieved: true
+- type: manifest
+  path: tests/drivers/aspeed_mctp/Makefile
+  blob_sha: 770424c35e3e31b7294d6e7e949d358dacce38dd
+  retrieved: true
+- type: manifest
+  path: tests/drivers/smbus/Makefile
+  blob_sha: 652192e0fdc9276d57eea07a98388a9961dd0f73
+  retrieved: true
+- type: manifest
+  path: tests/drivers/spidev/Makefile
+  blob_sha: 2fe91200e14f2eeaeba8b568d2c8221ca12e1596
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 1102481
+    Shell: 15727
+    Meson: 13676
+    Makefile: 4958
+    Python: 4717
+    Dockerfile: 3300
+    CMake: 1920
+- type: Git tree
+  status: captured
+  sha: e8b7c458fa6f7b8d22123ded1762d59cf10442d3
+  truncated: false
+- type: source_file
+  path: alloc.c
+  blob_sha: eef259322c361c3463824ed5cb433b2e1ebb8ce6
+  retrieved: true
+- type: source_file
+  path: astlpc.c
+  blob_sha: 731f1f8806390802d328cf1df3b1e86854afb333
+  retrieved: true
+- type: source_file
+  path: astpcie.c
+  blob_sha: 1f5adae121d01c60e8606c7251556a0bff3b583a
+  retrieved: true
+- type: source_file
+  path: astpcie.h
+  blob_sha: 353f80c9cb11d0536eb31cae4912d90c8474c6c9
+  retrieved: true

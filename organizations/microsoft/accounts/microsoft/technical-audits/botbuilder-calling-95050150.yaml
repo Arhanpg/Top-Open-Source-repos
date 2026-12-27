@@ -1,0 +1,135 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T23:51:01+00:00'
+evidence_fingerprint: 102c9a4dec5696b5df328a59ef7783538cd2f12e5c0819813098e5d1ced99832
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BotBuilder-Calling
+  repository_id: 95050150
+  url: https://github.com/microsoft/BotBuilder-Calling
+  description: An extension of BotBuilder that communicate with PMA platform to perform IVR actions
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-07-24T23:28:43Z'
+  stars: 10
+  readme_url: https://github.com/microsoft/BotBuilder-Calling/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 2e01ff39554a6ddafa0d734706b3a928fc2ad02d
+  manifest_paths:
+  - Node/package.json
+  - Node/calling/package.json
+  - Node/core/package.json
+  - CSharp/Library/Microsoft.Bot.Connector.NetFramework/package.json
+  source_files_inspected:
+  - Node/calling/lib/botbuilder.d.ts
+  - Node/calling/lib/botbuilder.js
+  - Node/calling/lib/bots/CallConnector.js
+  - Node/calling/lib/bots/Library.js
+  repository_tree:
+    status: captured
+    sha: f80c2945e75f0903d0bf70770b2b3f85d95ebb9b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Microsoft Bot Framework provides just what you need to build and connect intelligent bots that interact
+    naturally wherever your users are talking, from text/sms to Skype, Slack, Office 365 mail and other popular
+    services.
+  why_used: An extension of BotBuilder that communicate with PMA platform to perform IVR actions
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - JavaScript
+    - TypeScript
+    - CSS
+    - HTML
+    - Batchfile
+    - ASP
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/url-join'
+    - async
+    - base64url
+    - busboy
+    - chrono-node
+    - jsonwebtoken
+    - mocha
+    - ms-rest
+    - node-uuid
+    - promise
+    - request
+    - restify
+    - rsa-pem-from-mod-exp
+    - sprintf-js
+    - url-join
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Node/calling/lib/botbuilder.d.ts,
+    Node/calling/lib/botbuilder.js, Node/calling/lib/bots/CallConnector.js, Node/calling/lib/bots/Library.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BotBuilder-Calling/blob/master/README.md
+  path: README.md
+  blob_sha: 2e01ff39554a6ddafa0d734706b3a928fc2ad02d
+  retrieved: true
+- type: manifest
+  path: Node/package.json
+  blob_sha: d101db51a7534b25e41336163c9bd94d29a0382a
+  retrieved: true
+- type: manifest
+  path: Node/calling/package.json
+  blob_sha: 82b311a4755efec7d80e951636b453bf46a3162f
+  retrieved: true
+- type: manifest
+  path: Node/core/package.json
+  blob_sha: 1c6f711d8580d45f1c78bb40da5eef42a8a09d42
+  retrieved: true
+- type: manifest
+  path: CSharp/Library/Microsoft.Bot.Connector.NetFramework/package.json
+  blob_sha: c61b2deaae1e98280aeb432e47befdac7f893f78
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 2611148
+    JavaScript: 661842
+    TypeScript: 540312
+    CSS: 142330
+    HTML: 77912
+    Batchfile: 7763
+    ASP: 1938
+    PowerShell: 1121
+- type: Git tree
+  status: captured
+  sha: f80c2945e75f0903d0bf70770b2b3f85d95ebb9b
+  truncated: false
+- type: source_file
+  path: Node/calling/lib/botbuilder.d.ts
+  blob_sha: 808c544fd9061a5f8b0da6e3bd972c63c55a8ebe
+  retrieved: true
+- type: source_file
+  path: Node/calling/lib/botbuilder.js
+  blob_sha: 47df8f2053194ef001d46971189f09e542c6bdcc
+  retrieved: true
+- type: source_file
+  path: Node/calling/lib/bots/CallConnector.js
+  blob_sha: 1545c64bdb6af46b4bffdf2d05f6d8b1dfe45658
+  retrieved: true
+- type: source_file
+  path: Node/calling/lib/bots/Library.js
+  blob_sha: c903eaa309fc1c7633899b06ed5712c87838cc91
+  retrieved: true

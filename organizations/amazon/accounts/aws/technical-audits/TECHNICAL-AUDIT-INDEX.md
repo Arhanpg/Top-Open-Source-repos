@@ -1,10 +1,10 @@
 # Technical audits — aws
 
-Updated: 2026-12-26T19:26:28+00:00
+Updated: 2026-12-27T00:16:28+00:00
 
 ## Status counts
 
-- evidence_only: 428
+- evidence_only: 450
 - insufficient_evidence: 1
 - manual_reviewed: 12
 
@@ -445,9 +445,31 @@ Updated: 2026-12-26T19:26:28+00:00
 | eks-node-monitoring-agent-932448370 | evidence_only | [eks-node-monitoring-agent-932448370.md](eks-node-monitoring-agent-932448370.md) | [eks-node-monitoring-agent-932448370.yaml](eks-node-monitoring-agent-932448370.yaml) |
 | eks-pod-identity-agent-808319768 | evidence_only | [eks-pod-identity-agent-808319768.md](eks-pod-identity-agent-808319768.md) | [eks-pod-identity-agent-808319768.yaml](eks-pod-identity-agent-808319768.yaml) |
 | elastic-beanstalk-roadmap-220571312 | evidence_only | [elastic-beanstalk-roadmap-220571312.md](elastic-beanstalk-roadmap-220571312.md) | [elastic-beanstalk-roadmap-220571312.yaml](elastic-beanstalk-roadmap-220571312.yaml) |
+| elastic-load-balancing-tools-58948526 | evidence_only | [elastic-load-balancing-tools-58948526.md](elastic-load-balancing-tools-58948526.md) | [elastic-load-balancing-tools-58948526.yaml](elastic-load-balancing-tools-58948526.yaml) |
+| elb-doctor-574737441 | evidence_only | [elb-doctor-574737441.md](elb-doctor-574737441.md) | [elb-doctor-574737441.yaml](elb-doctor-574737441.yaml) |
+| elb-envoy-remote-infra-provider-1456146004 | evidence_only | [elb-envoy-remote-infra-provider-1456146004.md](elb-envoy-remote-infra-provider-1456146004.md) | [elb-envoy-remote-infra-provider-1456146004.yaml](elb-envoy-remote-infra-provider-1456146004.yaml) |
+| etcdadm-bootstrap-provider-489066890 | evidence_only | [etcdadm-bootstrap-provider-489066890.md](etcdadm-bootstrap-provider-489066890.md) | [etcdadm-bootstrap-provider-489066890.yaml](etcdadm-bootstrap-provider-489066890.yaml) |
+| etcdadm-controller-489067423 | evidence_only | [etcdadm-controller-489067423.md](etcdadm-controller-489067423.md) | [etcdadm-controller-489067423.yaml](etcdadm-controller-489067423.yaml) |
+| event-ruler-504597635 | evidence_only | [event-ruler-504597635.md](event-ruler-504597635.md) | [event-ruler-504597635.yaml](event-ruler-504597635.yaml) |
+| eventbridge-kafka-connector-639399316 | evidence_only | [eventbridge-kafka-connector-639399316.md](eventbridge-kafka-connector-639399316.md) | [eventbridge-kafka-connector-639399316.yaml](eventbridge-kafka-connector-639399316.yaml) |
+| fiat-extension-for-x402-1237043844 | evidence_only | [fiat-extension-for-x402-1237043844.md](fiat-extension-for-x402-1237043844.md) | [fiat-extension-for-x402-1237043844.yaml](fiat-extension-for-x402-1237043844.yaml) |
+| fiat-extension-for-x402-py-1302008736 | evidence_only | [fiat-extension-for-x402-py-1302008736.md](fiat-extension-for-x402-py-1302008736.md) | [fiat-extension-for-x402-py-1302008736.yaml](fiat-extension-for-x402-py-1302008736.yaml) |
+| firelens-datajet-467284573 | evidence_only | [firelens-datajet-467284573.md](firelens-datajet-467284573.md) | [firelens-datajet-467284573.yaml](firelens-datajet-467284573.yaml) |
 | fleet-provisioning-for-aws-iot-embedded-sdk-356429788 | evidence_only | [fleet-provisioning-for-aws-iot-embedded-sdk-356429788.md](fleet-provisioning-for-aws-iot-embedded-sdk-356429788.md) | [fleet-provisioning-for-aws-iot-embedded-sdk-356429788.yaml](fleet-provisioning-for-aws-iot-embedded-sdk-356429788.yaml) |
+| fmeval-696450099 | evidence_only | [fmeval-696450099.md](fmeval-696450099.md) | [fmeval-696450099.yaml](fmeval-696450099.yaml) |
+| git-remote-codecommit-126545859 | evidence_only | [git-remote-codecommit-126545859.md](git-remote-codecommit-126545859.md) | [git-remote-codecommit-126545859.yaml](git-remote-codecommit-126545859.yaml) |
 | github-171341606 | insufficient_evidence | [github-171341606.md](github-171341606.md) | [github-171341606.yaml](github-171341606.yaml) |
+| go-kafka-event-source-529953629 | evidence_only | [go-kafka-event-source-529953629.md](go-kafka-event-source-529953629.md) | [go-kafka-event-source-529953629.yaml](go-kafka-event-source-529953629.yaml) |
+| graph-explorer-558108873 | evidence_only | [graph-explorer-558108873.md](graph-explorer-558108873.md) | [graph-explorer-558108873.yaml](graph-explorer-558108873.yaml) |
+| graph-notebook-300449671 | evidence_only | [graph-notebook-300449671.md](graph-notebook-300449671.md) | [graph-notebook-300449671.yaml](graph-notebook-300449671.yaml) |
+| homebrew-aws-280013454 | evidence_only | [homebrew-aws-280013454.md](homebrew-aws-280013454.md) | [homebrew-aws-280013454.yaml](homebrew-aws-280013454.yaml) |
+| homebrew-tap-103301849 | evidence_only | [homebrew-tap-103301849.md](homebrew-tap-103301849.md) | [homebrew-tap-103301849.yaml](homebrew-tap-103301849.yaml) |
+| http-desync-guardian-283044183 | evidence_only | [http-desync-guardian-283044183.md](http-desync-guardian-283044183.md) | [http-desync-guardian-283044183.yaml](http-desync-guardian-283044183.yaml) |
+| industry-toolkit-823837429 | evidence_only | [industry-toolkit-823837429.md](industry-toolkit-823837429.md) | [industry-toolkit-823837429.yaml](industry-toolkit-823837429.yaml) |
+| integrations-on-dotnet-aspire-for-aws-882087438 | evidence_only | [integrations-on-dotnet-aspire-for-aws-882087438.md](integrations-on-dotnet-aspire-for-aws-882087438.md) | [integrations-on-dotnet-aspire-for-aws-882087438.yaml](integrations-on-dotnet-aspire-for-aws-882087438.yaml) |
 | interconnect-1021739901 | evidence_only | [interconnect-1021739901.md](interconnect-1021739901.md) | [interconnect-1021739901.yaml](interconnect-1021739901.yaml) |
+| iot-atlas-149206827 | evidence_only | [iot-atlas-149206827.md](iot-atlas-149206827.md) | [iot-atlas-149206827.yaml](iot-atlas-149206827.yaml) |
+| iot-expresslink-429275444 | evidence_only | [iot-expresslink-429275444.md](iot-expresslink-429275444.md) | [iot-expresslink-429275444.yaml](iot-expresslink-429275444.yaml) |
 | jobs-for-aws-iot-embedded-sdk-295881493 | evidence_only | [jobs-for-aws-iot-embedded-sdk-295881493.md](jobs-for-aws-iot-embedded-sdk-295881493.md) | [jobs-for-aws-iot-embedded-sdk-295881493.yaml](jobs-for-aws-iot-embedded-sdk-295881493.yaml) |
 | nitrotpm-tools-1046414684 | evidence_only | [nitrotpm-tools-1046414684.md](nitrotpm-tools-1046414684.md) | [nitrotpm-tools-1046414684.yaml](nitrotpm-tools-1046414684.yaml) |
 | sigv4-for-aws-iot-embedded-sdk-335474684 | evidence_only | [sigv4-for-aws-iot-embedded-sdk-335474684.md](sigv4-for-aws-iot-embedded-sdk-335474684.md) | [sigv4-for-aws-iot-embedded-sdk-335474684.yaml](sigv4-for-aws-iot-embedded-sdk-335474684.yaml) |

@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:11:08+00:00'
+evidence_fingerprint: b089fdedb84812c4ae91a3c6c1a6f87fb98fcca6d3c9c14c3afe99ad920f577e
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BrainCodes
+  repository_id: 1317702805
+  url: https://github.com/microsoft/BrainCodes
+  description: microsoft.github.io/BrainCodes
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T17:25:50Z'
+  stars: 6
+  readme_url: https://github.com/microsoft/BrainCodes/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d48c73757904773ea2c9648faf82b06ced03858a
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  source_files_inspected:
+  - braincodes/__init__.py
+  - braincodes/api.py
+  - braincodes/backbone.py
+  - braincodes/channels.py
+  repository_tree:
+    status: captured
+    sha: 697aca62f5adcd29228a6513a9b6e654187e20a6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A compact EEG foundation model that is composed of a BioCodec tokenizer and a series of factorized time/channel
+    transformer layers with rotary channel positional encoding. BrainCodes is pretrained with a masked-code objective
+    on HBN-EEG releases. This package ships the pretrained weights plus a usage API.
+  why_used: microsoft.github.io/BrainCodes
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - mne
+    - numpy
+    - pyyaml
+    - scipy
+    - torch
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: braincodes/__init__.py,
+    braincodes/api.py, braincodes/backbone.py, braincodes/channels.py'
+  setup_and_usage:
+  - 'Quickstart: from braincodes import BrainCodesModel'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BrainCodes/blob/main/README.md
+  path: README.md
+  blob_sha: d48c73757904773ea2c9648faf82b06ced03858a
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: a3bce61bf5b2bbe36f60c8daad466df88ab7ca42
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 89384c56d0aa28cc3df5a19292fe2f6c2848bf1a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 101031
+- type: Git tree
+  status: captured
+  sha: 697aca62f5adcd29228a6513a9b6e654187e20a6
+  truncated: false
+- type: source_file
+  path: braincodes/__init__.py
+  blob_sha: 2223cd6023d7dd189e7553bba32f63f8726515df
+  retrieved: true
+- type: source_file
+  path: braincodes/api.py
+  blob_sha: fb0d349e20760c2f45820c30dd1e8f0a5e71a8bf
+  retrieved: true
+- type: source_file
+  path: braincodes/backbone.py
+  blob_sha: 303f1f421062bf638bbad7e0e61f62be7c2a222c
+  retrieved: true
+- type: source_file
+  path: braincodes/channels.py
+  blob_sha: 917341862fd0c7c575a2797f646a28faf3f48b50
+  retrieved: true

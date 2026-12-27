@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T23:51:24+00:00'
+evidence_fingerprint: 104e3116618961b356f2ab029441e8eb5384b04730d227a6919f2e8f1239ba24
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/closure-compiler
+  repository_id: 18845024
+  url: https://github.com/google/closure-compiler
+  description: A JavaScript checker and optimizer.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-19T18:33:57Z'
+  stars: 7713
+  readme_url: https://github.com/google/closure-compiler/blob/master/README.md
+  readme_path: README.md
+  readme_sha: cab10cad7af0cb583065cfc02fdca83788dfb176
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - lib/base.js
+  - lib/goog.js
+  - lib/reflect.js
+  - src/com/google/debugging/sourcemap/Base64.java
+  repository_tree:
+    status: captured
+    sha: 33178453a13f289021c6fea61e5b93fc052e33b1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Closure Compiler is a tool for making JavaScript download and run faster. It is a true compiler for
+    JavaScript. Instead of compiling from a source language to machine code, it compiles from JavaScript to better
+    JavaScript. It parses your JavaScript, analyzes it, removes dead code and rewrites and minimizes what's left.
+    It also checks syntax, variable references, and types, and warns about common JavaScript pitfalls.
+  why_used: A JavaScript checker and optimizer.
+  core_features:
+  - name: Consult the FAQ to
+    description: Consult the FAQ to
+    evidence:
+    - README.md#Suggesting a feature
+  - name: Make sure someone hasn't requested the same thing. See the list of
+    description: Make sure someone hasn't requested the same thing. See the list of
+    evidence:
+    - README.md#Suggesting a feature
+  - name: Submit your request as an issue.
+    description: Submit your request as an issue.
+    evidence:
+    - README.md#Suggesting a feature
+  technology_stack:
+    languages:
+    - JavaScript
+    - Java
+    - Starlark
+    - Go Template
+    - Shell
+    - Python
+    - Smarty
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - closure-compiler-npm
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/base.js, lib/goog.js,
+    lib/reflect.js, src/com/google/debugging/sourcemap/Base64.java'
+  setup_and_usage:
+  - 'Getting Started: IMPORTANT: The NPM packages are not built and distributed by Google. They are an'
+  - 'Getting Started: Open Source contribution from ChadKillingsworth, who manages and builds them'
+  - 'Getting Started: from a separate repository at https://github.com/ChadKillingsworth/closure-compiler-npm.'
+  - 'Getting Started: The easiest way to install the compiler is with NPM or'
+  - 'Getting Started: yarn global add google-closure-compiler'
+  - 'Basic usage: The Closure Compiler has many options for reading input from a file, writing'
+  - 'Basic usage: output to a file, checking your code, and running optimizations. Here is a'
+  - 'Basic usage: simple example of compressing a JS program:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/closure-compiler/blob/master/README.md
+  path: README.md
+  blob_sha: cab10cad7af0cb583065cfc02fdca83788dfb176
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 80df7bf041d944b1d88b7a8e09da5b850ec851ae
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 26804216
+    Java: 23717460
+    Starlark: 30646
+    Go Template: 28906
+    Shell: 7358
+    Python: 6894
+    Smarty: 3134
+    HTML: 2029
+- type: Git tree
+  status: captured
+  sha: 33178453a13f289021c6fea61e5b93fc052e33b1
+  truncated: false
+- type: source_file
+  path: lib/base.js
+  blob_sha: cc5952de11331d60fe028d4f0fe607ccf6127853
+  retrieved: true
+- type: source_file
+  path: lib/goog.js
+  blob_sha: 7f24ac1e09173bb894bc70cf36b3914b8e69e1ff
+  retrieved: true
+- type: source_file
+  path: lib/reflect.js
+  blob_sha: 91d229a1097590bfb367e0920e49593974ee1c4c
+  retrieved: true
+- type: source_file
+  path: src/com/google/debugging/sourcemap/Base64.java
+  blob_sha: 95276a28882dd06f305f1f2693b5bcabcf92f6cd
+  retrieved: true

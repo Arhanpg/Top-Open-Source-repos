@@ -1,0 +1,129 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:00:12+00:00'
+evidence_fingerprint: 34f49df2a45bcbdfc07b764f9398df6db60ef1102e1ee93daa15cc4a40fdad13
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-ec2-compute-fleet-optimizer
+  repository_id: 462966525
+  url: https://github.com/aws-samples/amazon-ec2-compute-fleet-optimizer
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-03-14T06:02:27Z'
+  stars: 12
+  readme_url: https://github.com/aws-samples/amazon-ec2-compute-fleet-optimizer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5ab9a957833234277a739378838f041f6b7898f2
+  manifest_paths:
+  - frontend/package.json
+  - backend/function/getUploadUrl/package.json
+  source_files_inspected:
+  - backend/function/getUploadUrl/index.js
+  - frontend/src/aws-exports.js
+  - frontend/src/main.js
+  - frontend/src/router.js
+  repository_tree:
+    status: captured
+    sha: e1e118658fc1af098c16801926ab487dae47a0b5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: In this guide we'll go over the steps to launch the optimizer tool in your AWS environment. In its current
+    capability, the tool is mainly focused on utilizing Amazon's Graviton based EC2 instances as one of the ways
+    to try and optimize EC2 compute usage on AWS. Down the road, we plan to add more ways to save cost for AWS customers
+    running fleets of EC2.
+  why_used: In this guide we'll go over the steps to launch the optimizer tool in your AWS environment. In its current
+    capability, the tool is mainly focused on utilizing Amazon's Graviton based EC2 instances as one of the ways
+    to try and optimize EC2 compute usage on AWS. Down the road, we plan to add more ways to save cost for AWS customers
+    running fleets of EC2.
+  core_features: []
+  technology_stack:
+    languages:
+    - Vue
+    - Python
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-amplify/ui-vue'
+    - '@types/aws-lambda'
+    - '@vue/cli-plugin-babel'
+    - '@vue/cli-plugin-eslint'
+    - '@vue/cli-service'
+    - aws-amplify
+    - aws-api-gateway-client
+    - aws-sdk
+    - axios
+    - babel-eslint
+    - bootstrap-vue
+    - core-js
+    - eslint
+    - eslint-plugin-vue
+    - sass
+    - sass-loader
+    - uuid
+    - vue
+    - vue-cli-plugin-vuetify
+    - vue-router
+    - vue-template-compiler
+    - vuetify
+    - vuex
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: backend/function/getUploadUrl/index.js,
+    frontend/src/aws-exports.js, frontend/src/main.js, frontend/src/router.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-ec2-compute-fleet-optimizer/blob/main/README.md
+  path: README.md
+  blob_sha: 5ab9a957833234277a739378838f041f6b7898f2
+  retrieved: true
+- type: manifest
+  path: frontend/package.json
+  blob_sha: 271ebce60ea10d3b243606e2b5f5a67d1627db62
+  retrieved: true
+- type: manifest
+  path: backend/function/getUploadUrl/package.json
+  blob_sha: 5ece3d1910cbdcd0bf99d0bec3bad80146285138
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Vue: 45045
+    Python: 32442
+    JavaScript: 12433
+    HTML: 888
+- type: Git tree
+  status: captured
+  sha: e1e118658fc1af098c16801926ab487dae47a0b5
+  truncated: false
+- type: source_file
+  path: backend/function/getUploadUrl/index.js
+  blob_sha: 53ebd83976c2da7a99215bf605f10553e267002b
+  retrieved: true
+- type: source_file
+  path: frontend/src/aws-exports.js
+  blob_sha: 82babff0f8407415329a9c1e72e9907145c32bc4
+  retrieved: true
+- type: source_file
+  path: frontend/src/main.js
+  blob_sha: 99a486c088f931a35b2b20c708255dbdcab34995
+  retrieved: true
+- type: source_file
+  path: frontend/src/router.js
+  blob_sha: acc108676c678e6454ce0c10c8ffb08f261858a5
+  retrieved: true

@@ -1,0 +1,160 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:04:25+00:00'
+evidence_fingerprint: 502eedbd178bb2442db21b82b70df82e12b4ab70e5e06967a557b52645d24155
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/kokoro
+  repository_id: 1119562921
+  url: https://github.com/NVIDIA/kokoro
+  description: https://hf.co/hexgrad/Kokoro-82M
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-12-19T13:27:54Z'
+  stars: 10
+  readme_url: https://github.com/NVIDIA/kokoro/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 765dcc77ff656885225fd882d3e7c3c67545325b
+  manifest_paths:
+  - pyproject.toml
+  - demo/requirements.txt
+  - kokoro.js/package.json
+  - kokoro.js/demo/package.json
+  source_files_inspected:
+  - demo/app.py
+  - kokoro/__main__.py
+  - kokoro.js/demo/src/App.jsx
+  - kokoro.js/demo/src/main.jsx
+  repository_tree:
+    status: captured
+    sha: 79c1235ea2bdfaef782e3e6cdcd9552ebda909fc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: An inference library for Kokoro-82M. You can pip install kokoro.
+  why_used: https://hf.co/hexgrad/Kokoro-82M
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Python
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@eslint/js'
+    - '@huggingface/transformers'
+    - '@rollup/plugin-node-resolve'
+    - '@rollup/plugin-terser'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@vitejs/plugin-react'
+    - attr
+    - autoprefixer
+    - eslint
+    - eslint-plugin-react
+    - eslint-plugin-react-hooks
+    - eslint-plugin-react-refresh
+    - globals
+    - gradio
+    - huggingface_hub
+    - kokoro
+    - kokoro-js
+    - loguru
+    - misaki
+    - motion
+    - num2words
+    - numpy
+    - phonemizer
+    - pip
+    - postcss
+    - prettier
+    - react
+    - react-dom
+    - rollup
+    - spacy
+    - spacy-curated-transformers
+    - tailwindcss
+    - torch
+    - transformers
+    - typescript
+    - vite
+    - vitest
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: demo/app.py, kokoro/__main__.py,
+    kokoro.js/demo/src/App.jsx, kokoro.js/demo/src/main.jsx'
+  setup_and_usage:
+  - 'Usage: You can run this basic cell on Google Colab. Listen to samples.'
+  - 'Usage: !pip install -q kokoro>=0.9.4 soundfile'
+  - 'Usage: !apt-get -qq -y install espeak-ng > /dev/null 2>&1'
+  - 'Usage: from kokoro import KPipeline'
+  - 'Usage: from IPython.display import display, Audio'
+  - 'Usage: import soundfile as sf'
+  - 'Usage: pipeline = KPipeline(lang_code=''a'')'
+  - 'Usage: Kokoro is an open-weight TTS model with 82 million parameters. Despite its lightweight architecture,
+    it delivers comparable quality to larger models while being significantly faster and more cost-efficient. With
+    Apache-licensed weights, Kokoro can be deployed anywhere from production environments to personal projects.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/kokoro/blob/main/README.md
+  path: README.md
+  blob_sha: 765dcc77ff656885225fd882d3e7c3c67545325b
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: d3d3206ffee46084ad550e1dfca96ea58d05a807
+  retrieved: true
+- type: manifest
+  path: demo/requirements.txt
+  blob_sha: 3935de603016bcbf5bab83c7c0a46f7cef87a06a
+  retrieved: true
+- type: manifest
+  path: kokoro.js/package.json
+  blob_sha: 94372d1be5c93c70b651f5175028a963d312f640
+  retrieved: true
+- type: manifest
+  path: kokoro.js/demo/package.json
+  blob_sha: b9b2e946d8e32cce81c7fb659b4162eae1317f82
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 73624
+    Python: 67107
+    CSS: 1703
+    HTML: 373
+- type: Git tree
+  status: captured
+  sha: 79c1235ea2bdfaef782e3e6cdcd9552ebda909fc
+  truncated: false
+- type: source_file
+  path: demo/app.py
+  blob_sha: 08d53ad538cb3c2f542149182f9a4df496159fa3
+  retrieved: true
+- type: source_file
+  path: kokoro/__main__.py
+  blob_sha: 34ee21a3c3258013e4675be08f1dcb13e49bc4d7
+  retrieved: true
+- type: source_file
+  path: kokoro.js/demo/src/App.jsx
+  blob_sha: 14581baf300c981a7b4f78a5457cd986bae4ab86
+  retrieved: true
+- type: source_file
+  path: kokoro.js/demo/src/main.jsx
+  blob_sha: fdce2565dc94f4e24c3b1a3e4a3e7e65ccd10fe5
+  retrieved: true

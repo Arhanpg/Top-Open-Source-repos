@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:11:28+00:00'
+evidence_fingerprint: 797a46450eaedd6e4acd849bbe23e55336d69cb164d0c2626dfa47087cf1af81
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/cloud-print-connector
+  repository_id: 31638315
+  url: https://github.com/google/cloud-print-connector
+  description: Google Cloud Print Connector
+  default_branch: master
+  license_spdx: BSD-3-Clause
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-08-31T08:14:28Z'
+  stars: 760
+  readme_url: https://github.com/google/cloud-print-connector/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 0d1a3509db3f83625c811467334639c804cab434
+  manifest_paths: []
+  source_files_inspected:
+  - lib/backoff.go
+  - lib/backoff_test.go
+  - lib/concprintermap.go
+  - lib/config.go
+  repository_tree:
+    status: captured
+    sha: 8b5d6cc9320cfc68188b47313b6fea71acd7f298
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Note: After December 31, 2020, Google Cloud Print will no longer be supported. Learn more about your
+    migration options.**'
+  why_used: Google Cloud Print Connector
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - C
+    - Shell
+    - C++
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/backoff.go, lib/backoff_test.go,
+    lib/concprintermap.go, lib/config.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/cloud-print-connector/blob/master/README.md
+  path: README.md
+  blob_sha: 0d1a3509db3f83625c811467334639c804cab434
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 516074
+    C: 14774
+    Shell: 2079
+    C++: 1123
+- type: Git tree
+  status: captured
+  sha: 8b5d6cc9320cfc68188b47313b6fea71acd7f298
+  truncated: false
+- type: source_file
+  path: lib/backoff.go
+  blob_sha: e34bd54db91c983282df1517f168a56681fd381a
+  retrieved: true
+- type: source_file
+  path: lib/backoff_test.go
+  blob_sha: 5f0c09155090c4f0f5a027bbcc36f918ef1bacf4
+  retrieved: true
+- type: source_file
+  path: lib/concprintermap.go
+  blob_sha: 931b03280e7e0b581341ec3b95d92041247181f3
+  retrieved: true
+- type: source_file
+  path: lib/config.go
+  blob_sha: 69a5620b52599d13c612f5772a2911de5ba28554
+  retrieved: true

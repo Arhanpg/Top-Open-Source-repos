@@ -1,0 +1,145 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:01:48+00:00'
+evidence_fingerprint: 3b875cf66b29a6015e6fdb5e4dd5bac97206239c68550c0c6c82e66800fa289f
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BotFramework-DirectLineJS
+  repository_id: 79851706
+  url: https://github.com/microsoft/BotFramework-DirectLineJS
+  description: JavaScript client library for Microsoft Bot Framework's Direct Line protocol
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-09T10:43:05Z'
+  stars: 200
+  readme_url: https://github.com/microsoft/BotFramework-DirectLineJS/blob/master/README.md
+  readme_path: README.md
+  readme_sha: bc5cb152252c813b3cf9350c28bbbb5847dcf4ee
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/createDeferred.ts
+  - src/dedupeFilenames.spec.js
+  - src/dedupeFilenames.ts
+  - src/directLine.mock.ts
+  repository_tree:
+    status: captured
+    sha: 8dd5002a2d638a8245e1375949500cffcddb734a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Client library for the Microsoft Bot Framework _Direct Line_ protocol.
+  why_used: JavaScript client library for Microsoft Bot Framework's Direct Line protocol
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/cli'
+    - '@babel/core'
+    - '@babel/plugin-transform-runtime'
+    - '@babel/preset-env'
+    - '@babel/preset-typescript'
+    - '@babel/runtime'
+    - '@testing-library/dom'
+    - '@types/express'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/ws'
+    - babel-jest
+    - babel-loader
+    - babel-plugin-istanbul
+    - babel-plugin-transform-inline-environment-variables
+    - botframework-streaming
+    - buffer
+    - concurrently
+    - dotenv
+    - event-target-shim
+    - express
+    - get-port
+    - global-agent
+    - has-resolved
+    - http-proxy
+    - http-proxy-middleware
+    - jest
+    - jest-environment-jsdom
+    - jsdom
+    - jwt-decode
+    - nock
+    - on-error-resume-next
+    - path-to-regexp
+    - rimraf
+    - rxjs
+    - simple-update-in
+    - typescript
+    - url-search-params-polyfill
+    - webpack
+    - webpack-cli
+    - ws
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/createDeferred.ts,
+    src/dedupeFilenames.spec.js, src/dedupeFilenames.ts, src/directLine.mock.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Obtain security credentials for your bot:: 1. If you haven''t already, register your bot.'
+  - 'Obtain security credentials for your bot:: 2. Add a DirectLine (**not WebChat**) channel, and generate a Direct
+    Line Secret. Make sure Direct Line 3.0 is enabled.'
+  - 'Obtain security credentials for your bot:: 3. For testing you can use your Direct Line Secret as a security
+    token, but for production you will likely want to exchange that Secret for a Token as detailed in the Direct
+    Line documentation.'
+  - 'Reporting Security Issues: Security issues and bugs should be reported privately, via email, to the Microsoft
+    Security Response Center (MSRC) at secure@microsoft.com. You should receive a response within 24 hours. If for
+    some reason you do not, please follow up via email to ensure we received your original message. Further information,
+    including the MSRC PGP key, can be foun'
+  - 'Reporting Security Issues: Copyright (c) Microsoft Corporation. All rights reserved.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BotFramework-DirectLineJS/blob/master/README.md
+  path: README.md
+  blob_sha: bc5cb152252c813b3cf9350c28bbbb5847dcf4ee
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 885d9da020ee177ee2ac3f9ff3f587551986514b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 164005
+    JavaScript: 71412
+    HTML: 3514
+- type: Git tree
+  status: captured
+  sha: 8dd5002a2d638a8245e1375949500cffcddb734a
+  truncated: false
+- type: source_file
+  path: src/createDeferred.ts
+  blob_sha: cff5050b47a9c438161afe8264a2ade9b2e69df5
+  retrieved: true
+- type: source_file
+  path: src/dedupeFilenames.spec.js
+  blob_sha: 85f2456d2640b306b5e38a8bb3f11268c05c858f
+  retrieved: true
+- type: source_file
+  path: src/dedupeFilenames.ts
+  blob_sha: 3b8d8d60e67f8229001fdf2ad8bfdefb38481148
+  retrieved: true
+- type: source_file
+  path: src/directLine.mock.ts
+  blob_sha: fff353bde0b18ab5646e0db1c7a827391751c813
+  retrieved: true

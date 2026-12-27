@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:13:40+00:00'
+evidence_fingerprint: 79080ef71602fa9ab494c2d73a09fa7ba9d4d236cde38a2c6181335196db61e0
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/libglvnd
+  repository_id: 12420382
+  url: https://github.com/NVIDIA/libglvnd
+  description: The GL Vendor-Neutral Dispatch library
+  default_branch: master
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-17T14:24:20Z'
+  stars: 545
+  readme_url: https://github.com/NVIDIA/libglvnd/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 20309c9304bbe26e09e4fd15a5c3f852f0633293
+  manifest_paths: []
+  source_files_inspected:
+  - src/EGL/egl-symbol-check.sh
+  - src/EGL/egldispatchstubs.c
+  - src/EGL/egldispatchstubs.h
+  - src/EGL/libegl.c
+  repository_tree:
+    status: captured
+    sha: 628392b8a6225a71ddf2195470d8c95259a59bc4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'libglvnd: the GL Vendor-Neutral Dispatch library ================================================'
+  why_used: The GL Vendor-Neutral Dispatch library
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Meson
+    - Python
+    - Makefile
+    - M4
+    - C++
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/EGL/egl-symbol-check.sh,
+    src/EGL/egldispatchstubs.c, src/EGL/egldispatchstubs.h, src/EGL/libegl.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/libglvnd/blob/master/README.md
+  path: README.md
+  blob_sha: 20309c9304bbe26e09e4fd15a5c3f852f0633293
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 3192197
+    Meson: 52779
+    Python: 43631
+    Makefile: 36961
+    M4: 35055
+    C++: 19463
+    Shell: 6063
+- type: Git tree
+  status: captured
+  sha: 628392b8a6225a71ddf2195470d8c95259a59bc4
+  truncated: false
+- type: source_file
+  path: src/EGL/egl-symbol-check.sh
+  blob_sha: 35eb2acb180760f1fd52b659ad5feadc095492a7
+  retrieved: true
+- type: source_file
+  path: src/EGL/egldispatchstubs.c
+  blob_sha: 541fe8ed57253542d12bd38b45b5f4c0e9282e0a
+  retrieved: true
+- type: source_file
+  path: src/EGL/egldispatchstubs.h
+  blob_sha: 2bcf706119c95f3fa339036e5b7ecf2c2e4bdd2d
+  retrieved: true
+- type: source_file
+  path: src/EGL/libegl.c
+  blob_sha: 2a62f092ca2723cc42a38408423e6be789207391
+  retrieved: true

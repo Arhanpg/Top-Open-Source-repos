@@ -1,0 +1,131 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T23:55:01+00:00'
+evidence_fingerprint: 78f03997bf187ba7572a75a57ceddb413647e54d8f832e1e5b726ea0f80717e2
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/closure-library
+  repository_id: 12169108
+  url: https://github.com/google/closure-library
+  description: Google's common JavaScript library
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-08-01T20:51:28Z'
+  stars: 4882
+  readme_url: https://github.com/google/closure-library/blob/master/README.md
+  readme_path: README.md
+  readme_sha: caad76bee1b93fb2922516bb8eaa3b1d5be3461a
+  manifest_paths:
+  - package.json
+  - closure-deps/package.json
+  - scripts/release/package.json
+  source_files_inspected:
+  - closure-deps/index.js
+  - closure/goog/db/index.js
+  - closure-deps/lib/depfile.js
+  - closure-deps/lib/depgraph.js
+  repository_tree:
+    status: captured
+    sha: c38b3ae8f027583eaca81be9dccfe6683e3715fa
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '***Closure Library has been archived. We no longer see it as meeting the needs of modern JavaScript
+    development, and we recommend that users look for alternative solutions.***'
+  why_used: Google's common JavaScript library
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - Starlark
+    - CSS
+    - TypeScript
+    - Python
+    - Shell
+    - Emacs Lisp
+    frameworks_and_libraries: []
+    dependencies:
+    - '@octokit/rest'
+    - '@types/jasmine'
+    - '@types/node'
+    - '@types/semver'
+    - google-closure-deps
+    - google-closure-library
+    - http-server
+    - jasmine
+    - jasmine-diff
+    - minimatch
+    - parse5
+    - promises-aplus-tests
+    - semver
+    - simple-git
+    - ts-node
+    - typescript
+    - yargs
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: closure-deps/index.js,
+    closure/goog/db/index.js, closure-deps/lib/depfile.js, closure-deps/lib/depgraph.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/closure-library/blob/master/README.md
+  path: README.md
+  blob_sha: caad76bee1b93fb2922516bb8eaa3b1d5be3461a
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 7fae9364b85c7f323733700a16362d77f5484bf4
+  retrieved: true
+- type: manifest
+  path: closure-deps/package.json
+  blob_sha: 2b5f3d26f69c9c1350a87bca013a6c2d3d88ac58
+  retrieved: true
+- type: manifest
+  path: scripts/release/package.json
+  blob_sha: 692c059f7258104d2561ef9b1775657e60ba997b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 24394942
+    HTML: 799366
+    Starlark: 272367
+    CSS: 102391
+    TypeScript: 43095
+    Python: 22087
+    Shell: 10822
+    Emacs Lisp: 2400
+- type: Git tree
+  status: captured
+  sha: c38b3ae8f027583eaca81be9dccfe6683e3715fa
+  truncated: false
+- type: source_file
+  path: closure-deps/index.js
+  blob_sha: fb278295a94efca9e7d3e8a6d2c317e14eb4dddc
+  retrieved: true
+- type: source_file
+  path: closure/goog/db/index.js
+  blob_sha: d6eb1e23462610eedbb30b1a8b3d364b818c71e3
+  retrieved: true
+- type: source_file
+  path: closure-deps/lib/depfile.js
+  blob_sha: 03d4e16fa2674b1dcefd1a70bfdb58ff50ca2745
+  retrieved: true
+- type: source_file
+  path: closure-deps/lib/depgraph.js
+  blob_sha: 58000876de77b5e90d47e7722ece5a91fc93ca53
+  retrieved: true

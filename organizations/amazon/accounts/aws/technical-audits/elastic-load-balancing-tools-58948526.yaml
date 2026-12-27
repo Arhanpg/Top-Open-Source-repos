@@ -1,0 +1,121 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T23:50:28+00:00'
+evidence_fingerprint: a22da18a5fb5b823961ffebf9a37d8b0f6a46f3d596bfae36842a6cfd8489cf8
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/elastic-load-balancing-tools
+  repository_id: 58948526
+  url: https://github.com/aws/elastic-load-balancing-tools
+  description: AWS Elastic Load Balancing Tools
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-09T16:31:35Z'
+  stars: 291
+  readme_url: https://github.com/aws/elastic-load-balancing-tools/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 945331e1c5e98b41d9e636cd5c9b8d80804f8609
+  manifest_paths:
+  - log-analysis-elb-cdk-cf-template/requirements.txt
+  - proprot/pom.xml
+  source_files_inspected:
+  - log-analysis-elb-cdk-cf-template/app.py
+  - proprot/src/com/amazonaws/proprot/CRC32CInputStream.java
+  - proprot/src/com/amazonaws/proprot/CRC32COutputStream.java
+  - proprot/src/com/amazonaws/proprot/Generator.java
+  repository_tree:
+    status: captured
+    sha: 30bbfc78ccb78b272ac16d24951b2b9cdee838ff
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Elastic Load Balancing (ELB) automatically distributes incoming application traffic across Amazon EC2
+    instances,containers, or resources identified by IP addresses.
+  why_used: AWS Elastic Load Balancing Tools
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Python
+    - HTML
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - attrs
+    - aws-cdk-lib
+    - aws-cdk.aws-glue-alpha
+    - cattrs
+    - constructs
+    - exceptiongroup
+    - guava
+    - jsii
+    - maven-compiler-plugin
+    - maven-gpg-plugin
+    - maven-javadoc-plugin
+    - maven-source-plugin
+    - proprot
+    - publication
+    - python-dateutil
+    - six
+    - typeguard
+    - typing_extensions
+    build_and_package_tools:
+    - Maven project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: log-analysis-elb-cdk-cf-template/app.py,
+    proprot/src/com/amazonaws/proprot/CRC32CInputStream.java, proprot/src/com/amazonaws/proprot/CRC32COutputStream.java,
+    proprot/src/com/amazonaws/proprot/Generator.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/elastic-load-balancing-tools/blob/master/README.md
+  path: README.md
+  blob_sha: 945331e1c5e98b41d9e636cd5c9b8d80804f8609
+  retrieved: true
+- type: manifest
+  path: log-analysis-elb-cdk-cf-template/requirements.txt
+  blob_sha: 43df59bab02e9211bc16bc4b110123fee3ac90d6
+  retrieved: true
+- type: manifest
+  path: proprot/pom.xml
+  blob_sha: b41c0894da6bf3d4d04b9956b8bec82ae7252e9c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 149476
+    Python: 116782
+    HTML: 3213
+    Shell: 1242
+- type: Git tree
+  status: captured
+  sha: 30bbfc78ccb78b272ac16d24951b2b9cdee838ff
+  truncated: false
+- type: source_file
+  path: log-analysis-elb-cdk-cf-template/app.py
+  blob_sha: 02b993b2c4ef565388a3600fc2f3ff606a06a526
+  retrieved: true
+- type: source_file
+  path: proprot/src/com/amazonaws/proprot/CRC32CInputStream.java
+  blob_sha: 21bc216dea262c894921e995b549c28e37d856e1
+  retrieved: true
+- type: source_file
+  path: proprot/src/com/amazonaws/proprot/CRC32COutputStream.java
+  blob_sha: a56e92de6a611bef2d2642c1fd374b2eb79fa8ab
+  retrieved: true
+- type: source_file
+  path: proprot/src/com/amazonaws/proprot/Generator.java
+  blob_sha: 73256130b4a29293726bb58a0632234c0364c7d0
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-26T19:26:27+00:00
+Updated: 2026-12-27T00:16:48+00:00
 
 ## Status counts
 
-- evidence_only: 508
+- evidence_only: 531
 - insufficient_evidence: 6
 
 ## Repository dossiers
@@ -504,10 +504,33 @@ Updated: 2026-12-26T19:26:27+00:00
 | datacatalog-tag-engine-328757765 | evidence_only | [datacatalog-tag-engine-328757765.md](datacatalog-tag-engine-328757765.md) | [datacatalog-tag-engine-328757765.yaml](datacatalog-tag-engine-328757765.yaml) |
 | datacatalog-tag-history-296186264 | evidence_only | [datacatalog-tag-history-296186264.md](datacatalog-tag-history-296186264.md) | [datacatalog-tag-history-296186264.yaml](datacatalog-tag-history-296186264.yaml) |
 | datacatalog-templates-288255674 | evidence_only | [datacatalog-templates-288255674.md](datacatalog-templates-288255674.md) | [datacatalog-templates-288255674.yaml](datacatalog-templates-288255674.yaml) |
+| dataflow-contact-center-speech-analysis-264249159 | evidence_only | [dataflow-contact-center-speech-analysis-264249159.md](dataflow-contact-center-speech-analysis-264249159.md) | [dataflow-contact-center-speech-analysis-264249159.yaml](dataflow-contact-center-speech-analysis-264249159.yaml) |
+| dataflow-cookbook-558057765 | evidence_only | [dataflow-cookbook-558057765.md](dataflow-cookbook-558057765.md) | [dataflow-cookbook-558057765.yaml](dataflow-cookbook-558057765.yaml) |
+| dataflow-geobeam-336046016 | evidence_only | [dataflow-geobeam-336046016.md](dataflow-geobeam-336046016.md) | [dataflow-geobeam-336046016.yaml](dataflow-geobeam-336046016.yaml) |
+| dataflow-log-compression-874330336 | evidence_only | [dataflow-log-compression-874330336.md](dataflow-log-compression-874330336.md) | [dataflow-log-compression-874330336.yaml](dataflow-log-compression-874330336.yaml) |
+| dataflow-metrics-exporter-706781392 | evidence_only | [dataflow-metrics-exporter-706781392.md](dataflow-metrics-exporter-706781392.md) | [dataflow-metrics-exporter-706781392.yaml](dataflow-metrics-exporter-706781392.yaml) |
+| dataflow-opinion-analysis-90409110 | evidence_only | [dataflow-opinion-analysis-90409110.md](dataflow-opinion-analysis-90409110.md) | [dataflow-opinion-analysis-90409110.yaml](dataflow-opinion-analysis-90409110.yaml) |
+| dataflow-ordered-processing-719291828 | evidence_only | [dataflow-ordered-processing-719291828.md](dataflow-ordered-processing-719291828.md) | [dataflow-ordered-processing-719291828.yaml](dataflow-ordered-processing-719291828.yaml) |
+| dataflow-precipitation-pipeline-44138996 | evidence_only | [dataflow-precipitation-pipeline-44138996.md](dataflow-precipitation-pipeline-44138996.md) | [dataflow-precipitation-pipeline-44138996.yaml](dataflow-precipitation-pipeline-44138996.yaml) |
+| dataflow-prediction-example-81617574 | evidence_only | [dataflow-prediction-example-81617574.md](dataflow-prediction-example-81617574.md) | [dataflow-prediction-example-81617574.yaml](dataflow-prediction-example-81617574.yaml) |
+| dataflow-pubsub-dedup-202158542 | evidence_only | [dataflow-pubsub-dedup-202158542.md](dataflow-pubsub-dedup-202158542.md) | [dataflow-pubsub-dedup-202158542.yaml](dataflow-pubsub-dedup-202158542.yaml) |
+| dataflow-sample-applications-278225471 | evidence_only | [dataflow-sample-applications-278225471.md](dataflow-sample-applications-278225471.md) | [dataflow-sample-applications-278225471.yaml](dataflow-sample-applications-278225471.yaml) |
+| dataflow-solution-guides-803969540 | evidence_only | [dataflow-solution-guides-803969540.md](dataflow-solution-guides-803969540.md) | [dataflow-solution-guides-803969540.yaml](dataflow-solution-guides-803969540.yaml) |
+| dataflow-speech-redaction-333966549 | evidence_only | [dataflow-speech-redaction-333966549.md](dataflow-speech-redaction-333966549.md) | [dataflow-speech-redaction-333966549.yaml](dataflow-speech-redaction-333966549.yaml) |
+| dataflow-twitter-realtime-leaderboard-424915118 | evidence_only | [dataflow-twitter-realtime-leaderboard-424915118.md](dataflow-twitter-realtime-leaderboard-424915118.md) | [dataflow-twitter-realtime-leaderboard-424915118.yaml](dataflow-twitter-realtime-leaderboard-424915118.yaml) |
+| dataflow-video-analysis-314069969 | evidence_only | [dataflow-video-analysis-314069969.md](dataflow-video-analysis-314069969.md) | [dataflow-video-analysis-314069969.yaml](dataflow-video-analysis-314069969.yaml) |
+| dataflow-video-analytics-271614177 | evidence_only | [dataflow-video-analytics-271614177.md](dataflow-video-analytics-271614177.md) | [dataflow-video-analytics-271614177.yaml](dataflow-video-analytics-271614177.yaml) |
+| dataflow-vision-analytics-279625088 | evidence_only | [dataflow-vision-analytics-279625088.md](dataflow-vision-analytics-279625088.md) | [dataflow-vision-analytics-279625088.yaml](dataflow-vision-analytics-279625088.yaml) |
+| dataflow-zoomify-image-407166449 | evidence_only | [dataflow-zoomify-image-407166449.md](dataflow-zoomify-image-407166449.md) | [dataflow-zoomify-image-407166449.yaml](dataflow-zoomify-image-407166449.yaml) |
 | dataflowjavasdk-27503425 | evidence_only | [dataflowjavasdk-27503425.md](dataflowjavasdk-27503425.md) | [dataflowjavasdk-27503425.yaml](dataflowjavasdk-27503425.yaml) |
 | dataflowpythonsdk-52123243 | evidence_only | [dataflowpythonsdk-52123243.md](dataflowpythonsdk-52123243.md) | [dataflowpythonsdk-52123243.yaml](dataflowpythonsdk-52123243.yaml) |
+| dataflowruninference-731142873 | evidence_only | [dataflowruninference-731142873.md](dataflowruninference-731142873.md) | [dataflowruninference-731142873.yaml](dataflowruninference-731142873.yaml) |
 | dataflowsdk-examples-40148405 | evidence_only | [dataflowsdk-examples-40148405.md](dataflowsdk-examples-40148405.md) | [dataflowsdk-examples-40148405.yaml](dataflowsdk-examples-40148405.yaml) |
 | dataflowtemplates-120970441 | evidence_only | [dataflowtemplates-120970441.md](dataflowtemplates-120970441.md) | [dataflowtemplates-120970441.yaml](dataflowtemplates-120970441.yaml) |
+| dataflux-client-python-756501113 | evidence_only | [dataflux-client-python-756501113.md](dataflux-client-python-756501113.md) | [dataflux-client-python-756501113.yaml](dataflux-client-python-756501113.yaml) |
+| datalab-samples-56084496 | evidence_only | [datalab-samples-56084496.md](datalab-samples-56084496.md) | [datalab-samples-56084496.yaml](datalab-samples-56084496.yaml) |
+| datalake-modernization-workshops-564641821 | evidence_only | [datalake-modernization-workshops-564641821.md](datalake-modernization-workshops-564641821.md) | [datalake-modernization-workshops-564641821.yaml](datalake-modernization-workshops-564641821.yaml) |
+| datanucleus-appengine-50848325 | evidence_only | [datanucleus-appengine-50848325.md](datanucleus-appengine-50848325.md) | [datanucleus-appengine-50848325.yaml](datanucleus-appengine-50848325.yaml) |
 | diy-tools-238751362 | evidence_only | [diy-tools-238751362.md](diy-tools-238751362.md) | [diy-tools-238751362.yaml](diy-tools-238751362.yaml) |
 | ez-wsi-dicomweb-607867551 | evidence_only | [ez-wsi-dicomweb-607867551.md](ez-wsi-dicomweb-607867551.md) | [ez-wsi-dicomweb-607867551.yaml](ez-wsi-dicomweb-607867551.yaml) |
 | filestore-snapshot-scheduler-527922435 | evidence_only | [filestore-snapshot-scheduler-527922435.md](filestore-snapshot-scheduler-527922435.md) | [filestore-snapshot-scheduler-527922435.yaml](filestore-snapshot-scheduler-527922435.yaml) |

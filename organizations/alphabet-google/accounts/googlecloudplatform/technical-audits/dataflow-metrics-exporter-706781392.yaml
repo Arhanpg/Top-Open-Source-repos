@@ -1,0 +1,119 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T23:55:08+00:00'
+evidence_fingerprint: 15cc934f8945e7c352d06c91e9351fb7741791304ae593549376c2fb3e030119
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/dataflow-metrics-exporter
+  repository_id: 706781392
+  url: https://github.com/GoogleCloudPlatform/dataflow-metrics-exporter
+  description: CLI tool to collect dataflow resource & execution metrics and export  to either BigQuery or Google
+    Cloud Storage.  Tool will be useful to compare & visualize the metrics while benchmarking the dataflow pipelines
+    using various data formats, resource configurations etc
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-04-22T18:44:07Z'
+  stars: 3
+  readme_url: https://github.com/GoogleCloudPlatform/dataflow-metrics-exporter/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2cd7d2fb78021501c3c7b5a97c263df5bf79e3a4
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/google/cloud/dfmetrics/commands/Command.java
+  - src/main/java/com/google/cloud/dfmetrics/commands/CommandFactory.java
+  - src/main/java/com/google/cloud/dfmetrics/commands/MetricsFetcherCommand.java
+  - src/main/java/com/google/cloud/dfmetrics/commands/package-info.java
+  repository_tree:
+    status: captured
+    sha: 21a29e04250150ec40c22ec47d2f2c5ca0042620
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> Command line tool to fetch the dataflow job metrics, estimates job cost and stores the results in
+    the output store (i.e bigquery or file system)'
+  why_used: CLI tool to collect dataflow resource & execution metrics and export  to either BigQuery or Google Cloud
+    Storage.  Tool will be useful to compare & visualize the metrics while benchmarking the dataflow pipelines using
+    various data formats, resource configurations etc
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - auto-value
+    - checkstyle
+    - dataflow-metrics-exporter
+    - exec-maven-plugin
+    - failsafe
+    - google-api-services-dataflow
+    - google-cloud-bigquery
+    - google-cloud-dataflow
+    - google-cloud-monitoring
+    - google-cloud-storage
+    - hamcrest-core
+    - hamcrest-library
+    - jcommander
+    - junit
+    - libraries-bom
+    - maven-checkstyle-plugin
+    - maven-jar-plugin
+    - maven-shade-plugin
+    - mockito-core
+    - slf4j-api
+    - slf4j-simple
+    - spotless-maven-plugin
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/google/cloud/dfmetrics/commands/Command.java,
+    src/main/java/com/google/cloud/dfmetrics/commands/CommandFactory.java, src/main/java/com/google/cloud/dfmetrics/commands/MetricsFetcherCommand.java,
+    src/main/java/com/google/cloud/dfmetrics/commands/package-info.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/dataflow-metrics-exporter/blob/main/README.md
+  path: README.md
+  blob_sha: 2cd7d2fb78021501c3c7b5a97c263df5bf79e3a4
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: b76d915044b68d6975723b5729d842ebce2b5be8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 135130
+    Shell: 1200
+- type: Git tree
+  status: captured
+  sha: 21a29e04250150ec40c22ec47d2f2c5ca0042620
+  truncated: false
+- type: source_file
+  path: src/main/java/com/google/cloud/dfmetrics/commands/Command.java
+  blob_sha: 35c46ed48307fa59075fc0e21daf78343c6a25a2
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/cloud/dfmetrics/commands/CommandFactory.java
+  blob_sha: 1eac82f45c4edbcbf50459889373a4004189d632
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/cloud/dfmetrics/commands/MetricsFetcherCommand.java
+  blob_sha: cbaace7506e0037308568587e02aedea0710cba4
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/cloud/dfmetrics/commands/package-info.java
+  blob_sha: d9a4e43f9ee34d05c032aac01f577a4ecbdd2bf8
+  retrieved: true

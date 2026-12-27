@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T23:53:24+00:00'
+evidence_fingerprint: e94c12afff9629dd2bfd189c7302f63c0b957246f698ece1a987ddfacb40a929
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BotBuilder-RealTimeMediaCalling
+  repository_id: 90401742
+  url: https://github.com/microsoft/BotBuilder-RealTimeMediaCalling
+  description: BotBuilder-RealTimeMediaCalling extends the  BotBuilder to enable bots to engage in Skype audio-video
+    calling. It provides real-time, programmable access to the voice, video, and screen sharing streams of a Skype
+    call. The bot is a direct participant in a Skype 1:1 call.
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-07T21:35:37Z'
+  stars: 87
+  readme_url: https://github.com/microsoft/BotBuilder-RealTimeMediaCalling/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 1dccd5a076b14c483346ebcfbc9c35ce8a9fb2fd
+  manifest_paths: []
+  source_files_inspected:
+  - Library/Microsoft.Bot.Builder.RealTimeMediaCalling/Events/AnswerAppHostedMediaOutcomeEvent.cs
+  - Library/Microsoft.Bot.Builder.RealTimeMediaCalling/Events/RealTimeMediaIncomingCallEvent.cs
+  - Library/Microsoft.Bot.Builder.RealTimeMediaCalling/Events/RealTimeMediaWorkflowValidationOutcomeEvent.cs
+  - Library/Microsoft.Bot.Builder.RealTimeMediaCalling/IRealTimeMediaCall.cs
+  repository_tree:
+    status: captured
+    sha: f37fb56d48a81804217249535843920535bdf1aa
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Real-Time Media Platform for Bots adds a new dimension to how bots can interact with users by enabling
+    real-time voice, video and screen sharing modalities. This provides the capability to build compelling and interactive
+    entertainment, educational, and assistance bots. Users communicate with real-time media bots using Skype.
+  why_used: BotBuilder-RealTimeMediaCalling extends the  BotBuilder to enable bots to engage in Skype audio-video
+    calling. It provides real-time, programmable access to the voice, video, and screen sharing streams of a Skype
+    call. The bot is a direct participant in a Skype 1:1 call.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Library/Microsoft.Bot.Builder.RealTimeMediaCalling/Events/AnswerAppHostedMediaOutcomeEvent.cs,
+    Library/Microsoft.Bot.Builder.RealTimeMediaCalling/Events/RealTimeMediaIncomingCallEvent.cs, Library/Microsoft.Bot.Builder.RealTimeMediaCalling/Events/RealTimeMediaWorkflowValidationOutcomeEvent.cs,
+    Library/Microsoft.Bot.Builder.RealTimeMediaCalling/IRealTimeMediaCall.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BotBuilder-RealTimeMediaCalling/blob/master/README.md
+  path: README.md
+  blob_sha: 1dccd5a076b14c483346ebcfbc9c35ce8a9fb2fd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 138579
+    Batchfile: 731
+- type: Git tree
+  status: captured
+  sha: f37fb56d48a81804217249535843920535bdf1aa
+  truncated: false
+- type: source_file
+  path: Library/Microsoft.Bot.Builder.RealTimeMediaCalling/Events/AnswerAppHostedMediaOutcomeEvent.cs
+  blob_sha: d03ca42d11916b1b9c1bc4a056bb868df84e6d1f
+  retrieved: true
+- type: source_file
+  path: Library/Microsoft.Bot.Builder.RealTimeMediaCalling/Events/RealTimeMediaIncomingCallEvent.cs
+  blob_sha: 3c32b4ba4bee4f416771d68673aa74648d25dae3
+  retrieved: true
+- type: source_file
+  path: Library/Microsoft.Bot.Builder.RealTimeMediaCalling/Events/RealTimeMediaWorkflowValidationOutcomeEvent.cs
+  blob_sha: d2551be39a4de5d67288e0a8e6fd44550060cc7c
+  retrieved: true
+- type: source_file
+  path: Library/Microsoft.Bot.Builder.RealTimeMediaCalling/IRealTimeMediaCall.cs
+  blob_sha: 82dcc19965f2c313d68125812306940f15dffbd1
+  retrieved: true

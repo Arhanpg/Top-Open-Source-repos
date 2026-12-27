@@ -1,0 +1,176 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T23:51:32+00:00'
+evidence_fingerprint: 3af4213fe7785ab89fcaa97937085bd2f3932205a62a85dc39c7f3b425408709
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/dataflow-cookbook
+  repository_id: 558057765
+  url: https://github.com/GoogleCloudPlatform/dataflow-cookbook
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-11-19T20:05:57Z'
+  stars: 148
+  readme_url: https://github.com/GoogleCloudPlatform/dataflow-cookbook/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9b8ff5d19301bf745c4b6f4d023c1da17c29ed6b
+  manifest_paths:
+  - Java/pom.xml
+  - Python/Makefile
+  - Python/pyproject.toml
+  - Python/requirements.txt
+  source_files_inspected:
+  - Java/src/main/java/advanced/CustomWindows.java
+  - Java/src/main/java/advanced/StatefulDoFn.java
+  - Java/src/main/java/advanced/TimerDoFn.java
+  - Java/src/main/java/basics/coGroupByKey.java
+  repository_tree:
+    status: captured
+    sha: e81770e3c39b7f62e62ed5331d5a8b6272d2aaac
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The goal of the cookbook is to provide ready-to-launch and selfcontained pipelines so that creating new
+    pipelines becomes easier. The examples in the cookbook are the most common use cases when using Dataflow.
+  why_used: The goal of the cookbook is to provide ready-to-launch and selfcontained pipelines so that creating
+    new pipelines becomes easier. The examples in the cookbook are the most common use cases when using Dataflow.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Python
+    - Scala
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - ${flink.artifact.name}
+    - apache-beam
+    - auto-service
+    - avro
+    - beam-runners-direct-java
+    - beam-runners-google-cloud-dataflow-java
+    - beam-runners-jet
+    - beam-runners-portability-java
+    - beam-runners-samza
+    - beam-runners-spark
+    - beam-sdks-java-core
+    - beam-sdks-java-extensions-avro
+    - beam-sdks-java-extensions-google-cloud-platform-core
+    - beam-sdks-java-extensions-sql
+    - beam-sdks-java-extensions-sql-datacatalog
+    - beam-sdks-java-extensions-sql-zetasql
+    - beam-sdks-java-google-cloud-platform-bom
+    - beam-sdks-java-io-csv
+    - beam-sdks-java-io-google-cloud-platform
+    - beam-sdks-java-io-hadoop-file-system
+    - beam-sdks-java-io-jdbc
+    - beam-sdks-java-io-json
+    - beam-sdks-java-io-mongodb
+    - beam-sdks-java-io-parquet
+    - dataflow-cookbook
+    - exec-maven-plugin
+    - google-api-client
+    - google-api-services-bigquery
+    - google-api-services-pubsub
+    - google-http-client
+    - grpc-netty
+    - guava-jdk5
+    - hadoop-client
+    - hadoop-common
+    - hamcrest-all
+    - hamcrest-core
+    - hamcrest-library
+    - jackson-module-scala_2.11
+    - jdk.tools
+    - jdk8
+    - joda-time
+    - json
+    - jul-to-slf4j
+    - junit
+    - kafka-clients
+    - maven-compiler-plugin
+    - maven-jar-plugin
+    - maven-shade-plugin
+    - maven-surefire-plugin
+    - mockito-core
+    - mongo-java-driver
+    - mysql-connector-java
+    - mysql-socket-factory-connector-j-8
+    - nemo-compiler-frontend-beam
+    - netty-handler
+    - postgresql
+    - protobuf-lite
+    - slf4j-api
+    - slf4j-jdk14
+    - slf4j-log4j12
+    - spark-streaming_2.11
+    - surefire-junit47
+    build_and_package_tools:
+    - Maven project manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Java/src/main/java/advanced/CustomWindows.java,
+    Java/src/main/java/advanced/StatefulDoFn.java, Java/src/main/java/advanced/TimerDoFn.java, Java/src/main/java/basics/coGroupByKey.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/dataflow-cookbook/blob/main/README.md
+  path: README.md
+  blob_sha: 9b8ff5d19301bf745c4b6f4d023c1da17c29ed6b
+  retrieved: true
+- type: manifest
+  path: Java/pom.xml
+  blob_sha: 1eec8933c1f0fcca5eefab423df52a9df26776ae
+  retrieved: true
+- type: manifest
+  path: Python/Makefile
+  blob_sha: b5c8d6eb72115bf59ae48e4426b160aca7b626ae
+  retrieved: true
+- type: manifest
+  path: Python/pyproject.toml
+  blob_sha: 4dc175164cb6af99764c62f9bd750b266f19972a
+  retrieved: true
+- type: manifest
+  path: Python/requirements.txt
+  blob_sha: e8c978a7eeb67b19337f19da9e96d7de886bebb0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 398183
+    Python: 215257
+    Scala: 88972
+    Makefile: 2252
+- type: Git tree
+  status: captured
+  sha: e81770e3c39b7f62e62ed5331d5a8b6272d2aaac
+  truncated: false
+- type: source_file
+  path: Java/src/main/java/advanced/CustomWindows.java
+  blob_sha: efe8965118581fef4ffb1287455eadc78c7af0b9
+  retrieved: true
+- type: source_file
+  path: Java/src/main/java/advanced/StatefulDoFn.java
+  blob_sha: 1b5aac32f4201204fb3547738aecd92e914c7f0e
+  retrieved: true
+- type: source_file
+  path: Java/src/main/java/advanced/TimerDoFn.java
+  blob_sha: ec00a6c123448f27e8a6dbc9c2d5cf5afcec737a
+  retrieved: true
+- type: source_file
+  path: Java/src/main/java/basics/coGroupByKey.java
+  blob_sha: d7aa06f3c5a549e42e645c4433c4b651396143a6
+  retrieved: true

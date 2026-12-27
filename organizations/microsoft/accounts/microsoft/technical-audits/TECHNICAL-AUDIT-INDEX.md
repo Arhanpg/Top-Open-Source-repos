@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-26T19:26:16+00:00
+Updated: 2026-12-27T00:16:31+00:00
 
 ## Status counts
 
-- evidence_only: 486
+- evidence_only: 508
 - insufficient_evidence: 1
 - manual_reviewed: 3
 
@@ -493,7 +493,29 @@ Updated: 2026-12-26T19:26:16+00:00
 | bootorl-610595775 | evidence_only | [bootorl-610595775.md](bootorl-610595775.md) | [bootorl-610595775.yaml](bootorl-610595775.yaml) |
 | bosquelanguage-174774052 | evidence_only | [bosquelanguage-174774052.md](bosquelanguage-174774052.md) | [bosquelanguage-174774052.yaml](bosquelanguage-174774052.yaml) |
 | botbuilder-azure-73223862 | evidence_only | [botbuilder-azure-73223862.md](botbuilder-azure-73223862.md) | [botbuilder-azure-73223862.yaml](botbuilder-azure-73223862.yaml) |
+| botbuilder-calling-95050150 | evidence_only | [botbuilder-calling-95050150.md](botbuilder-calling-95050150.md) | [botbuilder-calling-95050150.yaml](botbuilder-calling-95050150.yaml) |
+| botbuilder-cognitiveservices-71955305 | evidence_only | [botbuilder-cognitiveservices-71955305.md](botbuilder-cognitiveservices-71955305.md) | [botbuilder-cognitiveservices-71955305.yaml](botbuilder-cognitiveservices-71955305.yaml) |
+| botbuilder-realtimemediacalling-90401742 | evidence_only | [botbuilder-realtimemediacalling-90401742.md](botbuilder-realtimemediacalling-90401742.md) | [botbuilder-realtimemediacalling-90401742.yaml](botbuilder-realtimemediacalling-90401742.yaml) |
+| botbuilder-samples-68730444 | evidence_only | [botbuilder-samples-68730444.md](botbuilder-samples-68730444.md) | [botbuilder-samples-68730444.yaml](botbuilder-samples-68730444.yaml) |
+| botbuilder-v3-148844296 | evidence_only | [botbuilder-v3-148844296.md](botbuilder-v3-148844296.md) | [botbuilder-v3-148844296.yaml](botbuilder-v3-148844296.yaml) |
+| botframework-blogsamples-84265564 | evidence_only | [botframework-blogsamples-84265564.md](botframework-blogsamples-84265564.md) | [botframework-blogsamples-84265564.yaml](botframework-blogsamples-84265564.yaml) |
+| botframework-composer-170615717 | evidence_only | [botframework-composer-170615717.md](botframework-composer-170615717.md) | [botframework-composer-170615717.yaml](botframework-composer-170615717.yaml) |
+| botframework-composer-nightlies-260320146 | evidence_only | [botframework-composer-nightlies-260320146.md](botframework-composer-nightlies-260320146.md) | [botframework-composer-nightlies-260320146.yaml](botframework-composer-nightlies-260320146.yaml) |
+| botframework-directline-dotnet-151857854 | evidence_only | [botframework-directline-dotnet-151857854.md](botframework-directline-dotnet-151857854.md) | [botframework-directline-dotnet-151857854.yaml](botframework-directline-dotnet-151857854.yaml) |
+| botframework-directlinejs-79851706 | evidence_only | [botframework-directlinejs-79851706.md](botframework-directlinejs-79851706.md) | [botframework-directlinejs-79851706.yaml](botframework-directlinejs-79851706.yaml) |
+| botframework-emulator-73518607 | evidence_only | [botframework-emulator-73518607.md](botframework-emulator-73518607.md) | [botframework-emulator-73518607.yaml](botframework-emulator-73518607.yaml) |
+| botframework-functionaltests-238794308 | evidence_only | [botframework-functionaltests-238794308.md](botframework-functionaltests-238794308.md) | [botframework-functionaltests-238794308.yaml](botframework-functionaltests-238794308.yaml) |
+| botframework-hubot-81234149 | evidence_only | [botframework-hubot-81234149.md](botframework-hubot-81234149.md) | [botframework-hubot-81234149.yaml](botframework-hubot-81234149.yaml) |
+| botframework-services-149488900 | evidence_only | [botframework-services-149488900.md](botframework-services-149488900.md) | [botframework-services-149488900.yaml](botframework-services-149488900.yaml) |
+| botframework-webchat-62843932 | evidence_only | [botframework-webchat-62843932.md](botframework-webchat-62843932.md) | [botframework-webchat-62843932.yaml](botframework-webchat-62843932.yaml) |
+| botframework-wechat-212155929 | evidence_only | [botframework-wechat-212155929.md](botframework-wechat-212155929.md) | [botframework-wechat-212155929.yaml](botframework-wechat-212155929.yaml) |
+| botfunctionaltestingservice-165668120 | evidence_only | [botfunctionaltestingservice-165668120.md](botfunctionaltestingservice-165668120.md) | [botfunctionaltestingservice-165668120.yaml](botfunctionaltestingservice-165668120.yaml) |
 | bperf-66505813 | evidence_only | [bperf-66505813.md](bperf-66505813.md) | [bperf-66505813.yaml](bperf-66505813.yaml) |
+| braincodes-1317702805 | evidence_only | [braincodes-1317702805.md](braincodes-1317702805.md) | [braincodes-1317702805.yaml](braincodes-1317702805.yaml) |
+| breve-claro-627110460 | evidence_only | [breve-claro-627110460.md](breve-claro-627110460.md) | [breve-claro-627110460.yaml](breve-claro-627110460.yaml) |
+| bridgetower-504373905 | evidence_only | [bridgetower-504373905.md](bridgetower-504373905.md) | [bridgetower-504373905.yaml](bridgetower-504373905.yaml) |
+| briefcase-196644308 | evidence_only | [briefcase-196644308.md](briefcase-196644308.md) | [briefcase-196644308.yaml](briefcase-196644308.yaml) |
+| bringing-old-photos-back-to-life-274594200 | evidence_only | [bringing-old-photos-back-to-life-274594200.md](bringing-old-photos-back-to-life-274594200.md) | [bringing-old-photos-back-to-life-274594200.yaml](bringing-old-photos-back-to-life-274594200.yaml) |
 | brk142-finetuning-example-800185116 | evidence_only | [brk142-finetuning-example-800185116.md](brk142-finetuning-example-800185116.md) | [brk142-finetuning-example-800185116.yaml](brk142-finetuning-example-800185116.yaml) |
 | bst-960566787 | evidence_only | [bst-960566787.md](bst-960566787.md) | [bst-960566787.yaml](bst-960566787.yaml) |
 | build25-lab331-972083267 | evidence_only | [build25-lab331-972083267.md](build25-lab331-972083267.md) | [build25-lab331-972083267.yaml](build25-lab331-972083267.yaml) |

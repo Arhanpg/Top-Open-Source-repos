@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-26T19:26:22+00:00
+Updated: 2026-12-27T00:16:35+00:00
 
 ## Status counts
 
-- evidence_only: 528
+- evidence_only: 550
 
 ## Repository dossiers
 
@@ -456,6 +456,28 @@ Updated: 2026-12-26T19:26:22+00:00
 | amazon-dynamodb-table-to-global-table-cfn-715831376 | evidence_only | [amazon-dynamodb-table-to-global-table-cfn-715831376.md](amazon-dynamodb-table-to-global-table-cfn-715831376.md) | [amazon-dynamodb-table-to-global-table-cfn-715831376.yaml](amazon-dynamodb-table-to-global-table-cfn-715831376.yaml) |
 | amazon-dynamodb-transaction-framework-614008763 | evidence_only | [amazon-dynamodb-transaction-framework-614008763.md](amazon-dynamodb-transaction-framework-614008763.md) | [amazon-dynamodb-transaction-framework-614008763.yaml](amazon-dynamodb-transaction-framework-614008763.yaml) |
 | amazon-ebs-default-encryption-431127945 | evidence_only | [amazon-ebs-default-encryption-431127945.md](amazon-ebs-default-encryption-431127945.md) | [amazon-ebs-default-encryption-431127945.yaml](amazon-ebs-default-encryption-431127945.yaml) |
+| amazon-ebs-migration-utility-351872836 | evidence_only | [amazon-ebs-migration-utility-351872836.md](amazon-ebs-migration-utility-351872836.md) | [amazon-ebs-migration-utility-351872836.yaml](amazon-ebs-migration-utility-351872836.yaml) |
+| amazon-ebs-snapshot-tier-evaluator-538330763 | evidence_only | [amazon-ebs-snapshot-tier-evaluator-538330763.md](amazon-ebs-snapshot-tier-evaluator-538330763.md) | [amazon-ebs-snapshot-tier-evaluator-538330763.yaml](amazon-ebs-snapshot-tier-evaluator-538330763.yaml) |
+| amazon-ec2-ami-billing-report-636768332 | evidence_only | [amazon-ec2-ami-billing-report-636768332.md](amazon-ec2-ami-billing-report-636768332.md) | [amazon-ec2-ami-billing-report-636768332.yaml](amazon-ec2-ami-billing-report-636768332.yaml) |
+| amazon-ec2-auto-scaling-azure-pipelines-agents-668395952 | evidence_only | [amazon-ec2-auto-scaling-azure-pipelines-agents-668395952.md](amazon-ec2-auto-scaling-azure-pipelines-agents-668395952.md) | [amazon-ec2-auto-scaling-azure-pipelines-agents-668395952.yaml](amazon-ec2-auto-scaling-azure-pipelines-agents-668395952.yaml) |
+| amazon-ec2-auto-scaling-group-examples-353089723 | evidence_only | [amazon-ec2-auto-scaling-group-examples-353089723.md](amazon-ec2-auto-scaling-group-examples-353089723.md) | [amazon-ec2-auto-scaling-group-examples-353089723.yaml](amazon-ec2-auto-scaling-group-examples-353089723.yaml) |
+| amazon-ec2-auto-scaling-windows-best-practices-738284634 | evidence_only | [amazon-ec2-auto-scaling-windows-best-practices-738284634.md](amazon-ec2-auto-scaling-windows-best-practices-738284634.md) | [amazon-ec2-auto-scaling-windows-best-practices-738284634.yaml](amazon-ec2-auto-scaling-windows-best-practices-738284634.yaml) |
+| amazon-ec2-aws-security-hub-event-monitoring-325777724 | evidence_only | [amazon-ec2-aws-security-hub-event-monitoring-325777724.md](amazon-ec2-aws-security-hub-event-monitoring-325777724.md) | [amazon-ec2-aws-security-hub-event-monitoring-325777724.yaml](amazon-ec2-aws-security-hub-event-monitoring-325777724.yaml) |
+| amazon-ec2-cloudwatch-alarms-sls-441449465 | evidence_only | [amazon-ec2-cloudwatch-alarms-sls-441449465.md](amazon-ec2-cloudwatch-alarms-sls-441449465.md) | [amazon-ec2-cloudwatch-alarms-sls-441449465.yaml](amazon-ec2-cloudwatch-alarms-sls-441449465.yaml) |
+| amazon-ec2-compute-fleet-optimizer-462966525 | evidence_only | [amazon-ec2-compute-fleet-optimizer-462966525.md](amazon-ec2-compute-fleet-optimizer-462966525.md) | [amazon-ec2-compute-fleet-optimizer-462966525.yaml](amazon-ec2-compute-fleet-optimizer-462966525.yaml) |
+| amazon-ec2-demo-with-node-express-315334554 | evidence_only | [amazon-ec2-demo-with-node-express-315334554.md](amazon-ec2-demo-with-node-express-315334554.md) | [amazon-ec2-demo-with-node-express-315334554.yaml](amazon-ec2-demo-with-node-express-315334554.yaml) |
+| amazon-ec2-gitlab-runner-440303269 | evidence_only | [amazon-ec2-gitlab-runner-440303269.md](amazon-ec2-gitlab-runner-440303269.md) | [amazon-ec2-gitlab-runner-440303269.yaml](amazon-ec2-gitlab-runner-440303269.yaml) |
+| amazon-ec2-global-dashboard-196250259 | evidence_only | [amazon-ec2-global-dashboard-196250259.md](amazon-ec2-global-dashboard-196250259.md) | [amazon-ec2-global-dashboard-196250259.yaml](amazon-ec2-global-dashboard-196250259.yaml) |
+| amazon-ec2-hpc-automation-samples-228691108 | evidence_only | [amazon-ec2-hpc-automation-samples-228691108.md](amazon-ec2-hpc-automation-samples-228691108.md) | [amazon-ec2-hpc-automation-samples-228691108.yaml](amazon-ec2-hpc-automation-samples-228691108.yaml) |
+| amazon-ec2-image-builder-samples-243119883 | evidence_only | [amazon-ec2-image-builder-samples-243119883.md](amazon-ec2-image-builder-samples-243119883.md) | [amazon-ec2-image-builder-samples-243119883.yaml](amazon-ec2-image-builder-samples-243119883.yaml) |
+| amazon-ec2-image-builder-workshop-379188138 | evidence_only | [amazon-ec2-image-builder-workshop-379188138.md](amazon-ec2-image-builder-workshop-379188138.md) | [amazon-ec2-image-builder-workshop-379188138.yaml](amazon-ec2-image-builder-workshop-379188138.yaml) |
+| amazon-ec2-instance-type-upgrade-scheduler-366934705 | evidence_only | [amazon-ec2-instance-type-upgrade-scheduler-366934705.md](amazon-ec2-instance-type-upgrade-scheduler-366934705.md) | [amazon-ec2-instance-type-upgrade-scheduler-366934705.yaml](amazon-ec2-instance-type-upgrade-scheduler-366934705.yaml) |
+| amazon-ec2-mac-getting-started-367185679 | evidence_only | [amazon-ec2-mac-getting-started-367185679.md](amazon-ec2-mac-getting-started-367185679.md) | [amazon-ec2-mac-getting-started-367185679.yaml](amazon-ec2-mac-getting-started-367185679.yaml) |
+| amazon-ec2-mac-instance-jenkins-agent-362750733 | evidence_only | [amazon-ec2-mac-instance-jenkins-agent-362750733.md](amazon-ec2-mac-instance-jenkins-agent-362750733.md) | [amazon-ec2-mac-instance-jenkins-agent-362750733.yaml](amazon-ec2-mac-instance-jenkins-agent-362750733.yaml) |
+| amazon-ec2-mac-jamf-autoenrollment-534474645 | evidence_only | [amazon-ec2-mac-jamf-autoenrollment-534474645.md](amazon-ec2-mac-jamf-autoenrollment-534474645.md) | [amazon-ec2-mac-jamf-autoenrollment-534474645.yaml](amazon-ec2-mac-jamf-autoenrollment-534474645.yaml) |
+| amazon-ec2-mac-mdm-enrollment-automation-692162739 | evidence_only | [amazon-ec2-mac-mdm-enrollment-automation-692162739.md](amazon-ec2-mac-mdm-enrollment-automation-692162739.md) | [amazon-ec2-mac-mdm-enrollment-automation-692162739.yaml](amazon-ec2-mac-mdm-enrollment-automation-692162739.yaml) |
+| amazon-ec2-monitoring-with-prometheus-759786651 | evidence_only | [amazon-ec2-monitoring-with-prometheus-759786651.md](amazon-ec2-monitoring-with-prometheus-759786651.md) | [amazon-ec2-monitoring-with-prometheus-759786651.yaml](amazon-ec2-monitoring-with-prometheus-759786651.yaml) |
+| amazon-ec2-mssql-workshop-182835309 | evidence_only | [amazon-ec2-mssql-workshop-182835309.md](amazon-ec2-mssql-workshop-182835309.md) | [amazon-ec2-mssql-workshop-182835309.yaml](amazon-ec2-mssql-workshop-182835309.yaml) |
 | amazon-eks-pod-logs-to-cloudtrail-lake-801303781 | evidence_only | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md) | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml) |
 | amazon-prometheus-bedrock-agent-example-842113150 | evidence_only | [amazon-prometheus-bedrock-agent-example-842113150.md](amazon-prometheus-bedrock-agent-example-842113150.md) | [amazon-prometheus-bedrock-agent-example-842113150.yaml](amazon-prometheus-bedrock-agent-example-842113150.yaml) |
 | amazon-s3-cache-with-amazon-elasticache-redis-175710154 | evidence_only | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.md](amazon-s3-cache-with-amazon-elasticache-redis-175710154.md) | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml](amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml) |

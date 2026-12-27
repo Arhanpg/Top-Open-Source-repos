@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T23:52:45+00:00'
+evidence_fingerprint: 856aa6631b8febc7dcfd92d547fa09d08fcc85268580efecf6f4136f4d638633
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/dataflow-geobeam
+  repository_id: 336046016
+  url: https://github.com/GoogleCloudPlatform/dataflow-geobeam
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-04T14:43:46Z'
+  stars: 87
+  readme_url: https://github.com/GoogleCloudPlatform/dataflow-geobeam/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1b79100f66a876c0b1d504c5b7b96e7c354a6ddf
+  manifest_paths:
+  - Dockerfile
+  - Makefile
+  - setup.py
+  - docs/Dockerfile
+  - docs/Makefile
+  source_files_inspected:
+  - geobeam/__init__.py
+  - geobeam/fn.py
+  - geobeam/io.py
+  - geobeam/util.py
+  repository_tree:
+    status: captured
+    sha: ccb69acbc63d839928b389cc004075172e4958fb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: geobeam adds GIS capabilities to your Apache Beam pipelines.
+  why_used: geobeam adds GIS capabilities to your Apache Beam pipelines.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Dockerfile
+    - HCL
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: geobeam/__init__.py,
+    geobeam/fn.py, geobeam/io.py, geobeam/util.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/dataflow-geobeam/blob/main/README.md
+  path: README.md
+  blob_sha: 1b79100f66a876c0b1d504c5b7b96e7c354a6ddf
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 98165feaa18445c7cbeca76e2c9bc5f901eedddb
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: a65ab340e9bc22baeff246d09e1394d904867f3e
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 05e0d68bc4aeecc09b6882dea27db9ae74836353
+  retrieved: true
+- type: manifest
+  path: docs/Dockerfile
+  blob_sha: a792a6a571dc4f7cbdda282174d9fef3d1252024
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: d4bb2cbb9eddb1bb1b4f366623044af8e4830919
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 77261
+    Dockerfile: 3907
+    HCL: 2158
+    Makefile: 903
+- type: Git tree
+  status: captured
+  sha: ccb69acbc63d839928b389cc004075172e4958fb
+  truncated: false
+- type: source_file
+  path: geobeam/__init__.py
+  blob_sha: 5ad6a19cccdd57e167d5a00e826aa8c1c6472973
+  retrieved: true
+- type: source_file
+  path: geobeam/fn.py
+  blob_sha: fc6669ad7fc3efd2c30edb6d6c996fa9d4771d22
+  retrieved: true
+- type: source_file
+  path: geobeam/io.py
+  blob_sha: 881fc2f50389b35ba347a8a61e1260e3b4d9f953
+  retrieved: true
+- type: source_file
+  path: geobeam/util.py
+  blob_sha: 73c729685fe32fea46d5be9a6300a29d12f20c65
+  retrieved: true

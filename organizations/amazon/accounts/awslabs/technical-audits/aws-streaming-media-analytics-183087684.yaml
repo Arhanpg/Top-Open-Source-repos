@@ -1,0 +1,136 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:02:45+00:00'
+evidence_fingerprint: 70a8b6a5622dbb9d09c0752576aff32f9bf6aba1640e24616c86f2b7c0cd6460
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-streaming-media-analytics
+  repository_id: 183087684
+  url: https://github.com/awslabs/aws-streaming-media-analytics
+  description: AWS Streaming Media Analytics is a serverless end-to-end solution for analyzing the video streaming
+    experience
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-16T06:03:53Z'
+  stars: 40
+  readme_url: https://github.com/awslabs/aws-streaming-media-analytics/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e5f6ebce04d44ea64159c2708f8e44ab50030299
+  manifest_paths:
+  - Dockerfile
+  - lambda-functions/activeuser-appsync-function/package.json
+  - lambda-functions/add-partition-function/package.json
+  - lambda-functions/cloudfront-logs-processor-function/requirements.txt
+  - lambda-functions/deploy-function/package.json
+  - lambda-functions/fastly-logs-processor-function/requirements.txt
+  source_files_inspected:
+  - web/reactplayer/src/App.js
+  - web/reactplayer/src/index.js
+  - lambda-functions/activeuser-appsync-function/index.js
+  - lambda-functions/add-partition-function/index.js
+  repository_tree:
+    status: captured
+    sha: bd3d7792bd385a838b35d95def4efb56e73a3e72
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**15 May 2024: AWS Streaming Media Analytics is no longer maintained or supported due to updates in
+    best practices for this workload. This repository will soon be archived**'
+  why_used: AWS Streaming Media Analytics is a serverless end-to-end solution for analyzing the video streaming
+    experience
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - CSS
+    - Python
+    - HTML
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - adm-zip
+    - aws-sdk
+    - boto3
+    - es6-promise
+    - generate-password
+    - isomorphic-fetch
+    - mime
+    - ua_parser
+    - user_agents
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: web/reactplayer/src/App.js,
+    web/reactplayer/src/index.js, lambda-functions/activeuser-appsync-function/index.js, lambda-functions/add-partition-function/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-streaming-media-analytics/blob/master/README.md
+  path: README.md
+  blob_sha: e5f6ebce04d44ea64159c2708f8e44ab50030299
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: f9f20a791debe2152edd2270ed35cf7ce822fe80
+  retrieved: true
+- type: manifest
+  path: lambda-functions/activeuser-appsync-function/package.json
+  blob_sha: 4b2d4557dd79fd318ebdf38ad67e93ccd740e5ef
+  retrieved: true
+- type: manifest
+  path: lambda-functions/add-partition-function/package.json
+  blob_sha: cd8f4a40e3418083392509060ead848605d3bd63
+  retrieved: true
+- type: manifest
+  path: lambda-functions/cloudfront-logs-processor-function/requirements.txt
+  blob_sha: 4bce02caaa9f5326e8807fd8df0a414100096517
+  retrieved: true
+- type: manifest
+  path: lambda-functions/deploy-function/package.json
+  blob_sha: a06191b2fce4627b4d6929df8552cf4be963d845
+  retrieved: true
+- type: manifest
+  path: lambda-functions/fastly-logs-processor-function/requirements.txt
+  blob_sha: da8c8f0a2ef63434d4931f6af6ea00c727a6bc3a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 76807
+    CSS: 46547
+    Python: 8724
+    HTML: 4740
+    Dockerfile: 444
+- type: Git tree
+  status: captured
+  sha: bd3d7792bd385a838b35d95def4efb56e73a3e72
+  truncated: false
+- type: source_file
+  path: web/reactplayer/src/App.js
+  blob_sha: 566560841d9d562815e25c4a00180b3d15a6e66e
+  retrieved: true
+- type: source_file
+  path: web/reactplayer/src/index.js
+  blob_sha: fae3e3500cf003c76f0065ffd12df759c9ccb6aa
+  retrieved: true
+- type: source_file
+  path: lambda-functions/activeuser-appsync-function/index.js
+  blob_sha: 34835c9f326b921667a19834e2189cbb2498fcb2
+  retrieved: true
+- type: source_file
+  path: lambda-functions/add-partition-function/index.js
+  blob_sha: 281cc87c797060adc703a0b71a8279ed45607cc9
+  retrieved: true

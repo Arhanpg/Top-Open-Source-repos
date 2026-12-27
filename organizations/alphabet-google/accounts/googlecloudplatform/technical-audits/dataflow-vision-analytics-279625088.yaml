@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:09:24+00:00'
+evidence_fingerprint: f4048a16665dbe05525f5f95103debbba76b608618f6eea4699ba096a7b5eef0
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/dataflow-vision-analytics
+  repository_id: 279625088
+  url: https://github.com/GoogleCloudPlatform/dataflow-vision-analytics
+  description: Vision analytics solution using Dataflow and Vision AI
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-04T11:55:41Z'
+  stars: 16
+  readme_url: https://github.com/GoogleCloudPlatform/dataflow-vision-analytics/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c22d749f411c362257718bdacc9d4d6d366bf969
+  manifest_paths:
+  - build.gradle
+  source_files_inspected:
+  - src/main/java/com/google/solutions/ml/api/vision/AnnotateImagesDoFn.java
+  - src/main/java/com/google/solutions/ml/api/vision/AnnotateImagesSimulatorDoFn.java
+  - src/main/java/com/google/solutions/ml/api/vision/BatchRequestsTransform.java
+  - src/main/java/com/google/solutions/ml/api/vision/BigQueryConstants.java
+  repository_tree:
+    status: captured
+    sha: 3614bcbcbb5318c7c58e243f9fdffb9fec2c9a33
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo contains a reference implementation to derive insights from image files stored in a Google
+    Storage bucket. The goal is to provide an easy-to-use automated solution by using Dataflow and Vision API.
+  why_used: Vision analytics solution using Dataflow and Vision AI
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/google/solutions/ml/api/vision/AnnotateImagesDoFn.java,
+    src/main/java/com/google/solutions/ml/api/vision/AnnotateImagesSimulatorDoFn.java, src/main/java/com/google/solutions/ml/api/vision/BatchRequestsTransform.java,
+    src/main/java/com/google/solutions/ml/api/vision/BigQueryConstants.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/dataflow-vision-analytics/blob/master/README.md
+  path: README.md
+  blob_sha: c22d749f411c362257718bdacc9d4d6d366bf969
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 35df1326829cf1a576f58e25683f58bb7cef10b8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 97968
+- type: Git tree
+  status: captured
+  sha: 3614bcbcbb5318c7c58e243f9fdffb9fec2c9a33
+  truncated: false
+- type: source_file
+  path: src/main/java/com/google/solutions/ml/api/vision/AnnotateImagesDoFn.java
+  blob_sha: fafde9c44b01d47d9edf6538bdbbcb0216c51156
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/solutions/ml/api/vision/AnnotateImagesSimulatorDoFn.java
+  blob_sha: c92210f8b782793620839a85fe5ca6e57f1f3cb2
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/solutions/ml/api/vision/BatchRequestsTransform.java
+  blob_sha: 536e22ace3c1670520d09edbf053b6bb95948668
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/solutions/ml/api/vision/BigQueryConstants.java
+  blob_sha: 5599cfa42ecddc5df3de8b5ae5fe85c4c2e8f81f
+  retrieved: true

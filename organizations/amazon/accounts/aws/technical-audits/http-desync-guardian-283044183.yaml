@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:10:40+00:00'
+evidence_fingerprint: 571176a6d3f65d35ce8511c627482e6bdaa7696ed5b208f30e3b312352773734
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/http-desync-guardian
+  repository_id: 283044183
+  url: https://github.com/aws/http-desync-guardian
+  description: 'Analyze HTTP requests to minimize risks of HTTP Desync attacks (precursor for HTTP request smuggling/splitting). '
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-09T01:23:00Z'
+  stars: 272
+  readme_url: https://github.com/aws/http-desync-guardian/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e62ac48883118dfbadeb6e3259cf906347e9e5bd
+  manifest_paths:
+  - Cargo.toml
+  source_files_inspected:
+  - src/lib.rs
+  - src/http_token_utils.rs
+  - src/metrics.rs
+  - src/raw_request_parser.rs
+  repository_tree:
+    status: captured
+    sha: 193c6c1c4d2353329cf36fe2f189dbda40a4500b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Overview ========
+  why_used: Analyze HTTP requests to minimize risks of HTTP Desync attacks (precursor for HTTP request smuggling/splitting).
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - C
+    frameworks_and_libraries: []
+    dependencies:
+    - criterion
+    - lazy_static
+    - smallvec
+    - strum
+    - strum_macros
+    - yaml-rust
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/lib.rs, src/http_token_utils.rs,
+    src/metrics.rs, src/raw_request_parser.rs'
+  setup_and_usage: []
+  limitations:
+  - 'Security issue notifications: If you discover a potential security issue in http_desync_guardian we ask that
+    you notify'
+  - 'Security issue notifications: AWS Security via our vulnerability reporting page. Please do **not** create a
+    public github issue.'
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/http-desync-guardian/blob/main/README.md
+  path: README.md
+  blob_sha: e62ac48883118dfbadeb6e3259cf906347e9e5bd
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: 9643ae804f356b93006cb62634900bcb0606ecd4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 217472
+    C: 34683
+- type: Git tree
+  status: captured
+  sha: 193c6c1c4d2353329cf36fe2f189dbda40a4500b
+  truncated: false
+- type: source_file
+  path: src/lib.rs
+  blob_sha: c463122d471a593e7fbe145d051ba38355290902
+  retrieved: true
+- type: source_file
+  path: src/http_token_utils.rs
+  blob_sha: 2ed1b56a7b9bca12a518a4e36a3884a0049d716a
+  retrieved: true
+- type: source_file
+  path: src/metrics.rs
+  blob_sha: a52a18ed44d53aa2cd817d77628d83b7d08b48e2
+  retrieved: true
+- type: source_file
+  path: src/raw_request_parser.rs
+  blob_sha: 6621653bd1d872fca6e386de3976bd5312344c89
+  retrieved: true

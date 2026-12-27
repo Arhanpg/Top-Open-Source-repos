@@ -1,0 +1,183 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T23:55:49+00:00'
+evidence_fingerprint: 246f6ad67996d8aa9c6aecd00eca119d7fe490a659ce427c11218bc50db676a8
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BotBuilder-V3
+  repository_id: 148844296
+  url: https://github.com/microsoft/BotBuilder-V3
+  description: Microsoft Bot Builder V3 SDK for Microsoft Bot Framework
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-07-07T00:48:23Z'
+  stars: 54
+  readme_url: https://github.com/microsoft/BotBuilder-V3/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4173707865f1af54876e6cc88ca2ceae5c4b354e
+  manifest_paths:
+  - Node/package.json
+  - Azure/Node/package.json
+  - Cognitive Services/Node/package.json
+  - Node/calling/package.json
+  - Node/core/package.json
+  - Node/Generator/package.json
+  source_files_inspected:
+  - Node/core/skills-validator/lib/index.js
+  - Node/core/skills-validator/src/index.ts
+  - Node/Generator/generators/app/index.js
+  - Node/Generator/generators/app/templates/app.js
+  repository_tree:
+    status: captured
+    sha: 318a9e8b2231aa0aa472f0bf4414d1df49531bb2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Microsoft Bot Framework SDK V4 was released in September 2018, and since then we have shipped a few dot-release
+    improvements. As announced previously, the V3 SDK is being retired with final long-term support ending on December
+    31st, 2019. Accordingly, there will be no more development in this repo. **Existing V3 bot workloads will continue
+    to run without interruption. We have no plans to disrupt any running workloads**.
+  why_used: Microsoft Bot Builder V3 SDK for Microsoft Bot Framework
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - JavaScript
+    - TypeScript
+    - CSS
+    - Handlebars
+    - HTML
+    - Batchfile
+    - PowerShell
+    - ASP.NET
+    - Pug
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/async'
+    - '@types/clone-deep'
+    - '@types/documentdb'
+    - '@types/express'
+    - '@types/form-data'
+    - '@types/jsonwebtoken'
+    - '@types/node'
+    - '@types/promise'
+    - '@types/request'
+    - '@types/sprintf-js'
+    - '@types/tedious'
+    - '@types/url-join'
+    - async
+    - azure-storage
+    - base64url
+    - bluebird
+    - botbuilder
+    - busboy
+    - chalk
+    - chrono-node
+    - clone-deep
+    - documentdb
+    - eslint
+    - eslint-config-xo-space
+    - html-entities
+    - jest
+    - jest-cli
+    - jsonwebtoken
+    - lodash
+    - mocha
+    - node-uuid
+    - npm-run-all
+    - promise
+    - request
+    - restify
+    - rsa-pem-from-mod-exp
+    - schema-inspector
+    - sinon
+    - sprintf-js
+    - tedious
+    - typescript
+    - url-join
+    - yeoman-assert
+    - yeoman-generator
+    - yeoman-test
+    - yosay
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Node/core/skills-validator/lib/index.js,
+    Node/core/skills-validator/src/index.ts, Node/Generator/generators/app/index.js, Node/Generator/generators/app/templates/app.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BotBuilder-V3/blob/main/README.md
+  path: README.md
+  blob_sha: 4173707865f1af54876e6cc88ca2ceae5c4b354e
+  retrieved: true
+- type: manifest
+  path: Node/package.json
+  blob_sha: c571579faef492f19e32a28770e0c1fd860b4536
+  retrieved: true
+- type: manifest
+  path: Azure/Node/package.json
+  blob_sha: 655dd78efba4805a06d63510dae86aa3255621b3
+  retrieved: true
+- type: manifest
+  path: Cognitive Services/Node/package.json
+  blob_sha: 8273dee7e3f136c700cf9ceb071f5e7781390628
+  retrieved: true
+- type: manifest
+  path: Node/calling/package.json
+  blob_sha: 58f34fc9c0b5f5ddf459fabd80b3009d2f5a787e
+  retrieved: true
+- type: manifest
+  path: Node/core/package.json
+  blob_sha: 76cabff445d93b11d54365f02a4440314232a219
+  retrieved: true
+- type: manifest
+  path: Node/Generator/package.json
+  blob_sha: 93d50746324e800cfbd577cb30cccc8d7e20b83e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 3797095
+    JavaScript: 949151
+    TypeScript: 716846
+    CSS: 216589
+    Handlebars: 99099
+    HTML: 23620
+    Batchfile: 12861
+    PowerShell: 5333
+    ASP.NET: 4131
+    Pug: 1375
+    Shell: 262
+- type: Git tree
+  status: captured
+  sha: 318a9e8b2231aa0aa472f0bf4414d1df49531bb2
+  truncated: false
+- type: source_file
+  path: Node/core/skills-validator/lib/index.js
+  blob_sha: 715c64b67e4959c76e6199d435e838d128892338
+  retrieved: true
+- type: source_file
+  path: Node/core/skills-validator/src/index.ts
+  blob_sha: e1a65730a8a8f051f0da5e16c08ac25218a8a9c6
+  retrieved: true
+- type: source_file
+  path: Node/Generator/generators/app/index.js
+  blob_sha: 3465cddb3685060ae8297ed6fc8149a979730556
+  retrieved: true
+- type: source_file
+  path: Node/Generator/generators/app/templates/app.js
+  blob_sha: 95539c14f73be894acc258ffc3832a6aad677ff9
+  retrieved: true

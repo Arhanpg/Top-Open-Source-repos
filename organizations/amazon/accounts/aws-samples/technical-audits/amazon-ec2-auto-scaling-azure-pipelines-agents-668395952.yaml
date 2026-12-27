@@ -1,0 +1,78 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T23:54:12+00:00'
+evidence_fingerprint: ba2ffa7bb3737c7663de220dcdec6a6c24e3ed174d878460636d1d73b11b0992
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-ec2-auto-scaling-azure-pipelines-agents
+  repository_id: 668395952
+  url: https://github.com/aws-samples/amazon-ec2-auto-scaling-azure-pipelines-agents
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-22T20:30:12Z'
+  stars: 10
+  readme_url: https://github.com/aws-samples/amazon-ec2-auto-scaling-azure-pipelines-agents/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2b5b684d5177178e2bc932bcbbfaa996aef1253a
+  manifest_paths: []
+  source_files_inspected:
+  - Templates/Terraform/terraform/userdata/staging-efs.sh
+  - Templates/Terraform/terraform/userdata/staging-wordpress.sh
+  repository_tree:
+    status: captured
+    sha: b4e9052e44075172bd606ed4a28dc5e3b64a947e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo hosts templates written for the AWS Blog Post "Using Amazon EC2 Auto Scaling to Manage Azure
+    Pipelines Agent Capacity" published on the Microsoft Workloads on AWS blog channel.
+  why_used: This repo hosts templates written for the AWS Blog Post "Using Amazon EC2 Auto Scaling to Manage Azure
+    Pipelines Agent Capacity" published on the Microsoft Workloads on AWS blog channel.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Templates/Terraform/terraform/userdata/staging-efs.sh,
+    Templates/Terraform/terraform/userdata/staging-wordpress.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-ec2-auto-scaling-azure-pipelines-agents/blob/main/README.md
+  path: README.md
+  blob_sha: 2b5b684d5177178e2bc932bcbbfaa996aef1253a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 16470
+    Shell: 3497
+- type: Git tree
+  status: captured
+  sha: b4e9052e44075172bd606ed4a28dc5e3b64a947e
+  truncated: false
+- type: source_file
+  path: Templates/Terraform/terraform/userdata/staging-efs.sh
+  blob_sha: b32987705cb1efd3d4d7f5879f53b1bb86e845a0
+  retrieved: true
+- type: source_file
+  path: Templates/Terraform/terraform/userdata/staging-wordpress.sh
+  blob_sha: a20c927adda8e1b4ab0bbe5b2a18c4df9829d581
+  retrieved: true

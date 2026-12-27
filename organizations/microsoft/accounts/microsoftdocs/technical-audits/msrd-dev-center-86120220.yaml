@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:07:52+00:00'
+evidence_fingerprint: 211294b236c9b5bfbd4ce7967d6970598aa5a9c8c6dd374d16f82dcc4e3fc4d3
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/msrd-dev-center
+  repository_id: 86120220
+  url: https://github.com/MicrosoftDocs/msrd-dev-center
+  description: Microsoft Security Risk Detection Developer Center
+  default_branch: master
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-01-14T18:31:15Z'
+  stars: 12
+  readme_url: https://github.com/MicrosoftDocs/msrd-dev-center/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 415b75a2db6e562d7e32ada640c81158cb1f7962
+  manifest_paths: []
+  source_files_inspected:
+  - sample-apps/win-etc/calendar-lib/source/CalendarApi.cpp
+  - sample-apps/win-etc/calendar-lib/source/CalendarBuffer.cpp
+  - sample-apps/win-etc/calendar-lib/source/CalendarBuffer.h
+  - sample-apps/win-etc/calendar-lib/source/CalendarLib.cpp
+  repository_tree:
+    status: captured
+    sha: a1f45b3d214dea9b0f9db7764f847b6b8ed3a125
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Microsoft Security Risk Detection Developer Center
+  why_used: Microsoft Security Risk Detection Developer Center
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - Objective-C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: sample-apps/win-etc/calendar-lib/source/CalendarApi.cpp,
+    sample-apps/win-etc/calendar-lib/source/CalendarBuffer.cpp, sample-apps/win-etc/calendar-lib/source/CalendarBuffer.h,
+    sample-apps/win-etc/calendar-lib/source/CalendarLib.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/msrd-dev-center/blob/master/README.md
+  path: README.md
+  blob_sha: 415b75a2db6e562d7e32ada640c81158cb1f7962
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 64815
+    C: 6408
+    Objective-C: 1059
+- type: Git tree
+  status: captured
+  sha: a1f45b3d214dea9b0f9db7764f847b6b8ed3a125
+  truncated: false
+- type: source_file
+  path: sample-apps/win-etc/calendar-lib/source/CalendarApi.cpp
+  blob_sha: bcf6ce4f8f336111577b5cfb8e8f651da59953d7
+  retrieved: true
+- type: source_file
+  path: sample-apps/win-etc/calendar-lib/source/CalendarBuffer.cpp
+  blob_sha: eb356f9825a14571630437f3541f39a71d490fa4
+  retrieved: true
+- type: source_file
+  path: sample-apps/win-etc/calendar-lib/source/CalendarBuffer.h
+  blob_sha: 3cad27b77481624b844b72c6e6168edade712fd4
+  retrieved: true
+- type: source_file
+  path: sample-apps/win-etc/calendar-lib/source/CalendarLib.cpp
+  blob_sha: 480b48312f0941548839c6bed15a39ea626a93e5
+  retrieved: true

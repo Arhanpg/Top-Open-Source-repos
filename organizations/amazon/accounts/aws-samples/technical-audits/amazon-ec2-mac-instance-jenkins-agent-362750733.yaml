@@ -1,0 +1,122 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:10:48+00:00'
+evidence_fingerprint: b91e86830cbb86ff3ebedf829a106c619342626e4b51ce481a516a4a5ade3d04
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-ec2-mac-instance-jenkins-agent
+  repository_id: 362750733
+  url: https://github.com/aws-samples/amazon-ec2-mac-instance-jenkins-agent
+  description: This sample contains the example mobile application for the blog post "Unify your iOS mobile app
+    CI/CD pipeline with Amazon EC2 Mac Instances" by Benjamin Meyer. It also contains a CDK to set up a jenkins
+    and jenkins agent as explained in the blog post.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-13T10:48:24Z'
+  stars: 9
+  readme_url: https://github.com/aws-samples/amazon-ec2-mac-instance-jenkins-agent/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 10a1f810142e8601f85bab07774afa25a4db2874
+  manifest_paths:
+  - HelloWorld/Gemfile
+  - jenkins-cdk/package.json
+  source_files_inspected:
+  - jenkins-cdk/lib/jenkins-agent-stack.ts
+  - jenkins-cdk/lib/jenkins-cdk-stack.ts
+  - HelloWorld/Shared/ContentView.swift
+  - HelloWorld/Shared/HelloWorldApp.swift
+  repository_tree:
+    status: captured
+    sha: 2ae3e82a176cede600d5aa8405ab751c980069f5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This sample is part of the blog post Unify your iOS mobile app CI/CD pipeline with Amazon EC2 Mac Instances.
+  why_used: This sample contains the example mobile application for the blog post "Unify your iOS mobile app CI/CD
+    pipeline with Amazon EC2 Mac Instances" by Benjamin Meyer. It also contains a CDK to set up a jenkins and jenkins
+    agent as explained in the blog post.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Swift
+    - Ruby
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/assert'
+    - '@aws-cdk/aws-autoscaling'
+    - '@aws-cdk/aws-ec2'
+    - '@aws-cdk/aws-elasticloadbalancingv2'
+    - '@aws-cdk/aws-iam'
+    - '@aws-cdk/core'
+    - '@types/jest'
+    - '@types/node'
+    - browserslist
+    - hosted-git-info
+    - jest
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    - ws
+    build_and_package_tools:
+    - Bundler manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: jenkins-cdk/lib/jenkins-agent-stack.ts,
+    jenkins-cdk/lib/jenkins-cdk-stack.ts, HelloWorld/Shared/ContentView.swift, HelloWorld/Shared/HelloWorldApp.swift'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-ec2-mac-instance-jenkins-agent/blob/main/README.md
+  path: README.md
+  blob_sha: 10a1f810142e8601f85bab07774afa25a4db2874
+  retrieved: true
+- type: manifest
+  path: HelloWorld/Gemfile
+  blob_sha: 7a118b49be750543e59f7b9c55123e11322b00c6
+  retrieved: true
+- type: manifest
+  path: jenkins-cdk/package.json
+  blob_sha: 69bbdd6e04e2717c5c6abae42fa0ec719c9be19d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 9376
+    Swift: 2701
+    Ruby: 1686
+    JavaScript: 1665
+- type: Git tree
+  status: captured
+  sha: 2ae3e82a176cede600d5aa8405ab751c980069f5
+  truncated: false
+- type: source_file
+  path: jenkins-cdk/lib/jenkins-agent-stack.ts
+  blob_sha: da24c762cc48cbd72a5b08a0d79fc36499ab4ef9
+  retrieved: true
+- type: source_file
+  path: jenkins-cdk/lib/jenkins-cdk-stack.ts
+  blob_sha: 82dbc3a1d9d69cb0ad1a9bf876eb850444d1e0f5
+  retrieved: true
+- type: source_file
+  path: HelloWorld/Shared/ContentView.swift
+  blob_sha: 2225c11521ce46427b40fb2f660c292181bb9d15
+  retrieved: true
+- type: source_file
+  path: HelloWorld/Shared/HelloWorldApp.swift
+  blob_sha: abfeef3ac4af6e489089e8349e15fe83b9181759
+  retrieved: true

@@ -1,0 +1,119 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T23:50:12+00:00'
+evidence_fingerprint: 8c32952852ea32d4d1b1ebcb8291099c9613b1f26f8b96082031e99b353f6ecb
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/closure-builder
+  repository_id: 46880763
+  url: https://github.com/google/closure-builder
+  description: 'NPM based Closure build system to easily compile Soy template files together with Closure JavaScript
+    files without the need to configure anything. '
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-06-17T21:32:47Z'
+  stars: 65
+  readme_url: https://github.com/google/closure-builder/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cd0ce87b7732552cdd97b188906895ac81ae982d
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - test_files/umd/lib/umd-sub-lib.js
+  - build_compilers.js
+  - build_tools.js
+  - closure-builder.js
+  repository_tree:
+    status: captured
+    sha: c1e3dce7ff7a20a8726158a5fe93967c075f765c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Closure Builder - Simplified Closure Build System (Deprecated⛔️) ==================================================
+  why_used: NPM based Closure build system to easily compile Soy template files together with Closure JavaScript
+    files without the need to configure anything.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Closure Templates
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - assert
+    - browserify
+    - clean-css
+    - decompress
+    - dns-sync
+    - eslint
+    - eslint-config-google
+    - follow-redirects
+    - fs-extra
+    - glob
+    - google-closure-compiler
+    - loglevel
+    - marked
+    - mkdirp
+    - mocha
+    - nyc
+    - path-parse
+    - progress
+    - rimraf
+    - rollup
+    - touch
+    - validator
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: test_files/umd/lib/umd-sub-lib.js,
+    build_compilers.js, build_tools.js, closure-builder.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/closure-builder/blob/main/README.md
+  path: README.md
+  blob_sha: cd0ce87b7732552cdd97b188906895ac81ae982d
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: ff957e964eeccf14e5220521e1c36b4af08f9c4b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 203328
+    Closure Templates: 2929
+    CSS: 1116
+    HTML: 23
+- type: Git tree
+  status: captured
+  sha: c1e3dce7ff7a20a8726158a5fe93967c075f765c
+  truncated: false
+- type: source_file
+  path: test_files/umd/lib/umd-sub-lib.js
+  blob_sha: 7e567b674abd0eaa0f50f8d99dde2382ce1a9fb4
+  retrieved: true
+- type: source_file
+  path: build_compilers.js
+  blob_sha: df73e98f218a4d5be7ca571bf86a6ab3772ef9c9
+  retrieved: true
+- type: source_file
+  path: build_tools.js
+  blob_sha: eee1fba4cdcd37f766657132ecf778a8d692b51e
+  retrieved: true
+- type: source_file
+  path: closure-builder.js
+  blob_sha: 391da4e193b461ecc6f370a4152bf74938795aa2
+  retrieved: true

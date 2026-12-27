@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:08:24+00:00'
+evidence_fingerprint: 52220d0a7d64ea5a1aaea70b1122832a28dc97ae3d7c00941002d3659649f1c4
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/homebrew-aws
+  repository_id: 280013454
+  url: https://github.com/aws/homebrew-aws
+  description: Homebrew is a package manager for macOS which provides easy installation and update management of
+    additional software. This Tap (repository) contains the Formulae that are used in the macOS AMI that AWS offers.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T22:06:13Z'
+  stars: 74
+  readme_url: https://github.com/aws/homebrew-aws/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 665c89701864492590329ef753ef871a088de604
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - Casks/amazon-ena-ethernet-dext.rb
+  - Casks/amazon-ena-ethernet.rb
+  - Casks/amazon-ssm-agent.rb
+  - Casks/ec2-instance-connect.rb
+  repository_tree:
+    status: captured
+    sha: 816283b56650e14f3db243e72f2e85b220639c12
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS offers EC2-optimized macOS AMIs for developer use. The EC2 Mac AMIs provided by AWS include this
+    Tap by default, which provides a simple way to get these tools and updates to them.
+  why_used: Homebrew is a package manager for macOS which provides easy installation and update management of additional
+    software. This Tap (repository) contains the Formulae that are used in the macOS AMI that AWS offers.
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Casks/amazon-ena-ethernet-dext.rb,
+    Casks/amazon-ena-ethernet.rb, Casks/amazon-ssm-agent.rb, Casks/ec2-instance-connect.rb'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/homebrew-aws/blob/master/README.md
+  path: README.md
+  blob_sha: 665c89701864492590329ef753ef871a088de604
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 80595f8a2b5fbcb92992c9549d24e969665e63a9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 24408
+    Makefile: 1591
+- type: Git tree
+  status: captured
+  sha: 816283b56650e14f3db243e72f2e85b220639c12
+  truncated: false
+- type: source_file
+  path: Casks/amazon-ena-ethernet-dext.rb
+  blob_sha: 72d1f32559f802f88e6744025155a5c52abadde8
+  retrieved: true
+- type: source_file
+  path: Casks/amazon-ena-ethernet.rb
+  blob_sha: eca4e70f2c80bcfc60aa7be2f489d14e86173f27
+  retrieved: true
+- type: source_file
+  path: Casks/amazon-ssm-agent.rb
+  blob_sha: ea490c5551033389e2b83c84dbef6059cfb1cc07
+  retrieved: true
+- type: source_file
+  path: Casks/ec2-instance-connect.rb
+  blob_sha: 2c96acfaf73be2f257f0809e71fb3a8b120f7bfa
+  retrieved: true

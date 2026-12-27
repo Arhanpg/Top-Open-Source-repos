@@ -1,0 +1,128 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:07:29+00:00'
+evidence_fingerprint: 9c5ec8b9b782f9e1037260ecb014619390dbac3e22dfc8f41d390eb9efc365a1
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-systems-manager
+  repository_id: 87671731
+  url: https://github.com/awslabs/aws-systems-manager
+  description: Artifacts for use with AWS Systems Manager
+  default_branch: master
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-12-11T19:02:29Z'
+  stars: 110
+  readme_url: https://github.com/awslabs/aws-systems-manager/blob/master/README.md
+  readme_path: README.md
+  readme_sha: acbcb5e168dd979a2f19562cf9018c30cd07852e
+  manifest_paths:
+  - Documents/Automation/requirements.txt
+  - Documents/Automation/ASGChangeStandbyState/Makefile
+  - Documents/Automation/AttachEBSVolumes/Makefile
+  - Documents/Automation/AttachIAMToInstance/Makefile
+  - Documents/Automation/ConfigureCloudWatchOnEC2Instance/Makefile
+  - Documents/Automation/CopySnapshot/Makefile
+  source_files_inspected:
+  - Compliance/InSpec/PortCheck/controls/linux_ssh_port_check.rb
+  - Compliance/InSpec/PortCheck/controls/windows_rdp_port_check.rb
+  - Documents/Automation/ASGChangeStandbyState/Documents/Lambdas/change_asg_state.py
+  - Documents/Automation/ASGChangeStandbyState/Setup/create_document.py
+  repository_tree:
+    status: captured
+    sha: ffd0a1774620981772a2c5d490574d070ed04ec2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Welcome to the Systems Manager community! Systems Manager allows you to automate common administrative
+    tasks across resources on AWS and on-premises. Using Systems Manager, you can group resources by application
+    and automate operational tasks on those resources. For example, you can remotely manage, collect inventory,
+    patch, and configure your grouped resources.
+  why_used: Artifacts for use with AWS Systems Manager
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Makefile
+    - PowerShell
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - boto3
+    - demjson
+    - mock
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Compliance/InSpec/PortCheck/controls/linux_ssh_port_check.rb,
+    Compliance/InSpec/PortCheck/controls/windows_rdp_port_check.rb, Documents/Automation/ASGChangeStandbyState/Documents/Lambdas/change_asg_state.py,
+    Documents/Automation/ASGChangeStandbyState/Setup/create_document.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-systems-manager/blob/master/README.md
+  path: README.md
+  blob_sha: acbcb5e168dd979a2f19562cf9018c30cd07852e
+  retrieved: true
+- type: manifest
+  path: Documents/Automation/requirements.txt
+  blob_sha: 717bf362d4752d34305c933063d0398783137efc
+  retrieved: true
+- type: manifest
+  path: Documents/Automation/ASGChangeStandbyState/Makefile
+  blob_sha: 71316c5dfb6a529e022ab13372b16d592dadb66b
+  retrieved: true
+- type: manifest
+  path: Documents/Automation/AttachEBSVolumes/Makefile
+  blob_sha: 26ad540bd59f9506f3228e2cf6e9306373a503b5
+  retrieved: true
+- type: manifest
+  path: Documents/Automation/AttachIAMToInstance/Makefile
+  blob_sha: f8db8f4fe11949a5e0452573ed5a3b9299daabe4
+  retrieved: true
+- type: manifest
+  path: Documents/Automation/ConfigureCloudWatchOnEC2Instance/Makefile
+  blob_sha: 21972b8c31f2170f3db6420681bee80e5f75d3c0
+  retrieved: true
+- type: manifest
+  path: Documents/Automation/CopySnapshot/Makefile
+  blob_sha: 516e4c76d4d081984548e547a61faa934b10372e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 423531
+    Makefile: 23386
+    PowerShell: 7032
+    Ruby: 2636
+- type: Git tree
+  status: captured
+  sha: ffd0a1774620981772a2c5d490574d070ed04ec2
+  truncated: false
+- type: source_file
+  path: Compliance/InSpec/PortCheck/controls/linux_ssh_port_check.rb
+  blob_sha: c838eb33128938b1a757dc43f3f77c0ef5174ce9
+  retrieved: true
+- type: source_file
+  path: Compliance/InSpec/PortCheck/controls/windows_rdp_port_check.rb
+  blob_sha: 636b5fbb6353aad4162e298aa71abbc7da2ee72c
+  retrieved: true
+- type: source_file
+  path: Documents/Automation/ASGChangeStandbyState/Documents/Lambdas/change_asg_state.py
+  blob_sha: 13e6c12300aa2bec2b8ab2f2bf7f4177b357ab39
+  retrieved: true
+- type: source_file
+  path: Documents/Automation/ASGChangeStandbyState/Setup/create_document.py
+  blob_sha: 17cd66d00794f2fde89650bfcf8a2c82c890fa01
+  retrieved: true

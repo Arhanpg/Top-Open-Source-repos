@@ -1,0 +1,137 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:16:21+00:00'
+evidence_fingerprint: c7d809ba43279eca4da168d88c4580018f2c267cc210dbe3b9aed2b3e010b210
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/datanucleus-appengine
+  repository_id: 50848325
+  url: https://github.com/GoogleCloudPlatform/datanucleus-appengine
+  description: App Engine SDK Datanucleus JDO/JPA integration
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-12-20T14:35:38Z'
+  stars: 5
+  readme_url: https://github.com/GoogleCloudPlatform/datanucleus-appengine/blob/master/tests/README
+  readme_path: tests/README
+  readme_sha: 79bb464a862c944e94ad2f4d5b094a2b05b30734
+  manifest_paths:
+  - pom.xml
+  - maven-appengine-artifacts/datanucleus-appengine-jdo/pom.xml
+  - maven-appengine-artifacts/datanucleus-appengine-jpa/pom.xml
+  source_files_inspected:
+  - demos/helloorm2/src/com/google/appengine/demos/helloorm/AddFlight.java
+  - demos/helloorm2/src/com/google/appengine/demos/helloorm/DeleteFlight.java
+  - demos/helloorm2/src/com/google/appengine/demos/helloorm/EMF.java
+  - demos/helloorm2/src/com/google/appengine/demos/helloorm/Flight.java
+  repository_tree:
+    status: captured
+    sha: 06ac887cf53ea2bfa891af59206b627045210a50
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'A note about running tests:'
+  why_used: App Engine SDK Datanucleus JDO/JPA integration
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - JavaScript
+    - HTML
+    - CSS
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - appengine-api-1.0-sdk
+    - appengine-api-stubs
+    - appengine-testing
+    - cloudcover
+    - datanucleus-api-jdo
+    - datanucleus-api-jpa
+    - datanucleus-appengine
+    - datanucleus-appengine-jdo
+    - datanucleus-appengine-jpa
+    - datanucleus-core
+    - datanucleus-jdo-query
+    - datanucleus-jpa-query
+    - datanucleus-maven-plugin
+    - "datanucleus-maven-plugin\n        \t\t\t\t\t\t\t\t"
+    - easymockclassextension
+    - geronimo-jpa_2.0_spec
+    - javax.persistence
+    - jdo-api
+    - junit
+    - lifecycle-mapping
+    - log4j
+    - maven-assembly-plugin
+    - maven-clean-plugin
+    - maven-compiler-plugin
+    - maven-dependency-plugin
+    - "maven-dependency-plugin\n        \t\t\t\t\t\t\t\t"
+    - maven-jar-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: demos/helloorm2/src/com/google/appengine/demos/helloorm/AddFlight.java,
+    demos/helloorm2/src/com/google/appengine/demos/helloorm/DeleteFlight.java, demos/helloorm2/src/com/google/appengine/demos/helloorm/EMF.java,
+    demos/helloorm2/src/com/google/appengine/demos/helloorm/Flight.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/datanucleus-appengine/blob/master/tests/README
+  path: tests/README
+  blob_sha: 79bb464a862c944e94ad2f4d5b094a2b05b30734
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: f2ae663d5ce5b40ce6a16505a29b9efd2aa5939a
+  retrieved: true
+- type: manifest
+  path: maven-appengine-artifacts/datanucleus-appengine-jdo/pom.xml
+  blob_sha: 4734d02365368d1b9970648dc3a3382b2777c523
+  retrieved: true
+- type: manifest
+  path: maven-appengine-artifacts/datanucleus-appengine-jpa/pom.xml
+  blob_sha: b5d3edc0556c3cf9b84eab49076a187b6bfd5f92
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 4245207
+    JavaScript: 692658
+    HTML: 119265
+    CSS: 9071
+    Python: 4920
+- type: Git tree
+  status: captured
+  sha: 06ac887cf53ea2bfa891af59206b627045210a50
+  truncated: false
+- type: source_file
+  path: demos/helloorm2/src/com/google/appengine/demos/helloorm/AddFlight.java
+  blob_sha: d1862a3131faf11e12ccf8fb2b05c490e940a590
+  retrieved: true
+- type: source_file
+  path: demos/helloorm2/src/com/google/appengine/demos/helloorm/DeleteFlight.java
+  blob_sha: 7092307c43a8d9dd9ea702186ade14683aa10d47
+  retrieved: true
+- type: source_file
+  path: demos/helloorm2/src/com/google/appengine/demos/helloorm/EMF.java
+  blob_sha: 76e1d9c32b82d2c579a34312937d26a5b8f9379c
+  retrieved: true
+- type: source_file
+  path: demos/helloorm2/src/com/google/appengine/demos/helloorm/Flight.java
+  blob_sha: 2a76ff10741ae6c87f4249df5e5a93c3fa89505f
+  retrieved: true

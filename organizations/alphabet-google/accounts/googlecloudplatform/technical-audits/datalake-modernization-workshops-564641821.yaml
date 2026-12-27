@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:15:08+00:00'
+evidence_fingerprint: b4963c7277dcc49d9a4357367870f0539bb5a0d68622154fcbf976798597489b
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/datalake-modernization-workshops
+  repository_id: 564641821
+  url: https://github.com/GoogleCloudPlatform/datalake-modernization-workshops
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-17T01:41:50Z'
+  stars: 19
+  readme_url: https://github.com/GoogleCloudPlatform/datalake-modernization-workshops/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 435c05ed109b36481b5c21d4a4b2cefe5df48390
+  manifest_paths:
+  - s8s-spark-mlops/02-scripts/cloud-functions/requirements.txt
+  source_files_inspected:
+  - s8s-spark-mlops/02-scripts/cloud-functions/main.py
+  - hive-to-bq-biglake/src/scripts-hydrated/conn_cdh.sh
+  - hive-to-bq-biglake/src/scripts-hydrated/conn_host.sh
+  - hive-to-bq-biglake/src/scripts-hydrated/delivery_data_analysis.py
+  repository_tree:
+    status: captured
+    sha: cfd899ed28284e75e7031b62410889a4f5ee8b33
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository features self-contained, hands-on-labs with detailed and step-by-step instructions, associated
+    collateral (data, code, configuration, terraform etc) that demystify products, features and integration points
+    to architect and build modern datalakes on GCP.
+  why_used: This repository features self-contained, hands-on-labs with detailed and step-by-step instructions,
+    associated collateral (data, code, configuration, terraform etc) that demystify products, features and integration
+    points to architect and build modern datalakes on GCP.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - HCL
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - functions-framework
+    - google-api-python-client
+    - google-cloud-aiplatform
+    - google-cloud-storage
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: s8s-spark-mlops/02-scripts/cloud-functions/main.py,
+    hive-to-bq-biglake/src/scripts-hydrated/conn_cdh.sh, hive-to-bq-biglake/src/scripts-hydrated/conn_host.sh, hive-to-bq-biglake/src/scripts-hydrated/delivery_data_analysis.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/datalake-modernization-workshops/blob/main/README.md
+  path: README.md
+  blob_sha: 435c05ed109b36481b5c21d4a4b2cefe5df48390
+  retrieved: true
+- type: manifest
+  path: s8s-spark-mlops/02-scripts/cloud-functions/requirements.txt
+  blob_sha: 38cef9181781ff9fe11ea86c327868562473f85b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 837072
+    Python: 418320
+    HCL: 310873
+    Shell: 102759
+- type: Git tree
+  status: captured
+  sha: cfd899ed28284e75e7031b62410889a4f5ee8b33
+  truncated: false
+- type: source_file
+  path: s8s-spark-mlops/02-scripts/cloud-functions/main.py
+  blob_sha: 28e83122b3efa92d4c8ada14c34d2f5ccb195a57
+  retrieved: true
+- type: source_file
+  path: hive-to-bq-biglake/src/scripts-hydrated/conn_cdh.sh
+  blob_sha: 14ed2d99787766a29206e37eae1cded1013545c9
+  retrieved: true
+- type: source_file
+  path: hive-to-bq-biglake/src/scripts-hydrated/conn_host.sh
+  blob_sha: daa6d9cde90c2d26bf8710e4b0d545252d49e274
+  retrieved: true
+- type: source_file
+  path: hive-to-bq-biglake/src/scripts-hydrated/delivery_data_analysis.py
+  blob_sha: 9170add952eebfd954ecee6b12b8a39db83eaa4e
+  retrieved: true

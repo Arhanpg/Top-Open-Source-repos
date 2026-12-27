@@ -1,0 +1,122 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:09:08+00:00'
+evidence_fingerprint: 30eb981cb1d019ff3d030692ef07f569392cc70b7a526981f90d0df49bcf35ea
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/kvpress
+  repository_id: 884452470
+  url: https://github.com/NVIDIA/kvpress
+  description: LLM KV cache compression made easy
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-09T16:52:21Z'
+  stars: 1286
+  readme_url: https://github.com/NVIDIA/kvpress/blob/main/README.md
+  readme_path: README.md
+  readme_sha: db103d1d2c4572e88086df9cc6636cb6e238db35
+  manifest_paths:
+  - Makefile
+  - pyproject.toml
+  source_files_inspected:
+  - evaluation/__init__.py
+  - evaluation/benchmarks/__init__.py
+  - evaluation/benchmarks/aime25/__init__.py
+  - evaluation/benchmarks/aime25/calculate_metrics.py
+  repository_tree:
+    status: captured
+    sha: f27ad9d7f12f5b7b023b6fb6c18125e97993ccd2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Deploying long-context LLMs is costly due to the linear growth of the key-value (KV) cache in transformer
+    models. For example, handling 1M tokens with Llama 3.1-70B in float16 requires up to 330GB of memory. kvpress
+    implements multiple KV cache compression methods and benchmarks using 🤗 transformers, aiming to simplify the
+    development of new methods for researchers and developers in this field.
+  why_used: LLM KV cache compression made easy
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - cachetools
+    - datasets
+    - fire
+    - numpy
+    - pandas
+    - peft
+    - requests
+    - torch
+    - transformers
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: evaluation/__init__.py,
+    evaluation/benchmarks/__init__.py, evaluation/benchmarks/aime25/__init__.py, evaluation/benchmarks/aime25/calculate_metrics.py'
+  setup_and_usage:
+  - 'Installation: For a local installation, use uv:'
+  - 'Installation: git clone https://github.com/NVIDIA/kvpress.git'
+  - 'Installation: To install with all optional dependencies, run:'
+  - 'Installation: git clone https://github.com/NVIDIA/kvpress.git'
+  - 'Installation: uv sync --extra eval --extra flash-attn'
+  - 'Usage: KVPress provides a set of "presses" that compress the KV cache during the prefilling-phase. Each press
+    is associated with a compression_ratio attribute that measures the compression of the cache. The easiest way
+    to use a press is through our custom KVPressTextGenerationPipeline. It is automatically registered as a transformers
+    pipeline with the nam'
+  - 'Usage: from transformers import pipeline'
+  - 'Usage: from kvpress import ExpectedAttentionPress'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/kvpress/blob/main/README.md
+  path: README.md
+  blob_sha: db103d1d2c4572e88086df9cc6636cb6e238db35
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 02c93e8448e176d056f6bdae72db2b6d46e252dc
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: fd22f9d894f5761c8af921c0e346ebeb110cf9e7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 609533
+    Shell: 6179
+    Makefile: 1897
+- type: Git tree
+  status: captured
+  sha: f27ad9d7f12f5b7b023b6fb6c18125e97993ccd2
+  truncated: false
+- type: source_file
+  path: evaluation/__init__.py
+  blob_sha: 9adfdfcd7166ddf0f910429c54f71797cd090299
+  retrieved: true
+- type: source_file
+  path: evaluation/benchmarks/__init__.py
+  blob_sha: 9adfdfcd7166ddf0f910429c54f71797cd090299
+  retrieved: true
+- type: source_file
+  path: evaluation/benchmarks/aime25/__init__.py
+  blob_sha: 9adfdfcd7166ddf0f910429c54f71797cd090299
+  retrieved: true
+- type: source_file
+  path: evaluation/benchmarks/aime25/calculate_metrics.py
+  blob_sha: 9dcc8b16d5f118374bc6ba669b75f0d32db3a86d
+  retrieved: true

@@ -1,0 +1,126 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T23:55:32+00:00'
+evidence_fingerprint: 29e1b27435295f132c26153f7f9c545a23be6f490fb9e91f12cf4b643dadff14
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-simple-cicd
+  repository_id: 255683907
+  url: https://github.com/awslabs/aws-simple-cicd
+  description: A prescriptive, serverless CI/CD platform leveraging native AWS services built using the AWS Cloud
+    Development Kit (CDK).
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-02-15T14:56:13Z'
+  stars: 93
+  readme_url: https://github.com/awslabs/aws-simple-cicd/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 711ea1c96426d5cfc9046bd25f07ddabf6b2ae4e
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - lib/cicd-s3-stack.ts
+  - lib/cicd-stack.ts
+  - lib/emailHandler-stack.ts
+  - lib/iam/code-build-role.ts
+  repository_tree:
+    status: captured
+    sha: fe4a140c829b5695584faf286795b1eee678d21f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: CodePipeline now natively supports Branches, PRs and Monorepos. This repository will no longer be maintained
+    and we recommend you leverage the native functionality!
+  why_used: A prescriptive, serverless CI/CD platform leveraging native AWS services built using the AWS Cloud Development
+    Kit (CDK).
+  core_features:
+  - name: Cloud native and built on top of AWS Serverless CI/CD tools
+    description: Cloud native and built on top of AWS Serverless CI/CD tools
+    evidence:
+    - README.md#Features
+  - name: Runs on top of AWS Landing Zone/Control Tower
+    description: Runs on top of AWS Landing Zone/Control Tower
+    evidence:
+    - README.md#Features
+  - name: Supports pipeline notifications via AWS SNS
+    description: Supports pipeline notifications via AWS SNS
+    evidence:
+    - README.md#Features
+  - name: Supports branches (pipeline per branch)
+    description: Supports branches (pipeline per branch)
+    evidence:
+    - README.md#Features
+  - name: Auto-increments semantic versioning per pipeline.
+    description: Auto-increments semantic versioning per pipeline.
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/node'
+    - aws-cdk
+    - aws-cdk-lib
+    - aws-sdk
+    - constructs
+    - husky
+    - source-map-support
+    - tsort
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/cicd-s3-stack.ts,
+    lib/cicd-stack.ts, lib/emailHandler-stack.ts, lib/iam/code-build-role.ts'
+  setup_and_usage:
+  - 'Getting started: - Administrator Guide'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-simple-cicd/blob/main/README.md
+  path: README.md
+  blob_sha: 711ea1c96426d5cfc9046bd25f07ddabf6b2ae4e
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 8fa65c03941dede8ddfe73553c8e75a0724c1783
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 39244
+    Python: 6787
+    Shell: 295
+- type: Git tree
+  status: captured
+  sha: fe4a140c829b5695584faf286795b1eee678d21f
+  truncated: false
+- type: source_file
+  path: lib/cicd-s3-stack.ts
+  blob_sha: de77ecfc42e48e9ec9d9874712161c5b4e97eedb
+  retrieved: true
+- type: source_file
+  path: lib/cicd-stack.ts
+  blob_sha: 37084617d5d8d7925b45d6013982976adb641f87
+  retrieved: true
+- type: source_file
+  path: lib/emailHandler-stack.ts
+  blob_sha: 960b20794c8936e3b47c528ae39fa36c31ebd846
+  retrieved: true
+- type: source_file
+  path: lib/iam/code-build-role.ts
+  blob_sha: c6ad29dc322c592098e4924c639472eb1bbb56f8
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — google
 
-Updated: 2026-12-26T19:26:19+00:00
+Updated: 2026-12-27T00:16:41+00:00
 
 ## Status counts
 
-- evidence_only: 513
+- evidence_only: 536
 - insufficient_evidence: 13
 - manual_reviewed: 8
 
@@ -468,6 +468,29 @@ Updated: 2026-12-26T19:26:19+00:00
 | clif-88560371 | evidence_only | [clif-88560371.md](clif-88560371.md) | [clif-88560371.yaml](clif-88560371.yaml) |
 | climb-tracker-43578255 | evidence_only | [climb-tracker-43578255.md](climb-tracker-43578255.md) | [climb-tracker-43578255.yaml](climb-tracker-43578255.yaml) |
 | clojure-turtle-37356262 | evidence_only | [clojure-turtle-37356262.md](clojure-turtle-37356262.md) | [clojure-turtle-37356262.yaml](clojure-turtle-37356262.yaml) |
+| closure-builder-46880763 | evidence_only | [closure-builder-46880763.md](closure-builder-46880763.md) | [closure-builder-46880763.yaml](closure-builder-46880763.yaml) |
+| closure-compiler-18845024 | evidence_only | [closure-compiler-18845024.md](closure-compiler-18845024.md) | [closure-compiler-18845024.yaml](closure-compiler-18845024.yaml) |
+| closure-compiler-js-63377929 | evidence_only | [closure-compiler-js-63377929.md](closure-compiler-js-63377929.md) | [closure-compiler-js-63377929.yaml](closure-compiler-js-63377929.yaml) |
+| closure-compiler-npm-46283752 | evidence_only | [closure-compiler-npm-46283752.md](closure-compiler-npm-46283752.md) | [closure-compiler-npm-46283752.yaml](closure-compiler-npm-46283752.yaml) |
+| closure-library-12169108 | evidence_only | [closure-library-12169108.md](closure-library-12169108.md) | [closure-library-12169108.yaml](closure-library-12169108.yaml) |
+| closure-linter-37577146 | evidence_only | [closure-linter-37577146.md](closure-linter-37577146.md) | [closure-linter-37577146.yaml](closure-linter-37577146.yaml) |
+| closure-net-751624325 | evidence_only | [closure-net-751624325.md](closure-net-751624325.md) | [closure-net-751624325.yaml](closure-net-751624325.yaml) |
+| closure-stylesheets-19253501 | evidence_only | [closure-stylesheets-19253501.md](closure-stylesheets-19253501.md) | [closure-stylesheets-19253501.yaml](closure-stylesheets-19253501.yaml) |
+| closure-templates-18845068 | evidence_only | [closure-templates-18845068.md](closure-templates-18845068.md) | [closure-templates-18845068.yaml](closure-templates-18845068.yaml) |
+| cloud-analytics-ts-244723789 | evidence_only | [cloud-analytics-ts-244723789.md](cloud-analytics-ts-244723789.md) | [cloud-analytics-ts-244723789.yaml](cloud-analytics-ts-244723789.yaml) |
+| cloud-android-orchestration-452075826 | evidence_only | [cloud-android-orchestration-452075826.md](cloud-android-orchestration-452075826.md) | [cloud-android-orchestration-452075826.yaml](cloud-android-orchestration-452075826.yaml) |
+| cloud-berg-145902826 | evidence_only | [cloud-berg-145902826.md](cloud-berg-145902826.md) | [cloud-berg-145902826.yaml](cloud-berg-145902826.yaml) |
+| cloud-cup-31113921 | evidence_only | [cloud-cup-31113921.md](cloud-cup-31113921.md) | [cloud-cup-31113921.yaml](cloud-cup-31113921.yaml) |
+| cloud-cup-android-31113938 | evidence_only | [cloud-cup-android-31113938.md](cloud-cup-android-31113938.md) | [cloud-cup-android-31113938.yaml](cloud-cup-android-31113938.yaml) |
+| cloud-forensics-utils-238205900 | evidence_only | [cloud-forensics-utils-238205900.md](cloud-forensics-utils-238205900.md) | [cloud-forensics-utils-238205900.yaml](cloud-forensics-utils-238205900.yaml) |
+| cloud-function-edit-drive-permissions-163702034 | evidence_only | [cloud-function-edit-drive-permissions-163702034.md](cloud-function-edit-drive-permissions-163702034.md) | [cloud-function-edit-drive-permissions-163702034.yaml](cloud-function-edit-drive-permissions-163702034.yaml) |
+| cloud-network-reachability-274854596 | evidence_only | [cloud-network-reachability-274854596.md](cloud-network-reachability-274854596.md) | [cloud-network-reachability-274854596.yaml](cloud-network-reachability-274854596.yaml) |
+| cloud-network-reachabilty-274851547 | evidence_only | [cloud-network-reachabilty-274851547.md](cloud-network-reachabilty-274851547.md) | [cloud-network-reachabilty-274851547.yaml](cloud-network-reachabilty-274851547.yaml) |
+| cloud-print-connector-31638315 | evidence_only | [cloud-print-connector-31638315.md](cloud-print-connector-31638315.md) | [cloud-print-connector-31638315.yaml](cloud-print-connector-31638315.yaml) |
+| cloud-reporting-41328697 | evidence_only | [cloud-reporting-41328697.md](cloud-reporting-41328697.md) | [cloud-reporting-41328697.yaml](cloud-reporting-41328697.yaml) |
+| cloud-resource-manager-511975974 | evidence_only | [cloud-resource-manager-511975974.md](cloud-resource-manager-511975974.md) | [cloud-resource-manager-511975974.yaml](cloud-resource-manager-511975974.yaml) |
+| cloudprint-logocert-43470079 | evidence_only | [cloudprint-logocert-43470079.md](cloudprint-logocert-43470079.md) | [cloudprint-logocert-43470079.yaml](cloudprint-logocert-43470079.yaml) |
+| cloudprober-93106035 | evidence_only | [cloudprober-93106035.md](cloudprober-93106035.md) | [cloudprober-93106035.yaml](cloudprober-93106035.yaml) |
 | codecity-75521723 | evidence_only | [codecity-75521723.md](codecity-75521723.md) | [codecity-75521723.yaml](codecity-75521723.yaml) |
 | comma-997602476 | evidence_only | [comma-997602476.md](comma-997602476.md) | [comma-997602476.yaml](comma-997602476.yaml) |
 | commonlooputils-294654664 | evidence_only | [commonlooputils-294654664.md](commonlooputils-294654664.md) | [commonlooputils-294654664.yaml](commonlooputils-294654664.yaml) |

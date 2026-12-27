@@ -1,0 +1,73 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:13:48+00:00'
+evidence_fingerprint: 890754ef7d01cf53229e6fd02b628e54ddc2c3aeffb248a17f5ff0898768d646
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/cloud-resource-manager
+  repository_id: 511975974
+  url: https://github.com/google/cloud-resource-manager
+  description: 'Before deleting a Google Workspace account, the super admin must first delete all associated Google
+    Cloud projects, folders, and Access Context Manager policies. '
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-02-03T19:38:11Z'
+  stars: 23
+  readme_url: https://github.com/google/cloud-resource-manager/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 819fff5b5cb0256ddcffa0d781ed5aff1d06955f
+  manifest_paths: []
+  source_files_inspected:
+  - cloud-resource-manager.sh
+  repository_tree:
+    status: captured
+    sha: 08f226b02b9556d0482e3bf51cfcba39bdc69101
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Before deleting a Google Workspace account, the super admin must first delete all associated Google Cloud
+    projects, folders, and Access Context Manager policies. If you want to find resources associated with your Cloud
+    organization, you can either go to console.cloud.google.com > IAM & Admin > Manage Resources, OR use this script
+    to programmatically interact with your resources. The super admin will need the Organization Administrator,
+    Folder Admin, Project Deleter, and Policy Editor Roles to modify project, folder, and policy resources.
+  why_used: Before deleting a Google Workspace account, the super admin must first delete all associated Google
+    Cloud projects, folders, and Access Context Manager policies.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cloud-resource-manager.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/cloud-resource-manager/blob/main/README.md
+  path: README.md
+  blob_sha: 819fff5b5cb0256ddcffa0d781ed5aff1d06955f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 17220
+- type: Git tree
+  status: captured
+  sha: 08f226b02b9556d0482e3bf51cfcba39bdc69101
+  truncated: false
+- type: source_file
+  path: cloud-resource-manager.sh
+  blob_sha: 8d0e06b8e29706eaf78a4f02d0dca2e50d64dbbd
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-26T19:26:20+00:00
+Updated: 2026-12-27T00:16:24+00:00
 
 ## Status counts
 
-- evidence_only: 412
+- evidence_only: 434
 - manual_reviewed: 38
 
 ## Repository dossiers
@@ -356,9 +356,31 @@ Updated: 2026-12-26T19:26:20+00:00
 | k8s-cc-manager-679420158 | evidence_only | [k8s-cc-manager-679420158.md](k8s-cc-manager-679420158.md) | [k8s-cc-manager-679420158.yaml](k8s-cc-manager-679420158.yaml) |
 | k8s-device-plugin-106473613 | evidence_only | [k8s-device-plugin-106473613.md](k8s-device-plugin-106473613.md) | [k8s-device-plugin-106473613.yaml](k8s-device-plugin-106473613.yaml) |
 | k8s-driver-manager-588275611 | evidence_only | [k8s-driver-manager-588275611.md](k8s-driver-manager-588275611.md) | [k8s-driver-manager-588275611.yaml](k8s-driver-manager-588275611.yaml) |
+| k8s-kata-manager-652602717 | evidence_only | [k8s-kata-manager-652602717.md](k8s-kata-manager-652602717.md) | [k8s-kata-manager-652602717.yaml](k8s-kata-manager-652602717.yaml) |
+| k8s-launch-kit-1089689996 | evidence_only | [k8s-launch-kit-1089689996.md](k8s-launch-kit-1089689996.md) | [k8s-launch-kit-1089689996.yaml](k8s-launch-kit-1089689996.yaml) |
+| k8s-nim-operator-835839990 | evidence_only | [k8s-nim-operator-835839990.md](k8s-nim-operator-835839990.md) | [k8s-nim-operator-835839990.yaml](k8s-nim-operator-835839990.yaml) |
+| k8s-operator-libs-579051081 | evidence_only | [k8s-operator-libs-579051081.md](k8s-operator-libs-579051081.md) | [k8s-operator-libs-579051081.yaml](k8s-operator-libs-579051081.yaml) |
+| k8s-samples-588277561 | evidence_only | [k8s-samples-588277561.md](k8s-samples-588277561.md) | [k8s-samples-588277561.yaml](k8s-samples-588277561.yaml) |
+| k8s-test-infra-733665780 | evidence_only | [k8s-test-infra-733665780.md](k8s-test-infra-733665780.md) | [k8s-test-infra-733665780.yaml](k8s-test-infra-733665780.yaml) |
+| kata-containers-787076205 | evidence_only | [kata-containers-787076205.md](kata-containers-787076205.md) | [kata-containers-787076205.yaml](kata-containers-787076205.yaml) |
+| kmeans-92451881 | evidence_only | [kmeans-92451881.md](kmeans-92451881.md) | [kmeans-92451881.yaml](kmeans-92451881.yaml) |
+| knavigator-787074745 | evidence_only | [knavigator-787074745.md](knavigator-787074745.md) | [knavigator-787074745.yaml](knavigator-787074745.yaml) |
+| knetscan-1001013974 | evidence_only | [knetscan-1001013974.md](knetscan-1001013974.md) | [knetscan-1001013974.yaml](knetscan-1001013974.yaml) |
+| kokkos-88760817 | evidence_only | [kokkos-88760817.md](kokkos-88760817.md) | [kokkos-88760817.yaml](kokkos-88760817.yaml) |
+| kokoro-1119562921 | evidence_only | [kokoro-1119562921.md](kokoro-1119562921.md) | [kokoro-1119562921.yaml](kokoro-1119562921.yaml) |
 | korgi-189627525 | evidence_only | [korgi-189627525.md](korgi-189627525.md) | [korgi-189627525.yaml](korgi-189627525.yaml) |
+| kubectl-nv-760657461 | evidence_only | [kubectl-nv-760657461.md](kubectl-nv-760657461.md) | [kubectl-nv-760657461.yaml](kubectl-nv-760657461.yaml) |
+| kubevirt-gpu-device-plugin-202012660 | evidence_only | [kubevirt-gpu-device-plugin-202012660.md](kubevirt-gpu-device-plugin-202012660.md) | [kubevirt-gpu-device-plugin-202012660.yaml](kubevirt-gpu-device-plugin-202012660.yaml) |
+| kumo-engine-1402052651 | evidence_only | [kumo-engine-1402052651.md](kumo-engine-1402052651.md) | [kumo-engine-1402052651.yaml](kumo-engine-1402052651.yaml) |
 | kumo-ts-1189925573 | evidence_only | [kumo-ts-1189925573.md](kumo-ts-1189925573.md) | [kumo-ts-1189925573.yaml](kumo-ts-1189925573.yaml) |
+| kvpress-884452470 | evidence_only | [kvpress-884452470.md](kvpress-884452470.md) | [kvpress-884452470.yaml](kvpress-884452470.yaml) |
+| l2fwd-nv-332930034 | evidence_only | [l2fwd-nv-332930034.md](l2fwd-nv-332930034.md) | [l2fwd-nv-332930034.yaml](l2fwd-nv-332930034.yaml) |
 | lddl-516437663 | evidence_only | [lddl-516437663.md](lddl-516437663.md) | [lddl-516437663.yaml](lddl-516437663.yaml) |
+| libcudacxx-296415674 | evidence_only | [libcudacxx-296415674.md](libcudacxx-296415674.md) | [libcudacxx-296415674.yaml](libcudacxx-296415674.yaml) |
+| libdeflate-561074006 | evidence_only | [libdeflate-561074006.md](libdeflate-561074006.md) | [libdeflate-561074006.yaml](libdeflate-561074006.yaml) |
+| libglvnd-12420382 | evidence_only | [libglvnd-12420382.md](libglvnd-12420382.md) | [libglvnd-12420382.yaml](libglvnd-12420382.yaml) |
+| libmctp-796799581 | evidence_only | [libmctp-796799581.md](libmctp-796799581.md) | [libmctp-796799581.yaml](libmctp-796799581.yaml) |
+| libnst-1463421126 | evidence_only | [libnst-1463421126.md](libnst-1463421126.md) | [libnst-1463421126.yaml](libnst-1463421126.yaml) |
 | logsage-1095945157 | evidence_only | [logsage-1095945157.md](logsage-1095945157.md) | [logsage-1095945157.yaml](logsage-1095945157.yaml) |
 | magnumio-318635390 | evidence_only | [magnumio-318635390.md](magnumio-318635390.md) | [magnumio-318635390.yaml](magnumio-318635390.yaml) |
 | matx-406542788 | manual_reviewed | [matx-406542788.md](matx-406542788.md) | [matx-406542788.yaml](matx-406542788.yaml) |

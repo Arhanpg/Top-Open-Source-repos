@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T23:52:36+00:00'
+evidence_fingerprint: 70750f553199611737cfc2cd87e6aa9c86083dad8bc5e2bc61f2aaf84a05506a
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/closure-compiler-js
+  repository_id: 63377929
+  url: https://github.com/google/closure-compiler-js
+  description: Package for the JS version of closure-compiler for use via NPM
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-07-27T23:41:18Z'
+  stars: 1827
+  readme_url: https://github.com/google/closure-compiler-js/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 5d37c472895745419c61956798aa05effc96356f
+  manifest_paths:
+  - package.json
+  - samples/package.json
+  source_files_inspected:
+  - samples/src/index.js
+  - index.js
+  - lib/gulp.js
+  - lib/webpack.js
+  repository_tree:
+    status: captured
+    sha: 864ab8161c22606d3e02cff018825d8ffdceb796
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Note**: This package is now deprecated. Distribution of the JavaScript version has been moved to the
+    main npm distribution at https://www.npmjs.com/package/google-closure-compiler. This package will continue to
+    work, but no new versions of the package will be published.'
+  why_used: Package for the JS version of closure-compiler for use via NPM
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - chai
+    - google-closure-compiler-js
+    - gulp-sourcemaps
+    - minimist
+    - mocha
+    - ncp
+    - vinyl
+    - webpack-core
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: samples/src/index.js,
+    index.js, lib/gulp.js, lib/webpack.js'
+  setup_and_usage:
+  - 'Usage: *These instructions will continue to work, but the package is deprecated.'
+  - 'Usage: Development has moved to https://www.npmjs.com/package/google-closure-compiler.*'
+  - 'Usage: First, install the latest version:'
+  - 'Usage: yarn add google-closure-compiler-js --dev # or'
+  - 'Usage: npm install --save-dev google-closure-compiler-js'
+  - 'Usage: The module supports modern web browsers as well as Node v4 LTS, and provides compile as a low-level
+    method to compile JavaScript.'
+  - 'Usage: By default, this compiles ES6 to ES5 and includes the default set of ECMAScript externs files.'
+  - 'Usage: const compile = require(''google-closure-compiler-js'').compile;'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/closure-compiler-js/blob/master/README.md
+  path: README.md
+  blob_sha: 5d37c472895745419c61956798aa05effc96356f
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 5a3fb64cfc2ad814d9fc3349ed56667fd265a5da
+  retrieved: true
+- type: manifest
+  path: samples/package.json
+  blob_sha: 3c5405bfb79e176a8e8c7b8392f7051b9ce2983b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 20953
+- type: Git tree
+  status: captured
+  sha: 864ab8161c22606d3e02cff018825d8ffdceb796
+  truncated: false
+- type: source_file
+  path: samples/src/index.js
+  blob_sha: c63cd176fc9b58c151038e69314e5e094d15545f
+  retrieved: true
+- type: source_file
+  path: index.js
+  blob_sha: 3c67e43e342c9290b8d59ab785ecf1990abe8e01
+  retrieved: true
+- type: source_file
+  path: lib/gulp.js
+  blob_sha: f6057e25cda2856f72a94d00fc906715c64a2e21
+  retrieved: true
+- type: source_file
+  path: lib/webpack.js
+  blob_sha: 062a6d09327b374465e81b32a9869775fbf16d84
+  retrieved: true

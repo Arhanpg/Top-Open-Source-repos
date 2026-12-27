@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:02:52+00:00'
+evidence_fingerprint: 6a64a95c8494ad4375c558b944ccb7695153382facf6e24ac2c5be7ee433222b
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/SWIMDataIngestion
+  repository_id: 469510325
+  url: https://github.com/Azure/SWIMDataIngestion
+  description: Azure Architecture Center Contribution - Ingest Federal Aviation Administration’s (FAA) System Wide
+    Information Management (SWIM) Program to analyze flight data
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-09-29T16:59:27Z'
+  stars: 13
+  readme_url: https://github.com/Azure/SWIMDataIngestion/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a09bf6ef478aa7536cc8575ffc4b00171da2ee35
+  manifest_paths: []
+  source_files_inspected:
+  - Chef/.chef/config.rb
+  - Chef/cookbooks/KafkaServer/attributes/default.rb
+  - Chef/cookbooks/KafkaServer/metadata.rb
+  - Chef/cookbooks/KafkaServer/Policyfile.rb
+  repository_tree:
+    status: captured
+    sha: babb2da6d2ea57c403d1cbdfd5151e0da667e4e5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Demo project presented at Automate for Good 2021. It shows how to integrate Chef Infra, Chef InSpec,
+    Test Kitchen, Terraform, Terraform Cloud, and GitHub Actions in order to fully automate and create Data Analytics
+    environments.
+  why_used: Azure Architecture Center Contribution - Ingest Federal Aviation Administration’s (FAA) System Wide
+    Information Management (SWIM) Program to analyze flight data
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Ruby
+    - HTML
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Chef/.chef/config.rb,
+    Chef/cookbooks/KafkaServer/attributes/default.rb, Chef/cookbooks/KafkaServer/metadata.rb, Chef/cookbooks/KafkaServer/Policyfile.rb'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/SWIMDataIngestion/blob/main/README.md
+  path: README.md
+  blob_sha: a09bf6ef478aa7536cc8575ffc4b00171da2ee35
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 15529
+    Ruby: 14825
+    HTML: 6183
+    Python: 2181
+- type: Git tree
+  status: captured
+  sha: babb2da6d2ea57c403d1cbdfd5151e0da667e4e5
+  truncated: false
+- type: source_file
+  path: Chef/.chef/config.rb
+  blob_sha: dfa91ebd099e38c4909eeb9918daafba474c2001
+  retrieved: true
+- type: source_file
+  path: Chef/cookbooks/KafkaServer/attributes/default.rb
+  blob_sha: c0440132aca764ca4d96131242a4b0d254823bd2
+  retrieved: true
+- type: source_file
+  path: Chef/cookbooks/KafkaServer/metadata.rb
+  blob_sha: 8e8f890c65ae00becd8f30f6b32d4515ce748269
+  retrieved: true
+- type: source_file
+  path: Chef/cookbooks/KafkaServer/Policyfile.rb
+  blob_sha: a7afa83d23791f5af0eef95d52db74aa53eabc49
+  retrieved: true

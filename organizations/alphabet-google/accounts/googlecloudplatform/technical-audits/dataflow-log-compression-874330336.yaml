@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T23:53:56+00:00'
+evidence_fingerprint: 8d6aa0098be35557a3f7ee3024eb00857f0b164683d2ec878d38d7a53a77e071
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/dataflow-log-compression
+  repository_id: 874330336
+  url: https://github.com/GoogleCloudPlatform/dataflow-log-compression
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-23T13:06:50Z'
+  stars: 7
+  readme_url: https://github.com/GoogleCloudPlatform/dataflow-log-compression/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 035960acd468807b5669c8435bf7233a9ebee901
+  manifest_paths:
+  - compress_and_clean/Dockerfile
+  - compress_and_clean/requirements.txt
+  - decompress/Dockerfile
+  - decompress/requirements.txt
+  source_files_inspected:
+  - compress_and_clean/compress_and_clean_logs.py
+  - decompress/decompress_logs.py
+  repository_tree:
+    status: captured
+    sha: 6c793a254df309fe3816b1a52fe7a0cb74b12860
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains two Apache Beam pipelines designed to manage the compression, storage, and cleanup
+    of log files in Google Cloud Storage (GCS). These pipelines help efficiently manage storage costs and access
+    speed for logs by compressing files into Nearline/Coldline/Archival storage and decompressing them into Standard
+    storage with TTL metadata for automated cleanup.
+  why_used: This repository contains two Apache Beam pipelines designed to manage the compression, storage, and
+    cleanup of log files in Google Cloud Storage (GCS). These pipelines help efficiently manage storage costs and
+    access speed for logs by compressing files into Nearline/Coldline/Archival storage and decompressing them into
+    Standard storage with TTL metadata for automated cleanup.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - apache-beam
+    - google-cloud-storage
+    - zstandard
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: compress_and_clean/compress_and_clean_logs.py,
+    decompress/decompress_logs.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/dataflow-log-compression/blob/main/README.md
+  path: README.md
+  blob_sha: 035960acd468807b5669c8435bf7233a9ebee901
+  retrieved: true
+- type: manifest
+  path: compress_and_clean/Dockerfile
+  blob_sha: 9c4c21d3e254c657dc830505ee3e4183bc91003d
+  retrieved: true
+- type: manifest
+  path: compress_and_clean/requirements.txt
+  blob_sha: 2ce40d5dcb5914525c06a44bc9a93ad94f3cf9cf
+  retrieved: true
+- type: manifest
+  path: decompress/Dockerfile
+  blob_sha: 6d58d15f48dd4ec605ac0091a871b7231a5b3286
+  retrieved: true
+- type: manifest
+  path: decompress/requirements.txt
+  blob_sha: 2ce40d5dcb5914525c06a44bc9a93ad94f3cf9cf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 18180
+    Dockerfile: 3106
+- type: Git tree
+  status: captured
+  sha: 6c793a254df309fe3816b1a52fe7a0cb74b12860
+  truncated: false
+- type: source_file
+  path: compress_and_clean/compress_and_clean_logs.py
+  blob_sha: b4a3e721e81ea57a4d532821b0f56c52e56a1266
+  retrieved: true
+- type: source_file
+  path: decompress/decompress_logs.py
+  blob_sha: eda2ac420994b2b622605148481f72ae28dd524d
+  retrieved: true

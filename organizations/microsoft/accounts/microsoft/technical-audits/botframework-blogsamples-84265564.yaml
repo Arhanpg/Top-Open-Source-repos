@@ -1,0 +1,150 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T23:57:01+00:00'
+evidence_fingerprint: 159fd3a66f93a8e9a7c210d96763eaf084c672690ac62975c38ca4363e6ea716
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BotFramework-BlogSamples
+  repository_id: 84265564
+  url: https://github.com/microsoft/BotFramework-BlogSamples
+  description: 'Welcome to the Bot Framework samples repository. Here you will find sample bots that take advantage
+    of Bot Framework capabilities. '
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-11T10:54:54Z'
+  stars: 376
+  readme_url: https://github.com/microsoft/BotFramework-BlogSamples/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c591d3d854c77fd572472956514f6ac21a20fc22
+  manifest_paths:
+  - StackOverflow-Bot/StackBot/Dockerfile
+  - StackOverflow-Bot/StackBot/package.json
+  - StackOverflow-Bot/StackCode/package.json
+  - blog-samples/Node/Blog-CustomState-CosmosDB/package.json
+  - blog-samples/Node/Blog-Qna-Attachments/package.json
+  - blog-samples/Node/Blog-Redux-Bot/package.json
+  source_files_inspected:
+  - blog-samples/Node/Blog-CustomState-CosmosDB/app.js
+  - blog-samples/Node/Blog-Qna-Attachments/app.js
+  - blog-samples/Node/Blog-Redux-Bot/app.js
+  - SDKV4-Samples/js/complexDialogBot/index.js
+  repository_tree:
+    status: captured
+    sha: dee713b06be0968fa0c74745ecfcf6bf64aaba9a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo contains samples that are specifically used in the blog posts. You can find additional SDK
+    V4 and SDK V3 in the BotBuilder-Samples repo.
+  why_used: Welcome to the Bot Framework samples repository. Here you will find sample bots that take advantage
+    of Bot Framework capabilities.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - HTML
+    - JavaScript
+    - TypeScript
+    - ASP.NET
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/mocha'
+    - '@types/node'
+    - botbuilder
+    - botbuilder-azure
+    - botbuilder-cognitiveservices
+    - devnull
+    - dotenv
+    - express
+    - https
+    - jest
+    - lodash
+    - mocha
+    - opn
+    - redux
+    - redux-saga
+    - request
+    - request-promise
+    - restify
+    - typescript
+    - vscode
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: blog-samples/Node/Blog-CustomState-CosmosDB/app.js,
+    blog-samples/Node/Blog-Qna-Attachments/app.js, blog-samples/Node/Blog-Redux-Bot/app.js, SDKV4-Samples/js/complexDialogBot/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BotFramework-BlogSamples/blob/master/README.md
+  path: README.md
+  blob_sha: c591d3d854c77fd572472956514f6ac21a20fc22
+  retrieved: true
+- type: manifest
+  path: StackOverflow-Bot/StackBot/Dockerfile
+  blob_sha: 44f0a4a82901a65c3f76daac7c937dd098ad62be
+  retrieved: true
+- type: manifest
+  path: StackOverflow-Bot/StackBot/package.json
+  blob_sha: 5995e7d5831a56b7065475dae05e90c7d4801015
+  retrieved: true
+- type: manifest
+  path: StackOverflow-Bot/StackCode/package.json
+  blob_sha: d375c3a38b7ee0fd0eef96c8cd377561deb77ff7
+  retrieved: true
+- type: manifest
+  path: blog-samples/Node/Blog-CustomState-CosmosDB/package.json
+  blob_sha: 1e1982aee4b93cd4eeb3270556a7cc0c3630d780
+  retrieved: true
+- type: manifest
+  path: blog-samples/Node/Blog-Qna-Attachments/package.json
+  blob_sha: 00fe26ea3cb891d84320b25e55d1b592e0d92495
+  retrieved: true
+- type: manifest
+  path: blog-samples/Node/Blog-Redux-Bot/package.json
+  blob_sha: 0706edac7bb596019623b6a93ddd1c44a9527d6d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 477542
+    HTML: 155262
+    JavaScript: 124330
+    TypeScript: 13693
+    ASP.NET: 1094
+    Shell: 130
+    Dockerfile: 76
+- type: Git tree
+  status: captured
+  sha: dee713b06be0968fa0c74745ecfcf6bf64aaba9a
+  truncated: false
+- type: source_file
+  path: blog-samples/Node/Blog-CustomState-CosmosDB/app.js
+  blob_sha: f60e5668e01b1fd7019520d13c7a73b307f76205
+  retrieved: true
+- type: source_file
+  path: blog-samples/Node/Blog-Qna-Attachments/app.js
+  blob_sha: 0bec0f42729b2a37e847eb92e82493f964641a85
+  retrieved: true
+- type: source_file
+  path: blog-samples/Node/Blog-Redux-Bot/app.js
+  blob_sha: de071e129a42827f776ffa19807114629d2e9757
+  retrieved: true
+- type: source_file
+  path: SDKV4-Samples/js/complexDialogBot/index.js
+  blob_sha: 6703c3ac0612f23dabd497991f8e66c984fec55f
+  retrieved: true

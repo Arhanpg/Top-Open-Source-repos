@@ -1,0 +1,151 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:09:48+00:00'
+evidence_fingerprint: aa98d6a21a4875b0288da4c393df1866bb18f56121a99360a9eec974c3ac80ee
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-terraform-dev-container
+  repository_id: 550729194
+  url: https://github.com/awslabs/aws-terraform-dev-container
+  description: A VSCode Dev Container with tools to help you build and manage AWS infrastructure with Terraform
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-27T08:21:34Z'
+  stars: 165
+  readme_url: https://github.com/awslabs/aws-terraform-dev-container/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3120caba7617ab0d6de13bcea9149f6836793954
+  manifest_paths:
+  - Makefile
+  - .devcontainer/Dockerfile
+  source_files_inspected:
+  - .devcontainer/library-scripts/cloud-cli-tools.sh
+  - .devcontainer/library-scripts/common-utils.sh
+  - .devcontainer/library-scripts/terraform-tools.sh
+  - .devcontainer/post-start.sh
+  repository_tree:
+    status: captured
+    sha: 9594d029951dc14b033c02724eb283bb994f1c2f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A Visual Studio Code dev container that gives you a pre-configured environment for developing, testing,
+    and deploying Terraform infrastructure as code across AWS, Microsoft Azure, and Google Cloud Platform (GCP).
+  why_used: A VSCode Dev Container with tools to help you build and manage AWS infrastructure with Terraform
+  core_features:
+  - name: 'Multi-cloud command line tooling: AWS CLI v2, Azure CLI, and Google Cloud SDK.'
+    description: 'Multi-cloud command line tooling: AWS CLI v2, Azure CLI, and Google Cloud SDK.'
+    evidence:
+    - README.md#Features
+  - name: 'Terraform and supporting tools: terraform, terraform-docs, tflint (with AWS, Azure, and GCP rulesets),
+      tfsec, terrascan, terragrunt, Terratest, infracost, check'
+    description: 'Terraform and supporting tools: terraform, terraform-docs, tflint (with AWS, Azure, and GCP rulesets),
+      tfsec, terrascan, terragrunt, Terratest, infracost, checkov, and pre-commit.'
+    evidence:
+    - README.md#Features
+  - name: 'VS Code integration: pre-installed extensions, editor settings, and tasks for common Terraform and authentication
+      workflows.'
+    description: 'VS Code integration: pre-installed extensions, editor settings, and tasks for common Terraform
+      and authentication workflows.'
+    evidence:
+    - README.md#Features
+  - name: Pre-commit hooks for Terraform formatting, validation, documentation, security scanning, and secret detection.
+    description: Pre-commit hooks for Terraform formatting, validation, documentation, security scanning, and secret
+      detection.
+    evidence:
+    - README.md#Features
+  - name: Host credential mounts for AWS, Azure, GCP, and SSH, so credentials stay on the host.
+    description: Host credential mounts for AWS, Azure, GCP, and SSH, so credentials stay on the host.
+    evidence:
+    - README.md#Features
+  - name: A persistent Terraform plugin cache to speed up repeated terraform init runs.
+    description: A persistent Terraform plugin cache to speed up repeated terraform init runs.
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Shell
+    - Dockerfile
+    - HCL
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .devcontainer/library-scripts/cloud-cli-tools.sh,
+    .devcontainer/library-scripts/common-utils.sh, .devcontainer/library-scripts/terraform-tools.sh, .devcontainer/post-start.sh'
+  setup_and_usage:
+  - 'Installation: You can use the dev container in two ways: open this repository directly, or add the container
+    to an existing Terraform project.'
+  - 'Getting started: 1. Open the project folder in VS Code:'
+  - 'Getting started: code aws-terraform-dev-container'
+  - 'Getting started: 2. When VS Code prompts you, select **Reopen in Container**. You can also open the command
+    palette (F1) and run **Dev Containers: Reopen in Container**.'
+  - 'Getting started: 3. Wait for the container to build. The first build downloads the base image and installs
+    the tools, which can take several minutes.'
+  - 'Getting started: 4. When the container starts, the post-start command clears the terminal and prints the installed
+    tool versions, the working directory, and authentication hints.'
+  - 'Getting started: Once the container is running, authenticate to a cloud provider and initialize Terraform:'
+  - 'Getting started: .devcontainer/scripts/aws-auth.sh'
+  limitations:
+  - 'Security considerations: - Credentials are mounted from the host rather than stored in the image.'
+  - 'Security considerations: - Binary downloads in the build are verified against published SHA256 checksums (see
+    .devcontainer/library-scripts/terraform-tools.sh).'
+  - 'Security considerations: - The base image is pinned to a specific minor version rather than a floating tag,
+    and third-party GitHub Actions used in continuous integration (CI) are pinned to commit SHAs.'
+  - 'Security considerations: - Cloud-provider CLIs (Azure CLI, Google Cloud SDK) are installed from their vendors''
+    official apt repositories with signed-by= keyrings.'
+  - 'Security considerations: - Pre-commit hooks run security scanning and secret detection before code is committed.'
+  - 'Security: See Security for how to report a vulnerability.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-terraform-dev-container/blob/main/README.md
+  path: README.md
+  blob_sha: 3120caba7617ab0d6de13bcea9149f6836793954
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 50933f3ac10b44ef6f50fcb37feb77a7514d2125
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 7f93a260be43493442e190dbef0d41fff68de770
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 16140
+    Dockerfile: 2320
+    HCL: 1083
+    Makefile: 392
+- type: Git tree
+  status: captured
+  sha: 9594d029951dc14b033c02724eb283bb994f1c2f
+  truncated: false
+- type: source_file
+  path: .devcontainer/library-scripts/cloud-cli-tools.sh
+  blob_sha: aefccd3f1a432fd81d60d36afda8be4d43be6ce0
+  retrieved: true
+- type: source_file
+  path: .devcontainer/library-scripts/common-utils.sh
+  blob_sha: a916ed23483757778098904301c07688572bdcc2
+  retrieved: true
+- type: source_file
+  path: .devcontainer/library-scripts/terraform-tools.sh
+  blob_sha: 41c26c160697afe21ff9b19ca5aa01c84bb65ede
+  retrieved: true
+- type: source_file
+  path: .devcontainer/post-start.sh
+  blob_sha: 0693de1f9f3fd49926a4f565460efbb0da66ea1a
+  retrieved: true

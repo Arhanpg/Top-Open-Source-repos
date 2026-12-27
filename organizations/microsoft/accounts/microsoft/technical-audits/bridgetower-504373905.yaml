@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:13:24+00:00'
+evidence_fingerprint: b315de89b2d8db49fbdf9012bb3d65e7872e93bb161bdf4ba9f8e0543c6d9ee6
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BridgeTower
+  repository_id: 504373905
+  url: https://github.com/microsoft/BridgeTower
+  description: 'Open source code for AAAI 2023 Paper "BridgeTower: Building Bridges Between Encoders in Vision-Language
+    Representation Learning"'
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-06T23:21:24Z'
+  stars: 167
+  readme_url: https://github.com/microsoft/BridgeTower/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1ae4e02e76cf9ce9d7a2f29a06f20745f4f2a283
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - src/config.py
+  - src/datamodules/__init__.py
+  - src/datamodules/coco_caption_karpathy_datamodule.py
+  repository_tree:
+    status: captured
+    sha: 88cfd8a0e676416f8e437ed3de68e9cee3c41705
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repo is the official Pytorch implementation of "BridgeTower: Building Bridges Between Encoders
+    in Vision-Language Representation Learning".'
+  why_used: 'Open source code for AAAI 2023 Paper "BridgeTower: Building Bridges Between Encoders in Vision-Language
+    Representation Learning"'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - Markdown
+    - Pillow
+    - click
+    - datasets
+    - einops
+    - ftfy
+    - gpustat
+    - ipdb
+    - matplotlib
+    - numpy
+    - opencv-python
+    - pandas
+    - protobuf
+    - pyarrow
+    - pytorch-lightning
+    - requests
+    - sacred
+    - scikit-learn
+    - scipy
+    - six
+    - tensorboard
+    - timm
+    - tokenizers
+    - torch
+    - torchaudio
+    - torchmetrics
+    - torchvision
+    - tqdm
+    - transformers
+    - urllib3
+    - wandb
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/__init__.py, src/config.py,
+    src/datamodules/__init__.py, src/datamodules/coco_caption_karpathy_datamodule.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BridgeTower/blob/main/README.md
+  path: README.md
+  blob_sha: 1ae4e02e76cf9ce9d7a2f29a06f20745f4f2a283
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 583db94be66f4c3d754f6cdcc10c5856d49fae4c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 481575
+    Shell: 20557
+- type: Git tree
+  status: captured
+  sha: 88cfd8a0e676416f8e437ed3de68e9cee3c41705
+  truncated: false
+- type: source_file
+  path: src/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/config.py
+  blob_sha: c14000e06686c412285b85059ce1e659d1de070b
+  retrieved: true
+- type: source_file
+  path: src/datamodules/__init__.py
+  blob_sha: 1ead961411f06c9a213975157a9a296fb57ecb0c
+  retrieved: true
+- type: source_file
+  path: src/datamodules/coco_caption_karpathy_datamodule.py
+  blob_sha: b71fa2f3de88ed11f734976800d18c4f9c5ad329
+  retrieved: true

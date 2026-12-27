@@ -1,0 +1,148 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:16:13+00:00'
+evidence_fingerprint: bc1c549c5313e35ed158fea03eccdb0cad6ce692d93f13f4ece6b4869f0d3202
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/cloudprober
+  repository_id: 93106035
+  url: https://github.com/google/cloudprober
+  description: '[Moved to cloudprober/cloudprober] An active monitoring software to detect failures before your
+    customers do.'
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-10-29T01:03:34Z'
+  stars: 1391
+  readme_url: https://github.com/google/cloudprober/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 25b99ad4cbc27a7124ca3372ef7956412eb005eb
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  - contrib/Dockerfile
+  - contrib/Makefile
+  - docs/Makefile
+  source_files_inspected:
+  - cmd/cloudprober.go
+  - contrib/gcp/cmd/bigquery_probe.go
+  - prober/cmd/client.go
+  - probes/dns/cmd/dns.go
+  repository_tree:
+    status: captured
+    sha: 67870cfd4d408d6c48e449c589dad33caa36b8d8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '[Moved to cloudprober/cloudprober] An active monitoring software to detect failures before your customers
+    do.'
+  why_used: '[Moved to cloudprober/cloudprober] An active monitoring software to detect failures before your customers
+    do.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Makefile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - cloud.google.com/go
+    - cloud.google.com/go/bigquery
+    - cloud.google.com/go/logging
+    - cloud.google.com/go/pubsub
+    - github.com/DataDog/datadog-api-client-go
+    - github.com/aws/aws-sdk-go
+    - github.com/golang/glog
+    - github.com/golang/protobuf
+    - github.com/google/shlex
+    - github.com/hashicorp/golang-lru
+    - github.com/hoisie/redis
+    - github.com/jstemmer/go-junit-report
+    - github.com/kylelemons/godebug
+    - github.com/lib/pq
+    - github.com/miekg/dns
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sys
+    - google.golang.org/api
+    - google.golang.org/appengine
+    - google.golang.org/genproto
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/cloudprober.go,
+    contrib/gcp/cmd/bigquery_probe.go, prober/cmd/client.go, probes/dns/cmd/dns.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/cloudprober/blob/master/README.md
+  path: README.md
+  blob_sha: 25b99ad4cbc27a7124ca3372ef7956412eb005eb
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 7650e9f1aacbf154d5b71e074ffefa5468591095
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: b8f8771784edcd354a35407e830f566f486f4941
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: e7c6f83350b51feef581970d3572f8a063f54c26
+  retrieved: true
+- type: manifest
+  path: contrib/Dockerfile
+  blob_sha: 6229fc9d7ca5d067813ce1038207f47ccaf9c981
+  retrieved: true
+- type: manifest
+  path: contrib/Makefile
+  blob_sha: 60d81c3605bf3f7599f595f4d558223321cde211
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: fb6823506278da6ee6329ccb33953f8dfbb91bc8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 949168
+    Shell: 7867
+    Makefile: 2750
+    Dockerfile: 1637
+- type: Git tree
+  status: captured
+  sha: 67870cfd4d408d6c48e449c589dad33caa36b8d8
+  truncated: false
+- type: source_file
+  path: cmd/cloudprober.go
+  blob_sha: 588585dd21e27b941e7a7172d3bad2a40b7c7a42
+  retrieved: true
+- type: source_file
+  path: contrib/gcp/cmd/bigquery_probe.go
+  blob_sha: 29ea586662e37de6731811a20e3fe8307ffecc22
+  retrieved: true
+- type: source_file
+  path: prober/cmd/client.go
+  blob_sha: f889d00c092fd5485cc5877dd475df264e89049b
+  retrieved: true
+- type: source_file
+  path: probes/dns/cmd/dns.go
+  blob_sha: 5b042962f288e52faf84077f7776d45dfc5f69d2
+  retrieved: true

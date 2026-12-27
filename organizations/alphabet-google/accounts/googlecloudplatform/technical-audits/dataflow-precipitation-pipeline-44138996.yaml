@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T23:58:44+00:00'
+evidence_fingerprint: 116dfcfd5cf2268681192a717c183cc2b2b7b1e92ec0d053b4fde8cdacf48374
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/dataflow-precipitation-pipeline
+  repository_id: 44138996
+  url: https://github.com/GoogleCloudPlatform/dataflow-precipitation-pipeline
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-04-26T03:57:15Z'
+  stars: 6
+  readme_url: https://github.com/GoogleCloudPlatform/dataflow-precipitation-pipeline/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 931c420af13ca6fa193a7eb3eecb1d3562b3e960
+  manifest_paths:
+  - daily-precipitation-sample/pom.xml
+  source_files_inspected:
+  - daily-precipitation-sample/src/main/java/com/google/cloud/dataflow/samples/daily_precipitation_sample/DailyPrecipitationPipeline.java
+  - daily-precipitation-sample/src/main/java/com/google/cloud/dataflow/samples/daily_precipitation_sample/PathUtil.java
+  - daily-precipitation-sample/src/main/java/com/google/cloud/dataflow/samples/daily_precipitation_sample/PrecipitationOptions.java
+  - daily-precipitation-sample/src/main/java/com/google/cloud/dataflow/samples/daily_precipitation_sample/PrecipitationPipeline.java
+  repository_tree:
+    status: captured
+    sha: be49f1c0a8ccdd477e616ab7ff96f212e8b21a63
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Both Google Dataflow and Google BigQuery can be tricky to use, let alone combining the two. This example
+    pipeline uses both technologies extensively and implements several features (both simple and complicated) that
+    you may need in your own project. Feel free to explore this example as you like. We hope it may serve some small
+    part in furthering your endevours.
+  why_used: Both Google Dataflow and Google BigQuery can be tricky to use, let alone combining the two. This example
+    pipeline uses both technologies extensively and implements several features (both simple and complicated) that
+    you may need in your own project. Feel free to explore this example as you like. We hope it may serve some small
+    part in furthering your endevours.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - core
+    - daily-precipitation-sample
+    - google-cloud-dataflow-java-sdk-all
+    - gson
+    - guava
+    - junit
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: daily-precipitation-sample/src/main/java/com/google/cloud/dataflow/samples/daily_precipitation_sample/DailyPrecipitationPipeline.java,
+    daily-precipitation-sample/src/main/java/com/google/cloud/dataflow/samples/daily_precipitation_sample/PathUtil.java,
+    daily-precipitation-sample/src/main/java/com/google/cloud/dataflow/samples/daily_precipitation_sample/PrecipitationOptions.java,
+    daily-precipitation-sample/src/main/java/com/google/cloud/dataflow/samples/daily_precipitation_sample/PrecipitationPipeline.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/dataflow-precipitation-pipeline/blob/master/README.md
+  path: README.md
+  blob_sha: 931c420af13ca6fa193a7eb3eecb1d3562b3e960
+  retrieved: true
+- type: manifest
+  path: daily-precipitation-sample/pom.xml
+  blob_sha: 4595bef2738b3bf65e6b1cb477a2c292871edddb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 32507
+- type: Git tree
+  status: captured
+  sha: be49f1c0a8ccdd477e616ab7ff96f212e8b21a63
+  truncated: false
+- type: source_file
+  path: daily-precipitation-sample/src/main/java/com/google/cloud/dataflow/samples/daily_precipitation_sample/DailyPrecipitationPipeline.java
+  blob_sha: d2d04054cb64a3b58a5dfa4d7630185bf0ff3920
+  retrieved: true
+- type: source_file
+  path: daily-precipitation-sample/src/main/java/com/google/cloud/dataflow/samples/daily_precipitation_sample/PathUtil.java
+  blob_sha: 093da33d9819bb7deff3a7dba35879424433c370
+  retrieved: true
+- type: source_file
+  path: daily-precipitation-sample/src/main/java/com/google/cloud/dataflow/samples/daily_precipitation_sample/PrecipitationOptions.java
+  blob_sha: ad668aea34aa108b0182d80acd9ef14fb96dc149
+  retrieved: true
+- type: source_file
+  path: daily-precipitation-sample/src/main/java/com/google/cloud/dataflow/samples/daily_precipitation_sample/PrecipitationPipeline.java
+  blob_sha: 0eef63eb91142d13fea85c18dcb1ad9b60ecea2d
+  retrieved: true

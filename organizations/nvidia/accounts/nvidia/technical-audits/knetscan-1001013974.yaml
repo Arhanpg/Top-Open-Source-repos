@@ -1,0 +1,246 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:02:05+00:00'
+evidence_fingerprint: a930af2955e0e63642a061db9d9067e4a26ac8b72e8e21b33971af243a4c6eb3
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/knetscan
+  repository_id: 1001013974
+  url: https://github.com/NVIDIA/knetscan
+  description: KNetScan – A Scalable Kubernetes Port Discovery and Reachability Analyzer
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-06-12T20:16:05Z'
+  stars: 8
+  readme_url: https://github.com/NVIDIA/knetscan/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 71cfb0b9706c67cdb140a355e7f8c4185aa0de97
+  manifest_paths:
+  - knetscan-init/Dockerfile
+  - knetscan-init/go.mod
+  - knetscan-init/Makefile
+  - knetscan-wf/go.mod
+  - knetscan-wf/Makefile
+  - knetscan/Dockerfile
+  source_files_inspected:
+  - knetscan-init/cmd/knetscan-init/main.go
+  - knetscan/cmd/knetscan/main.go
+  - knetscan-wf/main.go
+  - knetscan-init/pkg/common/struct.go
+  repository_tree:
+    status: captured
+    sha: 0bb806067cbbfe0b2978a3a748e71aed3645df1b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains several components:'
+  why_used: KNetScan – A Scalable Kubernetes Port Discovery and Reachability Analyzer
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Jupyter Notebook
+    - Makefile
+    - CSS
+    - Dockerfile
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/AdaLogics/go-fuzz-headers
+    - github.com/Azure/go-ansiterm
+    - github.com/BurntSushi/toml
+    - github.com/MakeNowJust/heredoc
+    - github.com/Masterminds/goutils
+    - github.com/Masterminds/semver/v3
+    - github.com/Masterminds/sprig/v3
+    - github.com/Masterminds/squirrel
+    - github.com/Microsoft/hcsshim
+    - github.com/NVIDIA/knetscan/knetscan
+    - github.com/Ullaakut/nmap/v3
+    - github.com/asaskevich/govalidator
+    - github.com/beorn7/perks
+    - github.com/cespare/xxhash/v2
+    - github.com/chai2010/gettext-go
+    - github.com/containerd/containerd
+    - github.com/containerd/log
+    - github.com/cyphar/filepath-securejoin
+    - github.com/davecgh/go-spew
+    - github.com/distribution/reference
+    - github.com/docker/cli
+    - github.com/docker/distribution
+    - github.com/docker/docker
+    - github.com/docker/docker-credential-helpers
+    - github.com/docker/go-connections
+    - github.com/docker/go-metrics
+    - github.com/elastic/elastic-transport-go/v8
+    - github.com/elastic/go-elasticsearch
+    - github.com/elastic/go-elasticsearch/v8
+    - github.com/emicklei/go-restful/v3
+    - github.com/evanphx/json-patch
+    - github.com/exponent-io/jsonpath
+    - github.com/fatih/color
+    - github.com/felixge/httpsnoop
+    - github.com/go-errors/errors
+    - github.com/go-gorp/gorp/v3
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/gobwas/glob
+    - github.com/gogo/protobuf
+    - github.com/golang/protobuf
+    - github.com/google/btree
+    - github.com/google/gnostic-models
+    - github.com/google/go-cmp
+    - github.com/google/gofuzz
+    - github.com/google/shlex
+    - github.com/google/uuid
+    - github.com/gorilla/mux
+    - github.com/gorilla/websocket
+    - github.com/gosuri/uitable
+    - github.com/gregjones/httpcache
+    - github.com/hashicorp/errwrap
+    - github.com/hashicorp/go-multierror
+    - github.com/huandu/xstrings
+    - github.com/imdario/mergo
+    - github.com/inconshreveable/mousetrap
+    - github.com/jmoiron/sqlx
+    - github.com/josharian/intern
+    - github.com/json-iterator/go
+    - github.com/klauspost/compress
+    - github.com/lann/builder
+    - github.com/lann/ps
+    - github.com/lib/pq
+    - github.com/liggitt/tabwriter
+    - github.com/mailru/easyjson
+    - github.com/mattn/go-colorable
+    - github.com/mattn/go-isatty
+    - github.com/mattn/go-runewidth
+    - github.com/matttproud/golang_protobuf_extensions/v2
+    - github.com/mitchellh/copystructure
+    - github.com/mitchellh/go-wordwrap
+    - github.com/mitchellh/reflectwalk
+    - github.com/mittwald/go-helm-client
+    - github.com/moby/locker
+    - github.com/moby/spdystream
+    - github.com/moby/term
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/monochromegane/go-gitignore
+    - github.com/munnerz/goautoneg
+    - github.com/mxk/go-flowrate
+    - github.com/opencontainers/go-digest
+    - github.com/opencontainers/image-spec
+    - github.com/peterbourgon/diskv
+    - github.com/pkg/errors
+    - github.com/pmezard/go-difflib
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/rivo/uniseg
+    - github.com/rs/zerolog
+    - github.com/rubenv/sql-migrate
+    - github.com/russross/blackfriday/v2
+    - github.com/shopspring/decimal
+    - github.com/sirupsen/logrus
+    - github.com/spf13/cast
+    - github.com/spf13/cobra
+    - github.com/stretchr/testify
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    - google.golang.org/appengine
+    - google.golang.org/protobuf
+    - gopkg.in/inf.v0
+    - gopkg.in/yaml.v2
+    - gopkg.in/yaml.v3
+    - k8s.io/api
+    - k8s.io/apimachinery
+    - k8s.io/client-go
+    - k8s.io/klog/v2
+    - k8s.io/kube-openapi
+    - k8s.io/utils
+    - sigs.k8s.io/json
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: knetscan-init/cmd/knetscan-init/main.go,
+    knetscan/cmd/knetscan/main.go, knetscan-wf/main.go, knetscan-init/pkg/common/struct.go'
+  setup_and_usage:
+  - 'Quick Start: Goto knetscan-wf README'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/knetscan/blob/main/README.md
+  path: README.md
+  blob_sha: 71cfb0b9706c67cdb140a355e7f8c4185aa0de97
+  retrieved: true
+- type: manifest
+  path: knetscan-init/Dockerfile
+  blob_sha: 2e70258e21e35ef98c3032ccdd27f64506da4c1d
+  retrieved: true
+- type: manifest
+  path: knetscan-init/go.mod
+  blob_sha: 394c547add58321f745a3622ec24d8e9816ac781
+  retrieved: true
+- type: manifest
+  path: knetscan-init/Makefile
+  blob_sha: 14d96e35792d35b56427038ed76d936795c87486
+  retrieved: true
+- type: manifest
+  path: knetscan-wf/go.mod
+  blob_sha: 7e322796b1485aa6f794cda604598f18a7c5606e
+  retrieved: true
+- type: manifest
+  path: knetscan-wf/Makefile
+  blob_sha: ea4b755759822c0f180c63784c7db06c03b84aed
+  retrieved: true
+- type: manifest
+  path: knetscan/Dockerfile
+  blob_sha: 32e91b39600a073278e190442bf54e44f76dd9a8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 171685
+    Jupyter Notebook: 14482
+    Makefile: 8822
+    CSS: 3688
+    Dockerfile: 1331
+    HTML: 1143
+- type: Git tree
+  status: captured
+  sha: 0bb806067cbbfe0b2978a3a748e71aed3645df1b
+  truncated: false
+- type: source_file
+  path: knetscan-init/cmd/knetscan-init/main.go
+  blob_sha: 9f1485778cfe9ba0ea581496fdb2cd6d50a05e0b
+  retrieved: true
+- type: source_file
+  path: knetscan/cmd/knetscan/main.go
+  blob_sha: 0c44881abfc674761dead102fa5ba92a1aad80f8
+  retrieved: true
+- type: source_file
+  path: knetscan-wf/main.go
+  blob_sha: 97a96e21357a08ee91d62b454d7a350c1d34f4ba
+  retrieved: true
+- type: source_file
+  path: knetscan-init/pkg/common/struct.go
+  blob_sha: 8bcd91eb8a29d3a44d0d2501a2ce5c635e5ac838
+  retrieved: true

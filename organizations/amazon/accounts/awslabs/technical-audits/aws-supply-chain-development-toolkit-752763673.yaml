@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:03:56+00:00'
+evidence_fingerprint: f25630bbde0b928e83993b976740c5c373f854a1b0cc004b4b18bf87129bb290
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-supply-chain-development-toolkit
+  repository_id: 752763673
+  url: https://github.com/awslabs/aws-supply-chain-development-toolkit
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-03-27T18:21:30Z'
+  stars: 2
+  readme_url: https://github.com/awslabs/aws-supply-chain-development-toolkit/blob/main/README.md
+  readme_path: README.md
+  readme_sha: dd8e00aec5c4d598fbe77f8301eec5a4c0130a8d
+  manifest_paths: []
+  source_files_inspected:
+  - ascutils/__init__.py
+  - ascutils/ingestion/__init__.py
+  - ascutils/ingestion/configs/__init__.py
+  - ascutils/ingestion/configs/entity.py
+  repository_tree:
+    status: captured
+    sha: b65ce503b29ed521e3bdb2fa824009981ad9971c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The AWS Supply Chain (ASC) Development Toolkit provides sample tools and scripts to set up your ASC instance.
+  why_used: The AWS Supply Chain (ASC) Development Toolkit provides sample tools and scripts to set up your ASC
+    instance.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ascutils/__init__.py,
+    ascutils/ingestion/__init__.py, ascutils/ingestion/configs/__init__.py, ascutils/ingestion/configs/entity.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-supply-chain-development-toolkit/blob/main/README.md
+  path: README.md
+  blob_sha: dd8e00aec5c4d598fbe77f8301eec5a4c0130a8d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 31248
+- type: Git tree
+  status: captured
+  sha: b65ce503b29ed521e3bdb2fa824009981ad9971c
+  truncated: false
+- type: source_file
+  path: ascutils/__init__.py
+  blob_sha: 8bd5aee0fba15b610f1d5ac2a828aced5ab54f6a
+  retrieved: true
+- type: source_file
+  path: ascutils/ingestion/__init__.py
+  blob_sha: 04f8b7b7668285eb867a67ab787dd82a55cf1625
+  retrieved: true
+- type: source_file
+  path: ascutils/ingestion/configs/__init__.py
+  blob_sha: 04f8b7b7668285eb867a67ab787dd82a55cf1625
+  retrieved: true
+- type: source_file
+  path: ascutils/ingestion/configs/entity.py
+  blob_sha: a9415a68d4c1c107d4b094ee9fa5d1148415eb63
+  retrieved: true

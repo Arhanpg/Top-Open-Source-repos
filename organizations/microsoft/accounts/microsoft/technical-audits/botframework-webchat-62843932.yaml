@@ -1,0 +1,227 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:08:57+00:00'
+evidence_fingerprint: 609649b167696a6622a39fb9b67419ddc7ea3e6730289aef0d7a068e00d4d17d
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BotFramework-WebChat
+  repository_id: 62843932
+  url: https://github.com/microsoft/BotFramework-WebChat
+  description: A highly-customizable web-based client for Azure Bot Services.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T20:55:09Z'
+  stars: 1786
+  readme_url: https://github.com/microsoft/BotFramework-WebChat/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 528a3ee7dbc18a86f595db11edfd546bfe64b22a
+  manifest_paths:
+  - package.json
+  - samples/package.json
+  - __tests__/bundlers/Dockerfile
+  - packages/api-graph/package.json
+  - packages/api-middleware/package.json
+  - packages/api/package.json
+  source_files_inspected:
+  - __tests__/bundlers/esbuild/src/app.js
+  - __tests__/bundlers/esbuild/src/index.js
+  - __tests__/bundlers/vite/src/app.js
+  - __tests__/bundlers/vite/src/index.js
+  repository_tree:
+    status: captured
+    sha: de4b7835dff66472f35e6116dd27315ae06e5748
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Web Chat is a customizable, accessible chat UI for the web. Add it to any page with a tag, or install
+    it from npm and use it as a React component. It renders the conversation with your bot over Direct Line (Azure
+    Bot Service), Direct Line Speech, or any chat adapter you plug in: text, Markdown, cards, attachments, speech,
+    and livestreamed responses.'
+  why_used: A highly-customizable web-based client for Azure Bot Services.
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - TypeScript
+    - JavaScript
+    - CSS
+    - Makefile
+    - Shell
+    - Dockerfile
+    - Pug
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/core'
+    - '@babel/plugin-transform-runtime'
+    - '@babel/preset-env'
+    - '@babel/preset-react'
+    - '@babel/preset-typescript'
+    - '@babel/runtime'
+    - '@biomejs/biome'
+    - '@happy-dom/jest-environment'
+    - '@jridgewell/sourcemap-codec'
+    - '@msinternal/botframework-webchat-api-graph'
+    - '@msinternal/botframework-webchat-api-middleware'
+    - '@msinternal/botframework-webchat-base'
+    - '@msinternal/botframework-webchat-cldr-data'
+    - '@msinternal/botframework-webchat-react-hooks'
+    - '@msinternal/botframework-webchat-react-valibot'
+    - '@msinternal/botframework-webchat-redux-store'
+    - '@msinternal/botframework-webchat-tsconfig'
+    - '@msinternal/vibe-grep'
+    - '@testduet/given-when-then'
+    - '@testing-library/react'
+    - '@types/dom-speech-recognition'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/semver'
+    - '@types/use-sync-external-store'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - babel-jest
+    - babel-plugin-istanbul
+    - babel-plugin-transform-inline-environment-variables
+    - botframework-webchat-core
+    - chalk
+    - concurrently
+    - core-js
+    - cross-env
+    - diff
+    - dotenv
+    - dtsroll
+    - escape-string-regexp
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-import
+    - eslint-plugin-local-rules
+    - eslint-plugin-node
+    - eslint-plugin-prettier
+    - eslint-plugin-react
+    - eslint-plugin-react-hooks
+    - eslint-plugin-security
+    - get-port
+    - global-agent
+    - globalize
+    - globalize-compiler
+    - handler-chain
+    - husky
+    - iana-tz-data
+    - iter-fest
+    - jest
+    - jest-image-snapshot
+    - keep-a-changelog
+    - lightningcss
+    - lint-staged
+    - lolex
+    - math-random
+    - minimatch
+    - node-dev
+    - nodemon
+    - prettier
+    - react
+    - react-chain-of-responsibility
+    - react-dom
+    - react-wrap-with
+    - read-package-up
+    - read-pkg
+    - redux
+    - rollup-plugin-sourcemaps2
+    - selenium-webdriver
+    - simple-update-in
+    - strip-ansi
+    - tsdown
+    - type-fest
+    - typescript
+    - unplugin-lightningcss
+    - use-reduce-memo
+    - use-ref-from
+    - valibot
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: __tests__/bundlers/esbuild/src/app.js,
+    __tests__/bundlers/esbuild/src/index.js, __tests__/bundlers/vite/src/app.js, __tests__/bundlers/vite/src/index.js'
+  setup_and_usage: []
+  limitations:
+  - 'Browser compatibility: Web Chat supports the latest 2 versions of modern browsers like Chrome, Microsoft Edge,
+    and FireFox.'
+  - 'Browser compatibility: Starting from 4.16.0, Internet Explorer is no longer supported. 4.15.9 is the last version
+    which supports Internet Explorer 11 in limited fashion.'
+  - 'Browser compatibility: Despite its name, webchat-es5.js is not ES5 and does not run on Internet Explorer 11.
+    It is the full bundle plus polyfills for some newer built-ins, such as fetch and Promise. It is built for the
+    same JavaScript version as webchat.js and supports the same browsers.'
+  - 'Reporting Security Issues: View the security documentation to learn more about reporting security issues.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BotFramework-WebChat/blob/main/README.md
+  path: README.md
+  blob_sha: 528a3ee7dbc18a86f595db11edfd546bfe64b22a
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 62e0fd997518728a191226e0d2e2c7c18581b85b
+  retrieved: true
+- type: manifest
+  path: samples/package.json
+  blob_sha: 4405b606e0a95483d9eaea3937e53568bf724041
+  retrieved: true
+- type: manifest
+  path: __tests__/bundlers/Dockerfile
+  blob_sha: f438762a57c904f37fea91e6b36f813184c0e96a
+  retrieved: true
+- type: manifest
+  path: packages/api-graph/package.json
+  blob_sha: ac1328415297b1f10e606a1b290c716a64f3e710
+  retrieved: true
+- type: manifest
+  path: packages/api-middleware/package.json
+  blob_sha: fa6c3b20d56dc751126ef1abf2cd7e185f860fd9
+  retrieved: true
+- type: manifest
+  path: packages/api/package.json
+  blob_sha: 1dff5aee80ee4b549e667d46135d9cab1f1db91a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 4013906
+    TypeScript: 2987029
+    JavaScript: 864670
+    CSS: 231320
+    Makefile: 3936
+    Shell: 3822
+    Dockerfile: 2054
+    Pug: 532
+- type: Git tree
+  status: captured
+  sha: de4b7835dff66472f35e6116dd27315ae06e5748
+  truncated: false
+- type: source_file
+  path: __tests__/bundlers/esbuild/src/app.js
+  blob_sha: ec5f492b9cc132e1148d3ff1689c692bd8aa95ba
+  retrieved: true
+- type: source_file
+  path: __tests__/bundlers/esbuild/src/index.js
+  blob_sha: 12dfd2254b938745799b59ba4039278c4233ebca
+  retrieved: true
+- type: source_file
+  path: __tests__/bundlers/vite/src/app.js
+  blob_sha: ec5f492b9cc132e1148d3ff1689c692bd8aa95ba
+  retrieved: true
+- type: source_file
+  path: __tests__/bundlers/vite/src/index.js
+  blob_sha: 12dfd2254b938745799b59ba4039278c4233ebca
+  retrieved: true

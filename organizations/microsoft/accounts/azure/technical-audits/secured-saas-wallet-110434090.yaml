@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:08:48+00:00'
+evidence_fingerprint: f2aa801851fbfb6161993e7b11b8ca977cf681370d41747721e4dbd1b3141cc7
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Secured-SaaS-Wallet
+  repository_id: 110434090
+  url: https://github.com/Azure/Secured-SaaS-Wallet
+  description: Core modules for SaaS crypto-currency virtual wallet
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-06-12T20:54:38Z'
+  stars: 15
+  readme_url: https://github.com/Azure/Secured-SaaS-Wallet/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 596b310997412f7c6d7e4c92b9143dda07302dec
+  manifest_paths: []
+  source_files_inspected:
+  - WalletSample/WalletApp/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+  - WalletSample/WalletApp/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js
+  - Blockchain/EthereumAccount.cs
+  - Blockchain/IBlockchainAccount.cs
+  repository_tree:
+    status: captured
+    sha: 80fa7951b51a834e49f92f57e3a5d514673f164b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'The project consists of the infrastructure Core modules needed for implementing a SaaS cryptocurrency
+    virtual wallet. This project has the following modules:'
+  why_used: Core modules for SaaS crypto-currency virtual wallet
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    - CSS
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: WalletSample/WalletApp/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js,
+    WalletSample/WalletApp/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js, Blockchain/EthereumAccount.cs,
+    Blockchain/IBlockchainAccount.cs'
+  setup_and_usage:
+  - 'Installation: The project contains three components:'
+  - 'Installation: 1. Blockchain - Blockchain (Currently only Ethereum implementation) related functionality'
+  - 'Installation: 2. Communication - Communication pipeline between micro-services.'
+  - 'Installation: 3. Cryptography - Provides functionality for saving the users secrets (private keys) and for
+    securing the micro-services communication pipeline'
+  - 'Installation: To consume, clone the repository and add the projects as dependencies.'
+  limitations:
+  - 'Known Issues: * Getting ''access denied'' when the script trys to set a new secret into KeyVault: wrong object
+    id was entered. refer to the pre-requisites step and make sure you are using the correct object id.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Secured-SaaS-Wallet/blob/master/README.md
+  path: README.md
+  blob_sha: 596b310997412f7c6d7e4c92b9143dda07302dec
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 123988
+    PowerShell: 25643
+    CSS: 653
+    JavaScript: 34
+- type: Git tree
+  status: captured
+  sha: 80fa7951b51a834e49f92f57e3a5d514673f164b
+  truncated: false
+- type: source_file
+  path: WalletSample/WalletApp/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+  blob_sha: 1b0de12496131b2f845ea06a3b5adc0f8f050c99
+  retrieved: true
+- type: source_file
+  path: WalletSample/WalletApp/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js
+  blob_sha: be9a38a4cfce80e5889936027710102e3773cf1e
+  retrieved: true
+- type: source_file
+  path: Blockchain/EthereumAccount.cs
+  blob_sha: 6e1ac9cbd94c6348c5f82583067e664356e54776
+  retrieved: true
+- type: source_file
+  path: Blockchain/IBlockchainAccount.cs
+  blob_sha: b337ba660a0242857730e1245ecca68e83bbb0f3
+  retrieved: true

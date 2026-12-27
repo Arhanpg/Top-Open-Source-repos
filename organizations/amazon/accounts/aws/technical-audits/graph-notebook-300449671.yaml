@@ -1,0 +1,221 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:07:13+00:00'
+evidence_fingerprint: e5ff51a328fc84598e025ba17d27a9b4d50604c6395fca92ed00ad7839d8742e
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/graph-notebook
+  repository_id: 300449671
+  url: https://github.com/aws/graph-notebook
+  description: Library extending Jupyter notebooks to integrate with Apache TinkerPop, openCypher, and RDF SPARQL.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-01T18:53:14Z'
+  stars: 828
+  readme_url: https://github.com/aws/graph-notebook/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b82363c1547fc6c1058c8e4c875916b13dd0cd71
+  manifest_paths:
+  - Dockerfile
+  - pyproject.toml
+  - requirements.txt
+  - src/graph_notebook/widgets/package.json
+  source_files_inspected:
+  - src/graph_notebook/widgets/src/index.ts
+  - src/graph_notebook/__init__.py
+  - src/graph_notebook/configuration/__init__.py
+  - src/graph_notebook/configuration/generate_config.py
+  repository_tree:
+    status: captured
+    sha: 59b5efa285c9afa6ae1464a74b8260f19550ab97
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The graph notebook provides an easy way to interact with graph databases using Jupyter notebooks. Using
+    this open-source Python package, you can connect to any graph database that supports the Apache TinkerPop, openCypher
+    or the RDF SPARQL graph models. These databases could be running locally on your desktop or in the cloud. Graph
+    databases can be used to explore a variety of use cases including knowledge graphs and identity graphs.
+  why_used: Library extending Jupyter notebooks to integrate with Apache TinkerPop, openCypher, and RDF SPARQL.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - TypeScript
+    - JavaScript
+    - HTML
+    - Shell
+    - CSS
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@jupyter-widgets/base'
+    - '@jupyterlab/application'
+    - '@jupyterlab/builder'
+    - '@lumino/application'
+    - '@lumino/widgets'
+    - '@types/backbone'
+    - '@types/chai'
+    - '@types/feather-icons'
+    - '@types/jquery'
+    - '@types/jqueryui'
+    - '@types/json-schema'
+    - '@types/lodash'
+    - '@types/mocha'
+    - '@types/node'
+    - '@types/webpack-env'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - Jinja2
+    - SPARQLWrapper
+    - async-timeout
+    - boto3
+    - botocore
+    - chai
+    - css-loader
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-prettier
+    - eslint-webpack-plugin
+    - feather-icons
+    - fs-extra
+    - gremlinpython
+    - ipyfilechooser
+    - ipykernel
+    - ipython
+    - ipywidgets
+    - itables
+    - jedi
+    - jquery
+    - jquery-ui
+    - json-repair
+    - json-schema
+    - jupyter-server
+    - jupyter-server-proxy
+    - jupyter_client
+    - jupyterlab
+    - jupyterlab-widgets
+    - karma
+    - karma-chai
+    - karma-firefox-launcher
+    - karma-mocha
+    - karma-mocha-reporter
+    - karma-sinon
+    - karma-sourcemap-loader
+    - karma-webpack
+    - lodash
+    - mkdirp
+    - mocha
+    - nbclassic
+    - nbclient
+    - nbconvert
+    - neo4j
+    - nest_asyncio
+    - networkx
+    - notebook
+    - npm-run-all
+    - numpy
+    - opencollective
+    - pandas
+    - plotly
+    - prettier
+    - rdflib
+    - requests
+    - rimraf
+    - sinon
+    - source-map-loader
+    - style-loader
+    - stylelint
+    - stylelint-config-recommended
+    - stylelint-config-standard
+    - stylelint-csstree-validator
+    - stylelint-prettier
+    - ts-loader
+    - typescript
+    - vis-data
+    - vis-network
+    - vis-util
+    - webpack
+    - webpack-cli
+    - webpack-dev-server
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/graph_notebook/widgets/src/index.ts,
+    src/graph_notebook/__init__.py, src/graph_notebook/configuration/__init__.py, src/graph_notebook/configuration/generate_config.py'
+  setup_and_usage:
+  - 'Installation: Follow the instructions for either Jupyter Classic Notebook or JupyterLab based on your requirements.'
+  - 'install pyenv-virtualenv - https://github.com/pyenv/pyenv-virtualenv?tab=readme-ov-file#installation: pyenv
+    install 3.10.13 # Only if not already installed; this can be any supported Python 3 version in Prerequisites'
+  - 'install pyenv-virtualenv - https://github.com/pyenv/pyenv-virtualenv?tab=readme-ov-file#installation: pyenv
+    virtualenv 3.10.13 build-graph-notebook'
+  - 'install pyenv-virtualenv - https://github.com/pyenv/pyenv-virtualenv?tab=readme-ov-file#installation: pyenv
+    local build-graph-notebook'
+  limitations:
+  - 'Install legacy version for JupyterLab 3.x compatibility: pip install "graph-notebook<5.0.0"'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/graph-notebook/blob/main/README.md
+  path: README.md
+  blob_sha: b82363c1547fc6c1058c8e4c875916b13dd0cd71
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 6e163de3eda96ea66ac56ed779e2e27ade843f42
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 9233b1b35a07f28ef1a43dbe051a64394b5aea84
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 9f703b83f0bdc0f3556d7b43e3344dd4029d30e2
+  retrieved: true
+- type: manifest
+  path: src/graph_notebook/widgets/package.json
+  blob_sha: 5308bfbe631a88d134be3ee3d3c638f6b41f6515
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 15892962
+    Python: 1267719
+    TypeScript: 54278
+    JavaScript: 16304
+    HTML: 15781
+    Shell: 9356
+    CSS: 6822
+    Dockerfile: 3264
+- type: Git tree
+  status: captured
+  sha: 59b5efa285c9afa6ae1464a74b8260f19550ab97
+  truncated: false
+- type: source_file
+  path: src/graph_notebook/widgets/src/index.ts
+  blob_sha: 884d70453614614a72528343df2cd170ff94bbc6
+  retrieved: true
+- type: source_file
+  path: src/graph_notebook/__init__.py
+  blob_sha: 064ce8c65abc08e4c2985216043044a7a203bce1
+  retrieved: true
+- type: source_file
+  path: src/graph_notebook/configuration/__init__.py
+  blob_sha: fa84f3bc8bc8359d8db81394b381ccf2cbfe03ff
+  retrieved: true
+- type: source_file
+  path: src/graph_notebook/configuration/generate_config.py
+  blob_sha: 08a6fc6bd36ff481cc9b73206eed3f716ff9f89c
+  retrieved: true

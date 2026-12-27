@@ -1,0 +1,191 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:12:01+00:00'
+evidence_fingerprint: 36b8689efa4f568ddf08b7265e3db1d753e2fca767e4a07d0e224e3b78b2dd15
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-track-and-trace
+  repository_id: 171732287
+  url: https://github.com/awslabs/aws-track-and-trace
+  description: Sample Track and Trace project to help you track your moving assets and receive alerts of their status.
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-03-31T19:03:06Z'
+  stars: 6
+  readme_url: https://github.com/awslabs/aws-track-and-trace/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 8dd1b8a0104ceb71ef53b9a28f261cb0b3133290
+  manifest_paths:
+  - package.json
+  - dashboard/package.json
+  - infra/core/package.json
+  - infra/dns/package.json
+  - infra/packages/auth/package.json
+  - infra/packages/dns/package.json
+  source_files_inspected:
+  - dashboard/src/assets/_es6/main/app.js
+  - dashboard/src/router/index.ts
+  - infra/packages/auth/lib/index.ts
+  - infra/packages/dns/lib/index.ts
+  repository_tree:
+    status: captured
+    sha: 553d4a20f76817bd1dd72c53d69915ee0b345c9a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Sample system to track and trace vehicles and assets in the cloud. This project contains infrastructure
+    definition and sample code for spinning up a web user interface with a map, in which you can connect your existing
+    or simulated vehicles and assets, and visualize how they progress through their journey.
+  why_used: Sample Track and Trace project to help you track your moving assets and receive alerts of their status.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - CSS
+    - Vue
+    - TypeScript
+    - Shell
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/aws-certificatemanager'
+    - '@aws-cdk/aws-cloudfront'
+    - '@aws-cdk/aws-cognito'
+    - '@aws-cdk/aws-dynamodb'
+    - '@aws-cdk/aws-iam'
+    - '@aws-cdk/aws-iot'
+    - '@aws-cdk/aws-kms'
+    - '@aws-cdk/aws-route53'
+    - '@aws-cdk/aws-route53-targets'
+    - '@aws-cdk/aws-sns'
+    - '@aws-cdk/aws-sqs'
+    - '@aws-cdk/core'
+    - '@commitlint/cli'
+    - '@commitlint/config-conventional'
+    - '@types/chai'
+    - '@types/chart.js'
+    - '@types/mocha'
+    - '@types/node'
+    - '@types/nodeunit'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@vue/cli-plugin-babel'
+    - '@vue/cli-plugin-e2e-nightwatch'
+    - '@vue/cli-plugin-eslint'
+    - '@vue/cli-plugin-router'
+    - '@vue/cli-plugin-typescript'
+    - '@vue/cli-plugin-unit-mocha'
+    - '@vue/cli-plugin-vuex'
+    - '@vue/cli-service'
+    - '@vue/eslint-config-typescript'
+    - '@vue/test-utils'
+    - async
+    - aws-cdk
+    - aws-iot-device-sdk
+    - aws-sdk
+    - chai
+    - chart.js
+    - chromedriver
+    - core-js
+    - eslint
+    - eslint-plugin-vue
+    - geckodriver
+    - husky
+    - jwt-decode
+    - moment
+    - node-sass
+    - nodeunit
+    - project-name-generator
+    - random-location
+    - randomcolor
+    - sass-loader
+    - shortid
+    - typescript
+    - uuid
+    - vin-generator
+    - vue
+    - vue-chartjs
+    - vue-class-component
+    - vue-property-decorator
+    - vue-router
+    - vue-template-compiler
+    - vue2-google-maps
+    - vuex
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dashboard/src/assets/_es6/main/app.js,
+    dashboard/src/router/index.ts, infra/packages/auth/lib/index.ts, infra/packages/dns/lib/index.ts'
+  setup_and_usage:
+  - 'Getting started: This project uses the AWS Cloud Development Kit - aka CDK - for describing the infrastructure
+    resources needed.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-track-and-trace/blob/master/README.md
+  path: README.md
+  blob_sha: 8dd1b8a0104ceb71ef53b9a28f261cb0b3133290
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 9287346078dad96f5a578c72a08179d94f9555fa
+  retrieved: true
+- type: manifest
+  path: dashboard/package.json
+  blob_sha: 94de538f60dd5b4ba9f4ed75284c67b623bb374e
+  retrieved: true
+- type: manifest
+  path: infra/core/package.json
+  blob_sha: 9285fa08f2d94c5ba74fd2b98933b782529b0671
+  retrieved: true
+- type: manifest
+  path: infra/dns/package.json
+  blob_sha: 0858ded7aeb490590d2ffe56fb167d41e66a9ef2
+  retrieved: true
+- type: manifest
+  path: infra/packages/auth/package.json
+  blob_sha: c183562dc0f5092c9c97df4f2c867b6d49bfe2ec
+  retrieved: true
+- type: manifest
+  path: infra/packages/dns/package.json
+  blob_sha: ebaeba698a9b3cfc1de0d6eaf0a9122038546af6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 160719
+    CSS: 134357
+    Vue: 88068
+    TypeScript: 21467
+    Shell: 11973
+    HTML: 1964
+- type: Git tree
+  status: captured
+  sha: 553d4a20f76817bd1dd72c53d69915ee0b345c9a
+  truncated: false
+- type: source_file
+  path: dashboard/src/assets/_es6/main/app.js
+  blob_sha: 8471394177325228e5b7fc07fc6cf3a88a4360f5
+  retrieved: true
+- type: source_file
+  path: dashboard/src/router/index.ts
+  blob_sha: 6f00302a23a6f74ee83d8d7db278b844f693fed4
+  retrieved: true
+- type: source_file
+  path: infra/packages/auth/lib/index.ts
+  blob_sha: 0ab59d1692d4b1b8b0638319eb2e3686baccd542
+  retrieved: true
+- type: source_file
+  path: infra/packages/dns/lib/index.ts
+  blob_sha: 80e89f19761c9b0ebfef40c7e0f5e23ed9b29351
+  retrieved: true

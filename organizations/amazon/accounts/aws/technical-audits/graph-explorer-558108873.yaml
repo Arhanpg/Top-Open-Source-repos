@@ -1,0 +1,241 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:06:01+00:00'
+evidence_fingerprint: 2a11fdffc7b4901f7075ddc4b5f0ad63b57da30c0bff94ed540d617812d99d4b
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/graph-explorer
+  repository_id: 558108873
+  url: https://github.com/aws/graph-explorer
+  description: 'React-based web application that enables users to visualize both property graph and RDF data and
+    explore connections between data without having to write graph queries. '
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-19T23:52:16Z'
+  stars: 498
+  readme_url: https://github.com/aws/graph-explorer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5d5842a7daa6480aa6eef9653d683ff8a9be13af
+  manifest_paths:
+  - Dockerfile
+  - package.json
+  - packages/docs/package.json
+  - packages/graph-explorer-proxy-server/package.json
+  - packages/graph-explorer/package.json
+  - packages/shared/package.json
+  source_files_inspected:
+  - packages/graph-explorer-proxy-server/src/app.ts
+  - packages/graph-explorer-proxy-server/src/server.ts
+  - packages/graph-explorer/src/components/Button/index.ts
+  - packages/graph-explorer/src/components/CollapsibleSidebar/index.ts
+  repository_tree:
+    status: captured
+    sha: 578970c46aa24413b750f954ae166b30b6382a5f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Graph Explorer is a React-based web application that makes it easy to visualize and explore graph data,
+    no query language knowledge required. Search for nodes, expand connections, and discover relationships across
+    your graph database through an intuitive visual interface.
+  why_used: React-based web application that enables users to visualize both property graph and RDF data and explore
+    connections between data without having to write graph queries.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - MDX
+    - CSS
+    - Astro
+    - Shell
+    - Dockerfile
+    - HTML
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@astrojs/markdown-satteri'
+    - '@astrojs/starlight'
+    - '@aws-crypto/sha256-js'
+    - '@aws-sdk/credential-providers'
+    - '@babel/core'
+    - '@base-ui/react'
+    - '@fontsource/inter'
+    - '@graph-explorer/shared'
+    - '@lucide/astro'
+    - '@monaco-editor/react'
+    - '@react-aria/textfield'
+    - '@react-types/shared'
+    - '@rolldown/plugin-babel'
+    - '@smithy/protocol-http'
+    - '@smithy/signature-v4'
+    - '@tailwindcss/vite'
+    - '@tanstack/eslint-plugin-query'
+    - '@tanstack/react-form'
+    - '@tanstack/react-pacer'
+    - '@tanstack/react-query'
+    - '@tanstack/react-virtual'
+    - '@testing-library/dom'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@types/body-parser'
+    - '@types/color'
+    - '@types/compression'
+    - '@types/cors'
+    - '@types/express'
+    - '@types/file-saver'
+    - '@types/lodash'
+    - '@types/node'
+    - '@types/papaparse'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/react-table'
+    - '@types/supertest'
+    - '@types/wicg-file-system-access'
+    - '@vitejs/plugin-react'
+    - astro
+    - astro-vtbot
+    - babel-plugin-react-compiler
+    - body-parser
+    - browserslist
+    - clsx
+    - color
+    - compression
+    - cors
+    - cva
+    - cytoscape
+    - cytoscape-canvas
+    - cytoscape-d3-force
+    - cytoscape-dagre
+    - cytoscape-fcose
+    - cytoscape-klay
+    - date-fns
+    - dompurify
+    - dotenv
+    - eslint-plugin-baseline-js
+    - eslint-plugin-es-x
+    - eslint-plugin-react-hooks
+    - express
+    - fake-indexeddb
+    - fast-check
+    - file-saver
+    - flat
+    - happy-dom
+    - jotai
+    - jotai-family
+    - jsdom
+    - localforage
+    - lodash
+    - lucide-react
+    - monaco-editor
+    - motion
+    - node-fetch
+    - papaparse
+    - pino
+    - pino-pretty
+    - playwright-core
+    - radix-ui
+    - re-resizable
+    - react
+    - react-colorful
+    - react-dom
+    - react-error-boundary
+    - react-laag
+    - react-router
+    - react-table
+    - react-virtuoso
+    - rimraf
+    - satteri
+    - sharp
+    - sonner
+    - supertest
+    - tailwind-merge
+    - tailwindcss
+    - tw-animate-css
+    - type-fest
+    - typescript
+    - use-deep-compare-effect
+    - uuid
+    - vite
+    - vite-plus
+    - zod
+    - zod-validation-error
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/graph-explorer-proxy-server/src/app.ts,
+    packages/graph-explorer-proxy-server/src/server.ts, packages/graph-explorer/src/components/Button/index.ts,
+    packages/graph-explorer/src/components/CollapsibleSidebar/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/graph-explorer/blob/main/README.md
+  path: README.md
+  blob_sha: 5d5842a7daa6480aa6eef9653d683ff8a9be13af
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: cbebeef69533d0952182c4908ed06f6c267a55f3
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 036fb96a350646320ecfba67bfef829aa6eb59ea
+  retrieved: true
+- type: manifest
+  path: packages/docs/package.json
+  blob_sha: 19a5453f4c9b4f8d9f31881830ec3de58dc7afc1
+  retrieved: true
+- type: manifest
+  path: packages/graph-explorer-proxy-server/package.json
+  blob_sha: 9e5276b891c0954e9d0ebcd04c75c8bf7b034641
+  retrieved: true
+- type: manifest
+  path: packages/graph-explorer/package.json
+  blob_sha: f09379c49ec9aedac6d8a262519e45d255e710af
+  retrieved: true
+- type: manifest
+  path: packages/shared/package.json
+  blob_sha: 21f181db4382a4a7f19ed931fc8cc693817c3ad2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 4603676
+    MDX: 193278
+    CSS: 23900
+    Astro: 22279
+    Shell: 8990
+    Dockerfile: 4197
+    HTML: 3165
+    JavaScript: 2828
+- type: Git tree
+  status: captured
+  sha: 578970c46aa24413b750f954ae166b30b6382a5f
+  truncated: false
+- type: source_file
+  path: packages/graph-explorer-proxy-server/src/app.ts
+  blob_sha: dcd9cc23305ce916c446c7f3dfc27dcb79e77d29
+  retrieved: true
+- type: source_file
+  path: packages/graph-explorer-proxy-server/src/server.ts
+  blob_sha: 9474a17ef50910513a773bd9aa5a0eedee3d4136
+  retrieved: true
+- type: source_file
+  path: packages/graph-explorer/src/components/Button/index.ts
+  blob_sha: 0501ef4263297d34101119eb940df80aa169d73d
+  retrieved: true
+- type: source_file
+  path: packages/graph-explorer/src/components/CollapsibleSidebar/index.ts
+  blob_sha: 8652302901ba75e97a2ea8120576d509b186b88d
+  retrieved: true

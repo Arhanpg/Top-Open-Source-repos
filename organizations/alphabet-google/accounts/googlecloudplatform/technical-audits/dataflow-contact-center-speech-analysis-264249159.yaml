@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T23:50:20+00:00'
+evidence_fingerprint: fdec05ed376aa1a40f375ec4cc21a6ff652d842a45c7822e65ed1f12cdb3d30e
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/dataflow-contact-center-speech-analysis
+  repository_id: 264249159
+  url: https://github.com/GoogleCloudPlatform/dataflow-contact-center-speech-analysis
+  description: Speech Analysis Framework, a collection of components and code from Google Cloud that you can use
+    to transcribe audio files to create analytics.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-03T08:49:46Z'
+  stars: 74
+  readme_url: https://github.com/GoogleCloudPlatform/dataflow-contact-center-speech-analysis/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 275a58101ba6fa9a15fcd8356293b1899805ec8e
+  manifest_paths:
+  - saf-longrun-job-dataflow/Dockerfile
+  - saf-longrun-job-dataflow/requirements.txt
+  - saf-longrun-job-func/package.json
+  source_files_inspected:
+  - saf-longrun-job-func/index.js
+  - saf-longrun-job-dataflow/saflongrunjobdataflow.py
+  repository_tree:
+    status: captured
+    sha: 5685a5d67c1e2af0aed65d0a80369b2e49e562e9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the Speech Analysis Framework, a collection of components and code from Google
+    Cloud that you can use to transcribe audio, and create a data pipeline workflow to display analytics of the
+    transcribed audio files.
+  why_used: Speech Analysis Framework, a collection of components and code from Google Cloud that you can use to
+    transcribe audio files to create analytics.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HCL
+    - JavaScript
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@ffmpeg-installer/ffmpeg'
+    - '@google-cloud/pubsub'
+    - '@google-cloud/speech'
+    - '@google-cloud/storage'
+    - dateparser
+    - fluent-ffmpeg
+    - google-api-python-client
+    - uniqid
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: saf-longrun-job-func/index.js,
+    saf-longrun-job-dataflow/saflongrunjobdataflow.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/dataflow-contact-center-speech-analysis/blob/main/README.md
+  path: README.md
+  blob_sha: 275a58101ba6fa9a15fcd8356293b1899805ec8e
+  retrieved: true
+- type: manifest
+  path: saf-longrun-job-dataflow/Dockerfile
+  blob_sha: 10a551cc5378f9f485b3ba08582e03069a673a21
+  retrieved: true
+- type: manifest
+  path: saf-longrun-job-dataflow/requirements.txt
+  blob_sha: 526a25916a569a7b0fb1bfbeb491cf29f93fad31
+  retrieved: true
+- type: manifest
+  path: saf-longrun-job-func/package.json
+  blob_sha: 8eb8e398251ee87d89089c62f31ade7c767a17fd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 19573
+    HCL: 8803
+    JavaScript: 5666
+    Dockerfile: 1474
+- type: Git tree
+  status: captured
+  sha: 5685a5d67c1e2af0aed65d0a80369b2e49e562e9
+  truncated: false
+- type: source_file
+  path: saf-longrun-job-func/index.js
+  blob_sha: 95391fe521fffeadff3b0a55ee0de76d511b2039
+  retrieved: true
+- type: source_file
+  path: saf-longrun-job-dataflow/saflongrunjobdataflow.py
+  blob_sha: c500660407dbfb3a0c22278b754bc97f8ffb997d
+  retrieved: true

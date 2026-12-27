@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T23:59:56+00:00'
+evidence_fingerprint: 9c0605ca85ce7783c38a5c7da9f41c7c662d100b129a6e5c1301649613f48a42
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/dataflow-prediction-example
+  repository_id: 81617574
+  url: https://github.com/GoogleCloudPlatform/dataflow-prediction-example
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-26T21:46:39Z'
+  stars: 84
+  readme_url: https://github.com/GoogleCloudPlatform/dataflow-prediction-example/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 7de83b91a5d8a7bd66d76b7f747c29a79b91a8d4
+  manifest_paths:
+  - prediction/setup.py
+  source_files_inspected:
+  - prediction/modules/predict.py
+  - prediction/run.py
+  - prediction/setup.py
+  repository_tree:
+    status: captured
+    sha: 61a833c9fd323cd0e767393d89ef2a34d94b7f41
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Disclaimer: This is not an official Google product.'
+  why_used: 'Disclaimer: This is not an official Google product.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: prediction/modules/__init__.py,
+    prediction/modules/predict.py, prediction/run.py, prediction/setup.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/dataflow-prediction-example/blob/master/README.md
+  path: README.md
+  blob_sha: 7de83b91a5d8a7bd66d76b7f747c29a79b91a8d4
+  retrieved: true
+- type: manifest
+  path: prediction/setup.py
+  blob_sha: a40ac9a645a0f844d7cc1f473d7f147e2d516f77
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 7358
+- type: Git tree
+  status: captured
+  sha: 61a833c9fd323cd0e767393d89ef2a34d94b7f41
+  truncated: false
+- type: source_file
+  path: prediction/modules/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: prediction/modules/predict.py
+  blob_sha: 33c246851cb4238461dd255d4cc59c1c9d9f49c8
+  retrieved: true
+- type: source_file
+  path: prediction/run.py
+  blob_sha: 51860afa39af69c497aa69301e3029b71246f32f
+  retrieved: true
+- type: source_file
+  path: prediction/setup.py
+  blob_sha: a40ac9a645a0f844d7cc1f473d7f147e2d516f77
+  retrieved: true

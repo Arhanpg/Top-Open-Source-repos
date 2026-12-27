@@ -1,0 +1,67 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:07:36+00:00'
+evidence_fingerprint: a362f1ad577a6643fdd5c575b0a883b896df75a33291532796cd2b6bada5895d
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Secure-Cross-Tenant-Azure-App-Access-with-Private-Endpoints
+  repository_id: 588246909
+  url: https://github.com/Azure/Secure-Cross-Tenant-Azure-App-Access-with-Private-Endpoints
+  description: Eliminate Internet exposure and manage 3rd party access from other Tenants to Azure Web Apps and
+    Function via Private Endpoints.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-15T12:47:30Z'
+  stars: 2
+  readme_url: https://github.com/Azure/Secure-Cross-Tenant-Azure-App-Access-with-Private-Endpoints/blob/main/README.md
+  readme_path: README.md
+  readme_sha: af3fa4c82b785f22d1ce6e5de535671d4a6884c9
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: ccf73a22659b2906e13feaa55ee8bd1378e8555d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The code in this repo creates the architecture as described in the article Cross-tenant secure access
+    to apps with private endpoints.
+  why_used: Eliminate Internet exposure and manage 3rd party access from other Tenants to Azure Web Apps and Function
+    via Private Endpoints.
+  core_features: []
+  technology_stack:
+    languages:
+    - Bicep
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Secure-Cross-Tenant-Azure-App-Access-with-Private-Endpoints/blob/main/README.md
+  path: README.md
+  blob_sha: af3fa4c82b785f22d1ce6e5de535671d4a6884c9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Bicep: 28205
+    PowerShell: 5998
+- type: Git tree
+  status: captured
+  sha: ccf73a22659b2906e13feaa55ee8bd1378e8555d
+  truncated: false

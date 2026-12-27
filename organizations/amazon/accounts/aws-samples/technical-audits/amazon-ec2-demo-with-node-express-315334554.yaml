@@ -1,0 +1,80 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:01:24+00:00'
+evidence_fingerprint: 97baf60537a9ba223736eee37983d0b3877e46eccbf453f89f01e22b3939a92f
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-ec2-demo-with-node-express
+  repository_id: 315334554
+  url: https://github.com/aws-samples/amazon-ec2-demo-with-node-express
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-02-01T16:02:40Z'
+  stars: 4
+  readme_url: https://github.com/aws-samples/amazon-ec2-demo-with-node-express/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2be15942d0df46a939fb03a0a8be9b2686bc102f
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - calculator.js
+  repository_tree:
+    status: captured
+    sha: 8674fcd84a218731ba83b10dd5a12be9ea11b8c8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The purpose of this repository is to demonstrate how to deploy a simple web application built by Express
+    - Node.js web application framework on Amazon EC2
+  why_used: The purpose of this repository is to demonstrate how to deploy a simple web application built by Express
+    - Node.js web application framework on Amazon EC2
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - express
+    - pm2
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: calculator.js'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-ec2-demo-with-node-express/blob/main/README.md
+  path: README.md
+  blob_sha: 2be15942d0df46a939fb03a0a8be9b2686bc102f
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: c6de3e01109cd6a918277a27276bbcd76cdcc353
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 2096
+    HTML: 1644
+- type: Git tree
+  status: captured
+  sha: 8674fcd84a218731ba83b10dd5a12be9ea11b8c8
+  truncated: false
+- type: source_file
+  path: calculator.js
+  blob_sha: 51c080ab5086f87545b0999932f00c4b31ff2aec
+  retrieved: true

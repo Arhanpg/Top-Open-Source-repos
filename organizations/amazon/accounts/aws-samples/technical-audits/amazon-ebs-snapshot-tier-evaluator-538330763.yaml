@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T23:51:48+00:00'
+evidence_fingerprint: 5d9cd9626b294583511f63ca9f2b8245fbc3751d80a9a00c63195d6993bea80c
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-ebs-snapshot-tier-evaluator
+  repository_id: 538330763
+  url: https://github.com/aws-samples/amazon-ebs-snapshot-tier-evaluator
+  description: Evaluation sample solution to help "What If" Cost Analysis for moving an Amazon EBS Snapshot from
+    Amazon EBS Standard Tier to Amazon EBS Archive Tier storage.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-02-26T01:48:03Z'
+  stars: 6
+  readme_url: https://github.com/aws-samples/amazon-ebs-snapshot-tier-evaluator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 950d23b30fec9f2edc3531d353259af3bf4794f8
+  manifest_paths:
+  - package.json
+  - requirements.txt
+  source_files_inspected:
+  - index.ts
+  - src/consolidate_to_s3.py
+  - src/get_snapshot_list.py
+  - src/processing_status_checker.py
+  repository_tree:
+    status: captured
+    sha: 1e1baac40d87dac51dce3a93cc09cde3e22fb367
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This sample was written to enable "What If" cost analysis associated with moving an Amazon EBS Snapshot
+    from Amazon EBS Standard Tier to Amazon EBS Archive Tier storage. The main output of this solution is the estimated
+    AWS cost assosciated with the target snapshot in both Standard and Archive tiers.
+  why_used: Evaluation sample solution to help "What If" Cost Analysis for moving an Amazon EBS Snapshot from Amazon
+    EBS Standard Tier to Amazon EBS Archive Tier storage.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/jest'
+    - '@types/node'
+    - '@types/prettier'
+    - aws-cdk
+    - aws-cdk-lib
+    - boto3
+    - cdk-nag
+    - constructs
+    - jest
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: index.ts, src/consolidate_to_s3.py,
+    src/get_snapshot_list.py, src/processing_status_checker.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-ebs-snapshot-tier-evaluator/blob/main/README.md
+  path: README.md
+  blob_sha: 950d23b30fec9f2edc3531d353259af3bf4794f8
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 2b623b0ca58583e30a6bceefa3ebc364ca6abe43
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 1db657b6b33513004179265762389a4e67e19f9f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 40417
+    TypeScript: 10191
+- type: Git tree
+  status: captured
+  sha: 1e1baac40d87dac51dce3a93cc09cde3e22fb367
+  truncated: false
+- type: source_file
+  path: index.ts
+  blob_sha: 5d6214d9b9bca73d5549d2cdc7e90068bb605620
+  retrieved: true
+- type: source_file
+  path: src/consolidate_to_s3.py
+  blob_sha: 60e98271b36c661aaccaeb68ad66a85708475c74
+  retrieved: true
+- type: source_file
+  path: src/get_snapshot_list.py
+  blob_sha: 77c55bf7d15bfdae45bff3d991e4ea41f3cef97f
+  retrieved: true
+- type: source_file
+  path: src/processing_status_checker.py
+  blob_sha: a4636c5c055e9d7145a4217efad717d4628c6710
+  retrieved: true

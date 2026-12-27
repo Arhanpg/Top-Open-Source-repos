@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:00:36+00:00'
+evidence_fingerprint: 2625c0c52469b061188be41d0b9d7afad6dda781fd7ca2dd8eb8e524627ba0a5
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BotFramework-DirectLine-DotNet
+  repository_id: 151857854
+  url: https://github.com/microsoft/BotFramework-DirectLine-DotNet
+  description: C# client library for Microsoft Bot Framework's Direct Line protocol
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-07T21:42:37Z'
+  stars: 30
+  readme_url: https://github.com/microsoft/BotFramework-DirectLine-DotNet/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8f14f0bb11964fb6a12d5c44a86ab1b8d09d7383
+  manifest_paths: []
+  source_files_inspected:
+  - libraries/ActionTypes.cs
+  - libraries/ActivityEx.cs
+  - libraries/ActivityTypes.cs
+  - libraries/Client/Conversations.cs
+  repository_tree:
+    status: captured
+    sha: 8351523e4f8980e7ad470c0e3c582b7302bef945
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Guidelines for contributions can be found in CONTRIBUTING.md
+  why_used: C# client library for Microsoft Bot Framework's Direct Line protocol
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: libraries/ActionTypes.cs,
+    libraries/ActivityEx.cs, libraries/ActivityTypes.cs, libraries/Client/Conversations.cs'
+  setup_and_usage: []
+  limitations:
+  - 'Reporting Security Issues: Security issues and bugs should be reported privately, via email, to the Microsoft
+    Security Response Center (MSRC) at secure@microsoft.com. You should receive a response within 24 hours. If for
+    some reason you do not, please follow up via email to ensure we received your original message. Further information,
+    including the MSRC PGP key, can be foun'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BotFramework-DirectLine-DotNet/blob/main/README.md
+  path: README.md
+  blob_sha: 8f14f0bb11964fb6a12d5c44a86ab1b8d09d7383
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 263320
+    PowerShell: 2225
+- type: Git tree
+  status: captured
+  sha: 8351523e4f8980e7ad470c0e3c582b7302bef945
+  truncated: false
+- type: source_file
+  path: libraries/ActionTypes.cs
+  blob_sha: 5ff20195fa77f5a590bba49bcce2b5442766087f
+  retrieved: true
+- type: source_file
+  path: libraries/ActivityEx.cs
+  blob_sha: 290581af38141282c9a0db1b2090e40b465fcb19
+  retrieved: true
+- type: source_file
+  path: libraries/ActivityTypes.cs
+  blob_sha: fc92058fde742c829954213d3bd671d0a19e3b3b
+  retrieved: true
+- type: source_file
+  path: libraries/Client/Conversations.cs
+  blob_sha: 9ff3962412b0be3fbe82f3fb79204d66f9e21ac9
+  retrieved: true

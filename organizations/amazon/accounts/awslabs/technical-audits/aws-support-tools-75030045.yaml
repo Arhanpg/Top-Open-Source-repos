@@ -1,0 +1,136 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:05:05+00:00'
+evidence_fingerprint: d005d8429b69aac1a18036de33ffbda834873617988b7a091705bb7c406f54b5
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-support-tools
+  repository_id: 75030045
+  url: https://github.com/awslabs/aws-support-tools
+  description: Tools and sample code provided by AWS Premium Support.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-27T09:15:45Z'
+  stars: 1511
+  readme_url: https://github.com/awslabs/aws-support-tools/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c6f2d97d22157bc680d5583a3df12d4a09ab7756
+  manifest_paths:
+  - WAF/WAF-Enhanced-Replicator/requirements.txt
+  - Lambda/BuildLambdaLayers/nodejs/requirements.txt
+  - Lambda/BuildLambdaLayers/python/requirements.txt
+  - OpsWorks/sample-cookbooks/cpulimit-ruby/files/default/cpulimit-master/Makefile
+  - OpsWorks/sample-cookbooks/cpulimit-ruby/files/default/cpulimit-master/src/Makefile
+  - OpsWorks/sample-cookbooks/cpulimit-ruby/files/default/cpulimit-master/tests/Makefile
+  source_files_inspected:
+  - OpsWorks/sample-cookbooks/cpulimit-ruby/files/default/cpulimit-master/src/cpulimit.c
+  - OpsWorks/sample-cookbooks/cpulimit-ruby/files/default/cpulimit-master/src/list.c
+  - OpsWorks/sample-cookbooks/cpulimit-ruby/files/default/cpulimit-master/src/list.h
+  - OpsWorks/sample-cookbooks/cpulimit-ruby/files/default/cpulimit-master/src/memrchr.c
+  repository_tree:
+    status: captured
+    sha: d02f1d5ce3d995076319d8df6a2fe7ae2d555849
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A curated collection of diagnostic and troubleshooting tools for AWS services. Each tool lives in its
+    own folder, organized by the AWS service it targets. Most are scripts (Python, Bash, PowerShell) that help you
+    investigate, fix, or automate something specific.
+  why_used: Tools and sample code provided by AWS Premium Support.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - PowerShell
+    - C
+    - TSQL
+    - Ruby
+    - Makefile
+    - HTML
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-xray-sdk
+    - boto3
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: OpsWorks/sample-cookbooks/cpulimit-ruby/files/default/cpulimit-master/src/cpulimit.c,
+    OpsWorks/sample-cookbooks/cpulimit-ruby/files/default/cpulimit-master/src/list.c, OpsWorks/sample-cookbooks/cpulimit-ruby/files/default/cpulimit-master/src/list.h,
+    OpsWorks/sample-cookbooks/cpulimit-ruby/files/default/cpulimit-master/src/memrchr.c'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See SECURITY.md for reporting vulnerabilities.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-support-tools/blob/master/README.md
+  path: README.md
+  blob_sha: c6f2d97d22157bc680d5583a3df12d4a09ab7756
+  retrieved: true
+- type: manifest
+  path: WAF/WAF-Enhanced-Replicator/requirements.txt
+  blob_sha: 3d44e23c2874cbc4366f61461955dc917a63de89
+  retrieved: true
+- type: manifest
+  path: Lambda/BuildLambdaLayers/nodejs/requirements.txt
+  blob_sha: a22bf2c2b0f76e63fbe9c6682e026f081a838bc2
+  retrieved: true
+- type: manifest
+  path: Lambda/BuildLambdaLayers/python/requirements.txt
+  blob_sha: 7228bcfdf657f0f4795dec8ab68271d9c1a558b6
+  retrieved: true
+- type: manifest
+  path: OpsWorks/sample-cookbooks/cpulimit-ruby/files/default/cpulimit-master/Makefile
+  blob_sha: 9a1019346c35fecbc7df94fa9359e4d0421a92bd
+  retrieved: true
+- type: manifest
+  path: OpsWorks/sample-cookbooks/cpulimit-ruby/files/default/cpulimit-master/src/Makefile
+  blob_sha: b2696e9ca6e074d766e8afc0db549b36a1ee26e3
+  retrieved: true
+- type: manifest
+  path: OpsWorks/sample-cookbooks/cpulimit-ruby/files/default/cpulimit-master/tests/Makefile
+  blob_sha: 09261284071e6b7e3c0bfacf5cc2c3278ccdc2a2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 405863
+    Shell: 234932
+    PowerShell: 221483
+    C: 49293
+    TSQL: 20539
+    Ruby: 3636
+    Makefile: 2823
+    HTML: 2800
+    TypeScript: 1269
+- type: Git tree
+  status: captured
+  sha: d02f1d5ce3d995076319d8df6a2fe7ae2d555849
+  truncated: false
+- type: source_file
+  path: OpsWorks/sample-cookbooks/cpulimit-ruby/files/default/cpulimit-master/src/cpulimit.c
+  blob_sha: 4320fd817b0df6be559eb771cd3729cab98628c1
+  retrieved: true
+- type: source_file
+  path: OpsWorks/sample-cookbooks/cpulimit-ruby/files/default/cpulimit-master/src/list.c
+  blob_sha: f07c461a90e4890d1f4a5fa98038e50cb7bba170
+  retrieved: true
+- type: source_file
+  path: OpsWorks/sample-cookbooks/cpulimit-ruby/files/default/cpulimit-master/src/list.h
+  blob_sha: 1e6674e9cc7385d6073f2f9c858e0b5757c4cc45
+  retrieved: true
+- type: source_file
+  path: OpsWorks/sample-cookbooks/cpulimit-ruby/files/default/cpulimit-master/src/memrchr.c
+  blob_sha: 5c9c4b4723cf4fdd6790ba3f24d9eff018ab5251
+  retrieved: true

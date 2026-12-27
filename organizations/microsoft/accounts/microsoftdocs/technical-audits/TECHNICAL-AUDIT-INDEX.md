@@ -1,11 +1,11 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-26T19:26:17+00:00
+Updated: 2026-12-27T00:16:37+00:00
 
 ## Status counts
 
-- evidence_only: 518
-- insufficient_evidence: 11
+- evidence_only: 539
+- insufficient_evidence: 12
 
 ## Repository dossiers
 
@@ -287,6 +287,7 @@ Updated: 2026-12-26T19:26:17+00:00
 | mslearn-data-anomaly-detection-using-azure-iot-hub-224523321 | evidence_only | [mslearn-data-anomaly-detection-using-azure-iot-hub-224523321.md](mslearn-data-anomaly-detection-using-azure-iot-hub-224523321.md) | [mslearn-data-anomaly-detection-using-azure-iot-hub-224523321.yaml](mslearn-data-anomaly-detection-using-azure-iot-hub-224523321.yaml) |
 | mslearn-data-ingestion-with-azure-data-factory-169457727 | evidence_only | [mslearn-data-ingestion-with-azure-data-factory-169457727.md](mslearn-data-ingestion-with-azure-data-factory-169457727.md) | [mslearn-data-ingestion-with-azure-data-factory-169457727.yaml](mslearn-data-ingestion-with-azure-data-factory-169457727.yaml) |
 | mslearn-data-wrangling-shell-319390588 | evidence_only | [mslearn-data-wrangling-shell-319390588.md](mslearn-data-wrangling-shell-319390588.md) | [mslearn-data-wrangling-shell-319390588.yaml](mslearn-data-wrangling-shell-319390588.yaml) |
+| mslearn-databricks-283265448 | evidence_only | [mslearn-databricks-283265448.md](mslearn-databricks-283265448.md) | [mslearn-databricks-283265448.yaml](mslearn-databricks-283265448.yaml) |
 | mslearn-dax-power-bi-278436284 | evidence_only | [mslearn-dax-power-bi-278436284.md](mslearn-dax-power-bi-278436284.md) | [mslearn-dax-power-bi-278436284.yaml](mslearn-dax-power-bi-278436284.yaml) |
 | mslearn-deep-learning-165762705 | evidence_only | [mslearn-deep-learning-165762705.md](mslearn-deep-learning-165762705.md) | [mslearn-deep-learning-165762705.yaml](mslearn-deep-learning-165762705.yaml) |
 | mslearn-deploy-aspnet-azure-pipelines-331720289 | evidence_only | [mslearn-deploy-aspnet-azure-pipelines-331720289.md](mslearn-deploy-aspnet-azure-pipelines-331720289.md) | [mslearn-deploy-aspnet-azure-pipelines-331720289.yaml](mslearn-deploy-aspnet-azure-pipelines-331720289.yaml) |
@@ -451,8 +452,29 @@ Updated: 2026-12-26T19:26:17+00:00
 | mslearn-xamarin-forms-custom-renderers-182292135 | evidence_only | [mslearn-xamarin-forms-custom-renderers-182292135.md](mslearn-xamarin-forms-custom-renderers-182292135.md) | [mslearn-xamarin-forms-custom-renderers-182292135.yaml](mslearn-xamarin-forms-custom-renderers-182292135.yaml) |
 | mslearn-xamarin-forms-customize-listview-182288813 | evidence_only | [mslearn-xamarin-forms-customize-listview-182288813.md](mslearn-xamarin-forms-customize-listview-182288813.md) | [mslearn-xamarin-forms-customize-listview-182288813.yaml](mslearn-xamarin-forms-customize-listview-182288813.yaml) |
 | mslearn-xamarin-forms-customize-xaml-layout-182288633 | evidence_only | [mslearn-xamarin-forms-customize-xaml-layout-182288633.md](mslearn-xamarin-forms-customize-xaml-layout-182288633.md) | [mslearn-xamarin-forms-customize-xaml-layout-182288633.yaml](mslearn-xamarin-forms-customize-xaml-layout-182288633.yaml) |
+| mslearn-xamarin-forms-data-binding-182290022 | evidence_only | [mslearn-xamarin-forms-data-binding-182290022.md](mslearn-xamarin-forms-data-binding-182290022.md) | [mslearn-xamarin-forms-data-binding-182290022.yaml](mslearn-xamarin-forms-data-binding-182290022.yaml) |
+| mslearn-xamarin-forms-design-patterns-182289467 | evidence_only | [mslearn-xamarin-forms-design-patterns-182289467.md](mslearn-xamarin-forms-design-patterns-182289467.md) | [mslearn-xamarin-forms-design-patterns-182289467.yaml](mslearn-xamarin-forms-design-patterns-182289467.yaml) |
+| mslearn-xamarin-forms-dual-screen-282036817 | evidence_only | [mslearn-xamarin-forms-dual-screen-282036817.md](mslearn-xamarin-forms-dual-screen-282036817.md) | [mslearn-xamarin-forms-dual-screen-282036817.yaml](mslearn-xamarin-forms-dual-screen-282036817.yaml) |
+| mslearn-xamarin-forms-listview-182289068 | evidence_only | [mslearn-xamarin-forms-listview-182289068.md](mslearn-xamarin-forms-listview-182289068.md) | [mslearn-xamarin-forms-listview-182289068.yaml](mslearn-xamarin-forms-listview-182289068.yaml) |
+| mslearn-xamarin-forms-master-detail-navigation-182289366 | evidence_only | [mslearn-xamarin-forms-master-detail-navigation-182289366.md](mslearn-xamarin-forms-master-detail-navigation-182289366.md) | [mslearn-xamarin-forms-master-detail-navigation-182289366.yaml](mslearn-xamarin-forms-master-detail-navigation-182289366.yaml) |
+| mslearn-xamarin-forms-mvvm-viewmodel-182288885 | evidence_only | [mslearn-xamarin-forms-mvvm-viewmodel-182288885.md](mslearn-xamarin-forms-mvvm-viewmodel-182288885.md) | [mslearn-xamarin-forms-mvvm-viewmodel-182288885.yaml](mslearn-xamarin-forms-mvvm-viewmodel-182288885.yaml) |
+| mslearn-xamarin-forms-stack-tab-navigation-182288449 | evidence_only | [mslearn-xamarin-forms-stack-tab-navigation-182288449.md](mslearn-xamarin-forms-stack-tab-navigation-182288449.md) | [mslearn-xamarin-forms-stack-tab-navigation-182288449.yaml](mslearn-xamarin-forms-stack-tab-navigation-182288449.yaml) |
+| mslearn-xamarin-forms-ui-with-xaml-182288559 | evidence_only | [mslearn-xamarin-forms-ui-with-xaml-182288559.md](mslearn-xamarin-forms-ui-with-xaml-182288559.md) | [mslearn-xamarin-forms-ui-with-xaml-182288559.yaml](mslearn-xamarin-forms-ui-with-xaml-182288559.yaml) |
+| mslearn-xamarin-forms-use-effects-182292003 | evidence_only | [mslearn-xamarin-forms-use-effects-182292003.md](mslearn-xamarin-forms-use-effects-182292003.md) | [mslearn-xamarin-forms-use-effects-182292003.yaml](mslearn-xamarin-forms-use-effects-182292003.yaml) |
+| mslearn-xamarin-forms-xaml-resources-styles-182288964 | evidence_only | [mslearn-xamarin-forms-xaml-resources-styles-182288964.md](mslearn-xamarin-forms-xaml-resources-styles-182288964.md) | [mslearn-xamarin-forms-xaml-resources-styles-182288964.yaml](mslearn-xamarin-forms-xaml-resources-styles-182288964.yaml) |
+| mslearn-xamarin-ios-intro-182289710 | evidence_only | [mslearn-xamarin-ios-intro-182289710.md](mslearn-xamarin-ios-intro-182289710.md) | [mslearn-xamarin-ios-intro-182289710.yaml](mslearn-xamarin-ios-intro-182289710.yaml) |
+| mslearn-xamarin-store-data-sqlite-182290107 | evidence_only | [mslearn-xamarin-store-data-sqlite-182290107.md](mslearn-xamarin-store-data-sqlite-182290107.md) | [mslearn-xamarin-store-data-sqlite-182290107.yaml](mslearn-xamarin-store-data-sqlite-182290107.yaml) |
+| mslearn-your-first-iot-central-app-212652653 | evidence_only | [mslearn-your-first-iot-central-app-212652653.md](mslearn-your-first-iot-central-app-212652653.md) | [mslearn-your-first-iot-central-app-212652653.yaml](mslearn-your-first-iot-central-app-212652653.yaml) |
+| msrd-dev-center-86120220 | evidence_only | [msrd-dev-center-86120220.md](msrd-dev-center-86120220.md) | [msrd-dev-center-86120220.yaml](msrd-dev-center-86120220.yaml) |
+| msteam-docs-sdk-typescript-107647519 | insufficient_evidence | [msteam-docs-sdk-typescript-107647519.md](msteam-docs-sdk-typescript-107647519.md) | [msteam-docs-sdk-typescript-107647519.yaml](msteam-docs-sdk-typescript-107647519.yaml) |
+| msteams-docs-105712642 | evidence_only | [msteams-docs-105712642.md](msteams-docs-105712642.md) | [msteams-docs-105712642.yaml](msteams-docs-105712642.yaml) |
+| nav-content-76559582 | evidence_only | [nav-content-76559582.md](nav-content-76559582.md) | [nav-content-76559582.yaml](nav-content-76559582.yaml) |
+| navdevitpro-content-pr-58038192 | evidence_only | [navdevitpro-content-pr-58038192.md](navdevitpro-content-pr-58038192.md) | [navdevitpro-content-pr-58038192.yaml](navdevitpro-content-pr-58038192.yaml) |
+| node-essentials-278117471 | evidence_only | [node-essentials-278117471.md](node-essentials-278117471.md) | [node-essentials-278117471.yaml](node-essentials-278117471.yaml) |
+| npmingest-ts-111883957 | evidence_only | [npmingest-ts-111883957.md](npmingest-ts-111883957.md) | [npmingest-ts-111883957.yaml](npmingest-ts-111883957.yaml) |
 | objectivec-ref-template-115095508 | evidence_only | [objectivec-ref-template-115095508.md](objectivec-ref-template-115095508.md) | [objectivec-ref-template-115095508.yaml](objectivec-ref-template-115095508.yaml) |
 | odata-docs-168217431 | evidence_only | [odata-docs-168217431.md](odata-docs-168217431.md) | [odata-docs-168217431.yaml](odata-docs-168217431.yaml) |
+| odata-sandbox-106953343 | evidence_only | [odata-sandbox-106953343.md](odata-sandbox-106953343.md) | [odata-sandbox-106953343.yaml](odata-sandbox-106953343.yaml) |
 | office365dsc-185458381 | evidence_only | [office365dsc-185458381.md](office365dsc-185458381.md) | [office365dsc-185458381.yaml](office365dsc-185458381.yaml) |
 | officedocs-exchange-test-pr-de-de-131181198 | evidence_only | [officedocs-exchange-test-pr-de-de-131181198.md](officedocs-exchange-test-pr-de-de-131181198.md) | [officedocs-exchange-test-pr-de-de-131181198.yaml](officedocs-exchange-test-pr-de-de-131181198.yaml) |
 | officedocs-exchange-test-pr-es-es-132021117 | evidence_only | [officedocs-exchange-test-pr-es-es-132021117.md](officedocs-exchange-test-pr-es-es-132021117.md) | [officedocs-exchange-test-pr-es-es-132021117.yaml](officedocs-exchange-test-pr-es-es-132021117.yaml) |

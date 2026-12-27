@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:02:28+00:00'
+evidence_fingerprint: 38ce148f530cf416ab83ccd50e10c1a4f1fc56fb9aed70bd7f0c5ad712aede35
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/fmeval
+  repository_id: 696450099
+  url: https://github.com/aws/fmeval
+  description: Foundation Model Evaluations Library
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-08-07T20:45:44Z'
+  stars: 296
+  readme_url: https://github.com/aws/fmeval/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b50bde6ca1bba610262e1c4f5ab903762824e62f
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - src/fmeval/constants.py
+  repository_tree:
+    status: captured
+    sha: 9f03e28926e300650987f900efff41b7d5529f8d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'fmeval is a library to evaluate Large Language Models (LLMs) in order to help select the best LLM for
+    your use case. The library evaluates LLMs for the following tasks:'
+  why_used: Foundation Model Evaluations Library
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - IPython
+    - aiohttp
+    - bert-score
+    - evaluate
+    - grpcio
+    - ipykernel
+    - jiwer
+    - markdown
+    - matplotlib
+    - mypy-boto3-bedrock
+    - nltk
+    - pandas
+    - pyarrow
+    - pyfunctional
+    - ray
+    - rouge-score
+    - sagemaker
+    - scikit-learn
+    - semantic-version
+    - testbook
+    - torch
+    - tornado
+    - transformers
+    - urllib3
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/__init__.py, src/fmeval/__init__.py,
+    src/fmeval/constants.py, src/fmeval/data_loaders/__init__.py'
+  setup_and_usage:
+  - 'Installation: fmeval is developed under python3.10. To install the package, simply run:'
+  - 'Usage: You can see examples of running evaluations on your LLMs with built-in or custom datasets in'
+  - 'Usage: The main steps for using fmeval are:'
+  - 'Usage: 1. Create a ModelRunner which can perform invocation on your LLM. fmeval provides built-in support for
+    Amazon SageMaker Endpoints and JumpStart LLMs. You can also extend the ModelRunner interface for any LLMs hosted
+    anywhere.'
+  - 'Usage: 2. Use any of the supported eval_algorithms.'
+  - 'Usage: from fmeval.eval_algorithms.toxicity import Toxicity, ToxicityConfig'
+  - 'Usage: eval_algo = Toxicity(ToxicityConfig())'
+  - 'Usage: eval_output = eval_algo.evaluate(model=model_runner)'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/fmeval/blob/main/README.md
+  path: README.md
+  blob_sha: b50bde6ca1bba610262e1c4f5ab903762824e62f
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 3a5bb5ce3f25e5bd5e4b0c9482ec776277f46e36
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 980953
+    Shell: 6516
+- type: Git tree
+  status: captured
+  sha: 9f03e28926e300650987f900efff41b7d5529f8d
+  truncated: false
+- type: source_file
+  path: src/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/fmeval/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/fmeval/constants.py
+  blob_sha: ddef76b09f4d8bf2f3a0b97d7d37d6f81b61405d
+  retrieved: true
+- type: source_file
+  path: src/fmeval/data_loaders/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

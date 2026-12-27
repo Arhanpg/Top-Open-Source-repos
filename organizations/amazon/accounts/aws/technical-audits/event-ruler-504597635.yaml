@@ -1,0 +1,125 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T23:56:28+00:00'
+evidence_fingerprint: 6cc0298cecf1f5a5d702b45f3ca825dd9fc2e8ae1b7f479d8944009d8e531c9b
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/event-ruler
+  repository_id: 504597635
+  url: https://github.com/aws/event-ruler
+  description: Event Ruler is a Java library that allows matching many thousands of Events per second to any number
+    of expressive and sophisticated rules.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-09T23:12:42Z'
+  stars: 619
+  readme_url: https://github.com/aws/event-ruler/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 152f4f701b20aa9c3877a322913117ae0f2a26d6
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/software/amazon/event/ruler/ACFinder.java
+  - src/main/software/amazon/event/ruler/ACStep.java
+  - src/main/software/amazon/event/ruler/ACTask.java
+  - src/main/software/amazon/event/ruler/AnythingBut.java
+  repository_tree:
+    status: captured
+    sha: 041b805b418d25abd5260f2d062612169f4e7e4d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Event Ruler (called Ruler in rest of the doc for brevity) is a Java library that allows matching **Rules**
+    to **Events**. An event is a list of fields, which may be given as name/value pairs or as a JSON object. A rule
+    associates event field names with lists of possible values. There are two reasons to use Ruler:'
+  why_used: Event Ruler is a Java library that allows matching many thousands of Events per second to any number
+    of expressive and sophisticated rules.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - central-publishing-maven-plugin
+    - event-ruler
+    - exec-maven-plugin
+    - fastdoubleparser
+    - jackson-databind
+    - jmh-core
+    - jmh-generator-annprocess
+    - jsr305
+    - junit
+    - maven-checkstyle-plugin
+    - maven-compiler-plugin
+    - maven-gpg-plugin
+    - maven-javadoc-plugin
+    - maven-source-plugin
+    - spotbugs-maven-plugin
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/software/amazon/event/ruler/ACFinder.java,
+    src/main/software/amazon/event/ruler/ACStep.java, src/main/software/amazon/event/ruler/ACTask.java, src/main/software/amazon/event/ruler/AnythingBut.java'
+  setup_and_usage: []
+  limitations:
+  - 'The backward compatibility of using "$or" as field name in the rule: "$or" is possibly already used as a normal
+    key in some applications (though its likely rare). For these cases,'
+  - 'The backward compatibility of using "$or" as field name in the rule: Ruler tries its best to maintain the backward
+    compatibility. Only when the 3 conditions mentioned above, will'
+  - 'The backward compatibility of using "$or" as field name in the rule: ruler change behaviour because it assumes
+    your rule really wanted an OR and was mis-configured until today. For example,'
+  - 'The backward compatibility of using "$or" as field name in the rule: the rule below will keep working as normal
+    rule with treating "$or" as normal field name in the rule and event:'
+  - 'The backward compatibility of using "$or" as field name in the rule: "source": [ "aws.cloudwatch" ],'
+  - 'The backward compatibility of using "$or" as field name in the rule: "metricType": [ "MetricType" ] ,'
+  - 'The backward compatibility of using "$or" as field name in the rule: "namespace": [ "AWS/EC2", "AWS/ES" ]'
+  - 'The backward compatibility of using "$or" as field name in the rule: Refer to /src/test/data/normalRulesWithOrWording.json
+    for more examples that "$or" is parsed as normal field name by Ruler.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/event-ruler/blob/main/README.md
+  path: README.md
+  blob_sha: 152f4f701b20aa9c3877a322913117ae0f2a26d6
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 582f6b616b9108b87c6736e7251f78e4b0176de4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 1303589
+    Python: 35278
+    Shell: 6408
+- type: Git tree
+  status: captured
+  sha: 041b805b418d25abd5260f2d062612169f4e7e4d
+  truncated: false
+- type: source_file
+  path: src/main/software/amazon/event/ruler/ACFinder.java
+  blob_sha: e866d2b95883bf63eec3b289c5c72421243980d8
+  retrieved: true
+- type: source_file
+  path: src/main/software/amazon/event/ruler/ACStep.java
+  blob_sha: ac3d4a7c6bc52ff2575d5d1db4a77b1efc716fbf
+  retrieved: true
+- type: source_file
+  path: src/main/software/amazon/event/ruler/ACTask.java
+  blob_sha: 5645ae72c580342905401df00633aa2aa4b75a73
+  retrieved: true
+- type: source_file
+  path: src/main/software/amazon/event/ruler/AnythingBut.java
+  blob_sha: 374efbeaad28112539e8adbc7b2d1164abb600f5
+  retrieved: true

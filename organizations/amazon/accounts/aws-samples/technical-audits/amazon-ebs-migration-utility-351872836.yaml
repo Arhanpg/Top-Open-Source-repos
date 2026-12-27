@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T23:50:36+00:00'
+evidence_fingerprint: 9686b5f59a317df0ab2b400a2c7738ac73e411e2ca3f67112ced1ccbe67576ae
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-ebs-migration-utility
+  repository_id: 351872836
+  url: https://github.com/aws-samples/amazon-ebs-migration-utility
+  description: This repository contains code that makes it easy for AWS customers to upgrade to the latest EBS gp3
+    volumes. By migrating to gp3, customers can save up to 20% lower price-point per GB than existing gp2 volumes.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-05-20T18:05:38Z'
+  stars: 11
+  readme_url: https://github.com/aws-samples/amazon-ebs-migration-utility/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1c17eaff3e0a9b5e3396c45a8e899956d02fe6c3
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - gp3_upgrade.py
+  repository_tree:
+    status: captured
+    sha: fb6e2aa364003440fc1c9f3f8e35d5aedd4e77f0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains code that makes it easy for AWS customers to upgrade to the latest EBS gp3 volumes.
+    By migrating to gp3, customers can save up to 20% lower price-point per GB than existing gp2 volumes.
+  why_used: This repository contains code that makes it easy for AWS customers to upgrade to the latest EBS gp3
+    volumes. By migrating to gp3, customers can save up to 20% lower price-point per GB than existing gp2 volumes.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: gp3_upgrade.py'
+  setup_and_usage:
+  - 'Getting Started: [sar-deploy]: https://img.shields.io/badge/Serverless%20Application%20Repository-Deploy%20Now-FF9900?logo=amazon%20aws&style=flat-square'
+  - 'Getting Started: [sar-logo]: https://img.shields.io/badge/Serverless%20Application%20Repository-View-FF9900?logo=amazon%20aws&style=flat-square'
+  - 'Getting Started: |AWS Region | SAM repo |'
+  - 'Getting Started: | AWS Commercial Regions| [![sar-logo] ](https://serverlessrepo.aws.amazon.com/applications/arn:aws:serverlessrepo:us-east-1:065399810791:applications~amazon-ebs-migration-utility)
+    |'
+  - 'Getting Started: The easiest way to get started is to deploy this app from the Serverless Application Repository
+    (AWS Commerical Region) or Serverless Application Repository (AWS GovCloud Region). Once deployed, check the
+    CloudFormation console to find the list of resources that have been deployed to your account. At a minimum you
+    will find a Lambda function, Dynam'
+  - 'Getting Started: As part of deploying this stack, you will need to provide a valid email address that will
+    be used to send the results summary of the upgrade from gp2 to gp3. You will receive a confirmation email from
+    AWS Notifications (no-reply@sns.amazonaws.com) once the stack has been deployed. You will need to click the
+    link in the email to confirm your email s'
+  limitations:
+  - 'Security: If you discover a potential security issue in this project we ask that you notify AWS/Amazon Security
+    via our vulnerability reporting page. Please do not create a public github issue.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-ebs-migration-utility/blob/main/README.md
+  path: README.md
+  blob_sha: 1c17eaff3e0a9b5e3396c45a8e899956d02fe6c3
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: GitHub Languages API
+  values:
+    Python: 8353
+- type: Git tree
+  status: captured
+  sha: fb6e2aa364003440fc1c9f3f8e35d5aedd4e77f0
+  truncated: false
+- type: source_file
+  path: gp3_upgrade.py
+  blob_sha: 76d5f3ac2520b51c1fe8579b6eeaaa40bf0333d9
+  retrieved: true

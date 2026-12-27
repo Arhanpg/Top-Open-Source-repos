@@ -1,0 +1,67 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T23:50:44+00:00'
+evidence_fingerprint: 316347d00ecfec1d15e5ee792b382f5460c80703e352aac7249c93b9e4008210
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-sfn-resume-from-any-state
+  repository_id: 105328283
+  url: https://github.com/awslabs/aws-sfn-resume-from-any-state
+  description: 'Resume failed state machines midstream and skip all previously succeded steps. '
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-09-05T08:47:55Z'
+  stars: 56
+  readme_url: https://github.com/awslabs/aws-sfn-resume-from-any-state/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 96f8c5770bfd1df468953d2b69629b3f39a48698
+  manifest_paths: []
+  source_files_inspected:
+  - gotostate.py
+  repository_tree:
+    status: captured
+    sha: 9c58ee3e95e3a6a3d5395779326556e463e11d31
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Resume failed state machines midstream and skip all previously succeded steps.
+  why_used: Resume failed state machines midstream and skip all previously succeded steps.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: gotostate.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-sfn-resume-from-any-state/blob/master/README.md
+  path: README.md
+  blob_sha: 96f8c5770bfd1df468953d2b69629b3f39a48698
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 7869
+- type: Git tree
+  status: captured
+  sha: 9c58ee3e95e3a6a3d5395779326556e463e11d31
+  truncated: false
+- type: source_file
+  path: gotostate.py
+  blob_sha: 022ef65b1a3b2ce245f58e5832740b5eff5adb7f
+  retrieved: true

@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:05:20+00:00'
+evidence_fingerprint: c2a1ac81878abe1140f771abf30523c933a74d62cbb0640aad35694642eb63e1
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BotFramework-Hubot
+  repository_id: 81234149
+  url: https://github.com/microsoft/BotFramework-Hubot
+  description: Hubot adapter for botframework
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-18T04:49:41Z'
+  stars: 113
+  readme_url: https://github.com/microsoft/BotFramework-Hubot/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 6fb744c6212187df342728291b1a3c7abc90241d
+  manifest_paths:
+  - package.json
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 051482268aaa328c80064c54c7c29d4a3f44e8f5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 1. Install hubot. Make sure to npm install --save hubot-botframework to add this module.
+  why_used: Hubot adapter for botframework
+  core_features: []
+  technology_stack:
+    languages:
+    - CoffeeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - botbuilder
+    - botbuilder-teams
+    - chai
+    - coffee-coverage
+    - coffee-script
+    - coveralls
+    - hubot
+    - istanbul
+    - mocha
+    - mocha-lcov-reporter
+    - parent-require
+    - rewiremock
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations:
+  - 'Common Differences in Hubot running in Slack, Hipchat, other chat platforms and MS Teams: 1. Microsoft Teams
+    uses a push model to send messages. This means that hubots that want to communicate in Teams MUST expose themselves
+    via a public HTTPS endpoint that Microsoft Teams services can push messages to.'
+  - 'Common Differences in Hubot running in Slack, Hipchat, other chat platforms and MS Teams: 2. The bot MUST be
+    @ mentioned in a channel to receive a message. Microsoft Teams does NOT send all messages to the bot.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BotFramework-Hubot/blob/master/README.md
+  path: README.md
+  blob_sha: 6fb744c6212187df342728291b1a3c7abc90241d
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: c419a6fdfce4d4f114cecf257b2f7989014c0f87
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    CoffeeScript: 169466
+- type: Git tree
+  status: captured
+  sha: 051482268aaa328c80064c54c7c29d4a3f44e8f5
+  truncated: false

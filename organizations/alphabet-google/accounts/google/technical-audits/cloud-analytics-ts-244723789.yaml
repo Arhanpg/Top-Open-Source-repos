@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:01:00+00:00'
+evidence_fingerprint: 39fb9a07fd8c24ade1b221620751d5eef4d80fcaf76133a259e9efa51e2bcb3f
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/cloud-analytics-ts
+  repository_id: 244723789
+  url: https://github.com/google/cloud-analytics-ts
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-03-17T17:54:44Z'
+  stars: 7
+  readme_url: https://github.com/google/cloud-analytics-ts/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ef8a718fed5f90e83ebb285c10db988ba6558847
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - browser_cloud_analytics.ts
+  - client_info.ts
+  - cloud_event.ts
+  - constants.ts
+  repository_tree:
+    status: captured
+    sha: dd6abcb97dd0815068f5a8df5ddbf4803f11bf30
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Cloud Analytics is a library used for logging product usage metrics for Cloud products. Data is stored
+    in the Concord Data Warehouse in a privacy compliant manner.
+  why_used: Cloud Analytics is a library used for logging product usage metrics for Cloud products. Data is stored
+    in the Concord Data Warehouse in a privacy compliant manner.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Starlark
+    frameworks_and_libraries: []
+    dependencies:
+    - '@bazel/bazel'
+    - '@bazel/jasmine'
+    - '@bazel/karma'
+    - '@bazel/typescript'
+    - '@types/jasmine'
+    - '@types/node'
+    - jasmine
+    - karma
+    - karma-chrome-launcher
+    - karma-firefox-launcher
+    - karma-jasmine
+    - karma-requirejs
+    - karma-sourcemap-loader
+    - requirejs
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: browser_cloud_analytics.ts,
+    client_info.ts, cloud_event.ts, constants.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/cloud-analytics-ts/blob/master/README.md
+  path: README.md
+  blob_sha: ef8a718fed5f90e83ebb285c10db988ba6558847
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 946c9f0bf88ae367671274d6beffe00ae40446a1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 46250
+    Starlark: 4873
+- type: Git tree
+  status: captured
+  sha: dd6abcb97dd0815068f5a8df5ddbf4803f11bf30
+  truncated: false
+- type: source_file
+  path: browser_cloud_analytics.ts
+  blob_sha: 9dc31c3db26e740a2da7546d1d248a3d249ba4bb
+  retrieved: true
+- type: source_file
+  path: client_info.ts
+  blob_sha: cd27b018bc790cb1f6548b9a4a05452d5af41778
+  retrieved: true
+- type: source_file
+  path: cloud_event.ts
+  blob_sha: 5b99c9b71f0278cc51f1542b880082f4ad2107e6
+  retrieved: true
+- type: source_file
+  path: constants.ts
+  blob_sha: 20dbe59bbcb7f2941790cce698860c9d7eedfe5b
+  retrieved: true

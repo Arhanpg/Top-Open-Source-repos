@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:06:16+00:00'
+evidence_fingerprint: fd1abd5ea938e150f4765174dae893d57eeeebb617c03edd1deea2713a6b4aa7
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-sync-routes
+  repository_id: 191229076
+  url: https://github.com/awslabs/aws-sync-routes
+  description: Synchronizes the specified route from the main/default route table to all custom route tables in
+    the VPC.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-03-28T18:18:14Z'
+  stars: 17
+  readme_url: https://github.com/awslabs/aws-sync-routes/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 10a724d5855daabe33be38c633f87c26bbbf8076
+  manifest_paths:
+  - amplify/backend/function/awssyncroutes/src/package.json
+  source_files_inspected:
+  - amplify/backend/function/awssyncroutes/src/app.js
+  - amplify/backend/function/awssyncroutes/src/index.js
+  - .eslintrc.js
+  - scripts/aws-sync-routes-client.sh
+  repository_tree:
+    status: captured
+    sha: 2227a52ad1c9ae4197a4ce60e5d9afbf0e416af9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Synchronizes the specified route from the [main/default route table][rtb] to all [custom route tables][rtb]
+    in the [VPC][vpc].
+  why_used: Synchronizes the specified route from the main/default route table to all custom route tables in the
+    VPC.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - async-each
+    - aws-sdk
+    - aws-serverless-express
+    - body-parser
+    - express
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: amplify/backend/function/awssyncroutes/src/app.js,
+    amplify/backend/function/awssyncroutes/src/index.js, .eslintrc.js, scripts/aws-sync-routes-client.sh'
+  setup_and_usage:
+  - 'Getting Started: * Run amplify env add, which will:'
+  - 'Getting Started: * Map your [AWS CLI profile][profile] to a new AWS Amplify environment'
+  - 'Getting Started: * NOTE: The default AWS region specified for your AWS CLI profile will be used, such as us-east-1.'
+  - 'Getting Started: Update the value (temporarily or otherwise) if you want the resources deployed elsewhere.'
+  - 'Getting Started: * Deploy the root [CloudFormation stack][cfn_stack], which includes the following default
+    resources for an AWS Amplify CLI managed project:'
+  - 'Getting Started: * S3 deployment bucket'
+  - 'Getting Started: * [CloudFormation root stack][cfn_stack]'
+  - 'Getting Started: * [IAM AuthRole][iam_role]'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-sync-routes/blob/main/README.md
+  path: README.md
+  blob_sha: 10a724d5855daabe33be38c633f87c26bbbf8076
+  retrieved: true
+- type: manifest
+  path: amplify/backend/function/awssyncroutes/src/package.json
+  blob_sha: 0bfb559b5bbd581d672d2becab02d7420f3f2fb8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 16931
+    Shell: 4269
+- type: Git tree
+  status: captured
+  sha: 2227a52ad1c9ae4197a4ce60e5d9afbf0e416af9
+  truncated: false
+- type: source_file
+  path: amplify/backend/function/awssyncroutes/src/app.js
+  blob_sha: a3e4307db16f79c0a5a3c617eab367a6f29fcf62
+  retrieved: true
+- type: source_file
+  path: amplify/backend/function/awssyncroutes/src/index.js
+  blob_sha: 951246da897c10cc527b4309451f371182d23553
+  retrieved: true
+- type: source_file
+  path: .eslintrc.js
+  blob_sha: 91b31c672538c0414fa7f4ce70dc42b51cf3c35c
+  retrieved: true
+- type: source_file
+  path: scripts/aws-sync-routes-client.sh
+  blob_sha: 7ff666ada276f6ed3879f328891c3759932f3435
+  retrieved: true

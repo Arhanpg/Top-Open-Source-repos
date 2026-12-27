@@ -1,0 +1,260 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:03:01+00:00'
+evidence_fingerprint: 2ede9a5a0b3c8c3d222cc0ddb8ebda2b34c397dd9d44355d5897bf8b802a5c51
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BotFramework-Emulator
+  repository_id: 73518607
+  url: https://github.com/microsoft/BotFramework-Emulator
+  description: A desktop application that allows users to locally test and debug chat bots built with the Bot Framework
+    SDK.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-17T16:55:26Z'
+  stars: 1894
+  readme_url: https://github.com/microsoft/BotFramework-Emulator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 87d2a2db00c6628e1d8595e94b775371e8659928
+  manifest_paths:
+  - package.json
+  - packages/tools/package.json
+  - packages/app/client/package.json
+  - packages/app/main/package.json
+  - packages/app/shared/package.json
+  - packages/extensions/json/package.json
+  source_files_inspected:
+  - packages/app/client/src/commands/index.ts
+  - packages/app/client/src/state/helpers/index.ts
+  - packages/app/client/src/state/index.ts
+  - packages/app/client/src/state/middleware/index.ts
+  repository_tree:
+    status: captured
+    sha: ad59c07d2aa63400a1d34fe62bd238733e9b9a16
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Bot Framework Emulator being retired in favor of Agents Playground**'
+  why_used: A desktop application that allows users to locally test and debug chat bots built with the Bot Framework
+    SDK.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - SCSS
+    - JavaScript
+    - CSS
+    - HTML
+    - NSIS
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/core'
+    - '@babel/plugin-proposal-class-properties'
+    - '@babel/plugin-proposal-decorators'
+    - '@babel/plugin-proposal-object-rest-spread'
+    - '@babel/plugin-transform-react-jsx'
+    - '@babel/plugin-transform-runtime'
+    - '@babel/preset-env'
+    - '@babel/preset-typescript'
+    - '@babel/runtime'
+    - '@bfemulator/app-shared'
+    - '@bfemulator/client'
+    - '@bfemulator/extension-json'
+    - '@bfemulator/extension-luis'
+    - '@bfemulator/extension-qnamaker'
+    - '@bfemulator/extension-qnamaker-client'
+    - '@bfemulator/sdk-client'
+    - '@bfemulator/sdk-shared'
+    - '@bfemulator/ui-react'
+    - '@electron/get'
+    - '@electron/rebuild'
+    - '@electron/remote'
+    - '@microsoft/bf-chatdown'
+    - '@monaco-editor/react'
+    - '@teamsupercell/typings-for-css-modules-loader'
+    - '@types/async'
+    - '@types/chokidar'
+    - '@types/deep-diff'
+    - '@types/enzyme'
+    - '@types/formidable'
+    - '@types/fs-extra'
+    - '@types/jest'
+    - '@types/jsonwebtoken'
+    - '@types/keytar'
+    - '@types/lscache'
+    - '@types/mkdirp'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/request'
+    - '@types/restify'
+    - '@types/semver'
+    - '@types/ws'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@uifabric/icons'
+    - '@uifabric/merge-styles'
+    - '@uifabric/styling'
+    - '@webpack-cli/serve'
+    - applicationinsights
+    - asar-integrity
+    - babel-eslint
+    - babel-jest
+    - babel-loader
+    - babel-preset-react-app
+    - base64url
+    - botbuilder
+    - botframework-config
+    - botframework-schema
+    - botframework-webchat
+    - botframework-webchat-core
+    - chalk
+    - chokidar
+    - command-line-args
+    - concurrently
+    - copy-webpack-plugin
+    - core-js
+    - coveralls
+    - cross-env
+    - css-loader
+    - deep-diff
+    - del
+    - dotenv
+    - electron
+    - electron-builder
+    - electron-updater
+    - enzyme
+    - enzyme-adapter-react-16
+    - eslint
+    - eslint-config-prettier
+    - eslint-config-standard
+    - eslint-plugin-import
+    - eslint-plugin-node
+    - eslint-plugin-notice
+    - eslint-plugin-prettier
+    - eslint-plugin-promise
+    - eslint-plugin-react
+    - eslint-plugin-security
+    - eslint-plugin-standard
+    - extract-zip
+    - fancy-log
+    - file-loader
+    - formidable
+    - fs-extra
+    - got
+    - http-status-codes
+    - https-proxy-agent
+    - husky
+    - jest
+    - jest-environment-jsdom
+    - jest-fetch-mock
+    - jsonwebtoken
+    - keytar
+    - license-list
+    - lint-staged
+    - markdown-it
+    - mkdirp
+    - moment
+    - monaco-editor
+    - monaco-editor-webpack-plugin
+    - ncp
+    - node-fetch
+    - node-uuid
+    - nodemon
+    - npm-run-all
+    - npmlog
+    - prettier
+    - react
+    - react-app-rewired
+    - react-dom
+    - react-hot-loader
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/app/client/src/commands/index.ts,
+    packages/app/client/src/state/helpers/index.ts, packages/app/client/src/state/index.ts, packages/app/client/src/state/middleware/index.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Supported platforms: **Note for Linux users:**'
+  - 'Supported platforms: The Emulator leverages a library that uses libsecret so you may need to install it before
+    running npm install.'
+  - 'Supported platforms: Depending on your distribution, you will need to run the following command:'
+  - 'Supported platforms: Debian/Ubuntu: sudo apt-get install libsecret-1-dev'
+  - 'Supported platforms: Red Hat-based: sudo yum install libsecret-devel'
+  - 'Supported platforms: Arch Linux: sudo pacman -S libsecret'
+  - 'Reporting Security Issues: Security issues and bugs should be reported privately, via email, to the Microsoft
+    Security Response Center (MSRC) at secure@microsoft.com. You should receive a response within 24 hours. If for
+    some reason you do not, please follow up via email to ensure we received your original message. Further information,
+    including the MSRC PGP key, can be foun'
+  - 'Reporting Security Issues: Copyright (c) Microsoft Corporation. All rights reserved.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BotFramework-Emulator/blob/main/README.md
+  path: README.md
+  blob_sha: 87d2a2db00c6628e1d8595e94b775371e8659928
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 78ddfa2f927e2f76a8ee0d4a8e5bae875f0d124c
+  retrieved: true
+- type: manifest
+  path: packages/tools/package.json
+  blob_sha: bbe5b7ac73bc8c73ecfec3ddaf5381cc39abf904
+  retrieved: true
+- type: manifest
+  path: packages/app/client/package.json
+  blob_sha: ef32727bf5d172cea82b996de20b0030dec3d79d
+  retrieved: true
+- type: manifest
+  path: packages/app/main/package.json
+  blob_sha: 24be6b4d97868dcc042cb9822f192bf2c20b9442
+  retrieved: true
+- type: manifest
+  path: packages/app/shared/package.json
+  blob_sha: f63008ef1334a9e05fd87cc707b9443b0040fbc6
+  retrieved: true
+- type: manifest
+  path: packages/extensions/json/package.json
+  blob_sha: 7508b62cc90242bec22efff707559cf1b9b5f174
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 3446246
+    SCSS: 92207
+    JavaScript: 81192
+    CSS: 35973
+    HTML: 19998
+    NSIS: 1305
+    Shell: 644
+- type: Git tree
+  status: captured
+  sha: ad59c07d2aa63400a1d34fe62bd238733e9b9a16
+  truncated: false
+- type: source_file
+  path: packages/app/client/src/commands/index.ts
+  blob_sha: 8311ef28288aa9066f749dffe076ee65e54fa225
+  retrieved: true
+- type: source_file
+  path: packages/app/client/src/state/helpers/index.ts
+  blob_sha: 63aa42010129d49f344868404c2b7d01280e0486
+  retrieved: true
+- type: source_file
+  path: packages/app/client/src/state/index.ts
+  blob_sha: 4185070945c69d626498a578c10e234b08bcb465
+  retrieved: true
+- type: source_file
+  path: packages/app/client/src/state/middleware/index.ts
+  blob_sha: 27f23ff9be42b5e37fb48787b5c701be6e7244d6
+  retrieved: true

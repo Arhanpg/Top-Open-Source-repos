@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:15:32+00:00'
+evidence_fingerprint: b34aa332dfc866718b3546bca9e98952ad920eb42cb9e2e52b562774e4e92466
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-verification-model-for-libcrypto
+  repository_id: 290330746
+  url: https://github.com/awslabs/aws-verification-model-for-libcrypto
+  description: Partial verification model for openssl.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-06T20:33:00Z'
+  stars: 5
+  readme_url: https://github.com/awslabs/aws-verification-model-for-libcrypto/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7586fa11a3701f6acd91c4bddbee0819d5ea7987
+  manifest_paths: []
+  source_files_inspected:
+  - include/bn_utils.h
+  - include/ec_utils.h
+  - include/evp_utils.h
+  - include/openssl/aes.h
+  repository_tree:
+    status: captured
+    sha: d10344f809408ffa9a7c54efaaaa0ca1df2022cf
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Formal verification tools, such as CBMC, often require "verification models" of libraries in order to
+    verify code that uses these libraries. These models provide an abstract implementation of the library API, as
+    opposed to the concrete implementation the library itself provides. For example, the concrete implementation
+    of a hash-function might invoke a complicated cryptographic routine. The abstract implementation, on the other
+    hand, might simply assert that the pointers given are valid, and then return an "unconstrained" (AKA "non-deterministic")
+    value. This allows verification tools to focus on the contracts guaranteed by the API, without having to spend
+    time and memory analyzing the detailed implementation. It also helps make proofs robust against changes to the
+    library implementation: as long as the library continues to implement the API described in the model, the proof
+    will hold, e'
+  why_used: Partial verification model for openssl.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: include/bn_utils.h,
+    include/ec_utils.h, include/evp_utils.h, include/openssl/aes.h'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-verification-model-for-libcrypto/blob/main/README.md
+  path: README.md
+  blob_sha: 7586fa11a3701f6acd91c4bddbee0819d5ea7987
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 132287
+    Shell: 780
+- type: Git tree
+  status: captured
+  sha: d10344f809408ffa9a7c54efaaaa0ca1df2022cf
+  truncated: false
+- type: source_file
+  path: include/bn_utils.h
+  blob_sha: 90de5b6cb718d8cfd9eabec8f13e4e9da0ba95bb
+  retrieved: true
+- type: source_file
+  path: include/ec_utils.h
+  blob_sha: f796a6667b9a9841ccfe5a7e46ec1f8d2ca03fbe
+  retrieved: true
+- type: source_file
+  path: include/evp_utils.h
+  blob_sha: 852e9668437b76e5cf944b7677d0b94652c448b8
+  retrieved: true
+- type: source_file
+  path: include/openssl/aes.h
+  blob_sha: 5ac652bbc68ca0a8b06e7e8a4320add38c3b0f43
+  retrieved: true

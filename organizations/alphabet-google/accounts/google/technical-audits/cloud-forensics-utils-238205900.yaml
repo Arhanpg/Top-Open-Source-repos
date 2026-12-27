@@ -1,0 +1,139 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:06:57+00:00'
+evidence_fingerprint: 67d0bf1c80d9adf5fb35aa15b33c0d03d1560b715fa94924c66351ccd01874fe
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/cloud-forensics-utils
+  repository_id: 238205900
+  url: https://github.com/google/cloud-forensics-utils
+  description: Python library to carry out DFIR analysis on the Cloud
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T00:52:37Z'
+  stars: 512
+  readme_url: https://github.com/google/cloud-forensics-utils/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 18151b742902815d386fa80adce4d275cdfc264d
+  manifest_paths:
+  - pyproject.toml
+  - setup.py
+  - docs/Makefile
+  - docs/requirements.txt
+  source_files_inspected:
+  - tools/cli.py
+  - config/linux/jenkins_libcloudforensics_install.sh
+  - libcloudforensics/__init__.py
+  - libcloudforensics/errors.py
+  repository_tree:
+    status: captured
+    sha: 085387a60f30645bd97a5daded7293745ea8baf1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains some tools to be used by forensics teams to collect evidence from cloud platforms.
+    Currently, Google Cloud Platform, Microsoft Azure, and Amazon Web Services are supported.
+  why_used: Python library to carry out DFIR analysis on the Cloud
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - azure-common
+    - azure-core
+    - azure-identity
+    - azure-mgmt-compute
+    - azure-mgmt-monitor
+    - azure-mgmt-network
+    - azure-mgmt-reservations
+    - azure-mgmt-resource
+    - azure-mgmt-storage
+    - azure-storage-blob
+    - boto3
+    - botocore
+    - google-api-core
+    - google-api-python-client
+    - google-auth
+    - httplib2
+    - kubernetes
+    - msrest
+    - msrestazure
+    - netaddr
+    - pycryptodome
+    - pyjwt
+    - pyopenssl
+    - recommonmark
+    - requests
+    - setuptools
+    - sphinx
+    - sphinx-autodoc-typehints
+    - sphinx-rtd-theme
+    - sshpubkeys
+    - urllib3
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: tools/cli.py, config/linux/jenkins_libcloudforensics_install.sh,
+    libcloudforensics/__init__.py, libcloudforensics/errors.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/cloud-forensics-utils/blob/main/README.md
+  path: README.md
+  blob_sha: 18151b742902815d386fa80adce4d275cdfc264d
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 4af2955a4a7418a2ff431d069db045a167aa567a
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: cd091f2164ad025022473c6bb34fb7f9532e5b95
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: d4bb2cbb9eddb1bb1b4f366623044af8e4830919
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: 25a0be999af0cd4d85389c114d9af200d6eb5395
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 942567
+    Shell: 4262
+- type: Git tree
+  status: captured
+  sha: 085387a60f30645bd97a5daded7293745ea8baf1
+  truncated: false
+- type: source_file
+  path: tools/cli.py
+  blob_sha: 77e100a85497d4de187dd625bb6e07d70748f063
+  retrieved: true
+- type: source_file
+  path: config/linux/jenkins_libcloudforensics_install.sh
+  blob_sha: de1666a6a4a8872d0bdd90186e9499736b6c2e62
+  retrieved: true
+- type: source_file
+  path: libcloudforensics/__init__.py
+  blob_sha: 7365821710367b77e4a6be6d216f6915d5597bcd
+  retrieved: true
+- type: source_file
+  path: libcloudforensics/errors.py
+  blob_sha: 9256e8f71b6b10950b34f54c4226567c41402991
+  retrieved: true

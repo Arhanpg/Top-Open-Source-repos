@@ -1,0 +1,119 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T23:54:20+00:00'
+evidence_fingerprint: f88b7b2be881df8aeac376b93a5d4ea3caba0f055a8983d574195c2cdaec666b
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-sigv4-proxy
+  repository_id: 153829273
+  url: https://github.com/awslabs/aws-sigv4-proxy
+  description: This project signs and proxies HTTP requests with Sigv4
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-09T18:14:36Z'
+  stars: 470
+  readme_url: https://github.com/awslabs/aws-sigv4-proxy/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d8ac316dc6a7b6eff1de23407a32ac34020d5197
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - vendor/github.com/jmespath/go-jmespath/Makefile
+  source_files_inspected:
+  - cmd/aws-sigv4-proxy/main.go
+  - .github/scripts/integ-tests.sh
+  - handler/aws.go
+  - handler/aws_test.go
+  repository_tree:
+    status: captured
+    sha: 0ed48b3a196475aef1301693b4d629617becd899
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The AWS SigV4 Proxy will sign incoming HTTP requests and forward them to the host specified in the Host
+    header.
+  why_used: This project signs and proxies HTTP requests with Sigv4
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/alecthomas/template
+    - github.com/alecthomas/units
+    - github.com/aws/aws-sdk-go
+    - github.com/jmespath/go-jmespath
+    - github.com/sirupsen/logrus
+    - github.com/stretchr/testify
+    - go.yaml.in/yaml/v3
+    - golang.org/x/sys
+    - gopkg.in/alecthomas/kingpin.v2
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/aws-sigv4-proxy/main.go,
+    .github/scripts/integ-tests.sh, handler/aws.go, handler/aws_test.go'
+  setup_and_usage:
+  - 'Getting Started: Build and run the Proxy'
+  - 'Getting Started: The proxy uses the default AWS SDK for Go credential search path:'
+  - 'Getting Started: * Environment variables.'
+  - 'Getting Started: * Shared credentials file.'
+  - 'Getting Started: * IAM role for Amazon EC2 or ECS task role'
+  - 'Getting Started: More information can be found in the developer guide'
+  - 'Getting Started: docker build -t aws-sigv4-proxy .'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-sigv4-proxy/blob/master/README.md
+  path: README.md
+  blob_sha: d8ac316dc6a7b6eff1de23407a32ac34020d5197
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: af45f9172bb5fda30bca90433771853649d24e96
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: b877ed28926e9767e488132f65e8669e2bb8e77f
+  retrieved: true
+- type: manifest
+  path: vendor/github.com/jmespath/go-jmespath/Makefile
+  blob_sha: fb38ec2760e19fda194ce6b95441e9a9c5a41e83
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 38707
+    Dockerfile: 421
+- type: Git tree
+  status: captured
+  sha: 0ed48b3a196475aef1301693b4d629617becd899
+  truncated: false
+- type: source_file
+  path: cmd/aws-sigv4-proxy/main.go
+  blob_sha: 361a4586c578af3a632b9be5a154512128988009
+  retrieved: true
+- type: source_file
+  path: .github/scripts/integ-tests.sh
+  blob_sha: 17b97fcdb4baf9606d8b710ea5fd1f124630604f
+  retrieved: true
+- type: source_file
+  path: handler/aws.go
+  blob_sha: 8d39b2cc5159896159a08212a7c189d68ea05ff7
+  retrieved: true
+- type: source_file
+  path: handler/aws_test.go
+  blob_sha: 00e9e2b8b3ef7ef64914d341b868e5ef49139794
+  retrieved: true

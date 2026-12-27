@@ -1,0 +1,132 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:03:33+00:00'
+evidence_fingerprint: 19ab26871c507f239fcdd526c501be33dc8fa6392d4e05970cbfd779004d72d3
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/dataflow-solution-guides
+  repository_id: 803969540
+  url: https://github.com/GoogleCloudPlatform/dataflow-solution-guides
+  description: The Dataflow Solution Guides offer full end-to-end deployment for the most common streaming solutions
+    to run on Dataflow.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-07T20:53:20Z'
+  stars: 50
+  readme_url: https://github.com/GoogleCloudPlatform/dataflow-solution-guides/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a072b2705cabc6613c637ec4113b4e0aca115fb8
+  manifest_paths:
+  - pipelines/anomaly_detection/Dockerfile
+  - pipelines/anomaly_detection/requirements.txt
+  - pipelines/anomaly_detection/setup.py
+  - pipelines/cdp/Dockerfile
+  - pipelines/cdp/requirements.txt
+  - pipelines/cdp/setup.py
+  source_files_inspected:
+  - pipelines/synthetic-llm-dataflow-bigquery/packages/sdfb-beam/src/sdfb_beam/ddl/cli.py
+  - pipelines/synthetic-llm-dataflow-bigquery/packages/sdfb-evaluation/src/sdfb_evaluation/cli/main.py
+  - pipelines/anomaly_detection/main.py
+  - pipelines/cdp/main.py
+  repository_tree:
+    status: captured
+    sha: df308cee4df76318c5907dece81c1ba7a2788176
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Dataflow Solution Guides provide production-grade **Cloud + Code reference architectures** and full
+    end-to-end deployments for the most common real-time streaming and batch AI workloads on Google Cloud Dataflow.
+  why_used: The Dataflow Solution Guides offer full end-to-end deployment for the most common streaming solutions
+    to run on Dataflow.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Java
+    - HCL
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - apache-beam
+    - fsspec
+    - gcsfs
+    - google-cloud-aiplatform
+    - pandas
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: pipelines/synthetic-llm-dataflow-bigquery/packages/sdfb-beam/src/sdfb_beam/ddl/cli.py,
+    pipelines/synthetic-llm-dataflow-bigquery/packages/sdfb-evaluation/src/sdfb_evaluation/cli/main.py, pipelines/anomaly_detection/main.py,
+    pipelines/cdp/main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/dataflow-solution-guides/blob/main/README.md
+  path: README.md
+  blob_sha: a072b2705cabc6613c637ec4113b4e0aca115fb8
+  retrieved: true
+- type: manifest
+  path: pipelines/anomaly_detection/Dockerfile
+  blob_sha: 448c6d87a20fcb477d10309e3109a70f1ad4d12e
+  retrieved: true
+- type: manifest
+  path: pipelines/anomaly_detection/requirements.txt
+  blob_sha: 759c94a39dcc8c65ddd1eea26082d7eceafe1c13
+  retrieved: true
+- type: manifest
+  path: pipelines/anomaly_detection/setup.py
+  blob_sha: 02d42701d2817b18cf0224c1f2211ec2b2a888c9
+  retrieved: true
+- type: manifest
+  path: pipelines/cdp/Dockerfile
+  blob_sha: c4e32e203149ae92ff021539874b027b44fed647
+  retrieved: true
+- type: manifest
+  path: pipelines/cdp/requirements.txt
+  blob_sha: f7b195f59e4167709a933ce67a178513eaa38ff8
+  retrieved: true
+- type: manifest
+  path: pipelines/cdp/setup.py
+  blob_sha: 7501462e4f24f7f303d8b34ccf2d6575d6c38d6c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 5870937
+    Java: 303020
+    HCL: 147219
+    Shell: 59091
+    Dockerfile: 26581
+- type: Git tree
+  status: captured
+  sha: df308cee4df76318c5907dece81c1ba7a2788176
+  truncated: false
+- type: source_file
+  path: pipelines/synthetic-llm-dataflow-bigquery/packages/sdfb-beam/src/sdfb_beam/ddl/cli.py
+  blob_sha: 9dd1e4ecfb8bbeb63174eb571f827ec27707d0d2
+  retrieved: true
+- type: source_file
+  path: pipelines/synthetic-llm-dataflow-bigquery/packages/sdfb-evaluation/src/sdfb_evaluation/cli/main.py
+  blob_sha: da29742728b6c78c83e84a897d7cda884777ed2e
+  retrieved: true
+- type: source_file
+  path: pipelines/anomaly_detection/main.py
+  blob_sha: 193c2092d4dadd212ce94c65bcef0db30a93a07a
+  retrieved: true
+- type: source_file
+  path: pipelines/cdp/main.py
+  blob_sha: 4e58901eef082171370d2d8ef8d167234aec257a
+  retrieved: true

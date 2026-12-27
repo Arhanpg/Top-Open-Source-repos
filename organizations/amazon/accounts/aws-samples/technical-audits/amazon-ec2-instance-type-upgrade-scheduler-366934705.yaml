@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:08:32+00:00'
+evidence_fingerprint: a0570a0883f92ce684a62def7b1d9f3d310096590a7e21a2068ef0bd3f12ddf9
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-ec2-instance-type-upgrade-scheduler
+  repository_id: 366934705
+  url: https://github.com/aws-samples/amazon-ec2-instance-type-upgrade-scheduler
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-05-13T09:17:53Z'
+  stars: 2
+  readme_url: https://github.com/aws-samples/amazon-ec2-instance-type-upgrade-scheduler/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cdc2af4e66700f06f9b0006468922f003380b3d7
+  manifest_paths:
+  - cdk/package.json
+  source_files_inspected:
+  - cdk/lib/scheduler-stack.js
+  - cdk/bash/deploy.sh
+  - cdk/bin/cdk.js
+  - lambda/schedule/batch-manager.js
+  repository_tree:
+    status: captured
+    sha: 2b7dd6c73a379c9599dab1cf8078fc541e2a93ed
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'According to the best practices of AWS, when a new EC2 instance type is launched, it is recommended
+    to upgrade to the latest available one. There are two reasons: firstly, the performance of the new type''s computing,
+    storage, and network transmission has improved; secondly, the cost of using instances per unit time has been
+    reduced. It is not difficult to upgrade a small number of instances. However, when the number of instances is
+    large and the instance relationship is complicated, to plan a feasible and low-cost instance upgrade with manual
+    operation would be significantly time-consuming and difficult. This project focuses on how to effectively deal
+    with large-scale instance model upgrades. The effectiveness of model upgrades are three-fold. 1. Cost optimization:
+    On the basis of the cost reduction of the new model, we fully consider the limitation of the reserved instance
+    period to max'
+  why_used: 'According to the best practices of AWS, when a new EC2 instance type is launched, it is recommended
+    to upgrade to the latest available one. There are two reasons: firstly, the performance of the new type''s computing,
+    storage, and network transmission has improved; secondly, the cost of using instances per unit time has been
+    reduced. It is not difficult to upgrade a small number of instances. However, when the number of instances is
+    large and the instance relationship is complicated, to plan a feasible and low-cost instance upgrade with manual
+    operation would be significantly time-consuming and difficult. This project focuses on how to effectively deal
+    with large-scale instance model upgrades. The effectiveness of model upgrades are three-fold. 1. Cost optimization:
+    On the basis of the cost reduction of the new model, we fully consider the limitation of the reserved instance
+    period to max'
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/assert'
+    - '@aws-cdk/aws-dynamodb'
+    - '@aws-cdk/aws-iam'
+    - '@aws-cdk/aws-lambda'
+    - '@aws-cdk/aws-logs'
+    - '@aws-cdk/aws-ssm'
+    - '@aws-cdk/core'
+    - aws-cdk
+    - jest
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cdk/lib/scheduler-stack.js,
+    cdk/bash/deploy.sh, cdk/bin/cdk.js, lambda/schedule/batch-manager.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-ec2-instance-type-upgrade-scheduler/blob/main/README.md
+  path: README.md
+  blob_sha: cdc2af4e66700f06f9b0006468922f003380b3d7
+  retrieved: true
+- type: manifest
+  path: cdk/package.json
+  blob_sha: 7c4abbd759603a6519ccc85f0d2ab0bebdcc19b5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 29492
+    Shell: 2763
+- type: Git tree
+  status: captured
+  sha: 2b7dd6c73a379c9599dab1cf8078fc541e2a93ed
+  truncated: false
+- type: source_file
+  path: cdk/lib/scheduler-stack.js
+  blob_sha: 6988e8812c95e62ee792d1d0853473768281cc4c
+  retrieved: true
+- type: source_file
+  path: cdk/bash/deploy.sh
+  blob_sha: 535e02290ff829888e6d4f112c24132c5d7b5c80
+  retrieved: true
+- type: source_file
+  path: cdk/bin/cdk.js
+  blob_sha: 3b4e2087e4d6fd048bb972c8192b8e20e2a1d765
+  retrieved: true
+- type: source_file
+  path: lambda/schedule/batch-manager.js
+  blob_sha: c6a87ea22ae56b7ffa1d8c6779de1842b2c963a6
+  retrieved: true

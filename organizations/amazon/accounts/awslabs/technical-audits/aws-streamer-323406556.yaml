@@ -1,0 +1,170 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:01:33+00:00'
+evidence_fingerprint: 7f55f6c53e7c3dba66fc47e8cfdda466c930e4c597274ff9bf97bf0944276763
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-streamer
+  repository_id: 323406556
+  url: https://github.com/awslabs/aws-streamer
+  description: Video Processing for AWS
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-01T17:04:29Z'
+  stars: 45
+  readme_url: https://github.com/awslabs/aws-streamer/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 8ee2ecf01b87ea032f3b15b0ecc418e2cd51bc9d
+  manifest_paths:
+  - CMakeLists.txt
+  - Dockerfile
+  - requirements.txt
+  - setup.py
+  - awstreamer/CMakeLists.txt
+  - awstreamer/gst_metadata/CMakeLists.txt
+  source_files_inspected:
+  - awstreamer/gst_plugins/mxnet/src/common.hpp
+  - awstreamer/gst_plugins/mxnet/src/gstmxnet.cpp
+  - awstreamer/gst_plugins/mxnet/src/gstmxnet.h
+  - awstreamer/gst_plugins/mxnet/src/ImageProcessor.cpp
+  repository_tree:
+    status: captured
+    sha: 68b741de18090d24d3f809e7957afcb5943c47c6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The AWS Streamer is a collection of video processing and streaming tools for AWS platform. It will enable
+    users to stream from multiple camera sources, process the video streams and upload to the cloud and/or local
+    storage. It can be used standalone on the edge device, inside AWS Lambda functions, AWS ECS container or running
+    on an AWS IoT Greengrass as a Lambda.
+  why_used: Video Processing for AWS
+  core_features:
+  - name: Streams from multiple cameras in parallel locally and to the cloud
+    description: Streams from multiple cameras in parallel locally and to the cloud
+    evidence:
+    - README.md#Key Features
+  - name: Upload video streams in chunks to the S3 and/or store in the local disk
+    description: Upload video streams in chunks to the S3 and/or store in the local disk
+    evidence:
+    - README.md#Key Features
+  - name: Upload video streams directly to Kinesis Video Streams
+    description: Upload video streams directly to Kinesis Video Streams
+    evidence:
+    - README.md#Key Features
+  - name: Perform ML inference on the video stream
+    description: Perform ML inference on the video stream
+    evidence:
+    - README.md#Key Features
+  - name: Run computer vision algorithm on the video streams
+    description: Run computer vision algorithm on the video streams
+    evidence:
+    - README.md#Key Features
+  - name: Preview live stream in the browser
+    description: Preview live stream in the browser
+    evidence:
+    - README.md#Key Features
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - CMake
+    - HTML
+    - C
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - PyGObject
+    - attrs
+    - autopep8
+    - boto3
+    - dataclasses
+    - flake8
+    - flask
+    - numpy
+    - pebble
+    - pycairo
+    - pytest
+    - pytest-benchmark
+    - requests
+    - urllib3
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: awstreamer/gst_plugins/mxnet/src/common.hpp,
+    awstreamer/gst_plugins/mxnet/src/gstmxnet.cpp, awstreamer/gst_plugins/mxnet/src/gstmxnet.h, awstreamer/gst_plugins/mxnet/src/ImageProcessor.cpp'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-streamer/blob/master/README.md
+  path: README.md
+  blob_sha: 8ee2ecf01b87ea032f3b15b0ecc418e2cd51bc9d
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 4b5399bc059611fce16da01fac75edc9444f12ae
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: e0f98e64c353c4e7448f3ce786f1412389408794
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: f55905f1d5e3141afbc34618df0c3cfde90f97b6
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 3dfdc3c93f3e99c952eeef266bcacdbf929d0c8a
+  retrieved: true
+- type: manifest
+  path: awstreamer/CMakeLists.txt
+  blob_sha: 075f8cf24db1380241fd6d509798b1580f6df484
+  retrieved: true
+- type: manifest
+  path: awstreamer/gst_metadata/CMakeLists.txt
+  blob_sha: 37b4a4724dae0a46d57f20d192147399d12b70a3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 107647
+    C++: 46498
+    CMake: 18500
+    HTML: 17175
+    C: 8603
+    Dockerfile: 2357
+    Shell: 1057
+- type: Git tree
+  status: captured
+  sha: 68b741de18090d24d3f809e7957afcb5943c47c6
+  truncated: false
+- type: source_file
+  path: awstreamer/gst_plugins/mxnet/src/common.hpp
+  blob_sha: 201db3e65cbf4c61c0220dbb2e3d78ce87f5f55e
+  retrieved: true
+- type: source_file
+  path: awstreamer/gst_plugins/mxnet/src/gstmxnet.cpp
+  blob_sha: 4000107a67941a0e4ec93a71ced4a7ea50a8d8e5
+  retrieved: true
+- type: source_file
+  path: awstreamer/gst_plugins/mxnet/src/gstmxnet.h
+  blob_sha: af147d007eeba74bfda39e32f73ba699d3f074ec
+  retrieved: true
+- type: source_file
+  path: awstreamer/gst_plugins/mxnet/src/ImageProcessor.cpp
+  blob_sha: 9064200cc85ca3d5250bffeab7a263f526287a15
+  retrieved: true

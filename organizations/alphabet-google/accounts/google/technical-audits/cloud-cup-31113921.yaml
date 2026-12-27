@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:04:32+00:00'
+evidence_fingerprint: 652f29baa9e5a59e73e6cf8200c35db301e260767837cdee58df82a518ce8284
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/cloud-cup
+  repository_id: 31113921
+  url: https://github.com/google/cloud-cup
+  description: null
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-03-16T17:34:30Z'
+  stars: 23
+  readme_url: https://github.com/google/cloud-cup/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9d65a646e3295e44a86b8c2213dab626496133c0
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - app/js/app.js
+  - app/js/config.js
+  - app/js/controllers.js
+  - app/js/directives.js
+  repository_tree:
+    status: captured
+    sha: ffd402e1da66d6c90af990fe750e4b631b1dc2d9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Warning**: This project is unmaintained and uses a deprecated SDK. You should use the new Firebase
+    web SDK for your project.'
+  why_used: '**Warning**: This project is unmaintained and uses a deprecated SDK. You should use the new Firebase
+    web SDK for your project.'
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - bower
+    - http-server
+    - karma
+    - karma-junit-reporter
+    - protractor
+    - shelljs
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/js/app.js, app/js/config.js,
+    app/js/controllers.js, app/js/directives.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/cloud-cup/blob/master/README.md
+  path: README.md
+  blob_sha: 9d65a646e3295e44a86b8c2213dab626496133c0
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: dfc9c4ff303fc2c80077854d1665ba0b2ccf1a53
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 50538
+    HTML: 9193
+    CSS: 7959
+- type: Git tree
+  status: captured
+  sha: ffd402e1da66d6c90af990fe750e4b631b1dc2d9
+  truncated: false
+- type: source_file
+  path: app/js/app.js
+  blob_sha: 4ee3e62ec29ada11ab7793b00507572844a9999b
+  retrieved: true
+- type: source_file
+  path: app/js/config.js
+  blob_sha: 4ed8d5e32eba125cc00db12a5631c38ce1a8b5e7
+  retrieved: true
+- type: source_file
+  path: app/js/controllers.js
+  blob_sha: 894ef5444b048a39bcfc87da8d299479d26f726e
+  retrieved: true
+- type: source_file
+  path: app/js/directives.js
+  blob_sha: 860e2be6260b01ed3b25b513561ec75f4d482792
+  retrieved: true

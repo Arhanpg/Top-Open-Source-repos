@@ -1,0 +1,230 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T23:52:28+00:00'
+evidence_fingerprint: cd5b5dc5924dde3d5001e3e9d4f1ed90484490e7193f743c0a9ab16cdc53b394
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/k8s-launch-kit
+  repository_id: 1089689996
+  url: https://github.com/NVIDIA/k8s-launch-kit
+  description: K8s Launch Kit (l8k) is a CLI tool for deploying and managing NVIDIA cloud-native solutions on Kubernetes.
+    The tool helps provide flexible deployment workflows for optimal network performance with SR-IOV, RDMA, and
+    other networking technologies.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T14:05:11Z'
+  stars: 22
+  readme_url: https://github.com/NVIDIA/k8s-launch-kit/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6483653f68f452e24f31e7de748188bba856e8d6
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - hack/configgen/main.go
+  - hack/sync-network-operator-releases/main.go
+  - main.go
+  - pkg/app/bundle_suite_test.go
+  repository_tree:
+    status: captured
+    sha: 4958d269a06ad896c53d10366d1f1f0ff497901a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Kubernetes Launch Kit (l8k) helps platform teams deploy NVIDIA networking on Kubernetes and OpenShift
+    clusters. It discovers NIC and GPU topology, generates reviewable Network Operator resources, deploys them in
+    dependency order, and validates their state and data-plane connectivity. It supports SR-IOV, RDMA shared-device,
+    host-device, InfiniBand, and Spectrum-X profiles; Plan your deployment explains applicability and prerequisites.
+    Standard SR-IOV, RDMA-shared and host-device profiles enable NIC tuning by default; opt out with --deploy-nic-configuration-template=false.
+    See NIC configuration for fabric-specific settings and operator ownership.
+  why_used: K8s Launch Kit (l8k) is a CLI tool for deploying and managing NVIDIA cloud-native solutions on Kubernetes.
+    The tool helps provide flexible deployment workflows for optimal network performance with SR-IOV, RDMA, and
+    other networking technologies.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Go Template
+    - Python
+    - Makefile
+    - Ruby
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - cel.dev/expr
+    - dario.cat/mergo
+    - github.com/Azure/go-ansiterm
+    - github.com/BurntSushi/toml
+    - github.com/MakeNowJust/heredoc
+    - github.com/Masterminds/goutils
+    - github.com/Masterminds/semver/v3
+    - github.com/Masterminds/sprig/v3
+    - github.com/Masterminds/squirrel
+    - github.com/Mellanox/network-operator
+    - github.com/Mellanox/nic-configuration-operator
+    - github.com/NVIDIA/k8s-operator-libs
+    - github.com/ProtonMail/go-crypto
+    - github.com/antlr4-go/antlr/v4
+    - github.com/asaskevich/govalidator
+    - github.com/beorn7/perks
+    - github.com/blang/semver/v4
+    - github.com/cespare/xxhash/v2
+    - github.com/chai2010/gettext-go
+    - github.com/cloudflare/circl
+    - github.com/cyphar/filepath-securejoin
+    - github.com/davecgh/go-spew
+    - github.com/distribution/reference
+    - github.com/emicklei/go-restful/v3
+    - github.com/evanphx/json-patch
+    - github.com/evanphx/json-patch/v5
+    - github.com/exponent-io/jsonpath
+    - github.com/fatih/color
+    - github.com/fxamacker/cbor/v2
+    - github.com/go-errors/errors
+    - github.com/go-gorp/gorp/v3
+    - github.com/go-logr/logr
+    - github.com/go-logr/zapr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/go-openapi/swag/cmdutils
+    - github.com/go-openapi/swag/conv
+    - github.com/go-openapi/swag/fileutils
+    - github.com/go-openapi/swag/jsonutils
+    - github.com/go-openapi/swag/loading
+    - github.com/go-openapi/swag/mangling
+    - github.com/go-openapi/swag/netutils
+    - github.com/go-openapi/swag/pools
+    - github.com/go-openapi/swag/stringutils
+    - github.com/go-openapi/swag/typeutils
+    - github.com/go-openapi/swag/yamlutils
+    - github.com/go-task/slim-sprig/v3
+    - github.com/gobwas/glob
+    - github.com/gofrs/flock
+    - github.com/google/btree
+    - github.com/google/cel-go
+    - github.com/google/gnostic-models
+    - github.com/google/go-cmp
+    - github.com/google/pprof
+    - github.com/google/uuid
+    - github.com/gorilla/websocket
+    - github.com/gosuri/uitable
+    - github.com/hashicorp/errwrap
+    - github.com/hashicorp/go-multierror
+    - github.com/huandu/xstrings
+    - github.com/inconshreveable/mousetrap
+    - github.com/jmoiron/sqlx
+    - github.com/json-iterator/go
+    - github.com/lann/builder
+    - github.com/lann/ps
+    - github.com/lib/pq
+    - github.com/liggitt/tabwriter
+    - github.com/mattn/go-colorable
+    - github.com/mattn/go-isatty
+    - github.com/mattn/go-runewidth
+    - github.com/mitchellh/copystructure
+    - github.com/mitchellh/go-wordwrap
+    - github.com/mitchellh/reflectwalk
+    - github.com/moby/spdystream
+    - github.com/moby/term
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/monochromegane/go-gitignore
+    - github.com/munnerz/goautoneg
+    - github.com/onsi/ginkgo/v2
+    - github.com/onsi/gomega
+    - github.com/opencontainers/go-digest
+    - github.com/opencontainers/image-spec
+    - github.com/peterbourgon/diskv
+    - github.com/pkg/errors
+    - github.com/pmezard/go-difflib
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/rubenv/sql-migrate
+    - github.com/russross/blackfriday/v2
+    - github.com/santhosh-tekuri/jsonschema/v6
+    - github.com/shopspring/decimal
+    - github.com/spf13/cast
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/stretchr/testify
+    - github.com/x448/float16
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: hack/configgen/main.go,
+    hack/sync-network-operator-releases/main.go, main.go, pkg/app/bundle_suite_test.go'
+  setup_and_usage:
+  - 'Installation: Install a published binary using the installation methods and version guidance, then verify it:'
+  - 'Usage: This example shows the stage order for a Kubernetes SR-IOV Ethernet deployment. Choose the Network Operator
+    release and site inputs using planning before starting:'
+  - 'Usage: l8k discover --kubeconfig "$KUBECONFIG" \'
+  - 'Usage: --network-operator-release 26.4 \'
+  - 'Usage: --save-cluster-config ./cluster-config.yaml'
+  - 'Usage: l8k generate --user-config ./cluster-config.yaml \'
+  - 'Usage: --fabric ethernet --deployment-type sriov \'
+  - 'Usage: --save-deployment-files ./deployment'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/k8s-launch-kit/blob/main/README.md
+  path: README.md
+  blob_sha: 6483653f68f452e24f31e7de748188bba856e8d6
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: e192727104fbd1bca2395460e3cb18d483e9e7c3
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 2ff92ef912b0180ab4916530b42a35775c0b0a28
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 527977070d459f852037a35bdedebfdb4a574c87
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 10668749
+    Shell: 76988
+    Go Template: 50015
+    Python: 35577
+    Makefile: 7196
+    Ruby: 2255
+    Dockerfile: 1673
+- type: Git tree
+  status: captured
+  sha: 4958d269a06ad896c53d10366d1f1f0ff497901a
+  truncated: false
+- type: source_file
+  path: hack/configgen/main.go
+  blob_sha: 9745b32b58b035179c664cf056705ffb89fc6015
+  retrieved: true
+- type: source_file
+  path: hack/sync-network-operator-releases/main.go
+  blob_sha: 14f71e4e978fee82390c0c93f9571cf2e85ed3c2
+  retrieved: true
+- type: source_file
+  path: main.go
+  blob_sha: b11fc18db31c0abf7c08d1135dfe555d48880761
+  retrieved: true
+- type: source_file
+  path: pkg/app/bundle_suite_test.go
+  blob_sha: 260cd47f2f7356a4041c82ea20c6edffcbd8a3b5
+  retrieved: true

@@ -1,0 +1,77 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:00:28+00:00'
+evidence_fingerprint: 12fcc87b719e423e45a7579fe7ee51efaa5ba49f0f4b2adfa71c52d41caf91a4
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/SQL-Modernisation-Hack
+  repository_id: 753021303
+  url: https://github.com/Azure/SQL-Modernisation-Hack
+  description: null
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-06T13:17:49Z'
+  stars: 1
+  readme_url: https://github.com/Azure/SQL-Modernisation-Hack/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 75853ef7d512fce3746d99bf03b69ff3001f02f7
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 3c86c642134ed4cd589c6ec39a13459b548dc4d3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This hackathon is a repetable IP listed in Chrysalis and can be used during the Execution Phase of the
+    VBD: Proof of Concept for Migrating your Data Estate to Azure SQL. Please refer to the “Step-By-Step Guide For
+    Delivery” located at the bottom of the page to deliver this IP.'
+  why_used: 'This hackathon is a repetable IP listed in Chrysalis and can be used during the Execution Phase of
+    the VBD: Proof of Concept for Migrating your Data Estate to Azure SQL. Please refer to the “Step-By-Step Guide
+    For Delivery” located at the bottom of the page to deliver this IP.'
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - PowerShell
+    - TSQL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations:
+  - 'Known Issues: The screens for Azure services on the portal and on the extensions on Azure Data Studio are rapidly
+    changing with new updates and features. We try to maintain these changes as soon as possible, however it is
+    sometimes impossible to keep each and every detail 100% up-to-date. For the occasions where there is a devaition
+    from the lab docs, the CSA''s '
+  - 'Known Issues: With existing automated Lab enviornment set up code, it has been identified Azure SSIS IR is
+    not successfully being deployed. This fix is current in backlog. Until then assigned CSA for delivery should
+    deploy Azure SSIS IR manually after environment set up and follow setups from https://github.com/Azure/SQL-Modernisation-Hack/blob/main/Build/LABS/0'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/SQL-Modernisation-Hack/blob/main/README.md
+  path: README.md
+  blob_sha: 75853ef7d512fce3746d99bf03b69ff3001f02f7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 529346
+    PowerShell: 69113
+    TSQL: 35393
+- type: Git tree
+  status: captured
+  sha: 3c86c642134ed4cd589c6ec39a13459b548dc4d3
+  truncated: false

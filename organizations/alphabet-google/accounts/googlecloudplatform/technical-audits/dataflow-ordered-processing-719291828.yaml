@@ -1,0 +1,143 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T23:57:33+00:00'
+evidence_fingerprint: 8af1717ba3fce13ed30a88821189e8fbed93376791d10194479aa597326b6353
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/dataflow-ordered-processing
+  repository_id: 719291828
+  url: https://github.com/GoogleCloudPlatform/dataflow-ordered-processing
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-13T21:13:36Z'
+  stars: 6
+  readme_url: https://github.com/GoogleCloudPlatform/dataflow-ordered-processing/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 16d3fc473b458e83405d2ffc774dc043b928ca50
+  manifest_paths:
+  - pom.xml
+  - business-model/pom.xml
+  - order-book-pipeline/pom.xml
+  - simulator/pom.xml
+  source_files_inspected:
+  - business-model/src/main/java/com/google/cloud/orderbook/Matcher.java
+  - business-model/src/main/java/com/google/cloud/orderbook/MatcherContext.java
+  - business-model/src/main/java/com/google/cloud/orderbook/model/MarketData.java
+  - business-model/src/main/java/com/google/cloud/orderbook/model/MarketDepth.java
+  repository_tree:
+    status: captured
+    sha: 5f4a1bf5656ff44a24964cd0f8e0cecf140e952f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '[//]: # ([![Open in Cloud Shell]&#40;https://gstatic.com/cloudssh/images/open-btn.svg&#41;]&#40;https://ssh.cloud.google.com/cloudshell/editor?cloudshell_git_repo=GITHUB_URL&#41;)'
+  why_used: '[//]: # ([![Open in Cloud Shell]&#40;https://gstatic.com/cloudssh/images/open-btn.svg&#41;]&#40;https://ssh.cloud.google.com/cloudshell/editor?cloudshell_git_repo=GITHUB_URL&#41;)'
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    - HCL
+    frameworks_and_libraries: []
+    dependencies:
+    - avro
+    - avro-protobuf
+    - beam-runners-direct-java
+    - beam-runners-google-cloud-dataflow-java
+    - beam-sdks-java-extensions-google-cloud-platform-core
+    - beam-sdks-java-extensions-ordered
+    - beam-sdks-java-extensions-protobuf
+    - beam-sdks-java-io-google-cloud-platform
+    - business-model
+    - dataflow-orderbook-demo
+    - exec-maven-plugin
+    - google-cloud-pubsub
+    - jcommander
+    - junit
+    - junit-jupiter-api
+    - libraries-bom
+    - maven-clean-plugin
+    - maven-compiler-plugin
+    - maven-jar-plugin
+    - maven-resources-plugin
+    - maven-surefire-plugin
+    - order-book-pipeline
+    - os-maven-plugin
+    - protobuf-java
+    - protobuf-maven-plugin
+    - simulator
+    - slf4j-api
+    - slf4j-jdk14
+    - surefire-junit47
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: business-model/src/main/java/com/google/cloud/orderbook/Matcher.java,
+    business-model/src/main/java/com/google/cloud/orderbook/MatcherContext.java, business-model/src/main/java/com/google/cloud/orderbook/model/MarketData.java,
+    business-model/src/main/java/com/google/cloud/orderbook/model/MarketDepth.java'
+  setup_and_usage:
+  - 'Getting Started: 1. Clone this repo and switch to the checked out directory'
+  - 'Getting Started: 2. Designate or create a project to run the tests and create terraform/terraform.tfvars file
+    with'
+  - 'Getting Started: the following content:'
+  - 'Getting Started: 3. Create infrastructure to run the demo:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/dataflow-ordered-processing/blob/main/README.md
+  path: README.md
+  blob_sha: 16d3fc473b458e83405d2ffc774dc043b928ca50
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 85466f0fd996be0f08f4f344ec6a5e51beabaf93
+  retrieved: true
+- type: manifest
+  path: business-model/pom.xml
+  blob_sha: c47af1f73783909149f34b5de8dce62e36f7b2b8
+  retrieved: true
+- type: manifest
+  path: order-book-pipeline/pom.xml
+  blob_sha: 32d0e3c842c519abfcbec0fc6325ac59d8be5495
+  retrieved: true
+- type: manifest
+  path: simulator/pom.xml
+  blob_sha: ab5c36742be3a8e81b1147c4bfb1b553f9ef40cc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 265138
+    Shell: 14589
+    HCL: 9991
+- type: Git tree
+  status: captured
+  sha: 5f4a1bf5656ff44a24964cd0f8e0cecf140e952f
+  truncated: false
+- type: source_file
+  path: business-model/src/main/java/com/google/cloud/orderbook/Matcher.java
+  blob_sha: 2b249a9f1beed0bcc53117c6ee7c0d657e43b057
+  retrieved: true
+- type: source_file
+  path: business-model/src/main/java/com/google/cloud/orderbook/MatcherContext.java
+  blob_sha: 6d242fc5ddd2472433679b88d2e8c0cd41782daf
+  retrieved: true
+- type: source_file
+  path: business-model/src/main/java/com/google/cloud/orderbook/model/MarketData.java
+  blob_sha: ef749189802fa7948ca1194a2e207e2d56b9a9c6
+  retrieved: true
+- type: source_file
+  path: business-model/src/main/java/com/google/cloud/orderbook/model/MarketDepth.java
+  blob_sha: 265cfc888bbe4218d473ba9b7b01bb1d6ca41328
+  retrieved: true

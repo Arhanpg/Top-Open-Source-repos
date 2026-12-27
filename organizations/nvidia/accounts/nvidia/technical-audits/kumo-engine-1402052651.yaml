@@ -1,0 +1,292 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:08:01+00:00'
+evidence_fingerprint: be4382e7003e2b014e45f95775fff91f10a04dfbca56b846c55186870d1be108
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/kumo-engine
+  repository_id: 1402052651
+  url: https://github.com/NVIDIA/kumo-engine
+  description: Kumo Engine is an accelerator for context generation over structured data, designed for teams building
+    and running predictive models in production at scale.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-19T14:27:53Z'
+  stars: 613
+  readme_url: https://github.com/NVIDIA/kumo-engine/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b1492e9750c8cfdb35d9e544e9357e6f306058bc
+  manifest_paths:
+  - Makefile
+  - pyproject.toml
+  - setup.py
+  - docker/Makefile
+  - ui/package.json
+  - packages/diskgraph/Cargo.toml
+  source_files_inspected:
+  - packages/diskgraph/diskgraph-core/src/lib.rs
+  - packages/diskgraph/diskgraph-datagenerator/src/lib.rs
+  - packages/diskgraph/diskgraph-datagenerator/src/main.rs
+  - packages/diskgraph/diskgraph-engine/src/lib.rs
+  repository_tree:
+    status: captured
+    sha: 780d666f8cfd32a97b01b5a9612a05964ad093a1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Kumo Engine is an accelerator for context generation over structured data.** It stores your tables
+    and their relationships as a graph on disk and, for each entity, samples the related records up to its prediction
+    time. Describe what to predict in one query, and Kumo Engine uses that context to train and run predictive models
+    directly on your relational data.'
+  why_used: Kumo Engine is an accelerator for context generation over structured data, designed for teams building
+    and running predictive models in production at scale.
+  core_features:
+  - name: '**Scales beyond memory:** Kumo Engine samples context from graphs with billions of records on one machine,
+      even when the graph is larger than memory.'
+    description: '**Scales beyond memory:** Kumo Engine samples context from graphs with billions of records on
+      one machine, even when the graph is larger than memory.'
+    evidence:
+    - README.md#Key Capabilities
+  - name: '**Training data from one query:** A predictive query generates labeled training examples at points in
+      each entity''s history. Each example sees only records time'
+    description: '**Training data from one query:** A predictive query generates labeled training examples at points
+      in each entity''s history. Each example sees only records timestamped at or before its point in time, with
+      no hand-written label logic or point-in-time joins.'
+    evidence:
+    - README.md#Key Capabilities
+  - name: '**Trains directly on relational data:** A built-in graph neural network (GNN) learns from the related
+      records without requiring hand-built features. It handles '
+    description: '**Trains directly on relational data:** A built-in graph neural network (GNN) learns from the
+      related records without requiring hand-built features. It handles classification, regression, forecasting,
+      and recommendation tasks.'
+    evidence:
+    - README.md#Key Capabilities
+  - name: '**End-to-end workflow:** Hyperparameter search, explanations, embedding export, and batch prediction
+      are built in. Kumo Engine also works with MLflow, Databrick'
+    description: '**End-to-end workflow:** Hyperparameter search, explanations, embedding export, and batch prediction
+      are built in. Kumo Engine also works with MLflow, Databricks, SageMaker, and Snowflake to log each run, version
+      models so scheduled prediction jobs use the one you promote, and monitor prediction drift.'
+    evidence:
+    - README.md#Key Capabilities
+  - name: '**Runs locally or in your data platform:** Run Kumo Engine in Python on Linux, macOS, or Windows (native
+      CPU or WSL2 for NVIDIA GPUs), or in a Snowflake or Data'
+    description: '**Runs locally or in your data platform:** Run Kumo Engine in Python on Linux, macOS, or Windows
+      (native CPU or WSL2 for NVIDIA GPUs), or in a Snowflake or Databricks notebook. Read data from, and write
+      predictions to, local files, cloud storage, and data warehouses.'
+    evidence:
+    - README.md#Key Capabilities
+  - name: '**Works with coding agents:** The bundled agent skill teaches your coding agent the Kumo Engine API,
+      so it can build, train, and run models on your data.'
+    description: '**Works with coding agents:** The bundled agent skill teaches your coding agent the Kumo Engine
+      API, so it can build, train, and run models on your data.'
+    evidence:
+    - README.md#Key Capabilities
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - Rust
+    - Shell
+    - JavaScript
+    - Jupyter Notebook
+    - CSS
+    - HCL
+    - Go Template
+    - Standard ML
+    - Makefile
+    - MDX
+    - Mustache
+    - Dockerfile
+    - ANTLR
+    - HTML
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies:
+    - '@axe-core/react'
+    - '@codemirror/autocomplete'
+    - '@codemirror/lang-javascript'
+    - '@codemirror/lang-sql'
+    - '@codemirror/lang-yaml'
+    - '@codemirror/language'
+    - '@codemirror/lint'
+    - '@codemirror/state'
+    - '@codemirror/view'
+    - '@eslint/compat'
+    - '@eslint/js'
+    - '@kumo-ai/kumo-ui-catalog'
+    - '@lezer/common'
+    - '@lezer/highlight'
+    - '@playwright/test'
+    - '@redux-devtools/extension'
+    - '@tailwindcss/vite'
+    - '@tanstack/eslint-plugin-query'
+    - '@tanstack/react-query'
+    - '@tanstack/react-query-devtools'
+    - '@testing-library/dom'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@types/d3-force'
+    - '@types/dagre'
+    - '@types/js-yaml'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@typescript-eslint/parser'
+    - '@uiw/codemirror-extensions-langs'
+    - '@uiw/codemirror-themes-all'
+    - '@uiw/react-codemirror'
+    - '@vitejs/plugin-react'
+    - '@vitest/coverage-istanbul'
+    - ajv
+    - antlr4ts
+    - antlr4ts-cli
+    - assert
+    - attr-accept
+    - axios
+    - browserslist-to-esbuild
+    - cmdk
+    - codemirror
+    - dagre
+    - date-fns
+    - dompurify
+    - dotenv
+    - eslint
+    - eslint-plugin-boundaries
+    - eslint-plugin-jsx-a11y
+    - eslint-plugin-react-hooks
+    - eslint-plugin-simple-import-sort
+    - eslint-plugin-tailwindcss
+    - globals
+    - happy-dom
+    - immer
+    - jiti
+    - js-yaml
+    - jsdom
+    - jsonpath-plus
+    - knip
+    - lint-staged
+    - madge
+    - orval
+    - prettier
+    - process
+    - react
+    - react-dom
+    - react-error-boundary
+    - react-router
+    - react-spacer
+    - sass
+    - tailwindcss
+    - typescript
+    - typescript-eslint
+    - vite
+    - vite-plugin-checker
+    - vite-tsconfig-paths
+    - vitest
+    - vitest-preview
+    - web-vitals
+    - yaml
+    - zod
+    - zustand
+    build_and_package_tools:
+    - Cargo manifest
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/diskgraph/diskgraph-core/src/lib.rs,
+    packages/diskgraph/diskgraph-datagenerator/src/lib.rs, packages/diskgraph/diskgraph-datagenerator/src/main.rs,
+    packages/diskgraph/diskgraph-engine/src/lib.rs'
+  setup_and_usage:
+  - 'Installation: Install Kumo Engine from PyPI:'
+  - 'Installation: pip install kumo-engine'
+  - 'Installation: | Requirement | Details |'
+  - 'Installation: | Python | CPython 3.11 or later |'
+  - 'Installation: | Operating system | Linux x86-64 or ARM64 with glibc 2.34 or later, macOS 14 or later on Apple
+    silicon, or Windows x86-64 on CPU. Windows through WSL2 also supports NVIDIA GPUs. |'
+  - 'Installation: | CPU | AES and SSE2 instructions on x86-64, or AES and NEON on ARM64 |'
+  - 'Installation: | GPU | An NVIDIA GPU for production workloads. The quickstart and other small datasets also
+    run on a CPU or an Apple silicon GPU. The Apple silicon GPU needs macOS 15 or later. On macOS 14, pass accelerator="cpu"
+    to Trainer, Trainer.load and Trainer.load_from_connector. |'
+  - 'Installation: | Storage | A local NVMe SSD for production workloads. Network-attached volumes, such as Amazon
+    EBS, make sampling much slower. |'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/kumo-engine/blob/main/README.md
+  path: README.md
+  blob_sha: b1492e9750c8cfdb35d9e544e9357e6f306058bc
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 388c67033aa579bae4a5d2143fb08cf35a325dbd
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 77434c827d4e4e7f2b0b427fe82c5c099d86db63
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 553f05b0b6365418bfd77a3e0fe042af22e02caf
+  retrieved: true
+- type: manifest
+  path: docker/Makefile
+  blob_sha: 1edec13fae26abe0957db94133b2971ea6d8507f
+  retrieved: true
+- type: manifest
+  path: ui/package.json
+  blob_sha: ba3d42c1b85f931364128c837c760e2235606559
+  retrieved: true
+- type: manifest
+  path: packages/diskgraph/Cargo.toml
+  blob_sha: f7fd2e6b5348088e7038a3c3d0f37e325c37f787
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 35971356
+    TypeScript: 11717806
+    Rust: 8094757
+    Shell: 1016173
+    JavaScript: 569064
+    Jupyter Notebook: 396535
+    CSS: 82670
+    HCL: 81633
+    Go Template: 70831
+    Standard ML: 42008
+    Makefile: 34462
+    MDX: 11374
+    Mustache: 10100
+    Dockerfile: 8564
+    ANTLR: 4137
+    HTML: 3330
+    Ruby: 442
+- type: Git tree
+  status: captured
+  sha: 780d666f8cfd32a97b01b5a9612a05964ad093a1
+  truncated: false
+- type: source_file
+  path: packages/diskgraph/diskgraph-core/src/lib.rs
+  blob_sha: c686d0003160120200af4742a67cbd2ba7dcc8b2
+  retrieved: true
+- type: source_file
+  path: packages/diskgraph/diskgraph-datagenerator/src/lib.rs
+  blob_sha: 655450a735982003d64f19c427ad24706965dada
+  retrieved: true
+- type: source_file
+  path: packages/diskgraph/diskgraph-datagenerator/src/main.rs
+  blob_sha: 01a1e1b620b095be21c3a40bde7c41bd9ac7f9a9
+  retrieved: true
+- type: source_file
+  path: packages/diskgraph/diskgraph-engine/src/lib.rs
+  blob_sha: d718d642f07428a20e3b6bb469c3540071ce32ef
+  retrieved: true

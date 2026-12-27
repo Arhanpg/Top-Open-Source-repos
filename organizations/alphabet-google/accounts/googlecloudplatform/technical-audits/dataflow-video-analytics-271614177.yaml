@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T00:08:16+00:00'
+evidence_fingerprint: eb23daa80aa38664958f704739fbc30452f7bbdd0e1a5cbc3fda6900a9a6d32f
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/dataflow-video-analytics
+  repository_id: 271614177
+  url: https://github.com/GoogleCloudPlatform/dataflow-video-analytics
+  description: Video Clip Analytics By Using Dataflow and Video AI For Object Tracking
+  default_branch: master
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-06T22:13:10Z'
+  stars: 39
+  readme_url: https://github.com/GoogleCloudPlatform/dataflow-video-analytics/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c5dc18000fa4618390898022c1657a38a1d647c6
+  manifest_paths:
+  - build.gradle
+  source_files_inspected:
+  - src/main/java/com/google/solutions/df/video/analytics/common/AnnotateVideoChunksTransform.java
+  - src/main/java/com/google/solutions/df/video/analytics/common/FilterInputNotificationsTransform.java
+  - src/main/java/com/google/solutions/df/video/analytics/common/FilterRelevantAnnotationsTransform.java
+  - src/main/java/com/google/solutions/df/video/analytics/common/FormatAnnotationSchemaDoFn.java
+  repository_tree:
+    status: captured
+    sha: ad1d134b3aafe1a15481f98fb9c539fba3669a95
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo contains a reference implementations for video analytics solutions by using Dataflow & Video
+    AI. The goal is to provide an easy to use end to end solution to process large scale unstructured video data
+    by bringing multiple data streams together to drive insight using Video AI.
+  why_used: Video Clip Analytics By Using Dataflow and Video AI For Object Tracking
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/google/solutions/df/video/analytics/common/AnnotateVideoChunksTransform.java,
+    src/main/java/com/google/solutions/df/video/analytics/common/FilterInputNotificationsTransform.java, src/main/java/com/google/solutions/df/video/analytics/common/FilterRelevantAnnotationsTransform.java,
+    src/main/java/com/google/solutions/df/video/analytics/common/FormatAnnotationSchemaDoFn.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/dataflow-video-analytics/blob/master/README.md
+  path: README.md
+  blob_sha: c5dc18000fa4618390898022c1657a38a1d647c6
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 37227b0ebbb9042d8196533c3efe4b457e4657d7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 37597
+    Python: 1683
+    Shell: 1113
+- type: Git tree
+  status: captured
+  sha: ad1d134b3aafe1a15481f98fb9c539fba3669a95
+  truncated: false
+- type: source_file
+  path: src/main/java/com/google/solutions/df/video/analytics/common/AnnotateVideoChunksTransform.java
+  blob_sha: 7dfef60ad5d4a41eaa87ef564e23895518d84ca7
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/solutions/df/video/analytics/common/FilterInputNotificationsTransform.java
+  blob_sha: 576e3114f2f0099c4c73b7588f726602bb44940e
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/solutions/df/video/analytics/common/FilterRelevantAnnotationsTransform.java
+  blob_sha: 5b3c54a1515aef04e5ce93707493f6deabdbc115
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/solutions/df/video/analytics/common/FormatAnnotationSchemaDoFn.java
+  blob_sha: 8f9275b6f0a0022085ff9c79db8375ca4b10a1a0
+  retrieved: true
