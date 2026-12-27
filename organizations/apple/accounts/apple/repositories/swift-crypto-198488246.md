@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T11:35:17+00:00
+- Captured: 2026-12-27T11:08:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -95,10 +95,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1752
-- Forks at capture: 253
-- Last updated: 2026-12-16T22:09:18Z
-- Last pushed: 2026-12-18T15:32:40Z
+- Stars at capture: 1755
+- Forks at capture: 257
+- Last updated: 2026-12-25T05:19:34Z
+- Last pushed: 2026-12-23T11:09:05Z
 - Topics: boringssl, ciphers, cryptography, ecdh, ecdsa, eddsa, elliptic-curves, hash-functions, swift, swift-crypto
 
 ## Required manual review

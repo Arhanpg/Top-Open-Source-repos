@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-27T08:03:28+00:00
+- Generated: 2026-12-27T13:12:44+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, HTML
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: main.py, scripts/planner/collect_prices.py, scripts/planner/published_prices.py, scripts/planner/validate_catalog.py
 - Git tree state: captured
-- Evidence fingerprint: 6d7ea78818b3f63a4a210bc0a2d5374d21afe0c3c1203a8b956abae1b230a366
+- Evidence fingerprint: e465fb75041cd687153f577af6f3a4b17aafe8900473683e15e9882cfa8eeecf
 
 ## Unverified / unknown
 

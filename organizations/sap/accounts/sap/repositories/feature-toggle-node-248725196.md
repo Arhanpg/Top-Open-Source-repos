@@ -6,8 +6,8 @@
 - Repository: [SAP/feature-toggle-node](https://github.com/SAP/feature-toggle-node)
 - Default branch: master
 - README: [Open upstream README](https://github.com/SAP/feature-toggle-node/blob/master/README.md)
-- README blob SHA: ecf677f2d0f94b7946e924cab09f167209b543bf
-- README bytes captured: 3337
+- README blob SHA: dd7326a4665f78947a9fbda2794d40287ade5b1b
+- README bytes captured: 4802
 - README truncated at capture limit: False
 - Repository ID: 248725196
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T20:46:09+00:00
+- Captured: 2026-12-27T12:50:05+00:00
 
 ### Short excerpt (up to 300 words)
 
-> This module used to A Node.js module for Install the feature-toggle-node as ES2017 or higher
+> This module used to A Node.js module for Install the feature-toggle-node as ES2017 or higher **Feature toggles are not
 
 ### README headings
 
@@ -39,6 +39,8 @@ This is repository-owner metadata, not an independently verified technical summa
 - Mandatory:
 - Optional:
 - Usage
+- Behavior
+- Security Considerations
 - How to obtain support
 - Licensing
 
@@ -62,13 +64,17 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 > ES2017 or higher
 
+### Limitations and security: Security Considerations
+
+> **Feature toggles are not
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 28,473 |
+| TypeScript | 38,774 |
 
 ## Build and dependency manifest paths
 
@@ -88,7 +94,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 3
 - Forks at capture: 6
 - Last updated: 2026-05-25T13:08:17Z
-- Last pushed: 2026-05-25T13:08:14Z
+- Last pushed: 2026-12-23T14:02:47Z
 - Topics: Not supplied
 
 ## Required manual review

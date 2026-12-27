@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-27T08:10:02+00:00
+- Generated: 2026-12-27T13:19:16+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: C#, HTML, JavaScript, CSS, PowerShell, TypeScript, TSQL, Java, ASP.NET
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @aspnet/signalr, @microsoft/signalr, @types/node, clean-webpack-plugin, css-loader, html-webpack-plugin, maven-compiler-plugin, mini-css-extract-plugin, signalr, test, ts-loader, typescript, webpack, webpack-cli
 - Build/package tools: npm-compatible manifest, Maven project manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: aspnetcore/signalr/groups/samples/package.json, aspnetcore/signalr/hubcontext/samples/package.json, aspnetcore/signalr/java-client/samples/pom.xml, aspnetcore/signalr/streaming/samples/3.0/package.json, aspnetcore/tutorials/signalr-typescript-webpack/samples/10.x/package.json
 - Sampled source files: aspnetcore/tutorials/signalr-typescript-webpack/samples/10.x/src/index.ts, aspnetcore/security/anti-request-forgery/samples/6.x/AntiRequestForgerySample/Snippets/Index.js, aspnetcore/data/ef-rp/intro/samples/cu30/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js, aspnetcore/data/ef-rp/intro/samples/cu50/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
 - Git tree state: captured
-- Evidence fingerprint: 0d2e420749b2665ef90f9fd4db8610aa477c0e20a479a11aa99f6ac00f7dcf76
+- Evidence fingerprint: aa1e4d6f15c994cad38635691f645b0f50b328d50e72d224ac9a41c21b3a7853
 
 ## Unverified / unknown
 

@@ -6,8 +6,8 @@
 - Repository: [cap-js/cap-operator-plugin](https://github.com/cap-js/cap-operator-plugin)
 - Default branch: main
 - README: [Open upstream README](https://github.com/cap-js/cap-operator-plugin/blob/main/README.md)
-- README blob SHA: 19ae47ddb0ab03815d27dbdfe64b5de203e2c6f2
-- README bytes captured: 19369
+- README blob SHA: 24fc1e2ed0c73169b1238f7691e384977715607f
+- README bytes captured: 19631
 - README truncated at capture limit: False
 - Repository ID: 762314628
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T06:18:39+00:00
+- Captured: 2026-12-27T10:21:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,10 +56,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 138,466 |
+| JavaScript | 141,811 |
 | Handlebars | 13,524 |
 | Go Template | 7,584 |
-| Go | 7,042 |
+| Go | 7,146 |
 
 ## Build and dependency manifest paths
 
@@ -82,7 +82,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 4
 - Forks at capture: 3
 - Last updated: 2026-09-22T20:36:30Z
-- Last pushed: 2026-12-08T13:26:15Z
+- Last pushed: 2026-12-22T08:17:19Z
 - Topics: cap-operator, k8s-operator, plugin, sap-cns
 
 ## Required manual review

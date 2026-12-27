@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T23:28:40+00:00
+- Captured: 2026-12-27T09:14:23+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,9 +84,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 10
-- Forks at capture: 7
+- Forks at capture: 9
 - Last updated: 2026-10-27T14:18:27Z
-- Last pushed: 2026-01-20T20:47:15Z
+- Last pushed: 2026-12-23T03:52:24Z
 - Topics: ia-automator
 
 ## Required manual review

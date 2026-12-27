@@ -6,8 +6,8 @@
 - Repository: [Azure/alz-bicep-accelerator](https://github.com/Azure/alz-bicep-accelerator)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/alz-bicep-accelerator/blob/main/README.md)
-- README blob SHA: 683b70e15487f2ac2e1b7d059122cf553d18829c
-- README bytes captured: 2360
+- README blob SHA: c0f69052fd43d1cb8d2822fc9374383883618c2d
+- README bytes captured: 5296
 - README truncated at capture limit: False
 - Repository ID: 858031802
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T11:49:16+00:00
+- Captured: 2026-12-27T12:06:56+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -33,6 +33,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Bicep Azure Verified Modules for Platform Landing Zone (ALZ)
 - Introduction
+- Custom Governance Libraries
 - Contributing
 - Trademarks
 
@@ -50,8 +51,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Bicep | 389,914 |
-| PowerShell | 21,750 |
+| Bicep | 399,358 |
+| PowerShell | 33,013 |
 
 ## Build and dependency manifest paths
 
@@ -69,9 +70,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 28
-- Forks at capture: 28
-- Last updated: 2026-12-13T06:57:33Z
-- Last pushed: 2026-12-17T17:53:52Z
+- Forks at capture: 29
+- Last updated: 2026-12-22T09:12:02Z
+- Last pushed: 2026-12-24T08:52:14Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-27T08:08:58+00:00
+- Generated: 2026-12-27T13:18:12+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: C, CMake
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: CMake configuration
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, portable/CMakeLists.txt, test/CMakeLists.txt, test/build-combination/CMakeLists.txt, test/unit-test/CMakeLists.txt
 - Sampled source files: ff_crc.c, ff_dev_support.c, ff_error.c, ff_fat.c
 - Git tree state: captured
-- Evidence fingerprint: cdad0d94009256a10f7f0643dd944ead12f7d1b3c7d6cbb3c0e305667049cb37
+- Evidence fingerprint: f83bcb2aa14daa6356bdebcbf2691cf325647371d8414e030b52c14d0d288fff
 
 ## Unverified / unknown
 

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T10:14:29+00:00
+- Captured: 2026-12-27T11:03:50+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -106,7 +106,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 0
 - Last updated: 2026-12-15T06:51:42Z
-- Last pushed: 2026-12-17T06:36:34Z
+- Last pushed: 2026-12-24T06:37:24Z
 - Topics: agentcore, agentcore-gateway, agentcore-identity, agentcore-runtime, agentic-ai, agentic-ai-platform, ai-agents, amazon-bedrock-agentcore, aws-cdk, enterprise-ai, generative-ai, langgraph, mcp, sap, sap-ecc, sap-s4hana, security, strands-agents
 
 ## Required manual review

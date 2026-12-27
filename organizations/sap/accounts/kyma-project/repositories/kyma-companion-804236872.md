@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T10:34:17+00:00
+- Captured: 2026-12-27T10:53:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,7 +75,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,440,080 |
+| Python | 1,454,870 |
 | Dockerfile | 55,609 |
 | Shell | 41,847 |
 
@@ -88,7 +88,6 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - doc_indexer/Dockerfile (capture: captured)
 - doc_indexer/pyproject.toml (capture: captured) — dependency clues: hdbcli, langchain-community, langchain-hana, pydantic, python-decouple, python-json-logger, sap-ai-sdk-gen
 - tests/blackbox/pyproject.toml (capture: captured) — dependency clues: cryptography, github-action-utils, python-decouple, redis, requests, sap-ai-sdk-gen
-- scripts/python/wait-for-commit-check/requirements.txt (capture: captured) — dependency clues: requests
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -102,7 +101,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 7
 - Forks at capture: 24
 - Last updated: 2026-11-12T08:59:26Z
-- Last pushed: 2026-12-20T03:12:40Z
+- Last pushed: 2026-12-25T15:28:05Z
 - Topics: Not supplied
 
 ## Required manual review

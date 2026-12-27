@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-agent-space-multica](https://github.com/aws-samples/sample-agent-space-multica)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-agent-space-multica/blob/main/README.md)
-- README blob SHA: c50531794d5fe58002dbfcb47d9a907b4fd6c7ab
-- README bytes captured: 15699
+- README blob SHA: bdfe2bbbca199fd92effa6e89244997cbef02f0e
+- README bytes captured: 16199
 - README truncated at capture limit: False
 - Repository ID: 1486544739
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T09:53:03+00:00
+- Captured: 2026-12-27T10:42:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,9 +70,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 850,236 |
-| TypeScript | 714,377 |
-| Shell | 74,338 |
+| Python | 849,975 |
+| TypeScript | 714,300 |
+| Shell | 74,267 |
 | CSS | 72,321 |
 | JavaScript | 19,263 |
 | HTML | 16,029 |
@@ -95,8 +95,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT-0
 - Stars at capture: 1
 - Forks at capture: 0
-- Last updated: 2026-12-07T07:30:05Z
-- Last pushed: 2026-12-16T04:27:58Z
+- Last updated: 2026-12-21T03:46:38Z
+- Last pushed: 2026-12-21T10:17:05Z
 - Topics: Not supplied
 
 ## Required manual review

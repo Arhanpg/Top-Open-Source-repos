@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T12:02:11+00:00
+- Captured: 2026-12-27T10:24:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,7 +80,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 119
 - Forks at capture: 109
 - Last updated: 2026-10-02T21:36:12Z
-- Last pushed: 2026-12-02T20:42:50Z
+- Last pushed: 2026-12-21T02:17:02Z
 - Topics: azure, azure-container-apps, cloud-native, containerapps, microservices
 
 ## Required manual review

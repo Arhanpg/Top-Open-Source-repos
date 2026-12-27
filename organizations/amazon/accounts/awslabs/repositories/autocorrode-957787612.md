@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T11:28:05+00:00
+- Captured: 2026-12-27T11:39:50+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,7 +73,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Isabelle | 3,831,909 |
-| Scala | 2,333,131 |
+| Scala | 2,341,916 |
 | Python | 922,374 |
 | Standard ML | 501,044 |
 | Makefile | 38,415 |
@@ -101,10 +101,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 119
-- Forks at capture: 30
-- Last updated: 2026-12-18T21:20:19Z
-- Last pushed: 2026-12-19T00:09:41Z
+- Stars at capture: 120
+- Forks at capture: 29
+- Last updated: 2026-12-22T06:04:28Z
+- Last pushed: 2026-12-21T16:53:30Z
 - Topics: formal-verification, isabelle-hol, proof-automation, rust
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [NVIDIA-ISAAC-ROS/isaac_ros_robots](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_robots)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_robots/blob/main/README.md)
-- README blob SHA: cdddc385527901031209858806d882d6d26fda32
-- README bytes captured: 2759
+- README blob SHA: 97e0cfa5673b91ed2eaa3eeadfae324ec0c5b62e
+- README bytes captured: 3422
 - README truncated at capture limit: False
 - Repository ID: 1225087390
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T05:21:07+00:00
+- Captured: 2026-12-27T11:22:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -51,8 +51,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
+| Python | 156,356 |
 | C++ | 117,562 |
-| Python | 105,756 |
 | CMake | 15,986 |
 
 ## Build and dependency manifest paths
@@ -60,6 +60,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - isaac_ros_robots_tools/CMakeLists.txt (capture: captured)
+- unitree_g1/unitree_g1_bridge/setup.py (capture: captured)
 - unitree_g1/unitree_g1_bringup/CMakeLists.txt (capture: captured)
 - unitree_g1/unitree_g1_description/CMakeLists.txt (capture: captured)
 - unitree_hg/unitree_hg_ros2_control/CMakeLists.txt (capture: captured)
@@ -74,9 +75,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 0
-- Forks at capture: 2
-- Last updated: 2026-09-22T02:20:20Z
-- Last pushed: 2026-11-18T06:57:20Z
+- Forks at capture: 1
+- Last updated: 2026-12-21T22:33:04Z
+- Last pushed: 2026-12-22T00:24:13Z
 - Topics: Not supplied
 
 ## Required manual review

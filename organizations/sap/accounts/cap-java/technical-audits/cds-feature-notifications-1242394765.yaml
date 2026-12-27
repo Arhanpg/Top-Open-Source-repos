@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-27T08:11:05+00:00'
-evidence_fingerprint: ff9d94877e7fa86470242eee61d13e938c6e7e2039a7040bead66dd6a20f7f67
+generated_at: '2026-12-27T13:20:20+00:00'
+evidence_fingerprint: 28b19f10c4617d0fc542f090bc193cf0399ba7a3d586e8a190ddbdba84481633
 repository_metadata:
   company: SAP
   account: cap-java
@@ -44,7 +44,11 @@ analysis:
     Programming Model (CAP) for sending business notifications.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Java
+    - CAP CDS
+    - HTML
+    - JavaScript
     frameworks_and_libraries: []
     dependencies:
     - '@sap/cds-dk'
@@ -146,7 +150,11 @@ evidence_sources:
   blob_sha: 63bb3a96a1fd4fc4b7ddb800f08f5cbff771a6cd
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Java: 324064
+    CAP CDS: 39476
+    HTML: 4045
+    JavaScript: 408
 - type: Git tree
   status: captured
   sha: 74da43f79e3130ce4cd481fe0a11e94862f2da65

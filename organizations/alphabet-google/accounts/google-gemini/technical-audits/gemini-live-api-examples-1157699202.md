@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-27T08:18:34+00:00
+- Generated: 2026-12-27T13:27:48+00:00
 
 ## Project purpose
 
@@ -35,7 +35,7 @@ Gemini Live provides multimodal realtime agent capabilities. Build voice agents 
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: JavaScript, TypeScript, HTML, Go, Python, CSS, Dockerfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @google/genai, @types/express, @types/node, aiohttp, cloud.google.com/go, cloud.google.com/go/auth, cloud.google.com/go/compute/metadata, dotenv, express, github.com/cespare/xxhash/v2, github.com/felixge/httpsnoop, github.com/gen2brain/malgo, github.com/go-logr/logr, github.com/go-logr/stdr, github.com/google/go-cmp, github.com/google/s2a-go, github.com/googleapis/enterprise-certificate-proxy, github.com/googleapis/gax-go/v2, github.com/gorilla/websocket, go.opentelemetry.io/auto/sdk, go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp, go.opentelemetry.io/otel, go.opentelemetry.io/otel/log, go.opentelemetry.io/otel/metric, go.opentelemetry.io/otel/trace, golang.org/x/crypto, golang.org/x/net, golang.org/x/sys, golang.org/x/text, google-genai, google.golang.org/api, google.golang.org/genai, google.golang.org/genproto/googleapis/rpc, google.golang.org/grpc, google.golang.org/protobuf, mic, python-dotenv, speaker, tsx, typescript, vite
 - Build/package tools: Docker build configuration, Go module manifest, npm-compatible manifest, Python project manifest, pip requirements file
@@ -70,7 +70,7 @@ No setup information established.
 - Manifests: gemini-live-ephemeral-tokens-webrtc/package.json, gemini-live-ephemeral-tokens-websocket/pyproject.toml, gemini-live-ephemeral-tokens-websocket/requirements.txt, command-line/go/go.mod, command-line/node/package.json, gemini-live-ephemeral-tokens-webrtc/server-go/Dockerfile
 - Sampled source files: command-line/go/main.go, command-line/python/main.py, gemini-live-ephemeral-tokens-webrtc/server-go/main.go, gemini-live-ephemeral-tokens-webrtc/server.ts
 - Git tree state: captured
-- Evidence fingerprint: 6a3418d1a22b02a4ee8e18a811c47ac30a9982a5ddb71d786d56d575e29c1d4e
+- Evidence fingerprint: 79ebcb3eb7fa2491e7daecbc58b38690eb1e39a837d47284a258411725edaf9a
 
 ## Unverified / unknown
 

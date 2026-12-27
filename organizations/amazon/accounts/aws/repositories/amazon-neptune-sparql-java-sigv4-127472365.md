@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T04:25:40+00:00
+- Captured: 2026-12-27T10:42:25+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -69,7 +69,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 23
 - Forks at capture: 11
 - Last updated: 2026-08-20T17:20:54Z
-- Last pushed: 2026-10-08T11:05:36Z
+- Last pushed: 2026-12-21T22:51:25Z
 - Topics: amazon-neptune, aws-neptune, rdf4j, sparql-client
 
 ## Required manual review

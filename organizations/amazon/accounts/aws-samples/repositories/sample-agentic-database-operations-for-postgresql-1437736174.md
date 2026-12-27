@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-agentic-database-operations-for-postgresql](https://github.com/aws-samples/sample-agentic-database-operations-for-postgresql)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-agentic-database-operations-for-postgresql/blob/main/README.md)
-- README blob SHA: 7008965e5e7b111d603967044af76d704f62e0f6
-- README bytes captured: 75857
+- README blob SHA: b1b0115441ae1c7296e878e4ea6422d31538ed29
+- README bytes captured: 97215
 - README truncated at capture limit: False
 - Repository ID: 1437736174
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T15:07:11+00:00
+- Captured: 2026-12-27T11:59:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,12 +92,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 3,706,765 |
-| JavaScript | 1,537,096 |
-| Shell | 591,309 |
-| Makefile | 48,962 |
+| Python | 3,761,296 |
+| JavaScript | 1,557,981 |
+| Shell | 591,518 |
+| Makefile | 53,096 |
 | CSS | 41,648 |
-| Dockerfile | 8,496 |
+| Dockerfile | 8,926 |
 | HTML | 2,986 |
 
 ## Build and dependency manifest paths
@@ -123,7 +123,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 3
 - Forks at capture: 0
 - Last updated: 2026-11-10T05:50:13Z
-- Last pushed: 2026-12-01T15:51:37Z
+- Last pushed: 2026-12-22T23:55:18Z
 - Topics: Not supplied
 
 ## Required manual review

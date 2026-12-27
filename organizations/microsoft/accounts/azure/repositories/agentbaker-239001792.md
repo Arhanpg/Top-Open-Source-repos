@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T10:58:05+00:00
+- Captured: 2026-12-27T11:09:02+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,11 +55,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Go | 3,834,620 |
-| Shell | 3,087,826 |
+| Shell | 3,088,118 |
 | PowerShell | 1,314,321 |
 | Python | 128,475 |
 | Groovy | 25,912 |
-| Makefile | 20,002 |
+| Makefile | 20,003 |
 | Roff | 8,399 |
 | CUE | 7,669 |
 | Dockerfile | 5,890 |
@@ -87,10 +87,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 163
+- Stars at capture: 165
 - Forks at capture: 285
-- Last updated: 2026-12-11T18:35:19Z
-- Last pushed: 2026-12-20T00:58:37Z
+- Last updated: 2026-12-20T21:38:01Z
+- Last pushed: 2026-12-26T05:50:29Z
 - Topics: agent, cloud-init, k8s, os, vhd
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [apple/swift-nio-oblivious-http](https://github.com/apple/swift-nio-oblivious-http)
 - Default branch: main
 - README: [Open upstream README](https://github.com/apple/swift-nio-oblivious-http/blob/main/README.md)
-- README blob SHA: bbedd732f9951d0c622065fd904c9feda391bdf9
-- README bytes captured: 3128
+- README blob SHA: 7ea160e0d42a3f9f35b0d2caed4e81701dbe4298
+- README bytes captured: 3098
 - README truncated at capture limit: False
 - Repository ID: 707524236
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T12:10:54+00:00
+- Captured: 2026-12-27T11:57:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,7 +54,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 207,934 |
+| Swift | 207,937 |
 
 ## Build and dependency manifest paths
 
@@ -72,9 +72,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 88
-- Forks at capture: 20
+- Forks at capture: 19
 - Last updated: 2026-11-24T06:49:32Z
-- Last pushed: 2026-12-16T11:19:24Z
+- Last pushed: 2026-12-25T20:08:12Z
 - Topics: Not supplied
 
 ## Required manual review

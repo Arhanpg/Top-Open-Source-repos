@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T04:01:25+00:00
+- Generated: 2026-12-27T13:03:08+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Jupyter Notebook, Python, Shell
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: anthropic, aws-bedrock-token-generator, bedrock-agentcore, boto3, botocore, certifi, charset-normalizer, fsspec, idna, ipython, jmespath, jsonschema, langchain, langchain-aws, langchain-openai, numpy, openai, python-dateutil, requests, s3transfer, six, strands-agents, strands-agents-tools, universal-pathlib, urllib3
 - Build/package tools: Python project manifest, pip requirements file
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, 04_Agents/requirements.txt, 03_Model_customization/model_distillation/dataset-validation/requirements.txt, 03_Model_customization/bedrock-fine-tuning/nova/understanding/nova_tooluse_customization/tooluse_finetuner_main/requirements.txt
 - Sampled source files: 02_Knowledge_Bases_and_RAG/utility.py, 03_Model_customization/bedrock-fine-tuning/claude-haiku/DataValidation/data_validation.py, 03_Model_customization/bedrock-fine-tuning/meta-llama/dataset_validation/dataset_validation.py, 03_Model_customization/bedrock-fine-tuning/meta-llama/dataset_validation/utils/constants.py
 - Git tree state: captured
-- Evidence fingerprint: 7b8b1e479d9592ae83e202ec89cee35c349065f1356de6e3f95e273659bc04d2
+- Evidence fingerprint: f58d82c03dd84ba88001386379eee75624283777d033d7bfc8c11d2888519581
 
 ## Unverified / unknown
 

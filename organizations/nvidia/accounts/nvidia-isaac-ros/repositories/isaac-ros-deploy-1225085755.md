@@ -6,7 +6,9 @@
 - Repository: [NVIDIA-ISAAC-ROS/isaac_ros_deploy](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_deploy)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_deploy/blob/main/README.md)
-- README blob SHA: febfd380977a6c8907d278d71d60063d5f2be358
+- README blob SHA: e2bf8304c334a1c508e3e6e450afdf650c178b28
+- README bytes captured: 1414
+- README truncated at capture limit: False
 - Repository ID: 1225085755
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:32:21+00:00
+- Captured: 2026-12-27T10:14:50+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> ROS 2 packages for deploying LEAPP-exported neural-network policies on real and simulated robots. Isaac ROS Deploy provides ROS 2 packages for deploying neural-network policies on real and simulated robots. It can support a variety of robot-control policies, including policies derived from and vision-language-action (VLA) policies exported through as long as the policy can be exported as a Isaac ROS Deploy bridges the gap between a Python training stack and a robot control system: it loads LEAPP bundles, runs ONNX inference through NVIDIA Triton, maps policy terms onto ROS topics or `ros2_control` interfaces, and optionally gates outputs through a safety controller.
+> Isaac ROS Deploy provides
 
 ### README headings
 
@@ -34,15 +36,23 @@ This is repository-owner metadata, not an independently verified technical summa
 - Documentation
 - Latest
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Overview
+
+> Isaac ROS Deploy provides
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| C++ | 880,507 |
-| Python | 481,839 |
-| CMake | 53,391 |
+| C++ | 992,044 |
+| Python | 431,826 |
+| CMake | 60,749 |
 | Shell | 757 |
 
 ## Build and dependency manifest paths
@@ -52,9 +62,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - isaac_ros_deploy/CMakeLists.txt (capture: captured)
 - isaac_deploy/isaac_deploy_core/CMakeLists.txt (capture: captured)
 - isaac_deploy/isaac_ros_deploy_bringup/CMakeLists.txt (capture: captured)
+- isaac_deploy/isaac_ros_deploy_converter_test_plugins/CMakeLists.txt (capture: captured)
 - isaac_deploy/isaac_ros_deploy_converters/CMakeLists.txt (capture: captured)
-- isaac_deploy/isaac_ros_deploy_interfaces/CMakeLists.txt (capture: captured)
-- isaac_deploy/isaac_ros_deploy_isaac_sim_extension/setup.py (capture: captured)
+- isaac_deploy/isaac_ros_deploy_converters_core/CMakeLists.txt (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -66,9 +76,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 11
-- Forks at capture: 5
+- Forks at capture: 4
 - Last updated: 2026-11-12T10:10:24Z
-- Last pushed: 2026-11-18T06:56:59Z
+- Last pushed: 2026-12-22T00:23:53Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-27T08:15:06+00:00'
-evidence_fingerprint: 4d30df2ccd25619468676123b76fff0b8e97ce18cfd5ec90c0e65dfaeb9f99b4
+generated_at: '2026-12-27T13:24:20+00:00'
+evidence_fingerprint: 769a6eff8ec614ad0f323040168afb5d3122f6c50fa2b5580f84cc015b9f3445
 repository_metadata:
   company: Amazon
   account: projen
@@ -28,7 +28,7 @@ repository_metadata:
   - projen/cdktf/main.go
   repository_tree:
     status: captured
-    sha: fcf4b9b206854786574152417fee74e905c6e7a6
+    sha: f597e03ad652bd10752f9d9ae76a877b68abc602
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -36,7 +36,8 @@ analysis:
   why_used: Go bindings for projen
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Go
     frameworks_and_libraries: []
     dependencies:
     - github.com/aws/constructs-go/constructs/v10
@@ -66,10 +67,11 @@ evidence_sources:
   blob_sha: e8aa1e2f4108cb700186b1a8cb1f0bb983554792
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Go: 5022639
 - type: Git tree
   status: captured
-  sha: fcf4b9b206854786574152417fee74e905c6e7a6
+  sha: f597e03ad652bd10752f9d9ae76a877b68abc602
   truncated: false
 - type: source_file
   path: projen/awscdk/main.go

@@ -6,8 +6,8 @@
 - Repository: [google/migration-planner](https://github.com/google/migration-planner)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/migration-planner/blob/main/README.md)
-- README blob SHA: f172f4244fa4641df5a63c392ea8c4390ca51676
-- README bytes captured: 52315
+- README blob SHA: 1426a69e204dceef631edecc924ce60d65716acd
+- README bytes captured: 52262
 - README truncated at capture limit: False
 - Repository ID: 1148780423
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T10:27:04+00:00
+- Captured: 2026-12-27T10:22:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,7 +92,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,732,609 |
+| Python | 1,740,961 |
 
 ## Build and dependency manifest paths
 
@@ -109,10 +109,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 34
-- Forks at capture: 31
-- Last updated: 2026-12-15T15:59:26Z
-- Last pushed: 2026-12-17T17:06:57Z
+- Stars at capture: 35
+- Forks at capture: 32
+- Last updated: 2026-12-23T22:34:03Z
+- Last pushed: 2026-12-24T04:24:57Z
 - Topics: Not supplied
 
 ## Required manual review

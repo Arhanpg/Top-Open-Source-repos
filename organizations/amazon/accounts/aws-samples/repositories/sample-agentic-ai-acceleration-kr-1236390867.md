@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-agentic-ai-acceleration-kr](https://github.com/aws-samples/sample-agentic-ai-acceleration-kr)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-agentic-ai-acceleration-kr/blob/main/README.md)
-- README blob SHA: 7732e923cd720548d9f5886347785bc61ef4dc4c
-- README bytes captured: 4073
+- README blob SHA: 1386a73148066238dc1748459cc62fdd3fea4406
+- README bytes captured: 4543
 - README truncated at capture limit: False
 - Repository ID: 1236390867
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T10:48:41+00:00
+- Captured: 2026-12-27T11:20:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,22 +53,23 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 18,235,615 |
-| TypeScript | 4,402,837 |
+| Python | 18,374,058 |
+| TypeScript | 4,405,890 |
 | HCL | 824,413 |
-| Shell | 496,850 |
+| Shell | 497,457 |
 | JavaScript | 291,945 |
 | PowerShell | 130,936 |
 | PLpgSQL | 127,592 |
 | CSS | 124,531 |
-| Dockerfile | 64,608 |
+| Dockerfile | 66,772 |
 | HTML | 63,796 |
 | Inno Setup | 50,486 |
+| Java | 45,205 |
 | Lua | 44,336 |
 | Go Template | 40,194 |
 | Batchfile | 11,988 |
 | Go | 5,545 |
-| Makefile | 4,162 |
+| Makefile | 4,612 |
 | Kotlin | 1,836 |
 | Ruby | 357 |
 
@@ -79,9 +80,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - projects/agentops-kit/Dockerfile (capture: captured)
 - projects/agentops-kit/Makefile (capture: captured)
 - projects/agentops-kit/requirements.txt (capture: captured) — dependency clues: aws-opentelemetry-distro, bedrock-agentcore, boto3, fastapi, langfuse, pandas, pydantic, python-dotenv, python-jose, strands-agents, strands-agents-tools, uvicorn
+- projects/backend-compose/requirements.txt (capture: captured) — dependency clues: boto3, pytest
 - projects/code-emulator/requirements.txt (capture: captured) — dependency clues: boto3, pytest
 - projects/knowledge-graph-agent-on-aws/Dockerfile (capture: captured)
-- projects/knowledge-graph-agent-on-aws/pyproject.toml (capture: captured) — dependency clues: bedrock-agentcore, boto3, neo4j, pytest, pyyaml, requests, strands-agents, strands-agents-evals
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -95,7 +96,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 44
 - Forks at capture: 23
 - Last updated: 2026-11-08T01:15:56Z
-- Last pushed: 2026-12-20T06:18:36Z
+- Last pushed: 2026-12-26T08:45:11Z
 - Topics: agentic-ai, ai-agents, amazon-bedrock, aws, aws-samples, bedrock-agentcore
 
 ## Required manual review

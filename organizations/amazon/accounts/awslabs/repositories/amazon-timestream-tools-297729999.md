@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T20:39:18+00:00
+- Captured: 2026-12-27T11:20:50+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -51,19 +51,19 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Linear Programming | 2,449,272 |
-| Python | 1,244,877 |
-| Java | 1,190,497 |
+| Python | 1,631,901 |
+| Java | 1,378,439 |
 | Go | 266,770 |
 | Rust | 227,644 |
 | Jupyter Notebook | 153,081 |
 | Answer Set Programming | 112,470 |
+| TypeScript | 97,412 |
 | C# | 96,618 |
+| Shell | 95,657 |
 | JavaScript | 67,824 |
-| TypeScript | 52,515 |
-| Shell | 32,176 |
 | HCL | 16,217 |
 | PHP | 5,498 |
-| Dockerfile | 2,086 |
+| Dockerfile | 3,407 |
 
 ## Build and dependency manifest paths
 
@@ -86,9 +86,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT-0
 - Stars at capture: 257
-- Forks at capture: 179
+- Forks at capture: 176
 - Last updated: 2026-11-04T18:04:29Z
-- Last pushed: 2026-11-04T18:04:23Z
+- Last pushed: 2026-12-22T03:13:11Z
 - Topics: Not supplied
 
 ## Required manual review

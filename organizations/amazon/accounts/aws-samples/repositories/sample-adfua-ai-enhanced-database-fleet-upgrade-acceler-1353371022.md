@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-adfua-ai-enhanced-database-fleet-upgrade-acceler](https://github.com/aws-samples/sample-adfua-ai-enhanced-database-fleet-upgrade-acceler)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-adfua-ai-enhanced-database-fleet-upgrade-acceler/blob/main/README.md)
-- README blob SHA: f029aa380fe8a744bd40def4b5d65697d773c71d
-- README bytes captured: 7421
+- README blob SHA: ec4a82ffea9f91ee28d5065c1d03fe6dd4572e58
+- README bytes captured: 7422
 - README truncated at capture limit: False
 - Repository ID: 1353371022
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T13:25:02+00:00
+- Captured: 2026-12-27T10:12:25+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -31,7 +31,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 ### README headings
 
-- MySQL Upgrade Accelerator (ADUA)
+- MySQL Upgrade Accelerator (ADFUA)
 - Architecture
 - Prerequisites
 - Step 1 — Clone and Configure
@@ -97,7 +97,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-09-01T09:29:03Z
-- Last pushed: 2026-11-23T06:03:55Z
+- Last pushed: 2026-12-22T14:29:54Z
 - Topics: Not supplied
 
 ## Required manual review

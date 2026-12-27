@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T11:16:28+00:00
+- Captured: 2026-12-27T11:42:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,8 +61,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Jupyter Notebook | 1,507,469 |
-| C++ | 1,301,869 |
-| Python | 602,355 |
+| C++ | 1,313,027 |
+| Python | 607,534 |
 | Starlark | 28,758 |
 | Shell | 28,193 |
 | Smarty | 1,723 |
@@ -88,7 +88,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 47
 - Forks at capture: 16
 - Last updated: 2026-11-12T00:29:42Z
-- Last pushed: 2026-12-18T18:32:58Z
+- Last pushed: 2026-12-24T15:09:42Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T10:30:52+00:00
+- Captured: 2026-12-27T10:50:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -90,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MPL-2.0
-- Stars at capture: 240
+- Stars at capture: 241
 - Forks at capture: 25
-- Last updated: 2026-12-14T12:09:33Z
-- Last pushed: 2026-12-14T15:55:02Z
+- Last updated: 2026-12-24T23:25:13Z
+- Last pushed: 2026-12-23T13:53:50Z
 - Topics: chrome-extension, entra-id, firefox-extension, linux, thunderbird-extension
 
 ## Required manual review

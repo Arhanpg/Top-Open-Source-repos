@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-27T08:17:38+00:00'
-evidence_fingerprint: 4562199bd311618b804220ddec18b938f87ec91f9ca33cfea80e71067e5f778e
+generated_at: '2026-12-27T13:26:52+00:00'
+evidence_fingerprint: bc14287b3f253ae79c108c1cfb036343fada72a369b2a2e5e1b0286411c6d84f
 repository_metadata:
   company: SAP
   account: SAP-cloud-infrastructure
@@ -101,7 +101,17 @@ analysis:
     evidence:
     - README.md#Features
   technology_stack:
-    languages: []
+    languages:
+    - TypeScript
+    - Go
+    - Makefile
+    - CSS
+    - Shell
+    - JavaScript
+    - Dockerfile
+    - HTML
+    - Go Template
+    - Nix
     frameworks_and_libraries: []
     dependencies:
     - '@codemirror/autocomplete'
@@ -261,7 +271,17 @@ evidence_sources:
   blob_sha: 7c73ac6475a66b3f73923e9a07f0a48319406d33
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    TypeScript: 1030378
+    Go: 298560
+    Makefile: 15741
+    CSS: 13993
+    Shell: 11065
+    JavaScript: 9576
+    Dockerfile: 3185
+    HTML: 1076
+    Go Template: 642
+    Nix: 407
 - type: Git tree
   status: captured
   sha: 9117cd76087fdbd8216fd087cbc186301dd55d6a

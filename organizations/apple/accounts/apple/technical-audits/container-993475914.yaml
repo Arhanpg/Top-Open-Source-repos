@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-27T08:02:48+00:00'
-evidence_fingerprint: 34981cd81b82347f225df9faa2e5f0e52ef07a2176e013c66c58d200effcc22c
+generated_at: '2026-12-27T13:12:04+00:00'
+evidence_fingerprint: fcfb69a8bbc19a854da0dd4cb84ebdeffbab05dde2096632fe84fc6b0c86d88c
 repository_metadata:
   company: Apple
   account: apple
@@ -41,7 +41,12 @@ analysis:
     written in Swift, and optimized for Apple silicon.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Swift
+    - Makefile
+    - Shell
+    - C
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -82,7 +87,12 @@ evidence_sources:
   blob_sha: 339f66ba6f2ee45cf19fd773dc35a57dbc17e78d
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Swift: 4454681
+    Makefile: 39574
+    Shell: 36272
+    C: 4088
+    Dockerfile: 1276
 - type: Git tree
   status: captured
   sha: 7d098cd36d2571acd40ef70165cc0eea3432039b

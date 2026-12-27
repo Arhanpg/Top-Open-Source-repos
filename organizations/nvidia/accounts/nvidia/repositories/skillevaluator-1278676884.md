@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T18:53:47+00:00
+- Captured: 2026-12-27T12:07:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,7 +74,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 29,204,896 |
+| Python | 29,230,754 |
 | Jinja | 428,646 |
 | Shell | 15,985 |
 | Standard ML | 7,245 |
@@ -100,10 +100,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 5056
-- Forks at capture: 483
-- Last updated: 2026-12-20T00:45:55Z
-- Last pushed: 2026-12-19T07:03:27Z
+- Stars at capture: 5168
+- Forks at capture: 452
+- Last updated: 2026-12-27T06:04:07Z
+- Last pushed: 2026-12-22T07:05:50Z
 - Topics: agent-evaluation, agent-plugins, agent-security, agent-skills, agentic-ai, ai-agents, benchmark, ci-templates, claude-code, codex, evaluation, github-actions, harbor-framework, harness, plugin, plugin-evaluation, security-scanner, skill-evaluation, skill-evaluator, skills
 
 ## Required manual review

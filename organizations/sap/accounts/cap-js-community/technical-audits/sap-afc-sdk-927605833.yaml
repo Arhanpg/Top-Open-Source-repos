@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-27T08:11:22+00:00'
-evidence_fingerprint: 1bda7bebf3c9a2b899826d26dc9290b4fa7522ef1ddef3a7a6ca78a871e6c2b3
+generated_at: '2026-12-27T13:20:36+00:00'
+evidence_fingerprint: ac29ebaa01f6accac399c13ce13e474c0beab6a1ae0659ceacd88b572eccf105
 repository_metadata:
   company: SAP
   account: cap-js-community
@@ -54,7 +54,12 @@ analysis:
     evidence:
     - README.md#Feature Toggles
   technology_stack:
-    languages: []
+    languages:
+    - Java
+    - JavaScript
+    - CAP CDS
+    - Shell
+    - HTML
     frameworks_and_libraries: []
     dependencies:
     - '@cap-js-community/event-queue'
@@ -187,7 +192,12 @@ evidence_sources:
   blob_sha: 4777e6ebae22b254a22e27718f9185e5bceac7e7
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Java: 376200
+    JavaScript: 356020
+    CAP CDS: 31057
+    Shell: 7327
+    HTML: 3049
 - type: Git tree
   status: captured
   sha: 4f77d8b60cbdaf833904c3681546889a41aeaf73

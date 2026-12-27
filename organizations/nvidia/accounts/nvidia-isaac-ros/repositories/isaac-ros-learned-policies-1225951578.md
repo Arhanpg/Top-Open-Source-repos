@@ -6,7 +6,9 @@
 - Repository: [NVIDIA-ISAAC-ROS/isaac_ros_learned_policies](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_learned_policies)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_learned_policies/blob/main/README.md)
-- README blob SHA: 4eaadea914cad174941c7a9cae9f32e12b1696ec
+- README blob SHA: 00056fbcdc87bfa265813a214a4d3682df157927
+- README bytes captured: 208
+- README truncated at capture limit: False
 - Repository ID: 1225951578
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,16 +23,24 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:46:07+00:00
+- Captured: 2026-12-27T10:53:13+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Learned policy packages for humanoid robot locomotion and manipulation. Update 2026-11-16: Compatibility and integration updates for the Isaac ROS 5.1.0 release
+> Learned policy packages for humanoid robot locomotion and manipulation.
 
 ### README headings
 
 - Isaac ROS Learned Policies
 - Latest
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: Isaac ROS Learned Policies
+
+> Learned policy packages for humanoid robot locomotion and manipulation.
 
 ## GitHub language statistics
 
@@ -38,7 +48,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Shell | 7,380 |
+| Shell | 7,551 |
 | CMake | 2,633 |
 
 ## Build and dependency manifest paths
@@ -58,10 +68,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 0
-- Forks at capture: 2
-- Last updated: 2026-11-18T06:38:55Z
-- Last pushed: 2026-11-18T06:57:10Z
+- Stars at capture: 1
+- Forks at capture: 1
+- Last updated: 2026-12-24T07:52:01Z
+- Last pushed: 2026-12-22T00:24:04Z
 - Topics: Not supplied
 
 ## Required manual review

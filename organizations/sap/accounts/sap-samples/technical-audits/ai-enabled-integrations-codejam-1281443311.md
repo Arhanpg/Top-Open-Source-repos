@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-27T07:58:31+00:00
+- Generated: 2026-12-27T13:07:48+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, JavaScript, HTML, CSS, CAP CDS, Groovy, TypeScript
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @cap-js/mcp, @cap-js/sqlite, @sap/approuter, @sap/cds, @sap/cds-dk, @sap/ux-ui5-tooling, @ui5/cli, PyYAML, a2a-sdk, aiofiles, cds-plugin-ui5, click, express, fastapi, google-re2, grpcio, grpcio-reflection, grpcio-tools, httpx, langchain, langchain-core, langchain-litellm, langgraph, litellm, mcp, opentelemetry-instrumentation-starlette, pydantic, python-dotenv, python-qpid-proton, sap-cloud-sdk, typescript, uvicorn, vite
 - Build/package tools: npm-compatible manifest, pip requirements file
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, apps/altura-coffee-website/package.json, apps/altura-customer-service/package.json, apps/customer-request-agent/requirements.txt, apps/altura-customer-service/approuter/package.json, apps/altura-customer-service/app/customer-requests/package.json
 - Sampled source files: apps/customer-request-agent/app/main.py, apps/altura-coffee-website/server.js, apps/altura-service-locator/assets/service-locator-cap/gen/srv/server.js, apps/altura-service-locator/assets/service-locator-cap/server.js
 - Git tree state: captured
-- Evidence fingerprint: 673309ad104c2d16778dca9c2cef05688643358f0fd3c03983985dcf0f24fc16
+- Evidence fingerprint: 42981b9ddd4265a49de0907bde03aeff7cfb4e2bfcf63513e2798015129ac6b3
 
 ## Unverified / unknown
 

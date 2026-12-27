@@ -6,7 +6,7 @@
 - Repository: [NVIDIA-ISAAC-ROS/sensor_mounting_rig](https://github.com/NVIDIA-ISAAC-ROS/sensor_mounting_rig)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA-ISAAC-ROS/sensor_mounting_rig/blob/main/README.md)
-- README blob SHA: 430a226d5ced67552d7c9f52e07bc3b1a919ff6c
+- README blob SHA: 293f29757594fe8b243265da8d515c024b1599cd
 - README bytes captured: 421
 - README truncated at capture limit: False
 - Repository ID: 1148496486
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T06:26:39+00:00
+- Captured: 2026-12-27T11:45:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,9 +68,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 3
-- Forks at capture: 3
+- Forks at capture: 2
 - Last updated: 2026-09-22T02:26:46Z
-- Last pushed: 2026-11-18T06:57:28Z
+- Last pushed: 2026-12-22T00:24:19Z
 - Topics: jetson, nvidia, ros, ros2, ros2-jazzy, sensors, urdf
 
 ## Required manual review

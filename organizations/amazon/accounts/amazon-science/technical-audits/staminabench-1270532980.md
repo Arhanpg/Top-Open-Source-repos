@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-27T08:13:13+00:00
+- Generated: 2026-12-27T13:22:28+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, Shell
 - Frameworks/libraries: Unknown / not established
 - Dependency names: fastapi, numpy, omegaconf, pandas, pydantic, pyyaml, requests, strands-agents, strands-ai-functions, tabulate, tqdm, uvicorn
 - Build/package tools: Python project manifest
@@ -53,7 +53,7 @@ No setup information established.
 - Manifests: pyproject.toml
 - Sampled source files: src/staminabench/benchmarks/elevator_sim/engine/__main__.py, src/staminabench/benchmarks/factory_sim/engine/__main__.py, src/staminabench/benchmarks/kernel_sim/engine/__main__.py, src/staminabench/benchmarks/router_sim/engine/__main__.py
 - Git tree state: captured
-- Evidence fingerprint: ec87df3fbaff0dcbaaa1733f6ffb3130b2df6a17eaed02cd5bb9b4c68667038a
+- Evidence fingerprint: 683e77bae489646bdfce9e569e7a7acc8ccef1e5585e3b451f150850026b1b61
 
 ## Unverified / unknown
 

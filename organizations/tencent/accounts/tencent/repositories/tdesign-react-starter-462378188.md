@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T11:16:04+00:00
+- Captured: 2026-12-27T11:49:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -101,8 +101,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT
 - Stars at capture: 309
 - Forks at capture: 99
-- Last updated: 2026-12-14T00:05:58Z
-- Last pushed: 2026-12-16T10:53:46Z
+- Last updated: 2026-12-26T14:14:17Z
+- Last pushed: 2026-12-25T04:19:46Z
 - Topics: react, starter-kit, tdesign
 
 ## Required manual review

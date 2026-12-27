@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T08:45:38+00:00
+- Captured: 2026-12-27T11:50:50+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,7 +76,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 34
 - Forks at capture: 20
 - Last updated: 2026-11-29T06:20:47Z
-- Last pushed: 2026-12-10T15:57:36Z
+- Last pushed: 2026-12-22T16:26:35Z
 - Topics: http3, networking, swift-nio, swift-server
 
 ## Required manual review

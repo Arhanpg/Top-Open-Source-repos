@@ -6,8 +6,8 @@
 - Repository: [aws-ia/terraform-aws-runtask-tf-plan-analyzer](https://github.com/aws-ia/terraform-aws-runtask-tf-plan-analyzer)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-ia/terraform-aws-runtask-tf-plan-analyzer/blob/main/README.md)
-- README blob SHA: 5507d26b880705d20928dd2c302aeebadedbd76e
-- README bytes captured: 20031
+- README blob SHA: 02c723de4eb19bf91d09090d94c34d92a0eaadc4
+- README bytes captured: 20200
 - README truncated at capture limit: False
 - Repository ID: 837246674
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T01:31:30+00:00
+- Captured: 2026-12-27T09:34:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -78,22 +78,21 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Python | 47,241 |
-| HCL | 46,062 |
-| Shell | 10,587 |
+| HCL | 46,317 |
+| Makefile | 8,118 |
 | Smarty | 4,806 |
-| Makefile | 2,157 |
-| Dockerfile | 1,973 |
+| Shell | 2,087 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Makefile (capture: captured)
-- .project_automation/functional_tests/Dockerfile (capture: captured)
-- .project_automation/publication/Dockerfile (capture: captured)
-- .project_automation/static_tests/Dockerfile (capture: captured)
 - lambda/runtask_callback/Makefile (capture: captured)
 - lambda/runtask_callback/requirements.txt (capture: captured)
+- lambda/runtask_edge/Makefile (capture: captured)
+- lambda/runtask_edge/requirements.txt (capture: captured)
+- lambda/runtask_eventbridge/Makefile (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -105,9 +104,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 57
-- Forks at capture: 15
-- Last updated: 2026-10-22T02:43:53Z
-- Last pushed: 2026-05-16T19:21:11Z
+- Forks at capture: 16
+- Last updated: 2026-12-23T03:10:23Z
+- Last pushed: 2026-12-23T20:38:08Z
 - Topics: ia-automator
 
 ## Required manual review

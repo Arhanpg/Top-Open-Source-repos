@@ -6,8 +6,8 @@
 - Repository: [aws/amazon-ecs-service-connect-agent](https://github.com/aws/amazon-ecs-service-connect-agent)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/amazon-ecs-service-connect-agent/blob/main/README.md)
-- README blob SHA: cd0a8c904e3ca73b4d55df07d67d0c251010ab23
-- README bytes captured: 20048
+- README blob SHA: aec463ecbdf93419ef7b6d12c06c05933bf169fb
+- README bytes captured: 20655
 - README truncated at capture limit: False
 - Repository ID: 422365815
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T07:01:28+00:00
+- Captured: 2026-12-27T10:23:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,7 +60,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 534,258 |
+| Go | 550,974 |
 | Makefile | 2,194 |
 | Shell | 525 |
 
@@ -87,7 +87,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 43
 - Forks at capture: 24
 - Last updated: 2026-11-01T17:11:37Z
-- Last pushed: 2026-12-10T20:20:05Z
+- Last pushed: 2026-12-23T21:49:32Z
 - Topics: Not supplied
 
 ## Required manual review

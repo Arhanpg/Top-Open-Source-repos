@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T05:24:00+00:00
+- Captured: 2026-12-27T11:41:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -93,7 +93,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 145
 - Forks at capture: 20
 - Last updated: 2026-10-16T10:09:58Z
-- Last pushed: 2026-11-18T06:57:26Z
+- Last pushed: 2026-12-22T00:24:18Z
 - Topics: benchmarking, performance, performance-testing, ros2, ros2-humble
 
 ## Required manual review

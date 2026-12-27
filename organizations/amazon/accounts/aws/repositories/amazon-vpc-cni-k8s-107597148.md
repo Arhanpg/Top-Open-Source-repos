@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T11:01:05+00:00
+- Captured: 2026-12-27T11:03:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,7 +81,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Go | 2,466,441 |
-| Shell | 97,996 |
+| Shell | 98,605 |
 | Makefile | 19,892 |
 | Mustache | 5,646 |
 | Go Template | 1,882 |
@@ -108,9 +108,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 2464
-- Forks at capture: 857
+- Forks at capture: 861
 - Last updated: 2026-12-15T14:23:33Z
-- Last pushed: 2026-12-18T18:10:51Z
+- Last pushed: 2026-12-24T10:23:03Z
 - Topics: cni-plugin, kubernetes, pod-networking
 
 ## Required manual review

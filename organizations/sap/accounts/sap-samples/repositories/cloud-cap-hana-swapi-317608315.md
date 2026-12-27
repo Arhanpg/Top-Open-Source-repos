@@ -6,8 +6,8 @@
 - Repository: [SAP-samples/cloud-cap-hana-swapi](https://github.com/SAP-samples/cloud-cap-hana-swapi)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP-samples/cloud-cap-hana-swapi/blob/main/README.md)
-- README blob SHA: 7cb4a30108859a340e603f99aeb13d2de871bfe4
-- README bytes captured: 9289
+- README blob SHA: 56c1a0b22e8a852cf3cfaa4460a48d24c7798026
+- README bytes captured: 10987
 - README truncated at capture limit: False
 - Repository ID: 317608315
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T09:56:28+00:00
+- Captured: 2026-12-27T10:16:02+00:00
 
 ### Short excerpt (up to 300 words)
 
-> SWAPI - the Star The rest of the SAP Cloud Application Programming If you receive an
+> SWAPI - the Star The rest of the SAP Cloud Application Programming This repository is a
 
 ### README headings
 
@@ -45,6 +45,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Requirements
 - Download and Installation
 - Data Pipeline
+- Security & Sample Scope
 - Upgrade Notes
 - Known Issues
 - How to obtain support
@@ -66,9 +67,9 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 > SAP Cloud Application Programming
 
-### Limitations and security: Known Issues
+### Limitations and security: Security & Sample Scope
 
-> If you receive an
+> This repository is a
 
 ## GitHub language statistics
 
@@ -76,9 +77,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 313,788 |
+| JavaScript | 321,196 |
 | TypeScript | 296,194 |
-| CAP CDS | 219,967 |
+| CAP CDS | 221,821 |
 | HTML | 48,252 |
 | Vue | 44,684 |
 | Go Template | 26,465 |
@@ -107,10 +108,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 89
-- Forks at capture: 45
-- Last updated: 2026-07-14T19:55:54Z
-- Last pushed: 2026-12-16T23:09:45Z
+- Stars at capture: 90
+- Forks at capture: 46
+- Last updated: 2026-12-26T17:30:26Z
+- Last pushed: 2026-12-26T14:09:14Z
 - Topics: nodejs, owner-jung-thomas, sample, sample-code, sap-cap, sap-cloud-platform, sap-hana
 
 ## Required manual review

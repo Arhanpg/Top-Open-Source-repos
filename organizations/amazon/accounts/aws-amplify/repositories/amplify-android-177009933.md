@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T08:28:35+00:00
+- Captured: 2026-12-27T09:02:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -86,10 +86,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 287
+- Stars at capture: 288
 - Forks at capture: 134
-- Last updated: 2026-11-09T08:13:21Z
-- Last pushed: 2026-12-19T21:40:24Z
+- Last updated: 2026-12-21T16:47:53Z
+- Last pushed: 2026-12-22T18:25:22Z
 - Topics: amplify, android, aws, aws-amplify
 
 ## Required manual review

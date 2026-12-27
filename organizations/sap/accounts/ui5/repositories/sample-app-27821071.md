@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T09:56:51+00:00
+- Captured: 2026-12-27T10:16:25+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -85,7 +85,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 307
 - Forks at capture: 221
 - Last updated: 2026-12-08T13:54:33Z
-- Last pushed: 2026-12-15T08:13:25Z
+- Last pushed: 2026-12-21T15:56:10Z
 - Topics: demo-app, openui5, sample, sample-code, ui5, ui5-demo
 
 ## Required manual review

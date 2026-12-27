@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-27T08:10:49+00:00
+- Generated: 2026-12-27T13:20:04+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: TypeScript, Python, Shell, CSS, JavaScript
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @jupyter/builder, @jupyterlab/application, @jupyterlab/apputils, @jupyterlab/coreutils, @jupyterlab/launcher, @jupyterlab/notebook, @jupyterlab/services, @jupyterlab/settingregistry, @jupyterlab/translation, @jupyterlab/ui-components, @lumino/application, @lumino/coreutils, @lumino/disposable, @lumino/messaging, @lumino/signaling, @lumino/widgets, @testing-library/dom, @testing-library/jest-dom, @testing-library/react, @testing-library/user-event, @types/d3-format, @types/d3-scale, @types/jest, @types/json-schema, @types/react, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, css-loader, cuda-bindings, cuda-core, d3-format, d3-scale, eslint, eslint-config-prettier, eslint-plugin-prettier, jest, jest-environment-jsdom, jest-fetch-mock, jupyterlab, npm-run-all, prettier, psutil, react, react-dom, react-virtualized-auto-sizer, recharts, rimraf, source-map-loader, style-loader, stylelint, stylelint-config-recommended, stylelint-config-standard, stylelint-csstree-validator, stylelint-prettier, tornado, ts-jest, typescript, webpack
 - Build/package tools: npm-compatible manifest, Python project manifest
@@ -51,7 +51,7 @@ No setup information established.
 - Manifests: package.json, pyproject.toml
 - Sampled source files: src/accelerators/plugins/index.ts, src/charts/index.ts, src/index.ts, style/index.js
 - Git tree state: captured
-- Evidence fingerprint: aa96f3847f90e03aa192620c4ba6e5580b481fce2b917147a09cf9f0fd4055ae
+- Evidence fingerprint: f46d5753557b6ee33399dc1b536de2c2bbf51f4b06b58aaa489e9a18c0773555
 
 ## Unverified / unknown
 

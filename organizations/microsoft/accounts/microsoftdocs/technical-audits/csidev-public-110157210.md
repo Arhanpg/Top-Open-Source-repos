@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-27T08:10:16+00:00
+- Generated: 2026-12-27T13:19:31+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: 83084782ede35d26537c538dac68071eb63d4eafd31584d9af351a303656f306
+- Evidence fingerprint: 62dfde633690217c8165732fb8c4b084e96aba0afe4a7953a96b26a6c358d991
 
 ## Unverified / unknown
 

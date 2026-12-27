@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-27T08:12:49+00:00'
-evidence_fingerprint: 0e473db21e78eeb74aa26e8432fe3a5e038617d0b25fd83c5d033bf636fed7a6
+generated_at: '2026-12-27T13:22:04+00:00'
+evidence_fingerprint: 055047fb192c8330e0356d4204110c0e15ee8c5b81ec7f96d47fb03f5a8c894f
 repository_metadata:
   company: Alphabet (Google)
   account: google-gemini
@@ -69,7 +69,15 @@ analysis:
     evidence:
     - README.md#Core Features
   technology_stack:
-    languages: []
+    languages:
+    - TypeScript
+    - JavaScript
+    - Python
+    - Shell
+    - C#
+    - Dockerfile
+    - HTML
+    - Makefile
     frameworks_and_libraries: []
     dependencies:
     - '@a2a-js/sdk'
@@ -246,7 +254,15 @@ evidence_sources:
   blob_sha: 50cde214ae8da3b46b76cff7a94fddb3445e8c97
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    TypeScript: 24368707
+    JavaScript: 397966
+    Python: 221907
+    Shell: 31159
+    C#: 24798
+    Dockerfile: 10119
+    HTML: 5474
+    Makefile: 1336
 - type: Git tree
   status: captured
   sha: bb25232de0c8f61bf7c5b52317715439f87b4e20

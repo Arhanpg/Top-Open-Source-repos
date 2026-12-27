@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/storage-scale-test](https://github.com/NVIDIA/storage-scale-test)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/storage-scale-test/blob/main/README.md)
-- README blob SHA: 05dceabbb737cb9b8137c72a5b472a2adab6dc00
-- README bytes captured: 10306
+- README blob SHA: d27b2ea47e50987198ebb8d6902811ac37509a92
+- README bytes captured: 10606
 - README truncated at capture limit: False
 - Repository ID: 1327135150
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T19:13:39+00:00
+- Captured: 2026-12-27T12:21:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,12 +64,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 3,995,437 |
-| Shell | 1,428,702 |
-| Go Template | 70,479 |
-| JavaScript | 22,184 |
+| Python | 4,272,180 |
+| Shell | 1,445,222 |
+| Go Template | 72,730 |
+| JavaScript | 23,284 |
 | C | 20,128 |
-| CSS | 10,471 |
+| CSS | 10,645 |
 | Dockerfile | 3,664 |
 
 ## Build and dependency manifest paths
@@ -90,7 +90,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 4
 - Forks at capture: 4
 - Last updated: 2026-12-18T18:29:04Z
-- Last pushed: 2026-12-14T20:12:26Z
+- Last pushed: 2026-12-22T23:51:26Z
 - Topics: Not supplied
 
 ## Required manual review

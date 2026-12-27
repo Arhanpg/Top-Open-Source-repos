@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T11:57:42+00:00
+- Captured: 2026-12-27T12:16:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,7 +50,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 363,465 |
+| Go | 367,284 |
 | Shell | 31,567 |
 | Dockerfile | 19,427 |
 | C# | 5,441 |
@@ -85,7 +85,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1469
 - Forks at capture: 616
 - Last updated: 2026-12-20T04:30:21Z
-- Last pushed: 2026-12-16T15:38:50Z
+- Last pushed: 2026-12-22T21:05:15Z
 - Topics: build, docker, google-cloud-build, google-cloud-platform, google-containers
 
 ## Required manual review

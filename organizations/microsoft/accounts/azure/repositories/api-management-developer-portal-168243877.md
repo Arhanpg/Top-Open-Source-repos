@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T11:59:05+00:00
+- Captured: 2026-12-27T12:12:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -78,7 +78,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 546
 - Forks at capture: 356
 - Last updated: 2026-11-01T18:50:51Z
-- Last pushed: 2026-12-18T14:54:33Z
+- Last pushed: 2026-12-23T20:09:24Z
 - Topics: api-management, azure, developer-portal, microsoft
 
 ## Required manual review

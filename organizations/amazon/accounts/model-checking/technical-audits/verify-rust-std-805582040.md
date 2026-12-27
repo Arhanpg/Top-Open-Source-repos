@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-27T08:14:58+00:00
+- Generated: 2026-12-27T13:24:12+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Rust, C, Python, Shell, Assembly, Dockerfile, Julia
 - Frameworks/libraries: Unknown / not established
 - Dependency names: compiler_builtins, core, mdbook, mdbook-linkcheck, pastey, rand, rand_xorshift, safety, serde_json
 - Build/package tools: Cargo manifest
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: library/Cargo.toml, testable-simd-models/Cargo.toml, doc/mdbook-metrics/Cargo.toml, library/alloc/Cargo.toml, library/alloctests/Cargo.toml, library/compiler-builtins/Cargo.toml
 - Sampled source files: doc/mdbook-metrics/src/main.rs, library/alloc/src/collections/binary_heap/mod.rs, library/alloc/src/collections/btree/mod.rs, library/alloc/src/collections/mod.rs
 - Git tree state: captured
-- Evidence fingerprint: 0c40e25a4bc02ac46b8266f642fb827f93be2eccd0a6a258ff83d6e99a2da183
+- Evidence fingerprint: 92054a856e5d709d5c1bf2da7491236cfb0f07c6dc83440bae0f9ab74e864b7c
 
 ## Unverified / unknown
 

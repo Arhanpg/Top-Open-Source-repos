@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-agentic-cost-optimizer](https://github.com/aws-samples/sample-agentic-cost-optimizer)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-agentic-cost-optimizer/blob/main/README.md)
-- README blob SHA: 9a5958df3de51cde2d80df323f2ad328a172e0b3
-- README bytes captured: 7432
+- README blob SHA: 0d05f256809c14b386f6afcf52cf57a2f1ae47e8
+- README bytes captured: 7732
 - README truncated at capture limit: False
 - Repository ID: 1086436106
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T11:24:29+00:00
+- Captured: 2026-12-27T11:50:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,9 +81,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 164,117 |
-| TypeScript | 49,225 |
-| Makefile | 3,891 |
+| Python | 168,945 |
+| TypeScript | 48,431 |
+| Makefile | 3,925 |
 | Shell | 3,181 |
 | JavaScript | 429 |
 
@@ -100,14 +100,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
 - Stars at capture: 18
 - Forks at capture: 6
-- Last updated: 2026-12-05T01:32:59Z
-- Last pushed: 2026-12-16T17:41:52Z
+- Last updated: 2026-12-22T15:39:48Z
+- Last pushed: 2026-12-22T15:38:47Z
 - Topics: agent, agentcore, ai, aws, aws-lambda, bedrock, lambda, strands-agents
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T09:24:00+00:00
+- Captured: 2026-12-27T09:42:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -124,9 +124,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 1397
-- Forks at capture: 203
-- Last updated: 2026-12-13T04:02:46Z
-- Last pushed: 2026-12-16T18:52:49Z
+- Forks at capture: 205
+- Last updated: 2026-12-24T08:20:14Z
+- Last pushed: 2026-12-21T17:24:46Z
 - Topics: cfn-guard, cloudformation, compliance, governance, k8s, policy-as-code, policy-rule-evaluation, security, terraform
 
 ## Required manual review

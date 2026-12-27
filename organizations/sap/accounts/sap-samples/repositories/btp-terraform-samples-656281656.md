@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T06:12:27+00:00
+- Captured: 2026-12-27T10:02:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -78,7 +78,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 70
 - Forks at capture: 35
 - Last updated: 2026-11-18T05:42:30Z
-- Last pushed: 2026-12-08T14:53:21Z
+- Last pushed: 2026-12-24T09:30:08Z
 - Topics: sample, sample-code, sap-btp, terraform
 
 ## Required manual review

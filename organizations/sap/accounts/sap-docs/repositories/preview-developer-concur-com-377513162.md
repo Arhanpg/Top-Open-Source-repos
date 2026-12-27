@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T08:35:52+00:00
+- Captured: 2026-12-27T09:10:35+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,7 +59,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | HTML | 135,331 |
 | CSS | 93,964 |
 | SCSS | 26,036 |
-| Ruby | 13,607 |
+| Ruby | 13,617 |
 | Shell | 12,336 |
 | PowerShell | 2,673 |
 | Dockerfile | 510 |
@@ -83,9 +83,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 28
-- Forks at capture: 183
+- Forks at capture: 184
 - Last updated: 2026-12-03T11:29:45Z
-- Last pushed: 2026-12-16T21:59:35Z
+- Last pushed: 2026-12-23T14:29:22Z
 - Topics: Not supplied
 
 ## Required manual review

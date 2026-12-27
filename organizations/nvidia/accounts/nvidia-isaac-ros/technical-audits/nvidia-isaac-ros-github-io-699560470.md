@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-27T08:04:17+00:00
+- Generated: 2026-12-27T13:13:32+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: HTML, JavaScript, CSS
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: public/_static/clipboard.min.js, public/_static/copybutton.js, public/_static/copybutton_funcs.js, public/_static/design-tabs.js
 - Git tree state: captured
-- Evidence fingerprint: de4d2ebf014536b4e2649d76d3d993778abd0443036f5b14f21c8d7d20b26018
+- Evidence fingerprint: aba7be8084b116d384773a2cf589fc4dcdec6fd8c419b1332335de217919bdd3
 
 ## Unverified / unknown
 

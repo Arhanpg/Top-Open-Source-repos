@@ -6,8 +6,8 @@
 - Repository: [google/recaptcha](https://github.com/google/recaptcha)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/recaptcha/blob/main/README.md)
-- README blob SHA: 69bf2e9f27c973d452f42bdc9fe8e5036717b0cc
-- README bytes captured: 9336
+- README blob SHA: bc486661235ba49f8a1cb83d194013fddde6f371
+- README bytes captured: 12244
 - README truncated at capture limit: False
 - Repository ID: 24650294
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T19:53:39+00:00
+- Captured: 2026-12-27T12:54:40+00:00
 
 ### Short excerpt (up to 300 words)
 
-> First obtain the appropriate
+> Manage your reCAPTCHA v2
 
 ### README headings
 
@@ -37,6 +37,8 @@ This is repository-owner metadata, not an independently verified technical summa
 - Supported versions
 - Direct download
 - Usage
+- Reading the response
+- Service behavior and local testing notes
 - Alternate request methods
 - Examples
 - Contributing
@@ -47,7 +49,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Getting started and usage: Usage
 
-> First obtain the appropriate
+> Manage your reCAPTCHA v2
 
 ## GitHub language statistics
 
@@ -55,7 +57,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| PHP | 113,089 |
+| PHP | 160,997 |
 
 ## Build and dependency manifest paths
 
@@ -72,10 +74,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: BSD-3-Clause
-- Stars at capture: 3584
-- Forks at capture: 766
-- Last updated: 2026-12-19T11:20:15Z
-- Last pushed: 2026-12-16T13:46:01Z
+- Stars at capture: 3587
+- Forks at capture: 767
+- Last updated: 2026-12-27T03:34:30Z
+- Last pushed: 2026-12-26T23:52:14Z
 - Topics: abuse, recaptcha, spam
 
 ## Required manual review

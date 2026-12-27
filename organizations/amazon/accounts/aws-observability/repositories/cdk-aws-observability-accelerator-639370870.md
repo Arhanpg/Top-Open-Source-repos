@@ -6,7 +6,9 @@
 - Repository: [aws-observability/cdk-aws-observability-accelerator](https://github.com/aws-observability/cdk-aws-observability-accelerator)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-observability/cdk-aws-observability-accelerator/blob/main/README.md)
-- README blob SHA: e3d3c74d36349af6e82790f57ac462a9ddea0f9f
+- README blob SHA: 89374b53331f99034c88d3d99dfeb46f71169d76
+- README bytes captured: 11945
+- README truncated at capture limit: False
 - Repository ID: 639370870
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:14:29+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-27T10:18:01+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Welcome to the `AWS Observability Accelerator for CDK`! The AWS Observability Accelerator for CDK is a set of opinionated modules to help you set up observability for your AWS environments with AWS Native services and AWS-managed observability services such as Amazon Managed Service for Prometheus,Amazon Managed Grafana, AWS Distro for OpenTelemetry (ADOT) and Amazon CloudWatch. One of the fallacies of distributed computing is that observability is optional. It's a prevalent but wrong assumption. To have a reliable and changeable system, you need to have proper observability in place. And this project aims to help you. AWS Observability Accelerator for CDK
+> Before proceeding, make sure See CONTRIBUTING for more
 
 ### README headings
 
@@ -33,6 +36,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Single EKS Cluster Open Source Observability Accelerator
 - Patterns
 - Usage
+- Upgrading from v1.9
 - Workstation Setup Options
 - DevContainer Setup
 - Ubuntu Setup
@@ -44,16 +48,28 @@ This is repository-owner metadata, not an independently verified technical summa
 - Security
 - License
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Usage
+
+> Before proceeding, make sure
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 135,828 |
+| TypeScript | 140,594 |
 | Shell | 23,271 |
-| JavaScript | 3,109 |
-| Makefile | 1,899 |
+| JavaScript | 2,468 |
+| Makefile | 1,888 |
 | Python | 1,305 |
 
 ## Build and dependency manifest paths
@@ -61,7 +77,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Makefile (capture: captured)
-- package.json (capture: captured) — dependency clues: @aws-quickstart/eks-blueprints, @kubecost/kubecost-eks-blueprints-addon, @types/jest, @types/node, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, aws-cdk, aws-cdk-lib, aws-sdk, constructs, copyfiles, eks-blueprints-cdk-kubeflow-ext, eslint, jest, source-map-support, ts-jest, ts-node, typescript
+- package.json (capture: captured) — dependency clues: @aws-quickstart/eks-blueprints, @aws-sdk/client-ssm, @types/jest, @types/node, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, aws-cdk, aws-cdk-lib, constructs, eslint, jest, source-map-support, ts-jest, ts-node, typescript
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -73,9 +89,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT-0
 - Stars at capture: 152
-- Forks at capture: 39
+- Forks at capture: 38
 - Last updated: 2026-07-09T14:02:26Z
-- Last pushed: 2026-07-24T02:56:15Z
+- Last pushed: 2026-12-25T18:40:07Z
 - Topics: adot, blueprints, cdk, cdk-examples, cloudwatch, eks, eks-cluster, grafana, kubernetes, opentelemetry, prometheus
 
 ## Required manual review

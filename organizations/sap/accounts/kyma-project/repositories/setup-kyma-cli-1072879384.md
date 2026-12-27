@@ -6,8 +6,8 @@
 - Repository: [kyma-project/setup-kyma-cli](https://github.com/kyma-project/setup-kyma-cli)
 - Default branch: main
 - README: [Open upstream README](https://github.com/kyma-project/setup-kyma-cli/blob/main/README.md)
-- README blob SHA: 4cf18865a8d0d8a1e75f420b768a76a6e074e7e7
-- README bytes captured: 1714
+- README blob SHA: 1898c5c595ddb5e05611f7dc739b35fc4670d732
+- README bytes captured: 1800
 - README truncated at capture limit: False
 - Repository ID: 1072879384
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T11:33:16+00:00
+- Captured: 2026-12-27T11:49:02+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -82,7 +82,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 5
 - Last updated: 2026-08-11T06:59:25Z
-- Last pushed: 2026-12-18T12:35:09Z
+- Last pushed: 2026-12-21T13:43:28Z
 - Topics: Not supplied
 
 ## Required manual review

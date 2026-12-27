@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T11:16:52+00:00
+- Captured: 2026-12-27T11:43:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -82,10 +82,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 26
-- Forks at capture: 6
-- Last updated: 2026-12-19T12:01:22Z
-- Last pushed: 2026-12-14T09:13:08Z
+- Stars at capture: 27
+- Forks at capture: 7
+- Last updated: 2026-12-21T15:48:25Z
+- Last pushed: 2026-12-21T09:10:28Z
 - Topics: ai-coding-assistant, amazon-bedrock, bedrock, claude, claude-code, coding-agent, ec2, humaneval, litellm, ollama
 
 ## Required manual review

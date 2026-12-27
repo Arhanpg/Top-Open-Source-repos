@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-27T08:00:56+00:00'
-evidence_fingerprint: a30b2ddd7650b9870e3bd09aa94e7f43277adef38ac010608692978275c4c9f6
+generated_at: '2026-12-27T13:10:12+00:00'
+evidence_fingerprint: 27c879f1372caf368cd438c654a3b174657dc7b74ee34fa3487b34f8ccfd4709
 repository_metadata:
   company: Amazon
   account: aws-ia
@@ -44,7 +44,12 @@ analysis:
   why_used: Test all the CloudFormation things! (with TaskCat)
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Jinja
+    - Shell
+    - CSS
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies:
     - GitPython
@@ -114,7 +119,12 @@ evidence_sources:
   blob_sha: 963eac530b9bc28d704d1bc410299c68e3216d4d
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 482894
+    Jinja: 10187
+    Shell: 6666
+    CSS: 3810
+    Dockerfile: 1703
 - type: Git tree
   status: captured
   sha: 0edab26273647865249c07edb2a6f04f3058d1e8

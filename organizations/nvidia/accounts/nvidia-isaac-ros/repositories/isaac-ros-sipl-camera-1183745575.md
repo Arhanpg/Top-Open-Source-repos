@@ -6,8 +6,8 @@
 - Repository: [NVIDIA-ISAAC-ROS/isaac_ros_sipl_camera](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_sipl_camera)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_sipl_camera/blob/main/README.md)
-- README blob SHA: cde0a9a2689b4dae0f983ef6a3682e1af9d41c32
-- README bytes captured: 8259
+- README blob SHA: b87fb346873d0ee9c36f43688e0357c4a252073a
+- README bytes captured: 7689
 - README truncated at capture limit: False
 - Repository ID: 1183745575
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T05:21:18+00:00
+- Captured: 2026-12-27T11:26:49+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Isaac ROS SIPL Camera This package is designed The following known limitations
+> Isaac ROS SIPL Camera This version of the The following known limitations
 
 ### README headings
 
@@ -48,7 +48,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Technology and requirements: Supported Platforms
 
-> This package is designed
+> This version of the
 
 ### Limitations and security: Known Limitations
 
@@ -60,9 +60,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 274,326 |
-| Python | 167,145 |
-| CMake | 10,000 |
+| C++ | 276,865 |
+| Python | 170,360 |
+| CMake | 10,023 |
 
 ## Build and dependency manifest paths
 
@@ -80,9 +80,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 4
-- Forks at capture: 3
+- Forks at capture: 2
 - Last updated: 2026-11-06T22:01:47Z
-- Last pushed: 2026-11-18T06:57:22Z
+- Last pushed: 2026-12-22T00:24:14Z
 - Topics: Not supplied
 
 ## Required manual review

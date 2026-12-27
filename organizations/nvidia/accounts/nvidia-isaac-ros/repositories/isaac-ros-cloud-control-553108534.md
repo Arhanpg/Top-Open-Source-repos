@@ -6,7 +6,9 @@
 - Repository: [NVIDIA-ISAAC-ROS/isaac_ros_cloud_control](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_cloud_control)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_cloud_control/blob/main/README.md)
-- README blob SHA: a9d4cb8f4c491cb8685703f697171b121e84bf55
+- README blob SHA: 6cec5ca7aa0d452055dcaa57d09efae84d477eff
+- README bytes captured: 5284
+- README truncated at capture limit: False
 - Repository ID: 553108534
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:32:07+00:00
+- Captured: 2026-12-27T09:38:00+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> VDA5050-compatible mission controller Learn more about missions by watching our on-demand webinar: Build Connected Robots with NVIDIA Isaac Dispatch and Client Isaac ROS Cloud Control provides the ROS 2 packages for communication with a robot fleet management service, including Mission Client, a VDA5050-compatible client that receives tasks and actions from the fleet management service and updates its progress, state, and errors. Mission Client performs navigation actions with Nav2 and can be integrated with other ROS actions. The communication to Mission Client is based on the [VDA5050 protocol](https://github.com/VDA5050/VDA5050/blob/main/VDA5050_EN.md) and uses MQTT fundamentals as the industry standard for a highly efficient, scalable
+> Isaac ROS Cloud Control A Quickstart with Isaac
 
 ### README headings
 
@@ -37,6 +39,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - Quickstart
 - Latest
 - Contributors
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Overview
+
+> Isaac ROS Cloud Control
+
+### Getting started and usage: Quickstart
+
+> A Quickstart with Isaac
 
 ## GitHub language statistics
 
@@ -68,10 +82,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 82
-- Forks at capture: 17
-- Last updated: 2026-11-19T12:46:09Z
-- Last pushed: 2026-11-18T06:56:52Z
+- Stars at capture: 84
+- Forks at capture: 16
+- Last updated: 2026-12-07T14:31:54Z
+- Last pushed: 2026-12-22T00:23:47Z
 - Topics: jetson, ros2, ros2-humble, vda-5050
 
 ## Required manual review

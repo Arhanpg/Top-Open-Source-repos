@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-27T07:54:39+00:00'
-evidence_fingerprint: e9dfd2c2466406f870b2c59db9e6ddd8899f9723a0b9c94bd0fe37ccc308de1b
+generated_at: '2026-12-27T13:03:56+00:00'
+evidence_fingerprint: 20c31b345cf2504671167fcc3050bc7823faa46807d903e495f1ff5fb6b60305
 repository_metadata:
   company: Amazon
   account: cdklabs
@@ -38,7 +38,8 @@ analysis:
   why_used: Static website for the distribution of notices to AWS CDK users.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - TypeScript
     frameworks_and_libraries: []
     dependencies:
     - '@stylistic/eslint-plugin'
@@ -87,7 +88,8 @@ evidence_sources:
   blob_sha: ba85e2f425232490a101b9e7f7cd77bc61ff5013
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    TypeScript: 34275
 - type: Git tree
   status: captured
   sha: 027a6c76b6f5ecfcf87c6e0d97d00510ed9ebb8d

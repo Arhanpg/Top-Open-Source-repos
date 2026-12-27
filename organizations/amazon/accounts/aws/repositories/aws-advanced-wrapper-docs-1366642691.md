@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T11:48:05+00:00
+- Captured: 2026-12-27T12:05:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,15 +55,16 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Jinja | 152,828 |
-| JavaScript | 56,349 |
-| Python | 38,405 |
+| JavaScript | 56,367 |
+| Python | 48,633 |
 | CSS | 8,305 |
+| MDX | 652 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- requirements.txt (capture: captured) — dependency clues: Jinja2, PyYAML
+- requirements.txt (capture: captured) — dependency clues: Jinja2, PyYAML, markdown-it-py, mdit-py-plugins
 - site/package.json (capture: captured) — dependency clues: @docusaurus/core, @docusaurus/preset-classic, @docusaurus/theme-mermaid, @mdx-js/react, @mermaid-js/layout-elk, clsx, prism-react-renderer, react, react-dom
 
 - Manifest scan truncated by GitHub: False
@@ -78,7 +79,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 0
 - Last updated: 2026-11-26T16:52:23Z
-- Last pushed: 2026-12-17T16:41:41Z
+- Last pushed: 2026-12-24T20:55:50Z
 - Topics: Not supplied
 
 ## Required manual review

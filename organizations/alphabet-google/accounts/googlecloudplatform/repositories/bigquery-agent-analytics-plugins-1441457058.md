@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T11:05:04+00:00
+- Captured: 2026-12-27T11:28:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,7 +59,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 8,431,509 |
+| Python | 9,924,646 |
 | TypeScript | 4,226,493 |
 | Shell | 172,764 |
 | JavaScript | 102,483 |
@@ -79,10 +79,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1
+- Stars at capture: 2
 - Forks at capture: 4
-- Last updated: 2026-12-07T10:43:11Z
-- Last pushed: 2026-12-20T05:00:16Z
+- Last updated: 2026-12-26T18:20:09Z
+- Last pushed: 2026-12-27T06:27:33Z
 - Topics: adk, agent, bigquery, bigquery-agent-analytics, claude-code, claude-code-marketplace, claude-code-mod, claude-code-plugin, claude-plugin, evaluation, google-cloud, mod, observability, telemetry, tracing, typescript
 
 ## Required manual review

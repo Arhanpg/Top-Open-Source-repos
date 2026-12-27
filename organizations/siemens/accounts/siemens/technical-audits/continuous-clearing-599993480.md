@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-27T08:06:17+00:00
+- Generated: 2026-12-27T13:15:32+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: C#, Dockerfile, PowerShell, Batchfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @angular-devkit/build-angular, @angular/animations, @angular/cli, @angular/common, @angular/compiler, @angular/compiler-cli, @angular/core, @angular/forms, @angular/language-service, @angular/platform-browser, @angular/platform-browser-dynamic, @angular/router, @types/jasmine, @types/jasminewd2, @types/node, charts, codelyzer, cyclonedx-maven-plugin, gettext, gs-maven, jasmine-core, jasmine-spec-reporter, joda-time, junit, karma, karma-chrome-launcher, karma-coverage-istanbul-reporter, karma-jasmine, karma-jasmine-html-reporter, maven-shade-plugin, pendulum, protractor, requirejs, rxjs, ts-node, tslib, tslint, typescript, zone.js
 - Build/package tools: Docker build configuration, npm-compatible manifest, Maven project manifest, Python project manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, DemoProject/NPMProject/package.json, src/SIT.Scan.UTest/SITScanUTTestFiles/POM.xml, src/SIT.Scan.UTest/SITScanUTTestFiles/PythonTestProject/pyproject.toml, src/SIT.Scan.UTest/SITScanUTTestFiles/TestDir/package.json, TestFiles/IntegrationTestFiles/SystemTest1stIterationData/Maven/POM.xml
 - Sampled source files: src/SIT.APICommunications.UTest/AttachmentHelperUTest.cs, src/SIT.APICommunications.UTest/DebianJfrogAPICommunicationUTest.cs, src/SIT.APICommunications.UTest/FileInfoExtensionsUTest.cs, src/SIT.APICommunications.UTest/JfrogApicommunicationUTest.cs
 - Git tree state: captured
-- Evidence fingerprint: b1e654e16f8faffaadc53583c12796cba66d6f9f5fd7fb303f0dc88817854c2a
+- Evidence fingerprint: 470ff4af8341544b2ec3eab05b13d3813ff16a0c4b900a68777a0d0e441c21cb
 
 ## Unverified / unknown
 

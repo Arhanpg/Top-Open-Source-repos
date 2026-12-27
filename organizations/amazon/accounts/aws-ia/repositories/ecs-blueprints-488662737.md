@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T10:09:29+00:00
+- Captured: 2026-12-27T10:05:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -98,10 +98,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 303
+- Stars at capture: 302
 - Forks at capture: 513
-- Last updated: 2026-12-07T21:22:16Z
-- Last pushed: 2026-12-18T18:44:34Z
+- Last updated: 2026-12-21T20:23:53Z
+- Last pushed: 2026-12-25T07:55:54Z
 - Topics: devops, ecs, ecs-fargate
 
 ## Required manual review

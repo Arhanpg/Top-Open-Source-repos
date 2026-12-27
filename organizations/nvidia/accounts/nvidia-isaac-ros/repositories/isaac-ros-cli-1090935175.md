@@ -6,7 +6,9 @@
 - Repository: [NVIDIA-ISAAC-ROS/isaac-ros-cli](https://github.com/NVIDIA-ISAAC-ROS/isaac-ros-cli)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA-ISAAC-ROS/isaac-ros-cli/blob/main/README.md)
-- README blob SHA: 2fb01d0fbd74cd78498c19217ab8d3b07cf3f6ab
+- README blob SHA: b2a5187b96743c1ed8094fc486072ba10b4db840
+- README bytes captured: 1137
+- README truncated at capture limit: False
 - Repository ID: 1090935175
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:16:07+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-27T09:08:34+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> A command-line interface for managing Isaac ROS development environments. sudo apt-get install isaac-ros-cli isaac-ros --help sudo isaac-ros init <docker|venv|baremetal> isaac-ros status isaac-ros status --output json isaac-ros activate isaac-ros activate --config docker.run.container_name=foo isaac-ros activate --config docker.run.container_name=foo -c docker.run.platform=x86_64 isaac-ros activate -c docker.image.push=true isaac-ros activate --push isaac-ros activate --no-push To build a new local copy: make build
+> sudo apt-get install isaac-ros-cli
 
 ### README headings
 
@@ -35,9 +38,19 @@ This is repository-owner metadata, not an independently verified technical summa
 - Initialize environment (pick a mode)
 - Show configured mode and current activation state
 - Activate environment
+- Generate a reusable dependency layer for selected packages
+- Generate a dependency layer for the full workspace
 - Override config keys for one invocation (see config/config.yaml for available keys)
 - Override the configured image push default for one invocation
 - Rebuilding Debian Package
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Installation
+
+> sudo apt-get install isaac-ros-cli
 
 ## GitHub language statistics
 
@@ -45,8 +58,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 267,320 |
-| Shell | 25,440 |
+| Python | 329,595 |
+| Shell | 26,590 |
 | Makefile | 4,394 |
 
 ## Build and dependency manifest paths
@@ -64,10 +77,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 13
-- Forks at capture: 16
-- Last updated: 2026-10-07T06:37:03Z
-- Last pushed: 2026-11-18T06:56:48Z
+- Stars at capture: 16
+- Forks at capture: 15
+- Last updated: 2026-12-24T07:48:56Z
+- Last pushed: 2026-12-22T00:23:43Z
 - Topics: docker, gpu, jetson, nvidia, ros, ros2, ros2-jazzy, ubuntu
 
 ## Required manual review

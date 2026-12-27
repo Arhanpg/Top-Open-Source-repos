@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/nvalchemi-toolkit](https://github.com/NVIDIA/nvalchemi-toolkit)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/nvalchemi-toolkit/blob/main/README.md)
-- README blob SHA: a0c0075ccc780beaf77ecebe54f7d094f837f0dd
-- README bytes captured: 11382
+- README blob SHA: 38d117dc7a464388459938ed1ef5cad2d0a059e4
+- README bytes captured: 10281
 - README truncated at capture limit: False
 - Repository ID: 1167966684
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T09:49:15+00:00
+- Captured: 2026-12-27T09:45:48+00:00
 
 ### Short excerpt (up to 300 words)
 
-> **Batched GPU simulation**: run The quickest way to
+> **Batched GPU simulation**: run Create a virtual environment
 
 ### README headings
 
@@ -52,6 +52,8 @@ This is repository-owner metadata, not an independently verified technical summa
 - One DomainConfig + one wrap is the entire user-facing addition. Atoms are
 - partitioned spatially; halo exchange and cross-rank reductions are automatic.
 - Installation
+- CUDA 12.6
+- CUDA 13.0
 - Roadmap
 - Contributions & Disclaimers
 - License
@@ -66,7 +68,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Getting started and usage: Installation
 
-> The quickest way to
+> Create a virtual environment
 
 ## GitHub language statistics
 
@@ -74,10 +76,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 13,444,453 |
+| Python | 13,572,631 |
 | Standard ML | 15,021 |
-| Shell | 12,219 |
-| Makefile | 7,976 |
+| Shell | 10,739 |
+| Makefile | 7,984 |
 
 ## Build and dependency manifest paths
 
@@ -96,10 +98,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 283
-- Forks at capture: 57
-- Last updated: 2026-12-20T05:36:50Z
-- Last pushed: 2026-12-18T19:51:51Z
+- Stars at capture: 296
+- Forks at capture: 58
+- Last updated: 2026-12-27T07:08:03Z
+- Last pushed: 2026-12-22T17:52:53Z
 - Topics: Not supplied
 
 ## Required manual review

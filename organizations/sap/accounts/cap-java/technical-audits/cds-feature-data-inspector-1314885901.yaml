@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-27T08:04:41+00:00'
-evidence_fingerprint: 305d2e0f0fcadb50f18163d3138d6fcad36d353e8394fb34defff4f8ec11a92f
+generated_at: '2026-12-27T13:13:56+00:00'
+evidence_fingerprint: eea46a5e8dfecee5267f997f0ff182da91dc1015b8813c17243193175d601064
 repository_metadata:
   company: SAP
   account: cap-java
@@ -63,7 +63,9 @@ analysis:
     evidence:
     - README.md#Features
   technology_stack:
-    languages: []
+    languages:
+    - Java
+    - CAP CDS
     frameworks_and_libraries: []
     dependencies:
     - '@cap-js/data-inspector'
@@ -165,7 +167,9 @@ evidence_sources:
   blob_sha: 44eafe7f72ee6ae9df735d2ab2d939dc07db2f1c
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Java: 173727
+    CAP CDS: 9228
 - type: Git tree
   status: captured
   sha: 1fe9a0c293addfaa7754213315a6f0bf524205d7

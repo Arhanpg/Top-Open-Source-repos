@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-27T08:10:41+00:00'
-evidence_fingerprint: 7099758da92ef0b091bfa7a1072cb16dd3944bb37f9558b9a08321c27c360e6b
+generated_at: '2026-12-27T13:19:56+00:00'
+evidence_fingerprint: bb6faecfc231cd46b63c30b70e83e4eb1cbe3e0af162b90f7f9c6d51ca126940
 repository_metadata:
   company: NVIDIA
   account: NVIDIA-ISAAC-ROS
@@ -36,7 +36,10 @@ analysis:
   why_used: A command-line interface for managing Isaac ROS development environments.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Shell
+    - Makefile
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools: []
@@ -64,7 +67,10 @@ evidence_sources:
   blob_sha: 9d3b78ca6305599a719b0707ffc90b7f65476bc6
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 329595
+    Shell: 26590
+    Makefile: 4394
 - type: Git tree
   status: captured
   sha: 1bb4f8fb88936c390d43e6acaef4dde0ee33177b

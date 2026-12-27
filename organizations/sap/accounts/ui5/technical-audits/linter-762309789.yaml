@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-27T08:18:02+00:00'
-evidence_fingerprint: 396f1353bb5e954f26e3dcff02a87285b7b84151ee88c53167197bc136efe1eb
+generated_at: '2026-12-27T13:27:16+00:00'
+evidence_fingerprint: 7f1f94314b4b645a0864b977eb05654455d700ab8de9a33dea2b6441fbe5c148
 repository_metadata:
   company: SAP
   account: UI5
@@ -59,7 +59,9 @@ analysis:
     evidence:
     - README.md#Features
   technology_stack:
-    languages: []
+    languages:
+    - TypeScript
+    - JavaScript
     frameworks_and_libraries: []
     dependencies:
     - '@commitlint/cli'
@@ -163,7 +165,9 @@ evidence_sources:
   blob_sha: e400a3e9e6555113641ef7dc57f490da6bbf85e0
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    TypeScript: 1178076
+    JavaScript: 78993
 - type: Git tree
   status: captured
   sha: 64d516bd3bea46a6575d13c2943069b5e3ea661d

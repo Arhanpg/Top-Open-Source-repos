@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-27T08:08:58+00:00'
-evidence_fingerprint: cdad0d94009256a10f7f0643dd944ead12f7d1b3c7d6cbb3c0e305667049cb37
+generated_at: '2026-12-27T13:18:12+00:00'
+evidence_fingerprint: f83bcb2aa14daa6356bdebcbf2691cf325647371d8414e030b52c14d0d288fff
 repository_metadata:
   company: Amazon
   account: freertos
@@ -42,7 +42,9 @@ analysis:
   why_used: This repository contains FreeRTOS+FAT source code, which could be consumed as a submodule.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - C
+    - CMake
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -86,7 +88,9 @@ evidence_sources:
   blob_sha: 134ad13a4980a4aeee40658f681c7dd71dd7cc67
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    C: 1872279
+    CMake: 30505
 - type: Git tree
   status: captured
   sha: 89e9b031f0ebfda654453cd0debf0df9dcdc11d1

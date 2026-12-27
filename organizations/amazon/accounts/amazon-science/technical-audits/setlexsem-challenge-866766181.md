@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-27T07:59:59+00:00
+- Generated: 2026-12-27T13:09:16+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, Jupyter Notebook, Shell
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Python project manifest
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: pyproject.toml, setup.py
 - Sampled source files: scripts/analysis_for_one_study.py, scripts/download-google-ngrams.sh, scripts/make-deciles.sh, scripts/make_hyponyms.py
 - Git tree state: captured
-- Evidence fingerprint: 4c63ea802435d486ae89664d594bcc132ee9d3f23a78f51b939dcb821f18c52e
+- Evidence fingerprint: 4765de38b6095d986aa46a4865d401d827a52c65cfb35d4229b223488359369a
 
 ## Unverified / unknown
 

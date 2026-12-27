@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T10:21:40+00:00
+- Captured: 2026-12-27T10:53:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -82,9 +82,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 333
-- Forks at capture: 466
+- Forks at capture: 465
 - Last updated: 2026-12-15T02:44:23Z
-- Last pushed: 2026-12-16T22:24:22Z
+- Last pushed: 2026-12-23T21:51:22Z
 - Topics: architecture, btp, btp-icons, icons, sap, sap-btp-solution-diagrams
 
 ## Required manual review

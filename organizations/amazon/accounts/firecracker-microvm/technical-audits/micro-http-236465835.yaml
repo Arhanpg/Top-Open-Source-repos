@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-27T08:02:16+00:00'
-evidence_fingerprint: da73dc3bdf2431f637a078ef4c65f272185eeed3ed0e2b1f50723312afa6f9f3
+generated_at: '2026-12-27T13:11:32+00:00'
+evidence_fingerprint: 5a052fb8c90c50cb7862e7f631d03fd3db213c62293d0f1d8f93107166f5dae3
 repository_metadata:
   company: Amazon
   account: firecracker-microvm
@@ -37,7 +37,8 @@ analysis:
   why_used: A minimal HTTP implementation used by Firecracker
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Rust
     frameworks_and_libraries: []
     dependencies:
     - libc
@@ -69,7 +70,8 @@ evidence_sources:
   blob_sha: 63409ddf8853854fa02ba732c333b989ee5548b4
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Rust: 243153
 - type: Git tree
   status: captured
   sha: caaa5c3528a7d3c8cf045a56298b1b9dc8689001

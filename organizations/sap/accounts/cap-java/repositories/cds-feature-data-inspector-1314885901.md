@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cap-java/cds-feature-data-inspector/blob/main/README.md)
 - README blob SHA: 651f67d13e78f85c91785441ae49850af12747e7
+- README bytes captured: 13168
+- README truncated at capture limit: False
 - Repository ID: 1314885901
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:35:57+00:00
+- Captured: 2026-12-27T09:20:12+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> `cds-feature-data-inspector` is a plugin to **view data** of CAP Java applications. This plugin focuses on the CAP Java runtime: it provides the Data Inspector OData **service definition and handler implementations**. The SAPUI5 app and the `cds add data-inspector` command are provided by the Node.js `@cap-js/data-inspector` plugin. A CAP Java consumer therefore gets the full experience by combining the two: - This CAP Java plugin (added as a Maven dependency) for the runtime - `@cap-js/data-inspector` (as a **devDependency**) for the UI using `cds build` and the project wiring using `cds add`. For more information, see Setup for SAP BTP and Accessing
+> cds-feature-data-inspector is a plugin Exclude specific entities and Add the plugin to 1. Add the cds-feature-data-inspector If you find a
 
 ### README headings
 
@@ -49,6 +51,30 @@ This is repository-owner metadata, not an independently verified technical summa
 - Security / Disclosure
 - Code of Conduct
 - Licensing
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: About this Project
+
+> cds-feature-data-inspector is a plugin
+
+### Features and capabilities: Features
+
+> Exclude specific entities and
+
+### Getting started and usage: Installation
+
+> Add the plugin to
+
+### Technology and requirements: Prerequisites
+
+> 1. Add the cds-feature-data-inspector
+
+### Limitations and security: Security / Disclosure
+
+> If you find a
 
 ## GitHub language statistics
 
@@ -80,9 +106,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 0
-- Forks at capture: 0
+- Forks at capture: 1
 - Last updated: 2026-10-29T09:07:56Z
-- Last pushed: 2026-11-17T15:06:09Z
+- Last pushed: 2026-12-22T15:04:30Z
 - Topics: btp, cap, cap-plugin, cds, cds-plugin, data, database, db, hana, java, plugin, sap-btp, sap-cap
 
 ## Required manual review

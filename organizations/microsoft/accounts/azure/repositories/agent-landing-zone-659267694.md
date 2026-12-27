@@ -6,8 +6,8 @@
 - Repository: [Azure/agent-landing-zone](https://github.com/Azure/agent-landing-zone)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/agent-landing-zone/blob/main/README.md)
-- README blob SHA: 8391e01e62dbe45f37b344a368bc64e64b466643
-- README bytes captured: 4004
+- README blob SHA: 358c635cdc17d2fca7afe70e61cfe0d6433bab14
+- README bytes captured: 4009
 - README truncated at capture limit: False
 - Repository ID: 659267694
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T10:53:53+00:00
+- Captured: 2026-12-27T11:04:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,11 +57,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 2,148,931 |
-| PowerShell | 1,011,284 |
-| HCL | 598,577 |
-| Bicep | 483,719 |
-| Shell | 102,543 |
+| Python | 2,291,238 |
+| PowerShell | 1,032,791 |
+| HCL | 644,149 |
+| Bicep | 501,094 |
+| Shell | 103,387 |
 | Jinja | 36,694 |
 
 ## Build and dependency manifest paths
@@ -84,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1203
-- Forks at capture: 340
-- Last updated: 2026-12-12T16:39:51Z
-- Last pushed: 2026-12-18T21:51:03Z
+- Stars at capture: 1205
+- Forks at capture: 339
+- Last updated: 2026-12-26T13:15:54Z
+- Last pushed: 2026-12-26T21:47:47Z
 - Topics: agent-framework, agent-landing-zone, agentic-rag, ai-agents, azd-templates, azure, azure-ai-search, azure-container-apps, bicep, enterprise, foundry-iq, generative-ai, gpt-4, landing-zone, microsoft-foundry, openai, rag, zero-trust
 
 ## Required manual review

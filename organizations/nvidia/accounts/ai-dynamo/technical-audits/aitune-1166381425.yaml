@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-27T08:04:01+00:00'
-evidence_fingerprint: 5567a61b57972c0b92d4cd71bbc3ba1233eb99f8dd423dcd2a08d6e74eb315bd
+generated_at: '2026-12-27T13:13:16+00:00'
+evidence_fingerprint: 13a172fd6edf05dc5afc2b17d1d60b6c6f2187796380456ebc337b59f469b16a
 repository_metadata:
   company: NVIDIA
   account: ai-dynamo
@@ -43,7 +43,12 @@ analysis:
     focus on NVIDIA GPUs.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Makefile
+    - CSS
+    - TypeScript
     frameworks_and_libraries: []
     dependencies:
     - aitune
@@ -112,7 +117,12 @@ evidence_sources:
   blob_sha: 6c2662199b00d4c36f73e7e1beeadb4229938a39
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 4011348
+    Jupyter Notebook: 1102810
+    Makefile: 4348
+    CSS: 3468
+    TypeScript: 1915
 - type: Git tree
   status: captured
   sha: 7b4d47b3a3a7ddac9229bfd4aa6a86caea8098ff

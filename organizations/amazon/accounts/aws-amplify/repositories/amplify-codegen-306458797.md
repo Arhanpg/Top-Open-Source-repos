@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-amplify/amplify-codegen/blob/main/Readme.md)
 - README blob SHA: 1cb9118b2311c9b6d7322f66db81cabf9691b1e8
+- README bytes captured: 4829
+- README truncated at capture limit: False
 - Repository ID: 306458797
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:40:05+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-27T09:42:12+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Amplify Codegen is a JavaScript toolkit library for frontend and mobile developers building amplify applications. Packages are mainly used for frontend code generation including: This section should get you running with **Amplify Codegen**. You will need to set nodejs to a version less than v16 on your system. Developing locally also requires yarn. Start by Forking the main branch of amplify-codegen. $ git clone git@github.com:[username]/amplify-codegen.git $ cd amplify-codegen $ yarn setup-dev To generate model files in an Amplify app using the local version of codegen, run `amplify-dev codegen models` in an Amplify app. Before pushing code or sending a pull
+> No README excerpt captured. Use the upstream README link.
 
 ### README headings
 
@@ -34,15 +37,21 @@ This is repository-owner metadata, not an independently verified technical summa
 - Troubleshooting
 - Contributing
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+No selected README section excerpts were captured.
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 2,269,885 |
+| TypeScript | 2,283,530 |
 | JavaScript | 373,631 |
-| Shell | 42,904 |
+| Shell | 45,559 |
 | HTML | 4,108 |
 | Java | 1,640 |
 | Swift | 1,152 |
@@ -71,7 +80,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 58
 - Forks at capture: 64
 - Last updated: 2026-09-25T22:06:12Z
-- Last pushed: 2026-11-16T13:48:03Z
+- Last pushed: 2026-12-24T15:38:02Z
 - Topics: Not supplied
 
 ## Required manual review

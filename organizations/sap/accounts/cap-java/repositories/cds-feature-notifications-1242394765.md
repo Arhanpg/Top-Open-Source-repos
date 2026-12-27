@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T09:03:35+00:00
+- Captured: 2026-12-27T09:29:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -112,7 +112,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 1
 - Last updated: 2026-10-02T15:30:31Z
-- Last pushed: 2026-12-18T07:45:06Z
+- Last pushed: 2026-12-23T12:03:26Z
 - Topics: btp, cap, java, notifications, plugin
 
 ## Required manual review

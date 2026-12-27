@@ -6,8 +6,8 @@
 - Repository: [Azure/AI-Landing-Zones](https://github.com/Azure/AI-Landing-Zones)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/AI-Landing-Zones/blob/main/README.md)
-- README blob SHA: 8f6b686b6246dd548382b3097da8fcbbef5dd060
-- README bytes captured: 9633
+- README blob SHA: 33334847e00d65ab8bd997f3a4ae7e6b5c4a9cc5
+- README bytes captured: 9883
 - README truncated at capture limit: False
 - Repository ID: 954386495
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T11:10:16+00:00
+- Captured: 2026-12-27T11:21:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -65,7 +65,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 193,952 |
+| Python | 202,711 |
 | HTML | 2,252 |
 
 ## Build and dependency manifest paths
@@ -83,10 +83,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 367
+- Stars at capture: 369
 - Forks at capture: 199
-- Last updated: 2026-12-17T16:40:55Z
-- Last pushed: 2026-12-20T00:20:58Z
+- Last updated: 2026-12-24T08:00:08Z
+- Last pushed: 2026-12-27T00:22:05Z
 - Topics: Not supplied
 
 ## Required manual review

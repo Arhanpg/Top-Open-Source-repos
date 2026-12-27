@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-27T07:58:48+00:00'
-evidence_fingerprint: e094e80bcfb0706bfe977865e6c6ddfd9f6546159df585a61adafd748ed03138
+generated_at: '2026-12-27T13:08:04+00:00'
+evidence_fingerprint: 9cef950cb802907393835d5109f79a558d440a847e6c7722b0e439dfb2038e5c
 repository_metadata:
   company: SAP
   account: UI5
@@ -41,7 +41,14 @@ analysis:
   why_used: An open and modular toolchain to develop state of the art applications based on the UI5 framework
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - JavaScript
+    - HTML
+    - CSS
+    - TypeScript
+    - Shell
+    - Less
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies:
     - '@apidevtools/json-schema-ref-parser'
@@ -154,7 +161,14 @@ evidence_sources:
   blob_sha: b9c4e064a99164624c900a99eaec8021e56940b9
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    JavaScript: 6559707
+    HTML: 8114
+    CSS: 7574
+    TypeScript: 2333
+    Shell: 1722
+    Less: 637
+    Dockerfile: 192
 - type: Git tree
   status: captured
   sha: 6ad86130b08e0f82a7578091a55a1833554b8231

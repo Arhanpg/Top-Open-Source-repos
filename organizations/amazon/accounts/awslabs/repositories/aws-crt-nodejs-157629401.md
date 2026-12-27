@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T18:45:20+00:00
+- Captured: 2026-12-27T12:17:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,7 +88,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 43
 - Forks at capture: 32
 - Last updated: 2026-11-02T23:12:19Z
-- Last pushed: 2026-12-14T19:16:06Z
+- Last pushed: 2026-12-24T19:09:44Z
 - Topics: hacktoberfest
 
 ## Required manual review

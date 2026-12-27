@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-27T07:58:42+00:00
+- Generated: 2026-12-27T13:07:57+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Jupyter Notebook, Python, Bru, Dockerfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: PyYAML, boto3, generative-ai-hub-sdk, ipywidgets, json2html, matplotlib, numpy, pandas, python-dotenv, requests, rich, sap-ai-sdk-gen, tqdm
 - Build/package tools: pip requirements file
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: tutorials/ai-core-genaihub-evaluation-with-grounding/requirements.txt, tutorials/ai-core-genaihub-evaluation/requirements.txt, tutorials/ai-core-genaihub-evaluation-comprehensive/img/requirements.txt, tutorials/ai-core-genaihub-evaluation-with-grounding/img/requirements.txt, tutorials/ai-core-genaihub-evaluation/img/requirements.txt, tutorials/ai-core-genaihub-prompt-optimization/img/requirements.txt
 - Sampled source files: tutorials/ai-core-genaihub-sap-rpt-model-usage/img/SAP RPT-1 — Payment Transactions/data/generate_parquet.py, tutorials/ai-core-prior-labs-langgraph/agent-prior-labs.py, tutorials/ai-core-prior-labs-langgraph/payload_data.py, tutorials/ai-core-tensorflow-byod/files/infer/serve.py
 - Git tree state: captured
-- Evidence fingerprint: 515dba1b6b3d5b7f581b06e15dc6943d0ae92650980ff572ecfccf1e59a19f3f
+- Evidence fingerprint: fd0cf0e76b569dd16958e1f5edef1804319d8a8d578e5adf4004224932cf0c7d
 
 ## Unverified / unknown
 

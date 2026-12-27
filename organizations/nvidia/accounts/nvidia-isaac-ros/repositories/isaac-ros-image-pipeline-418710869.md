@@ -6,7 +6,9 @@
 - Repository: [NVIDIA-ISAAC-ROS/isaac_ros_image_pipeline](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_image_pipeline)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_image_pipeline/blob/main/README.md)
-- README blob SHA: 0a8e4ee2133a742e453abaf6aa45537ac2905a92
+- README blob SHA: c526e0b3891802d011c91f7a7e5d01d0143e5f86
+- README bytes captured: 12709
+- README truncated at capture limit: False
 - Repository ID: 418710869
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:46:02+00:00
+- Captured: 2026-12-27T10:40:14+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> NVIDIA-accelerated Image Pipeline. Isaac ROS Image Pipeline is a metapackage of functionality for image processing. Camera output often needs pre-processing to meet the input requirements of multiple different perception functions. This can include cropping, resizing, mirroring, correcting for lens distortion, and color space conversion. For stereo cameras, additional processing is required to produce disparity between left + right images and a point cloud for depth perception. This package is accelerated using the GPU and specialized hardware engines for image computation, replacing the CPU-based Considerable effort has been made to ensure that replacing `image_pipeline` with `isaac_ros_image_pipeline` on a Jetson or GPU
+> Isaac ROS Image Pipeline
 
 ### README headings
 
@@ -37,13 +39,21 @@ This is repository-owner metadata, not an independently verified technical summa
 - Packages
 - Latest
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Overview
+
+> Isaac ROS Image Pipeline
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| C++ | 417,107 |
+| C++ | 419,518 |
 | CMake | 35,847 |
 | Cuda | 26,428 |
 
@@ -67,10 +77,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 195
+- Stars at capture: 196
 - Forks at capture: 37
-- Last updated: 2026-11-08T19:25:51Z
-- Last pushed: 2026-11-18T06:57:06Z
+- Last updated: 2026-12-24T07:53:10Z
+- Last pushed: 2026-12-22T00:24:00Z
 - Topics: cv, gpu, image-processing, jetson, nvidia, ros, ros2, ros2-humble, stereo-vision
 
 ## Required manual review

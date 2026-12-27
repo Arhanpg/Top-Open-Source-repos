@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T06:52:57+00:00
+- Captured: 2026-12-27T12:28:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,9 +56,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 1,115,302 |
-| Shell | 15,393 |
-| Makefile | 4,460 |
+| Go | 1,129,003 |
+| Shell | 22,618 |
+| Makefile | 4,459 |
 | CMake | 4,325 |
 | Mustache | 3,908 |
 | Dockerfile | 745 |
@@ -83,10 +83,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 703
-- Forks at capture: 450
-- Last updated: 2026-12-01T16:31:30Z
-- Last pushed: 2026-12-10T20:31:16Z
+- Stars at capture: 701
+- Forks at capture: 452
+- Last updated: 2026-12-23T00:51:35Z
+- Last pushed: 2026-12-23T19:55:20Z
 - Topics: agic, aks, application-gateway, azure, go, ingress, ingress-controller, kubernetes
 
 ## Required manual review

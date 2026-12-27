@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T00:52:01+00:00
+- Captured: 2026-12-27T11:01:02+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,10 +72,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 77
-- Forks at capture: 59
-- Last updated: 2026-10-07T19:22:14Z
-- Last pushed: 2026-02-19T19:28:42Z
+- Stars at capture: 76
+- Forks at capture: 60
+- Last updated: 2026-12-07T02:06:37Z
+- Last pushed: 2026-12-22T12:08:40Z
 - Topics: printers, security, usb-devices
 
 ## Required manual review

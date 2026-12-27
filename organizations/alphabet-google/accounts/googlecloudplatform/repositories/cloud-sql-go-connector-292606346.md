@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T18:52:08+00:00
+- Captured: 2026-12-27T12:48:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,7 +76,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 820,233 |
+| Go | 822,712 |
 | Shell | 12,051 |
 
 ## Build and dependency manifest paths
@@ -100,9 +100,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 148
-- Forks at capture: 44
+- Forks at capture: 45
 - Last updated: 2026-12-16T14:36:53Z
-- Last pushed: 2026-12-18T22:55:23Z
+- Last pushed: 2026-12-25T03:00:42Z
 - Topics: cloudsql, go, golang, libraries
 
 ## Required manual review

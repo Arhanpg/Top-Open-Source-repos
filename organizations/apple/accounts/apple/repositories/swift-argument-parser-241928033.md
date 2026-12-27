@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T13:10:08+00:00
+- Captured: 2026-12-27T10:51:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -78,10 +78,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 3822
-- Forks at capture: 437
-- Last updated: 2026-12-04T20:52:56Z
-- Last pushed: 2026-11-30T16:39:58Z
+- Stars at capture: 3825
+- Forks at capture: 448
+- Last updated: 2026-12-25T22:09:44Z
+- Last pushed: 2026-12-23T17:44:00Z
 - Topics: cli, command-line, flag, option
 
 ## Required manual review

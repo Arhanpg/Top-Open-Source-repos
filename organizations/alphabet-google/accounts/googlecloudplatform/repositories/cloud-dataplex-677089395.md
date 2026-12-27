@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T12:00:53+00:00
+- Captured: 2026-12-27T12:19:25+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,7 +84,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 16
 - Forks at capture: 21
 - Last updated: 2026-12-17T16:47:14Z
-- Last pushed: 2026-12-19T16:03:42Z
+- Last pushed: 2026-12-26T16:03:35Z
 - Topics: google-cloud-dataplex
 
 ## Required manual review

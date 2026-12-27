@@ -6,7 +6,9 @@
 - Repository: [NVIDIA-ISAAC-ROS/isaac_ros_grasping](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_grasping)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_grasping/blob/main/README.md)
-- README blob SHA: 24b817ba3729078e4cdc246eac94a2a97139b98d
+- README blob SHA: 56d78d6260b0771fc4ea7396527004f99c14dd61
+- README bytes captured: 1779
+- README truncated at capture limit: False
 - Repository ID: 1440241745
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:45:59+00:00
+- Captured: 2026-12-27T10:35:25+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> NVIDIA-accelerated grasp generation from segmented point clouds. GraspGenX generates ranked grasp candidates from segmented point clouds using native C++/CUDA preprocessing and TensorRT inference. Its standalone quickstart builds CUDA point clouds from registered depth and object masks, runs inference, and displays the resulting gripper poses in RViz. Refer to the Isaac ROS Documentation to learn how to use this repository. * `isaac_ros_graspgenx` * Quickstart * Troubleshooting * API * `isaac_ros_graspgenx_interfaces` * `isaac_ros_graspgenx_models_install` * Using Hugging Face checkpoints Update 2026-11-16: Initial release of GraspGenX for single-object and batch grasp generation
+> GraspGenX generates ranked grasp
 
 ### README headings
 
@@ -34,6 +36,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Documentation
 - Packages
 - Latest
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Overview
+
+> GraspGenX generates ranked grasp
 
 ## GitHub language statistics
 
@@ -67,7 +77,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-11-18T06:50:47Z
-- Last pushed: 2026-11-18T06:57:05Z
+- Last pushed: 2026-12-22T00:23:59Z
 - Topics: Not supplied
 
 ## Required manual review

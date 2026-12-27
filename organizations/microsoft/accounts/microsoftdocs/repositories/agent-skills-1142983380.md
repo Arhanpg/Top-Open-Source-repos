@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T11:07:04+00:00
+- Captured: 2026-12-27T10:30:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -109,10 +109,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: CC-BY-4.0
-- Stars at capture: 844
-- Forks at capture: 135
-- Last updated: 2026-12-19T14:21:34Z
-- Last pushed: 2026-12-20T02:41:13Z
+- Stars at capture: 846
+- Forks at capture: 134
+- Last updated: 2026-12-27T05:10:35Z
+- Last pushed: 2026-12-27T02:34:54Z
 - Topics: agent, agent-skills, agentic-skills, agentskill, ai, ai-agents, ai-coding, azure, azure-functions, azure-kubernetes-service, azure-openai, azure-sql-database, azure-storage, azure-virtual-machine, claude-code, github-copilot, microsoft-learn, openai-codex, skills
 
 ## Required manual review

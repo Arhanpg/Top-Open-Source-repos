@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-27T08:14:01+00:00'
-evidence_fingerprint: 64511c4a536b92eb5dd7812b8a015f14e1d6cc944518b245f9d7aa121c751d90
+generated_at: '2026-12-27T13:23:16+00:00'
+evidence_fingerprint: ffe3631d6464ee58e73a4a084fc2d6ee8ae9a6c15228cba462f224401c358022
 repository_metadata:
   company: Amazon
   account: aws-ia
@@ -39,7 +39,10 @@ analysis:
     templates.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - HCL
+    - Makefile
+    - Shell
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools: []
@@ -78,7 +81,10 @@ evidence_sources:
   blob_sha: 5bb1d9794a6c59ea3f28764914d8fdd289a3215f
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    HCL: 11427
+    Makefile: 6024
+    Shell: 798
 - type: Git tree
   status: captured
   sha: 61c6d7e34849bc47e4a4539863dc89540f5f05ac

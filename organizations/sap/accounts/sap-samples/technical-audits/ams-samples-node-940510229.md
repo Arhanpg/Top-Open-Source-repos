@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-27T08:12:01+00:00
+- Generated: 2026-12-27T13:21:16+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: JavaScript, HTML, CAP CDS, Clean, CSS
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @cap-js/cds-test, @cap-js/sqlite, @sap/ams, @sap/ams-dev, @sap/cds, @sap/cds-dk, @sap/xsenv, @sap/xssec, @types/express, express, jest, supertest
 - Build/package tools: npm-compatible manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: ams-cap-nodejs-bookshop/package.json, ams-express-shopping/package.json
 - Sampled source files: ams-cap-nodejs-bookshop/srv/server.js, ams-express-shopping/server.js, ams-cap-nodejs-bookshop/jest.config.js, ams-cap-nodejs-bookshop/srv/apis.js
 - Git tree state: captured
-- Evidence fingerprint: 8de8c39efc76ca62374de595f31641d0ee6e06817a39914d15b822aa18aa9fd8
+- Evidence fingerprint: 574e21ab9fb09801e61e0444c97b1f532d8daf4a60be33b604a72ca13c8e3a8c
 
 ## Unverified / unknown
 

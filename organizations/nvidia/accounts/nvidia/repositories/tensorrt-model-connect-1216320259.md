@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/TensorRT-Model-Connect](https://github.com/NVIDIA/TensorRT-Model-Connect)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/TensorRT-Model-Connect/blob/main/README.md)
-- README blob SHA: 8e99917bc9902177afb20ab7fb4e813841722187
-- README bytes captured: 8898
+- README blob SHA: dd7248e9a7802498e0dc0cd813bfdaf6dbfe2c35
+- README bytes captured: 9093
 - README truncated at capture limit: False
 - Repository ID: 1216320259
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T19:35:16+00:00
+- Captured: 2026-12-27T12:36:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -63,10 +63,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 65,444,303 |
-| C++ | 48,237,753 |
+| Python | 69,830,040 |
+| C++ | 48,359,833 |
 | C | 1,754,567 |
-| CMake | 1,489,875 |
+| CMake | 1,497,145 |
 | Cuda | 715,771 |
 | JavaScript | 233,448 |
 | CSS | 45,241 |
@@ -93,10 +93,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 315
-- Forks at capture: 91
-- Last updated: 2026-12-18T07:38:29Z
-- Last pushed: 2026-12-20T03:06:08Z
+- Stars at capture: 319
+- Forks at capture: 93
+- Last updated: 2026-12-26T07:32:16Z
+- Last pushed: 2026-12-26T07:18:17Z
 - Topics: ai-agents, ai-native, cpp, huggingface, inference, pytorch
 
 ## Required manual review

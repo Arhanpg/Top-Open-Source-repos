@@ -6,8 +6,8 @@
 - Repository: [SAP-samples/commerce-cloud-erp-extensibility-samples](https://github.com/SAP-samples/commerce-cloud-erp-extensibility-samples)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP-samples/commerce-cloud-erp-extensibility-samples/blob/main/README.md)
-- README blob SHA: 0653e82f7dd4244d86a91c66a5f7ec8be550c9ea
-- README bytes captured: 3779
+- README blob SHA: 396e028587a6c28f1235a1ee63449d418d790d99
+- README bytes captured: 4146
 - README truncated at capture limit: False
 - Repository ID: 1216980144
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T06:49:40+00:00
+- Captured: 2026-12-27T10:31:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 2
+- Stars at capture: 3
 - Forks at capture: 2
-- Last updated: 2026-11-11T11:09:39Z
-- Last pushed: 2026-12-08T12:03:19Z
+- Last updated: 2026-12-25T12:54:49Z
+- Last pushed: 2026-12-24T08:05:22Z
 - Topics: commerce, extensibility, extensions, integration, sample, sample-code, sap-commerce, sap-commerce-cloud
 
 ## Required manual review

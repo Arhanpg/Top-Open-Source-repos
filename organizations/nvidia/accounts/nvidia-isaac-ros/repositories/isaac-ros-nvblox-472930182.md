@@ -6,7 +6,9 @@
 - Repository: [NVIDIA-ISAAC-ROS/isaac_ros_nvblox](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_nvblox)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_nvblox/blob/main/README.md)
-- README blob SHA: 373aced912394de78a0f1eb55c95cc73b3c9c127
+- README blob SHA: 80815c59883f9244a5768b6b7ef8efcfab84edc8
+- README bytes captured: 11157
+- README truncated at capture limit: False
 - Repository ID: 472930182
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:39:29+00:00
+- Captured: 2026-12-27T11:05:50+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Nvblox ROS 2 integration for local 3D scene reconstruction and mapping. Isaac ROS Nvblox contains ROS 2 packages for 3D reconstruction and cost maps for navigation. `isaac_ros_nvblox` processes depth and pose to reconstruct a 3D scene in real-time and outputs a 2D costmap for used in planning during navigation as a vision-based solution to avoid obstacles. `isaac_ros_nvblox` is designed to work with depth-cameras and/or 3D LiDAR. The package uses GPU acceleration to compute a 3D reconstruction and 2D costmaps using framework-independent C++ library. Above is a typical graph that uses `isaac_ros_nvblox`. Nvblox takes a depth image, a color image, and
+> Isaac ROS Nvblox contains
 
 ### README headings
 
@@ -36,15 +38,23 @@ This is repository-owner metadata, not an independently verified technical summa
 - Packages
 - Latest
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Overview
+
+> Isaac ROS Nvblox contains
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| C++ | 470,021 |
-| CMake | 39,516 |
-| Cuda | 36,548 |
+| C++ | 476,204 |
+| CMake | 40,478 |
+| Cuda | 36,732 |
 | Shell | 6,035 |
 | TypeScript | 5,045 |
 | GLSL | 3,958 |
@@ -69,10 +79,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 772
+- Stars at capture: 785
 - Forks at capture: 151
-- Last updated: 2026-11-17T07:29:28Z
-- Last pushed: 2026-11-18T06:57:15Z
+- Last updated: 2026-12-24T07:51:48Z
+- Last pushed: 2026-12-22T00:24:08Z
 - Topics: 3d-reconstruction, gpu, jetson, nvidia, robotics, ros, ros2-humble
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [google-gemini/gemini-api-cli](https://github.com/google-gemini/gemini-api-cli)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google-gemini/gemini-api-cli/blob/main/README.md)
-- README blob SHA: 1df0c0f91ac0f7a2143d59fe39706ec8e0387fb9
-- README bytes captured: 22130
+- README blob SHA: 0e241a17a39e58be9d4e3331078f8750a8d13207
+- README bytes captured: 10201
 - README truncated at capture limit: False
 - Repository ID: 1224715013
 - Evidence state: evidence captured; manual review pending
@@ -23,60 +23,38 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T08:47:43+00:00
+- Captured: 2026-12-27T09:23:12+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Run gemini-api --help to gemini-api models Install the latest release
+> **macOS and Linux** curl
 
 ### README headings
 
 - Gemini API CLI (`gemini-api`)
-- Why this CLI
+- What you can do
+- Built for agents, scripts, and CI
 - Installation
-- macOS and Linux
-- Windows (PowerShell)
-- Go install
-- Prebuilt binaries
 - Quick start
-- 1. Configure your API key
-- 2. Give your agent instructions
-- Pick agents and location interactively
-- Or name them: this project, or --global for every project
-- From a script or an agent: flags never prompt; preview with --dry-run first
-- 3. Put your agent to work
-- Command overview
-- Agent discovery and machine interface
-- Agent workflows
-- 1. Generate and edit creative assets
-- Generate an image and capture the written file path
-- Edit an existing image with -i / --input
-- Generate single-speaker or multi-speaker voiceovers
-- Generate background music and video
-- 2. Analyze documents and transcribe recordings
-- Analyze a PDF or compare multiple images
-- Evaluate yes/no, pick-one, or rating questions with calibrated probabilities
-- Transcribe audio or video (valid formats: md, text, json, srt)
-- 3. Launch and poll a background managed agent
-- 4. Choose the right model
-- View the curated offline model catalog grouped by capability
-- Query all live models available to your API key (--all auto-paginates across pages)
+- 1. Set your API key
+- Interactive setup (saves to your OS keychain, or config file if unavailable)
+- Or export a key for shells, agent subprocesses, and CI
+- 2. Try a few commands
+- Generate text
+- Synthesize a voiceover
+- Run a yes/no check with calibrated probabilities
+- 3. Add the skill to your coding agent
+- Documentation
+- Status and feedback
+- License
 
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Project overview: Command overview
+### Getting started and usage: Installation
 
-> Run gemini-api --help to
-
-### Features and capabilities: View the curated offline model catalog grouped by capability
-
-> gemini-api models
-
-### Getting started and usage: Go install
-
-> Install the latest release
+> **macOS and Linux** curl
 
 ## GitHub language statistics
 
@@ -110,10 +88,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 5470
-- Forks at capture: 392
-- Last updated: 2026-12-20T06:47:09Z
-- Last pushed: 2026-12-18T19:11:10Z
+- Stars at capture: 5904
+- Forks at capture: 435
+- Last updated: 2026-12-27T07:20:19Z
+- Last pushed: 2026-12-23T20:38:21Z
 - Topics: gemini, gemini-api
 
 ## Required manual review

@@ -6,7 +6,9 @@
 - Repository: [NVIDIA-ISAAC-ROS/isaac_ros_jetson](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_jetson)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_jetson/blob/main/README.md)
-- README blob SHA: bab559e65d806b99c08e5dc06c7461e5bc4ccd68
+- README blob SHA: 34d9929b324a0520dd33884bf15910e8f32360c6
+- README bytes captured: 4067
+- README truncated at capture limit: False
 - Repository ID: 808389872
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:46:06+00:00
+- Captured: 2026-12-27T10:49:01+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Isaac ROS Jetson Isaac ROS Jetson simplifies the process of monitoring and managing NVIDIA Jetson, empowering developers to optimize performance, ensure system stability, and streamline development workflows for ROS 2. It provides a variety of functionalities to monitor and manage the Jetson device’s performance, temperature, power usage, and more. The Isaac ROS Jetson Stats package wraps the output from the jetson_stats package and publishes a diagnostic message with the status of your device. It remaps all board statuses to the desired format for more accessible analysis and monitoring. The package provides the following features: : * System Monitoring * Fan
+> Isaac ROS Jetson simplifies
 
 ### README headings
 
@@ -38,13 +40,21 @@ This is repository-owner metadata, not an independently verified technical summa
 - Packages
 - Latest
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Overview
+
+> Isaac ROS Jetson simplifies
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Python | 33,325 |
+| Python | 37,133 |
 | CMake | 1,828 |
 
 ## Build and dependency manifest paths
@@ -64,9 +74,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 37
-- Forks at capture: 7
+- Forks at capture: 6
 - Last updated: 2026-11-17T11:28:31Z
-- Last pushed: 2026-11-18T06:57:09Z
+- Last pushed: 2026-12-22T00:24:03Z
 - Topics: gpu, jetson, nvidia, ros, ros2, ros2-humble
 
 ## Required manual review

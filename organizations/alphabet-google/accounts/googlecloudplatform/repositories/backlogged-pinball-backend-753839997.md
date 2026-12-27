@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/backlogged-pinball-backend](https://github.com/GoogleCloudPlatform/backlogged-pinball-backend)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/backlogged-pinball-backend/blob/main/README.md)
-- README blob SHA: 822c9188a93ac26c02dddbe6237c25d4007fd7b9
-- README bytes captured: 312
+- README blob SHA: 1ba318ad6f4867349ae3853c6b38186522118b81
+- README bytes captured: 436
 - README truncated at capture limit: False
 - Repository ID: 753839997
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T01:23:30+00:00
+- Captured: 2026-12-27T11:16:02+00:00
 
 ### Short excerpt (up to 300 words)
 
-> This repository contains backend code and configuration for the Backlogged Pinball demo. **🧪 Preview:** This code is under active development and is not suitable for
+> This project is no
 
 ### README headings
 
@@ -39,9 +39,9 @@ This is repository-owner metadata, not an independently verified technical summa
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Introduction: Backlogged Pinball Backend Services
+### Project overview: Introduction
 
-> This repository contains backend code and configuration for the Backlogged Pinball demo. **🧪 Preview:** This code is under active development and is not suitable for
+> This project is no
 
 ## GitHub language statistics
 
@@ -76,14 +76,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 7
 - Forks at capture: 1
-- Last updated: 2026-06-30T16:45:38Z
-- Last pushed: 2026-06-24T03:08:53Z
+- Last updated: 2026-12-21T18:51:43Z
+- Last pushed: 2026-12-21T18:50:56Z
 - Topics: Not supplied
 
 ## Required manual review

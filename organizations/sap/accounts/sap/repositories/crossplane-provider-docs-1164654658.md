@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T12:12:20+00:00
+- Captured: 2026-12-27T12:31:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -96,7 +96,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 6
 - Last updated: 2026-10-26T08:19:20Z
-- Last pushed: 2026-12-19T07:01:15Z
+- Last pushed: 2026-12-27T07:01:11Z
 - Topics: cloud-native, control-plane, crossplane, documentation, getting-started, infrastructure-as-code, infrastructure-as-data, open-source
 
 ## Required manual review

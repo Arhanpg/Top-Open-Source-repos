@@ -6,8 +6,8 @@
 - Repository: [PaddlePaddle/PaddleScience](https://github.com/PaddlePaddle/PaddleScience)
 - Default branch: develop
 - README: [Open upstream README](https://github.com/PaddlePaddle/PaddleScience/blob/develop/README.md)
-- README blob SHA: ce8914fa9ab9680e7bff5cb89eaffe9e6371efd2
-- README bytes captured: 39301
+- README blob SHA: fadfc38e97497620e9c404f24e2cfbb502632d09
+- README bytes captured: 43558
 - README truncated at capture limit: False
 - Repository ID: 426046572
 - Evidence state: evidence captured; manual review pending
@@ -23,38 +23,48 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T09:34:23+00:00
+- Captured: 2026-12-27T09:59:36+00:00
 
 ### Short excerpt (up to 300 words)
 
-> python -m pip install
+> *基于 PaddlePaddle 开发* 如果上述方式不可用，将仓库路径加入当前终端的 PYTHONPATH，再安装依赖。新开终端后，重新设置 PYTHONPATH： cd
 
 ### README headings
 
-- PaddleScience
-- 👀简介
-- ✨特性
-- 📝案例列表
-- 🕘最近更新
-- 🚀安装使用
-- 安装 PaddlePaddle
-- 安装 PaddleScience
-- ⚡️快速开始
-- 🎈生态工具
-- 💬支持与建议
-- 👫开源共建
-- 🎯共创计划
-- ❤️致谢
-- 🤝合作单位
-- 📜开源协议
+- 简介
+- 核心特性
+- 安装与快速开始
+- 1. 创建 Python 3.12 环境
+- 2. 安装 PaddlePaddle
+- 3. 安装 PaddleScience
+- 如果 GitHub 访问较慢，使用 Gitee 镜像
+- git clone -b develop https://gitee.com/paddlepaddle/PaddleScience.git
+- 稳定版
+- 每日构建版（nightly build）
+- uv pip install https://paddle-qa.bj.bcebos.com/PaddleScience/whl/latest/dist/paddlesci-0.0.0-py3-none-any.whl --default-index https://pypi.tuna.tsinghua.edu.cn/simple
+- $env:PYTHONPATH="$env:PYTHONPATH;$PWD"    # Windows PowerShell
+- 4. 验证安装与运行示例
+- 验证基础功能
+- 运行快速开始示例（需源码目录）
+- 最近更新
+- 案例列表
+- 生态工具
+- 支持与建议
+- 致谢
+- 合作单位
+- 开源协议
 
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Getting started and usage: install paddlesci with editable mode
+### Project overview: Introduction
 
-> python -m pip install
+> *基于 PaddlePaddle 开发*
+
+### Getting started and usage: uv pip install https://paddle-qa.bj.bcebos.com/PaddleScience/whl/latest/dist/paddlesci-0.0.0-py3-none-any.whl --default-index https://pypi.tuna.tsinghua.edu.cn/simple
+
+> 如果上述方式不可用，将仓库路径加入当前终端的 PYTHONPATH，再安装依赖。新开终端后，重新设置 PYTHONPATH： cd
 
 ## GitHub language statistics
 
@@ -62,10 +72,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 4,813,743 |
+| Python | 6,715,850 |
 | Jupyter Notebook | 456,501 |
 | Cuda | 64,420 |
-| Shell | 30,672 |
+| Shell | 35,672 |
 | C | 20,108 |
 | Dockerfile | 3,837 |
 | Cython | 3,099 |
@@ -76,10 +86,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - pyproject.toml (capture: captured)
 - requirements.txt (capture: captured) — dependency clues: colorlog, einops, h5py, hydra-core, imageio, matplotlib, meshio, numpy, psutil, pydantic, pyevtk, pyyaml, requests, scikit-learn, scikit-optimize, scipy, seaborn, sympy, tqdm, typing-extensions
-- setup.py (capture: captured)
 - docker/Dockerfile (capture: captured)
-- docs/requirements.txt (capture: captured) — dependency clues: Jinja2, matplotlib, mike, mkdocs, mkdocs-autorefs, mkdocs-git-revision-date-localized-plugin, mkdocs-glightbox, mkdocs-include-markdown-plugin, mkdocs-material, mkdocs-material-extensions, mkdocs-static-i18n, mkdocs-video, mkdocstrings, mkdocstrings-python, numpy, pymdown-extensions, pyyaml, scipy, sympy
+- docs/requirements.txt (capture: captured) — dependency clues: Jinja2, matplotlib, mike, mkdocs, mkdocs-autorefs, mkdocs-git-revision-date-localized-plugin, mkdocs-glightbox, mkdocs-include-markdown-plugin, mkdocs-material, mkdocs-material-extensions, mkdocs-static-i18n, mkdocs-video, mkdocstrings, mkdocstrings-python, numpy, pymdown-extensions, pyyaml, scipy, sympy, zensical
 - examples/amgnet/requirements.txt (capture: captured) — dependency clues: matplotlib, pyamg, scipy
+- examples/aurora/requirements.txt (capture: captured) — dependency clues: netCDF4, numcodecs, xarray
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -92,8 +102,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 455
 - Forks at capture: 249
-- Last updated: 2026-12-14T06:02:57Z
-- Last pushed: 2026-12-15T03:55:42Z
+- Last updated: 2026-12-26T04:08:40Z
+- Last pushed: 2026-12-26T03:40:46Z
 - Topics: ai4science, deep-learning, machine-learning, operator-learning, paddlepaddle, self-supervised-learning, supervised-learning
 
 ## Required manual review

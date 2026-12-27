@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-27T08:17:45+00:00
+- Generated: 2026-12-27T13:26:59+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: HCL
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: d7cf7e8a7fae858a139b7a8c071c88cbdce82def0d79e75c5afc05efbe8c4599
+- Evidence fingerprint: eadac982adc2294cebaee3a69dc4eed34e50b227f4d5aa15d2aa616bc70e9aec
 
 ## Unverified / unknown
 

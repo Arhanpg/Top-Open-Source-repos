@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-27T08:11:29+00:00'
-evidence_fingerprint: 41a6ee967cdea13dbce7f568cf50bf08ff9a81a7b3c309d8f5ad3e8e422efdb5
+generated_at: '2026-12-27T13:20:44+00:00'
+evidence_fingerprint: 0965abcbb2a4b76eb3aacccace8c89822134cc660bc2ee2ff37cd0ec05752483
 repository_metadata:
   company: SAP
   account: capire
@@ -42,7 +42,11 @@ analysis:
     Model (CAP).
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - JavaScript
+    - CAP CDS
+    - HTML
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies:
     - '@cap-js/attachments'
@@ -99,7 +103,11 @@ evidence_sources:
   blob_sha: 85644d2818cff5b96b9708600ccd576555c7e93c
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    JavaScript: 36097
+    CAP CDS: 10567
+    HTML: 4967
+    Dockerfile: 548
 - type: Git tree
   status: captured
   sha: b668973802f5dcf2ebe44389dc6c7b4a5e3c85d8

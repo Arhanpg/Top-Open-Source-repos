@@ -6,7 +6,9 @@
 - Repository: [NVIDIA-ISAAC-ROS/isaac_ros_nitros](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_nitros)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_nitros/blob/main/README.md)
-- README blob SHA: 1929723dc9ce71b7420387bdbda43252d72d67b3
+- README blob SHA: fe06edd10c504a747e97ac4bd7917404d00b12e2
+- README bytes captured: 2133
+- README truncated at capture limit: False
 - Repository ID: 509291469
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:39:21+00:00
+- Captured: 2026-12-27T11:01:37+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> NVIDIA Isaac Transport for ROS package for hardware-acceleration friendly movement of messages. **NITROS is deprecated.** Isaac ROS nodes now use ROS 2 messages with `rosidl::Buffer` fields and the CUDA buffer backend, which are native ROS 2 Lyrical features. NITROS type adaptation and negotiation, Managed NITROS, CUDA with NITROS, PyNITROS, and the NITROS Bridge APIs will be removed in a future Isaac ROS release. Node-level compatibility is maintained, but applications that call NITROS APIs directly require source-level migration. Refer to guide, and rosidl::Buffer and Buffer Backends for the replacement architecture. packages that distribute NVIDIA’s precompiled SDKs to other Isaac ROS repositories,
+> **NITROS is deprecated.** Isaac
 
 ### README headings
 
@@ -35,14 +37,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Packages
 - Latest
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Overview
+
+> **NITROS is deprecated.** Isaac
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| C++ | 802,705 |
-| CMake | 24,465 |
+| C++ | 780,563 |
+| CMake | 23,761 |
 | C | 7,214 |
 | Shell | 494 |
 
@@ -64,10 +74,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 224
-- Forks at capture: 54
-- Last updated: 2026-11-17T02:44:36Z
-- Last pushed: 2026-11-18T06:57:13Z
+- Stars at capture: 227
+- Forks at capture: 52
+- Last updated: 2026-12-26T22:33:42Z
+- Last pushed: 2026-12-22T00:24:06Z
 - Topics: gpu, hardware-acceleration, jetson, nvidia, ros, ros2-humble
 
 ## Required manual review

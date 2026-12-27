@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T06:04:27+00:00
+- Captured: 2026-12-27T09:47:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -85,7 +85,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 9
 - Forks at capture: 5
 - Last updated: 2026-08-02T12:43:07Z
-- Last pushed: 2026-12-13T00:45:00Z
+- Last pushed: 2026-12-27T01:38:47Z
 - Topics: github-actions, sap-ai-core
 
 ## Required manual review

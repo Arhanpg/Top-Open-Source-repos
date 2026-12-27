@@ -6,8 +6,8 @@
 - Repository: [cap-js/notifications](https://github.com/cap-js/notifications)
 - Default branch: main
 - README: [Open upstream README](https://github.com/cap-js/notifications/blob/main/README.md)
-- README blob SHA: 5e901732b518537455702ad0f51f5013b1c88c37
-- README bytes captured: 28726
+- README blob SHA: 92b7ae1492daa44035d1e2295183e79f7c9d2663
+- README bytes captured: 29079
 - README truncated at capture limit: False
 - Repository ID: 665872643
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T10:46:40+00:00
+- Captured: 2026-12-27T11:14:25+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -99,7 +99,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 21
 - Forks at capture: 8
 - Last updated: 2026-10-29T12:43:06Z
-- Last pushed: 2026-12-18T13:19:07Z
+- Last pushed: 2026-12-23T10:16:15Z
 - Topics: alert-notifications, cap, cds, nodejs, notifications, plugin, sap-btp, sap-cap
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T08:59:23+00:00
+- Captured: 2026-12-27T09:03:59+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,8 +68,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 3,075,890 |
-| TypeScript | 2,241,294 |
+| Python | 3,109,096 |
+| TypeScript | 2,235,623 |
 | Shell | 23,116 |
 | PowerShell | 12,969 |
 | HTML | 8,950 |
@@ -98,8 +98,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 92
 - Forks at capture: 93
-- Last updated: 2026-12-10T12:37:21Z
-- Last pushed: 2026-12-17T02:14:01Z
+- Last updated: 2026-12-22T15:03:43Z
+- Last pushed: 2026-12-24T18:23:43Z
 - Topics: automation, aws, mgn, migration
 
 ## Required manual review

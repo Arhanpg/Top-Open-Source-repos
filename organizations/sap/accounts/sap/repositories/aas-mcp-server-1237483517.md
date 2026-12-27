@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T08:35:27+00:00
+- Captured: 2026-12-27T09:10:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -112,10 +112,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 10
+- Stars at capture: 9
 - Forks at capture: 8
-- Last updated: 2026-12-07T10:10:45Z
-- Last pushed: 2026-12-19T14:09:20Z
+- Last updated: 2026-12-21T17:53:37Z
+- Last pushed: 2026-12-23T18:39:28Z
 - Topics: aas, ai-agent, asset-administration-shell, digital-twin, idta, industry-4-0, llm, mcp, model-context-protocol, openapi, python, sap-bnac
 
 ## Required manual review

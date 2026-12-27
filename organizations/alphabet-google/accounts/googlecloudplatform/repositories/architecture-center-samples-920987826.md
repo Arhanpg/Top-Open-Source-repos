@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T10:39:53+00:00
+- Captured: 2026-12-27T11:07:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,7 +55,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Python | 483,063 |
 | Shell | 474,028 |
 | HCL | 267,394 |
-| PLSQL | 128,697 |
+| PLSQL | 196,881 |
 | Makefile | 61,484 |
 | Dockerfile | 3,266 |
 | PowerShell | 937 |
@@ -80,10 +80,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 13
-- Forks at capture: 11
-- Last updated: 2026-11-07T13:39:01Z
-- Last pushed: 2026-12-19T00:16:49Z
+- Stars at capture: 14
+- Forks at capture: 12
+- Last updated: 2026-12-20T12:08:17Z
+- Last pushed: 2026-12-21T21:43:23Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [Tencent/TencentYuanbaoSearch](https://github.com/Tencent/TencentYuanbaoSearch)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Tencent/TencentYuanbaoSearch/blob/main/README.md)
-- README blob SHA: 34f24f3d76c483b44a90c3f9e5ad80e1ac135e5e
-- README bytes captured: 35752
+- README blob SHA: 803f907d0cd4d554333c6cacea2d9ab7953b9bf0
+- README bytes captured: 35751
 - README truncated at capture limit: False
 - Repository ID: 1492157139
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T11:44:04+00:00
+- Captured: 2026-12-27T12:02:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -93,10 +93,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 2
-- Forks at capture: 0
-- Last updated: 2026-12-19T09:25:08Z
-- Last pushed: 2026-12-17T13:39:22Z
+- Stars at capture: 111
+- Forks at capture: 3
+- Last updated: 2026-12-26T16:12:23Z
+- Last pushed: 2026-12-21T12:54:41Z
 - Topics: Not supplied
 
 ## Required manual review

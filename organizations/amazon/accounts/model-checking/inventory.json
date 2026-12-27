@@ -62,23 +62,83 @@
       "open_issues": 2,
       "topics": [],
       "last_seen_scan_id": "2026-12-27T07:42:38+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/model-checking/cbmc-proof-debugger/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "bd3ed207a8e168d0491c3a8ef65ce9268f36d550",
+      "readme_excerpt": "See CONTRIBUTING for more",
+      "readme_headings": [
+        "CBMC Proof Debugger",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 1928,
+      "languages_bytes": {
+        "TypeScript": 105945,
+        "Makefile": 506
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "Makefile",
+          "sha": "2e76536b8b7ad6dd4bc126264fbdd1dca08da145",
+          "size": 506,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "package.json",
+          "sha": "1fd6a7feef51562caf65223ce0f90dcb5d401512",
+          "size": 4086,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@types/glob",
+            "@types/mocha",
+            "@types/node",
+            "@types/vscode",
+            "@typescript-eslint/eslint-plugin",
+            "@typescript-eslint/parser",
+            "@vscode/debugadapter",
+            "@vscode/debugprotocol",
+            "@vscode/test-electron",
+            "@vscode/vsce",
+            "await-notify",
+            "console",
+            "eslint",
+            "glob",
+            "mocha",
+            "typescript",
+            "typescript-formatter"
+          ]
+        },
+        {
+          "path": "demo/Makefile",
+          "sha": "75ec2d9053d2315413cffa1348affb19db8cd22b",
+          "size": 1432,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "docs/Makefile",
+          "sha": "251aafc51b593e08d428d3ea88e5358f3424399e",
+          "size": 74,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-20T08:51:43+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-27T09:26:48+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -368,23 +428,165 @@
         "verification"
       ],
       "last_seen_scan_id": "2026-12-27T07:42:38+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/model-checking/kani/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "d65d12aae43576a16bd66bec87d0e4a1eecc75a8",
+      "readme_excerpt": "The Kani Rust Verifier To install the latest See SECURITY for more",
+      "readme_headings": [
+        "Installation",
+        "How to use Kani",
+        "GitHub Action",
+        "Citing Kani",
+        "Security",
+        "Contributing",
+        "License",
+        "Kani",
+        "Rust"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "The Kani Rust Verifier"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Installation",
+          "excerpt": "To install the latest"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See SECURITY for more"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 4788,
+      "languages_bytes": {
+        "Rust": 6314634,
+        "Shell": 235494,
+        "Python": 170468,
+        "C": 9415,
+        "C++": 1434
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "Cargo.toml",
+          "sha": "7dec6a42f8ec927980ac575e174a87db88c58ecb",
+          "size": 2132,
+          "content_status": "captured",
+          "dependency_hints": [
+            "anyhow",
+            "home",
+            "os_info"
+          ]
+        },
+        {
+          "path": "cprover_bindings/Cargo.toml",
+          "sha": "d95f177b9956c418f6f2ca72617ef98d191d589c",
+          "size": 525,
+          "content_status": "captured",
+          "dependency_hints": [
+            "linear-map",
+            "memuse",
+            "num",
+            "num-traits",
+            "rustc-hash",
+            "serde",
+            "serde_test",
+            "string-interner",
+            "tracing"
+          ]
+        },
+        {
+          "path": "kani-compiler/Cargo.toml",
+          "sha": "9a365dda8844bc606591dc98f294ba5eb711b2d6",
+          "size": 1317,
+          "content_status": "captured",
+          "dependency_hints": [
+            "cbmc",
+            "charon",
+            "clap",
+            "indexmap",
+            "itertools",
+            "kani_metadata",
+            "lazy_static",
+            "num",
+            "quote",
+            "regex",
+            "serde",
+            "serde_json",
+            "sha1-checked",
+            "strum",
+            "strum_macros",
+            "syn",
+            "tracing",
+            "tracing-subscriber",
+            "tracing-tree"
+          ]
+        },
+        {
+          "path": "kani-driver/Cargo.toml",
+          "sha": "26c03dd1401bd8ce047cd6d696a0c3cc72f290ae",
+          "size": 1904,
+          "content_status": "captured",
+          "dependency_hints": [
+            "anyhow",
+            "cargo_metadata",
+            "clap",
+            "comfy-table",
+            "console",
+            "indicatif",
+            "kani_metadata",
+            "once_cell",
+            "pathdiff",
+            "rayon",
+            "regex",
+            "rustc-demangle",
+            "serde",
+            "serde_json",
+            "sha2",
+            "strum",
+            "strum_macros",
+            "tempfile",
+            "time",
+            "to_markdown_table",
+            "tokio",
+            "toml",
+            "tracing",
+            "tracing-subscriber",
+            "which"
+          ]
+        },
+        {
+          "path": "kani_metadata/Cargo.toml",
+          "sha": "83cc9883d97661ad8a355569194a617855b8f5f5",
+          "size": 557,
+          "content_status": "captured",
+          "dependency_hints": [
+            "cbmc",
+            "clap",
+            "serde",
+            "strum",
+            "strum_macros",
+            "tracing"
+          ]
+        },
+        {
+          "path": "scripts/pyproject.toml",
+          "sha": "584156e5eee45789cc2885e984c4b6c638182438",
+          "size": 225,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-20T09:00:36+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-27T09:35:36+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -570,23 +772,110 @@
       "open_issues": 18,
       "topics": [],
       "last_seen_scan_id": "2026-12-27T07:42:38+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/model-checking/kani-vscode-extension/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "3f742d204aa377e6ade831a0fd17a93b6881b1c1",
+      "readme_excerpt": "Automatically indexes and shows 1. Open a Rust Visual Studio Code 1.50 See SECURITY for more",
+      "readme_headings": [
+        "Kani Visual Studio Code Extension",
+        "Usage",
+        "Features",
+        "Requirements",
+        "Extension Settings",
+        "Installation",
+        "Troubleshooting",
+        "Security",
+        "License",
+        "Code of conduct"
+      ],
+      "readme_sections": [
+        {
+          "category": "Features and capabilities",
+          "heading": "Features",
+          "excerpt": "Automatically indexes and shows"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Usage",
+          "excerpt": "1. Open a Rust"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Requirements",
+          "excerpt": "Visual Studio Code 1.50"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See SECURITY for more"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 3482,
+      "languages_bytes": {
+        "TypeScript": 115263,
+        "JavaScript": 7205,
+        "Python": 4759,
+        "Rust": 3051,
+        "Shell": 2039,
+        "Makefile": 252
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "makefile",
+          "sha": "19dba58f8788fa9f79a52b9c2528bf22da6adfe3",
+          "size": 252,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "package.json",
+          "sha": "06271a0bfc223b69fd64f0bc27c70458f79d5bec",
+          "size": 3354,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@types/emscripten",
+            "@types/mocha",
+            "@types/node",
+            "@types/vscode",
+            "@typescript-eslint/eslint-plugin",
+            "@typescript-eslint/parser",
+            "@vscode/test-electron",
+            "esbuild",
+            "eslint",
+            "eslint-config-love",
+            "eslint-config-prettier",
+            "eslint-import-resolver-typescript",
+            "eslint-plugin-header",
+            "eslint-plugin-import",
+            "eslint-plugin-n",
+            "eslint-plugin-no-null",
+            "eslint-plugin-prettier",
+            "eslint-plugin-promise",
+            "glob",
+            "mocha",
+            "prettier",
+            "readline",
+            "toml",
+            "typescript",
+            "web-tree-sitter"
+          ]
+        },
+        {
+          "path": "resources/test-crates/simple-test/Cargo.toml",
+          "sha": "faf0c68afc3dc4c0393c302e3dd45b0f9d493b09",
+          "size": 256,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-20T08:31:35+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-27T09:05:47+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -667,23 +956,107 @@
       "open_issues": 210,
       "topics": [],
       "last_seen_scan_id": "2026-12-27T07:42:38+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/model-checking/verify-rust-std/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "3987760dee80b04d068a29729974622fd402eaae",
+      "readme_excerpt": "See SECURITY for more",
+      "readme_headings": [
+        "Rust standard library verification",
+        "Citing this project",
+        "Contact",
+        "Security",
+        "License",
+        "Kani",
+        "ESBMC",
+        "Flux",
+        "VeriFast",
+        "KMIR",
+        "Rust",
+        "Introducing a New Tool"
+      ],
+      "readme_sections": [
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See SECURITY for more"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 11542,
+      "languages_bytes": {
+        "Rust": 44146544,
+        "C": 1157335,
+        "Python": 230360,
+        "Shell": 80366,
+        "Assembly": 69549,
+        "Dockerfile": 24104,
+        "Julia": 4196
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "library/Cargo.toml",
+          "sha": "788c990c163440c389f4891cc0b3fa521ba79ad4",
+          "size": 3070,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "testable-simd-models/Cargo.toml",
+          "sha": "6e2116fec82e0450947d29394973b3bec5239ae2",
+          "size": 394,
+          "content_status": "captured",
+          "dependency_hints": [
+            "pastey",
+            "rand"
+          ]
+        },
+        {
+          "path": "doc/mdbook-metrics/Cargo.toml",
+          "sha": "984c9b09a4e64522081dd1f67ad82d844d074cc5",
+          "size": 170,
+          "content_status": "captured",
+          "dependency_hints": [
+            "mdbook",
+            "mdbook-linkcheck",
+            "serde_json"
+          ]
+        },
+        {
+          "path": "library/alloc/Cargo.toml",
+          "sha": "69e9da4eee3bcb3c48a627b3b130bfe9871cbf7d",
+          "size": 986,
+          "content_status": "captured",
+          "dependency_hints": [
+            "compiler_builtins",
+            "core",
+            "safety"
+          ]
+        },
+        {
+          "path": "library/alloctests/Cargo.toml",
+          "sha": "791b8ecbafce35087b3c1d8273332ffc821e8d62",
+          "size": 957,
+          "content_status": "captured",
+          "dependency_hints": [
+            "rand",
+            "rand_xorshift"
+          ]
+        },
+        {
+          "path": "library/compiler-builtins/Cargo.toml",
+          "sha": "2091b3aa0f2fc28b1d4c2ddcfc3bf8678f858d12",
+          "size": 2641,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-20T08:42:04+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-27T09:16:47+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -701,6 +1074,6 @@
   "refresh_in_progress": false,
   "repository_count": 11,
   "retrieved_at": "2026-12-27T07:42:42+00:00",
-  "enrichment_cursor": "model-checking/kani-verifier-blog",
-  "last_enrichment_run_at": "2026-12-20T09:09:36+00:00"
+  "enrichment_cursor": "model-checking/kani",
+  "last_enrichment_run_at": "2026-12-27T09:35:36+00:00"
 }

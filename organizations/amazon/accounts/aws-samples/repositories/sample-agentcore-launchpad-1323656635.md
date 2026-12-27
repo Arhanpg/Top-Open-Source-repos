@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-agentcore-launchpad](https://github.com/aws-samples/sample-agentcore-launchpad)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-agentcore-launchpad/blob/main/README.md)
-- README blob SHA: dbb36d7e3ec6ea0cd7b86fa8440ca90c51006b4b
-- README bytes captured: 17309
+- README blob SHA: 54579d96e7fac840821e475af55694d37ea23258
+- README bytes captured: 17500
 - README truncated at capture limit: False
 - Repository ID: 1323656635
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T10:27:41+00:00
+- Captured: 2026-12-27T11:12:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,9 +75,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 16,714,906 |
-| TypeScript | 10,035,509 |
-| CSS | 661,694 |
+| Python | 17,303,228 |
+| TypeScript | 10,242,249 |
+| CSS | 665,298 |
 | JavaScript | 218,249 |
 | Go Template | 180,337 |
 | HTML | 99,251 |
@@ -105,10 +105,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 30
+- Stars at capture: 31
 - Forks at capture: 16
-- Last updated: 2026-12-17T07:50:41Z
-- Last pushed: 2026-12-20T06:03:07Z
+- Last updated: 2026-12-21T12:44:32Z
+- Last pushed: 2026-12-24T03:26:23Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,7 +6,9 @@
 - Repository: [NVIDIA-ISAAC-ROS/isaac_ros_cumotion](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_cumotion)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_cumotion/blob/main/README.md)
-- README blob SHA: dbf2c59119983f755b0709189aeab908b98f5107
+- README blob SHA: cae003c1881026169934ddb854c6d41b84ed1780
+- README bytes captured: 7355
+- README truncated at capture limit: False
 - Repository ID: 808388964
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:32:15+00:00
+- Captured: 2026-12-27T10:01:00+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> NVIDIA accelerated packages for arm motion planning and control Isaac ROS cuMotion provides CUDA-accelerated manipulation capabilities for robots in ROS 2. It integrates cuMotion into MoveIt 2 to generate smooth, collision-free trajectories, and also exposes cuMotion inverse kinematics and trajectory generation capabilities through ROS 2 actions/services. Support is provided for segmenting and filtering the robot itself from the depth streams. The key advantages of using Isaac ROS cuMotion are: * **Improved cycle times:** cuMotion produces smooth, optimal-time trajectories in the presence of obstacles, generally reducing motion times compared to previous state-of-the-art planners. In cluttered environments and other challenging scenarios, cuMotion
+> Isaac ROS cuMotion provides
 
 ### README headings
 
@@ -35,14 +37,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Packages
 - Latest
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Overview
+
+> Isaac ROS cuMotion provides
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| C++ | 444,868 |
-| CMake | 21,867 |
+| C++ | 477,983 |
+| CMake | 22,485 |
 | Shell | 1,284 |
 
 ## Build and dependency manifest paths
@@ -65,10 +75,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 279
-- Forks at capture: 60
-- Last updated: 2026-11-17T07:20:15Z
-- Last pushed: 2026-11-18T06:56:57Z
+- Stars at capture: 277
+- Forks at capture: 59
+- Last updated: 2026-12-10T08:56:35Z
+- Last pushed: 2026-12-22T00:23:51Z
 - Topics: gpu, jetson, manipulation, motion-generation, motion-planning, moveit2, nvidia, ros, ros2, ros2-humble
 
 ## Required manual review

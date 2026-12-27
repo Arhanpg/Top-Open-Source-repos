@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-27T08:02:25+00:00
+- Generated: 2026-12-27T13:11:40+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: C, CMake, Python, Makefile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: CMake configuration
@@ -58,7 +58,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: Gen
 - Manifests: CMakeLists.txt, source/CMakeLists.txt, test/CMakeLists.txt, tools/CMakeLists.txt, source/portable/CMakeLists.txt, test/build-combination/CMakeLists.txt
 - Sampled source files: GenerateOriginalFiles.py, source/FreeRTOS_ARP.c, source/FreeRTOS_BitConfig.c, source/FreeRTOS_DHCP.c
 - Git tree state: captured
-- Evidence fingerprint: 0cf6796cdc5c4b68cc50c8e092965513c6b9df79ad5135d6e82d05aa59b69084
+- Evidence fingerprint: b8d298daeecf128570572772c40efd30a029b5087549a086fdb0f18bd5e41ac8
 
 ## Unverified / unknown
 

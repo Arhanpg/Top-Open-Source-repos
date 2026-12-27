@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T09:52:16+00:00
+- Captured: 2026-12-27T10:12:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -87,7 +87,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 27
 - Forks at capture: 21
 - Last updated: 2026-11-28T19:51:34Z
-- Last pushed: 2026-12-17T18:22:56Z
+- Last pushed: 2026-12-24T15:28:22Z
 - Topics: amplify, android, aws, aws-amplify
 
 ## Required manual review

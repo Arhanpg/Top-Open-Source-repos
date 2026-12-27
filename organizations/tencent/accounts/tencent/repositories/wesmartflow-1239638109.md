@@ -6,8 +6,8 @@
 - Repository: [Tencent/WeSmartFlow](https://github.com/Tencent/WeSmartFlow)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Tencent/WeSmartFlow/blob/main/README.md)
-- README blob SHA: b5e35d694cf13a8811e37bd342495344e937ae6d
-- README bytes captured: 21633
+- README blob SHA: dbdf70f7e9990f6c8066993e50868b6b6c9869dc
+- README bytes captured: 29807
 - README truncated at capture limit: False
 - Repository ID: 1239638109
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T19:13:45+00:00
+- Captured: 2026-12-27T12:34:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -33,34 +33,34 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - WeSmartFlow
 - 📮 Updates
+- 2026.12 · 2D/3D 确定性视频学习全面开放、全端体验打磨与 SM-2 记忆闭环
+- 2026.11 · 每日课程讲解视频、会讲东西的卡片配图
 - 2026.08.31 · 免费体验计划开启
-- 2026.08 · 探索模式升级：学习不再只发生在聊天框里
+- 🎬 2D/3D 视频学习 × 可修改的 Code2Video
+- 我们与通用 LLM / 生成式视频的本质区别
+- 技术流水线
+- 精品成片示例（2026.12 实拍更新）
+- 1. 真 3D 与 2D→3D 升维标杆（约 90–100 秒，Python 预验算 + 中英双语字幕，点击封面播放）
+- 2. 前沿 LLM 技术报告、量化绿皮书题解与经典 2D 原理（约 70–100 秒，点击封面播放）
 - 🌱 为什么做 WeSmartFlow
-- 🎒 现在你可以怎样学习
-- 1. 自由辅导：从一个问题开始
-- 2. 沉浸课程：把一个主题学完整
-- 3. 主题探索：走进一个为知识设计的世界
-- 已上线主题
-- 示例：魔法英语小镇
-- 4. 知识大脑：看见自己正在形成的理解
-- 🧠 核心能力
-- ReAct Agent 个性化辅导
-- Graph Memory 个人知识大脑
-- Multi-Agent 课程生成
-- HTML 知识卡片与 EduViz
-- WeClaw 微信助手接入
-- 🛠️ 给开发者
-- 把一个新学习世界接入探索模式
-- 发布你的课程
-- 🚀 快速开始
-- 环境要求
-- 1. 克隆项目
-- 2. 安装依赖
-- EduViz 浏览器检查、WeClaw 卡片截图需要浏览器内核
-- 目前有两个探索主题使用 Vite，需要各自安装一次依赖
-- 3. 配置模型与登录方式
-- 4. 启动前后端
-- 终端一：后端，默认端口 8080
+- 🎒 核心学习体验
+- 1. 自由辅导 & 视频学习：懂你的 1 对 1 导师
+- 2. 沉浸课程：系统掌握一个完整主题
+- 3. 发现广场：精品专题、每日热点与互动世界
+- 4. 知识大脑 & SM-2 智能刷题闭环
+- 🛠️ 系统架构与开发者生态
+- 把你的互动世界接入「发现」广场
+- 🚀 快速开始（零踩坑环境配置指南）
+- 环境依赖一览
+- 第 1 步：克隆仓库（含 Git LFS 资源）
+- 第 2 步：创建并激活环境，安装全量依赖
+- 1) 创建并激活 Conda 环境（Python 3.10 + Node 25 + ffmpeg/ffprobe + Python 依赖）
+- 确认当前使用的是 Conda 环境中的 Python 与 Node 24+（重要！避免混用系统旧版 Node）
+- 2) 安装前端依赖（必须带 --include=dev，后端需要其中的 acorn 与 eslint）
+- 3) 安装 Playwright Chromium 浏览器内核
+- macOS：
+- Ubuntu / Debian Linux（同时安装系统图形依赖与中文字体）：
+- python -m playwright install --with-deps chromium
 
 ## README section evidence excerpts
 
@@ -74,19 +74,19 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 2,681,247 |
-| Vue | 1,040,647 |
-| JavaScript | 133,555 |
-| CSS | 18,727 |
-| Shell | 3,105 |
-| HTML | 1,549 |
+| Python | 6,731,419 |
+| Vue | 1,327,224 |
+| JavaScript | 576,192 |
+| HTML | 19,489 |
+| CSS | 19,105 |
+| Shell | 5,434 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - backend/requirements.txt (capture: captured) — dependency clues: PyJWT, PyYAML, annotated-doc, annotated-types, anyio, arxiv, babel, bcrypt, certifi, cffi, chardet, charset-normalizer, click, courlan, cryptography, dashscope, dateparser, distro, fastapi, feedparser
-- frontend/package.json (capture: captured) — dependency clues: 3d-force-graph, @eslint/js, @stylistic/stylelint-plugin, @vitejs/plugin-vue, dompurify, eslint, eslint-config-prettier, eslint-plugin-vue, force-graph, globals, katex, marked, pdf-lib, pdfjs-dist, qrcode, stylelint, stylelint-config-recommended-vue, stylelint-config-standard, three, vite
+- frontend/package.json (capture: captured) — dependency clues: @eslint/js, @stylistic/stylelint-plugin, @vitejs/plugin-vue, acorn, dompurify, eslint, eslint-config-prettier, eslint-plugin-vue, globals, katex, marked, pdfjs-dist, qrcode, stylelint, stylelint-config-recommended-vue, stylelint-config-standard, three, vite, vue, vue-eslint-parser
 - examples/chemastry_lab/package.json (capture: captured) — dependency clues: vite
 - examples/dive_into_math_garden/package.json (capture: captured)
 - examples/English_clip_mate/package.json (capture: captured)
@@ -101,10 +101,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 1066
-- Forks at capture: 11
-- Last updated: 2026-11-23T02:05:16Z
-- Last pushed: 2026-10-27T07:28:33Z
+- Stars at capture: 1068
+- Forks at capture: 12
+- Last updated: 2026-12-26T03:19:31Z
+- Last pushed: 2026-12-23T12:30:27Z
 - Topics: Not supplied
 
 ## Required manual review

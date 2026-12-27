@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T06:34:53+00:00
+- Captured: 2026-12-27T10:38:02+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -119,10 +119,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 34
+- Stars at capture: 35
 - Forks at capture: 11
-- Last updated: 2026-11-18T16:17:07Z
-- Last pushed: 2026-12-09T17:09:24Z
+- Last updated: 2026-12-17T08:13:19Z
+- Last pushed: 2026-12-23T13:07:12Z
 - Topics: agent-platform, agents, amazon-bedrock, aws, bedrock-agentcore, cdk, claude, claude-agent-sdk, claude-code, mcp
 
 ## Required manual review

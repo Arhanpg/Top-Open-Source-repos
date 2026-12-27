@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/appengine-python-standard](https://github.com/GoogleCloudPlatform/appengine-python-standard)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/appengine-python-standard/blob/main/README.md)
-- README blob SHA: 0eebd1be77f4657749072f96699340024a38d5c4
-- README bytes captured: 2993
+- README blob SHA: cf0d5f2cea77b8dff1dab7c92973548ee7f3d5fe
+- README bytes captured: 3124
 - README truncated at capture limit: False
 - Repository ID: 327415728
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T13:05:53+00:00
+- Captured: 2026-12-27T10:59:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -49,7 +49,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 5,527,274 |
+| Python | 5,523,427 |
 | JavaScript | 18,466 |
 | HTML | 3,560 |
 
@@ -68,10 +68,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 85
+- Stars at capture: 86
 - Forks at capture: 64
-- Last updated: 2026-11-07T08:45:28Z
-- Last pushed: 2026-11-27T11:22:38Z
+- Last updated: 2026-12-16T21:05:53Z
+- Last pushed: 2026-12-23T06:06:06Z
 - Topics: Not supplied
 
 ## Required manual review

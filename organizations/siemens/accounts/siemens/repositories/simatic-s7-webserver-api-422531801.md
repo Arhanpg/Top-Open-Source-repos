@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T11:04:29+00:00
+- Captured: 2026-12-27T11:15:25+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -111,7 +111,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 198
 - Forks at capture: 33
 - Last updated: 2026-12-15T18:16:12Z
-- Last pushed: 2026-12-15T07:43:11Z
+- Last pushed: 2026-12-21T17:41:32Z
 - Topics: api, client-library, controller, dotnet, embedded, embedded-systems, factory-automation, json-api, jsonrpc2, plc, plcsim, s7-plc, siemens, siemens-s7, siemens-s7-1200, siemens-s7-plcs, simatic, sps
 
 ## Required manual review

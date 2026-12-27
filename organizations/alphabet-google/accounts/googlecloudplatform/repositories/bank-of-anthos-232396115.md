@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T11:00:53+00:00
+- Captured: 2026-12-27T11:20:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,15 +54,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 171,149 |
-| Python | 127,353 |
-| HCL | 63,503 |
+| Java | 179,933 |
+| Python | 127,355 |
+| HCL | 64,432 |
 | HTML | 54,082 |
-| Shell | 37,425 |
+| Shell | 37,779 |
 | CSS | 14,789 |
-| Dockerfile | 7,981 |
+| Dockerfile | 7,975 |
 | JavaScript | 6,378 |
-| Makefile | 4,307 |
+| Makefile | 4,319 |
 
 ## Build and dependency manifest paths
 
@@ -72,7 +72,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - pom.xml (capture: captured) — dependency clues: bank-of-anthos, jacoco-maven-plugin, jib-maven-plugin, maven-compiler-plugin
 - src/frontend/Dockerfile (capture: captured)
 - src/frontend/pyproject.toml (capture: captured) — dependency clues: cryptography, flask, google-auth, gunicorn, opentelemetry-exporter-gcp-trace, opentelemetry-instrumentation-flask, opentelemetry-instrumentation-jinja2, opentelemetry-instrumentation-requests, opentelemetry-propagator-gcp, opentelemetry-sdk, pyjwt, requests, urllib3
-- src/ledgermonolith/pom.xml (capture: captured) — dependency clues: guava, jackson-databind, jacoco-maven-plugin, java-jwt, jib-maven-plugin, junit-jupiter-engine, ledgermonolith, lettuce-core, libraries-bom, log4j-api, log4j-core, maven-checkstyle-plugin, maven-surefire-plugin, mockito-core, postgresql, spring-boot-maven-plugin, spring-boot-starter, spring-boot-starter-actuator, spring-boot-starter-data-jpa, spring-boot-starter-log4j2
+- src/ledgermonolith/pom.xml (capture: captured) — dependency clues: guava, jackson-databind, jacoco-maven-plugin, java-jwt, jib-maven-plugin, junit-jupiter-engine, ledgermonolith, libraries-bom, log4j-api, log4j-core, maven-checkstyle-plugin, maven-surefire-plugin, mockito-core, postgresql, spring-boot-maven-plugin, spring-boot-starter, spring-boot-starter-actuator, spring-boot-starter-data-jpa, spring-boot-starter-log4j2, spring-boot-starter-logging
 - src/loadgenerator/Dockerfile (capture: captured)
 
 - Manifest scan truncated by GitHub: False
@@ -84,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1484
-- Forks at capture: 914
-- Last updated: 2026-12-17T10:44:20Z
-- Last pushed: 2026-12-18T18:59:18Z
+- Stars at capture: 1485
+- Forks at capture: 915
+- Last updated: 2026-12-26T01:25:30Z
+- Last pushed: 2026-12-22T22:38:05Z
 - Topics: fsi, gcp, google-cloud, kubernetes, reference-architecture, sample-app, samples
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/BQ-OTEL-Exporter](https://github.com/GoogleCloudPlatform/BQ-OTEL-Exporter)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/BQ-OTEL-Exporter/blob/main/README.md)
-- README blob SHA: 8615225dd5f3094fec8b559633caf79cf61f292a
-- README bytes captured: 118471
+- README blob SHA: 01e9c2fa6e2102eb4178c0be5448d5c79231f30b
+- README bytes captured: 138588
 - README truncated at capture limit: False
 - Repository ID: 1438789232
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T11:20:17+00:00
+- Captured: 2026-12-27T11:49:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -35,6 +35,9 @@ This is repository-owner metadata, not an independently verified technical summa
 - Configuration
 - Structural limits
 - Redaction
+- Pseudonymization
+- JSON-string scrubbing
+- Dynamic routing
 - Examples
 - Minimal configuration
 - Common Google Cloud setups
@@ -76,10 +79,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 21,738,063 |
-| HCL | 403,249 |
+| Go | 24,701,159 |
+| HCL | 405,211 |
 | Shell | 202,746 |
-| Go Template | 24,831 |
+| Go Template | 27,096 |
 | Python | 14,917 |
 | Makefile | 8,639 |
 | Dockerfile | 1,884 |
@@ -104,8 +107,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 4
 - Forks at capture: 4
-- Last updated: 2026-12-19T22:35:04Z
-- Last pushed: 2026-12-20T06:43:52Z
+- Last updated: 2026-12-20T20:31:15Z
+- Last pushed: 2026-12-27T07:39:08Z
 - Topics: bigquery, genai, golang, google-cloud, logs, mcp, metrics, observability, opentelemetry, opentelemetry-collector, otlp, traces
 
 ## Required manual review

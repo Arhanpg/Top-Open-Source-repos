@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T10:22:17+00:00
+- Captured: 2026-12-27T10:36:50+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 4,328,536 |
+| TypeScript | 4,332,257 |
 | MDX | 376,400 |
 | CSS | 116,845 |
 | JavaScript | 30,513 |
@@ -107,10 +107,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 545
-- Forks at capture: 113
-- Last updated: 2026-12-13T04:03:18Z
-- Last pushed: 2026-12-20T06:51:06Z
+- Stars at capture: 546
+- Forks at capture: 114
+- Last updated: 2026-12-21T14:22:31Z
+- Last pushed: 2026-12-23T11:29:00Z
 - Topics: open-source, react, typescript, ui-components, web-components
 
 ## Required manual review

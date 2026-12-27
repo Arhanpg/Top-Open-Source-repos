@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T12:12:32+00:00
+- Captured: 2026-12-27T12:31:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -97,10 +97,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 1315
-- Forks at capture: 28
-- Last updated: 2026-12-19T19:13:47Z
-- Last pushed: 2026-12-18T06:26:23Z
+- Stars at capture: 1307
+- Forks at capture: 30
+- Last updated: 2026-12-27T03:43:32Z
+- Last pushed: 2026-12-25T03:11:49Z
 - Topics: embedding, generation, jev, multimodal, unified-model, vision-language-model
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [SAP/architecture-center](https://github.com/SAP/architecture-center)
 - Default branch: dev
 - README: [Open upstream README](https://github.com/SAP/architecture-center/blob/dev/README.md)
-- README blob SHA: c975093b4a52d33c536502e595ed3de56b1b1a3e
-- README bytes captured: 5390
+- README blob SHA: af19a1815fe97e0e2047bbc5c5671a02740c443d
+- README bytes captured: 5365
 - README truncated at capture limit: False
 - Repository ID: 899225408
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T10:02:05+00:00
+- Captured: 2026-12-27T10:26:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,7 +72,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 1,014,999 |
+| TypeScript | 1,018,520 |
 | JavaScript | 330,400 |
 | CSS | 297,706 |
 | MDX | 155,608 |
@@ -96,10 +96,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 205
-- Forks at capture: 329
-- Last updated: 2026-12-18T22:17:09Z
-- Last pushed: 2026-12-18T16:26:57Z
+- Stars at capture: 209
+- Forks at capture: 330
+- Last updated: 2026-12-25T20:16:22Z
+- Last pushed: 2026-12-24T10:07:37Z
 - Topics: architecture, reference, sap
 
 ## Required manual review

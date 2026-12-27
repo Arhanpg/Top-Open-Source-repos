@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-27T08:16:33+00:00'
-evidence_fingerprint: ba2b76820b8ad0ec433f1433dae0cbfa502013696b52c12a658b6577273322d6
+generated_at: '2026-12-27T13:25:48+00:00'
+evidence_fingerprint: f31918c5e873200f7355b31ce2f2e79b887395bb35c5f0c81f830c43f4567d98
 repository_metadata:
   company: NVIDIA
   account: NVIDIA-ISAAC-ROS
@@ -36,7 +36,9 @@ analysis:
   why_used: NVIDIA-accelerated Apriltag detection and pose estimation.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - C++
+    - CMake
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -65,7 +67,9 @@ evidence_sources:
   blob_sha: 91924a232acaf414fde65f3fb5ce4ad5a7d082cc
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    C++: 28832
+    CMake: 3425
 - type: Git tree
   status: captured
   sha: fb0ed99fd98871778224df21d053d75f9b2995e4

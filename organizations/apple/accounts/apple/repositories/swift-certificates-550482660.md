@@ -6,8 +6,8 @@
 - Repository: [apple/swift-certificates](https://github.com/apple/swift-certificates)
 - Default branch: main
 - README: [Open upstream README](https://github.com/apple/swift-certificates/blob/main/README.md)
-- README blob SHA: 008fc0f125030331e65e9ac92b0645b6499ece29
-- README bytes captured: 2771
+- README blob SHA: ef42ce78d9060999f9702b193fa964d787d3a9f2
+- README bytes captured: 2779
 - README truncated at capture limit: False
 - Repository ID: 550482660
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T11:21:17+00:00
+- Captured: 2026-12-27T11:04:25+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,9 +55,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 1,555,494 |
+| Swift | 1,559,300 |
 | CMake | 12,424 |
-| Shell | 921 |
 
 ## Build and dependency manifest paths
 
@@ -78,10 +77,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 303
-- Forks at capture: 112
-- Last updated: 2026-12-08T13:33:21Z
-- Last pushed: 2026-12-17T14:34:21Z
+- Stars at capture: 305
+- Forks at capture: 115
+- Last updated: 2026-12-25T08:22:58Z
+- Last pushed: 2026-12-23T00:49:26Z
 - Topics: certificates, swift, x509
 
 ## Required manual review

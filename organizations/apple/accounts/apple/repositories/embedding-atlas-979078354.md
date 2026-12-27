@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T10:10:17+00:00
+- Captured: 2026-12-27T10:13:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 5082
-- Forks at capture: 360
-- Last updated: 2026-12-19T06:49:32Z
-- Last pushed: 2026-12-17T00:49:56Z
+- Stars at capture: 5091
+- Forks at capture: 358
+- Last updated: 2026-12-27T06:48:39Z
+- Last pushed: 2026-12-21T20:31:24Z
 - Topics: embedding, visualization
 
 ## Required manual review

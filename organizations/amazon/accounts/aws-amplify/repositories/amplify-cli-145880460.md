@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T08:58:12+00:00
+- Captured: 2026-12-27T09:33:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -97,10 +97,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 2874
-- Forks at capture: 825
-- Last updated: 2026-12-18T21:23:06Z
-- Last pushed: 2026-12-18T17:07:41Z
+- Stars at capture: 2876
+- Forks at capture: 824
+- Last updated: 2026-12-26T20:58:54Z
+- Last pushed: 2026-12-21T14:18:13Z
 - Topics: analytics, api, authentication, aws, aws-amplify, aws-appsync, aws-fargate, aws-lambda, cli, fullstack, graphql, lambda-functions, mobile-development, notifications, predictions, serverless, serverless-containers, storage, web-development
 
 ## Required manual review

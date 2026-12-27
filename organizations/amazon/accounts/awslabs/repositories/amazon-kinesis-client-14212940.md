@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T10:19:16+00:00
+- Captured: 2026-12-27T10:42:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -91,9 +91,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 668
-- Forks at capture: 492
+- Forks at capture: 494
 - Last updated: 2026-12-19T21:43:22Z
-- Last pushed: 2026-12-19T00:05:37Z
+- Last pushed: 2026-12-21T13:42:15Z
 - Topics: amazon-kinesis, java
 
 ## Required manual review

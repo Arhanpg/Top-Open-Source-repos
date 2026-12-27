@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T06:04:51+00:00
+- Captured: 2026-12-27T09:55:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -89,9 +89,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 34
-- Forks at capture: 27
+- Forks at capture: 28
 - Last updated: 2026-12-09T19:48:17Z
-- Last pushed: 2026-12-07T15:10:51Z
+- Last pushed: 2026-12-21T05:58:04Z
 - Topics: iac, sap-btp, terraform
 
 ## Required manual review

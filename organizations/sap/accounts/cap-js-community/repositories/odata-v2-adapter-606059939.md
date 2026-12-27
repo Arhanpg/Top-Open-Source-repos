@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:38:27+00:00
+- Captured: 2026-12-27T09:20:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 607,492 |
+| JavaScript | 609,547 |
 | CAP CDS | 47,485 |
 | HTML | 2,850 |
 | TypeScript | 176 |
@@ -111,7 +111,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 39
 - Forks at capture: 8
 - Last updated: 2026-10-28T15:39:28Z
-- Last pushed: 2026-12-10T14:01:38Z
+- Last pushed: 2026-12-25T09:32:07Z
 - Topics: adapter, cap, cds, cov2ap, middleware, odata, odatav2, odatav4, plugin
 
 ## Required manual review

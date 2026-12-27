@@ -4,10 +4,10 @@
 - GitHub account: [https://github.com/GoogleCloudPlatform](https://github.com/GoogleCloudPlatform)
 - Mapping status: official-project-linked
 - Repository: [GoogleCloudPlatform/alloydb-omni-samples](https://github.com/GoogleCloudPlatform/alloydb-omni-samples)
-- Default branch: 1.7.0
-- README: [Open upstream README](https://github.com/GoogleCloudPlatform/alloydb-omni-samples/blob/1.7.0/README.md)
-- README blob SHA: a4190923c37b924879a84066a9e2cf9ae9b70694
-- README bytes captured: 2462
+- Default branch: main
+- README: [Open upstream README](https://github.com/GoogleCloudPlatform/alloydb-omni-samples/blob/main/README.md)
+- README blob SHA: 49f7967a40ca95990ffe521fb762dfb69411e8d4
+- README bytes captured: 2620
 - README truncated at capture limit: False
 - Repository ID: 706966661
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T10:08:53+00:00
+- Captured: 2026-12-27T10:37:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,12 +60,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
+- experimental/anomaly-detection/go.mod (capture: captured) — dependency clues: github.com/google/go-cmp, golang.org/x/net, golang.org/x/sys, golang.org/x/text, google.golang.org/genproto/googleapis/rpc, google.golang.org/grpc, google.golang.org/protobuf
+- experimental/pgrr/pyproject.toml (capture: captured) — dependency clues: click
 - k8s/helm/Dockerfile (capture: captured)
 - webhooks/alloydb-mutating-wh/Dockerfile (capture: captured)
 - webhooks/alloydb-mutating-wh/go.mod (capture: captured) — dependency clues: github.com/go-logr/logr, github.com/gogo/protobuf, github.com/google/gofuzz, github.com/json-iterator/go, github.com/modern-go/concurrent, github.com/modern-go/reflect2, golang.org/x/net, golang.org/x/text, gopkg.in/inf.v0, gopkg.in/yaml.v2, k8s.io/api, k8s.io/apimachinery, k8s.io/klog/v2, k8s.io/utils, sigs.k8s.io/json, sigs.k8s.io/structured-merge-diff/v4
 - webhooks/alloydb-nodeselector-mwh/Dockerfile (capture: captured)
-- webhooks/alloydb-nodeselector-mwh/go.mod (capture: captured) — dependency clues: github.com/go-logr/logr, github.com/gogo/protobuf, github.com/google/gofuzz, github.com/json-iterator/go, github.com/modern-go/concurrent, github.com/modern-go/reflect2, golang.org/x/net, golang.org/x/text, gopkg.in/inf.v0, gopkg.in/yaml.v2, k8s.io/api, k8s.io/apimachinery, k8s.io/klog/v2, k8s.io/utils, sigs.k8s.io/json, sigs.k8s.io/structured-merge-diff/v4
-- experimental-tools/observability-stack/samples/alloydb-observability/Chart.yaml (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -89,7 +89,7 @@ Interpret the README's purpose and capabilities; confirm framework/library claim
 ## Upstream links
 
 - [Repository](https://github.com/GoogleCloudPlatform/alloydb-omni-samples)
-- [README](https://github.com/GoogleCloudPlatform/alloydb-omni-samples/blob/1.7.0/README.md)
+- [README](https://github.com/GoogleCloudPlatform/alloydb-omni-samples/blob/main/README.md)
 - [Issues](https://github.com/GoogleCloudPlatform/alloydb-omni-samples/issues)
 - [Releases](https://github.com/GoogleCloudPlatform/alloydb-omni-samples/releases)
 

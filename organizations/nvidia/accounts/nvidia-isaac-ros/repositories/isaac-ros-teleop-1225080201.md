@@ -6,8 +6,8 @@
 - Repository: [NVIDIA-ISAAC-ROS/isaac_ros_teleop](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_teleop)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_teleop/blob/main/README.md)
-- README blob SHA: e01750513a9b3b65243e71bb06248164b6f0966a
-- README bytes captured: 2196
+- README blob SHA: c9579b1c49a972890785fa0ee1e3edb7a499c59c
+- README bytes captured: 2487
 - README truncated at capture limit: False
 - Repository ID: 1225080201
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T05:21:29+00:00
+- Captured: 2026-12-27T11:30:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -51,10 +51,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
+| Shell | 33,293 |
 | C++ | 30,198 |
-| Shell | 26,821 |
-| Python | 14,113 |
-| CMake | 8,110 |
+| Python | 25,874 |
+| CMake | 10,007 |
 
 ## Build and dependency manifest paths
 
@@ -73,10 +73,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 6
-- Forks at capture: 4
-- Last updated: 2026-11-08T15:00:47Z
-- Last pushed: 2026-11-18T06:57:23Z
+- Stars at capture: 7
+- Forks at capture: 3
+- Last updated: 2026-12-24T07:52:06Z
+- Last pushed: 2026-12-22T00:24:15Z
 - Topics: Not supplied
 
 ## Required manual review

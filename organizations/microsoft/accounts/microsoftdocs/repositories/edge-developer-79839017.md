@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T12:05:54+00:00
+- Captured: 2026-12-27T11:41:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,10 +70,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: CC-BY-4.0
-- Stars at capture: 458
+- Stars at capture: 459
 - Forks at capture: 559
-- Last updated: 2026-12-17T02:03:24Z
-- Last pushed: 2026-12-19T00:10:52Z
+- Last updated: 2026-12-24T02:38:21Z
+- Last pushed: 2026-12-24T15:53:35Z
 - Topics: accessibility, developer, devtools, documentation, edge, extensions, microsoft, platform, pwa, web, webdriver, webview2
 
 ## Required manual review

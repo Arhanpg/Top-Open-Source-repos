@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T02:59:46+00:00
+- Captured: 2026-12-27T09:56:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,7 +92,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 46
 - Forks at capture: 8
 - Last updated: 2026-10-24T00:50:06Z
-- Last pushed: 2026-11-19T15:54:22Z
+- Last pushed: 2026-12-21T23:26:57Z
 - Topics: machine-learning, robotics
 
 ## Required manual review

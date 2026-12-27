@@ -6,8 +6,8 @@
 - Repository: [aws/aws-advanced-odbc-wrapper](https://github.com/aws/aws-advanced-odbc-wrapper)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/aws-advanced-odbc-wrapper/blob/main/README.md)
-- README blob SHA: e79a5e51ecaad20cb44064b0b1bc721d8a3c56bb
-- README bytes captured: 5222
+- README blob SHA: b2a7d72ece33ecdb150ccf52bec527b1d49ba7a9
+- README bytes captured: 5334
 - README truncated at capture limit: False
 - Repository ID: 1023848080
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T11:34:29+00:00
+- Captured: 2026-12-27T11:53:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,10 +70,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 1,913,452 |
+| C++ | 2,209,598 |
 | Python | 55,819 |
-| CMake | 50,104 |
-| C | 18,263 |
+| CMake | 51,329 |
+| C | 18,345 |
 | Shell | 18,076 |
 | PowerShell | 9,492 |
 | GDB | 914 |
@@ -101,7 +101,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 5
 - Forks at capture: 5
 - Last updated: 2026-11-26T16:47:52Z
-- Last pushed: 2026-12-19T00:16:04Z
+- Last pushed: 2026-12-24T22:50:32Z
 - Topics: Not supplied
 
 ## Required manual review

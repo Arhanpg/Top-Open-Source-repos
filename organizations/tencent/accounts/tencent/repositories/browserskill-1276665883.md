@@ -6,8 +6,8 @@
 - Repository: [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Tencent/BrowserSkill/blob/main/README.md)
-- README blob SHA: b57d727f42132fe7fba895876562b981e8bb1ff3
-- README bytes captured: 43684
+- README blob SHA: 41f3b3732618eb014c7ab124b7438676751c9b86
+- README bytes captured: 43878
 - README truncated at capture limit: False
 - Repository ID: 1276665883
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T09:05:35+00:00
+- Captured: 2026-12-27T09:48:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,8 +70,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 9,696,274 |
-| Rust | 5,591,609 |
+| TypeScript | 9,742,685 |
+| Rust | 5,699,184 |
 | JavaScript | 669,192 |
 | HTML | 292,691 |
 | Python | 258,066 |
@@ -99,10 +99,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 11159
-- Forks at capture: 840
-- Last updated: 2026-12-20T05:56:14Z
-- Last pushed: 2026-12-18T13:17:54Z
+- Stars at capture: 11248
+- Forks at capture: 849
+- Last updated: 2026-12-27T07:00:40Z
+- Last pushed: 2026-12-24T12:39:32Z
 - Topics: agent, browser-use, dsh-plugin
 
 ## Required manual review

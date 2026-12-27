@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T10:39:29+00:00
+- Captured: 2026-12-27T11:07:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -82,9 +82,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: NOASSERTION
 - Stars at capture: 3296
-- Forks at capture: 511
-- Last updated: 2026-12-17T00:54:49Z
-- Last pushed: 2026-12-18T09:26:09Z
+- Forks at capture: 512
+- Last updated: 2026-12-24T14:29:12Z
+- Last pushed: 2026-12-21T10:04:57Z
 - Topics: java, microservice, microservices, polarismesh, service-governance, spring, spring-cloud, springcloud
 
 ## Required manual review

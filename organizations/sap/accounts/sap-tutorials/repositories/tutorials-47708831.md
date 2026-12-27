@@ -4,8 +4,8 @@
 - GitHub account: [https://github.com/sap-tutorials](https://github.com/sap-tutorials)
 - Mapping status: official-directory-listed
 - Repository: [sap-tutorials/Tutorials](https://github.com/sap-tutorials/Tutorials)
-- Default branch: master
-- README: [Open upstream README](https://github.com/sap-tutorials/Tutorials/blob/master/README.MD)
+- Default branch: main
+- README: [Open upstream README](https://github.com/sap-tutorials/Tutorials/blob/main/README.MD)
 - README blob SHA: 0e0883c6a3f19074540f652b579fdcc1dbc8f6b1
 - README bytes captured: 1551
 - README truncated at capture limit: False
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T10:51:43+00:00
+- Captured: 2026-12-27T11:19:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,10 +74,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: CC-BY-4.0
-- Stars at capture: 949
-- Forks at capture: 829
-- Last updated: 2026-12-16T10:13:26Z
-- Last pushed: 2026-12-18T13:38:00Z
+- Stars at capture: 952
+- Forks at capture: 828
+- Last updated: 2026-12-26T17:30:20Z
+- Last pushed: 2026-12-23T16:38:08Z
 - Topics: Not supplied
 
 ## Required manual review
@@ -87,7 +87,7 @@ Interpret the README's purpose and capabilities; confirm framework/library claim
 ## Upstream links
 
 - [Repository](https://github.com/sap-tutorials/Tutorials)
-- [README](https://github.com/sap-tutorials/Tutorials/blob/master/README.MD)
+- [README](https://github.com/sap-tutorials/Tutorials/blob/main/README.MD)
 - [Issues](https://github.com/sap-tutorials/Tutorials/issues)
 - [Releases](https://github.com/sap-tutorials/Tutorials/releases)
 

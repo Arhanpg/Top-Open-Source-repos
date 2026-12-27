@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T12:25:47+00:00
+- Captured: 2026-12-27T10:20:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,8 +80,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 74,053 |
-| Python | 26,071 |
+| C++ | 74,708 |
+| Python | 26,774 |
 | CMake | 12,043 |
 
 ## Build and dependency manifest paths
@@ -102,9 +102,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: BSD-3-Clause
 - Stars at capture: 39
-- Forks at capture: 25
+- Forks at capture: 24
 - Last updated: 2026-10-06T22:55:09Z
-- Last pushed: 2026-12-04T23:06:58Z
+- Last pushed: 2026-12-23T05:34:16Z
 - Topics: Not supplied
 
 ## Required manual review

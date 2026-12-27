@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T11:27:29+00:00
+- Captured: 2026-12-27T11:56:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,7 +61,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Go | 2,982,711 |
-| Starlark | 378,318 |
+| Starlark | 378,264 |
 | JavaScript | 47,525 |
 | Dockerfile | 45,844 |
 | Shell | 33,280 |
@@ -90,9 +90,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 1177
-- Forks at capture: 223
+- Forks at capture: 224
 - Last updated: 2026-12-17T02:09:49Z
-- Last pushed: 2026-12-19T05:10:09Z
+- Last pushed: 2026-12-23T09:49:27Z
 - Topics: buildpacks, buildpacksv3, container-image, golang, java, nodejs, oci-image, python
 
 ## Required manual review

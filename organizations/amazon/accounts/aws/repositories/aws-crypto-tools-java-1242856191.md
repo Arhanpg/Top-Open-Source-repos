@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T12:19:14+00:00
+- Captured: 2026-12-27T12:27:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -49,10 +49,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 809,243 |
+| Java | 843,789 |
 | Python | 69,534 |
 | Shell | 6,455 |
 | Kotlin | 4,076 |
+| Makefile | 1,780 |
 
 ## Build and dependency manifest paths
 
@@ -77,7 +78,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 0
 - Last updated: 2026-12-07T11:54:20Z
-- Last pushed: 2026-12-17T23:36:33Z
+- Last pushed: 2026-12-22T19:45:28Z
 - Topics: Not supplied
 
 ## Required manual review

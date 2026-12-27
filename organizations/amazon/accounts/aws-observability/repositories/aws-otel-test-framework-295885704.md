@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T09:52:52+00:00
+- Captured: 2026-12-27T10:05:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,7 +61,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Java | 298,531 |
-| HCL | 243,616 |
+| HCL | 244,689 |
 | Smarty | 98,594 |
 | Go | 63,818 |
 | Mustache | 55,438 |
@@ -93,9 +93,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 36
-- Forks at capture: 68
+- Forks at capture: 66
 - Last updated: 2026-12-19T17:53:09Z
-- Last pushed: 2026-12-17T13:27:37Z
+- Last pushed: 2026-12-23T17:15:27Z
 - Topics: observability, open-source, open-telemetry, testing-tools
 
 ## Required manual review

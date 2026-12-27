@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T11:50:53+00:00
+- Captured: 2026-12-27T12:08:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,9 +60,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 3,821,572 |
-| Vue | 714,919 |
-| SCSS | 85,553 |
+| TypeScript | 3,993,454 |
+| Vue | 729,126 |
+| SCSS | 87,603 |
 | JavaScript | 73,562 |
 | CSS | 9,589 |
 | HTML | 3,636 |
@@ -87,10 +87,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 4968
+- Stars at capture: 4969
 - Forks at capture: 809
-- Last updated: 2026-12-17T06:20:58Z
-- Last pushed: 2026-12-15T11:34:38Z
+- Last updated: 2026-12-26T20:19:49Z
+- Last pushed: 2026-12-25T07:53:47Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T03:13:42+00:00
+- Captured: 2026-12-27T12:45:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -127,7 +127,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-12-15T10:22:45Z
-- Last pushed: 2026-12-17T14:36:46Z
+- Last pushed: 2026-12-24T11:41:19Z
 - Topics: azure, azure-sql, cosmos-db, data-analytics, data-engineering, databricks, demos, fabric-iq, microsoft-fabric, postgresql
 
 ## Required manual review

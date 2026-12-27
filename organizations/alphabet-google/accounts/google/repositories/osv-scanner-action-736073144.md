@@ -6,7 +6,7 @@
 - Repository: [google/osv-scanner-action](https://github.com/google/osv-scanner-action)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/osv-scanner-action/blob/main/README.md)
-- README blob SHA: e6bcf6e1bc093c81ac8637402dc6798c84285485
+- README blob SHA: ad9b52ed6245804ea1578198e407a0b52f477cf2
 - README bytes captured: 5713
 - README truncated at capture limit: False
 - Repository ID: 736073144
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T18:58:39+00:00
+- Captured: 2026-12-27T12:02:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -71,10 +71,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 113
+- Stars at capture: 116
 - Forks at capture: 43
-- Last updated: 2026-12-17T04:31:47Z
-- Last pushed: 2026-12-17T03:03:54Z
+- Last updated: 2026-12-27T00:21:13Z
+- Last pushed: 2026-12-22T07:32:51Z
 - Topics: github-actions, osv, vulnerability-scanners
 
 ## Required manual review

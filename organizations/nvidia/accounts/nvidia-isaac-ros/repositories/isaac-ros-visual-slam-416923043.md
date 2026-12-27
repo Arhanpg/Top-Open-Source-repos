@@ -6,7 +6,7 @@
 - Repository: [NVIDIA-ISAAC-ROS/isaac_ros_visual_slam](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_visual_slam)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_visual_slam/blob/main/README.md)
-- README blob SHA: a9cc0e703c6ace4d7324c0b97b1b834d71b6d392
+- README blob SHA: 5f83475f443c9140c09c1396ca328be10f0a17b3
 - README bytes captured: 7541
 - README truncated at capture limit: False
 - Repository ID: 416923043
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T05:21:39+00:00
+- Captured: 2026-12-27T11:34:25+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,10 +72,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1502
-- Forks at capture: 213
-- Last updated: 2026-11-23T17:57:02Z
-- Last pushed: 2026-11-18T06:57:25Z
+- Stars at capture: 1519
+- Forks at capture: 214
+- Last updated: 2026-12-26T22:43:05Z
+- Last pushed: 2026-12-22T00:24:17Z
 - Topics: gpu, jetson, localization, perception, robotics, ros, ros2, ros2-humble, slam, visual-odometry
 
 ## Required manual review

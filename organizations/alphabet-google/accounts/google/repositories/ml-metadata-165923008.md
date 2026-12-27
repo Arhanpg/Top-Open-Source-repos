@@ -6,7 +6,7 @@
 - Repository: [google/ml-metadata](https://github.com/google/ml-metadata)
 - Default branch: master
 - README: [Open upstream README](https://github.com/google/ml-metadata/blob/master/README.md)
-- README blob SHA: 38a32dc0a2db1fbfec876dfccede26b9c87d910f
+- README blob SHA: 9b566952dfcb683029acf5a635df11d65a941082
 - README bytes captured: 6084
 - README truncated at capture limit: False
 - Repository ID: 165923008
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T10:39:41+00:00
+- Captured: 2026-12-27T10:32:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -93,10 +93,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 690
+- Stars at capture: 689
 - Forks at capture: 191
-- Last updated: 2026-12-14T09:36:19Z
-- Last pushed: 2026-12-18T19:19:29Z
+- Last updated: 2026-12-21T02:41:19Z
+- Last pushed: 2026-12-23T22:21:27Z
 - Topics: Not supplied
 
 ## Required manual review

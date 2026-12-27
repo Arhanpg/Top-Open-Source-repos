@@ -6,8 +6,8 @@
 - Repository: [google/osv-scanner](https://github.com/google/osv-scanner)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/osv-scanner/blob/main/README.md)
-- README blob SHA: f3e9346be71885ee20e438c62e237dbdd1d21433
-- README bytes captured: 11071
+- README blob SHA: 10e7a8d62ff7c414047039249a218b445ff8e4c4
+- README bytes captured: 10989
 - README truncated at capture limit: False
 - Repository ID: 565629124
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T18:56:28+00:00
+- Captured: 2026-12-27T11:59:17+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Use OSV-Scanner to find For more information, please To install OSV-Scanner, please
+> Use OSV-Scanner to find For more information, please We recommend downloading a
 
 ### README headings
 
@@ -65,7 +65,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Getting started and usage: Basic installation
 
-> To install OSV-Scanner, please
+> We recommend downloading a
 
 ## GitHub language statistics
 
@@ -73,13 +73,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 949,499 |
+| Go | 963,322 |
 | Python | 33,349 |
 | Go Template | 22,557 |
 | JavaScript | 17,841 |
 | CSS | 10,780 |
 | Java | 9,299 |
-| Shell | 5,779 |
+| Shell | 5,811 |
 | PHP | 5,628 |
 | R | 4,673 |
 | Ruby | 3,611 |
@@ -106,10 +106,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 11832
-- Forks at capture: 911
-- Last updated: 2026-12-20T03:10:59Z
-- Last pushed: 2026-12-19T20:57:34Z
+- Stars at capture: 11884
+- Forks at capture: 927
+- Last updated: 2026-12-27T04:40:53Z
+- Last pushed: 2026-12-23T20:58:07Z
 - Topics: osv, osv-scanner, osv-schema, scanner, security-audit, security-tools, vulnerability-scanner
 
 ## Required manual review

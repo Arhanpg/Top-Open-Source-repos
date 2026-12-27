@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T12:49:51+00:00
+- Generated: 2026-12-27T13:23:48+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: plugins/deploy-on-aws/scripts/requirements.txt
 - Sampled source files: plugins/deploy-on-aws/scripts/lib/drawio_url.py, plugins/deploy-on-aws/scripts/lib/fix_icon_colors.py, plugins/deploy-on-aws/scripts/lib/fix_nesting.py, plugins/deploy-on-aws/scripts/lib/fix_step_badges.py
 - Git tree state: captured
-- Evidence fingerprint: a1275ef5d8fa6bb0d3688bdfe1b73ef8051b8b5d51e8ab4eb67b3f9dd4282f55
+- Evidence fingerprint: 5962d1b33cf8641bcab4a9c1bc9ce1efc40baea36d6cd33cd104037a7f8f9376
 
 ## Unverified / unknown
 

@@ -6,8 +6,8 @@
 - Repository: [google/project-voice](https://github.com/google/project-voice)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/project-voice/blob/main/README.md)
-- README blob SHA: 55c24ffd43e788504a452e01732071f29d0b045d
-- README bytes captured: 4613
+- README blob SHA: 8076469b1f50e97bf35c998405e46a01a6cc9e12
+- README bytes captured: 4643
 - README truncated at capture limit: False
 - Repository ID: 934047133
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T15:35:47+00:00
+- Captured: 2026-12-27T12:39:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,12 +55,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 198,023 |
-| Python | 85,241 |
-| Jinja | 21,142 |
+| TypeScript | 221,508 |
+| Python | 95,617 |
+| Jinja | 21,437 |
 | JavaScript | 2,182 |
 | CSS | 1,793 |
-| Dockerfile | 858 |
+| Dockerfile | 1,026 |
 | MDX | 200 |
 
 ## Build and dependency manifest paths
@@ -80,10 +80,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 67
-- Forks at capture: 18
-- Last updated: 2026-11-03T19:01:05Z
-- Last pushed: 2026-11-04T09:15:00Z
+- Stars at capture: 68
+- Forks at capture: 20
+- Last updated: 2026-12-25T10:30:54Z
+- Last pushed: 2026-12-25T06:57:44Z
 - Topics: Not supplied
 
 ## Required manual review

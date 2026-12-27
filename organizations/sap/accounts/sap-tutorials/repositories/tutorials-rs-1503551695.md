@@ -6,8 +6,8 @@
 - Repository: [sap-tutorials/tutorials-rs](https://github.com/sap-tutorials/tutorials-rs)
 - Default branch: main
 - README: [Open upstream README](https://github.com/sap-tutorials/tutorials-rs/blob/main/README.md)
-- README blob SHA: d012e484676c00b009a230d74fe349bd6e2cf35c
-- README bytes captured: 8469
+- README blob SHA: e221afc841b12ea827455760d721381d7f6bc468
+- README bytes captured: 8840
 - README truncated at capture limit: False
 - Repository ID: 1503551695
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T11:00:05+00:00
+- Captured: 2026-12-27T11:27:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -42,6 +42,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Development
 - Requires sibling checkout at ../sap-btp-rs
 - Cloud Foundry Deployment
+- Licensing
 
 ## README section evidence excerpts
 
@@ -57,15 +58,16 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 2,032,301 |
-| Shell | 661 |
+| Rust | 2,211,511 |
+| JavaScript | 6,575 |
+| Shell | 1,884 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Cargo.toml (capture: captured)
-- bins/tutorials-highlight-cds/Cargo.toml (capture: captured) — dependency clues: clap, rayon, regex
+- bins/tutorials-highlight-cds/Cargo.toml (capture: captured) — dependency clues: clap, rayon, tutorials-cds-highlight
 - bins/tutorials-lint-cli/Cargo.toml (capture: captured) — dependency clues: chrono, clap, rayon, serde, serde_json, tutorials-parser
 - bins/tutorials-mcp-rs/Cargo.toml (capture: captured) — dependency clues: axum, base64, clap, flate2, http-body-util, regex, reqwest, sap-btp-destination, sap-btp-env, sap-btp-observability, sap-btp-xssec, sap-hdbhelper-pool, serde, serde_json, thiserror, tokio, tower, tracing, tutorials-mcp-db, tutorials-step-slicer
 - bins/tutorials-publisher-rs/Cargo.toml (capture: captured) — dependency clues: axum, base64, clap, flate2, http-body-util, reqwest, sap-btp-credstore, sap-btp-env, sap-btp-observability, sap-hdbhelper-pool, serde, serde_json, thiserror, tokio, tower, tracing, tutorials-catalog-html, tutorials-images, tutorials-parser, tutorials-publish-db
@@ -83,7 +85,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-12-19T18:08:06Z
-- Last pushed: 2026-12-19T22:48:10Z
+- Last pushed: 2026-12-23T06:57:50Z
 - Topics: Not supplied
 
 ## Required manual review

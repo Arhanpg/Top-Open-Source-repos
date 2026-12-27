@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T11:31:30+00:00
+- Captured: 2026-12-27T11:43:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -99,10 +99,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 726
-- Forks at capture: 104
-- Last updated: 2026-12-16T21:07:22Z
-- Last pushed: 2026-12-20T03:17:01Z
+- Stars at capture: 729
+- Forks at capture: 103
+- Last updated: 2026-12-25T07:48:03Z
+- Last pushed: 2026-12-22T19:27:46Z
 - Topics: aws, awslabs, iac, sast, sca, scanner, security
 
 ## Required manual review

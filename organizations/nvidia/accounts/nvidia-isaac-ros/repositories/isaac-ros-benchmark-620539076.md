@@ -6,7 +6,9 @@
 - Repository: [NVIDIA-ISAAC-ROS/isaac_ros_benchmark](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_benchmark)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_benchmark/blob/main/README.md)
-- README blob SHA: bda21e242b717a1188d1641f8723d971bd1c78f4
+- README blob SHA: a94639dc7cde5599a1f189a51f04869c18baff68
+- README bytes captured: 46980
+- README truncated at capture limit: False
 - Repository ID: 620539076
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:32:04+00:00
+- Captured: 2026-12-27T09:29:12+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Performance benchmarking for NVIDIA-accelerated Isaac ROS packages. Isaac ROS Benchmark builds upon the to provide configurations to benchmark Isaac ROS graphs. Performance results that measure Isaac ROS for throughput, latency, and utilization enable robotics developers to make informed decisions when designing real-time robotics applications. The Isaac ROS performance results can be independently verified, as the method, configuration, and data input used for benchmarking are provided. The `ros2_benchmark` playback node plug-in, for type adaptation and negotiation, is provided for optimizes the performance of message transport costs through nodes. The datasets for benchmarking are explicitly not downloaded by default. To pull down
+> Isaac ROS Benchmark builds
 
 ### README headings
 
@@ -35,6 +37,15 @@ This is repository-owner metadata, not an independently verified technical summa
 - Packages
 - Latest
 - Performance
+- Benchmark selection
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Overview
+
+> Isaac ROS Benchmark builds
 
 ## GitHub language statistics
 
@@ -42,9 +53,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 529,234 |
-| CMake | 48,894 |
+| Python | 581,293 |
+| CMake | 78,658 |
 | C++ | 26,635 |
+| Shell | 25,138 |
 
 ## Build and dependency manifest paths
 
@@ -52,10 +64,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - isaac_ros_benchmark/CMakeLists.txt (capture: captured)
 - benchmarks/isaac_ros_apriltag_benchmark/CMakeLists.txt (capture: captured)
+- benchmarks/isaac_ros_benchmark_assets_install/CMakeLists.txt (capture: captured)
 - benchmarks/isaac_ros_centerpose_benchmark/CMakeLists.txt (capture: captured)
 - benchmarks/isaac_ros_detectnet_benchmark/CMakeLists.txt (capture: captured)
 - benchmarks/isaac_ros_dnn_image_encoder_benchmark/CMakeLists.txt (capture: captured)
-- benchmarks/isaac_ros_dope_benchmark/CMakeLists.txt (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -67,9 +79,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 39
-- Forks at capture: 6
+- Forks at capture: 5
 - Last updated: 2026-11-20T05:07:19Z
-- Last pushed: 2026-11-18T06:56:51Z
+- Last pushed: 2026-12-22T00:23:45Z
 - Topics: benchmarking, gpu, jetson, nvidia, performance, performance-testing, ros2, ros2-humble
 
 ## Required manual review

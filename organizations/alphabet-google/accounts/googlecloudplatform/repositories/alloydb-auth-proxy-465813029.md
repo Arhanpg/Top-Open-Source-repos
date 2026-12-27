@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T09:45:16+00:00
+- Captured: 2026-12-27T10:17:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -108,7 +108,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 86
 - Forks at capture: 22
 - Last updated: 2026-12-14T19:01:49Z
-- Last pushed: 2026-12-17T21:54:50Z
+- Last pushed: 2026-12-23T21:18:16Z
 - Topics: alloydb, libraries
 
 ## Required manual review

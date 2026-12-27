@@ -6,7 +6,7 @@
 - Repository: [awslabs/aws-sdk-rust](https://github.com/awslabs/aws-sdk-rust)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/aws-sdk-rust/blob/main/README.md)
-- README blob SHA: 537eac17b95dfeec8b93ccf0b137176703f63755
+- README blob SHA: e6918c8f7123be0056edb2e224515770da21a3dd
 - README bytes captured: 5541
 - README truncated at capture limit: False
 - Repository ID: 357284448
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T19:17:05+00:00
+- Captured: 2026-12-27T12:37:31+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,7 +70,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 2,411,832,723 |
+| Rust | 2,417,236,784 |
 | Shell | 18,401 |
 | Python | 16,612 |
 | TypeScript | 4,959 |
@@ -96,10 +96,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 3361
-- Forks at capture: 299
-- Last updated: 2026-12-16T19:47:27Z
-- Last pushed: 2026-12-18T20:08:04Z
+- Stars at capture: 3363
+- Forks at capture: 300
+- Last updated: 2026-12-25T21:52:21Z
+- Last pushed: 2026-12-23T19:59:36Z
 - Topics: aws, rust
 
 ## Required manual review

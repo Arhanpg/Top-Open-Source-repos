@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T10:46:53+00:00
+- Captured: 2026-12-27T11:06:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -62,7 +62,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Dockerfile (capture: captured)
-- go.mod (capture: captured) — dependency clues: buf.build/gen/go/bufbuild/protovalidate/protocolbuffers/go, cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/compute/metadata, connectrpc.com/connect, cyphar.com/go-pathrs, dario.cat/mergo, github.com/AliyunContainerService/ack-ram-tool/pkg/credentials/provider, github.com/AliyunContainerService/ack-ram-tool/pkg/ecsmetadata, github.com/Azure/azure-sdk-for-go, github.com/Azure/go-ansiterm, github.com/Azure/go-autorest, github.com/Azure/go-autorest/autorest, github.com/Azure/go-autorest/autorest/adal, github.com/Azure/go-autorest/autorest/azure/auth, github.com/Azure/go-autorest/autorest/azure/cli, github.com/Azure/go-autorest/autorest/date, github.com/Azure/go-autorest/logger, github.com/Azure/go-autorest/tracing, github.com/Masterminds/semver/v3
+- go.mod (capture: captured) — dependency clues: buf.build/gen/go/bufbuild/protovalidate/protocolbuffers/go, cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/compute/metadata, connectrpc.com/connect, cyphar.com/go-pathrs, dario.cat/mergo, filippo.io/edwards25519, github.com/AliyunContainerService/ack-ram-tool/pkg/credentials/provider, github.com/AliyunContainerService/ack-ram-tool/pkg/ecsmetadata, github.com/Azure/azure-sdk-for-go, github.com/Azure/go-ansiterm, github.com/Azure/go-autorest, github.com/Azure/go-autorest/autorest, github.com/Azure/go-autorest/autorest/adal, github.com/Azure/go-autorest/autorest/azure/auth, github.com/Azure/go-autorest/autorest/azure/cli, github.com/Azure/go-autorest/autorest/date, github.com/Azure/go-autorest/logger, github.com/Azure/go-autorest/tracing
 - Makefile (capture: captured)
 - api/go.mod (capture: captured) — dependency clues: github.com/beorn7/perks, github.com/cespare/xxhash/v2, github.com/davecgh/go-spew, github.com/emicklei/go-restful/v3, github.com/evanphx/json-patch/v5, github.com/fxamacker/cbor/v2, github.com/gardener/cert-management/pkg/apis, github.com/go-logr/logr, github.com/go-openapi/jsonpointer, github.com/go-openapi/jsonreference, github.com/go-openapi/swag, github.com/go-openapi/swag/cmdutils, github.com/go-openapi/swag/conv, github.com/go-openapi/swag/fileutils, github.com/go-openapi/swag/jsonutils, github.com/go-openapi/swag/loading, github.com/go-openapi/swag/mangling, github.com/go-openapi/swag/netutils, github.com/go-openapi/swag/pools, github.com/go-openapi/swag/stringutils
 - api/Makefile (capture: captured)
@@ -78,9 +78,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 12
-- Forks at capture: 34
+- Forks at capture: 35
 - Last updated: 2026-11-12T09:25:00Z
-- Last pushed: 2026-12-19T21:30:10Z
+- Last pushed: 2026-12-26T22:01:14Z
 - Topics: kubernetes, kyma, operator
 
 ## Required manual review

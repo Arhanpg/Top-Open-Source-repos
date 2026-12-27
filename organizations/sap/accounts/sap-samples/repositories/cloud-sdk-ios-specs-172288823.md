@@ -6,8 +6,8 @@
 - Repository: [SAP-samples/cloud-sdk-ios-specs](https://github.com/SAP-samples/cloud-sdk-ios-specs)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP-samples/cloud-sdk-ios-specs/blob/main/README.md)
-- README blob SHA: 390e04a40c009271e61c82371ba306490fba4d3f
-- README bytes captured: 10070
+- README blob SHA: 67885d56aeae53ad468f234cc1b3dbec0c173a16
+- README bytes captured: 10320
 - README truncated at capture limit: False
 - Repository ID: 172288823
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T10:26:16+00:00
+- Captured: 2026-12-27T10:26:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,7 +88,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Ruby | 16,165,379 |
-| Makefile | 6,222 |
+| Makefile | 5,869 |
 | Swift | 528 |
 
 ## Build and dependency manifest paths
@@ -109,7 +109,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 15
 - Forks at capture: 5
 - Last updated: 2026-10-29T05:39:27Z
-- Last pushed: 2026-12-18T03:51:44Z
+- Last pushed: 2026-12-22T17:20:06Z
 - Topics: carthage, cocoapods, ios, mobile, sample, sample-code, sap-btp-sdk-for-ios, sdk-for-ios, swift
 
 ## Required manual review

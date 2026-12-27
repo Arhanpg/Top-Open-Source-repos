@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-27T08:06:41+00:00'
-evidence_fingerprint: 21aa330192d4f24182f4d72dd2c3d06da9156492819b04bfbb28d91e7892e2b8
+generated_at: '2026-12-27T13:15:56+00:00'
+evidence_fingerprint: b15e417f0fc335310b10b6a52f83558c86f8bcc9e675b6511d07615300d889ae
 repository_metadata:
   company: Alphabet (Google)
   account: google-gemini
@@ -41,7 +41,12 @@ analysis:
   why_used: An (experimental) CLI for the Gemini API
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Go
+    - TypeScript
+    - Shell
+    - PowerShell
+    - Python
     frameworks_and_libraries: []
     dependencies:
     - '@types/node'
@@ -146,7 +151,12 @@ evidence_sources:
   blob_sha: 6f451f94b14dbac9845a88a0050c9f16a9557ab6
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Go: 2194771
+    TypeScript: 34112
+    Shell: 11466
+    PowerShell: 6512
+    Python: 4100
 - type: Git tree
   status: captured
   sha: 1a0da68b5c30fe16367e7f2363fa6fe47c9c7a71

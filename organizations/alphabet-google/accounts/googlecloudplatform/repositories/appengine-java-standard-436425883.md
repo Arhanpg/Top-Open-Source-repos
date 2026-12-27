@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T10:31:29+00:00
+- Captured: 2026-12-27T10:55:02+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -101,7 +101,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 224
 - Forks at capture: 67
 - Last updated: 2026-12-05T08:17:27Z
-- Last pushed: 2026-12-17T21:25:24Z
+- Last pushed: 2026-12-25T21:24:38Z
 - Topics: appengine, appengine-java, google, google-cloud, google-cloud-platform, java, java17, java21, java25, paas, serverless, servlets
 
 ## Required manual review

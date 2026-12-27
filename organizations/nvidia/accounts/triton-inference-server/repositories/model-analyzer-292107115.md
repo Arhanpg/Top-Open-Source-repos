@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T06:18:27+00:00
+- Captured: 2026-12-27T10:08:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -63,10 +63,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 2,551,442 |
-| Shell | 195,453 |
+| Python | 2,553,077 |
+| Shell | 195,838 |
 | Go Template | 2,393 |
-| Dockerfile | 2,278 |
+| Dockerfile | 2,253 |
 
 ## Build and dependency manifest paths
 
@@ -85,10 +85,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 531
+- Stars at capture: 532
 - Forks at capture: 92
-- Last updated: 2026-12-11T17:56:55Z
-- Last pushed: 2026-12-11T18:27:52Z
+- Last updated: 2026-12-25T17:14:03Z
+- Last pushed: 2026-12-23T05:40:24Z
 - Topics: deep-learning, gpu, inference, performance-analysis
 
 ## Required manual review

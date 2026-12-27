@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-27T08:06:58+00:00
+- Generated: 2026-12-27T13:16:12+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Kotlin
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Gradle Kotlin build file
@@ -57,7 +57,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: app
 - Manifests: build.gradle.kts, app/build.gradle.kts, chat-sdk/build.gradle.kts
 - Sampled source files: app/src/androidTest/java/com/amazon/connect/chat/androidchatexample/ExampleInstrumentedTest.kt, app/src/main/java/com/amazon/connect/chat/androidchatexample/ChatApplication.kt, app/src/main/java/com/amazon/connect/chat/androidchatexample/Config.kt, app/src/main/java/com/amazon/connect/chat/androidchatexample/di/AppModule.kt
 - Git tree state: captured
-- Evidence fingerprint: 4b0f9435de53db7e7b09f33a0619c824e83a84840064d3ba63ef3df6a012c2fa
+- Evidence fingerprint: 2e986185e6130d6e3d590c0c7bcd149e44d1b307ca1144276cfc3f78ffdad01c
 
 ## Unverified / unknown
 

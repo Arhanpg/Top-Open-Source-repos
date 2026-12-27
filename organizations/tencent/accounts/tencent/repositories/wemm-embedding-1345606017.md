@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T12:09:31+00:00
+- Captured: 2026-12-27T12:29:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,7 +64,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,291,627 |
+| Python | 1,294,895 |
 | C++ | 78,649 |
 | Shell | 22,079 |
 | CMake | 2,742 |
@@ -89,10 +89,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 1986
-- Forks at capture: 131
-- Last updated: 2026-12-20T06:38:02Z
-- Last pushed: 2026-12-16T07:10:04Z
+- Stars at capture: 1999
+- Forks at capture: 133
+- Last updated: 2026-12-26T11:19:08Z
+- Last pushed: 2026-12-25T04:37:03Z
 - Topics: embedding-models, multimodal, multimodal-llm
 
 ## Required manual review

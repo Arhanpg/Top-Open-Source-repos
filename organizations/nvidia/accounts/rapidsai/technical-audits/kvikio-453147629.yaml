@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-27T08:16:42+00:00'
-evidence_fingerprint: c44bb15903b6bc005433de877f9e505abf88eaf55f3b5cc762ba4b5148ffeb52
+generated_at: '2026-12-27T13:25:56+00:00'
+evidence_fingerprint: 00f8f970e52cd88ae0771fe5425e8b0be193286832ca3d7d2dc23a19fe07f537
 repository_metadata:
   company: NVIDIA
   account: rapidsai
@@ -63,7 +63,16 @@ analysis:
     evidence:
     - README.md#Features
   technology_stack:
-    languages: []
+    languages:
+    - C++
+    - Python
+    - Cython
+    - CMake
+    - Shell
+    - Jupyter Notebook
+    - Java
+    - HTML
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies:
     - cmake-maven-plugin
@@ -128,7 +137,16 @@ evidence_sources:
   blob_sha: d2bed1a52e1a91b168e1f65af060976baadecd33
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    C++: 1016040
+    Python: 258224
+    Cython: 65673
+    CMake: 36240
+    Shell: 35335
+    Jupyter Notebook: 24422
+    Java: 9916
+    HTML: 2066
+    Dockerfile: 1418
 - type: Git tree
   status: captured
   sha: b763dcfe81b617f4834eb8421c0a738e485070d9

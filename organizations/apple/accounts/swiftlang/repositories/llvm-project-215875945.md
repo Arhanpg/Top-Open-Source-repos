@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T09:10:13+00:00
+- Captured: 2026-12-27T09:27:25+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,33 +50,33 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| LLVM | 848,647,413 |
-| C++ | 593,144,614 |
-| C | 244,998,498 |
-| Assembly | 223,565,184 |
-| LLVM TableGen | 47,057,855 |
-| MLIR | 36,012,342 |
-| Python | 19,107,726 |
-| Fortran | 16,178,864 |
-| FIRRTL | 6,894,060 |
-| CMake | 5,683,091 |
+| LLVM | 851,101,158 |
+| C++ | 594,014,644 |
+| C | 245,264,633 |
+| Assembly | 223,761,919 |
+| LLVM TableGen | 47,110,087 |
+| MLIR | 36,308,944 |
+| Python | 19,141,966 |
+| Fortran | 16,229,000 |
+| FIRRTL | 6,925,377 |
+| CMake | 5,686,886 |
 | Objective-C | 4,865,561 |
 | HLSL | 4,458,190 |
 | HTML | 2,343,160 |
-| Starlark | 2,265,782 |
-| HIP | 1,809,871 |
-| Cuda | 1,783,683 |
-| Objective-C++ | 1,400,585 |
-| SWIG | 425,229 |
-| Swift | 408,822 |
+| Starlark | 2,281,643 |
+| HIP | 1,810,931 |
+| Cuda | 1,795,605 |
+| Objective-C++ | 1,406,559 |
+| SWIG | 425,343 |
+| Swift | 409,605 |
 | OCaml | 340,425 |
 | JavaScript | 299,548 |
-| Makefile | 280,636 |
+| Makefile | 281,160 |
 | Shell | 266,337 |
 | Perl | 183,797 |
 | Awk | 127,345 |
 | TypeScript | 125,265 |
-| Pawn | 85,606 |
+| Pawn | 82,971 |
 | Jupyter Notebook | 72,939 |
 | CSS | 72,734 |
 | Emacs Lisp | 68,535 |
@@ -127,10 +127,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: True
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 1251
-- Forks at capture: 395
-- Last updated: 2026-12-17T21:39:29Z
-- Last pushed: 2026-12-20T06:58:36Z
+- Stars at capture: 1254
+- Forks at capture: 396
+- Last updated: 2026-12-23T20:22:39Z
+- Last pushed: 2026-12-27T06:15:39Z
 - Topics: Not supplied
 
 ## Required manual review

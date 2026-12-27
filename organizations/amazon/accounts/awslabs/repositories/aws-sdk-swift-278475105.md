@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T19:19:17+00:00
+- Captured: 2026-12-27T12:39:54+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,10 +58,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 1,094,046 |
-| Kotlin | 395,752 |
+| Swift | 1,103,286 |
+| Kotlin | 396,477 |
 | Smithy | 86,796 |
-| Shell | 47,401 |
+| Shell | 47,903 |
 | Dockerfile | 879 |
 
 ## Build and dependency manifest paths
@@ -84,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 483
-- Forks at capture: 102
-- Last updated: 2026-12-09T16:39:24Z
-- Last pushed: 2026-12-19T19:19:38Z
+- Stars at capture: 482
+- Forks at capture: 101
+- Last updated: 2026-12-25T21:47:25Z
+- Last pushed: 2026-12-24T18:02:37Z
 - Topics: Not supplied
 
 ## Required manual review

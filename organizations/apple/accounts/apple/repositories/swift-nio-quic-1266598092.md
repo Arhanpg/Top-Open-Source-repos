@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T12:13:55+00:00
+- Captured: 2026-12-27T12:00:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,7 +56,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 1,765,840 |
+| Swift | 1,768,154 |
 
 ## Build and dependency manifest paths
 
@@ -76,7 +76,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 60
 - Forks at capture: 21
 - Last updated: 2026-12-10T02:37:02Z
-- Last pushed: 2026-12-15T11:51:29Z
+- Last pushed: 2026-12-23T15:00:58Z
 - Topics: networking, quic, swift-nio, swift-server
 
 ## Required manual review

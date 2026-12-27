@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T12:16:14+00:00
+- Captured: 2026-12-27T12:25:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -49,18 +49,22 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 2,581,952 |
+| Java | 2,672,619 |
 | JavaScript | 817,479 |
 | Python | 709,927 |
 | Rust | 579,812 |
 | HTML | 426,958 |
-| Smithy | 128,711 |
+| Smithy | 136,156 |
 | CSS | 90,272 |
 | Shell | 71,918 |
-| Makefile | 56,484 |
+| Makefile | 70,350 |
+| C++ | 64,247 |
+| C# | 48,737 |
+| Ruby | 42,448 |
+| PHP | 37,901 |
 | TypeScript | 23,054 |
 | Go | 18,652 |
-| C# | 17,401 |
+| CMake | 3,261 |
 
 ## Build and dependency manifest paths
 
@@ -70,8 +74,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - esdk/test-server/Makefile (capture: captured)
 - mpl/test-server/Makefile (capture: captured)
 - primitives/test-server/Makefile (capture: captured)
+- s3ec/test-server/Makefile (capture: captured)
 - test-server-common/orchestrator/build.gradle.kts (capture: captured)
-- test-server-common/tests-support/build.gradle.kts (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -82,10 +86,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1
+- Stars at capture: 2
 - Forks at capture: 0
-- Last updated: 2026-11-09T19:03:26Z
-- Last pushed: 2026-12-19T22:17:53Z
+- Last updated: 2026-12-23T08:45:15Z
+- Last pushed: 2026-12-24T22:14:45Z
 - Topics: Not supplied
 
 ## Required manual review

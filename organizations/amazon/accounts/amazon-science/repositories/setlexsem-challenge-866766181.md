@@ -6,8 +6,8 @@
 - Repository: [amazon-science/SetLexSem-Challenge](https://github.com/amazon-science/SetLexSem-Challenge)
 - Default branch: main
 - README: [Open upstream README](https://github.com/amazon-science/SetLexSem-Challenge/blob/main/README.md)
-- README blob SHA: 667213a257fc9af52e4e53df99939fbc7098015b
-- README bytes captured: 8631
+- README blob SHA: d9434d4fb53bb408bdeab9bcd510fa813bfcb39f
+- README bytes captured: 8958
 - README truncated at capture limit: False
 - Repository ID: 866766181
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T22:27:10+00:00
+- Captured: 2026-12-27T09:41:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,7 +72,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 197,605 |
+| Python | 199,687 |
 | Jupyter Notebook | 27,153 |
 | Shell | 1,579 |
 
@@ -95,7 +95,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 16
 - Forks at capture: 2
 - Last updated: 2026-07-31T03:51:19Z
-- Last pushed: 2025-01-15T23:22:11Z
+- Last pushed: 2026-12-23T22:18:50Z
 - Topics: Not supplied
 
 ## Required manual review

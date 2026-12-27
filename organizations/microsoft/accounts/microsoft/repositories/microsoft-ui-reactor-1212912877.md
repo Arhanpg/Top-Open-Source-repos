@@ -6,8 +6,8 @@
 - Repository: [microsoft/microsoft-ui-reactor](https://github.com/microsoft/microsoft-ui-reactor)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/microsoft-ui-reactor/blob/main/README.md)
-- README blob SHA: 78ffceb3ee47ad1901b72de962b33c54108f8abc
-- README bytes captured: 17724
+- README blob SHA: 9d178a6d55594da0ade0724eb6c26cc368b73dd7
+- README bytes captured: 14210
 - README truncated at capture limit: False
 - Repository ID: 1212912877
 - Evidence state: evidence captured; manual review pending
@@ -23,51 +23,32 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T03:04:26+00:00
+- Captured: 2026-12-27T11:48:15+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Reactor ships the public dotnet run --project MyApp
+> A declarative UI framework
 
 ### README headings
 
-- What Reactor is — and isn't
-- XAML and MVVM are not going anywhere
-- Quick start
-- `winapp` is the Windows App SDK CLI; `winapp new` installs the template pack
-- on demand, so there's no separate install step and no version to pin.
-- Contributing to Reactor itself
-- What's included
-- What's in it for you
-- Fundamentals — for everyone
-- Frontier developers — a new programming model
-- Enterprise developers — data and productivity
-- Live preview
-- CLI preview
-- Preview a specific component with hot reload
-- Preview the first component in the project
-- List available components
-- VS Code extension
-- Visual Studio extension
-- How we're releasing it
-- Prefer Rust?
-- Project structure
-- Sample apps
-- WordPuzzle — sliding tile puzzle
-- Learn more
-- License
+- 👋 Hello, Reactor
+- 🚀 Get started
+- 🤖 Build with AI agents
+- 🛠️ Tools
+- 📦 What's included
+- 🎨 Samples
+- 🤝 Contributing
+- In a new terminal, so that mur is on PATH:
+- 🦀 Prefer Rust?
+- 📄 License
 
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Getting started and usage: Quick start
+### Project overview: Introduction
 
-> Reactor ships the public
-
-### Architecture and design: List available components
-
-> dotnet run --project MyApp
+> A declarative UI framework
 
 ## GitHub language statistics
 
@@ -75,8 +56,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 34,110,890 |
-| PowerShell | 1,371,701 |
+| C# | 34,090,719 |
+| PowerShell | 1,422,652 |
 | TypeScript | 78,879 |
 | C++ | 21,552 |
 | HTML | 15,149 |
@@ -105,10 +86,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 988
-- Forks at capture: 79
-- Last updated: 2026-12-19T21:01:20Z
-- Last pushed: 2026-12-19T17:39:37Z
+- Stars at capture: 1027
+- Forks at capture: 80
+- Last updated: 2026-12-26T22:40:40Z
+- Last pushed: 2026-12-25T21:16:43Z
 - Topics: Not supplied
 
 ## Required manual review

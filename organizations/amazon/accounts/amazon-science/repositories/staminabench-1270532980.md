@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T11:16:43+00:00
+- Captured: 2026-12-27T10:04:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,14 +74,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 7,902,800 |
+| Python | 7,908,386 |
 | Shell | 2,344 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pyproject.toml (capture: captured) — dependency clues: fastapi, litellm, numpy, omegaconf, openai, pandas, pydantic, pytest, pytest-asyncio, pyyaml, requests, strands-agents, strands-ai-functions, tabulate, tqdm, uvicorn
+- pyproject.toml (capture: captured) — dependency clues: fastapi, numpy, omegaconf, pandas, pydantic, pytest, pytest-asyncio, pyyaml, requests, strands-agents, strands-ai-functions, tabulate, tqdm, uvicorn
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -95,7 +95,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 1
 - Last updated: 2026-10-30T19:09:06Z
-- Last pushed: 2026-12-03T21:47:34Z
+- Last pushed: 2026-12-23T20:55:53Z
 - Topics: Not supplied
 
 ## Required manual review

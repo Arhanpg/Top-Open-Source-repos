@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T18:39:27+00:00
+- Captured: 2026-12-27T12:36:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -86,10 +86,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 643
-- Forks at capture: 128
-- Last updated: 2026-12-03T14:16:21Z
-- Last pushed: 2026-12-16T03:04:15Z
+- Stars at capture: 651
+- Forks at capture: 129
+- Last updated: 2026-12-26T20:46:04Z
+- Last pushed: 2026-12-23T05:50:08Z
 - Topics: google-cloud, google-cloud-run, mcp, mcp-server
 
 ## Required manual review

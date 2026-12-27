@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T09:48:04+00:00
+- Captured: 2026-12-27T09:59:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,7 +50,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 21,240,295 |
+| Swift | 21,247,793 |
 | C++ | 111,507 |
 | CMake | 58,236 |
 | C | 51,545 |
@@ -77,10 +77,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 2253
-- Forks at capture: 261
-- Last updated: 2026-12-19T14:21:47Z
-- Last pushed: 2026-12-20T02:56:58Z
+- Stars at capture: 2254
+- Forks at capture: 267
+- Last updated: 2026-12-21T17:01:22Z
+- Last pushed: 2026-12-22T20:00:00Z
 - Topics: build, build-system, build-tool, build-tools, swift, swift-package-manager
 
 ## Required manual review

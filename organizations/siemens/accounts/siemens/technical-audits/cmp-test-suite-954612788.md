@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-27T07:59:11+00:00
+- Generated: 2026-12-27T13:08:28+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, RobotFramework, Makefile, Shell
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Flask, bitstring, cryptography, jinja2, pkilint, pyasn1, pyasn1-alt-modules, pycryptodome, pyhsslms, pytest, pytest-xdist, robotframework, robotframework-requests, tinyec
 - Build/package tools: Python project manifest
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Makefile, pyproject.toml
 - Sampled source files: client_tests/cmp_client.py, mock_ca/__init__.py, mock_ca/announcement_handler.py, mock_ca/ca_handler.py
 - Git tree state: captured
-- Evidence fingerprint: d7c4f996194d05a05435f84ef7d1dcf27066d8f04982b0cc3deeb22ac6b9024e
+- Evidence fingerprint: 2b32fb6d9d70866115b833f4fca5c129e0f7bb6b216c1d6f907d74b0a7c0418e
 
 ## Unverified / unknown
 

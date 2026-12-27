@@ -6,7 +6,7 @@
 - Repository: [GoogleCloudPlatform/cloud-sql-proxy](https://github.com/GoogleCloudPlatform/cloud-sql-proxy)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/cloud-sql-proxy/blob/main/README.md)
-- README blob SHA: 7fd1d469d78699fcbf00322ae541f2c7ce49529d
+- README blob SHA: b44db5b9c5bd22bc77ede14a74d8188819eae31e
 - README bytes captured: 38105
 - README truncated at capture limit: False
 - Repository ID: 43526067
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T19:01:03+00:00
+- Captured: 2026-12-27T12:59:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -99,10 +99,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1448
-- Forks at capture: 359
-- Last updated: 2026-12-16T14:36:28Z
-- Last pushed: 2026-12-17T23:01:57Z
+- Stars at capture: 1447
+- Forks at capture: 360
+- Last updated: 2026-12-25T01:13:44Z
+- Last pushed: 2026-12-25T18:34:57Z
 - Topics: cloud-sql, cloud-sql-proxy, gcp, google-cloud, google-cloud-platform, libraries
 
 ## Required manual review

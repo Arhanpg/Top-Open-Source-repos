@@ -6,8 +6,8 @@
 - Repository: [microsoft/Microsoft-AI-Decision-Framework](https://github.com/microsoft/Microsoft-AI-Decision-Framework)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/Microsoft-AI-Decision-Framework/blob/main/README.md)
-- README blob SHA: e44211e9cc26ede702733aa13bed6d0bf1bb0d7a
-- README bytes captured: 31977
+- README blob SHA: 435bf1de11c8a14e4e646b7f698254f91de6e184
+- README bytes captured: 31975
 - README truncated at capture limit: False
 - Repository ID: 1095210951
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T03:02:49+00:00
+- Captured: 2026-12-27T11:37:25+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,10 +88,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 112
+- Stars at capture: 114
 - Forks at capture: 33
-- Last updated: 2026-12-17T00:43:32Z
-- Last pushed: 2026-12-16T23:41:14Z
+- Last updated: 2026-12-25T06:55:37Z
+- Last pushed: 2026-12-23T20:13:39Z
 - Topics: Not supplied
 
 ## Required manual review

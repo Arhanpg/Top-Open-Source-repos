@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-27T08:16:33+00:00
+- Generated: 2026-12-27T13:25:48+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: C++, CMake
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: CMake configuration
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: isaac_ros_apriltag/CMakeLists.txt
 - Sampled source files: isaac_ros_apriltag/src/apriltag_node.cpp, isaac_ros_apriltag/include/isaac_ros_apriltag/apriltag_node.hpp, isaac_ros_apriltag/launch/isaac_ros_apriltag.launch.py, isaac_ros_apriltag/launch/isaac_ros_apriltag_core.launch.py
 - Git tree state: captured
-- Evidence fingerprint: ba2b76820b8ad0ec433f1433dae0cbfa502013696b52c12a658b6577273322d6
+- Evidence fingerprint: f31918c5e873200f7355b31ce2f2e79b887395bb35c5f0c81f830c43f4567d98
 
 ## Unverified / unknown
 

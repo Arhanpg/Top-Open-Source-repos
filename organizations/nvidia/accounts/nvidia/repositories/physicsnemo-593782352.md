@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T11:53:29+00:00
+- Captured: 2026-12-27T11:37:50+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -93,10 +93,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 4186
-- Forks at capture: 912
-- Last updated: 2026-12-20T06:37:07Z
-- Last pushed: 2026-12-19T18:06:23Z
+- Stars at capture: 4460
+- Forks at capture: 941
+- Last updated: 2026-12-27T05:10:50Z
+- Last pushed: 2026-12-26T09:29:04Z
 - Topics: cfd, deep-learning, machine-learning, nvidia-gpu, nvidia-warp, pde, physics, physics-ai, pytorch, scientific-machine-learning, sciml, structural-engineering, weather
 
 ## Required manual review

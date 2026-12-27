@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T05:47:46+00:00
+- Captured: 2026-12-27T09:10:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -94,7 +94,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 11
 - Forks at capture: 8
 - Last updated: 2026-11-18T12:47:54Z
-- Last pushed: 2026-11-11T01:58:21Z
+- Last pushed: 2026-12-25T08:12:00Z
 - Topics: ai, eda, integration, mcp
 
 ## Required manual review

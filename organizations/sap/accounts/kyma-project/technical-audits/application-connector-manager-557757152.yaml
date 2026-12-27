@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-27T08:05:13+00:00'
-evidence_fingerprint: 83f5aaaa9dca58008109da197482da526e57e9069f833e2cfd5a37f95844b062
+generated_at: '2026-12-27T13:14:28+00:00'
+evidence_fingerprint: 39c2c96c08610d42770b8a51d85e405bfcdf260a2756461b549a1a7cd89cae6a
 repository_metadata:
   company: SAP
   account: kyma-project
@@ -41,7 +41,14 @@ analysis:
   why_used: -->
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Go
+    - Makefile
+    - Shell
+    - Dockerfile
+    - JavaScript
+    - Go Template
+    - Mustache
     frameworks_and_libraries: []
     dependencies:
     - github.com/99designs/gqlgen
@@ -200,7 +207,14 @@ evidence_sources:
   blob_sha: e7e226269a306a428158726dbd655c92d6712314
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Go: 1008598
+    Makefile: 33288
+    Shell: 11886
+    Dockerfile: 4819
+    JavaScript: 2900
+    Go Template: 1410
+    Mustache: 591
 - type: Git tree
   status: captured
   sha: bcdc0514bd48d92066fe17539c8e603565c0b73c

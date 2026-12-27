@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-ai-for-software-engineering-on-aws](https://github.com/aws-samples/sample-ai-for-software-engineering-on-aws)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-ai-for-software-engineering-on-aws/blob/main/README.md)
-- README blob SHA: 15d3bacea7d2997bcaf8fb7053e73512ea2b701e
-- README bytes captured: 9957
+- README blob SHA: 8e6b7c1c58663c22e9e8215ad00284b5c7486ce4
+- README bytes captured: 10532
 - README truncated at capture limit: False
 - Repository ID: 1418770378
 - Evidence state: evidence captured; manual review pending
@@ -23,20 +23,20 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T12:16:26+00:00
+- Captured: 2026-12-27T12:50:53+00:00
 
 ### Short excerpt (up to 300 words)
 
-> AI coding assistants make 1. Install Kiro IDE See CONTRIBUTING for more
+> 1. Install Kiro IDE See CONTRIBUTING for more
 
 ### README headings
 
-- AI for Software Engineering on AWS: AI-DLC Samples
+- AI for Software Engineering on AWS
+- Three levels
+- Start here
 - Samples
-- Sample overview: AI-DLC agent team on Kiro Crew
-- Sample overview: embedded development
+- From a sample to your own environment
 - How a sample is organized
-- The one-day guided rehearsal
 - Getting started
 - Contributing
 - Security
@@ -45,10 +45,6 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
-
-### Project overview: Sample overview: AI-DLC agent team on Kiro Crew
-
-> AI coding assistants make
 
 ### Getting started and usage: Getting started
 
@@ -86,10 +82,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 2
-- Forks at capture: 3
-- Last updated: 2026-12-19T07:10:28Z
-- Last pushed: 2026-12-18T02:09:30Z
+- Stars at capture: 3
+- Forks at capture: 4
+- Last updated: 2026-12-23T02:34:58Z
+- Last pushed: 2026-12-25T01:58:27Z
 - Topics: Not supplied
 
 ## Required manual review

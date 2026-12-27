@@ -6,8 +6,8 @@
 - Repository: [amazon-connect/touchpoint-ios](https://github.com/amazon-connect/touchpoint-ios)
 - Default branch: main
 - README: [Open upstream README](https://github.com/amazon-connect/touchpoint-ios/blob/main/README.md)
-- README blob SHA: c6280862c223a0126e26758acff2784d01217827
-- README bytes captured: 46842
+- README blob SHA: f12dd9a598810f7f8f2b8cb13cd147f22bf56eb5
+- README bytes captured: 47107
 - README truncated at capture limit: False
 - Repository ID: 1412089480
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T09:45:27+00:00
+- Captured: 2026-12-27T10:23:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,16 +74,17 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 2,116,945 |
-| Shell | 64,594 |
+| Swift | 2,144,129 |
+| Shell | 69,195 |
 | Python | 13,341 |
-| Makefile | 3,929 |
+| Makefile | 3,864 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Makefile (capture: captured)
+- Demo/backend/package.json (capture: captured) — dependency clues: @aws-crypto/sha256-js, @aws-sdk/client-cloudformation, @aws-sdk/client-cognito-identity-provider, @aws-sdk/client-connect, @aws-sdk/client-secrets-manager, @aws-sdk/client-sts, @aws-sdk/credential-providers, @smithy/signature-v4, @types/aws-lambda, @types/node, amazon-connect-acxd-sdk, aws-cdk, aws-cdk-lib, cdk-nag, constructs, esbuild, tsx, typescript
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -95,9 +96,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 4
-- Forks at capture: 0
+- Forks at capture: 1
 - Last updated: 2026-11-12T01:26:14Z
-- Last pushed: 2026-12-17T20:32:59Z
+- Last pushed: 2026-12-23T18:34:29Z
 - Topics: amazon-connect, aws, callkit, chat, contact-center, customer-service, ios, sdk, swift, swift-package-manager, swiftui, webrtc
 
 ## Required manual review

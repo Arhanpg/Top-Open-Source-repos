@@ -6,8 +6,8 @@
 - Repository: [aws-ia/terraform-aws-permission-sets](https://github.com/aws-ia/terraform-aws-permission-sets)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-ia/terraform-aws-permission-sets/blob/main/README.md)
-- README blob SHA: b8747e6e86058758a4300ec7a24f183d223bb1fc
-- README bytes captured: 8613
+- README blob SHA: c9eab60dadb34267c00a5ceda52869e22efe56e8
+- README bytes captured: 8748
 - README truncated at capture limit: False
 - Repository ID: 802281020
 - Evidence state: evidence captured; manual review pending
@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-No GitHub description supplied.
+Use this module to dynamic manage AWS IAM Identity Center Permission Sets using Terraform and JSON file templates.
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T08:49:43+00:00
+- Captured: 2026-12-27T09:24:59+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,17 +61,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 10,771 |
-| Shell | 9,652 |
-| Dockerfile | 1,974 |
+| HCL | 11,427 |
+| Makefile | 6,024 |
+| Shell | 798 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- .project_automation/functional_tests/Dockerfile (capture: captured)
-- .project_automation/publication/Dockerfile (capture: captured)
-- .project_automation/static_tests/Dockerfile (capture: captured)
+- Makefile (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -83,9 +81,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 14
-- Forks at capture: 4
-- Last updated: 2026-12-16T03:40:18Z
-- Last pushed: 2026-12-19T01:06:38Z
+- Forks at capture: 5
+- Last updated: 2026-12-21T21:07:21Z
+- Last pushed: 2026-12-22T21:53:19Z
 - Topics: ia-automator
 
 ## Required manual review

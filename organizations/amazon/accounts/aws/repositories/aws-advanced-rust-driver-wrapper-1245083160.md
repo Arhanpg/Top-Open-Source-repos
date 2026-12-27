@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T11:44:41+00:00
+- Captured: 2026-12-27T12:02:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,8 +57,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 4,659,886 |
-| Java | 236,908 |
+| Rust | 4,790,822 |
+| Java | 237,320 |
 
 ## Build and dependency manifest paths
 
@@ -80,10 +80,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 5
+- Stars at capture: 6
 - Forks at capture: 1
-- Last updated: 2026-12-14T18:17:50Z
-- Last pushed: 2026-12-18T23:47:40Z
+- Last updated: 2026-12-21T02:40:45Z
+- Last pushed: 2026-12-24T10:52:41Z
 - Topics: Not supplied
 
 ## Required manual review

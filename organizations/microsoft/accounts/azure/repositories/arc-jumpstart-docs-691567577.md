@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T12:26:04+00:00
+- Captured: 2026-12-27T12:33:07+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,7 +73,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 58
 - Forks at capture: 109
 - Last updated: 2026-11-05T18:11:36Z
-- Last pushed: 2026-12-15T08:57:35Z
+- Last pushed: 2026-12-24T08:17:08Z
 - Topics: adaptive-cloud, aks, azure, azure-arc, azure-local, azure-stack-hci, cloud-native, community, iot, kubernetes
 
 ## Required manual review

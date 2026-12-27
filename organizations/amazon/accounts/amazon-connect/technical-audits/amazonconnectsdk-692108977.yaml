@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-27T07:52:31+00:00'
-evidence_fingerprint: 5ac9aa810a3a32a1389936557d7da305f910e0bcc7982fa7eff0762cf64224e8
+generated_at: '2026-12-27T13:01:48+00:00'
+evidence_fingerprint: c6ad66002640b6eb559995f1373b8048b9317c1af2550141d4d91f2efb7a63b3
 repository_metadata:
   company: Amazon
   account: amazon-connect
@@ -45,7 +45,9 @@ analysis:
     the Agent Workspace.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - TypeScript
+    - JavaScript
     frameworks_and_libraries: []
     dependencies:
     - '@amazon-connect/app-controller'
@@ -127,7 +129,9 @@ evidence_sources:
   blob_sha: 63cff6d242ecb3028a3f6b2cd39e7b0f069e2b15
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    TypeScript: 1437944
+    JavaScript: 10800
 - type: Git tree
   status: captured
   sha: babc133daa5143e48683e62faddd768e3bf879d8

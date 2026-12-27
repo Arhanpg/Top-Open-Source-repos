@@ -6,8 +6,8 @@
 - Repository: [aws/aws-advanced-nodejs-wrapper](https://github.com/aws/aws-advanced-nodejs-wrapper)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/aws-advanced-nodejs-wrapper/blob/main/README.md)
-- README blob SHA: cb0352c783b0c74126eada5dee72e8e05a5c4962
-- README bytes captured: 8440
+- README blob SHA: 54b466044d2d8db3f1f516ab9bade0c86e165f97
+- README bytes captured: 9498
 - README truncated at capture limit: False
 - Repository ID: 761426618
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T11:31:05+00:00
+- Captured: 2026-12-27T11:50:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -38,6 +38,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Enhanced Failure Monitoring
 - Using the AWS Advanced NodeJS Wrapper with RDS Multi-AZ DB Clusters
 - Using the AWS Advanced NodeJS Wrapper with plain RDS databases
+- Using the AWS Advanced NodeJS Wrapper with Aurora Data Groups and DB Cluster Groups
 - Getting Started
 - Documentation
 - Using the AWS Advanced NodeJS Wrapper
@@ -67,7 +68,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 2,073,001 |
+| TypeScript | 2,118,176 |
 | Java | 170,380 |
 | HTML | 41,832 |
 | JavaScript | 14,085 |
@@ -92,9 +93,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 40
-- Forks at capture: 21
+- Forks at capture: 22
 - Last updated: 2026-12-10T14:37:34Z
-- Last pushed: 2026-12-18T09:13:30Z
+- Last pushed: 2026-12-26T22:50:43Z
 - Topics: Not supplied
 
 ## Required manual review

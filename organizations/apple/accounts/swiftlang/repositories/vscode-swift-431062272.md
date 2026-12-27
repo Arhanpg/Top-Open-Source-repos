@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T12:20:14+00:00
+- Captured: 2026-12-27T12:09:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1076
+- Stars at capture: 1079
 - Forks at capture: 132
-- Last updated: 2026-12-17T17:37:26Z
-- Last pushed: 2026-12-16T19:15:05Z
+- Last updated: 2026-12-25T18:07:50Z
+- Last pushed: 2026-12-23T19:15:05Z
 - Topics: swift, vscode, vscode-extension
 
 ## Required manual review

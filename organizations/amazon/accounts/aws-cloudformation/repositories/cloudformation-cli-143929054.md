@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T09:16:11+00:00
+- Captured: 2026-12-27T09:33:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -67,7 +67,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 919,004 |
+| Python | 919,943 |
 
 ## Build and dependency manifest paths
 
@@ -88,7 +88,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 337
 - Forks at capture: 174
 - Last updated: 2026-12-12T18:16:09Z
-- Last pushed: 2026-12-18T00:13:22Z
+- Last pushed: 2026-12-23T00:11:28Z
 - Topics: aws, aws-cloudformation, cloudformation
 
 ## Required manual review

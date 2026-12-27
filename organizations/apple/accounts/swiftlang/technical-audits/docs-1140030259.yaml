@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-27T07:55:42+00:00'
-evidence_fingerprint: c6deb2ee6580ab3a313ccb50b5f44409f4f87788e034dca06b95279abc203343
+generated_at: '2026-12-27T13:05:00+00:00'
+evidence_fingerprint: d2469afef8bf6381c869b53f01d1e04f4d9afc82296f2ddf223d00f2b19c41e8
 repository_metadata:
   company: Apple
   account: swiftlang
@@ -38,7 +38,11 @@ analysis:
   why_used: Swift Documentation
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Swift
+    - Shell
+    - HTML
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools: []
@@ -61,7 +65,11 @@ evidence_sources:
   blob_sha: 48b18afef796f843f6cec4238fc59538a66e47c8
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 291558
+    Swift: 7626
+    Shell: 4368
+    HTML: 2185
 - type: Git tree
   status: captured
   sha: 5fa74888feaf41e4ec81525b1826cb79c1fbda68

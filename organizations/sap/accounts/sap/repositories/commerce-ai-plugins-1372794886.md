@@ -6,8 +6,8 @@
 - Repository: [SAP/commerce-ai-plugins](https://github.com/SAP/commerce-ai-plugins)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP/commerce-ai-plugins/blob/main/README.md)
-- README blob SHA: 81f29343dd03d24d8e7315a30dd112b1af486b53
-- README bytes captured: 3182
+- README blob SHA: c9306cd862a1e0b1e3401f60f3ff5c5113d0107e
+- README bytes captured: 3411
 - README truncated at capture limit: False
 - Repository ID: 1372794886
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T11:53:41+00:00
+- Captured: 2026-12-27T12:18:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,8 +64,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | JavaScript | 233,650 |
+| Shell | 43,089 |
 | TypeScript | 39,253 |
-| Shell | 3,041 |
 
 ## Build and dependency manifest paths
 
@@ -84,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 2
+- Stars at capture: 5
 - Forks at capture: 0
-- Last updated: 2026-12-18T14:31:38Z
-- Last pushed: 2026-12-18T14:28:20Z
+- Last updated: 2026-12-22T20:09:39Z
+- Last pushed: 2026-12-21T10:31:14Z
 - Topics: agent-skills, ai, ai-agents, claude, commerce, commerce-cloud, developer-ai-tools-kit, developer-tools, sap
 
 ## Required manual review

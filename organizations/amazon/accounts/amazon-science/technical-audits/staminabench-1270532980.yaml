@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-27T08:13:13+00:00'
-evidence_fingerprint: ec87df3fbaff0dcbaaa1733f6ffb3130b2df6a17eaed02cd5bb9b4c68667038a
+generated_at: '2026-12-27T13:22:28+00:00'
+evidence_fingerprint: 683e77bae489646bdfce9e569e7a7acc8ccef1e5585e3b451f150850026b1b61
 repository_metadata:
   company: Amazon
   account: amazon-science
@@ -36,7 +36,9 @@ analysis:
   why_used: paper | data
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Shell
     frameworks_and_libraries: []
     dependencies:
     - fastapi
@@ -83,7 +85,9 @@ evidence_sources:
   blob_sha: 4bc1f304817fef5add0984abc8bc6066085600c4
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 7908386
+    Shell: 2344
 - type: Git tree
   status: captured
   sha: 455365461b961b70996fb9c32fcaafb7db1b52c0

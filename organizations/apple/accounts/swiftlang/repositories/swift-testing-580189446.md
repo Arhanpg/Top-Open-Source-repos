@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T12:05:05+00:00
+- Captured: 2026-12-27T12:00:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,7 +56,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Swift | 2,491,928 |
-| C | 72,948 |
+| C | 72,984 |
 | CMake | 48,632 |
 | C++ | 4,149 |
 | Dockerfile | 683 |
@@ -81,10 +81,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 2182
-- Forks at capture: 176
-- Last updated: 2026-12-17T09:54:17Z
-- Last pushed: 2026-12-19T22:18:02Z
+- Stars at capture: 2183
+- Forks at capture: 178
+- Last updated: 2026-12-27T02:25:52Z
+- Last pushed: 2026-12-26T20:12:01Z
 - Topics: software-quality, swift, swift-macros, testing, unit-testing
 
 ## Required manual review

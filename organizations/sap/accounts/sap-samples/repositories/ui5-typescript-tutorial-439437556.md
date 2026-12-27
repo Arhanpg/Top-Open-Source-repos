@@ -6,8 +6,8 @@
 - Repository: [SAP-samples/ui5-typescript-tutorial](https://github.com/SAP-samples/ui5-typescript-tutorial)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP-samples/ui5-typescript-tutorial/blob/main/README.md)
-- README blob SHA: 5f81e44f28de2ec1f5c591d079e1f9489f3ec19a
-- README bytes captured: 7038
+- README blob SHA: 09e29ffb1b6591afbcef5dbef48f2dfdf902bf44
+- README bytes captured: 7102
 - README truncated at capture limit: False
 - Repository ID: 439437556
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T12:00:17+00:00
+- Captured: 2026-12-27T11:45:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,20 +66,20 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 71,702 |
-| HTML | 17,017 |
-| JavaScript | 16,054 |
+| TypeScript | 77,796 |
+| JavaScript | 31,132 |
+| HTML | 20,452 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- generator/package.json (capture: captured) — dependency clues: @prettier/plugin-xml, chalk, eslint, eslint-plugin-jsdoc, glob, husky, lint-staged, npm-run-all, package-json, prettier, prettier-plugin-properties, pretty-quick, semver, upath, yeoman-assert, yeoman-generator, yeoman-test, yosay
-- exercises/ex1/com.myorg.myapp/package.json (capture: captured) — dependency clues: @eslint/js, @openui5/types, @ui5/cli, eslint, karma, karma-chrome-launcher, karma-coverage, karma-ui5, karma-ui5-transpile, rimraf, typescript, typescript-eslint, ui5-middleware-livereload, ui5-tooling-transpile
-- exercises/ex2/com.myorg.myapp/package.json (capture: captured) — dependency clues: @eslint/js, @openui5/types, @ui5/cli, eslint, karma, karma-chrome-launcher, karma-coverage, karma-ui5, karma-ui5-transpile, rimraf, typescript, typescript-eslint, ui5-middleware-livereload, ui5-tooling-transpile
-- exercises/ex3/com.myorg.myapp/package.json (capture: captured) — dependency clues: @eslint/js, @openui5/types, @ui5/cli, eslint, karma, karma-chrome-launcher, karma-coverage, karma-ui5, karma-ui5-transpile, rimraf, typescript, typescript-eslint, ui5-middleware-livereload, ui5-tooling-transpile
-- exercises/ex4/com.myorg.myapp/package.json (capture: captured) — dependency clues: @eslint/js, @openui5/types, @ui5/cli, eslint, karma, karma-chrome-launcher, karma-coverage, karma-ui5, karma-ui5-transpile, nominatim-client, rimraf, typescript, typescript-eslint, ui5-middleware-livereload, ui5-tooling-modules, ui5-tooling-transpile
-- exercises/ex5/com.myorg.myapp/package.json (capture: captured) — dependency clues: @eslint/js, @openui5/types, @ui5/cli, @ui5/ts-interface-generator, eslint, karma, karma-chrome-launcher, karma-coverage, karma-ui5, karma-ui5-transpile, nominatim-client, rimraf, typescript, typescript-eslint, ui5-middleware-livereload, ui5-tooling-modules, ui5-tooling-transpile
+- generator/package.json (capture: captured) — dependency clues: @eslint/js, @prettier/plugin-xml, @yeoman/adapter, @yeoman/types, chalk, eslint, eslint-plugin-jsdoc, glob, globals, husky, js-yaml, lint-staged, mem-fs, package-json, prettier, prettier-plugin-properties, pretty-quick, semver, upath, yeoman-environment
+- exercises/ex1/com.myorg.myapp/package.json (capture: captured) — dependency clues: @eslint/js, @openui5/types, @ui5/cli, @ui5/linter, babel-plugin-istanbul, eslint, globals, nyc, puppeteer, rimraf, typescript, typescript-eslint, ui5-middleware-livereload, ui5-test-runner, ui5-tooling-transpile
+- exercises/ex2/com.myorg.myapp/package.json (capture: captured) — dependency clues: @eslint/js, @openui5/types, @ui5/cli, @ui5/linter, babel-plugin-istanbul, eslint, globals, nyc, puppeteer, rimraf, typescript, typescript-eslint, ui5-middleware-livereload, ui5-test-runner, ui5-tooling-transpile
+- exercises/ex3/com.myorg.myapp/package.json (capture: captured) — dependency clues: @eslint/js, @openui5/types, @ui5/cli, @ui5/linter, babel-plugin-istanbul, eslint, globals, nyc, puppeteer, rimraf, typescript, typescript-eslint, ui5-middleware-livereload, ui5-test-runner, ui5-tooling-transpile
+- exercises/ex4/com.myorg.myapp/package.json (capture: captured) — dependency clues: @eslint/js, @openui5/types, @ui5/cli, @ui5/linter, babel-plugin-istanbul, eslint, globals, nominatim-client, nyc, puppeteer, rimraf, typescript, typescript-eslint, ui5-middleware-livereload, ui5-test-runner, ui5-tooling-modules, ui5-tooling-transpile
+- exercises/ex5/com.myorg.myapp/package.json (capture: captured) — dependency clues: @eslint/js, @openui5/types, @ui5/cli, @ui5/linter, @ui5/ts-interface-generator, babel-plugin-istanbul, eslint, globals, nominatim-client, nyc, puppeteer, rimraf, typescript, typescript-eslint, ui5-middleware-livereload, ui5-test-runner, ui5-tooling-modules, ui5-tooling-transpile
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -90,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 109
+- Stars at capture: 108
 - Forks at capture: 24
-- Last updated: 2026-06-29T15:45:26Z
-- Last pushed: 2026-12-17T11:07:54Z
+- Last updated: 2026-12-21T20:23:07Z
+- Last pushed: 2026-12-23T14:38:17Z
 - Topics: open-source, openui5, sample, sample-code, sapui5, typescript, ui5
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T09:27:36+00:00
+- Captured: 2026-12-27T10:00:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -51,12 +51,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | HTML | 14,442,465 |
-| Rust | 12,004,948 |
-| Python | 3,374,933 |
-| JavaScript | 792,709 |
+| Rust | 12,144,158 |
+| Python | 3,386,882 |
+| JavaScript | 794,432 |
 | CSS | 100,916 |
-| Starlark | 62,444 |
-| Shell | 50,554 |
+| Starlark | 62,514 |
+| Shell | 50,866 |
 | RenderScript | 1 |
 
 ## Build and dependency manifest paths
@@ -79,10 +79,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 35
-- Forks at capture: 115
-- Last updated: 2026-11-28T23:01:45Z
-- Last pushed: 2026-12-19T01:35:02Z
+- Stars at capture: 36
+- Forks at capture: 118
+- Last updated: 2026-12-23T01:06:27Z
+- Last pushed: 2026-12-25T04:21:10Z
 - Topics: Not supplied
 
 ## Required manual review

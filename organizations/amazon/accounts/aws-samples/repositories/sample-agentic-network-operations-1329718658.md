@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-agentic-network-operations](https://github.com/aws-samples/sample-agentic-network-operations)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-agentic-network-operations/blob/main/README.md)
-- README blob SHA: 98b8ab4e3dc9f20ca6e8efb7dda1cb1c73e46166
-- README bytes captured: 30299
+- README blob SHA: 382d9b118c294ee6a05b0b37c8770dc0946f1b8d
+- README bytes captured: 32135
 - README truncated at capture limit: False
 - Repository ID: 1329718658
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T11:58:05+00:00
+- Captured: 2026-12-27T12:19:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,7 +48,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Quick Start
 - Setup
 - 1. Deploy the Data Infrastructure
-- 2. Generate and Export Data (optional)
+- 2. Generate and Export Data (optional, skip for the demo)
 - 3. Create the Neptune Analytics Graph
 - Create the graph and import the data in one step. This takes 5-10 minutes.
 - 4. Initialise the Workforce Database
@@ -92,7 +92,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 363,919 |
+| Python | 366,549 |
 | HTML | 15,087 |
 | Shell | 4,584 |
 | PLpgSQL | 1,639 |
@@ -120,7 +120,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 0
 - Last updated: 2026-08-18T07:08:45Z
-- Last pushed: 2026-12-18T16:27:30Z
+- Last pushed: 2026-12-23T07:41:23Z
 - Topics: Not supplied
 
 ## Required manual review

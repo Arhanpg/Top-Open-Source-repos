@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T12:04:17+00:00
+- Captured: 2026-12-27T12:27:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -120,10 +120,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 4
+- Stars at capture: 5
 - Forks at capture: 6
-- Last updated: 2026-12-04T13:59:39Z
-- Last pushed: 2026-12-16T21:10:54Z
+- Last updated: 2026-12-26T07:57:25Z
+- Last pushed: 2026-12-26T19:20:43Z
 - Topics: agentcore, amazon-bedrock, aws, aws-samples, cdk, dynamic-pricing, generative-ai, mcp, multi-agent, retail
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T08:50:31+00:00
+- Captured: 2026-12-27T09:35:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -100,10 +100,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 967
-- Forks at capture: 190
-- Last updated: 2026-12-15T17:56:02Z
-- Last pushed: 2026-12-20T00:04:50Z
+- Stars at capture: 972
+- Forks at capture: 191
+- Last updated: 2026-12-24T02:16:15Z
+- Last pushed: 2026-12-24T14:33:54Z
 - Topics: agent-plugins, agent-skills, agents, aws, coding-agent-skills, coding-agents
 
 ## Required manual review

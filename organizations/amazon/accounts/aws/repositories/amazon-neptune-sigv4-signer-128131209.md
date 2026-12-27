@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T04:25:29+00:00
+- Captured: 2026-12-27T10:37:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,7 +70,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 18
 - Forks at capture: 8
 - Last updated: 2026-08-20T17:21:51Z
-- Last pushed: 2026-08-20T17:21:06Z
+- Last pushed: 2026-12-21T22:54:04Z
 - Topics: amazon-neptune, aws-neptune
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T12:23:02+00:00
+- Captured: 2026-12-27T12:06:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -51,24 +51,23 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | C++ | 5,229,565 |
 | Assembly | 5,081,430 |
 | C | 3,931,518 |
-| Swift | 1,238,455 |
+| Swift | 1,240,206 |
 | NASL | 273,002 |
 | Shell | 30,469 |
 | Python | 28,783 |
 | CMake | 10,880 |
 | Ruby | 4,965 |
-| Dockerfile | 1,005 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - CMakeLists.txt (capture: captured)
-- docker/Dockerfile (capture: captured)
 - Sources/CMakeLists.txt (capture: captured)
 - cmake/modules/CMakeLists.txt (capture: captured)
 - Sources/CNIOBoringSSL/CMakeLists.txt (capture: captured)
 - Sources/CNIOBoringSSLShims/CMakeLists.txt (capture: captured)
+- Sources/NIOSSL/CMakeLists.txt (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -80,9 +79,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 448
-- Forks at capture: 204
+- Forks at capture: 207
 - Last updated: 2026-12-07T21:39:07Z
-- Last pushed: 2026-12-17T10:18:39Z
+- Last pushed: 2026-12-23T18:24:34Z
 - Topics: swift5, swiftnio, tls, tls-support
 
 ## Required manual review

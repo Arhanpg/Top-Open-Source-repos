@@ -6,8 +6,8 @@
 - Repository: [Tencent/TokenHub-Vendor-Verifier](https://github.com/Tencent/TokenHub-Vendor-Verifier)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Tencent/TokenHub-Vendor-Verifier/blob/main/README.md)
-- README blob SHA: 618f1e2be31e5e1fe242e844f7fdba89f8f21f7b
-- README bytes captured: 11374
+- README blob SHA: fde5caa529b23df0746369646e3c6f95ebfd25d4
+- README bytes captured: 12228
 - README truncated at capture limit: False
 - Repository ID: 1352129248
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T11:54:05+00:00
+- Captured: 2026-12-27T12:10:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -79,10 +79,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Unknown
-- Stars at capture: 36
-- Forks at capture: 9
-- Last updated: 2026-12-12T03:21:34Z
-- Last pushed: 2026-12-19T19:18:24Z
+- Stars at capture: 37
+- Forks at capture: 10
+- Last updated: 2026-12-25T02:03:31Z
+- Last pushed: 2026-12-26T22:57:23Z
 - Topics: Not supplied
 
 ## Required manual review

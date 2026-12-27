@@ -6,8 +6,8 @@
 - Repository: [apple/swift-nio-extras](https://github.com/apple/swift-nio-extras)
 - Default branch: main
 - README: [Open upstream README](https://github.com/apple/swift-nio-extras/blob/main/README.md)
-- README blob SHA: f4c3d42b2b0cba2b8cd47ddd4b9897d456e783fc
-- README bytes captured: 5197
+- README blob SHA: b1e21b2518037d7581931381e1979639a926c8a6
+- README bytes captured: 5219
 - README truncated at capture limit: False
 - Repository ID: 133407752
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T12:01:52+00:00
+- Captured: 2026-12-27T11:43:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,7 +50,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 1,191,963 |
+| Swift | 1,195,410 |
 | C | 1,032,084 |
 | Shell | 7,178 |
 
@@ -70,9 +70,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 252
-- Forks at capture: 111
-- Last updated: 2026-12-15T22:04:10Z
-- Last pushed: 2026-12-18T14:13:37Z
+- Forks at capture: 114
+- Last updated: 2026-12-22T00:09:23Z
+- Last pushed: 2026-12-23T22:07:47Z
 - Topics: swift5, swiftnio
 
 ## Required manual review

@@ -6,7 +6,9 @@
 - Repository: [NVIDIA-ISAAC-ROS/isaac_ros_object_detection](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_object_detection)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_object_detection/blob/main/README.md)
-- README blob SHA: e64e84fae148ae056f7ab86374368308fff5ad8c
+- README blob SHA: f2716ad58f026378be0ee809fb9cc3989ba52cba
+- README bytes captured: 16024
+- README truncated at capture limit: False
 - Repository ID: 472931232
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:39:31+00:00
+- Captured: 2026-12-27T11:10:02+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> NVIDIA-accelerated, deep learned model support for object detection including DetectNet. Isaac ROS Object Detection contains ROS 2 packages to perform object detection. `isaac_ros_rtdetr`, `isaac_ros_detectnet`, `isaac_ros_yolov8`, and `isaac_ros_grounding_dino` each provide a method for spatial classification using bounding boxes with an input image. Classification is performed by a GPU-accelerated model of the appropriate architecture: - `isaac_ros_rtdetr`: RT-DETR models - `isaac_ros_detectnet`: DetectNet models - `isaac_ros_yolov8`: YOLOv8 models - `isaac_ros_grounding_dino`: Grounding DINO models The output prediction can be used by perception functions to understand the presence and spatial location of an object in an image. Each Isaac ROS Object Detection package is used in
+> Isaac ROS Object Detection
 
 ### README headings
 
@@ -36,6 +38,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Documentation
 - Packages
 - Latest
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Overview
+
+> Isaac ROS Object Detection
 
 ## GitHub language statistics
 
@@ -68,10 +78,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 206
-- Forks at capture: 51
-- Last updated: 2026-11-19T04:42:23Z
-- Last pushed: 2026-11-18T06:57:16Z
+- Stars at capture: 208
+- Forks at capture: 50
+- Last updated: 2026-12-24T07:51:57Z
+- Last pushed: 2026-12-22T00:24:09Z
 - Topics: deep-learning, gpu, inference, jetson, machine-learning, nvidia, object-detection, ros, ros2, ros2-humble, tensorrt, triton
 
 ## Required manual review

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-27T08:11:14+00:00'
-evidence_fingerprint: 0f499dde98506b86bebc945acabbbd7be298b29374d5c47c1f5634d370608516
+generated_at: '2026-12-27T13:20:28+00:00'
+evidence_fingerprint: 2109ca16105a861a0c7a83350d03cab9d43e0caa8410cceaa088517ba0db6b5e
 repository_metadata:
   company: SAP
   account: cap-js
@@ -41,7 +41,11 @@ analysis:
   why_used: CAP plugin to build agents
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - JavaScript
+    - HTML
+    - CAP CDS
+    - Java
     frameworks_and_libraries: []
     dependencies:
     - '@a2a-js/sdk'
@@ -127,7 +131,11 @@ evidence_sources:
   blob_sha: 954fac038a39c2cdfd41732ed0d7db8737cc3ea0
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    JavaScript: 978235
+    HTML: 56560
+    CAP CDS: 39940
+    Java: 2633
 - type: Git tree
   status: captured
   sha: 0a9170c1dcacfb2e72be5c0990cb9d22b484ec73

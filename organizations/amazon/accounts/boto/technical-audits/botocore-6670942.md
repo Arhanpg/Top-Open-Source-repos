@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-27T08:01:44+00:00
+- Generated: 2026-12-27T13:11:00+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, Gherkin
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Python project manifest, pip requirements file
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, requirements.txt, setup.py, docs/Makefile
 - Sampled source files: botocore/__init__.py, botocore/args.py, botocore/auth.py, botocore/awsrequest.py
 - Git tree state: captured
-- Evidence fingerprint: c439ceb5459da197bc1fa8c408683a9a80be1a2a4cbcb846e50b1dd0b72d16b4
+- Evidence fingerprint: 7096749d17be09f6b134542beb796526100e415c86818ccc97e563b4cc56ac57
 
 ## Unverified / unknown
 

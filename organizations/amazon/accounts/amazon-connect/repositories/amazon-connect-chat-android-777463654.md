@@ -6,8 +6,8 @@
 - Repository: [amazon-connect/amazon-connect-chat-android](https://github.com/amazon-connect/amazon-connect-chat-android)
 - Default branch: main
 - README: [Open upstream README](https://github.com/amazon-connect/amazon-connect-chat-android/blob/main/README.md)
-- README blob SHA: 72db513f6cc2a3ea564c5a678c0e3ce151f72cb4
-- README bytes captured: 36824
+- README blob SHA: 94acff1f3b300f0ba7fe3410c72349e13a038968
+- README bytes captured: 39594
 - README truncated at capture limit: False
 - Repository ID: 777463654
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T08:38:03+00:00
+- Captured: 2026-12-27T09:12:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,7 +92,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Kotlin | 529,804 |
+| Kotlin | 553,106 |
 
 ## Build and dependency manifest paths
 
@@ -114,7 +114,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 8
 - Forks at capture: 4
 - Last updated: 2026-11-03T00:04:32Z
-- Last pushed: 2026-12-17T07:34:00Z
+- Last pushed: 2026-12-25T22:40:50Z
 - Topics: amazon-connect, amazon-connect-chat, android-sdk, kotlin
 
 ## Required manual review

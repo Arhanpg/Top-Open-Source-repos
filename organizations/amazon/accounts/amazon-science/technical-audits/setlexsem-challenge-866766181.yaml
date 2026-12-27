@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-27T07:59:59+00:00'
-evidence_fingerprint: 4c63ea802435d486ae89664d594bcc132ee9d3f23a78f51b939dcb821f18c52e
+generated_at: '2026-12-27T13:09:16+00:00'
+evidence_fingerprint: 4765de38b6095d986aa46a4865d401d827a52c65cfb35d4229b223488359369a
 repository_metadata:
   company: Amazon
   account: amazon-science
@@ -41,7 +41,10 @@ analysis:
     code was last updated in December 2026 to use the language models available on Amazon Bedrock at that time.'
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Shell
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -74,7 +77,10 @@ evidence_sources:
   blob_sha: 1a95b698e17821ef719cc495f7d087a3d2e3e234
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 199687
+    Jupyter Notebook: 27153
+    Shell: 1579
 - type: Git tree
   status: captured
   sha: 4b6093dbfce7b38a37cf6fbfe5d3e8db152bfd33

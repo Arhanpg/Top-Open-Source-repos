@@ -6,7 +6,9 @@
 - Repository: [NVIDIA-ISAAC-ROS/isaac_ros_dnn_inference](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_dnn_inference)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_dnn_inference/blob/main/README.md)
-- README blob SHA: 583a46b1f75ef067cdfdc32e0043c784a574b940
+- README blob SHA: 1bfbb309f2c16676aeb79c808ee6581b9ac17577
+- README bytes captured: 17335
+- README truncated at capture limit: False
 - Repository ID: 416922955
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:45:52+00:00
+- Captured: 2026-12-27T10:20:25+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> NVIDIA-accelerated DNN model inference ROS 2 packages using NVIDIA Triton/TensorRT for both Jetson and x86_64 with CUDA-capable GPU. Learn how to use this package by watching our on-demand webinar: Isaac ROS DNN Inference contains ROS 2 packages for performing DNN inference, providing AI-based perception for robotics applications. DNN inference uses a pre-trained DNN model to ingest an input Tensor and output a prediction to an output Tensor. Above is a typical graph of nodes for DNN inference on image data. The input image is resized to match the input resolution of the DNN; the image resolution may be reduced to
+> Isaac ROS DNN Inference
 
 ### README headings
 
@@ -38,13 +40,21 @@ This is repository-owner metadata, not an independently verified technical summa
 - Packages
 - Latest
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Overview
+
+> Isaac ROS DNN Inference
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| C++ | 223,997 |
+| C++ | 224,639 |
 | CMake | 23,967 |
 
 ## Build and dependency manifest paths
@@ -67,10 +77,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 143
-- Forks at capture: 25
-- Last updated: 2026-10-27T03:11:42Z
-- Last pushed: 2026-11-18T06:57:01Z
+- Stars at capture: 144
+- Forks at capture: 24
+- Last updated: 2026-12-24T07:52:10Z
+- Last pushed: 2026-12-22T00:23:55Z
 - Topics: ai, deep-learning, deeplearning, dnn, gpu, jetson, nvidia, ros, ros2, ros2-humble, tao, tensorrt, tensorrt-inference, triton, triton-inference-server
 
 ## Required manual review

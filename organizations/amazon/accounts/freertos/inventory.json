@@ -1773,26 +1773,57 @@
       "open_issues": 6,
       "topics": [],
       "last_seen_scan_id": "2026-12-27T07:42:14+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/FreeRTOS/FreeRTOS-Kernel-Community-Supported-Ports/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "b0126d70fda88c371620f6705f29bbf1d8df6d0e",
+      "readme_excerpt": "This repository contains FreeRTOS ports supported by FreeRTOS community members. For a community supported FreeRTOS port: The code has not been reviewed by the FreeRTOS",
+      "readme_headings": [
+        "FreeRTOS Community Supported Ports",
+        "License"
+      ],
+      "languages_bytes": {
+        "C": 1091228,
+        "Assembly": 157336,
+        "CMake": 25432,
+        "Linker Script": 6083,
+        "Python": 4604
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "GCC/RP2350_ARM_NTZ/CMakeLists.txt",
+          "sha": "3abbabc00819aa0f8be0e5e49ecb412483268ad6",
+          "size": 2299,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "GCC/RP2350_RISC-V/CMakeLists.txt",
+          "sha": "3abbabc00819aa0f8be0e5e49ecb412483268ad6",
+          "size": 2299,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-23T20:13:57+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-27T09:16:34+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "readme_sections": [],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "FreeRTOS Community Supported Ports",
+          "excerpt": "This repository contains FreeRTOS ports supported by FreeRTOS community members. For a community supported FreeRTOS port: The code has not been reviewed by the FreeRTOS"
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 1491,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "readme_unavailable_reason": null
     },
     "FreeRTOS/FreeRTOS-Kernel-Partner-Supported-Ports": {
       "id": 375531850,
@@ -2150,23 +2181,99 @@
       "open_issues": 91,
       "topics": [],
       "last_seen_scan_id": "2026-12-27T07:42:14+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/FreeRTOS/FreeRTOS-Plus-TCP/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "1a669d14cb3141408049b6c93fcbb44664202407",
+      "readme_excerpt": "The easiest way to If you wish to",
+      "readme_headings": [
+        "FreeRTOS-Plus-TCP Library",
+        "Getting started",
+        "Getting help",
+        "Upgrading to V4.3.0 and above",
+        "Upgrading to V3.0.0 and V3.1.0",
+        "Generating pre V3.0.0 folder structure for backward compatibility:",
+        "To consume FreeRTOS+TCP",
+        "Consume with CMake",
+        "Select the native compile PORT",
+        "Or: select a cross-compile PORT",
+        "Consuming stand-alone",
+        "Porting",
+        "Repository structure",
+        "Note",
+        "Kernel sources",
+        "CBMC"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Getting started",
+          "excerpt": "The easiest way to"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Generating pre V3.0.0 folder structure for backward compatibility:",
+          "excerpt": "If you wish to"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 9798,
+      "languages_bytes": {
+        "C": 11318376,
+        "CMake": 313928,
+        "Python": 98975,
+        "Makefile": 611
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "CMakeLists.txt",
+          "sha": "2e2266c0b81c43c49ccb8251d5d6ee7f1b4f7bb5",
+          "size": 8289,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "source/CMakeLists.txt",
+          "sha": "47170a75690f3618aaf4ec3350e18c1970cf9626",
+          "size": 3165,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "test/CMakeLists.txt",
+          "sha": "0a3de4a8a14f030def75ff2c030cfd69d1584d59",
+          "size": 190,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "tools/CMakeLists.txt",
+          "sha": "d9d827138b67011d64e9142fbbfcb2a371fcaa0a",
+          "size": 1235,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "source/portable/CMakeLists.txt",
+          "sha": "4afd6fca1dd8e606239f3221db8fdb453c814da5",
+          "size": 1533,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "test/build-combination/CMakeLists.txt",
+          "sha": "f170af459e597e804b56de160fb93519eb6db7a5",
+          "size": 9581,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-20T09:53:40+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-27T09:26:36+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -3048,23 +3155,78 @@
       "open_issues": 8,
       "topics": [],
       "last_seen_scan_id": "2026-12-27T07:42:14+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/FreeRTOS/Lab-Project-FreeRTOS-FAT/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "f95467506b6a6c23c9108ab7a0d87530d6592f15",
+      "readme_excerpt": "FreeRTOS+FAT is an open source, thread aware and scalable FAT12/FAT16/FAT32 DOS /Windows compatible embedded FAT file system which was recently acquired by FreeRTOS+FAT is already",
+      "readme_headings": [
+        "FreeRTOS+FAT: DOS Compatible Embedded FAT File System",
+        "To consume FreeRTOS+FAT",
+        "Consume with CMake",
+        "...",
+        "Select the native compile PORT",
+        "Select the cross-compile PORT",
+        "Consuming stand-alone",
+        "Running the unit tests",
+        "Notes"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "FreeRTOS+FAT: DOS Compatible Embedded FAT File System",
+          "excerpt": "FreeRTOS+FAT is an open source, thread aware and scalable FAT12/FAT16/FAT32 DOS /Windows compatible embedded FAT file system which was recently acquired by FreeRTOS+FAT is already"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 3820,
+      "languages_bytes": {
+        "C": 1872279,
+        "CMake": 30505
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "CMakeLists.txt",
+          "sha": "947ab644fc0a938a961f022492c1536f95ceb30b",
+          "size": 9077,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "portable/CMakeLists.txt",
+          "sha": "e98850020a7bb68e98a40d1b163eeb2904b8e8af",
+          "size": 3780,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "test/CMakeLists.txt",
+          "sha": "94162a6cba75f6af7cf0f92a1bd9a44d095facf5",
+          "size": 36,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "test/build-combination/CMakeLists.txt",
+          "sha": "0c13e5048066082ae0272c0f139163f27846b219",
+          "size": 1399,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "test/unit-test/CMakeLists.txt",
+          "sha": "134ad13a4980a4aeee40658f681c7dd71dd7cc67",
+          "size": 5861,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-20T09:00:23+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-27T09:05:35+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -3505,6 +3667,6 @@
   "refresh_in_progress": false,
   "repository_count": 44,
   "retrieved_at": "2026-12-27T07:42:18+00:00",
-  "enrichment_cursor": "freertos/freertos-website-content",
-  "last_enrichment_run_at": "2026-12-20T09:59:39+00:00"
+  "enrichment_cursor": "freertos/freertos-plus-tcp",
+  "last_enrichment_run_at": "2026-12-27T09:26:36+00:00"
 }

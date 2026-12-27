@@ -6,8 +6,8 @@
 - Repository: [aws/agentcore-cli](https://github.com/aws/agentcore-cli)
 - Default branch: v1.x
 - README: [Open upstream README](https://github.com/aws/agentcore-cli/blob/v1.x/README.md)
-- README blob SHA: 406f2c0b32d96895f97a0b92f997f538fbc1b5a5
-- README bytes captured: 19608
+- README blob SHA: c06f3987526c43e17677a129315851099c83ae7b
+- README bytes captured: 19936
 - README truncated at capture limit: False
 - Repository ID: 1142733186
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T08:48:43+00:00
+- Captured: 2026-12-27T09:24:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,9 +57,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 8,950,514 |
-| Python | 146,588 |
-| JavaScript | 10,192 |
+| TypeScript | 9,007,416 |
+| Python | 146,769 |
+| JavaScript | 10,199 |
 | Dockerfile | 1,616 |
 | Makefile | 617 |
 | Cedar | 173 |
@@ -84,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 353
-- Forks at capture: 144
-- Last updated: 2026-12-20T02:18:36Z
-- Last pushed: 2026-12-18T08:52:51Z
+- Stars at capture: 355
+- Forks at capture: 149
+- Last updated: 2026-12-26T13:55:05Z
+- Last pushed: 2026-12-26T01:31:53Z
 - Topics: Not supplied
 
 ## Required manual review

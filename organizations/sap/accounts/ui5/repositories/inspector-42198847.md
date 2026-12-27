@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T08:56:11+00:00
+- Captured: 2026-12-27T09:31:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,7 +50,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 996,402 |
+| JavaScript | 997,401 |
 | CSS | 94,098 |
 | Less | 59,950 |
 | HTML | 11,421 |
@@ -73,10 +73,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 150
+- Stars at capture: 149
 - Forks at capture: 60
-- Last updated: 2026-11-25T07:56:49Z
-- Last pushed: 2026-12-18T14:46:57Z
+- Last updated: 2026-12-21T20:07:49Z
+- Last pushed: 2026-12-22T13:01:30Z
 - Topics: Not supplied
 
 ## Required manual review

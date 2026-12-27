@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T09:25:24+00:00
+- Captured: 2026-12-27T09:04:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -77,9 +77,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 36
-- Forks at capture: 86
+- Forks at capture: 87
 - Last updated: 2026-11-11T20:26:00Z
-- Last pushed: 2026-12-18T06:23:14Z
+- Last pushed: 2026-12-24T01:12:16Z
 - Topics: bottlerocket
 
 ## Required manual review

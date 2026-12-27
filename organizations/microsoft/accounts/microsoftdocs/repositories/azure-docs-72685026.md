@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T11:14:42+00:00
+- Captured: 2026-12-27T10:34:50+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,7 +57,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Markdown | 177,691,409 |
+| Markdown | 177,815,592 |
 | Mermaid | 332 |
 
 ## Build and dependency manifest paths
@@ -75,10 +75,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: CC-BY-4.0
-- Stars at capture: 11034
-- Forks at capture: 21693
-- Last updated: 2026-12-19T21:56:33Z
-- Last pushed: 2026-12-20T06:15:06Z
+- Stars at capture: 11032
+- Forks at capture: 21677
+- Last updated: 2026-12-27T05:21:04Z
+- Last pushed: 2026-12-24T07:10:15Z
 - Topics: skilling
 
 ## Required manual review

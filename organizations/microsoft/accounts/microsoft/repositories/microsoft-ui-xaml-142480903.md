@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T03:04:51+00:00
+- Captured: 2026-12-27T11:51:39+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,14 +58,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 74,274,396 |
-| C# | 32,720,207 |
-| PowerShell | 1,443,266 |
+| C++ | 74,583,379 |
+| C# | 33,050,149 |
+| PowerShell | 1,557,718 |
 | Roff | 827,403 |
-| C | 787,683 |
+| C | 787,717 |
+| Python | 673,121 |
 | JavaScript | 248,689 |
 | Rich Text Format | 125,935 |
-| Batchfile | 82,645 |
+| Batchfile | 83,153 |
 | HTML | 66,980 |
 | ANTLR | 41,110 |
 | XSLT | 10,808 |
@@ -92,10 +93,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 8727
-- Forks at capture: 988
-- Last updated: 2026-12-19T16:45:17Z
-- Last pushed: 2026-12-20T06:26:19Z
+- Stars at capture: 8741
+- Forks at capture: 990
+- Last updated: 2026-12-27T02:40:03Z
+- Last pushed: 2026-12-27T07:16:04Z
 - Topics: cpp, csharp, desktop, fluent-design, uwp, windows, windows-10, winui, winui3, xaml
 
 ## Required manual review

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-27T07:57:02+00:00'
-evidence_fingerprint: c23899a8c9e28d8ffcf48ee0aebb4ed742d0cbe91aecb4c6d29c354344050fe9
+generated_at: '2026-12-27T13:06:19+00:00'
+evidence_fingerprint: abb03f7bce1b60f9aee8a95c2824765d86bbb0bf4eabb4db83a4a5ac83a38a70
 repository_metadata:
   company: NVIDIA
   account: NVIDIA-ISAAC-ROS
@@ -31,7 +31,8 @@ analysis:
   why_used: Unknown from inspected evidence
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Starlark
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools: []
@@ -53,7 +54,8 @@ evidence_sources:
   blob_sha: 5a86cfe9baf5a41b9e3898355848b9ed1abd8daa
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Starlark: 42
 - type: Git tree
   status: captured
   sha: 7d85aab6742334e1fa748489d4db8ca63ae96224

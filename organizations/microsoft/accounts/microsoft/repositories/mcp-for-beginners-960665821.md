@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T02:57:39+00:00
+- Captured: 2026-12-27T10:39:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -103,10 +103,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 17910
-- Forks at capture: 5730
-- Last updated: 2026-12-20T03:18:37Z
-- Last pushed: 2026-12-19T23:54:47Z
+- Stars at capture: 17944
+- Forks at capture: 5736
+- Last updated: 2026-12-26T23:53:24Z
+- Last pushed: 2026-12-24T00:11:22Z
 - Topics: csharp, java, javascript, javascript-applications, mcp, mcp-client, mcp-security, mcp-server, model, model-context-protocol, modelcontextprotocol, python, rust, typescript
 
 ## Required manual review

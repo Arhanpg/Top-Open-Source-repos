@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/cloud-logging-data-source-plugin](https://github.com/GoogleCloudPlatform/cloud-logging-data-source-plugin)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/cloud-logging-data-source-plugin/blob/main/README.md)
-- README blob SHA: b3c71071519baf00b19d66e1dd2aa47057518d03
-- README bytes captured: 17775
+- README blob SHA: 62aa29aac7be566920400b5cbdb39e7478bf0437
+- README bytes captured: 17109
 - README truncated at capture limit: False
 - Repository ID: 587762764
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T12:12:56+00:00
+- Captured: 2026-12-27T12:29:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,8 +64,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 177,916 |
-| Go | 162,040 |
+| Go | 230,804 |
+| TypeScript | 177,833 |
 | JavaScript | 5,474 |
 | Dockerfile | 3,921 |
 | Shell | 388 |
@@ -91,8 +91,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 24
 - Forks at capture: 18
-- Last updated: 2026-09-12T01:27:47Z
-- Last pushed: 2026-12-17T22:06:27Z
+- Last updated: 2026-12-24T19:23:29Z
+- Last pushed: 2026-12-24T18:24:01Z
 - Topics: google-cloud-logging, grafana
 
 ## Required manual review

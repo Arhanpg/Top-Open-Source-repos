@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T12:15:26+00:00
+- Captured: 2026-12-27T12:33:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -97,7 +97,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 6
 - Forks at capture: 11
 - Last updated: 2026-11-10T10:37:47Z
-- Last pushed: 2026-12-18T10:49:56Z
+- Last pushed: 2026-12-24T15:48:48Z
 - Topics: control-plane, crossplane, iad, provider
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T09:03:58+00:00
+- Generated: 2026-12-27T13:17:40+00:00
 
 ## Project purpose
 
@@ -59,7 +59,7 @@ No setup information established.
 - Manifests: pyproject.toml, evaluation/pyproject.toml, evolution/pyproject.toml, packages/agentic-mcp-server/pyproject.toml, packages/mcp-client/pyproject.toml, packages/mcp-server/pyproject.toml
 - Sampled source files: evaluation/src/cli.py, evaluation/src/eval_runner/cli.py, evaluation/src/eval_runner/execution/cli.py, evaluation/src/test_data_generator/cli.py
 - Git tree state: captured
-- Evidence fingerprint: 223a199fd0b7b86634d8df9732671be7754f56d5bfb10a0c70ee0c502fb57812
+- Evidence fingerprint: b2e421790e209a673203600bc27fefc4d0b47b4dbb47c95d2ca775cefcfe0a07
 
 ## Unverified / unknown
 

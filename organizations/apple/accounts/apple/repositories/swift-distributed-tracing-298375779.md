@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T08:10:07+00:00
+- Captured: 2026-12-27T11:12:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -77,9 +77,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 330
-- Forks at capture: 60
+- Forks at capture: 62
 - Last updated: 2026-12-07T21:37:57Z
-- Last pushed: 2026-12-07T15:32:47Z
+- Last pushed: 2026-12-21T10:13:00Z
 - Topics: distributed-systems, distributed-tracing, swift, tracing
 
 ## Required manual review

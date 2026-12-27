@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T08:33:00+00:00
+- Captured: 2026-12-27T09:07:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,13 +57,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 10,342,774 |
-| TypeSpec | 1,274,977 |
-| Java | 1,056,163 |
+| TypeScript | 10,218,935 |
+| TypeSpec | 1,275,170 |
 | Go | 843,595 |
-| Python | 796,356 |
+| Python | 807,080 |
+| Java | 664,896 |
 | MDX | 567,667 |
-| JavaScript | 93,286 |
+| JavaScript | 84,063 |
 | PowerShell | 25,537 |
 | Astro | 12,805 |
 | CSS | 2,856 |
@@ -74,7 +74,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @chronus/chronus, @chronus/github, @chronus/github-pr-commenter, @octokit/rest, @types/node, @vitest/coverage-v8, cross-env, cspell, oxlint, oxlint-tsgolint, picocolors, playwright, prettier, prettier-plugin-astro, prettier-plugin-organize-imports, prettier-plugin-sh, rimraf, turbo, typescript, typescript-native
+- package.json (capture: captured) — dependency clues: @chronus/chronus, @chronus/github, @chronus/github-pr-commenter, @octokit/rest, @types/node, @vitest/coverage-v8, cross-env, cross-spawn, cspell, oxlint, oxlint-tsgolint, picocolors, playwright, prettier, prettier-plugin-astro, prettier-plugin-organize-imports, prettier-plugin-sh, rimraf, turbo, typescript
 - .devcontainer/Dockerfile (capture: captured)
 - website/package.json (capture: captured) — dependency clues: @astrojs/check, @astrojs/markdown-remark, @astrojs/react, @astrojs/starlight, @azure-tools/typespec-autorest, @azure-tools/typespec-autorest-canonical, @azure-tools/typespec-azure-core, @azure-tools/typespec-azure-playground-website, @azure-tools/typespec-azure-portal-core, @azure-tools/typespec-azure-resource-manager, @azure-tools/typespec-azure-rulesets, @azure-tools/typespec-client-generator-core, @azure-tools/typespec-go, @azure-tools/typespec-java, @azure-tools/typespec-python, @azure-tools/typespec-ts, @fluentui/react-components, @types/hast, @types/react, @types/react-dom
 - eng/feeds/package.json (capture: captured) — dependency clues: @typespec/compiler, vitest
@@ -91,9 +91,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 27
-- Forks at capture: 94
+- Forks at capture: 95
 - Last updated: 2026-11-12T16:43:59Z
-- Last pushed: 2026-12-18T19:32:58Z
+- Last pushed: 2026-12-24T14:03:28Z
 - Topics: Not supplied
 
 ## Required manual review

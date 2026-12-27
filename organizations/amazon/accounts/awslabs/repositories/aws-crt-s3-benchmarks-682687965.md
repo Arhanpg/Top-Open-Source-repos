@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T18:50:15+00:00
+- Captured: 2026-12-27T12:22:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,7 +61,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 176,788 |
+| Python | 176,891 |
 | C++ | 51,183 |
 | Rust | 44,780 |
 | Java | 33,961 |
@@ -91,7 +91,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 16
 - Forks at capture: 12
 - Last updated: 2026-08-14T20:06:43Z
-- Last pushed: 2026-12-13T20:04:53Z
+- Last pushed: 2026-12-22T18:33:43Z
 - Topics: aws, s3
 
 ## Required manual review

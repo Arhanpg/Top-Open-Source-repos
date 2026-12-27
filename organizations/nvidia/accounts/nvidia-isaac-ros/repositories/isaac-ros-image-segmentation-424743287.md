@@ -6,7 +6,9 @@
 - Repository: [NVIDIA-ISAAC-ROS/isaac_ros_image_segmentation](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_image_segmentation)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_image_segmentation/blob/main/README.md)
-- README blob SHA: 802d0037369bb98f57e05f597ef3d1923fb3acf1
+- README blob SHA: ef88ebc8f13708a0d11471f4656a85d3c4ffabde
+- README bytes captured: 16574
+- README truncated at capture limit: False
 - Repository ID: 424743287
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:46:04+00:00
+- Captured: 2026-12-27T10:44:37+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> NVIDIA-accelerated, deep learned semantic image segmentation Isaac ROS Image Segmentation contains ROS packages for semantic image segmentation. These packages provide methods for classification of an input image at the pixel level by running GPU-accelerated inference on a DNN model. Each pixel of the input image is predicted to belong to a set of defined classes. The output prediction can be used by perception functions to understand where each class is spatially in a 2D image or fuse with a corresponding depth location in a 3D scene. Input images may need to be cropped and resized to maintain the aspect ratio
+> Isaac ROS Image Segmentation
 
 ### README headings
 
@@ -37,14 +39,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Packages
 - Latest
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Overview
+
+> Isaac ROS Image Segmentation
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| C++ | 174,763 |
-| CMake | 20,682 |
+| C++ | 187,855 |
+| CMake | 21,026 |
 | Shell | 5,598 |
 | Cuda | 5,503 |
 
@@ -68,10 +78,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 128
+- Stars at capture: 129
 - Forks at capture: 16
-- Last updated: 2026-10-08T08:52:16Z
-- Last pushed: 2026-11-18T06:57:07Z
+- Last updated: 2026-12-24T07:48:42Z
+- Last pushed: 2026-12-22T00:24:01Z
 - Topics: ai, dnn, gpu, image-segmentation, inference, jetson, nvidia, ros2, ros2-humble, tensorrt
 
 ## Required manual review

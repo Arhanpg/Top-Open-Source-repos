@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T04:28:54+00:00
+- Captured: 2026-12-27T11:35:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,10 +76,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 877
-- Forks at capture: 217
-- Last updated: 2026-11-21T09:41:00Z
-- Last pushed: 2026-11-01T02:53:25Z
+- Stars at capture: 885
+- Forks at capture: 219
+- Last updated: 2026-12-25T16:13:33Z
+- Last pushed: 2026-12-26T05:50:46Z
 - Topics: miniprogram, retail, tdesign, template, tencent, wechat
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [awslabs/cli-agent-orchestrator](https://github.com/awslabs/cli-agent-orchestrator)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/cli-agent-orchestrator/blob/main/README.md)
-- README blob SHA: f6ad188bbdfe317f465ff8d44f726580d54beb8f
-- README bytes captured: 10135
+- README blob SHA: ce16b9ee8dd328c770abc26b1ad67c26010b3ffa
+- README bytes captured: 10306
 - README truncated at capture limit: False
 - Repository ID: 1028432181
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T19:36:28+00:00
+- Captured: 2026-12-27T12:57:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,15 +66,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 29,391,071 |
-| TypeScript | 2,549,140 |
-| Rust | 1,359,311 |
-| JavaScript | 260,244 |
+| Python | 32,482,072 |
+| TypeScript | 2,686,318 |
+| Rust | 1,366,833 |
+| JavaScript | 322,648 |
 | HTML | 103,155 |
-| Shell | 78,848 |
+| Shell | 78,966 |
 | CSS | 59,309 |
 | Jinja | 24,109 |
-| Makefile | 11,102 |
+| Makefile | 12,533 |
 
 ## Build and dependency manifest paths
 
@@ -83,7 +83,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Makefile (capture: captured)
 - pyproject.toml (capture: captured) — dependency clues: ag-ui-protocol, anyio, apscheduler, click, cryptography, dnspython, fastapi, fastmcp, jinja2, jsonschema, libtmux, markdown-it-py, mcp, opentelemetry-api, opentelemetry-exporter-otlp-proto-grpc, opentelemetry-exporter-otlp-proto-http, opentelemetry-sdk, psutil, pydantic, pyjwt
 - cao_mcp_apps/package.json (capture: captured) — dependency clues: @dieub/braces-depth-guard, @playwright/test, @testing-library/dom, @testing-library/react, @types/node, @types/react, @types/react-dom, @vitejs/plugin-react, @vitest/coverage-v8, braces, cao-picomatch-guard, fast-check, graphology, graphology-layout, happy-dom, husky, lint-staged, patch-package, picomatch, prettier
-- docusaurus/package.json (capture: captured) — dependency clues: @dieub/braces-depth-guard, @docusaurus/core, @docusaurus/faster, @docusaurus/module-type-aliases, @docusaurus/preset-classic, @docusaurus/tsconfig, @docusaurus/types, @mdx-js/react, @types/react, braces, cao-picomatch-guard, clsx, patch-package, picomatch, prism-react-renderer, react, react-dom, typescript
+- docusaurus/package.json (capture: captured) — dependency clues: @dieub/braces-depth-guard, @docusaurus/core, @docusaurus/faster, @docusaurus/module-type-aliases, @docusaurus/preset-classic, @docusaurus/tsconfig, @docusaurus/types, @mdx-js/react, @types/react, braces, cao-picomatch-guard, clsx, domutils, patch-package, picomatch, prism-react-renderer, react, react-dom, typescript
 - tui/Cargo.toml (capture: captured) — dependency clues: anyhow, crossterm, filedescriptor, minreq, nix, portable-pty, ratatui, serde, serde_json, thiserror, vte
 - web/package.json (capture: captured) — dependency clues: @dieub/braces-depth-guard, @playwright/test, @tailwindcss/postcss, @testing-library/jest-dom, @testing-library/react, @types/react, @types/react-dom, @vitejs/plugin-react, @xterm/addon-fit, @xterm/xterm, braces, cao-picomatch-guard, graphology, graphology-layout, jsdom, lucide-react, patch-package, picomatch, postcss, react
 
@@ -96,10 +96,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1987
-- Forks at capture: 411
-- Last updated: 2026-12-20T03:42:20Z
-- Last pushed: 2026-12-20T03:39:31Z
+- Stars at capture: 2046
+- Forks at capture: 441
+- Last updated: 2026-12-27T04:57:28Z
+- Last pushed: 2026-12-27T07:10:50Z
 - Topics: agent-orchestration, ai-agents, ai-coding-assistant, antigravity, claude-code, codex, copilot-cli, cursor-cli, developer-tools, hermes, kimi-cli, kiro, mcp, model-context-protocol, multi-agent-systems, opencode, orchestration, python, tmux
 
 ## Required manual review

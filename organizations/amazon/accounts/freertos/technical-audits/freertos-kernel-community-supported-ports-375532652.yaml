@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-27T07:55:02+00:00'
-evidence_fingerprint: 373de5a92304b9db78765f1feaf7e98a8d0570f0dff9699977675e04dc7760d5
+generated_at: '2026-12-27T13:04:20+00:00'
+evidence_fingerprint: 7d0e193e73f85ccca6b7259a09098e87b6d4a4f75ebc75b8452a44255d29d417
 repository_metadata:
   company: Amazon
   account: freertos
@@ -39,7 +39,12 @@ analysis:
     FreeRTOS port:'
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - C
+    - Assembly
+    - CMake
+    - Linker Script
+    - Python
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -71,7 +76,12 @@ evidence_sources:
   blob_sha: 3abbabc00819aa0f8be0e5e49ecb412483268ad6
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    C: 1091228
+    Assembly: 157336
+    CMake: 25432
+    Linker Script: 6083
+    Python: 4604
 - type: Git tree
   status: captured
   sha: 9bd3ec559080df0540d5d10f4056aea5ffb7d704

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T10:09:41+00:00
+- Captured: 2026-12-27T10:59:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,7 +88,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,560,017 |
+| Python | 1,570,247 |
 | Shell | 199,942 |
 | HTML | 57,436 |
 | JavaScript | 43,769 |
@@ -103,7 +103,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Makefile (capture: captured)
-- requirements.txt (capture: captured) — dependency clues: aws-cdk-lib, boto3, botocore, colorama, constructs, pydantic, pytest, pyyaml, requests
+- requirements.txt (capture: captured) — dependency clues: aws-cdk-lib, boto3, botocore, colorama, constructs, cryptography, pydantic, pytest, pyyaml, requests
 - dashboard/package.json (capture: captured)
 - agent-code/agui-langgraph-agent/Dockerfile (capture: captured)
 - agent-code/agui-langgraph-agent/requirements.txt (capture: captured) — dependency clues: PyJWT, bedrock-agentcore, copilotkit, langchain, langchain-aws, langchain-mcp-adapters, langgraph, langgraph-checkpoint-aws, langgraph-prebuilt, mcp
@@ -120,8 +120,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 29
 - Forks at capture: 14
-- Last updated: 2026-12-03T13:13:03Z
-- Last pushed: 2026-12-15T13:26:01Z
+- Last updated: 2026-12-26T08:04:25Z
+- Last pushed: 2026-12-23T15:03:41Z
 - Topics: a2a-protocol, agentcore, agentcore-agent, agentcore-gateway, agentcore-identity, agentcore-runtime, agentic-ai, agentic-ai-architecture, agentic-ai-platform, ai, amazon-bedrock-agentcore, claude, enterprise-ai, generative-ai, langgraph, mcp, multi-agent-systems, observability, security, strands-agents
 
 ## Required manual review

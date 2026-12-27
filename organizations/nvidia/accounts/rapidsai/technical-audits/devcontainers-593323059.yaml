@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-27T08:04:24+00:00'
-evidence_fingerprint: 1543204216b3b817feea6d1f26b7a66b28622681725cc26c3231aab1bd128509
+generated_at: '2026-12-27T13:13:40+00:00'
+evidence_fingerprint: 793ae6b1a6e51e233d57c03bdc57ff1a3108ffd2c7a9883ddac6f6ab0af3072d
 repository_metadata:
   company: NVIDIA
   account: rapidsai
@@ -38,7 +38,12 @@ analysis:
     dev and CI for NVIDIA RAPIDS, CCCL, and Legate.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Shell
+    - PowerShell
+    - Dockerfile
+    - Python
+    - GDB
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -66,7 +71,12 @@ evidence_sources:
   blob_sha: a5fca818dd80dad12fa742d3bfe68b602a512e90
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Shell: 691172
+    PowerShell: 21939
+    Dockerfile: 2838
+    Python: 1774
+    GDB: 123
 - type: Git tree
   status: captured
   sha: 22a0894fe10eb1026a151a34794e23222f232d15

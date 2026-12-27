@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-27T08:02:00+00:00'
-evidence_fingerprint: f46321d4a6c11b9cae902b5c3aba5beec6eec6e98df2c1ff7b30747ffa2403c0
+generated_at: '2026-12-27T13:11:16+00:00'
+evidence_fingerprint: c5e02043c25678791be3add98ccf5ba1ab7b70e7e2b5cc4a2f379b8e73d50308
 repository_metadata:
   company: Amazon
   account: cdklabs
@@ -41,7 +41,12 @@ analysis:
   why_used: setup and manage continuous delivery pipelines for code libraries in multiple languages
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - TypeScript
+    - Shell
+    - JavaScript
+    - PowerShell
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies:
     - '@aws-sdk/client-cloudwatch'
@@ -137,7 +142,12 @@ evidence_sources:
   blob_sha: 31e27e914285682ec3febdd4750073df50c59663
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    TypeScript: 445396
+    Shell: 36804
+    JavaScript: 2727
+    PowerShell: 671
+    Dockerfile: 531
 - type: Git tree
   status: captured
   sha: 54de284caa8524d933a8a8e4f9ef58f847365c5f

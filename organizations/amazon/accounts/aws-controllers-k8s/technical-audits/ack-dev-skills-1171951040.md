@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-27T08:00:47+00:00
+- Generated: 2026-12-27T13:10:04+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Shell
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: skills/ack-dev/scripts/build-controller.sh, skills/ack-dev/scripts/setup-e2e.sh, skills/ack-dev/scripts/verify-build.sh, skills/resolve-issue/scripts/check-breaking-changes.sh
 - Git tree state: captured
-- Evidence fingerprint: abcdf2d5a784e50f8306f68f9f76715528960c2ead29c1b71aeb6af4a3516a04
+- Evidence fingerprint: 572a49a3e92c43e7e61b32dce64d79b272c15baa9a8e2caa58f15d214be32180
 
 ## Unverified / unknown
 

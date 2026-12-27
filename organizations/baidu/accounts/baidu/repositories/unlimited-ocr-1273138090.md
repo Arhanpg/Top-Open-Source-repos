@@ -6,8 +6,8 @@
 - Repository: [baidu/Unlimited-OCR](https://github.com/baidu/Unlimited-OCR)
 - Default branch: main
 - README: [Open upstream README](https://github.com/baidu/Unlimited-OCR/blob/main/README.md)
-- README blob SHA: f04882d4020bf14c7f6383637e05fdbf07b6467e
-- README bytes captured: 15296
+- README blob SHA: 77b86346cc13fa0afb3212cfe763108f709ce655
+- README bytes captured: 15419
 - README truncated at capture limit: False
 - Repository ID: 1273138090
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T09:01:35+00:00
+- Captured: 2026-12-27T09:44:23+00:00
 
 ### Short excerpt (up to 300 words)
 
-> No README excerpt captured. Use the upstream README link.
+> &emsp;
 
 ### README headings
 
@@ -54,7 +54,9 @@ This is repository-owner metadata, not an independently verified technical summa
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-No selected README section excerpts were captured.
+### Project overview: Introduction
+
+> &emsp;
 
 ## GitHub language statistics
 
@@ -79,10 +81,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 33741
-- Forks at capture: 3664
-- Last updated: 2026-12-20T04:27:45Z
-- Last pushed: 2026-12-16T06:17:57Z
+- Stars at capture: 33882
+- Forks at capture: 3682
+- Last updated: 2026-12-27T06:37:26Z
+- Last pushed: 2026-12-24T06:53:43Z
 - Topics: Not supplied
 
 ## Required manual review

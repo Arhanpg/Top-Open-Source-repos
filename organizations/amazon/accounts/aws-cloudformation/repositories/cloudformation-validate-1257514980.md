@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T09:39:24+00:00
+- Captured: 2026-12-27T09:57:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -110,10 +110,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 12
-- Forks at capture: 8
-- Last updated: 2026-12-17T20:55:21Z
-- Last pushed: 2026-12-18T22:08:27Z
+- Stars at capture: 15
+- Forks at capture: 9
+- Last updated: 2026-12-24T15:22:36Z
+- Last pushed: 2026-12-25T21:40:48Z
 - Topics: amazon, aws, aws-cloudformation, cloudformation, iac, infrastructure-as-code, lint, template, validate
 
 ## Required manual review

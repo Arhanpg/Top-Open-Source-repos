@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T08:47:07+00:00
+- Captured: 2026-12-27T09:22:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,8 +60,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 4,314,590 |
-| RobotFramework | 1,216,104 |
+| Python | 4,376,752 |
+| RobotFramework | 1,216,754 |
 | Makefile | 8,056 |
 | Shell | 1,314 |
 
@@ -82,9 +82,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Unknown
 - Stars at capture: 4
-- Forks at capture: 9
+- Forks at capture: 10
 - Last updated: 2026-10-28T09:23:33Z
-- Last pushed: 2026-12-17T16:41:23Z
+- Last pushed: 2026-12-24T10:38:36Z
 - Topics: asn1, certificate-authority, pki, post-quantum-cryptography, pqc, rfc4210, rfc9483, x509
 
 ## Required manual review

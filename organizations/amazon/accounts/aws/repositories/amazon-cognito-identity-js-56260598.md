@@ -6,8 +6,8 @@
 - Repository: [aws/amazon-cognito-identity-js](https://github.com/aws/amazon-cognito-identity-js)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/amazon-cognito-identity-js/blob/main/README.md)
-- README blob SHA: f1c8a972f1bfdef6133d015c2b38b6f55c478e8f
-- README bytes captured: 40580
+- README blob SHA: 44ab52c602c490b589aefe143efdf95b02d200ce
+- README bytes captured: 42411
 - README truncated at capture limit: False
 - Repository ID: 56260598
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T09:38:47+00:00
+- Captured: 2026-12-27T10:04:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,6 +52,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Passwords
 - Passkeys
 - MFA and TOTP
+- Passkeys as MFA
 - Multi-region
 - Events
 - Errors
@@ -60,7 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - Setup
 - Sign-up and sign-in
 - Session
-- Passwords and attributes
 
 ## README section evidence excerpts
 
@@ -76,7 +76,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 606,378 |
+| TypeScript | 620,309 |
 | Shell | 22,368 |
 | JavaScript | 11,934 |
 | HTML | 718 |
@@ -101,10 +101,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 994
+- Stars at capture: 995
 - Forks at capture: 435
-- Last updated: 2026-12-15T09:52:24Z
-- Last pushed: 2026-12-18T23:45:14Z
+- Last updated: 2026-12-22T20:15:44Z
+- Last pushed: 2026-12-22T22:14:12Z
 - Topics: amazon-cognito, authentication-flow, aws, aws-cognito, aws-sdk, cloud-service, cognito-identity, identity-pool, javascript, javascript-sdk, mfa, react, react-native, user-pool
 
 ## Required manual review

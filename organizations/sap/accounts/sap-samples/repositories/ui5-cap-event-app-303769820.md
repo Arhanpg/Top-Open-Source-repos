@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T11:40:29+00:00
+- Captured: 2026-12-27T11:35:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -95,7 +95,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 104
 - Forks at capture: 38
 - Last updated: 2026-12-07T07:53:23Z
-- Last pushed: 2026-12-18T11:52:00Z
+- Last pushed: 2026-12-21T05:14:03Z
 - Topics: odata, openui5, sample, sample-code, sap-cap, sapui5, ui5, wip
 
 ## Required manual review

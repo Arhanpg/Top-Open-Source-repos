@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-27T08:14:58+00:00'
-evidence_fingerprint: 0c40e25a4bc02ac46b8266f642fb827f93be2eccd0a6a258ff83d6e99a2da183
+generated_at: '2026-12-27T13:24:12+00:00'
+evidence_fingerprint: 92054a856e5d709d5c1bf2da7491236cfb0f07c6dc83440bae0f9ab74e864b7c
 repository_metadata:
   company: Amazon
   account: model-checking
@@ -44,7 +44,14 @@ analysis:
   why_used: Verifying the Rust standard library
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Rust
+    - C
+    - Python
+    - Shell
+    - Assembly
+    - Dockerfile
+    - Julia
     frameworks_and_libraries: []
     dependencies:
     - compiler_builtins
@@ -102,7 +109,14 @@ evidence_sources:
   blob_sha: 2091b3aa0f2fc28b1d4c2ddcfc3bf8678f858d12
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Rust: 44146544
+    C: 1157335
+    Python: 230360
+    Shell: 80366
+    Assembly: 69549
+    Dockerfile: 24104
+    Julia: 4196
 - type: Git tree
   status: captured
   sha: 123f0129c17f2682facfa82b592cd61882b7dd9f

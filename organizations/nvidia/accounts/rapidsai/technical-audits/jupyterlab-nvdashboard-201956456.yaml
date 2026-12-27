@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-27T08:10:49+00:00'
-evidence_fingerprint: aa96f3847f90e03aa192620c4ba6e5580b481fce2b917147a09cf9f0fd4055ae
+generated_at: '2026-12-27T13:20:04+00:00'
+evidence_fingerprint: f46d5753557b6ee33399dc1b536de2c2bbf51f4b06b58aaa489e9a18c0773555
 repository_metadata:
   company: NVIDIA
   account: rapidsai
@@ -39,7 +39,12 @@ analysis:
   why_used: A JupyterLab extension for displaying dashboards of GPU usage.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - TypeScript
+    - Python
+    - Shell
+    - CSS
+    - JavaScript
     frameworks_and_libraries: []
     dependencies:
     - '@jupyter/builder'
@@ -133,7 +138,12 @@ evidence_sources:
   blob_sha: 262cb7ea91d83f3a9a290fe1482e3e3306ef8683
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    TypeScript: 143994
+    Python: 31141
+    Shell: 10011
+    CSS: 5033
+    JavaScript: 2374
 - type: Git tree
   status: captured
   sha: 689e6846784faf3af7ab9c221d5865ccec226749

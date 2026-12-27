@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T08:40:51+00:00
+- Captured: 2026-12-27T09:15:35+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -47,7 +47,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 4,267,332 |
+| Python | 4,313,654 |
 | Gherkin | 22,556 |
 
 ## Build and dependency manifest paths
@@ -69,9 +69,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 1651
-- Forks at capture: 1216
+- Forks at capture: 1222
 - Last updated: 2026-12-20T00:46:46Z
-- Last pushed: 2026-12-18T23:19:05Z
+- Last pushed: 2026-12-24T19:41:07Z
 - Topics: Not supplied
 
 ## Required manual review

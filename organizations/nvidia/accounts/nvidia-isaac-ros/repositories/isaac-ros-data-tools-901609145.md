@@ -6,7 +6,9 @@
 - Repository: [NVIDIA-ISAAC-ROS/isaac_ros_data_tools](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_data_tools)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_data_tools/blob/main/README.md)
-- README blob SHA: 844e64fa039649ebdede3d10a4b6399c79bafa16
+- README blob SHA: 0602610bacdbb8d7be78ef5f5699cac259596c67
+- README bytes captured: 219
+- README truncated at capture limit: False
 - Repository ID: 901609145
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,16 +23,24 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:32:17+00:00
+- Captured: 2026-12-27T10:08:13+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Tools for inspecting and validating data sent through graphs containing Isaac ROS nodes. Update 2026-11-16: Restored source release of the MCAP-to-LeRobot converter for the GR00T reference architecture
+> Tools for inspecting and validating data sent through graphs containing Isaac ROS nodes.
 
 ### README headings
 
 - Isaac ROS Data Tools
 - Latest
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: Isaac ROS Data Tools
+
+> Tools for inspecting and validating data sent through graphs containing Isaac ROS nodes.
 
 ## GitHub language statistics
 
@@ -57,10 +67,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Unknown
-- Stars at capture: 3
-- Forks at capture: 2
-- Last updated: 2026-09-22T02:10:40Z
-- Last pushed: 2026-11-18T06:56:58Z
+- Stars at capture: 4
+- Forks at capture: 1
+- Last updated: 2026-12-15T14:56:54Z
+- Last pushed: 2026-12-22T00:23:52Z
 - Topics: data-recording, data-tools, nvidia, ros2-humble, rosbags
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T11:46:53+00:00
+- Captured: 2026-12-27T11:58:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -79,9 +79,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Dockerfile (capture: captured)
-- go.mod (capture: captured) — dependency clues: github.com/Masterminds/semver/v3, github.com/beorn7/perks, github.com/cespare/xxhash/v2, github.com/davecgh/go-spew, github.com/emicklei/go-restful/v3, github.com/evanphx/json-patch/v5, github.com/fsnotify/fsnotify, github.com/fxamacker/cbor/v2, github.com/go-logr/logr, github.com/go-logr/zapr, github.com/go-openapi/jsonpointer, github.com/go-openapi/jsonreference, github.com/go-openapi/swag, github.com/go-openapi/swag/cmdutils, github.com/go-openapi/swag/conv, github.com/go-openapi/swag/fileutils, github.com/go-openapi/swag/jsonutils, github.com/go-openapi/swag/loading, github.com/go-openapi/swag/mangling, github.com/go-openapi/swag/netutils
+- go.mod (capture: captured) — dependency clues: github.com/Masterminds/semver/v3, github.com/beorn7/perks, github.com/cespare/xxhash/v2, github.com/davecgh/go-spew, github.com/evanphx/json-patch/v5, github.com/fsnotify/fsnotify, github.com/fxamacker/cbor/v2, github.com/go-logr/logr, github.com/go-logr/zapr, github.com/go-openapi/jsonpointer, github.com/go-openapi/jsonreference, github.com/go-openapi/swag/conv, github.com/go-openapi/swag/jsonutils, github.com/go-openapi/swag/pools, github.com/go-openapi/swag/typeutils, github.com/go-task/slim-sprig/v3, github.com/google/gnostic-models, github.com/google/go-cmp, github.com/google/pprof, github.com/google/uuid
 - Makefile (capture: captured)
-- api/go.mod (capture: captured) — dependency clues: github.com/fxamacker/cbor/v2, github.com/go-logr/logr, github.com/json-iterator/go, github.com/modern-go/concurrent, github.com/modern-go/reflect2, github.com/x448/float16, go.yaml.in/yaml/v2, golang.org/x/net, golang.org/x/text, gopkg.in/inf.v0, k8s.io/apimachinery, k8s.io/klog/v2, k8s.io/kube-openapi, k8s.io/utils, sigs.k8s.io/json, sigs.k8s.io/randfill, sigs.k8s.io/structured-merge-diff/v6
+- api/go.mod (capture: captured) — dependency clues: github.com/fxamacker/cbor/v2, github.com/go-logr/logr, github.com/x448/float16, go.yaml.in/yaml/v2, golang.org/x/net, golang.org/x/text, gopkg.in/inf.v0, k8s.io/apimachinery, k8s.io/klog/v2, k8s.io/utils, sigs.k8s.io/json, sigs.k8s.io/randfill, sigs.k8s.io/structured-merge-diff/v7
 - api/Makefile (capture: captured)
 - controllers/test/busybox/Chart.yaml (capture: captured)
 
@@ -97,7 +97,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 19
 - Last updated: 2026-10-30T09:19:29Z
-- Last pushed: 2026-12-19T22:01:51Z
+- Last pushed: 2026-12-26T21:32:36Z
 - Topics: Not supplied
 
 ## Required manual review

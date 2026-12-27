@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-27T08:06:41+00:00
+- Generated: 2026-12-27T13:15:56+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Go, TypeScript, Shell, PowerShell, Python
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @types/node, al.essio.dev/pkg/shellescape, charm.land/bubbles/v2, charm.land/bubbletea/v2, charm.land/lipgloss/v2, github.com/alpkeskin/gotoon, github.com/atotto/clipboard, github.com/charmbracelet/colorprofile, github.com/charmbracelet/ultraviolet, github.com/charmbracelet/x/ansi, github.com/charmbracelet/x/term, github.com/charmbracelet/x/termios, github.com/charmbracelet/x/windows, github.com/clipperhouse/displaywidth, github.com/clipperhouse/uax29/v2, github.com/cpuguy83/go-md2man/v2, github.com/danieljoos/wincred, github.com/godbus/dbus/v5, github.com/google/go-cmp, github.com/gorilla/websocket, github.com/inconshreveable/mousetrap, github.com/itchyny/gojq, github.com/itchyny/timefmt-go, github.com/lucasb-eyer/go-colorful, github.com/mattn/go-runewidth, github.com/muesli/cancelreader, github.com/rivo/uniseg, github.com/russross/blackfriday/v2, github.com/spf13/cobra, github.com/spf13/pflag, github.com/spyzhov/ajson, github.com/xo/terminfo, github.com/zalando/go-keyring, go.ate.dev/substrate, go.yaml.in/yaml/v3, golang.org/x/net, golang.org/x/sync, golang.org/x/sys, golang.org/x/term, golang.org/x/text, google.golang.org/genproto/googleapis/rpc, google.golang.org/grpc, google.golang.org/protobuf, gopkg.in/yaml.v3, tsx, typescript, wrangler
 - Build/package tools: Docker build configuration, Go module manifest, npm-compatible manifest
@@ -54,7 +54,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, evals/harness-comparison/package.json, docs/self-hosted/agent-substrate/go.mod, docs/self-hosted/containers/Dockerfile, docs/self-hosted/providers/cloudflare/Dockerfile, docs/self-hosted/providers/cloudflare/package.json
 - Sampled source files: cmd/gemini-api/main.go, cmd/gendocs/main.go, cmd/gendocs/main_test.go, evals/harness-comparison/src/harnesses.ts
 - Git tree state: captured
-- Evidence fingerprint: 21aa330192d4f24182f4d72dd2c3d06da9156492819b04bfbb28d91e7892e2b8
+- Evidence fingerprint: b15e417f0fc335310b10b6a52f83558c86f8bcc9e675b6511d07615300d889ae
 
 ## Unverified / unknown
 

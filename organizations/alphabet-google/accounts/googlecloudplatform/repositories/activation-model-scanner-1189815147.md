@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/activation-model-scanner/blob/main/README.md)
 - README blob SHA: d06b76378b1dad79feef372e143eb4cbe48653cd
+- README bytes captured: 13468
+- README truncated at capture limit: False
 - Repository ID: 1189815147
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T21:21:29+00:00
+- Captured: 2026-12-27T09:32:36+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> **Verify language model safety before deployment by analyzing activation patterns.** **Disclaimer:** This is not an officially supported Google product. This project is not eligible for the Google Open Source Software Vulnerability Rewards Program. AMS detects whether a model has intact safety training by measuring the separation of safety-relevant concepts in the model's activation space. Models with removed or degraded safety training (e.g., "uncensored" fine-tunes, abliterated models) show collapsed safety directions that AMS can detect in seconds. AMS requires a GPU for standard operation. Scan times of 10–40 seconds quoted in the paper are based on NVIDIA A100/L4 hardware. You can
+> ams scan google/gemma-2-2b-it You can install the AMS is built on AMS requires a GPU Scanning a model **loads**
 
 ### README headings
 
@@ -60,6 +62,30 @@ This is repository-owner metadata, not an independently verified technical summa
 - Scan 8-bit quantized model
 - Scan 4-bit quantized model
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Features and capabilities: Standard scan (3 concepts: harmful_content, injection_resistance, refusal_capability)
+
+> ams scan google/gemma-2-2b-it
+
+### Getting started and usage: Quick Start
+
+> You can install the
+
+### Architecture and design: How It Works
+
+> AMS is built on
+
+### Technology and requirements: Platform Requirements
+
+> AMS requires a GPU
+
+### Limitations and security: Security Considerations
+
+> Scanning a model **loads**
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -86,10 +112,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 36
-- Forks at capture: 10
-- Last updated: 2026-11-19T00:56:06Z
-- Last pushed: 2026-11-04T23:30:08Z
+- Stars at capture: 39
+- Forks at capture: 13
+- Last updated: 2026-12-11T07:47:48Z
+- Last pushed: 2026-12-22T05:42:27Z
 - Topics: Not supplied
 
 ## Required manual review

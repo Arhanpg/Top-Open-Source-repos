@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T12:08:18+00:00
+- Captured: 2026-12-27T12:20:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -83,10 +83,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 264
+- Stars at capture: 265
 - Forks at capture: 82
-- Last updated: 2026-12-17T21:55:45Z
-- Last pushed: 2026-12-14T16:52:21Z
+- Last updated: 2026-12-20T19:35:33Z
+- Last pushed: 2026-12-21T08:44:57Z
 - Topics: appconfig, appsettings, azure, azure-app-configuration, azure-services, config, configuration, configuration-management
 
 ## Required manual review

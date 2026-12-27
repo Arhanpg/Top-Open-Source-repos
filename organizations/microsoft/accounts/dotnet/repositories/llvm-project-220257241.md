@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T18:51:04+00:00
+- Captured: 2026-12-27T12:35:42+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,7 +56,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | CMake | 2,822,774 |
 | Assembly | 1,886,504 |
 | HTML | 1,565,917 |
-| Shell | 369,717 |
+| Shell | 388,499 |
 | OCaml | 240,059 |
 | PowerShell | 161,542 |
 | Awk | 127,345 |
@@ -100,7 +100,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 31
 - Forks at capture: 48
 - Last updated: 2026-11-09T09:11:51Z
-- Last pushed: 2026-12-18T18:27:38Z
+- Last pushed: 2026-12-21T14:40:25Z
 - Topics: Not supplied
 
 ## Required manual review

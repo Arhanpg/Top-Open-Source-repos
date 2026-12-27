@@ -6,7 +6,7 @@
 - Repository: [apple/swift-nio-ssh](https://github.com/apple/swift-nio-ssh)
 - Default branch: main
 - README: [Open upstream README](https://github.com/apple/swift-nio-ssh/blob/main/README.md)
-- README blob SHA: c2bee350f74be637865aff1f2b4e287651f4e746
+- README blob SHA: a1e986161439dec9966b2cb9897a29115f2f6397
 - README bytes captured: 15303
 - README truncated at capture limit: False
 - Repository ID: 198847404
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T12:20:02+00:00
+- Captured: 2026-12-27T12:03:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,8 +55,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 1,221,036 |
-| Shell | 4,061 |
+| Swift | 1,231,154 |
 
 ## Build and dependency manifest paths
 
@@ -73,10 +72,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 534
-- Forks at capture: 123
-- Last updated: 2026-12-15T12:17:18Z
-- Last pushed: 2026-12-16T09:26:58Z
+- Stars at capture: 536
+- Forks at capture: 125
+- Last updated: 2026-12-23T06:17:34Z
+- Last pushed: 2026-12-25T20:14:34Z
 - Topics: Not supplied
 
 ## Required manual review

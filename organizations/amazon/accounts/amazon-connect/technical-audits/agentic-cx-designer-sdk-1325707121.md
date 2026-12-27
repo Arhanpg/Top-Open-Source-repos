@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-27T07:59:52+00:00
+- Generated: 2026-12-27T13:09:08+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Smithy, JavaScript, TypeScript
 - Frameworks/libraries: Unknown / not established
 - Dependency names: amazon-connect-acxd-sdk, typescript, vitest
 - Build/package tools: npm-compatible manifest
@@ -56,7 +56,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: exa
 - Manifests: package.json, example-scripts/package.json
 - Sampled source files: example-scripts/lib/client.js, example-scripts/lib/ensure.js, example-scripts/autocare-voice-assistant/application.js, example-scripts/autocare-voice-assistant/build-deploy.js
 - Git tree state: captured
-- Evidence fingerprint: d54e48cc997275cf23ea210f64073ad9c6e37962d50e816070a29efcc8d334da
+- Evidence fingerprint: 6faf6bd129820c22a4d287cefaabe773551306786c10fea0a9890e975771efab
 
 ## Unverified / unknown
 

@@ -6,8 +6,8 @@
 - Repository: [swiftlang/swift-getting-started-cli](https://github.com/swiftlang/swift-getting-started-cli)
 - Default branch: main
 - README: [Open upstream README](https://github.com/swiftlang/swift-getting-started-cli/blob/main/README.md)
-- README blob SHA: 93a1087dc570e89d715ac7694bf7cff6176e826a
-- README bytes captured: 349
+- README blob SHA: af9b03764bb237ad8f7f28d9b66bcac9c552ed54
+- README bytes captured: 452
 - README truncated at capture limit: False
 - Repository ID: 586450126
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T05:41:27+00:00
+- Captured: 2026-12-27T11:08:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -32,6 +32,7 @@ This is repository-owner metadata, not an independently verified technical summa
 ### README headings
 
 - Getting started example: CLI tool with SwiftPM
+- Running the example
 
 ## README section evidence excerpts
 
@@ -47,7 +48,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 1,605 |
+| Swift | 3,146 |
 
 ## Build and dependency manifest paths
 
@@ -64,10 +65,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 74
-- Forks at capture: 21
-- Last updated: 2026-10-28T20:23:12Z
-- Last pushed: 2026-11-13T03:18:29Z
+- Stars at capture: 75
+- Forks at capture: 23
+- Last updated: 2026-12-26T02:12:53Z
+- Last pushed: 2026-12-21T19:22:58Z
 - Topics: Not supplied
 
 ## Required manual review

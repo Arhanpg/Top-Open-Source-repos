@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/capire/incidents-app/blob/main/readme.md)
 - README blob SHA: c87d39d190c7acdd6f46aebc50c0a00c3a912e2e
+- README bytes captured: 1576
+- README truncated at capture limit: False
 - Repository ID: 685533985
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:48:33+00:00
+- Captured: 2026-12-27T09:39:00+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Welcome to the Incident Management reference sample application for the SAP Cloud Application Programming Model (CAP). The application allows to create and process incidents on behalf of registered customers with the basic domain model is depicted below. Assumed you prepared for CAP development as documented in capire's *Initial Setup* section, ... Clone the repository and install dependencies: git clone https://github.com/capire/incidents cd incidents npm install Run the application locally: cds watch Then open http://localhost:4004 and navigate to /incidents/webapp. <br> (for testing with authorization, copy the file `xmpls/authorizations.cds` into the `srv` folder. Then, login as `alice`, no password required). If you get
+> Welcome to the Incident Management reference sample application for the SAP Cloud Application Programming Model (CAP). The application allows to create and process incidents on
 
 ### README headings
 
@@ -35,6 +37,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Test
 - Add plugins
 - Deploy
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: Incident Management – CAP Reference Application
+
+> Welcome to the Incident Management reference sample application for the SAP Cloud Application Programming Model (CAP). The application allows to create and process incidents on
 
 ## GitHub language statistics
 
@@ -67,9 +77,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 61
-- Forks at capture: 73
+- Forks at capture: 69
 - Last updated: 2026-11-23T00:28:11Z
-- Last pushed: 2026-10-29T16:09:29Z
+- Last pushed: 2026-12-23T13:20:18Z
 - Topics: sample
 
 ## Required manual review

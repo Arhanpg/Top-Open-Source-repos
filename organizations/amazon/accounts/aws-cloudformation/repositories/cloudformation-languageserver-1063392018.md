@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T09:31:47+00:00
+- Captured: 2026-12-27T09:50:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,7 +58,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 6,437,013 |
+| TypeScript | 6,484,844 |
 | Go | 41,320 |
 | JavaScript | 32,183 |
 | Go Template | 112 |
@@ -80,10 +80,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 23
+- Stars at capture: 24
 - Forks at capture: 11
-- Last updated: 2026-12-19T13:39:33Z
-- Last pushed: 2026-12-18T22:27:11Z
+- Last updated: 2026-12-26T11:31:58Z
+- Last pushed: 2026-12-26T21:29:48Z
 - Topics: amazon, aws, aws-cloudformation, cloudformation, language-server, lsp, lsp-server
 
 ## Required manual review

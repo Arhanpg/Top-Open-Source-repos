@@ -1,0 +1,125 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T13:17:23+00:00'
+evidence_fingerprint: af94c0363538ecc68902c55222e801f5ae0a72d2d7bf4d6877bc5380514671dd
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-ec2-nice-dcv-samples
+  repository_id: 481787411
+  url: https://github.com/aws-samples/amazon-ec2-nice-dcv-samples
+  description: Provision Linux or Windows EC2 instances with GUI running Amazon DCV remote display server. Includes
+    GPU driver and NVIDIA Container Toolkit install option, and support for Deep Learning AMI (DLAMI)
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-26T06:18:57Z'
+  stars: 60
+  readme_url: https://github.com/aws-samples/amazon-ec2-nice-dcv-samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2ed19dbb41e0e9e15d48c71cc8493bc015df8a28
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: bdd8b60fde7f8b3f25fed6a794ea5273efd4efa0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS CloudFormation templates that provision Windows or Linux Amazon EC2 GUI (graphical user interface)
+    instances running Amazon DCV remote display protocol server. Supports GPU driver install and AWS Deep Learning
+    AMIs.
+  why_used: Provision Linux or Windows EC2 instances with GUI running Amazon DCV remote display server. Includes
+    GPU driver and NVIDIA Container Toolkit install option, and support for Deep Learning AMI (DLAMI)
+  core_features:
+  - name: GNOME desktop environment (Linux)
+    description: GNOME desktop environment (Linux)
+    evidence:
+    - README.md#Features
+  - name: Amazon DCV server with most features implemented including
+    description: Amazon DCV server with most features implemented including
+    evidence:
+    - README.md#Features
+  - name: HTML 5 web browser client
+    description: HTML 5 web browser client
+    evidence:
+    - README.md#Features
+  - name: Copy and Paste
+    description: Copy and Paste
+    evidence:
+    - README.md#Features
+  - name: File transfer
+    description: File transfer
+    evidence:
+    - README.md#Features
+  - name: Managed virtual or console sessions (Linux)
+    description: Managed virtual or console sessions (Linux)
+    evidence:
+    - README.md#Features
+  - name: Valid IP address certificate
+    description: Valid IP address certificate
+    evidence:
+    - README.md#Features
+  - name: Custom listen ports
+    description: Custom listen ports
+    evidence:
+    - README.md#Features
+  - name: HTTPS reverse proxy for port 443 remote access (optional)
+    description: HTTPS reverse proxy for port 443 remote access (optional)
+    evidence:
+    - README.md#Features
+  - name: NVIDIA GRID, Gaming, Tesla driver install (optional)
+    description: NVIDIA GRID, Gaming, Tesla driver install (optional)
+    evidence:
+    - README.md#Features
+  - name: NVIDIA Container Toolkit to run GPU-accelerated containers (optional)
+    description: NVIDIA Container Toolkit to run GPU-accelerated containers (optional)
+    evidence:
+    - README.md#Features
+  - name: 'DCV GPU sharing (optional: Linux with X11)'
+    description: 'DCV GPU sharing (optional: Linux with X11)'
+    evidence:
+    - README.md#Features
+  - name: Administration and Data Protection
+    description: Administration and Data Protection
+    evidence:
+    - README.md#Features
+  - name: AWS Systems Manager Session Manager browser-based terminal access
+    description: AWS Systems Manager Session Manager browser-based terminal access
+    evidence:
+    - README.md#Features
+  - name: EC2 Instance Connect browser-based SSH (Linux)
+    description: EC2 Instance Connect browser-based SSH (Linux)
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-ec2-nice-dcv-samples/blob/main/README.md
+  path: README.md
+  blob_sha: 2ed19dbb41e0e9e15d48c71cc8493bc015df8a28
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: bdd8b60fde7f8b3f25fed6a794ea5273efd4efa0
+  truncated: false

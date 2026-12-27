@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T12:42:31+00:00
+- Generated: 2026-12-27T13:22:36+00:00
 
 ## Project purpose
 
@@ -53,11 +53,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/aws/amazon-cognito-identity-js/blob/main/README.md
-- README SHA: f1c8a972f1bfdef6133d015c2b38b6f55c478e8f
+- README SHA: 44ab52c602c490b589aefe143efdf95b02d200ce
 - Manifests: package.json, apps/browser/package.json, apps/server/package.json, examples/browser/package.json, examples/express/package.json, examples/node/package.json
 - Sampled source files: src/browser/index.ts, src/index.ts, src/passkey/index.ts, src/server/index.ts
 - Git tree state: captured
-- Evidence fingerprint: e6a362ed58e0a1f610eeb0bd364576db9494aed719db125da32b6ef255b3e1f6
+- Evidence fingerprint: c1586cad000666bfe447c1c212614c7cb1a913dbf1f4edbc9361350d34a233d6
 
 ## Unverified / unknown
 

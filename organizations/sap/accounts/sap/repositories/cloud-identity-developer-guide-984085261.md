@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T13:32:31+00:00
+- Captured: 2026-12-27T11:31:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -77,7 +77,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 6
 - Forks at capture: 3
 - Last updated: 2026-10-02T06:37:36Z
-- Last pushed: 2026-12-04T09:36:53Z
+- Last pushed: 2026-12-21T09:41:08Z
 - Topics: ams, client-libraries, sci, sci-authorizations
 
 ## Required manual review

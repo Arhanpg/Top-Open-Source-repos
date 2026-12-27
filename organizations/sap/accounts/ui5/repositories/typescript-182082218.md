@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T10:08:05+00:00
+- Captured: 2026-12-27T10:27:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,10 +75,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 213
+- Stars at capture: 211
 - Forks at capture: 34
-- Last updated: 2026-11-10T14:22:52Z
-- Last pushed: 2026-12-19T01:31:38Z
+- Last updated: 2026-12-21T20:17:10Z
+- Last pushed: 2026-12-26T01:26:22Z
 - Topics: open-source, openui5, sapui5, typescript
 
 ## Required manual review

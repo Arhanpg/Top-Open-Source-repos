@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-27T08:15:13+00:00
+- Generated: 2026-12-27T13:24:28+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Swift, Python, C++, C
 - Frameworks/libraries: Unknown / not established
 - Dependency names: accelerate, coreai-core, coreai-opt, coreai-torch, datasets, diffusers, huggingface-hub, numpy, rich, safetensors, sentencepiece, setuptools, tokenizers, torch, torchao, tqdm, transformers
 - Build/package tools: Python project manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, python/pyproject.toml
 - Sampled source files: python/src/coreai_models/export/pp_doclayout/cli.py, python/src/coreai_models/__init__.py, python/src/coreai_models/_constants.py, python/src/coreai_models/_hf.py
 - Git tree state: captured
-- Evidence fingerprint: 3e9447e696d0fe307d018f88ccd9eada66384ca899b05184d23f7647164c3570
+- Evidence fingerprint: 162febbcd04b6a6d642a72e1513822357e6915c3f97df4b230a6c7f9f156dff9
 
 ## Unverified / unknown
 

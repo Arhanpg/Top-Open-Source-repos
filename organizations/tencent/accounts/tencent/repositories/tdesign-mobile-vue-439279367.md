@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-A Vue3.x Mobile UI components lib for TDesign.
+A Vue3.x Mobile UI components lib for TDesign.（⚠️ 仓库已迁移至 https://github.com/Tencent/tdesign-vue-next ，请前往新仓库提交新功能与问题反馈。）
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T13:25:19+00:00
+- Captured: 2026-12-27T11:42:25+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 442
+- Stars at capture: 443
 - Forks at capture: 220
-- Last updated: 2026-11-30T23:45:40Z
-- Last pushed: 2026-12-01T07:15:59Z
+- Last updated: 2026-12-17T12:20:00Z
+- Last pushed: 2026-12-26T03:21:11Z
 - Topics: tdesign, typescript, vue3
 
 ## Required manual review

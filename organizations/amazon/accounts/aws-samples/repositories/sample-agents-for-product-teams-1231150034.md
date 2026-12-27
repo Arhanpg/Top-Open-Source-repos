@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-agents-for-product-teams](https://github.com/aws-samples/sample-agents-for-product-teams)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-agents-for-product-teams/blob/main/README.md)
-- README blob SHA: 8803c919e63c9a8890bd5e4d92c8576d6f3e7eeb
-- README bytes captured: 15314
+- README blob SHA: 30138ab7944e766964302c89bb9181c907664a01
+- README bytes captured: 15518
 - README truncated at capture limit: False
 - Repository ID: 1231150034
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T15:38:58+00:00
+- Captured: 2026-12-27T12:34:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,7 +81,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 211,368 |
+| Python | 235,970 |
+| Cedar | 6,391 |
 | Dockerfile | 1,970 |
 
 ## Build and dependency manifest paths
@@ -107,7 +108,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 7
 - Forks at capture: 1
 - Last updated: 2026-11-04T18:02:47Z
-- Last pushed: 2026-11-20T17:07:01Z
+- Last pushed: 2026-12-23T17:29:29Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T09:08:36+00:00
+- Captured: 2026-12-27T09:43:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 132
-- Forks at capture: 29
-- Last updated: 2026-12-19T00:44:28Z
-- Last pushed: 2026-12-19T00:43:08Z
+- Stars at capture: 133
+- Forks at capture: 32
+- Last updated: 2026-12-20T07:22:49Z
+- Last pushed: 2026-12-25T23:37:32Z
 - Topics: agentcore, agentic-ai, agentic-rl, microvm, rl, sandbox
 
 ## Required manual review

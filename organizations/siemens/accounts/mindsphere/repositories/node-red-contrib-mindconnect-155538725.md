@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T10:56:55+00:00
+- Captured: 2026-12-27T09:11:35+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -100,7 +100,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 51
 - Forks at capture: 1
 - Last updated: 2026-10-30T07:26:05Z
-- Last pushed: 2026-12-01T20:21:56Z
+- Last pushed: 2026-12-23T20:36:27Z
 - Topics: industrial-iot, insights-hub, mindconnect, node-red, node-red-contrib, nodejs, siemens, siemens-xcelerator
 
 ## Required manual review

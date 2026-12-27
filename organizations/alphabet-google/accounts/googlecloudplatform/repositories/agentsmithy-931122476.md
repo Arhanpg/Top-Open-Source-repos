@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T06:03:04+00:00
+- Captured: 2026-12-27T09:56:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -111,7 +111,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 124
 - Forks at capture: 28
 - Last updated: 2026-11-08T00:37:19Z
-- Last pushed: 2026-07-10T23:11:57Z
+- Last pushed: 2026-12-21T16:26:24Z
 - Topics: agents, ai, gcp, generative-ai, rag
 
 ## Required manual review

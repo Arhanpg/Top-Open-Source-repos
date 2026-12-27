@@ -6,7 +6,7 @@
 - Default branch: release/2.6
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-27T08:15:38+00:00
+- Generated: 2026-12-27T13:24:52+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, C++, Shell, Java, CMake, Makefile, C, C#
 - Frameworks/libraries: Unknown / not established
 - Dependency names: PyYAML, Sphinx, easydict, faiss-cpu, gast, numpy, opencv-python, pillow, prettytable, recommonmark, scikit-learn, scipy, sphinx-markdown-tables, sphinx-rtd-theme, tqdm, ujson, visualdl
 - Build/package tools: CMake configuration, Python project manifest, pip requirements file
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, requirements.txt, setup.py, docs/Makefile, docs/requirements.txt, deploy/cpp/CMakeLists.txt
 - Sampled source files: deploy/cpp/src/main.cpp, deploy/cpp_shitu/src/main.cpp, deploy/shitu_index_manager/server.py, deploy/cpp/src/cls.cpp
 - Git tree state: captured
-- Evidence fingerprint: 33a6726cdd590869300d9e35186773f197a66eb6f55cac6e11188f9da64bdd72
+- Evidence fingerprint: 15007d0258921a0d447196eda7dc8a056111c60ede7f805225ffd26b0af2d4d0
 
 ## Unverified / unknown
 

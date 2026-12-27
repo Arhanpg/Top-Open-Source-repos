@@ -6,7 +6,7 @@
 - Repository: [NVIDIA-ISAAC-ROS/isaac_ros_pose_estimation](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_pose_estimation)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_pose_estimation/blob/main/README.md)
-- README blob SHA: 6da263deea6435b4816e1f9d8f78a18c5ef145b0
+- README blob SHA: 8d8bcf415d39310b65e23580c118da6785eb7cb5
 - README bytes captured: 14225
 - README truncated at capture limit: False
 - Repository ID: 424738296
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T05:20:57+00:00
+- Captured: 2026-12-27T11:18:25+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,9 +54,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 |---|---:|
 | C++ | 454,069 |
 | Cuda | 47,467 |
-| CMake | 20,897 |
+| CMake | 21,209 |
 | C | 9,775 |
-| Shell | 3,855 |
+| Shell | 5,024 |
 
 ## Build and dependency manifest paths
 
@@ -77,10 +77,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 521
-- Forks at capture: 59
-- Last updated: 2026-11-23T19:59:24Z
-- Last pushed: 2026-11-18T06:57:19Z
+- Stars at capture: 528
+- Forks at capture: 60
+- Last updated: 2026-12-26T22:33:41Z
+- Last pushed: 2026-12-22T00:24:12Z
 - Topics: deep-learning, dope, gpu, inference, jetson, nvidia, pose-estimation, ros, ros2, ros2-humble, tensorrt
 
 ## Required manual review

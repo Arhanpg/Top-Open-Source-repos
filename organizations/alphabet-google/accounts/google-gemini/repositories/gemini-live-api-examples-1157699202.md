@@ -6,8 +6,8 @@
 - Repository: [google-gemini/gemini-live-api-examples](https://github.com/google-gemini/gemini-live-api-examples)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google-gemini/gemini-live-api-examples/blob/main/README.md)
-- README blob SHA: ae7938cfb83aadde808b08a3808ac0b9bac890ad
-- README bytes captured: 11367
+- README blob SHA: f9d7269ec73838903dacfc785c7f3fb90a474367
+- README bytes captured: 11670
 - README truncated at capture limit: False
 - Repository ID: 1157699202
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T09:05:59+00:00
+- Captured: 2026-12-27T09:41:00+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Live API offers a The Live API enables **Gen AI SDK Python
+> Live API offers a The Live API enables **Gen AI SDK example
 
 ### README headings
 
@@ -57,7 +57,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Limitations and security: Legacy `BidiGenerateContent` WebSocket Examples (Backwards Compatibility)
 
-> **Gen AI SDK Python
+> **Gen AI SDK example
 
 ## GitHub language statistics
 
@@ -66,11 +66,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | JavaScript | 77,351 |
-| TypeScript | 75,322 |
+| TypeScript | 75,577 |
 | HTML | 64,733 |
-| Python | 45,797 |
+| Go | 60,220 |
+| Python | 46,142 |
 | CSS | 26,960 |
-| Dockerfile | 833 |
+| Dockerfile | 1,692 |
 
 ## Build and dependency manifest paths
 
@@ -79,9 +80,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - gemini-live-ephemeral-tokens-webrtc/package.json (capture: captured) — dependency clues: @google/genai, @types/express, @types/node, dotenv, express, tsx, typescript, vite
 - gemini-live-ephemeral-tokens-websocket/pyproject.toml (capture: captured) — dependency clues: aiohttp, google-genai, python-dotenv
 - gemini-live-ephemeral-tokens-websocket/requirements.txt (capture: captured) — dependency clues: aiohttp, google-genai, python-dotenv
-- gemini-live-genai-python-sdk/Dockerfile (capture: captured)
-- gemini-live-genai-python-sdk/requirements.txt (capture: captured) — dependency clues: fastapi, google-genai, python-dotenv, python-multipart, twilio, uvicorn, websockets
+- command-line/go/go.mod (capture: captured) — dependency clues: cloud.google.com/go, cloud.google.com/go/auth, cloud.google.com/go/compute/metadata, github.com/cespare/xxhash/v2, github.com/felixge/httpsnoop, github.com/gen2brain/malgo, github.com/go-logr/logr, github.com/go-logr/stdr, github.com/google/go-cmp, github.com/google/s2a-go, github.com/googleapis/enterprise-certificate-proxy, github.com/googleapis/gax-go/v2, github.com/gorilla/websocket, go.opentelemetry.io/auto/sdk, go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp, go.opentelemetry.io/otel, go.opentelemetry.io/otel/log, go.opentelemetry.io/otel/metric, go.opentelemetry.io/otel/trace, golang.org/x/crypto
 - command-line/node/package.json (capture: captured) — dependency clues: @google/genai, @types/node, mic, speaker, typescript
+- gemini-live-ephemeral-tokens-webrtc/server-go/Dockerfile (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -92,10 +93,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Unknown
-- Stars at capture: 619
-- Forks at capture: 217
-- Last updated: 2026-12-18T23:31:55Z
-- Last pushed: 2026-12-16T20:28:33Z
+- Stars at capture: 630
+- Forks at capture: 221
+- Last updated: 2026-12-27T02:44:50Z
+- Last pushed: 2026-12-25T07:14:55Z
 - Topics: Not supplied
 
 ## Required manual review

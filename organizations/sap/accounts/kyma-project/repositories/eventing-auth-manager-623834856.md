@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/kyma-project/eventing-auth-manager/blob/main/README.md)
 - README blob SHA: 85fd1a57df05a11f64d83db3c7204801f86fbfe9
+- README bytes captured: 5520
+- README truncated at capture limit: False
 - Repository ID: 623834856
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:41:46+00:00
+- Captured: 2026-12-27T10:26:25+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Eventing Auth Manager is a central component that is deployed in Kyma Control Plane (KCP). The component manages applications in the SAP Cloud Identity Services - Identity Authentication by creating and deleting them based on the creation or deletion of a managed Kyma runtime. For more information, see the `/contributor` folder. You must have a Kubernetes cluster. You can use KIND to get a local cluster for testing purposes, or use a remote one. To run the controller locally, you need to have two clusters available. One cluster is used to run the controller, and the other cluster is used
+> To delete the CRDs You must have a
 
 ### README headings
 
@@ -47,6 +49,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - Modify the API definitions
 - Code of Conduct
 - Licensing
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Uninstall CRDs
+
+> To delete the CRDs
+
+### Technology and requirements: Prerequisites
+
+> You must have a
 
 ## GitHub language statistics
 
@@ -81,7 +95,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 12
 - Last updated: 2026-11-04T11:26:00Z
-- Last pushed: 2026-11-04T11:32:08Z
+- Last pushed: 2026-12-25T10:20:17Z
 - Topics: Not supplied
 
 ## Required manual review

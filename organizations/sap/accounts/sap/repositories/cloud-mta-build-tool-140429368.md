@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-Multi-Target Application (MTA) build tool for Cloud Applications https://sap.github.io/cloud-mta-build-tool
+Multi-Target Application (MTA) build tool for Cloud Applications (MBT).
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T11:11:41+00:00
+- Captured: 2026-12-27T11:42:02+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,8 +60,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 602,658 |
-| Shell | 5,772 |
+| Go | 607,021 |
+| Shell | 5,831 |
 | Makefile | 4,039 |
 | JavaScript | 1,031 |
 | Go Template | 85 |
@@ -86,10 +86,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 157
+- Stars at capture: 158
 - Forks at capture: 75
-- Last updated: 2026-11-12T15:23:45Z
-- Last pushed: 2026-12-16T09:01:33Z
+- Last updated: 2026-12-23T19:35:29Z
+- Last pushed: 2026-12-23T14:04:53Z
 - Topics: cloud, cloudfoundry, cloudplatform, gnu-make, golang, makefile, mbt, mta, multi-target-application, open-source
 
 ## Required manual review

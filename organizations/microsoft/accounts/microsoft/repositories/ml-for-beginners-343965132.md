@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T03:08:02+00:00
+- Captured: 2026-12-27T12:12:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 92916
-- Forks at capture: 23111
-- Last updated: 2026-12-20T05:00:47Z
-- Last pushed: 2026-12-20T06:19:01Z
+- Stars at capture: 93050
+- Forks at capture: 23142
+- Last updated: 2026-12-27T07:24:30Z
+- Last pushed: 2026-12-23T02:36:30Z
 - Topics: data-science, education, machine-learning, machine-learning-algorithms, machinelearning, machinelearning-python, microsoft-for-beginners, ml, python, r, scikit-learn, scikit-learn-python
 
 ## Required manual review

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-27T08:12:33+00:00'
-evidence_fingerprint: 950c83ee28d959f4919b1339fb5f1dbc85d479d7dc0c87038c8ea0ed7db44094
+generated_at: '2026-12-27T13:21:48+00:00'
+evidence_fingerprint: 96ab6d2aca6508e2c42b11b567cb9001806ca2a984efc0c1213edb246b03ea7d
 repository_metadata:
   company: Tencent
   account: Tencent
@@ -40,7 +40,9 @@ analysis:
     Depth: Adjacent Causal Injection for Speculative Decoding”.'
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Cuda
     frameworks_and_libraries: []
     dependencies:
     - flashinfer-python
@@ -79,7 +81,9 @@ evidence_sources:
   blob_sha: c88f5a468ed0a7174fc03e9259c6838eafcf82bc
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 2545143
+    Cuda: 11691
 - type: Git tree
   status: captured
   sha: 0da42daf4f22fd386228b964ab06ebc12c3474d8

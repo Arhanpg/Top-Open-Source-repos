@@ -6,8 +6,8 @@
 - Repository: [apple/coreai-models](https://github.com/apple/coreai-models)
 - Default branch: main
 - README: [Open upstream README](https://github.com/apple/coreai-models/blob/main/README.md)
-- README blob SHA: d6404225ffb23ba13bc7e6188da5f51e6fde4af6
-- README bytes captured: 6285
+- README blob SHA: 39b8fee414b6ddab3bfd60cbdd1c9cfd17812b8c
+- README bytes captured: 6396
 - README truncated at capture limit: False
 - Repository ID: 1262530182
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T09:53:51+00:00
+- Captured: 2026-12-27T09:59:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,8 +64,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 5,093,707 |
-| Python | 3,569,109 |
+| Swift | 5,341,037 |
+| Python | 3,845,849 |
 | C++ | 13,966 |
 | C | 3,645 |
 
@@ -85,10 +85,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: BSD-3-Clause
-- Stars at capture: 2440
-- Forks at capture: 291
-- Last updated: 2026-12-18T23:46:06Z
-- Last pushed: 2026-12-19T20:38:42Z
+- Stars at capture: 2455
+- Forks at capture: 295
+- Last updated: 2026-12-27T06:04:00Z
+- Last pushed: 2026-12-25T10:02:02Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [microsoft/m365-copilot-studio-what-to-build-where](https://github.com/microsoft/m365-copilot-studio-what-to-build-where)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/m365-copilot-studio-what-to-build-where/blob/main/README.md)
-- README blob SHA: ef3cecb5f831f5dcad349169be948c2d64ce151e
-- README bytes captured: 11796
+- README blob SHA: 83fb8a568a7d4048b429e580e1529f55b8a0e5ab
+- README bytes captured: 14292
 - README truncated at capture limit: False
 - Repository ID: 1416517970
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T02:53:37+00:00
+- Captured: 2026-12-27T09:52:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -37,6 +37,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Results and terminology
 - Feedback
 - Implementation and checks
+- Clarity analytics
 - GitHub Pages
 - Contributing
 - Trademarks
@@ -55,9 +56,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 97,801 |
+| TypeScript | 102,505 |
 | CSS | 22,027 |
-| Astro | 4,057 |
+| Astro | 4,455 |
 | JavaScript | 967 |
 
 ## Build and dependency manifest paths
@@ -78,7 +79,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 1
 - Last updated: 2026-11-10T15:34:21Z
-- Last pushed: 2026-12-16T19:34:00Z
+- Last pushed: 2026-12-21T12:24:51Z
 - Topics: Not supplied
 
 ## Required manual review

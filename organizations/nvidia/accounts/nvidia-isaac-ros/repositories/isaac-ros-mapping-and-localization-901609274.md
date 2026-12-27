@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_mapping_and_localization/blob/main/README.md)
 - README blob SHA: e160553f5e88f51a75f743924ffdc79b2ad79a17
+- README bytes captured: 249
+- README truncated at capture limit: False
 - Repository ID: 901609274
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,16 +23,22 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:39:19+00:00
+- Captured: 2026-12-27T10:57:26+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Please visit the Isaac ROS Documentation to learn how to use this repository.
+> No README excerpt captured. Use the upstream README link.
 
 ### README headings
 
 - Isaac ROS Mapping And Localization
 - Documentation
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+No selected README section excerpts were captured.
 
 ## GitHub language statistics
 
@@ -62,10 +70,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 23
-- Forks at capture: 5
-- Last updated: 2026-09-22T02:01:50Z
-- Last pushed: 2026-11-18T06:57:12Z
+- Stars at capture: 25
+- Forks at capture: 4
+- Last updated: 2026-12-24T07:53:00Z
+- Last pushed: 2026-12-22T00:24:05Z
 - Topics: jetson, localization, mapping, nvidia, ros2-humble, visual-slam
 
 ## Required manual review

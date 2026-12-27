@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-27T08:18:52+00:00
+Updated: 2026-12-27T13:28:17+00:00
 
 ## Status counts
 
-- evidence_only: 550
+- evidence_only: 552
 
 ## Repository dossiers
 
@@ -478,6 +478,8 @@ Updated: 2026-12-27T08:18:52+00:00
 | amazon-ec2-mac-mdm-enrollment-automation-692162739 | evidence_only | [amazon-ec2-mac-mdm-enrollment-automation-692162739.md](amazon-ec2-mac-mdm-enrollment-automation-692162739.md) | [amazon-ec2-mac-mdm-enrollment-automation-692162739.yaml](amazon-ec2-mac-mdm-enrollment-automation-692162739.yaml) |
 | amazon-ec2-monitoring-with-prometheus-759786651 | evidence_only | [amazon-ec2-monitoring-with-prometheus-759786651.md](amazon-ec2-monitoring-with-prometheus-759786651.md) | [amazon-ec2-monitoring-with-prometheus-759786651.yaml](amazon-ec2-monitoring-with-prometheus-759786651.yaml) |
 | amazon-ec2-mssql-workshop-182835309 | evidence_only | [amazon-ec2-mssql-workshop-182835309.md](amazon-ec2-mssql-workshop-182835309.md) | [amazon-ec2-mssql-workshop-182835309.yaml](amazon-ec2-mssql-workshop-182835309.yaml) |
+| amazon-ec2-nice-dcv-samples-481787411 | evidence_only | [amazon-ec2-nice-dcv-samples-481787411.md](amazon-ec2-nice-dcv-samples-481787411.md) | [amazon-ec2-nice-dcv-samples-481787411.yaml](amazon-ec2-nice-dcv-samples-481787411.yaml) |
+| amazon-ec2-nice-dcv-semiconductor-wafer-data-219617328 | evidence_only | [amazon-ec2-nice-dcv-semiconductor-wafer-data-219617328.md](amazon-ec2-nice-dcv-semiconductor-wafer-data-219617328.md) | [amazon-ec2-nice-dcv-semiconductor-wafer-data-219617328.yaml](amazon-ec2-nice-dcv-semiconductor-wafer-data-219617328.yaml) |
 | amazon-eks-pod-logs-to-cloudtrail-lake-801303781 | evidence_only | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md) | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml) |
 | amazon-prometheus-bedrock-agent-example-842113150 | evidence_only | [amazon-prometheus-bedrock-agent-example-842113150.md](amazon-prometheus-bedrock-agent-example-842113150.md) | [amazon-prometheus-bedrock-agent-example-842113150.yaml](amazon-prometheus-bedrock-agent-example-842113150.yaml) |
 | amazon-s3-cache-with-amazon-elasticache-redis-175710154 | evidence_only | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.md](amazon-s3-cache-with-amazon-elasticache-redis-175710154.md) | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml](amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml) |

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T10:55:53+00:00
+- Captured: 2026-12-27T11:23:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,13 +75,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 16,959,406 |
-| TypeScript | 6,753,756 |
+| JavaScript | 17,096,168 |
+| TypeScript | 6,776,903 |
 | Vue | 1,428,317 |
 | CAP CDS | 808,606 |
 | HTML | 651,834 |
 | CSS | 633,449 |
-| Shell | 41,244 |
+| Shell | 41,257 |
 | PowerShell | 15,137 |
 | HCL | 14,498 |
 | EJS | 9,084 |
@@ -92,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - package.json (capture: captured) — dependency clues: @aws-sdk/client-s3, @aws-sdk/lib-storage, @axe-core/playwright, @cap-js-community/websocket, @cap-js/ai, @cap-js/attachments, @cap-js/audit-logging, @cap-js/cds-test, @cap-js/change-tracking, @cap-js/data-inspector, @cap-js/graphql, @cap-js/hana, @cap-js/mcp, @cap-js/ord, @cap-js/sqlite, @cap-js/telemetry, @grpc/grpc-js, @lhci/cli, @opentelemetry/exporter-metrics-otlp-grpc, @opentelemetry/exporter-trace-otlp-grpc
 - approuter-activity-badges/package.json (capture: captured) — dependency clues: @sap/approuter
-- approuter/package.json (capture: captured) — dependency clues: @sap/approuter, @sap/xssec, ioredis, jose, sharp, tar, undici
+- approuter/package.json (capture: captured) — dependency clues: @sap-tutorials/approuter-rs, @sap/approuter, @sap/xssec, ioredis, jose, sharp, tar, undici
 - db-qa/package.json (capture: captured) — dependency clues: @sap/hdi-deploy, hdb
 - hugo-apps/package.json (capture: captured) — dependency clues: @imgly/background-removal, @mediapipe/tasks-vision, @vitejs/plugin-vue, canvas-confetti, cropperjs, graphology, graphology-layout-forceatlas2, jsqr, konva, onnxruntime-web, sigma, socket.io-client, three, typescript, vite, vite-plugin-css-injected-by-js, vue, vue-virtual-scroller, zod
-- srv-mcp/package.json (capture: captured) — dependency clues: @cap-js/hana, @cap-js/mcp, @sap-ai-sdk/foundation-models, @sap-cloud-sdk/connectivity, @sap/cds, @sap/xsenv, @sap/xssec, @tutorials/core, @tutorials/mcp, cheerio, express
+- srv-mcp/package.json (capture: captured) — dependency clues: @cap-js/hana, @cap-js/mcp, @sap-ai-sdk/foundation-models, @sap-cloud-sdk/connectivity, @sap-tutorials/cap-native, @sap/cds, @sap/xsenv, @sap/xssec, @tutorials/core, @tutorials/mcp, cheerio, express
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -109,7 +109,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 15
 - Forks at capture: 5
 - Last updated: 2026-11-11T23:09:11Z
-- Last pushed: 2026-12-19T22:42:05Z
+- Last pushed: 2026-12-27T00:12:18Z
 - Topics: abap, ai, cap, fiori, integration, sap, sap-developers, sapui5, tutorials
 
 ## Required manual review

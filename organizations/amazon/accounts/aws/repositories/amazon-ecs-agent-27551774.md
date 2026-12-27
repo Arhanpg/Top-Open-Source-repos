@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T10:03:41+00:00
+- Captured: 2026-12-27T10:11:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -100,10 +100,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 2184
-- Forks at capture: 669
-- Last updated: 2026-12-19T13:22:37Z
-- Last pushed: 2026-12-17T13:17:45Z
+- Stars at capture: 2185
+- Forks at capture: 672
+- Last updated: 2026-12-20T11:19:48Z
+- Last pushed: 2026-12-21T18:19:08Z
 - Topics: amazon-ec2, amazon-ecs-agent, amazon-linux-ami, docker-container, go
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T09:57:40+00:00
+- Captured: 2026-12-27T10:28:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -86,7 +86,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 21
 - Forks at capture: 12
 - Last updated: 2026-11-11T01:04:15Z
-- Last pushed: 2026-12-17T21:55:03Z
+- Last pushed: 2026-12-23T21:19:30Z
 - Topics: alloydb, java, socket-factory
 
 ## Required manual review

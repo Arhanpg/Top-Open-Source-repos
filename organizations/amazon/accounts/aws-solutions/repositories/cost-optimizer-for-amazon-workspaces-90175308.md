@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:43:15+00:00
+- Captured: 2026-12-27T09:14:59+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -87,10 +87,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 109
-- Forks at capture: 52
-- Last updated: 2026-12-08T21:42:52Z
-- Last pushed: 2026-12-10T19:57:05Z
+- Stars at capture: 110
+- Forks at capture: 51
+- Last updated: 2026-12-25T04:22:49Z
+- Last pushed: 2026-12-22T16:19:10Z
 - Topics: aws, aws-solutions, cost-optimization, device-managment, virtual-desktop-optimization-tool
 
 ## Required manual review

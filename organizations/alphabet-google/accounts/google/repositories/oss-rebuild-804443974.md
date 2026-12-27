@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T18:51:55+00:00
+- Captured: 2026-12-27T11:52:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -67,7 +67,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 5,914,943 |
+| Go | 5,918,526 |
 | HCL | 125,598 |
 | Go Template | 60,449 |
 | CSS | 45,369 |
@@ -91,10 +91,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 726
-- Forks at capture: 75
-- Last updated: 2026-12-16T21:51:43Z
-- Last pushed: 2026-12-18T19:29:26Z
+- Stars at capture: 727
+- Forks at capture: 77
+- Last updated: 2026-12-24T19:31:16Z
+- Last pushed: 2026-12-26T00:09:51Z
 - Topics: Not supplied
 
 ## Required manual review

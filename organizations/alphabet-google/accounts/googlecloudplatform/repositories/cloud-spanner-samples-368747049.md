@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/cloud-spanner-samples](https://github.com/GoogleCloudPlatform/cloud-spanner-samples)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/cloud-spanner-samples/blob/main/README.md)
-- README blob SHA: 90da732158ebb054d8f70cb7041275e7c93529c4
-- README bytes captured: 3449
+- README blob SHA: 939b35666f956e703f483ea1079c0d4fef7926b7
+- README bytes captured: 3578
 - README truncated at capture limit: False
 - Repository ID: 368747049
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T20:25:59+00:00
+- Captured: 2026-12-27T12:46:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -34,6 +34,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Spanner Sample Apps and Notebooks
 - Sample applications
 - Notebooks
+- Gists
 - Code of Conduct
 - Licensing
 - Contributing
@@ -86,10 +87,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 37
+- Stars at capture: 40
 - Forks at capture: 36
-- Last updated: 2026-11-10T22:29:54Z
-- Last pushed: 2026-11-16T19:00:44Z
+- Last updated: 2026-12-23T14:21:14Z
+- Last pushed: 2026-12-20T14:25:52Z
 - Topics: google, google-cloud, google-cloud-platform, spanner, spanner-database
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [aws/aws-cdk-rfcs](https://github.com/aws/aws-cdk-rfcs)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/aws-cdk-rfcs/blob/main/README.md)
-- README blob SHA: 068e0f6eb538c0864025ca227ec2df2d8974e929
-- README bytes captured: 15318
+- README blob SHA: 0fadb71b9aadcf38041243bac56b6aa66f81b63d
+- README bytes captured: 15326
 - README truncated at capture limit: False
 - Repository ID: 105809752
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T08:53:42+00:00
+- Captured: 2026-12-27T12:16:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -79,9 +79,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 571
-- Forks at capture: 114
+- Forks at capture: 113
 - Last updated: 2026-12-06T22:35:11Z
-- Last pushed: 2026-12-12T08:26:55Z
+- Last pushed: 2026-12-24T15:59:46Z
 - Topics: aws, cdk, cloud-infrastructure, infrastructure-as-code, rfc-process, rfcs
 
 ## Required manual review
