@@ -6,15 +6,15 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T02:04:45+00:00
+- Generated: 2026-12-27T07:59:59+00:00
 
 ## Project purpose
 
-This research repository maintains the code and the results for the research paper: SETLEXSEM CHALLENGE: Using Set Operations to Evaluate the Lexical and Semantic Robustness of Language Models.
+> [!IMPORTANT] > This repository is no longer maintained. We keep it available so that others can reproduce the results in the paper. We do not monitor issues or pull requests, and we do not plan further releases. The code was last updated in December 2026 to use the language models available on Amazon Bedrock at that time.
 
 ## Why this project is used
 
-This research repository maintains the code and the results for the research paper: SETLEXSEM CHALLENGE: Using Set Operations to Evaluate the Lexical and Semantic Robustness of Language Models.
+> [!IMPORTANT] > This repository is no longer maintained. We keep it available so that others can reproduce the results in the paper. We do not monitor issues or pull requests, and we do not plan further releases. The code was last updated in December 2026 to use the language models available on Amazon Bedrock at that time.
 
 ## Core features
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Python, Jupyter Notebook, Shell
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Python project manifest
@@ -46,11 +46,11 @@ No setup information established.
 ## Evidence and provenance
 
 - README: https://github.com/amazon-science/SetLexSem-Challenge/blob/main/README.md
-- README SHA: 667213a257fc9af52e4e53df99939fbc7098015b
+- README SHA: d9434d4fb53bb408bdeab9bcd510fa813bfcb39f
 - Manifests: pyproject.toml, setup.py
 - Sampled source files: scripts/analysis_for_one_study.py, scripts/download-google-ngrams.sh, scripts/make-deciles.sh, scripts/make_hyponyms.py
 - Git tree state: captured
-- Evidence fingerprint: dbcf858ddc512b86c2fb44a9f8a36233d3ceba2f44efc9c8314a34bf58e2d461
+- Evidence fingerprint: 4c63ea802435d486ae89664d594bcc132ee9d3f23a78f51b939dcb821f18c52e
 
 ## Unverified / unknown
 

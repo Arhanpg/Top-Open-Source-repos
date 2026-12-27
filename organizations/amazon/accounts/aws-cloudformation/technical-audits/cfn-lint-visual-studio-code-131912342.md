@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T12:36:05+00:00
+- Generated: 2026-12-27T08:00:40+00:00
 
 ## Project purpose
 
@@ -25,7 +25,7 @@ CloudFormation Linter IDE integration, autocompletion, and documentation
 
 ## Technology stack
 
-- Languages: JavaScript, TypeScript
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @types/lodash, @types/mocha, @types/node, @types/node-fetch, @types/vscode, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, @vscode/test-electron, eslint, fast-json-patch, glob, lodash, mocha, node-fetch, node-yaml-parser, prettier, semver, typescript, vscode-languageclient, vscode-languageserver, vscode-languageserver-textdocument, vscode-languageserver-types, vscode-uri, yaml-language-server
 - Build/package tools: npm-compatible manifest
@@ -53,7 +53,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, client/package.json, server/package.json
 - Sampled source files: server/src/server.ts, client/src/@types/node-yaml-parser.d.ts, client/src/extension.ts, server/src/cfnServerInit.ts
 - Git tree state: captured
-- Evidence fingerprint: c38ff7276071a07a19c2a91d703b64cc7fd36e38ddd89e14283a026ec94a3598
+- Evidence fingerprint: 65c4b3b9996742da723a99205a7b9e893d9bad6a1f66980f151fb1c1e7bc67be
 
 ## Unverified / unknown
 

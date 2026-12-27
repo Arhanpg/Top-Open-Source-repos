@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T12:40:23+00:00'
-evidence_fingerprint: 82b7053ce13eaf134951bf09bae6e172a7d2c96e11278aaebcf9d8f0e7d6fb40
+generated_at: '2026-12-27T08:05:13+00:00'
+evidence_fingerprint: 83f5aaaa9dca58008109da197482da526e57e9069f833e2cfd5a37f95844b062
 repository_metadata:
   company: SAP
   account: kyma-project
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-15T17:52:44Z'
+  pushed_at: '2026-12-22T15:04:10Z'
   stars: 0
   readme_url: https://github.com/kyma-project/application-connector-manager/blob/main/README.md
   readme_path: README.md
@@ -33,7 +33,7 @@ repository_metadata:
   - components/central-application-connectivity-validator/cmd/centralapplicationconnectivityvalidator/options.go
   repository_tree:
     status: captured
-    sha: 395103d6ed9f54326bf2acd582c563ec28192d45
+    sha: bcdc0514bd48d92066fe17539c8e603565c0b73c
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -41,14 +41,7 @@ analysis:
   why_used: -->
   core_features: []
   technology_stack:
-    languages:
-    - Go
-    - Makefile
-    - Shell
-    - Dockerfile
-    - JavaScript
-    - Go Template
-    - Mustache
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - github.com/99designs/gqlgen
@@ -145,7 +138,6 @@ analysis:
     - google.golang.org/genproto/googleapis/api
     - google.golang.org/protobuf
     - gopkg.in/evanphx/json-patch.v4
-    - gopkg.in/evanphx/json-patch.v5
     - gopkg.in/inf.v0
     - istio.io/api
     - istio.io/client-go
@@ -189,7 +181,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: cf6e41fd94e1aa7f96403c5c70e7d2fe9726227a
+  blob_sha: d5112170f631bda923c800571a124e3385bcc19c
   retrieved: true
 - type: manifest
   path: Makefile
@@ -208,17 +200,10 @@ evidence_sources:
   blob_sha: e7e226269a306a428158726dbd655c92d6712314
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Go: 1008598
-    Makefile: 33288
-    Shell: 11886
-    Dockerfile: 4819
-    JavaScript: 2900
-    Go Template: 1410
-    Mustache: 591
+  values: {}
 - type: Git tree
   status: captured
-  sha: 395103d6ed9f54326bf2acd582c563ec28192d45
+  sha: bcdc0514bd48d92066fe17539c8e603565c0b73c
   truncated: false
 - type: source_file
   path: components/compass-runtime-agent/cmd/main.go

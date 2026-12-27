@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-07T15:54:59+00:00'
-evidence_fingerprint: 3830bf48807403b79139c7d31ceba0e3bd6b86193aae0ed59aeb39433138ea66
+generated_at: '2026-12-27T08:13:13+00:00'
+evidence_fingerprint: ec87df3fbaff0dcbaaa1733f6ffb3130b2df6a17eaed02cd5bb9b4c68667038a
 repository_metadata:
   company: Amazon
   account: amazon-science
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-03T21:47:34Z'
+  pushed_at: '2026-12-23T20:55:53Z'
   stars: 2
   readme_url: https://github.com/amazon-science/StaminaBench/blob/main/README.md
   readme_path: README.md
@@ -28,7 +28,7 @@ repository_metadata:
   - src/staminabench/benchmarks/router_sim/engine/__main__.py
   repository_tree:
     status: captured
-    sha: ac01497b8f0d69fb545c0b2a06c6cf04d87e193a
+    sha: 455365461b961b70996fb9c32fcaafb7db1b52c0
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -36,16 +36,12 @@ analysis:
   why_used: paper | data
   core_features: []
   technology_stack:
-    languages:
-    - Python
-    - Shell
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - fastapi
-    - litellm
     - numpy
     - omegaconf
-    - openai
     - pandas
     - pydantic
     - pyyaml
@@ -84,15 +80,13 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: pyproject.toml
-  blob_sha: 2c731e3eafffeef66d2558619d88929c450ad1c8
+  blob_sha: 4bc1f304817fef5add0984abc8bc6066085600c4
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Python: 7902800
-    Shell: 2344
+  values: {}
 - type: Git tree
   status: captured
-  sha: ac01497b8f0d69fb545c0b2a06c6cf04d87e193a
+  sha: 455365461b961b70996fb9c32fcaafb7db1b52c0
   truncated: false
 - type: source_file
   path: src/staminabench/benchmarks/elevator_sim/engine/__main__.py

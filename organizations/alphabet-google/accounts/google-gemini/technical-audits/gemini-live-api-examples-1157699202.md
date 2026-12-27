@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T12:54:08+00:00
+- Generated: 2026-12-27T08:18:34+00:00
 
 ## Project purpose
 
@@ -35,10 +35,10 @@ Gemini Live provides multimodal realtime agent capabilities. Build voice agents 
 
 ## Technology stack
 
-- Languages: JavaScript, TypeScript, HTML, Python, CSS, Dockerfile
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
-- Dependency names: @google/genai, @types/express, @types/node, aiohttp, dotenv, express, fastapi, google-genai, mic, python-dotenv, python-multipart, speaker, tsx, twilio, typescript, uvicorn, vite, websockets
-- Build/package tools: Docker build configuration, npm-compatible manifest, Python project manifest, pip requirements file
+- Dependency names: @google/genai, @types/express, @types/node, aiohttp, cloud.google.com/go, cloud.google.com/go/auth, cloud.google.com/go/compute/metadata, dotenv, express, github.com/cespare/xxhash/v2, github.com/felixge/httpsnoop, github.com/gen2brain/malgo, github.com/go-logr/logr, github.com/go-logr/stdr, github.com/google/go-cmp, github.com/google/s2a-go, github.com/googleapis/enterprise-certificate-proxy, github.com/googleapis/gax-go/v2, github.com/gorilla/websocket, go.opentelemetry.io/auto/sdk, go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp, go.opentelemetry.io/otel, go.opentelemetry.io/otel/log, go.opentelemetry.io/otel/metric, go.opentelemetry.io/otel/trace, golang.org/x/crypto, golang.org/x/net, golang.org/x/sys, golang.org/x/text, google-genai, google.golang.org/api, google.golang.org/genai, google.golang.org/genproto/googleapis/rpc, google.golang.org/grpc, google.golang.org/protobuf, mic, python-dotenv, speaker, tsx, typescript, vite
+- Build/package tools: Docker build configuration, Go module manifest, npm-compatible manifest, Python project manifest, pip requirements file
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
 - Infrastructure: Unknown / not established
@@ -46,7 +46,7 @@ Gemini Live provides multimodal realtime agent capabilities. Build voice agents 
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: command-line/python/main.py, gemini-live-ephemeral-tokens-webrtc/server.ts, gemini-live-ephemeral-tokens-websocket/server.py, gemini-live-genai-python-sdk/main.py
+Architecture is not interpreted in evidence-only mode. Sampled source files: command-line/go/main.go, command-line/python/main.py, gemini-live-ephemeral-tokens-webrtc/server-go/main.go, gemini-live-ephemeral-tokens-webrtc/server.ts
 
 ## Setup and usage
 
@@ -54,10 +54,11 @@ No setup information established.
 
 ## Limitations and caveats
 
-- Legacy BidiGenerateContent WebSocket Examples (Backwards Compatibility): * **Gen AI SDK Python example**: Connect to the legacy BidiGenerateContent Live API using the Python Gen AI SDK (google-genai) and a FastAPI WebSocket backend.
+- Legacy BidiGenerateContent WebSocket Examples (Backwards Compatibility): * **Gen AI SDK example (Python & Go)**: Connect to the legacy BidiGenerateContent Live API using either the Python (google-genai + FastAPI) or Go (google.golang.org/genai + net/http) backend with a shared zero-build Vanilla JS frontend.
 - Legacy BidiGenerateContent WebSocket Examples (Backwards Compatibility): * **Ephemeral tokens & raw WebSocket example**: Legacy raw BidiGenerateContentConstrained WebSocket protocol example with a vanilla JavaScript frontend and a Python token server.
 - Legacy BidiGenerateContent WebSocket Examples (Backwards Compatibility): * **Command-line Python example**: Minimal command-line app that streams microphone audio to BidiGenerateContent using Python.
 - Legacy BidiGenerateContent WebSocket Examples (Backwards Compatibility): * **Command-line Node.js example**: Minimal command-line app that streams microphone audio to BidiGenerateContent using Node.js (@google/genai >= 3.7.0).
+- Legacy BidiGenerateContent WebSocket Examples (Backwards Compatibility): * **Command-line Go example**: Minimal command-line app that streams microphone audio to BidiGenerateContent using Go (google.golang.org/genai).
 - Legacy BidiGenerateContent WebSocket Examples (Backwards Compatibility): * **Command-line Translation Python example**: Command-line tool that streams a remote audio URL into Gemini 4 Live Translate (gemini-4-live-translate).
 - Legacy BidiGenerateContent WebSocket Examples (Backwards Compatibility): * **Broadcast Translation Web App (LiveKit)**: Production-ready multilingual broadcast app built with Next.js, LiveKit, and the Gemini Live API. *(Standalone repository)*
 - Legacy BidiGenerateContent WebSocket Examples (Backwards Compatibility): > Install the Gemini Live API Dev skill for AI-assisted development with the Live API in your coding agents.
@@ -65,11 +66,11 @@ No setup information established.
 ## Evidence and provenance
 
 - README: https://github.com/google-gemini/gemini-live-api-examples/blob/main/README.md
-- README SHA: ae7938cfb83aadde808b08a3808ac0b9bac890ad
-- Manifests: gemini-live-ephemeral-tokens-webrtc/package.json, gemini-live-ephemeral-tokens-websocket/pyproject.toml, gemini-live-ephemeral-tokens-websocket/requirements.txt, gemini-live-genai-python-sdk/Dockerfile, gemini-live-genai-python-sdk/requirements.txt, command-line/node/package.json
-- Sampled source files: command-line/python/main.py, gemini-live-ephemeral-tokens-webrtc/server.ts, gemini-live-ephemeral-tokens-websocket/server.py, gemini-live-genai-python-sdk/main.py
+- README SHA: f9d7269ec73838903dacfc785c7f3fb90a474367
+- Manifests: gemini-live-ephemeral-tokens-webrtc/package.json, gemini-live-ephemeral-tokens-websocket/pyproject.toml, gemini-live-ephemeral-tokens-websocket/requirements.txt, command-line/go/go.mod, command-line/node/package.json, gemini-live-ephemeral-tokens-webrtc/server-go/Dockerfile
+- Sampled source files: command-line/go/main.go, command-line/python/main.py, gemini-live-ephemeral-tokens-webrtc/server-go/main.go, gemini-live-ephemeral-tokens-webrtc/server.ts
 - Git tree state: captured
-- Evidence fingerprint: 23586cd55a83586335b83352646171c77a5cda75da3c57e53afd1a2d989fab9b
+- Evidence fingerprint: 6a3418d1a22b02a4ee8e18a811c47ac30a9982a5ddb71d786d56d575e29c1d4e
 
 ## Unverified / unknown
 

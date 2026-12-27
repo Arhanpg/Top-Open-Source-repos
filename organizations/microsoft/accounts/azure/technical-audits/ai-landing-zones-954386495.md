@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T12:45:27+00:00
+- Generated: 2026-12-27T08:03:28+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Python, HTML
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/Azure/AI-Landing-Zones/blob/main/README.md
-- README SHA: 8f6b686b6246dd548382b3097da8fcbbef5dd060
+- README SHA: 33334847e00d65ab8bd997f3a4ae7e6b5c4a9cc5
 - Manifests: none
 - Sampled source files: main.py, scripts/planner/collect_prices.py, scripts/planner/published_prices.py, scripts/planner/validate_catalog.py
 - Git tree state: captured
-- Evidence fingerprint: 54d90ad0b4bd0b2376c708aebcd28ac401c51c37d8772585046b36a6eeffd6c9
+- Evidence fingerprint: 6d7ea78818b3f63a4a210bc0a2d5374d21afe0c3c1203a8b956abae1b230a366
 
 ## Unverified / unknown
 

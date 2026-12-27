@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-12T02:57:31+00:00
+- Generated: 2026-12-27T08:07:53+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: HCL, Shell, Dockerfile, Go
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: cloud.google.com/go, cloud.google.com/go/compute, cloud.google.com/go/compute/metadata, cloud.google.com/go/iam, cloud.google.com/go/storage, github.com/agext/levenshtein, github.com/apparentlymart/go-textseg/v13, github.com/aws/aws-sdk-go, github.com/bgentry/go-netrc, github.com/davecgh/go-spew, github.com/golang/groupcache, github.com/golang/protobuf, github.com/google/go-cmp, github.com/google/uuid, github.com/googleapis/enterprise-certificate-proxy, github.com/googleapis/gax-go/v2, github.com/hashicorp/errwrap, github.com/hashicorp/go-cleanhttp, github.com/hashicorp/go-getter, github.com/hashicorp/go-multierror, github.com/hashicorp/go-safetemp, github.com/hashicorp/go-version, github.com/hashicorp/hcl/v2, github.com/hashicorp/terraform-json, github.com/jinzhu/copier, github.com/jmespath/go-jmespath, github.com/klauspost/compress, github.com/mattn/go-zglob, github.com/mitchellh/go-homedir, github.com/mitchellh/go-testing-interface, github.com/mitchellh/go-wordwrap, github.com/pmezard/go-difflib, github.com/stretchr/testify, github.com/tmccombs/hcl2json, github.com/ulikunitz/xz, github.com/zclconf/go-cty, go.opencensus.io, golang.org/x/crypto, golang.org/x/net, golang.org/x/oauth2, golang.org/x/sys, golang.org/x/text, golang.org/x/xerrors, google.golang.org/api, google.golang.org/appengine, google.golang.org/genproto, google.golang.org/grpc, google.golang.org/protobuf, gopkg.in/yaml.v3
 - Build/package tools: Docker build configuration, Go module manifest
@@ -51,7 +51,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: test/go.mod, .project_automation/functional_tests/Dockerfile, .project_automation/publication/Dockerfile, .project_automation/static_tests/Dockerfile
 - Sampled source files: .config/functional_tests/post-entrypoint-helpers.sh, .config/functional_tests/pre-entrypoint-helpers.sh, .config/static_tests/post-entrypoint-helpers.sh, .config/static_tests/pre-entrypoint-helpers.sh
 - Git tree state: captured
-- Evidence fingerprint: fdcf2e7602479369d10aeed5994bbed7cb2179269af8d4a759d99acdbbbbd343
+- Evidence fingerprint: e20bb542de3478a090ca6cbdd0ad31094db9894556a7c071b2836a2fb0ca706e
 
 ## Unverified / unknown
 

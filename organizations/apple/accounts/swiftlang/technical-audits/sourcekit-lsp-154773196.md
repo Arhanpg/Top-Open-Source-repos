@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T22:47:20+00:00
+- Generated: 2026-12-27T08:15:22+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Swift, C, Python, CMake, Dockerfile, Shell
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: CMake configuration, Docker build configuration
@@ -54,7 +54,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, Sources/CMakeLists.txt, .devcontainer/default/Dockerfile, Sources/BuildServerIntegration/CMakeLists.txt, Sources/CCompletionScoring/CMakeLists.txt, Sources/ClangLanguageService/CMakeLists.txt
 - Sampled source files: Package.swift, SourceKitLSPDevUtils/Package.swift, SourceKitLSPDevUtils/Sources/ConfigSchemaGen/ConfigSchemaGen.swift, SourceKitLSPDevUtils/Sources/ConfigSchemaGen/JSONSchema.swift
 - Git tree state: captured
-- Evidence fingerprint: f7d81b743032c0beca5a5e00b07824878c0916dc7dd02e5f22b37d274bd9fbd2
+- Evidence fingerprint: 53f6391187751ed64ea551240b26f606051e81fef0cae2a8639573a7551353bc
 
 ## Unverified / unknown
 

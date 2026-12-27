@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T22:40:51+00:00'
-evidence_fingerprint: 14f022c7e6e4813f6e7a3f92bf28e9b36d5638bad20edbec8ebf309eb7a9a65f
+generated_at: '2026-12-27T08:01:37+00:00'
+evidence_fingerprint: 19fdae775d725083ae7599ab294b1466c1f2482fbb6436db9357daebe8ad6230
 repository_metadata:
   company: Amazon
   account: awslabs
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-20T02:46:39Z'
+  pushed_at: '2026-12-27T07:02:36Z'
   stars: 25
   readme_url: https://github.com/awslabs/DefectDetectionApplication/blob/main/README.md
   readme_path: README.md
-  readme_sha: 68eab41add7ccedae452614cde4df744c7c89c9c
+  readme_sha: 4f38e31365ba7cf8689ecbfe2241b5499398f2c5
   manifest_paths:
   - pyproject.toml
   - setup.py
@@ -33,7 +33,7 @@ repository_metadata:
   - src/backend/app.py
   repository_tree:
     status: captured
-    sha: 3ab733f7378de301aea50df95b631a596e537705
+    sha: 71af03b9c597efd6f802f4edd37824c834c81028
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -43,24 +43,7 @@ analysis:
   why_used: Defect Detection Application - A Edge Based Industrial Inspection System - AWS Solution Guidance
   core_features: []
   technology_stack:
-    languages:
-    - Python
-    - TypeScript
-    - Shell
-    - C++
-    - Jupyter Notebook
-    - Dockerfile
-    - CMake
-    - SWIG
-    - CSS
-    - JavaScript
-    - HTML
-    - PowerShell
-    - C
-    - Mako
-    - Batchfile
-    - SCSS
-    - Makefile
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - '@playwright/test'
@@ -100,7 +83,7 @@ evidence_sources:
 - type: README
   url: https://github.com/awslabs/DefectDetectionApplication/blob/main/README.md
   path: README.md
-  blob_sha: 68eab41add7ccedae452614cde4df744c7c89c9c
+  blob_sha: 4f38e31365ba7cf8689ecbfe2241b5499398f2c5
   retrieved: true
 - type: manifest
   path: pyproject.toml
@@ -127,27 +110,10 @@ evidence_sources:
   blob_sha: 360be124f704b31bdb7b1f1defa753d6169dd479
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Python: 43823870
-    TypeScript: 11155548
-    Shell: 1323293
-    C++: 1131558
-    Jupyter Notebook: 96367
-    Dockerfile: 54075
-    CMake: 38342
-    SWIG: 22439
-    CSS: 9547
-    JavaScript: 8083
-    HTML: 7138
-    PowerShell: 4069
-    C: 2175
-    Mako: 1270
-    Batchfile: 769
-    SCSS: 766
-    Makefile: 638
+  values: {}
 - type: Git tree
   status: captured
-  sha: 3ab733f7378de301aea50df95b631a596e537705
+  sha: 71af03b9c597efd6f802f4edd37824c834c81028
   truncated: false
 - type: source_file
   path: edge-cv-portal/frontend/src/pages/node-designer/index.ts
@@ -163,5 +129,5 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: src/backend/app.py
-  blob_sha: ae64284ee95b8625a9aafd601b9649df976100a8
+  blob_sha: 192a97f240c7d1cf622a1a64cd020a31f9b98d70
   retrieved: true

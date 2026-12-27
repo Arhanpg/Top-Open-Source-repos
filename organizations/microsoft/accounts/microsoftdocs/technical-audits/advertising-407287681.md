@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T12:39:18+00:00
+- Generated: 2026-12-27T07:56:39+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: PHP, HTML
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: advertising/bingads-13/guides/code-example-rest-php/AdExtensionsTest.php, advertising/bingads-13/guides/code-example-rest-php/BudgetOpportunitiesTest.php, advertising/bingads-13/guides/code-example-rest-php/BudgetsTest.php, advertising/bingads-13/guides/code-example-rest-php/BulkDownloadUploadTest.php
 - Git tree state: captured
-- Evidence fingerprint: 2c391f171eb2fe46f6fa5003f6326125cfb527fe945bcf1c712e68b6b3b25a6b
+- Evidence fingerprint: 01c0c692778642085eea6e2bdac84e8b9b8e10652afdba34fb08a0c1b67e7a51
 
 ## Unverified / unknown
 

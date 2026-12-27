@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-26T07:09:41+00:00
+- Generated: 2026-12-27T08:11:29+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: JavaScript, CAP CDS, HTML, Dockerfile
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @cap-js/attachments, @cap-js/audit-logging, @cap-js/cds-test, @cap-js/change-tracking, @cap-js/sqlite, @sap-cloud-sdk/connectivity, @sap-cloud-sdk/http-client, @sap-cloud-sdk/resilience, @sap-cloud-sdk/util, @sap/cds, @sap/xb-msg-amqp-v100, express
 - Build/package tools: Docker build configuration, npm-compatible manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, .devcontainer/Dockerfile, app/incidents/package.json, xmpls/messaging/package.json, xmpls/remote-service/package.json
 - Sampled source files: srv/server.js, xmpls/messaging/server.js, xmpls/remote-service/server.js, app/incidents/webapp/Component.js
 - Git tree state: captured
-- Evidence fingerprint: 8432447f78595b31f99a060c657fcb9a1dad30faccd31157bc2e8466aaf878b3
+- Evidence fingerprint: 41a6ee967cdea13dbce7f568cf50bf08ff9a81a7b3c309d8f5ad3e8e422efdb5
 
 ## Unverified / unknown
 

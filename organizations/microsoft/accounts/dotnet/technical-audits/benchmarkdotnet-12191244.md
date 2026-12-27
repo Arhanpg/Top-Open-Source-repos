@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T12:51:36+00:00
+- Generated: 2026-12-27T08:15:54+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: C#, Shell, JavaScript, R, PowerShell, F#, Visual Basic .NET, Batchfile
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: benchmark, bufferutil, eslint, eslint-config-prettier, eslint-plugin-prettier, globals, mocha, nyc, prettier, utf-8-validate, ws
 - Build/package tools: npm-compatible manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: tests/BenchmarkDotNet.IntegrationTests.WasmBenchmarks/package.json, tests/BenchmarkDotNet.IntegrationTests.WasmBenchmarks/node_modules/ws/package.json
 - Sampled source files: src/BenchmarkDotNet.Analyzers/AnalyzerHelper.cs, src/BenchmarkDotNet.Analyzers/AsyncTypeShapes.cs, src/BenchmarkDotNet.Analyzers/Attributes/ArgumentsAttributeAnalyzer.cs, src/BenchmarkDotNet.Analyzers/Attributes/BenchmarkCancellationAttributeAnalyzer.cs
 - Git tree state: captured
-- Evidence fingerprint: 91f1d5e6b290019719042c0fba5fb3cbaac86c0dbc1947aadd941152cf9216d3
+- Evidence fingerprint: 0ec7ac05dfb015d79514d9a99f3ee2d0e2d26d381ca80099919fe518e8b8e098
 
 ## Unverified / unknown
 

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-14T09:25:30+00:00'
-evidence_fingerprint: f8e577d1cc31c1c59934d0d7368d769b0d1d62b19aa3bddeeed19209f29f4ed0
+generated_at: '2026-12-27T07:59:34+00:00'
+evidence_fingerprint: de184ac619b8777b4593600dc9e72f3646e73ca5a3e6a9912b59ccd4064596a2
 repository_metadata:
   company: Alphabet (Google)
   account: google-gemini
@@ -14,17 +14,18 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-08T16:46:51Z'
-  stars: 7537
+  pushed_at: '2026-12-24T15:00:21Z'
+  stars: 10924
   readme_url: https://github.com/google-gemini/demolab/blob/main/README.md
   readme_path: README.md
-  readme_sha: e096c491c327676f7de09edc8ebfea78167df8fa
+  readme_sha: a511db61087e333570faa1ae0a7dfa55ae1ebd89
   manifest_paths:
   - skills/nano-banana-parallax/scripts/package.json
-  source_files_inspected: []
+  source_files_inspected:
+  - skills/research-visuals/scripts/nb3.py
   repository_tree:
     status: captured
-    sha: 727e7173bcaaaddbe5c19fe0a49a701f2afd9ac1
+    sha: 8859a76b45dfc758b32e7f442a2602849db7748f
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -32,8 +33,7 @@ analysis:
   why_used: Skills, prompts, and scripts used to build and reproduce Gemini model demos
   core_features: []
   technology_stack:
-    languages:
-    - JavaScript
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - '@google/genai'
@@ -45,7 +45,7 @@ analysis:
     databases_and_storage: []
     infrastructure: []
     platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: skills/research-visuals/scripts/nb3.py'
   setup_and_usage:
   - 'Installation: You can install individual skills or the full DemoLab plugin across your'
   - 'Installation: preferred AI coding assistants and package managers:'
@@ -58,16 +58,19 @@ evidence_sources:
 - type: README
   url: https://github.com/google-gemini/demolab/blob/main/README.md
   path: README.md
-  blob_sha: e096c491c327676f7de09edc8ebfea78167df8fa
+  blob_sha: a511db61087e333570faa1ae0a7dfa55ae1ebd89
   retrieved: true
 - type: manifest
   path: skills/nano-banana-parallax/scripts/package.json
   blob_sha: 297c284924626fec324959d35d1f7928f9c6cd97
   retrieved: true
 - type: GitHub Languages API
-  values:
-    JavaScript: 42498
+  values: {}
 - type: Git tree
   status: captured
-  sha: 727e7173bcaaaddbe5c19fe0a49a701f2afd9ac1
+  sha: 8859a76b45dfc758b32e7f442a2602849db7748f
   truncated: false
+- type: source_file
+  path: skills/research-visuals/scripts/nb3.py
+  blob_sha: 503bd86b2a79e4d11c7c6d63875bfb750aea6318
+  retrieved: true

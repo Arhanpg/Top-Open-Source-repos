@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T22:41:51+00:00'
-evidence_fingerprint: 178373e3321602e0cc73f66593adada425197811369bce17d56da8c5b5b50502
+generated_at: '2026-12-27T08:09:31+00:00'
+evidence_fingerprint: 23b29289c6fb5405739a9f18ceeb19c45d78e957bb7ea43a0dcac989c5a8f28e
 repository_metadata:
   company: Apple
   account: swiftlang
@@ -15,8 +15,8 @@ repository_metadata:
   archived: false
   fork: true
   disabled: false
-  pushed_at: '2026-12-20T06:58:36Z'
-  stars: 1251
+  pushed_at: '2026-12-27T06:15:39Z'
+  stars: 1254
   readme_url: https://github.com/swiftlang/llvm-project/blob/next/README.md
   readme_path: README.md
   readme_sha: 5811635868237d7d59cf488c381718e5e29fb78a
@@ -34,7 +34,7 @@ repository_metadata:
   - clang-tools-extra/clang-doc/assets/index.js
   repository_tree:
     status: captured
-    sha: 61b8fd2591cca9d950499ba5ee2d7be7e1489e37
+    sha: 8f8269835fc4a3c9b488e05d71ce4d103fa469ba
     truncated: true
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -43,63 +43,7 @@ analysis:
     fork is used to manage Swift’s stable releases of Clang as well as support the Swift project.
   core_features: []
   technology_stack:
-    languages:
-    - LLVM
-    - C++
-    - C
-    - Assembly
-    - LLVM TableGen
-    - MLIR
-    - Python
-    - Fortran
-    - FIRRTL
-    - CMake
-    - Objective-C
-    - HLSL
-    - HTML
-    - Starlark
-    - HIP
-    - Cuda
-    - Objective-C++
-    - SWIG
-    - Swift
-    - OCaml
-    - JavaScript
-    - Makefile
-    - Shell
-    - Perl
-    - Awk
-    - TypeScript
-    - Pawn
-    - Jupyter Notebook
-    - CSS
-    - Emacs Lisp
-    - Roff
-    - Batchfile
-    - Mustache
-    - Groovy
-    - NASL
-    - Vim Script
-    - Dockerfile
-    - Lua
-    - M
-    - GDB
-    - Nix
-    - MATLAB
-    - Rust
-    - Cool
-    - Linker Script
-    - TeX
-    - AMPL
-    - Wolfram Language
-    - Go Template
-    - AppleScript
-    - POV-Ray SDL
-    - DTrace
-    - Limbo
-    - PHP
-    - RPC
-    - Mercury
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - PyGithub
@@ -132,7 +76,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: bolt/CMakeLists.txt
-  blob_sha: 8deb5cea0401ba8e276ecb774a16ae42b47fa226
+  blob_sha: 87646a9554ed2acfa7269695be05f14b824a7113
   retrieved: true
 - type: manifest
   path: clang-tools-extra/CMakeLists.txt
@@ -140,81 +84,25 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: clang/CMakeLists.txt
-  blob_sha: cf63bff1e0078fd5530b624d5725223150e67731
+  blob_sha: 9335cc54f9820c4e0be06f743c6132705d3c5c55
   retrieved: true
 - type: manifest
   path: compiler-rt/CMakeLists.txt
-  blob_sha: 4b41c9e43c607493666a3e2e8703b372d934fdcf
+  blob_sha: 41940bf648bf7c3ec85c317018a93f62dc19edd2
   retrieved: true
 - type: manifest
   path: cross-project-tests/CMakeLists.txt
   blob_sha: dd3b74bab9fd954a99884f00f23fae536f17b84d
   retrieved: true
 - type: GitHub Languages API
-  values:
-    LLVM: 848647413
-    C++: 593144614
-    C: 244998498
-    Assembly: 223565184
-    LLVM TableGen: 47057855
-    MLIR: 36012342
-    Python: 19107726
-    Fortran: 16178864
-    FIRRTL: 6894060
-    CMake: 5683091
-    Objective-C: 4865561
-    HLSL: 4458190
-    HTML: 2343160
-    Starlark: 2265782
-    HIP: 1809871
-    Cuda: 1783683
-    Objective-C++: 1400585
-    SWIG: 425229
-    Swift: 408822
-    OCaml: 340425
-    JavaScript: 299548
-    Makefile: 280636
-    Shell: 266337
-    Perl: 183797
-    Awk: 127345
-    TypeScript: 125265
-    Pawn: 85606
-    Jupyter Notebook: 72939
-    CSS: 72734
-    Emacs Lisp: 68535
-    Roff: 61242
-    Batchfile: 56114
-    Mustache: 46771
-    Groovy: 37370
-    NASL: 35217
-    Vim Script: 29360
-    Dockerfile: 21888
-    Lua: 13065
-    M: 9523
-    GDB: 8450
-    Nix: 7135
-    MATLAB: 6378
-    Rust: 5792
-    Cool: 5401
-    Linker Script: 4387
-    TeX: 2141
-    AMPL: 2065
-    Wolfram Language: 1995
-    Go Template: 1848
-    AppleScript: 1429
-    POV-Ray SDL: 861
-    DTrace: 334
-    Limbo: 306
-    PHP: 64
-    RPC: 28
-    Mercury: 14
+  values: {}
 - type: Git tree
   status: captured
-  sha: 61b8fd2591cca9d950499ba5ee2d7be7e1489e37
+  sha: 8f8269835fc4a3c9b488e05d71ce4d103fa469ba
   truncated: true
 - type: source_file
   path: flang-rt/lib/runtime/main.cpp
-  blob_sha: 950d0839863f018f7e33e665d0e1bb670ce5e33f
+  blob_sha: 893a074e5c5e4735257553f862395b6b190bc4a6
   retrieved: true
 - type: source_file
   path: flang/lib/Optimizer/Builder/Runtime/Main.cpp

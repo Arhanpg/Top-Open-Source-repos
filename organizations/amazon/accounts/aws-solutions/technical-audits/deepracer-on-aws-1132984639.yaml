@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T12:49:44+00:00'
-evidence_fingerprint: 68c544a4c0f4019c3cbfc742b01c8059da4ed2de615e24b3d90f0a695c982fa3
+generated_at: '2026-12-27T08:08:17+00:00'
+evidence_fingerprint: 001f4483ec5a4b65996ebe80487ecca6dc9d6d8ceb30aa1ff6fcd8994081c56b
 repository_metadata:
   company: Amazon
   account: aws-solutions
@@ -16,8 +16,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-14T17:39:10Z'
-  stars: 30
+  pushed_at: '2026-12-23T00:47:03Z'
+  stars: 31
   readme_url: https://github.com/aws-solutions/deepracer-on-aws/blob/main/README.md
   readme_path: README.md
   readme_sha: c517623a3e92e32f5859e2ea3e0557776bbd76ff
@@ -35,7 +35,7 @@ repository_metadata:
   - source/apps/website/src/components/AppLayout/components/TopNavigation/index.ts
   repository_tree:
     status: captured
-    sha: 71c11410f881e42dd6d31bceb2a2e58967b60d35
+    sha: 6348b644d08aa9c7bc57d7b476def089862ea56e
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -49,15 +49,7 @@ analysis:
     environment.
   core_features: []
   technology_stack:
-    languages:
-    - TypeScript
-    - Python
-    - Smithy
-    - Shell
-    - JavaScript
-    - CSS
-    - Dockerfile
-    - HTML
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - '@aws-amplify/ui-react'
@@ -203,7 +195,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: source/package.json
-  blob_sha: 3f17fbe64d51b8810b24254903ed3242c66bde09
+  blob_sha: 897a2e379ce5cca3e43c4e05a1f79449bc4716cf
   retrieved: true
 - type: manifest
   path: deployment/cdk-solution-helper/package.json
@@ -226,18 +218,10 @@ evidence_sources:
   blob_sha: 9b9125b2cd679cad5ab12f8d42444ad5151e71ac
   retrieved: true
 - type: GitHub Languages API
-  values:
-    TypeScript: 6830345
-    Python: 170377
-    Smithy: 100882
-    Shell: 54950
-    JavaScript: 51889
-    CSS: 24778
-    Dockerfile: 2154
-    HTML: 488
+  values: {}
 - type: Git tree
   status: captured
-  sha: 71c11410f881e42dd6d31bceb2a2e58967b60d35
+  sha: 6348b644d08aa9c7bc57d7b476def089862ea56e
   truncated: false
 - type: source_file
   path: source/apps/infra/lib/constructs/ecr-image-downloader/index.ts

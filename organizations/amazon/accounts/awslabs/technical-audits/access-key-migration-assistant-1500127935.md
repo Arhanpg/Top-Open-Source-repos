@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T12:43:43+00:00
+- Generated: 2026-12-27T08:14:33+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Python, TypeScript, Shell, CSS, Makefile, HTML
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @types/node, @types/react, @types/react-dom, @vitejs/plugin-react, aws-amplify, aws-cdk, aws-cdk-lib, constructs, react, react-dom, react-router-dom, ts-node, typescript, vite
 - Build/package tools: npm-compatible manifest
@@ -57,7 +57,7 @@ No setup information established.
 - Manifests: Makefile, infra/package.json, web/package.json
 - Sampled source files: infra/lib/alarms.ts, infra/lib/alerts.ts, infra/lib/api-stack.ts, infra/lib/bedrock.ts
 - Git tree state: captured
-- Evidence fingerprint: 830bc4ea6c463b5415bae5c2527ebe663288971d55383c95b71fa0155a95cc2f
+- Evidence fingerprint: ee6dba7e5c010125fdf09e6eeb2a2783024d7d49ee3126885bc19332c6160616
 
 ## Unverified / unknown
 

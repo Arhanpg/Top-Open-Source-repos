@@ -1,46 +1,46 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T12:53:51+00:00'
-evidence_fingerprint: 2870cbd79b33cac2c693d1bb6bc807d583dccf59356798ecf5d60753fb927cfd
+generated_at: '2026-12-27T08:12:33+00:00'
+evidence_fingerprint: 950c83ee28d959f4919b1339fb5f1dbc85d479d7dc0c87038c8ea0ed7db44094
 repository_metadata:
   company: Tencent
   account: Tencent
   full_name: Tencent/DSpine
   repository_id: 1420739973
   url: https://github.com/Tencent/DSpine
-  description: null
+  description: '[ICLR 2027] Official implementation of DSpine, introduced in “Draft in Parallel, Condition Through
+    Depth: Adjacent Causal Injection for Speculative Decoding”.'
   default_branch: main
   license_spdx: NOASSERTION
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-18T06:36:11Z'
-  stars: 410
+  pushed_at: '2026-12-26T15:52:44Z'
+  stars: 426
   readme_url: https://github.com/Tencent/DSpine/blob/main/README.md
   readme_path: README.md
-  readme_sha: 08bcd684d662063c65426a8516d8577f0fdcf2b4
+  readme_sha: d5791666910b071381a869cd613f994f7d048d54
   manifest_paths:
   - pyproject.toml
   - dspine_mlx/pyproject.toml
   source_files_inspected:
+  - dspine_mlx/dspine_mlx/qwen4/cli.py
   - dspine_mlx/dspine_mlx/__init__.py
   - dspine_mlx/dspine_mlx/bridge.py
   - dspine_mlx/dspine_mlx/config.py
-  - dspine_mlx/dspine_mlx/generate.py
   repository_tree:
     status: captured
-    sha: 6064c60e1d26388c57e9e2e5a16e906d86e7993a
+    sha: 0da42daf4f22fd386228b964ab06ebc12c3474d8
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
   purpose: DSpine is a parallel drafter for speculative decoding. Each draft layer passes the predicted feature
     of each position to the next, allowing token dependencies to be modeled during parallel drafting.
-  why_used: DSpine is a parallel drafter for speculative decoding. Each draft layer passes the predicted feature
-    of each position to the next, allowing token dependencies to be modeled during parallel drafting.
+  why_used: '[ICLR 2027] Official implementation of DSpine, introduced in “Draft in Parallel, Condition Through
+    Depth: Adjacent Causal Injection for Speculative Decoding”.'
   core_features: []
   technology_stack:
-    languages:
-    - Python
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - flashinfer-python
@@ -56,8 +56,8 @@ analysis:
     databases_and_storage: []
     infrastructure: []
     platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dspine_mlx/dspine_mlx/__init__.py,
-    dspine_mlx/dspine_mlx/bridge.py, dspine_mlx/dspine_mlx/config.py, dspine_mlx/dspine_mlx/generate.py'
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dspine_mlx/dspine_mlx/qwen4/cli.py,
+    dspine_mlx/dspine_mlx/__init__.py, dspine_mlx/dspine_mlx/bridge.py, dspine_mlx/dspine_mlx/config.py'
   setup_and_usage: []
   limitations: []
   unknowns:
@@ -68,23 +68,26 @@ evidence_sources:
 - type: README
   url: https://github.com/Tencent/DSpine/blob/main/README.md
   path: README.md
-  blob_sha: 08bcd684d662063c65426a8516d8577f0fdcf2b4
+  blob_sha: d5791666910b071381a869cd613f994f7d048d54
   retrieved: true
 - type: manifest
   path: pyproject.toml
-  blob_sha: 4da6cf9d58ec9bb9968e6b2bef56dd0e1e60c3bb
+  blob_sha: e11b9cd4c93839a7326d59b7d62f90edee222946
   retrieved: true
 - type: manifest
   path: dspine_mlx/pyproject.toml
-  blob_sha: 497d80ff2c228bbd0c5acc0b0ab403464be8e974
+  blob_sha: c88f5a468ed0a7174fc03e9259c6838eafcf82bc
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Python: 1318639
+  values: {}
 - type: Git tree
   status: captured
-  sha: 6064c60e1d26388c57e9e2e5a16e906d86e7993a
+  sha: 0da42daf4f22fd386228b964ab06ebc12c3474d8
   truncated: false
+- type: source_file
+  path: dspine_mlx/dspine_mlx/qwen4/cli.py
+  blob_sha: 26a86794dbd4ca7380595727ada60f1742d947ef
+  retrieved: true
 - type: source_file
   path: dspine_mlx/dspine_mlx/__init__.py
   blob_sha: dc552c116490a06f37a10e4770bbe3d9eabc2070
@@ -96,8 +99,4 @@ evidence_sources:
 - type: source_file
   path: dspine_mlx/dspine_mlx/config.py
   blob_sha: e8023c48f13b3901d451f942fc8be5364f688915
-  retrieved: true
-- type: source_file
-  path: dspine_mlx/dspine_mlx/generate.py
-  blob_sha: f16c608d1b19c31fdfe09a0f72ad83f11a902785
   retrieved: true

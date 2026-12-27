@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-21T03:46:04+00:00'
-evidence_fingerprint: cef49f1483b38ade7859be1b87d2873715c584462f74a6b503509b24a342cca9
+generated_at: '2026-12-27T07:59:27+00:00'
+evidence_fingerprint: f3c103d71ae13798e42270ea3da4139b274cca8bdc610095c0f383a0ce9f62be
 repository_metadata:
   company: Alphabet (Google)
   account: google
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-20T03:10:27Z'
-  stars: 3236
+  pushed_at: '2026-12-21T22:18:10Z'
+  stars: 10290
   readme_url: https://github.com/google/GNM/blob/main/README.md
   readme_path: README.md
-  readme_sha: 03b2c62f858ac9bbce3a1575070ce699d0b9289a
+  readme_sha: 3ca96db0b31f819d49d0e70bddfb53f72d02b50c
   manifest_paths:
   - pyproject.toml
   source_files_inspected:
@@ -28,7 +28,7 @@ repository_metadata:
   - gnm/prediction/predictors/core/npz_io.py
   repository_tree:
     status: captured
-    sha: c9ddd61a892d080cfdf3c4d1c7e22d962559cdad
+    sha: a512bc4338ea986ac7fa32b4ada3c0d6ea0c5c04
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -36,9 +36,7 @@ analysis:
   why_used: An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
   core_features: []
   technology_stack:
-    languages:
-    - Python
-    - Jupyter Notebook
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - absl-py
@@ -77,19 +75,17 @@ evidence_sources:
 - type: README
   url: https://github.com/google/GNM/blob/main/README.md
   path: README.md
-  blob_sha: 03b2c62f858ac9bbce3a1575070ce699d0b9289a
+  blob_sha: 3ca96db0b31f819d49d0e70bddfb53f72d02b50c
   retrieved: true
 - type: manifest
   path: pyproject.toml
   blob_sha: 37f97fdc549ba39dbec5cf9b881a32ab2318636e
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Python: 4101213
-    Jupyter Notebook: 164670
+  values: {}
 - type: Git tree
   status: captured
-  sha: c9ddd61a892d080cfdf3c4d1c7e22d962559cdad
+  sha: a512bc4338ea986ac7fa32b4ada3c0d6ea0c5c04
   truncated: false
 - type: source_file
   path: gnm/prediction/predictors/core/__init__.py

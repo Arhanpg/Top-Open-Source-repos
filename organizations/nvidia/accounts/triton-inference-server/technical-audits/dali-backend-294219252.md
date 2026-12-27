@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T22:43:09+00:00
+- Generated: 2026-12-27T08:16:50+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: C++, Python, Shell, CMake, C
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: CMake configuration, Python project manifest
@@ -54,7 +54,7 @@ No setup information established.
 - Manifests: CMakeLists.txt, pyproject.toml, src/CMakeLists.txt, src/dali_executor/CMakeLists.txt
 - Sampled source files: src/config_tools/config_tools.cc, src/config_tools/config_tools.h, src/config_tools/config_tools.test.cc, src/dali_backend.cc
 - Git tree state: captured
-- Evidence fingerprint: aafc1ad493b16fe4b0a112425d0188a05f766b85811078d77986efe989a04f10
+- Evidence fingerprint: 8c15b04c9085656c92319a83b7a875def8ec2de55430bd084a8079de379c2105
 
 ## Unverified / unknown
 

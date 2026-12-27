@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-07T02:04:45+00:00'
-evidence_fingerprint: dbcf858ddc512b86c2fb44a9f8a36233d3ceba2f44efc9c8314a34bf58e2d461
+generated_at: '2026-12-27T07:59:59+00:00'
+evidence_fingerprint: 4c63ea802435d486ae89664d594bcc132ee9d3f23a78f51b939dcb821f18c52e
 repository_metadata:
   company: Amazon
   account: amazon-science
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2025-01-15T23:22:11Z'
+  pushed_at: '2026-12-23T22:18:50Z'
   stars: 16
   readme_url: https://github.com/amazon-science/SetLexSem-Challenge/blob/main/README.md
   readme_path: README.md
-  readme_sha: 667213a257fc9af52e4e53df99939fbc7098015b
+  readme_sha: d9434d4fb53bb408bdeab9bcd510fa813bfcb39f
   manifest_paths:
   - pyproject.toml
   - setup.py
@@ -29,20 +29,19 @@ repository_metadata:
   - scripts/make_hyponyms.py
   repository_tree:
     status: captured
-    sha: 31ea2e00c270f56179c7878a101fbb64153fa7f6
+    sha: 4b6093dbfce7b38a37cf6fbfe5d3e8db152bfd33
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
-  purpose: 'This research repository maintains the code and the results for the research paper: SETLEXSEM CHALLENGE:
-    Using Set Operations to Evaluate the Lexical and Semantic Robustness of Language Models.'
-  why_used: 'This research repository maintains the code and the results for the research paper: SETLEXSEM CHALLENGE:
-    Using Set Operations to Evaluate the Lexical and Semantic Robustness of Language Models.'
+  purpose: '> [!IMPORTANT] > This repository is no longer maintained. We keep it available so that others can reproduce
+    the results in the paper. We do not monitor issues or pull requests, and we do not plan further releases. The
+    code was last updated in December 2026 to use the language models available on Amazon Bedrock at that time.'
+  why_used: '> [!IMPORTANT] > This repository is no longer maintained. We keep it available so that others can reproduce
+    the results in the paper. We do not monitor issues or pull requests, and we do not plan further releases. The
+    code was last updated in December 2026 to use the language models available on Amazon Bedrock at that time.'
   core_features: []
   technology_stack:
-    languages:
-    - Python
-    - Jupyter Notebook
-    - Shell
+    languages: []
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -64,7 +63,7 @@ evidence_sources:
 - type: README
   url: https://github.com/amazon-science/SetLexSem-Challenge/blob/main/README.md
   path: README.md
-  blob_sha: 667213a257fc9af52e4e53df99939fbc7098015b
+  blob_sha: d9434d4fb53bb408bdeab9bcd510fa813bfcb39f
   retrieved: true
 - type: manifest
   path: pyproject.toml
@@ -75,13 +74,10 @@ evidence_sources:
   blob_sha: 1a95b698e17821ef719cc495f7d087a3d2e3e234
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Python: 197605
-    Jupyter Notebook: 27153
-    Shell: 1579
+  values: {}
 - type: Git tree
   status: captured
-  sha: 31ea2e00c270f56179c7878a101fbb64153fa7f6
+  sha: 4b6093dbfce7b38a37cf6fbfe5d3e8db152bfd33
   truncated: false
 - type: source_file
   path: scripts/analysis_for_one_study.py

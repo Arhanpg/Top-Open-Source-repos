@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T12:46:24+00:00'
-evidence_fingerprint: a256ef919fa784742b17007d457f593c6a324f06812c82f7eaeaea630f19041b
+generated_at: '2026-12-27T08:04:33+00:00'
+evidence_fingerprint: e23c5ec17d3b63f2723cc69b30da097b1b3bae897a4f42230b49e5cbb7e47487
 repository_metadata:
   company: NVIDIA
   account: triton-inference-server
@@ -15,7 +15,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-18T23:02:15Z'
+  pushed_at: '2026-12-23T05:33:56Z'
   stars: 706
   readme_url: https://github.com/triton-inference-server/client/blob/main/README.md
   readme_path: README.md
@@ -34,7 +34,7 @@ repository_metadata:
   - src/c++/library/common.cc
   repository_tree:
     status: captured
-    sha: 48054cf9e19377e019c44e2f6809c791e40307a7
+    sha: f1c7d22e7f7855f1737e209c8e0affa2b43054d7
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -42,17 +42,7 @@ analysis:
   why_used: Triton Python, C++ and Java client libraries, and GRPC-generated client examples for go, java and scala.
   core_features: []
   technology_stack:
-    languages:
-    - C++
-    - Python
-    - Java
-    - Rust
-    - CMake
-    - Go
-    - Shell
-    - Scala
-    - JavaScript
-    - C
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - commons-io
@@ -101,27 +91,17 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: src/java/pom.xml
-  blob_sha: 81f59e7adb159db9927ba8759cbb666633e1d7f8
+  blob_sha: 1970fe79820a18260e1fa406ef632ae5e40a12fc
   retrieved: true
 - type: manifest
   path: src/python/CMakeLists.txt
   blob_sha: 42ca2c42a85939d8503a2ce7f692b23d70ae32bb
   retrieved: true
 - type: GitHub Languages API
-  values:
-    C++: 673623
-    Python: 641822
-    Java: 96642
-    Rust: 96549
-    CMake: 65771
-    Go: 9220
-    Shell: 8856
-    Scala: 8330
-    JavaScript: 5249
-    C: 1692
+  values: {}
 - type: Git tree
   status: captured
-  sha: 48054cf9e19377e019c44e2f6809c791e40307a7
+  sha: f1c7d22e7f7855f1737e209c8e0affa2b43054d7
   truncated: false
 - type: source_file
   path: src/rust/triton-client/src/lib.rs

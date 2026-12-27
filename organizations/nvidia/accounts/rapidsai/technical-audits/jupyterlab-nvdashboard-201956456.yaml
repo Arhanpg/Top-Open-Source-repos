@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-21T03:56:12+00:00'
-evidence_fingerprint: 70af0fdced85d9b53de39f44e3a5b41ed0691e9750b666d049c178c2ec92b7d8
+generated_at: '2026-12-27T08:10:49+00:00'
+evidence_fingerprint: aa96f3847f90e03aa192620c4ba6e5580b481fce2b917147a09cf9f0fd4055ae
 repository_metadata:
   company: NVIDIA
   account: rapidsai
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-15T20:03:27Z'
+  pushed_at: '2026-12-26T04:27:15Z'
   stars: 684
   readme_url: https://github.com/rapidsai/jupyterlab-nvdashboard/blob/main/README.md
   readme_path: README.md
@@ -29,7 +29,7 @@ repository_metadata:
   - style/index.js
   repository_tree:
     status: captured
-    sha: 5dc2e382742a35d147b5f215c4a921cabb18abeb
+    sha: 689e6846784faf3af7ab9c221d5865ccec226749
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -39,12 +39,7 @@ analysis:
   why_used: A JupyterLab extension for displaying dashboards of GPU usage.
   core_features: []
   technology_stack:
-    languages:
-    - TypeScript
-    - Python
-    - Shell
-    - CSS
-    - JavaScript
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - '@jupyter/builder'
@@ -131,22 +126,17 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: package.json
-  blob_sha: 64d8f1d409231374f38e93da384224c418223ed2
+  blob_sha: 60e10a69be98f74bf20ba33fa08beecae62cc6dc
   retrieved: true
 - type: manifest
   path: pyproject.toml
   blob_sha: 262cb7ea91d83f3a9a290fe1482e3e3306ef8683
   retrieved: true
 - type: GitHub Languages API
-  values:
-    TypeScript: 143994
-    Python: 31141
-    Shell: 10011
-    CSS: 5033
-    JavaScript: 2374
+  values: {}
 - type: Git tree
   status: captured
-  sha: 5dc2e382742a35d147b5f215c4a921cabb18abeb
+  sha: 689e6846784faf3af7ab9c221d5865ccec226749
   truncated: false
 - type: source_file
   path: src/accelerators/plugins/index.ts

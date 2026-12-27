@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T12:41:11+00:00
+- Generated: 2026-12-27T08:06:01+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: JavaScript, HTML, TypeScript
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @commitlint/cli, @commitlint/config-conventional, @eslint/js, @istanbuljs/esm-loader-hook, @ui5/cli, @ui5/middleware-code-coverage, ava, body-parser, check-engine-light, connect, covered.dep, eslint, eslint-config-google, eslint-plugin-ava, eslint-plugin-jsdoc, esmock, execa, get-port, globals, husky, istanbul-lib-coverage, istanbul-lib-instrument, istanbul-lib-report, istanbul-lib-source-maps, istanbul-reports, knip, licensee, nyc, router, serve-static, sinon, supertest, typescript, ui5-tooling-transpile, xml2js
 - Build/package tools: npm-compatible manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, packages/middleware-code-coverage/package.json, packages/middleware-code-coverage/test/integration/fixtures/coverage-app-ts/package.json, packages/middleware-code-coverage/test/integration/fixtures/coverage-dep-app/package.json, packages/middleware-code-coverage/test/integration/fixtures/coverage-dep-lib/package.json, packages/middleware-code-coverage/test/integration/fixtures/coverage-lib-ts/package.json
 - Sampled source files: packages/middleware-code-coverage/lib/coverage-reporter.js, packages/middleware-code-coverage/lib/middleware.js, packages/middleware-code-coverage/lib/util.js, .husky/skip.js
 - Git tree state: captured
-- Evidence fingerprint: 6c7f21bc54f4465170baaf421c6ab3570582ff793511e11cdbf628df76c1b5ad
+- Evidence fingerprint: 7d1ef79bc370452d149d96a71e0a40444a30becadbca01e579b6421211c0c57d
 
 ## Unverified / unknown
 

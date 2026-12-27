@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T03:43:00+00:00
+- Generated: 2026-12-27T07:53:35+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: HCL, Python, JavaScript, EJS, TypeScript, Shell, CSS, Dockerfile, HTML, Batchfile, Makefile
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: aws-cdk-lib, boto3, cdklabs.generative-ai-cdk-constructs, constructs, python-dotenv
 - Build/package tools: Docker build configuration, pip requirements file
@@ -57,7 +57,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: app
 - Manifests: cdk/Makefile, cdk/requirements.txt, application-code/container-queue-proc/Dockerfile, application-code/data-pipeline-task/Dockerfile, application-code/data-pipeline-task/requirements.txt, application-code/ecsdemo-cicd/Dockerfile
 - Sampled source files: application-code/container-queue-proc/src/app.py, application-code/ecsdemo-queue-proc/src/app.py, application-code/ecsdemo-cicd/app.py, application-code/ecsdemo-nodejs/server.js
 - Git tree state: captured
-- Evidence fingerprint: 69776d276bf72e8f9c49fbff159dff765807b116a8f537b5a2d11c0397212147
+- Evidence fingerprint: fa879209b7c4d0ab870239fe6b28e22e5596f700055f2b4e98375fecd09d02b5
 
 ## Unverified / unknown
 

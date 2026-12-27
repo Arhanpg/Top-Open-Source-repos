@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-03T14:36:48+00:00'
-evidence_fingerprint: 2f0584f15f69325a13571d1e792351446c1ef2503298e51d95621f174cc84fb5
+generated_at: '2026-12-27T08:04:09+00:00'
+evidence_fingerprint: 87a11fd04aa23899f56f21b332c2b64f89c3de18a7bfa61e11235fc5e62f650a
 repository_metadata:
   company: NVIDIA
   account: NVIDIA
@@ -14,8 +14,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-27T22:50:10Z'
-  stars: 6
+  pushed_at: '2026-12-23T01:05:06Z'
+  stars: 8
   readme_url: https://github.com/NVIDIA/GreenLiT/blob/main/README.md
   readme_path: README.md
   readme_sha: a7aec8d863cfada12f36a54217e8b0e05212d61b
@@ -32,7 +32,7 @@ repository_metadata:
   - src/common/cpu/__init__.py
   repository_tree:
     status: captured
-    sha: da9c1e2d9907a81651167722350ee1d37af8fd52
+    sha: 5eb8ec5b4553b289d0710c0300d09df357a134ae
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -41,13 +41,7 @@ analysis:
   why_used: GreenLiT is a comprehensive test framework for Linux-based distros.
   core_features: []
   technology_stack:
-    languages:
-    - Python
-    - C
-    - Shell
-    - Makefile
-    - Assembly
-    - Cuda
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - packaging
@@ -86,7 +80,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: pyproject.toml
-  blob_sha: de6ea7d6794f461de3ae5d5ce69e698a4d7cc02d
+  blob_sha: 33890b964a2809469d7283b518cb904370b1a3c6
   retrieved: true
 - type: manifest
   path: external_tests/iommu/Makefile
@@ -109,16 +103,10 @@ evidence_sources:
   blob_sha: 3a9d6bf4184d39b894cfd18ae95efd0951b3d580
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Python: 3544523
-    C: 175084
-    Shell: 97079
-    Makefile: 11970
-    Assembly: 4609
-    Cuda: 3512
+  values: {}
 - type: Git tree
   status: captured
-  sha: da9c1e2d9907a81651167722350ee1d37af8fd52
+  sha: 5eb8ec5b4553b289d0710c0300d09df357a134ae
   truncated: false
 - type: source_file
   path: src/bin/glt_iommu_mixed_pasid.py

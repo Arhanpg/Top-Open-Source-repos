@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-08T08:02:14+00:00
+- Generated: 2026-12-27T07:54:05+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Perl
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: 71a87f20ce74fc5005ec11e4f20ddf76a97e5f2f0d33bd176b57e3f33d44da3b
+- Evidence fingerprint: 17015918b0d2fc551234bb4bbeb9a0453e657d9e56fa2c31e8b44abebf31da6a
 
 ## Unverified / unknown
 

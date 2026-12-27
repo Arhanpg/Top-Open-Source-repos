@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T03:54:37+00:00
+- Generated: 2026-12-27T08:14:01+00:00
 
 ## Project purpose
 
@@ -22,10 +22,10 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: HCL, Shell, Dockerfile
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
-- Build/package tools: Docker build configuration
+- Build/package tools: Unknown / not established
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
 - Infrastructure: Unknown / not established
@@ -53,11 +53,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/aws-ia/terraform-aws-permission-sets/blob/main/README.md
-- README SHA: b8747e6e86058758a4300ec7a24f183d223bb1fc
-- Manifests: .project_automation/functional_tests/Dockerfile, .project_automation/publication/Dockerfile, .project_automation/static_tests/Dockerfile
+- README SHA: c9eab60dadb34267c00a5ceda52869e22efe56e8
+- Manifests: Makefile
 - Sampled source files: .config/functional_tests/post-entrypoint-helpers.sh, .config/functional_tests/pre-entrypoint-helpers.sh, .config/static_tests/post-entrypoint-helpers.sh, .config/static_tests/pre-entrypoint-helpers.sh
 - Git tree state: captured
-- Evidence fingerprint: 8397afa231871982019bd272b0110096362e2c5984270c7c3c23d31ea87e24e6
+- Evidence fingerprint: 64511c4a536b92eb5dd7812b8a015f14e1d6cc944518b245f9d7aa121c751d90
 
 ## Unverified / unknown
 

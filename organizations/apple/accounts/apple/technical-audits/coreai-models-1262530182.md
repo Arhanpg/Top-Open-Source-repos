@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T22:52:33+00:00
+- Generated: 2026-12-27T08:15:13+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Swift, Python, C++, C
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: accelerate, coreai-core, coreai-opt, coreai-torch, datasets, diffusers, huggingface-hub, numpy, rich, safetensors, sentencepiece, setuptools, tokenizers, torch, torchao, tqdm, transformers
 - Build/package tools: Python project manifest
@@ -33,7 +33,7 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: python/src/coreai_models/__init__.py, python/src/coreai_models/_constants.py, python/src/coreai_models/_hf.py, python/src/coreai_models/converter.py
+Architecture is not interpreted in evidence-only mode. Sampled source files: python/src/coreai_models/export/pp_doclayout/cli.py, python/src/coreai_models/__init__.py, python/src/coreai_models/_constants.py, python/src/coreai_models/_hf.py
 
 ## Setup and usage
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/apple/coreai-models/blob/main/README.md
-- README SHA: d6404225ffb23ba13bc7e6188da5f51e6fde4af6
+- README SHA: 39b8fee414b6ddab3bfd60cbdd1c9cfd17812b8c
 - Manifests: pyproject.toml, python/pyproject.toml
-- Sampled source files: python/src/coreai_models/__init__.py, python/src/coreai_models/_constants.py, python/src/coreai_models/_hf.py, python/src/coreai_models/converter.py
+- Sampled source files: python/src/coreai_models/export/pp_doclayout/cli.py, python/src/coreai_models/__init__.py, python/src/coreai_models/_constants.py, python/src/coreai_models/_hf.py
 - Git tree state: captured
-- Evidence fingerprint: b6d05378b223d0fedc684f92e14859208c3c2fcc901091b28766a18cb6beb86c
+- Evidence fingerprint: 3e9447e696d0fe307d018f88ccd9eada66384ca899b05184d23f7647164c3570
 
 ## Unverified / unknown
 

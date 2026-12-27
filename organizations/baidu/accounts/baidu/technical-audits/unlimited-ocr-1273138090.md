@@ -6,11 +6,11 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T12:31:30+00:00
+- Generated: 2026-12-27T07:55:58+00:00
 
 ## Project purpose
 
-> Unlimited OCR 2 supports **Transformers** (native, for quick tests) and **SGLang** (recommended for serving).
+&emsp;
 
 ## Why this project is used
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Python
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/baidu/Unlimited-OCR/blob/main/README.md
-- README SHA: f04882d4020bf14c7f6383637e05fdbf07b6467e
+- README SHA: 77b86346cc13fa0afb3212cfe763108f709ce655
 - Manifests: none
 - Sampled source files: infer.py, utils/process_unlimitedOCR2.py
 - Git tree state: captured
-- Evidence fingerprint: 54d3645088d56d5812ad08d58dfa6c9986c194d9e88b18bd678820ab36a861bb
+- Evidence fingerprint: 686b54b993dcc7434f8819df266179eef9576e8846ab5562b312ee71a69f6093
 
 ## Unverified / unknown
 

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T12:30:51+00:00'
-evidence_fingerprint: 360762b1e92ae5428da05b36f1cd8af0bf203b997e7e5f9578efa348716f621b
+generated_at: '2026-12-27T07:55:11+00:00'
+evidence_fingerprint: cec70fb6294a2edd15bf62614d1be95d0782632d99f649322b41e17640b79a8a
 repository_metadata:
   company: Amazon
   account: model-checking
@@ -15,7 +15,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-14T09:53:08Z'
+  pushed_at: '2026-12-22T16:07:24Z'
   stars: 11
   readme_url: https://github.com/model-checking/cbmc-proof-debugger/blob/main/README.md
   readme_path: README.md
@@ -32,7 +32,7 @@ repository_metadata:
   - src/exceptions.ts
   repository_tree:
     status: captured
-    sha: 9f8795727811313a689ade4f0d5ee50e1a810fa0
+    sha: eb87d6cacf5339acf792283285033a06618eee0b
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -41,9 +41,7 @@ analysis:
     by CBMC.
   core_features: []
   technology_stack:
-    languages:
-    - TypeScript
-    - Makefile
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - '@types/glob'
@@ -90,7 +88,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: package.json
-  blob_sha: aa4bad615264b91dc6b41303bae07c83a25d98f5
+  blob_sha: 1fd6a7feef51562caf65223ce0f90dcb5d401512
   retrieved: true
 - type: manifest
   path: demo/Makefile
@@ -101,12 +99,10 @@ evidence_sources:
   blob_sha: 251aafc51b593e08d428d3ea88e5358f3424399e
   retrieved: true
 - type: GitHub Languages API
-  values:
-    TypeScript: 105945
-    Makefile: 506
+  values: {}
 - type: Git tree
   status: captured
-  sha: 9f8795727811313a689ade4f0d5ee50e1a810fa0
+  sha: eb87d6cacf5339acf792283285033a06618eee0b
   truncated: false
 - type: source_file
   path: demo/main.c

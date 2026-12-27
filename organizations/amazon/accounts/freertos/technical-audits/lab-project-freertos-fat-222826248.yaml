@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T22:52:26+00:00'
-evidence_fingerprint: c742189f9ab5d0520ada206a19cbbab5335690562981710dedbef2d242056c83
+generated_at: '2026-12-27T08:08:58+00:00'
+evidence_fingerprint: cdad0d94009256a10f7f0643dd944ead12f7d1b3c7d6cbb3c0e305667049cb37
 repository_metadata:
   company: Amazon
   account: freertos
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-18T23:46:34Z'
+  pushed_at: '2026-12-23T21:50:20Z'
   stars: 111
   readme_url: https://github.com/FreeRTOS/Lab-Project-FreeRTOS-FAT/blob/main/README.md
   readme_path: README.md
@@ -32,7 +32,7 @@ repository_metadata:
   - ff_fat.c
   repository_tree:
     status: captured
-    sha: 454c8e18b561b2d5758df2b7a68fe83f6a269922
+    sha: 89e9b031f0ebfda654453cd0debf0df9dcdc11d1
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -42,9 +42,7 @@ analysis:
   why_used: This repository contains FreeRTOS+FAT source code, which could be consumed as a submodule.
   core_features: []
   technology_stack:
-    languages:
-    - C
-    - CMake
+    languages: []
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -85,15 +83,13 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: test/unit-test/CMakeLists.txt
-  blob_sha: 46eb7e8f80fa6e354e8cd548df9a26c954894132
+  blob_sha: 134ad13a4980a4aeee40658f681c7dd71dd7cc67
   retrieved: true
 - type: GitHub Languages API
-  values:
-    C: 1850147
-    CMake: 29400
+  values: {}
 - type: Git tree
   status: captured
-  sha: 454c8e18b561b2d5758df2b7a68fe83f6a269922
+  sha: 89e9b031f0ebfda654453cd0debf0df9dcdc11d1
   truncated: false
 - type: source_file
   path: ff_crc.c
@@ -105,9 +101,9 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: ff_error.c
-  blob_sha: b1fe809260b0339a29cd149bdf6a8f62bbcab443
+  blob_sha: 6ebffad703ba70f8df7a5268761c77a9d38b5051
   retrieved: true
 - type: source_file
   path: ff_fat.c
-  blob_sha: 533cb01a1da8805aff9e76bcad2fc9af922504ee
+  blob_sha: c48d93fde6b8f4f049e4f1497fe8d6e28e321005
   retrieved: true

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T15:49:45+00:00
+- Generated: 2026-12-27T08:07:05+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Python, Shell
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: accelerate, boto3, cffi, click, diffusers, dill, e3nn, einops, escnn, h5py, hydra-core, imagecodecs, imageio, imageio-ffmpeg, matplotlib, numba, numcodecs, numpy, opencv-python, psutil, pymunk, scikit-image, scipy, shapely, tensorboard, tensorboardX, termcolor, threadpoolctl, torch, torchaudio, torchvision, tqdm, wandb, zarr
 - Build/package tools: pip requirements file
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: requirements.txt, setup.py, sdp/model/detr/setup.py
 - Sampled source files: sdp/model/detr/main.py, eval.py, metric.py, scripts/_train_sdp_ablation.sh
 - Git tree state: captured
-- Evidence fingerprint: 900ea1568ed63725658c4ef18faa49f0144036db0ed2225a15cf8c8e17babd62
+- Evidence fingerprint: e890ca2a3b1725c520d4e32c8d9397e3bf147e2856c805de81978f2b4f935f6b
 
 ## Unverified / unknown
 

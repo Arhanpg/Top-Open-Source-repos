@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-14T09:30:37+00:00
+- Generated: 2026-12-27T08:04:56+00:00
 
 ## Project purpose
 
@@ -51,7 +51,7 @@ OData V2 adapter for CDS. Exposes a full-fledged OData V2 service, converting OD
 
 ## Technology stack
 
-- Languages: JavaScript, CAP CDS, HTML, TypeScript
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @cap-js-community/odata-v2-adapter, @cap-js/cds-test, @cap-js/hana, @cap-js/postgres, @cap-js/sqlite, @eslint/js, @sap/cds, @sap/cds-dk, @sap/hdi-deploy, @types/express, @vitest/coverage-v8, @vitest/eslint-plugin, body-parser, body-parser-xml, compression, eslint, eslint-config-prettier, eslint-plugin-n, express, express-fileupload, http-proxy-middleware, node-fetch, prettier, supertest, typescript, typescript-eslint, vitest, xml2js
 - Build/package tools: npm-compatible manifest
@@ -82,7 +82,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, test-hana/_env/package.json, test-postgres/_env/package.json, test/_env/package.json, test-hana/_env/db/package.json
 - Sampled source files: test-hana/_env/srv/server.js, src/build.js, src/index.d.ts, test-hana/_env/app/parameters/webapp/Component.js
 - Git tree state: captured
-- Evidence fingerprint: a141708ef27a94fa5d826a60bccceed1cff1376a5c6ed4689bd392e6019e58db
+- Evidence fingerprint: 4c1a8ca84bd10c4a36154e2f6cad27edce4081f0b236b7aa0baf8438ec68764e
 
 ## Unverified / unknown
 

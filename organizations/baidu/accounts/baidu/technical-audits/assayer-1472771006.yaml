@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T12:45:12+00:00'
-evidence_fingerprint: fa34373a98179c328958b4bff6710bdc631f3c95f78f43886965f2d3241fd183
+generated_at: '2026-12-27T08:03:13+00:00'
+evidence_fingerprint: ff0ba3e9c16b47ebabfeed421651c3b70b081f599715f49a1e170f45820d472f
 repository_metadata:
   company: Baidu
   account: baidu
@@ -15,11 +15,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-15T12:34:05Z'
-  stars: 11
+  pushed_at: '2026-12-22T12:10:00Z'
+  stars: 13
   readme_url: https://github.com/baidu/assayer/blob/main/README.md
   readme_path: README.md
-  readme_sha: 8f12cc20cc9b50c888815e60643154a29ec7d76a
+  readme_sha: d1cf190126638941d3811556bab9ad10b07c83c3
   manifest_paths:
   - package.json
   - docker/office/Dockerfile
@@ -34,7 +34,7 @@ repository_metadata:
   - packages/report-console/src/server.ts
   repository_tree:
     status: captured
-    sha: 194fff2ca7dee3796dd89558151e4d7a66eee310
+    sha: ecb80a645f1e12e807e05000fd7d8ce9ba3c5a27
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -76,14 +76,7 @@ analysis:
     evidence:
     - README.md#Key features
   technology_stack:
-    languages:
-    - TypeScript
-    - CSS
-    - Python
-    - JavaScript
-    - Shell
-    - HTML
-    - Dockerfile
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - '@assayer/shared'
@@ -133,7 +126,7 @@ evidence_sources:
 - type: README
   url: https://github.com/baidu/assayer/blob/main/README.md
   path: README.md
-  blob_sha: 8f12cc20cc9b50c888815e60643154a29ec7d76a
+  blob_sha: d1cf190126638941d3811556bab9ad10b07c83c3
   retrieved: true
 - type: manifest
   path: package.json
@@ -160,17 +153,10 @@ evidence_sources:
   blob_sha: ebfdca496ca219620a107e10d8e5ebddf7ae0ec0
   retrieved: true
 - type: GitHub Languages API
-  values:
-    TypeScript: 2743257
-    CSS: 91809
-    Python: 89924
-    JavaScript: 14215
-    Shell: 3667
-    HTML: 906
-    Dockerfile: 516
+  values: {}
 - type: Git tree
   status: captured
-  sha: 194fff2ca7dee3796dd89558151e4d7a66eee310
+  sha: ecb80a645f1e12e807e05000fd7d8ce9ba3c5a27
   truncated: false
 - type: source_file
   path: packages/orchestrator-cli/src/iter/strategies/index.ts

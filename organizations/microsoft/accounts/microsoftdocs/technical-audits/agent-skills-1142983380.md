@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T12:45:51+00:00
+- Generated: 2026-12-27T08:03:51+00:00
 
 ## Project purpose
 
@@ -64,7 +64,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: non
 - Manifests: none
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: 49ee07233ed4bc718931206c01c46b37fcce14ed7b569976b7f9180c02883c8e
+- Evidence fingerprint: 9de14aea48563fb3a978bd4e41204ed034dad74c68fb004a3fe0b2a844f574a9
 
 ## Unverified / unknown
 

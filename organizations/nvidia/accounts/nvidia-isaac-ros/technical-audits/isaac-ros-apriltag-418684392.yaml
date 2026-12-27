@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-26T22:56:29+00:00'
-evidence_fingerprint: dbfe2fe46612611f957f067726791d114717ce8567f3f6d6d9cfcd7ff21d1a58
+generated_at: '2026-12-27T08:16:33+00:00'
+evidence_fingerprint: ba2b76820b8ad0ec433f1433dae0cbfa502013696b52c12a658b6577273322d6
 repository_metadata:
   company: NVIDIA
   account: NVIDIA-ISAAC-ROS
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-18T06:56:50Z'
-  stars: 203
+  pushed_at: '2026-12-22T00:23:44Z'
+  stars: 204
   readme_url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_apriltag/blob/main/README.md
   readme_path: README.md
-  readme_sha: e5ad16d8faa1d5a9a954dec0f7fd638dc2b1a616
+  readme_sha: b5f1c55ebc69311ad7cf7d7d5012ecd81f5156ee
   manifest_paths:
   - isaac_ros_apriltag/CMakeLists.txt
   source_files_inspected:
@@ -28,7 +28,7 @@ repository_metadata:
   - isaac_ros_apriltag/launch/isaac_ros_apriltag_core.launch.py
   repository_tree:
     status: captured
-    sha: 1b4fc92207a8b6f32cb4e75dde59f791d9d60aed
+    sha: fb0ed99fd98871778224df21d053d75f9b2995e4
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -36,9 +36,7 @@ analysis:
   why_used: NVIDIA-accelerated Apriltag detection and pose estimation.
   core_features: []
   technology_stack:
-    languages:
-    - C++
-    - CMake
+    languages: []
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -60,23 +58,21 @@ evidence_sources:
 - type: README
   url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_apriltag/blob/main/README.md
   path: README.md
-  blob_sha: e5ad16d8faa1d5a9a954dec0f7fd638dc2b1a616
+  blob_sha: b5f1c55ebc69311ad7cf7d7d5012ecd81f5156ee
   retrieved: true
 - type: manifest
   path: isaac_ros_apriltag/CMakeLists.txt
   blob_sha: 91924a232acaf414fde65f3fb5ce4ad5a7d082cc
   retrieved: true
 - type: GitHub Languages API
-  values:
-    C++: 28297
-    CMake: 3425
+  values: {}
 - type: Git tree
   status: captured
-  sha: 1b4fc92207a8b6f32cb4e75dde59f791d9d60aed
+  sha: fb0ed99fd98871778224df21d053d75f9b2995e4
   truncated: false
 - type: source_file
   path: isaac_ros_apriltag/src/apriltag_node.cpp
-  blob_sha: bbda52a7885c92d54e30aa31c19d0f873ddfb3c5
+  blob_sha: 0acfde91f3761b8af607d031f6fd6f0bf1d76a33
   retrieved: true
 - type: source_file
   path: isaac_ros_apriltag/include/isaac_ros_apriltag/apriltag_node.hpp

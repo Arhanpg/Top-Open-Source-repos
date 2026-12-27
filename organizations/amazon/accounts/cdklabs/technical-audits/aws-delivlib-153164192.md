@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T12:37:25+00:00
+- Generated: 2026-12-27T08:02:00+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: TypeScript, Shell, JavaScript, PowerShell, Dockerfile
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @aws-sdk/client-cloudwatch, @aws-sdk/client-codepipeline, @aws-sdk/client-s3, @aws-sdk/client-secrets-manager, @aws-sdk/client-ssm, @babel/plugin-transform-modules-commonjs, @stylistic/eslint-plugin, @types/adm-zip, @types/aws-lambda, @types/changelog-parser, @types/follow-redirects, @types/fs-extra, @types/jest, @types/node, @types/tar, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, JSONStream, adm-zip, aws-cdk, aws-cdk-lib, cdklabs-projen-project-types, changelog-parser, commit-and-tag-version, constructs, esbuild, eslint, eslint-import-resolver-typescript, eslint-plugin-import, follow-redirects, fs-extra, jest, jest-junit, minipass, node-ical, octokit, projen, rrule, standard-version, tar, ts-jest, ts-node, typescript
 - Build/package tools: Docker build configuration, npm-compatible manifest
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, lib/custom-resource-handlers/Dockerfile, lib/publishing/github/package.json, lib/__tests__/registry-sync/docker-asset/Dockerfile, lib/__tests__/package-integrity/handler/__fixtures__/non-projen-project/package.json
 - Sampled source files: lib/change-control-lambda/index.ts, lib/chime-notifier/index.ts, lib/code-signing/index.ts, lib/index.ts
 - Git tree state: captured
-- Evidence fingerprint: b20683f301f1a9d4bb7644d6665c3e0f1cbb4b80fbaeda890667ed960a34c3f4
+- Evidence fingerprint: f46321d4a6c11b9cae902b5c3aba5beec6eec6e98df2c1ff7b30747ffa2403c0
 
 ## Unverified / unknown
 

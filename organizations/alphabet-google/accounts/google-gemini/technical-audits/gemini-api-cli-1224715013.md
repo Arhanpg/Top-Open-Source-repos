@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T12:41:50+00:00
+- Generated: 2026-12-27T08:06:41+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Go, TypeScript, Shell, PowerShell, Python
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @types/node, al.essio.dev/pkg/shellescape, charm.land/bubbles/v2, charm.land/bubbletea/v2, charm.land/lipgloss/v2, github.com/alpkeskin/gotoon, github.com/atotto/clipboard, github.com/charmbracelet/colorprofile, github.com/charmbracelet/ultraviolet, github.com/charmbracelet/x/ansi, github.com/charmbracelet/x/term, github.com/charmbracelet/x/termios, github.com/charmbracelet/x/windows, github.com/clipperhouse/displaywidth, github.com/clipperhouse/uax29/v2, github.com/cpuguy83/go-md2man/v2, github.com/danieljoos/wincred, github.com/godbus/dbus/v5, github.com/google/go-cmp, github.com/gorilla/websocket, github.com/inconshreveable/mousetrap, github.com/itchyny/gojq, github.com/itchyny/timefmt-go, github.com/lucasb-eyer/go-colorful, github.com/mattn/go-runewidth, github.com/muesli/cancelreader, github.com/rivo/uniseg, github.com/russross/blackfriday/v2, github.com/spf13/cobra, github.com/spf13/pflag, github.com/spyzhov/ajson, github.com/xo/terminfo, github.com/zalando/go-keyring, go.ate.dev/substrate, go.yaml.in/yaml/v3, golang.org/x/net, golang.org/x/sync, golang.org/x/sys, golang.org/x/term, golang.org/x/text, google.golang.org/genproto/googleapis/rpc, google.golang.org/grpc, google.golang.org/protobuf, gopkg.in/yaml.v3, tsx, typescript, wrangler
 - Build/package tools: Docker build configuration, Go module manifest, npm-compatible manifest
@@ -37,7 +37,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: cmd
 
 ## Setup and usage
 
-No setup information established.
+- Installation: curl -fsSL https://raw.githubusercontent.com/google-gemini/gemini-api-cli/main/scripts/install.sh | bash
+- Installation: **Windows (PowerShell)**
+- Installation: iwr -useb https://raw.githubusercontent.com/google-gemini/gemini-api-cli/main/scripts/install.ps1 | iex
+- Installation: go install github.com/google-gemini/gemini-api-cli/cmd/gemini-api@latest
+- Installation: For version pinning and Go version requirements, see the installation guide. For manual downloads, get prebuilt binaries from GitHub Releases.
 
 ## Limitations and caveats
 
@@ -46,11 +50,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/google-gemini/gemini-api-cli/blob/main/README.md
-- README SHA: 1df0c0f91ac0f7a2143d59fe39706ec8e0387fb9
+- README SHA: 0e241a17a39e58be9d4e3331078f8750a8d13207
 - Manifests: go.mod, evals/harness-comparison/package.json, docs/self-hosted/agent-substrate/go.mod, docs/self-hosted/containers/Dockerfile, docs/self-hosted/providers/cloudflare/Dockerfile, docs/self-hosted/providers/cloudflare/package.json
 - Sampled source files: cmd/gemini-api/main.go, cmd/gendocs/main.go, cmd/gendocs/main_test.go, evals/harness-comparison/src/harnesses.ts
 - Git tree state: captured
-- Evidence fingerprint: 7e329efbc5e59940077592dd28f46c91624b88a1ea6275c4f567bde91e4e33f8
+- Evidence fingerprint: 21aa330192d4f24182f4d72dd2c3d06da9156492819b04bfbb28d91e7892e2b8
 
 ## Unverified / unknown
 

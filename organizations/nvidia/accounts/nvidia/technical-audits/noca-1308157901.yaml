@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-21T03:56:05+00:00'
-evidence_fingerprint: d8f28d6052809e65a7e7b5dcd4b1f09b74368d52cfff2dd8ab85b565d1e3df7a
+generated_at: '2026-12-27T08:16:26+00:00'
+evidence_fingerprint: ffa0c7d9a3eb00449c6e2b0dda97813788fab3dbcbdc18cca2a901d1048b9bc0
 repository_metadata:
   company: NVIDIA
   account: NVIDIA
@@ -15,11 +15,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-19T20:55:46Z'
-  stars: 1168
+  pushed_at: '2026-12-23T04:48:08Z'
+  stars: 13447
   readme_url: https://github.com/NVIDIA/NOCA/blob/main/README.md
   readme_path: README.md
-  readme_sha: a571cfaabd61d7652802002895b76a8eb83e9e7a
+  readme_sha: f6356a4eb498487c78a91bd8b96bd8d78aa1f36a
   manifest_paths:
   - go.mod
   - .devcontainer/Dockerfile
@@ -34,7 +34,7 @@ repository_metadata:
   - controllers/computer_controller/legacy/main.py
   repository_tree:
     status: captured
-    sha: d25a7065a1b6cfa0800b08579607a77bf63bc0d7
+    sha: efb8489a3596a0635a0b8a2897a2c0cbb47e1195
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -45,17 +45,7 @@ analysis:
     workflows on isolated target machines.'
   core_features: []
   technology_stack:
-    languages:
-    - Python
-    - Go
-    - MDX
-    - Shell
-    - Batchfile
-    - Dockerfile
-    - JavaScript
-    - PowerShell
-    - HTML
-    - CSS
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - Pillow
@@ -173,7 +163,7 @@ evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/NOCA/blob/main/README.md
   path: README.md
-  blob_sha: a571cfaabd61d7652802002895b76a8eb83e9e7a
+  blob_sha: f6356a4eb498487c78a91bd8b96bd8d78aa1f36a
   retrieved: true
 - type: manifest
   path: go.mod
@@ -200,20 +190,10 @@ evidence_sources:
   blob_sha: 9187d2bf6638198c1ff2790acd2a3d4859f33572
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Python: 5350635
-    Go: 3965582
-    MDX: 1060270
-    Shell: 147007
-    Batchfile: 22336
-    Dockerfile: 10197
-    JavaScript: 9568
-    PowerShell: 9555
-    HTML: 5439
-    CSS: 5029
+  values: {}
 - type: Git tree
   status: captured
-  sha: d25a7065a1b6cfa0800b08579607a77bf63bc0d7
+  sha: efb8489a3596a0635a0b8a2897a2c0cbb47e1195
   truncated: false
 - type: source_file
   path: agent/src/noca_agent/__main__.py
@@ -221,7 +201,7 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: agent/src/noca_agent/cli.py
-  blob_sha: 7f71fe46c3ebd743bcf40cae566fbc53962759f3
+  blob_sha: 5ee01196f80258425e316ddb2d0aa2c112387880
   retrieved: true
 - type: source_file
   path: controllers/browser_controller/main.py

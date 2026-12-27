@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-26T22:33:57+00:00
+- Generated: 2026-12-27T07:55:02+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: C, Assembly, CMake, Linker Script, Python
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: CMake configuration
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: GCC/RP2350_ARM_NTZ/CMakeLists.txt, GCC/RP2350_RISC-V/CMakeLists.txt
 - Sampled source files: CCRH/RH850_F1KM_S4/port.c, CCRH/RH850_F1KM_S4/portmacro.h, CCS/C2000_C28x/port.c, CCS/C2000_C28x/portmacro.h
 - Git tree state: captured
-- Evidence fingerprint: 0c7a7d2e97e4a18a379633dcb340be86e22512f9c2b44b36e9db786b86343d67
+- Evidence fingerprint: 373de5a92304b9db78765f1feaf7e98a8d0570f0dff9699977675e04dc7760d5
 
 ## Unverified / unknown
 

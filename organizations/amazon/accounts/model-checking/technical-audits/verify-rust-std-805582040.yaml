@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T22:41:33+00:00'
-evidence_fingerprint: 5beb74c6a091732df202d7f99af595dd2c75c17b3b40be38aef833ed9643895d
+generated_at: '2026-12-27T08:14:58+00:00'
+evidence_fingerprint: 0c40e25a4bc02ac46b8266f642fb827f93be2eccd0a6a258ff83d6e99a2da183
 repository_metadata:
   company: Amazon
   account: model-checking
@@ -14,8 +14,8 @@ repository_metadata:
   archived: false
   fork: true
   disabled: false
-  pushed_at: '2026-12-20T05:01:26Z'
-  stars: 397
+  pushed_at: '2026-12-24T02:24:09Z'
+  stars: 404
   readme_url: https://github.com/model-checking/verify-rust-std/blob/main/README.md
   readme_path: README.md
   readme_sha: 3987760dee80b04d068a29729974622fd402eaae
@@ -33,7 +33,7 @@ repository_metadata:
   - library/alloc/src/collections/mod.rs
   repository_tree:
     status: captured
-    sha: b530d6b3a7097dd4bed49caec8a79f907a315ae1
+    sha: 123f0129c17f2682facfa82b592cd61882b7dd9f
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -44,14 +44,7 @@ analysis:
   why_used: Verifying the Rust standard library
   core_features: []
   technology_stack:
-    languages:
-    - Rust
-    - C
-    - Python
-    - Shell
-    - Assembly
-    - Dockerfile
-    - Julia
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - compiler_builtins
@@ -109,17 +102,10 @@ evidence_sources:
   blob_sha: 2091b3aa0f2fc28b1d4c2ddcfc3bf8678f858d12
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Rust: 44135227
-    C: 1157335
-    Python: 230360
-    Shell: 74775
-    Assembly: 69549
-    Dockerfile: 24104
-    Julia: 4196
+  values: {}
 - type: Git tree
   status: captured
-  sha: b530d6b3a7097dd4bed49caec8a79f907a315ae1
+  sha: 123f0129c17f2682facfa82b592cd61882b7dd9f
   truncated: false
 - type: source_file
   path: doc/mdbook-metrics/src/main.rs

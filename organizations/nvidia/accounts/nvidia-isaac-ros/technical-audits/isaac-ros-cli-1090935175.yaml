@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-26T22:42:45+00:00'
-evidence_fingerprint: 5a47492842a9b971e7e478a6364752493508c5381acf89b0e6a43cade3d0e688
+generated_at: '2026-12-27T08:10:41+00:00'
+evidence_fingerprint: 7099758da92ef0b091bfa7a1072cb16dd3944bb37f9558b9a08321c27c360e6b
 repository_metadata:
   company: NVIDIA
   account: NVIDIA-ISAAC-ROS
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-18T06:56:48Z'
-  stars: 13
+  pushed_at: '2026-12-22T00:23:43Z'
+  stars: 16
   readme_url: https://github.com/NVIDIA-ISAAC-ROS/isaac-ros-cli/blob/main/README.md
   readme_path: README.md
-  readme_sha: 2fb01d0fbd74cd78498c19217ab8d3b07cf3f6ab
+  readme_sha: b2a5187b96743c1ed8094fc486072ba10b4db840
   manifest_paths:
   - Makefile
   source_files_inspected:
@@ -28,7 +28,7 @@ repository_metadata:
   - src/isaac_ros_cli/commands/activate/baremetal.py
   repository_tree:
     status: captured
-    sha: e31138c53f8517abe6f1df3eb8bf4394c1ac2012
+    sha: 1bb4f8fb88936c390d43e6acaef4dde0ee33177b
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -36,10 +36,7 @@ analysis:
   why_used: A command-line interface for managing Isaac ROS development environments.
   core_features: []
   technology_stack:
-    languages:
-    - Python
-    - Shell
-    - Makefile
+    languages: []
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools: []
@@ -60,24 +57,21 @@ evidence_sources:
 - type: README
   url: https://github.com/NVIDIA-ISAAC-ROS/isaac-ros-cli/blob/main/README.md
   path: README.md
-  blob_sha: 2fb01d0fbd74cd78498c19217ab8d3b07cf3f6ab
+  blob_sha: b2a5187b96743c1ed8094fc486072ba10b4db840
   retrieved: true
 - type: manifest
   path: Makefile
   blob_sha: 9d3b78ca6305599a719b0707ffc90b7f65476bc6
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Python: 267320
-    Shell: 25440
-    Makefile: 4394
+  values: {}
 - type: Git tree
   status: captured
-  sha: e31138c53f8517abe6f1df3eb8bf4394c1ac2012
+  sha: 1bb4f8fb88936c390d43e6acaef4dde0ee33177b
   truncated: false
 - type: source_file
   path: src/isaac_ros_cli/cli.py
-  blob_sha: fb0f19f2a2a8ae5e3b73accca456d84ae3cf8679
+  blob_sha: 44364f40bc3013a329efb6462ce48fe921c86ee8
   retrieved: true
 - type: source_file
   path: src/isaac_ros_cli/__init__.py

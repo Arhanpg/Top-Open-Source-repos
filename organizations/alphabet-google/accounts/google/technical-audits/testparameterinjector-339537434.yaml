@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T22:38:58+00:00'
-evidence_fingerprint: 74850fc4fd8bb1073d0c000823be946712bc0bea323fe638aa3d0e600a1ab3b5
+generated_at: '2026-12-27T08:18:26+00:00'
+evidence_fingerprint: f19a369a2ce17625635c1e9c3d249a853a38d82fdb66d9f186d340f77c8ceda7
 repository_metadata:
   company: Alphabet (Google)
   account: google
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-18T13:12:48Z'
+  pushed_at: '2026-12-24T03:07:33Z'
   stars: 426
   readme_url: https://github.com/google/TestParameterInjector/blob/main/README.md
   readme_path: README.md
-  readme_sha: c2d7b976bcacbb9cefbdf6f61bba00228972d330
+  readme_sha: cfd1daa82c220c315925a118b5b0f058d8440a79
   manifest_paths:
   - pom.xml
   - junit4/pom.xml
@@ -30,7 +30,7 @@ repository_metadata:
   - junit4/src/main/java/com/google/testing/junit/testparameterinjector/GenericParameterContext.java
   repository_tree:
     status: captured
-    sha: 491ae3b72ea117cd19ea1147b5f15da79ada2d5a
+    sha: ad2fd5e1df060f2be1e6cf42a273d4c9e4711376
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -38,9 +38,7 @@ analysis:
   why_used: A simple yet powerful parameterized test runner for Java.
   core_features: []
   technology_stack:
-    languages:
-    - Java
-    - Kotlin
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - auto-value
@@ -95,11 +93,11 @@ evidence_sources:
 - type: README
   url: https://github.com/google/TestParameterInjector/blob/main/README.md
   path: README.md
-  blob_sha: c2d7b976bcacbb9cefbdf6f61bba00228972d330
+  blob_sha: cfd1daa82c220c315925a118b5b0f058d8440a79
   retrieved: true
 - type: manifest
   path: pom.xml
-  blob_sha: cca7c3b370ca67431afaf95e20717b37977625ec
+  blob_sha: bcf19a23807abfc983a45dceff2ec533aea4eb1d
   retrieved: true
 - type: manifest
   path: junit4/pom.xml
@@ -110,12 +108,10 @@ evidence_sources:
   blob_sha: 8546cf55e943aed2fd043a122ea28ebe9a196573
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Java: 530872
-    Kotlin: 118760
+  values: {}
 - type: Git tree
   status: captured
-  sha: 491ae3b72ea117cd19ea1147b5f15da79ada2d5a
+  sha: ad2fd5e1df060f2be1e6cf42a273d4c9e4711376
   truncated: false
 - type: source_file
   path: junit4/src/main/java/com/google/testing/junit/testparameterinjector/ByteStringReflection.java

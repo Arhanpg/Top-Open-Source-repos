@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T22:47:12+00:00'
-evidence_fingerprint: b0ab014876f8dbfc238f339d5ca09a82e042a7472fb82aba6ab107a464fd7134
+generated_at: '2026-12-27T08:09:21+00:00'
+evidence_fingerprint: 3112ae36db147d0d2635e05f734e5acea8249ba4e281d6062bbe2a811dd848a7
 repository_metadata:
   company: Apple
   account: apple
@@ -14,8 +14,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-20T02:51:43Z'
-  stars: 9065
+  pushed_at: '2026-12-20T23:37:47Z'
+  stars: 9079
   readme_url: https://github.com/apple/containerization/blob/main/README.md
   readme_path: README.md
   readme_sha: 30a3dff07e5c04e6f4662b2084c064703d905b7e
@@ -33,7 +33,7 @@ repository_metadata:
   - ContainerizationCore/Sources/CoreNetlink/NetlinkSession.swift
   repository_tree:
     status: captured
-    sha: 72197332173d08326ba2945d9f40fe8c10216439
+    sha: 82ddbd1f7f687e3fbbd47b41ce2ad46422a0970a
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -41,12 +41,7 @@ analysis:
   why_used: Containerization is a Swift package for running Linux containers on macOS.
   core_features: []
   technology_stack:
-    languages:
-    - Swift
-    - C
-    - Shell
-    - Makefile
-    - Dockerfile
+    languages: []
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -102,15 +97,10 @@ evidence_sources:
   blob_sha: 99a9857340270584f63596897ff6c5cb4f9e9848
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Swift: 4418507
-    C: 130769
-    Shell: 42768
-    Makefile: 40224
-    Dockerfile: 7473
+  values: {}
 - type: Git tree
   status: captured
-  sha: 72197332173d08326ba2945d9f40fe8c10216439
+  sha: 82ddbd1f7f687e3fbbd47b41ce2ad46422a0970a
   truncated: false
 - type: source_file
   path: ContainerizationCore/Package.swift

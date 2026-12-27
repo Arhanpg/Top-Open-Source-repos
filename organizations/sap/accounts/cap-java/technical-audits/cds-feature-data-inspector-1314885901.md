@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-25T08:17:30+00:00
+- Generated: 2026-12-27T08:04:41+00:00
 
 ## Project purpose
 
@@ -27,7 +27,7 @@ A CDS plugin designed to help support users and developers securely inspect raw 
 
 ## Technology stack
 
-- Languages: Java, CAP CDS
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @cap-js/data-inspector, @cap-js/sqlite, @sap/cds, @sap/cds-dk, assertj-core, cds-feature-auditlog-v2, cds-feature-data-inspector, cds-feature-data-inspector-coverage-report, cds-feature-data-inspector-root, cds-feature-data-inspector-test-app, cds-feature-jdbc, cds-maven-plugin, cds-services-api, cds-services-bom, cds-starter-spring-boot-odata, cds4j-runtime, central-publishing-maven-plugin, flatten-maven-plugin, jackson-datatype-jsr310, jacoco-maven-plugin, junit-bom, junit-jupiter, maven-compiler-plugin, maven-deploy-plugin, maven-enforcer-plugin, maven-failsafe-plugin, maven-gpg-plugin, maven-javadoc-plugin, maven-resources-plugin, maven-source-plugin, maven-surefire-plugin, spotless-maven-plugin, spring-boot-dependencies, spring-boot-maven-plugin, spring-boot-starter-security, spring-boot-starter-test, spring-security-test, sqlite-jdbc
 - Build/package tools: npm-compatible manifest, Maven project manifest
@@ -62,7 +62,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: tes
 - Manifests: pom.xml, cds-feature-data-inspector/package.json, cds-feature-data-inspector/pom.xml, coverage-report/pom.xml, test-app/package.json, test-app/pom.xml
 - Sampled source files: test-app/src/main/java/com/sap/cds/feature/datainspector/testapp/Application.java, cds-feature-data-inspector/src/main/java/com/sap/cds/feature/datainspector/configuration/Registration.java, cds-feature-data-inspector/src/main/java/com/sap/cds/feature/datainspector/handler/DataInspectorConstants.java, cds-feature-data-inspector/src/main/java/com/sap/cds/feature/datainspector/handler/DataReader.java
 - Git tree state: captured
-- Evidence fingerprint: 98ce926f1c8ccf5aa9e4471685203a5fdd236a1b7c3c5dd6ae55c1a7f577d8ce
+- Evidence fingerprint: 305d2e0f0fcadb50f18163d3138d6fcad36d353e8394fb34defff4f8ec11a92f
 
 ## Unverified / unknown
 

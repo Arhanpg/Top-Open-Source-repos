@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T22:47:12+00:00
+- Generated: 2026-12-27T08:09:21+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Swift, C, Shell, Makefile, Dockerfile
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Docker build configuration
@@ -54,7 +54,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Makefile, ContainerizationCore/Makefile, kernel/Makefile, vminitd/Makefile, images/linux-dev/Dockerfile, kernel/image/Dockerfile
 - Sampled source files: ContainerizationCore/Package.swift, ContainerizationCore/Sources/CoreCgroup/Cgroup2Manager.swift, ContainerizationCore/Sources/CoreError/ContainerizationError.swift, ContainerizationCore/Sources/CoreNetlink/NetlinkSession.swift
 - Git tree state: captured
-- Evidence fingerprint: b0ab014876f8dbfc238f339d5ca09a82e042a7472fb82aba6ab107a464fd7134
+- Evidence fingerprint: 3112ae36db147d0d2635e05f734e5acea8249ba4e281d6062bbe2a811dd848a7
 
 ## Unverified / unknown
 

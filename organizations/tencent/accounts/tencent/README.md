@@ -2,7 +2,7 @@
 
 - Account type: org
 - Mapping status: verified
-- Retrieved: 2026-12-20T06:42:34+00:00
+- Retrieved: 2026-12-27T07:31:10+00:00
 - Pages in latest scan: 4
 - Pagination complete: True
 - Next page: None
@@ -11,11 +11,11 @@
 
 | Metric | Count |
 |---|---:|
-| Total | 337 |
-| Readme Captured | 332 |
+| Total | 341 |
+| Readme Captured | 286 |
 | Readme Unavailable | 5 |
-| Pending Or Error | 0 |
-| Evidence Captured | 337 |
+| Pending Or Error | 50 |
+| Evidence Captured | 291 |
 | Manual Readme Reviewed | 0 |
 
 README captured means downloaded, not manually interpreted. Evidence captured means README, language and manifest collection reached terminal states. Manual review is separate.

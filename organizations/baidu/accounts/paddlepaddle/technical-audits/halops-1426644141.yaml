@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T12:31:39+00:00'
-evidence_fingerprint: 200e5f6e39042000822d3e9aa8c4d029483ba3fd6fea74a257ab3c8fee7432c3
+generated_at: '2026-12-27T07:56:07+00:00'
+evidence_fingerprint: 62a5e9ddee89785fa23fe689da648eef18c35409865e426359e6af3b5d072fa4
 repository_metadata:
   company: Baidu
   account: PaddlePaddle
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-16T09:32:54Z'
+  pushed_at: '2026-12-24T09:17:45Z'
   stars: 28
   readme_url: https://github.com/PaddlePaddle/HALOps/blob/main/README.md
   readme_path: README.md
@@ -29,10 +29,10 @@ repository_metadata:
   - benchmark/core/__init__.py
   - benchmark/core/cupti/__init__.py
   - benchmark/core/cupti/cupti.py
-  - benchmark/core/log_util.py
+  - benchmark/core/distributed.py
   repository_tree:
     status: captured
-    sha: 8d87feefa43af98d1331242a4fb6ddcc77b7f6d3
+    sha: b636cbcc769c3617ce9b982dab7e188726e86c9f
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -67,11 +67,7 @@ analysis:
     evidence:
     - README.md#Highlights
   technology_stack:
-    languages:
-    - Cuda
-    - Python
-    - C++
-    - Shell
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - apache-tvm-ffi
@@ -99,7 +95,7 @@ analysis:
     infrastructure: []
     platforms: []
   architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: benchmark/core/__init__.py,
-    benchmark/core/cupti/__init__.py, benchmark/core/cupti/cupti.py, benchmark/core/log_util.py'
+    benchmark/core/cupti/__init__.py, benchmark/core/cupti/cupti.py, benchmark/core/distributed.py'
   setup_and_usage:
   - 'Verify the Installation: After installation, the W8A8-MXFP8 dense GEMM example below checks the quantization
     and GEMM path. It should print torch.Size([128, 256]) torch.bfloat16.'
@@ -142,14 +138,10 @@ evidence_sources:
   blob_sha: 8b8bb37ed378f70076c2361ffe4ccc6a4ecf7579
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Cuda: 2449839
-    Python: 1911310
-    C++: 48123
-    Shell: 1310
+  values: {}
 - type: Git tree
   status: captured
-  sha: 8d87feefa43af98d1331242a4fb6ddcc77b7f6d3
+  sha: b636cbcc769c3617ce9b982dab7e188726e86c9f
   truncated: false
 - type: source_file
   path: benchmark/core/__init__.py
@@ -164,6 +156,6 @@ evidence_sources:
   blob_sha: 29a259b801e056434379c87a496b90317c51aaa6
   retrieved: true
 - type: source_file
-  path: benchmark/core/log_util.py
-  blob_sha: 8614bc06cf4f4877e36c013d22b497de06c3864b
+  path: benchmark/core/distributed.py
+  blob_sha: 276e3713ec39a0228ee380b2d48f26695e89e500
   retrieved: true

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T12:54:08+00:00'
-evidence_fingerprint: 23586cd55a83586335b83352646171c77a5cda75da3c57e53afd1a2d989fab9b
+generated_at: '2026-12-27T08:18:34+00:00'
+evidence_fingerprint: 6a3418d1a22b02a4ee8e18a811c47ac30a9982a5ddb71d786d56d575e29c1d4e
 repository_metadata:
   company: Alphabet (Google)
   account: google-gemini
@@ -15,26 +15,26 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-16T20:28:33Z'
-  stars: 619
+  pushed_at: '2026-12-25T07:14:55Z'
+  stars: 630
   readme_url: https://github.com/google-gemini/gemini-live-api-examples/blob/main/README.md
   readme_path: README.md
-  readme_sha: ae7938cfb83aadde808b08a3808ac0b9bac890ad
+  readme_sha: f9d7269ec73838903dacfc785c7f3fb90a474367
   manifest_paths:
   - gemini-live-ephemeral-tokens-webrtc/package.json
   - gemini-live-ephemeral-tokens-websocket/pyproject.toml
   - gemini-live-ephemeral-tokens-websocket/requirements.txt
-  - gemini-live-genai-python-sdk/Dockerfile
-  - gemini-live-genai-python-sdk/requirements.txt
+  - command-line/go/go.mod
   - command-line/node/package.json
+  - gemini-live-ephemeral-tokens-webrtc/server-go/Dockerfile
   source_files_inspected:
+  - command-line/go/main.go
   - command-line/python/main.py
+  - gemini-live-ephemeral-tokens-webrtc/server-go/main.go
   - gemini-live-ephemeral-tokens-webrtc/server.ts
-  - gemini-live-ephemeral-tokens-websocket/server.py
-  - gemini-live-genai-python-sdk/main.py
   repository_tree:
     status: captured
-    sha: a877b03dfa6c7c021bc3d9762d4c1cd9e4c15290
+    sha: dee5aa649666b0213f0c8ad8fe4b1f6189d74180
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -73,35 +73,53 @@ analysis:
     evidence:
     - README.md#Key features
   technology_stack:
-    languages:
-    - JavaScript
-    - TypeScript
-    - HTML
-    - Python
-    - CSS
-    - Dockerfile
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - '@google/genai'
     - '@types/express'
     - '@types/node'
     - aiohttp
+    - cloud.google.com/go
+    - cloud.google.com/go/auth
+    - cloud.google.com/go/compute/metadata
     - dotenv
     - express
-    - fastapi
+    - github.com/cespare/xxhash/v2
+    - github.com/felixge/httpsnoop
+    - github.com/gen2brain/malgo
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/google/go-cmp
+    - github.com/google/s2a-go
+    - github.com/googleapis/enterprise-certificate-proxy
+    - github.com/googleapis/gax-go/v2
+    - github.com/gorilla/websocket
+    - go.opentelemetry.io/auto/sdk
+    - go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/log
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/trace
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/sys
+    - golang.org/x/text
     - google-genai
+    - google.golang.org/api
+    - google.golang.org/genai
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
     - mic
     - python-dotenv
-    - python-multipart
     - speaker
     - tsx
-    - twilio
     - typescript
-    - uvicorn
     - vite
-    - websockets
     build_and_package_tools:
     - Docker build configuration
+    - Go module manifest
     - npm-compatible manifest
     - Python project manifest
     - pip requirements file
@@ -109,13 +127,13 @@ analysis:
     databases_and_storage: []
     infrastructure: []
     platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: command-line/python/main.py,
-    gemini-live-ephemeral-tokens-webrtc/server.ts, gemini-live-ephemeral-tokens-websocket/server.py, gemini-live-genai-python-sdk/main.py'
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: command-line/go/main.go,
+    command-line/python/main.py, gemini-live-ephemeral-tokens-webrtc/server-go/main.go, gemini-live-ephemeral-tokens-webrtc/server.ts'
   setup_and_usage: []
   limitations:
-  - 'Legacy BidiGenerateContent WebSocket Examples (Backwards Compatibility): * **Gen AI SDK Python example**: Connect
-    to the legacy BidiGenerateContent Live API using the Python Gen AI SDK (google-genai) and a FastAPI WebSocket
-    backend.'
+  - 'Legacy BidiGenerateContent WebSocket Examples (Backwards Compatibility): * **Gen AI SDK example (Python & Go)**:
+    Connect to the legacy BidiGenerateContent Live API using either the Python (google-genai + FastAPI) or Go (google.golang.org/genai
+    + net/http) backend with a shared zero-build Vanilla JS frontend.'
   - 'Legacy BidiGenerateContent WebSocket Examples (Backwards Compatibility): * **Ephemeral tokens & raw WebSocket
     example**: Legacy raw BidiGenerateContentConstrained WebSocket protocol example with a vanilla JavaScript frontend
     and a Python token server.'
@@ -124,6 +142,8 @@ analysis:
   - 'Legacy BidiGenerateContent WebSocket Examples (Backwards Compatibility): * **Command-line Node.js example**:
     Minimal command-line app that streams microphone audio to BidiGenerateContent using Node.js (@google/genai >=
     3.7.0).'
+  - 'Legacy BidiGenerateContent WebSocket Examples (Backwards Compatibility): * **Command-line Go example**: Minimal
+    command-line app that streams microphone audio to BidiGenerateContent using Go (google.golang.org/genai).'
   - 'Legacy BidiGenerateContent WebSocket Examples (Backwards Compatibility): * **Command-line Translation Python
     example**: Command-line tool that streams a remote audio URL into Gemini 4 Live Translate (gemini-4-live-translate).'
   - 'Legacy BidiGenerateContent WebSocket Examples (Backwards Compatibility): * **Broadcast Translation Web App
@@ -139,7 +159,7 @@ evidence_sources:
 - type: README
   url: https://github.com/google-gemini/gemini-live-api-examples/blob/main/README.md
   path: README.md
-  blob_sha: ae7938cfb83aadde808b08a3808ac0b9bac890ad
+  blob_sha: f9d7269ec73838903dacfc785c7f3fb90a474367
   retrieved: true
 - type: manifest
   path: gemini-live-ephemeral-tokens-webrtc/package.json
@@ -154,42 +174,36 @@ evidence_sources:
   blob_sha: 056429e26cfb95ba4e0ebc24efee5b75e0183a81
   retrieved: true
 - type: manifest
-  path: gemini-live-genai-python-sdk/Dockerfile
-  blob_sha: 7cf781b543a8513c8ad76880f78b24f143d17753
-  retrieved: true
-- type: manifest
-  path: gemini-live-genai-python-sdk/requirements.txt
-  blob_sha: c2864bc2beab3bbd9faccb11749eeccb62af0f05
+  path: command-line/go/go.mod
+  blob_sha: fb65e55c3206bb37e0aedde6b5bde093cadc9219
   retrieved: true
 - type: manifest
   path: command-line/node/package.json
   blob_sha: 1013448e7017001695a59e0cb644e0ab059b4e05
   retrieved: true
+- type: manifest
+  path: gemini-live-ephemeral-tokens-webrtc/server-go/Dockerfile
+  blob_sha: ad87efd049c7b31b03d21ff509471ca8d74307ca
+  retrieved: true
 - type: GitHub Languages API
-  values:
-    JavaScript: 77351
-    TypeScript: 75322
-    HTML: 64733
-    Python: 45797
-    CSS: 26960
-    Dockerfile: 833
+  values: {}
 - type: Git tree
   status: captured
-  sha: a877b03dfa6c7c021bc3d9762d4c1cd9e4c15290
+  sha: dee5aa649666b0213f0c8ad8fe4b1f6189d74180
   truncated: false
+- type: source_file
+  path: command-line/go/main.go
+  blob_sha: a0928109b2a1c4a3919cd612399c55c0d79f4921
+  retrieved: true
 - type: source_file
   path: command-line/python/main.py
   blob_sha: 298118c6640654378df8de92bd14262a4b630078
   retrieved: true
 - type: source_file
+  path: gemini-live-ephemeral-tokens-webrtc/server-go/main.go
+  blob_sha: 4eb315891173c8bb2f66881e1e1ba7c0da6d8299
+  retrieved: true
+- type: source_file
   path: gemini-live-ephemeral-tokens-webrtc/server.ts
   blob_sha: 5c751aab169b74af35ef67dd934d034e14cb5d57
-  retrieved: true
-- type: source_file
-  path: gemini-live-ephemeral-tokens-websocket/server.py
-  blob_sha: c9b86584ed889960532951e08aed0aab61983140
-  retrieved: true
-- type: source_file
-  path: gemini-live-genai-python-sdk/main.py
-  blob_sha: 34055a48b87944fbbd6dfa762ddabcfd11712301
   retrieved: true

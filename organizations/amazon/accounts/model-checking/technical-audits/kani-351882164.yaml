@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T12:37:58+00:00'
-evidence_fingerprint: 4259377ee090086c8535590fff050930920fe5761e0bbebccb22d5729e44e547
+generated_at: '2026-12-27T08:02:33+00:00'
+evidence_fingerprint: f6abdc8868ec0f55f80ba64a0155c5b30628a8bcf7b566b4eabcba29a2a9a574
 repository_metadata:
   company: Amazon
   account: model-checking
@@ -14,8 +14,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-20T06:52:14Z'
-  stars: 3938
+  pushed_at: '2026-12-27T03:16:29Z'
+  stars: 4008
   readme_url: https://github.com/model-checking/kani/blob/main/README.md
   readme_path: README.md
   readme_sha: d65d12aae43576a16bd66bec87d0e4a1eecc75a8
@@ -33,7 +33,7 @@ repository_metadata:
   - kani-compiler/src/codegen_aeneas_llbc/mod.rs
   repository_tree:
     status: captured
-    sha: ce9f4215b78e0e71b379ff19fb8fd1bf5acbd867
+    sha: b08f7c6d2b820fc3ef5ad6b63b0310bd338c82a6
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -41,12 +41,7 @@ analysis:
   why_used: A model checker for Rust programs.
   core_features: []
   technology_stack:
-    languages:
-    - Rust
-    - Shell
-    - Python
-    - C
-    - C++
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - anyhow
@@ -119,38 +114,33 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: Cargo.toml
-  blob_sha: 2a4894081cf13d9e8bb72342513864dad714866c
+  blob_sha: 7dec6a42f8ec927980ac575e174a87db88c58ecb
   retrieved: true
 - type: manifest
   path: cprover_bindings/Cargo.toml
-  blob_sha: a406fcc95b7d8c7ca06cdbff3d8cefc9cefb96c6
+  blob_sha: d95f177b9956c418f6f2ca72617ef98d191d589c
   retrieved: true
 - type: manifest
   path: kani-compiler/Cargo.toml
-  blob_sha: 7d11a2a4ea7724a4a3d6d87ac30a6a3018fd4e6f
+  blob_sha: 9a365dda8844bc606591dc98f294ba5eb711b2d6
   retrieved: true
 - type: manifest
   path: kani-driver/Cargo.toml
-  blob_sha: 44ccb6a96b01b6039945603f0cc3fbd276ba7a13
+  blob_sha: 26c03dd1401bd8ce047cd6d696a0c3cc72f290ae
   retrieved: true
 - type: manifest
   path: kani_metadata/Cargo.toml
-  blob_sha: dcf31f1a716b50dae7eeb40bebf858421857c6b6
+  blob_sha: 83cc9883d97661ad8a355569194a617855b8f5f5
   retrieved: true
 - type: manifest
   path: scripts/pyproject.toml
   blob_sha: 584156e5eee45789cc2885e984c4b6c638182438
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Rust: 5902249
-    Shell: 214193
-    Python: 170468
-    C: 8570
-    C++: 1434
+  values: {}
 - type: Git tree
   status: captured
-  sha: ce9f4215b78e0e71b379ff19fb8fd1bf5acbd867
+  sha: b08f7c6d2b820fc3ef5ad6b63b0310bd338c82a6
   truncated: false
 - type: source_file
   path: cprover_bindings/src/goto_program/mod.rs

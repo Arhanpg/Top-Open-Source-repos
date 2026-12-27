@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T12:35:16+00:00
+- Generated: 2026-12-27T07:59:52+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Smithy, JavaScript, TypeScript
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: amazon-connect-acxd-sdk, typescript, vitest
 - Build/package tools: npm-compatible manifest
@@ -52,11 +52,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: exa
 ## Evidence and provenance
 
 - README: https://github.com/amazon-connect/agentic-cx-designer-sdk/blob/main/README.md
-- README SHA: f8b6002bf2eb1a0df4df8e7d6b1df8dccab1367a
+- README SHA: 761a6c5f57c2d734be2e9beec406d7a5d0f7f11c
 - Manifests: package.json, example-scripts/package.json
 - Sampled source files: example-scripts/lib/client.js, example-scripts/lib/ensure.js, example-scripts/autocare-voice-assistant/application.js, example-scripts/autocare-voice-assistant/build-deploy.js
 - Git tree state: captured
-- Evidence fingerprint: be3c4d8a989d9eb45f58b102ae2469b0a41db250dcc66b4c5b67b84ee57748a0
+- Evidence fingerprint: d54e48cc997275cf23ea210f64073ad9c6e37962d50e816070a29efcc8d334da
 
 ## Unverified / unknown
 

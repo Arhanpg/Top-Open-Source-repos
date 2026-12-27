@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T14:51:56+00:00
+- Generated: 2026-12-27T07:59:03+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: HTML, TypeScript, CSS, Dockerfile
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @compodoc/compodoc, @mindconnect/mindconnect-nodejs, @types/ajv, @types/chai, @types/mocha, @types/node, @types/node-fetch, ajv, ajv-formats, chai, concurrently, cross-env, debug, license-checker, mocha, mocha-jenkins-reporter, node-fetch, node-red, node-red-node-test-helper, nodemon, nyc, tslint, typescript, typescript-tslint-plugin
 - Build/package tools: Docker build configuration, npm-compatible manifest
@@ -52,7 +52,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, package.json
 - Sampled source files: src/http-handlers.ts, src/mindconnect-ops.ts, src/mindconnect-schema.ts, src/mindconnect-utils.ts
 - Git tree state: captured
-- Evidence fingerprint: 20395bd11913ddb9e993f7ace5f646747c695a44704b8a0a15a8dc234c7f3a1f
+- Evidence fingerprint: cd3dfb636bb63a02d414390b6cdc7e34e1742e6ba188fd7ae91e49715d40afe0
 
 ## Unverified / unknown
 

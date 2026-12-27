@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T15:02:36+00:00
+- Generated: 2026-12-27T08:10:08+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: PowerShell, Python, JavaScript
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: pptxgenjs
 - Build/package tools: npm-compatible manifest
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/microsoft/AI-Solutions-Intelligence-Dashboard/blob/main/README.md
-- README SHA: 68e9aae1d9d21c042688616d65beb6e657a8ac8a
+- README SHA: 41e1a123911712713e5a143317e1603bbdf23cbb
 - Manifests: media/package.json
 - Sampled source files: archive/design-reference/v26-illustrative-preview/build_sample_preview_v26.py, build_v26_sample_data.py, media/build_v27_storyboard.js
 - Git tree state: captured
-- Evidence fingerprint: a586bfcd7a4ba86bae6e3cf04d0200c951bb8b11fdf12d241f8df1b094a75836
+- Evidence fingerprint: 2e7b9946bab0c6cc6c5b9af866152af8268958d9c77603e05298f75258efb3cc
 
 ## Unverified / unknown
 

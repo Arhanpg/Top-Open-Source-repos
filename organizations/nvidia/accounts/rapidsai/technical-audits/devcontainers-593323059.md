@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T22:53:45+00:00
+- Generated: 2026-12-27T08:04:24+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Shell, PowerShell, Dockerfile, Python, GDB
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Docker build configuration
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: image/.devcontainer/Dockerfile
 - Sampled source files: features/src/cccl-dev/common/find-version-from-git-tags.sh, features/src/cccl-dev/common/install.sh, features/src/cccl-dev/common/utilities.sh, features/src/cccl-dev/install.sh
 - Git tree state: captured
-- Evidence fingerprint: bba38bb073de29bac588da7ffcb384c4156c0e6c9f06bbe0eb88e7edb8de61c0
+- Evidence fingerprint: 1543204216b3b817feea6d1f26b7a66b28622681725cc26c3231aab1bd128509
 
 ## Unverified / unknown
 

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T22:40:10+00:00'
-evidence_fingerprint: e1216e13905281998f6b9f9c558a455729b98a6e74c1dd8cbd1d0faf5bb6dc0a
+generated_at: '2026-12-27T08:07:45+00:00'
+evidence_fingerprint: 1738d024a6f2fa2e482f8f74ca9dcb7a253495fe822d729adf7b2aacb6df1ead
 repository_metadata:
   company: Amazon
   account: aws-controllers-k8s
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-16T21:24:12Z'
+  pushed_at: '2026-12-22T18:50:47Z'
   stars: 96
   readme_url: https://github.com/aws-controllers-k8s/code-generator/blob/main/README.md
   readme_path: README.md
@@ -30,7 +30,7 @@ repository_metadata:
   - cmd/ack-generate/command/common.go
   repository_tree:
     status: captured
-    sha: 304d96ca015ed1bc44082a346144413e7beef896
+    sha: 32e3488cff10586b47ffd77e23a93c72b27dad80
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -40,12 +40,7 @@ analysis:
   why_used: Code generator for AWS Controllers for Kubernetes
   core_features: []
   technology_stack:
-    languages:
-    - Go
-    - Go Template
-    - Shell
-    - Dockerfile
-    - Makefile
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - github.com/aws-controllers-k8s/pkg
@@ -174,15 +169,10 @@ evidence_sources:
   blob_sha: fa4e3a175d46be36c52566576c042bc67eb7e020
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Go: 2174752
-    Go Template: 170167
-    Shell: 68516
-    Dockerfile: 3049
-    Makefile: 2377
+  values: {}
 - type: Git tree
   status: captured
-  sha: 304d96ca015ed1bc44082a346144413e7beef896
+  sha: 32e3488cff10586b47ffd77e23a93c72b27dad80
   truncated: false
 - type: source_file
   path: cmd/ack-generate/main.go
@@ -198,5 +188,5 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: cmd/ack-generate/command/common.go
-  blob_sha: 99a6bc4455429b7274757244d75ce9aaf2000e04
+  blob_sha: 995499d6e92f8dfe3f62827a550851bbf7c5d8c6
   retrieved: true

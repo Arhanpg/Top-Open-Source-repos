@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T12:42:06+00:00
+- Generated: 2026-12-27T08:06:58+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Kotlin
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Gradle Kotlin build file
@@ -53,11 +53,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: app
 ## Evidence and provenance
 
 - README: https://github.com/amazon-connect/amazon-connect-chat-android/blob/main/README.md
-- README SHA: 72db513f6cc2a3ea564c5a678c0e3ce151f72cb4
+- README SHA: 94acff1f3b300f0ba7fe3410c72349e13a038968
 - Manifests: build.gradle.kts, app/build.gradle.kts, chat-sdk/build.gradle.kts
 - Sampled source files: app/src/androidTest/java/com/amazon/connect/chat/androidchatexample/ExampleInstrumentedTest.kt, app/src/main/java/com/amazon/connect/chat/androidchatexample/ChatApplication.kt, app/src/main/java/com/amazon/connect/chat/androidchatexample/Config.kt, app/src/main/java/com/amazon/connect/chat/androidchatexample/di/AppModule.kt
 - Git tree state: captured
-- Evidence fingerprint: b0f56df354215cb8ded2405710e19e7a23e047b7ce7d29a5c32d0680157ac249
+- Evidence fingerprint: 4b0f9435de53db7e7b09f33a0619c824e83a84840064d3ba63ef3df6a012c2fa
 
 ## Unverified / unknown
 

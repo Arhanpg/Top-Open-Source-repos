@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-25T03:51:07+00:00'
-evidence_fingerprint: faeeeb74cac2fd0cb31109c4392119441353e2f017bbbf177c297d74f5ce558f
+generated_at: '2026-12-27T07:57:50+00:00'
+evidence_fingerprint: a6e4700d10ebc9fef17392abbe2d4d7c35d3b66721a2d240e7837176fdd90ab3
 repository_metadata:
   company: SAP
   account: capire
@@ -14,14 +14,13 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-16T21:30:33Z'
+  pushed_at: '2026-12-20T12:37:47Z'
   stars: 15
   readme_url: https://github.com/capire/bookshop/blob/main/readme.md
   readme_path: readme.md
   readme_sha: 8851194965bf1db590a7fe5543ed9f378fdfd79f
   manifest_paths:
   - package.json
-  - .deploy/app-router/package.json
   source_files_inspected:
   - app/vue/app.js
   - app/vue/cap.js
@@ -29,7 +28,7 @@ repository_metadata:
   - srv/admin-service.js
   repository_tree:
     status: captured
-    sha: 26c9098bc5cec8ab5f74664f7b4c14f336ed8bec
+    sha: c5a61bb6892286bc4b24c90c1367330942b80281
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -37,14 +36,10 @@ analysis:
   why_used: Our primer sample to get started in a nutshell
   core_features: []
   technology_stack:
-    languages:
-    - JavaScript
-    - CAP CDS
-    - HTML
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - '@cap-js/sqlite'
-    - '@sap/approuter'
     - '@sap/cds'
     build_and_package_tools:
     - npm-compatible manifest
@@ -70,22 +65,15 @@ evidence_sources:
   path: package.json
   blob_sha: 209ec8a8e9acb32debeaac0162c9d88d5b1c3177
   retrieved: true
-- type: manifest
-  path: .deploy/app-router/package.json
-  blob_sha: ba58475a7e6fe4f5ba0cd2361a699b1216f1cf3b
-  retrieved: true
 - type: GitHub Languages API
-  values:
-    JavaScript: 12971
-    CAP CDS: 4327
-    HTML: 1894
+  values: {}
 - type: Git tree
   status: captured
-  sha: 26c9098bc5cec8ab5f74664f7b4c14f336ed8bec
+  sha: c5a61bb6892286bc4b24c90c1367330942b80281
   truncated: false
 - type: source_file
   path: app/vue/app.js
-  blob_sha: 10d9c596d087ccb09a85ca8a0cf5ce4933fe5041
+  blob_sha: bfc77e321072eba501d352da4976d6085b47f78d
   retrieved: true
 - type: source_file
   path: app/vue/cap.js

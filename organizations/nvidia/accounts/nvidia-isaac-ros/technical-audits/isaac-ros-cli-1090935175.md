@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-26T22:42:45+00:00
+- Generated: 2026-12-27T08:10:41+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Python, Shell, Makefile
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/NVIDIA-ISAAC-ROS/isaac-ros-cli/blob/main/README.md
-- README SHA: 2fb01d0fbd74cd78498c19217ab8d3b07cf3f6ab
+- README SHA: b2a5187b96743c1ed8094fc486072ba10b4db840
 - Manifests: Makefile
 - Sampled source files: src/isaac_ros_cli/cli.py, src/isaac_ros_cli/__init__.py, src/isaac_ros_cli/commands/activate/__init__.py, src/isaac_ros_cli/commands/activate/baremetal.py
 - Git tree state: captured
-- Evidence fingerprint: 5a47492842a9b971e7e478a6364752493508c5381acf89b0e6a43cade3d0e688
+- Evidence fingerprint: 7099758da92ef0b091bfa7a1072cb16dd3944bb37f9558b9a08321c27c360e6b
 
 ## Unverified / unknown
 

@@ -1,28 +1,27 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-21T03:54:37+00:00'
-evidence_fingerprint: 8397afa231871982019bd272b0110096362e2c5984270c7c3c23d31ea87e24e6
+generated_at: '2026-12-27T08:14:01+00:00'
+evidence_fingerprint: 64511c4a536b92eb5dd7812b8a015f14e1d6cc944518b245f9d7aa121c751d90
 repository_metadata:
   company: Amazon
   account: aws-ia
   full_name: aws-ia/terraform-aws-permission-sets
   repository_id: 802281020
   url: https://github.com/aws-ia/terraform-aws-permission-sets
-  description: null
+  description: Use this module to dynamic manage AWS IAM Identity Center Permission Sets using Terraform and JSON
+    file templates.
   default_branch: main
   license_spdx: Apache-2.0
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-19T01:06:38Z'
+  pushed_at: '2026-12-22T21:53:19Z'
   stars: 14
   readme_url: https://github.com/aws-ia/terraform-aws-permission-sets/blob/main/README.md
   readme_path: README.md
-  readme_sha: b8747e6e86058758a4300ec7a24f183d223bb1fc
+  readme_sha: c9eab60dadb34267c00a5ceda52869e22efe56e8
   manifest_paths:
-  - .project_automation/functional_tests/Dockerfile
-  - .project_automation/publication/Dockerfile
-  - .project_automation/static_tests/Dockerfile
+  - Makefile
   source_files_inspected:
   - .config/functional_tests/post-entrypoint-helpers.sh
   - .config/functional_tests/pre-entrypoint-helpers.sh
@@ -30,7 +29,7 @@ repository_metadata:
   - .config/static_tests/pre-entrypoint-helpers.sh
   repository_tree:
     status: captured
-    sha: 1e035f8a1aaf01dc0b434c14a375e212701e5a4c
+    sha: 61c6d7e34849bc47e4a4539863dc89540f5f05ac
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -40,14 +39,10 @@ analysis:
     templates.
   core_features: []
   technology_stack:
-    languages:
-    - HCL
-    - Shell
-    - Dockerfile
+    languages: []
     frameworks_and_libraries: []
     dependencies: []
-    build_and_package_tools:
-    - Docker build configuration
+    build_and_package_tools: []
     runtimes: []
     databases_and_storage: []
     infrastructure: []
@@ -76,42 +71,31 @@ evidence_sources:
 - type: README
   url: https://github.com/aws-ia/terraform-aws-permission-sets/blob/main/README.md
   path: README.md
-  blob_sha: b8747e6e86058758a4300ec7a24f183d223bb1fc
+  blob_sha: c9eab60dadb34267c00a5ceda52869e22efe56e8
   retrieved: true
 - type: manifest
-  path: .project_automation/functional_tests/Dockerfile
-  blob_sha: f3d5a48fdb118812448266d88bb4ab9dfd78246c
-  retrieved: true
-- type: manifest
-  path: .project_automation/publication/Dockerfile
-  blob_sha: 65b750142539770f9ed874376849368441677f7e
-  retrieved: true
-- type: manifest
-  path: .project_automation/static_tests/Dockerfile
-  blob_sha: 11e2da9f832797db275356d29ba03caf08c12eda
+  path: Makefile
+  blob_sha: 5bb1d9794a6c59ea3f28764914d8fdd289a3215f
   retrieved: true
 - type: GitHub Languages API
-  values:
-    HCL: 10771
-    Shell: 9652
-    Dockerfile: 1974
+  values: {}
 - type: Git tree
   status: captured
-  sha: 1e035f8a1aaf01dc0b434c14a375e212701e5a4c
+  sha: 61c6d7e34849bc47e4a4539863dc89540f5f05ac
   truncated: false
 - type: source_file
   path: .config/functional_tests/post-entrypoint-helpers.sh
-  blob_sha: 9ed42cda12113736d813154c03be510d418806cf
+  blob_sha: f593a2af833ae7dc960621e920cfb24cf4e2e2c4
   retrieved: true
 - type: source_file
   path: .config/functional_tests/pre-entrypoint-helpers.sh
-  blob_sha: a1bc78c43e9e5cd6193bb42ca938e6ceba6eae40
+  blob_sha: b50ce1a58cf2559ea10e45dc8fddef76a65c8d05
   retrieved: true
 - type: source_file
   path: .config/static_tests/post-entrypoint-helpers.sh
-  blob_sha: 25fbae1aa44f0e84ef79b958b3e5a8f9dd55800b
+  blob_sha: 29267623c5efa109b729223343bc02ff371d70ea
   retrieved: true
 - type: source_file
   path: .config/static_tests/pre-entrypoint-helpers.sh
-  blob_sha: d24d7a6d08f7a444e1488c8e26a60f6356a7d3cc
+  blob_sha: 9fe990e31a70b470bf5a0c2b3243dea502a146be
   retrieved: true
