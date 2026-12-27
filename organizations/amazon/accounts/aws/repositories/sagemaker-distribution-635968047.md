@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T23:49:27+00:00
+- Captured: 2026-12-27T22:09:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -94,7 +94,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 157
 - Forks at capture: 120
 - Last updated: 2026-12-09T00:14:38Z
-- Last pushed: 2026-12-18T22:11:24Z
+- Last pushed: 2026-12-25T00:47:34Z
 - Topics: aws, docker, jupyter, python, pytorch, sagemaker, tensorflow
 
 ## Required manual review

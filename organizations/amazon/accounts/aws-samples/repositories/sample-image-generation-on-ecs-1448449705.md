@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T04:52:49+00:00
+- Captured: 2026-12-27T22:29:31+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -119,7 +119,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 0
 - Last updated: 2026-12-13T08:14:22Z
-- Last pushed: 2026-12-12T15:15:23Z
+- Last pushed: 2026-12-25T03:42:35Z
 - Topics: aws, aws-batch, aws-cdk, aws-neuron, cdk, diffusion-model, ecs, generative-ai, inferentia-2, neuron, step-functions, text-to-image
 
 ## Required manual review

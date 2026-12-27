@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T23:54:58+00:00
+- Captured: 2026-12-27T21:50:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,8 +76,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 11,622,428 |
-| Jinja | 259,939 |
+| Python | 11,737,103 |
+| Jinja | 262,247 |
 | HTML | 113,073 |
 | Shell | 90,924 |
 | Lua | 82,596 |
@@ -112,7 +112,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2021
 - Forks at capture: 566
 - Last updated: 2026-12-18T12:10:32Z
-- Last pushed: 2026-12-19T00:40:44Z
+- Last pushed: 2026-12-24T08:43:39Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T00:20:34+00:00
+- Captured: 2026-12-27T21:06:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -86,10 +86,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 143
-- Forks at capture: 69
-- Last updated: 2026-12-19T09:12:17Z
-- Last pushed: 2026-12-19T09:16:38Z
+- Stars at capture: 151
+- Forks at capture: 71
+- Last updated: 2026-12-24T09:23:13Z
+- Last pushed: 2026-12-26T08:10:46Z
 - Topics: gpu, hardware-simulation, helm, k8s
 
 ## Required manual review

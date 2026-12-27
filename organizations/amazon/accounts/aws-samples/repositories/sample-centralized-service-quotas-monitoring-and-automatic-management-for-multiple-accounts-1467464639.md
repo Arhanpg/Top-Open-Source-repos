@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-centralized-service-quotas-monitoring-and-automatic-management-for-multiple-accounts](https://github.com/aws-samples/sample-centralized-service-quotas-monitoring-and-automatic-management-for-multiple-accounts)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-centralized-service-quotas-monitoring-and-automatic-management-for-multiple-accounts/blob/main/README.md)
-- README blob SHA: 0fcfbd3498e9337428c704cb78a5646d4a4f818b
-- README bytes captured: 29728
+- README blob SHA: d09877b6c9f751dc2c8a97f538b730d3c3aa48bb
+- README bytes captured: 29776
 - README truncated at capture limit: False
 - Repository ID: 1467464639
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T21:28:49+00:00
+- Captured: 2026-12-27T20:58:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,7 +76,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,731,070 |
+| Python | 1,731,720 |
 | JavaScript | 177,365 |
 | Shell | 109,194 |
 | CSS | 22,818 |
@@ -104,7 +104,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 1
 - Last updated: 2026-11-29T09:17:14Z
-- Last pushed: 2026-11-29T13:36:47Z
+- Last pushed: 2026-12-26T17:35:37Z
 - Topics: amazon-api-gateway, amazon-cognito, amazon-dynamodb, aws, aws-cloudformation, aws-lambda, aws-msp, aws-partners, multi-account, qoutes, service-quotas
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T07:10:33+00:00
+- Captured: 2026-12-27T19:28:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -90,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 117
-- Forks at capture: 216
-- Last updated: 2026-12-09T18:39:10Z
-- Last pushed: 2026-12-10T16:11:50Z
+- Stars at capture: 116
+- Forks at capture: 217
+- Last updated: 2026-12-17T01:16:08Z
+- Last pushed: 2026-12-23T00:27:13Z
 - Topics: azure, c, cmake, general-purpose, library
 
 ## Required manual review

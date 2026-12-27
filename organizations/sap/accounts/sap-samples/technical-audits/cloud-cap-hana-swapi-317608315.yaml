@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-21T03:49:18+00:00'
-evidence_fingerprint: 5087540738a3363b77491571456b4a11c399473aca2a9b9dd10ff9fb5c534c8e
+generated_at: '2026-12-27T23:20:50+00:00'
+evidence_fingerprint: 19d000e043248cefb900449517f13a2d730b6d7081e46a48ef7da7ffc61df60a
 repository_metadata:
   company: SAP
   account: SAP-samples
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-16T23:09:45Z'
-  stars: 89
+  pushed_at: '2026-12-26T14:09:14Z'
+  stars: 90
   readme_url: https://github.com/SAP-samples/cloud-cap-hana-swapi/blob/main/README.md
   readme_path: README.md
-  readme_sha: 7cb4a30108859a340e603f99aeb13d2de871bfe4
+  readme_sha: 56c1a0b22e8a852cf3cfaa4460a48d24c7798026
   manifest_paths:
   - .devcontainer/Dockerfile
   - cap/package.json
@@ -33,7 +33,7 @@ repository_metadata:
   - cap/@cds-models/AICore/index.js
   repository_tree:
     status: captured
-    sha: edc4208217d8f1a2470dfb982844037964fafd8a
+    sha: 68032d5abed38047f35d6c9f3ea2d64091b5d961
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -118,15 +118,23 @@ analysis:
     the content to live. By default this command will create an HDI Container instance named **starwars**. **Note**:
     due to some strange circumstances in the lates'
   limitations:
+  - 'Security & Sample Scope: This repository is a **learning and showcase sample**, not a production security baseline:'
+  - 'Security & Sample Scope: * **Domain services are intentionally public:** The Star Wars OData/REST/GraphQL services
+    (StarWarsFilm, StarWarsPeople, StarWarsPlanet, StarWarsSpecies, StarWarsStarship, StarWarsVehicle, StarWarsShow,
+    StarWarsEpisode) use @requires: ''any'' in cap/srv/services-auth.cds so learners can explore every protocol
+    and Fiori preview out of the box without '
+  - 'Security & Sample Scope: * **DataService (/-data) requires admin by default:** Because DataService (which backs
+    the custom /viewer browser) can read every persisted database table directly—bypassing service-layer authorization,
+    including internal tables such as the outbox and change log—it defaults to @requires: ''admin'' in cap/srv/services-auth.cds.
+    Locally, log in as CAP'''
+  - 'Security & Sample Scope: * **Opt-in open mode for local demos:** If you want zero-login access to /viewer during
+    a local demo or workshop, activate the open-viewer profile:'
   - 'Known Issues: If you receive an error like the following when running the convertData script'
   - 'Known Issues: [Error: SQLITE_BUSY: database is locked] {'
   - 'Known Issues: query: ''DELETE FROM star_wars_People'''
   - 'Known Issues: This is caused by the parallel nature of the loading of the data in SQLite. The default script
     with its parallel loading works fine when you use HANA as the target persistence. However if you are using SQLite
     for your tempoary testing persistence, then you can use the alternative convertDataLite script instead.'
-  - 'Known Issues: **Note**: due to some strange circumstances in the latest versions of CAP it seems the /gen/srv
-    folder is getting cleared after any deployment to HANA. Therefore just execute a cds build or npm run build
-    after any deployment to restore the /gen folder until we find the root cause of this issue.'
   unknowns:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
@@ -135,7 +143,7 @@ evidence_sources:
 - type: README
   url: https://github.com/SAP-samples/cloud-cap-hana-swapi/blob/main/README.md
   path: README.md
-  blob_sha: 7cb4a30108859a340e603f99aeb13d2de871bfe4
+  blob_sha: 56c1a0b22e8a852cf3cfaa4460a48d24c7798026
   retrieved: true
 - type: manifest
   path: .devcontainer/Dockerfile
@@ -143,7 +151,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: cap/package.json
-  blob_sha: a13dd97faac75778addd613f42aeebbea2d8344b
+  blob_sha: b372450583dea96896db8a68eddafa866cdca290
   retrieved: true
 - type: manifest
   path: site/package.json
@@ -163,9 +171,9 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    JavaScript: 313788
+    JavaScript: 321196
     TypeScript: 296194
-    CAP CDS: 219967
+    CAP CDS: 221821
     HTML: 48252
     Vue: 44684
     Go Template: 26465
@@ -175,7 +183,7 @@ evidence_sources:
     Dockerfile: 1456
 - type: Git tree
   status: captured
-  sha: edc4208217d8f1a2470dfb982844037964fafd8a
+  sha: 68032d5abed38047f35d6c9f3ea2d64091b5d961
   truncated: false
 - type: source_file
   path: cap/app/viewer/app.js

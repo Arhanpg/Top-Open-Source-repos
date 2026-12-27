@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T23:22:16+00:00'
+evidence_fingerprint: 6c9649f6683fb3fd7d3e8bf579cfc443fa68b79e6fbfd605da83a91d60f8e66e
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-ecr-helper-for-aws-healthomics
+  repository_id: 740723231
+  url: https://github.com/aws-samples/amazon-ecr-helper-for-aws-healthomics
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-10T16:23:17Z'
+  stars: 8
+  readme_url: https://github.com/aws-samples/amazon-ecr-helper-for-aws-healthomics/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ee36e7f65c33dd88e8ab0cf6d3cd106539c59519
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - lib/container-builder-stack.ts
+  - lib/container-puller-stack.ts
+  - lib/lambda/add-omics-ecr-repo-policy/lambda_function.py
+  - lib/lambda/parse-image-uri/lambda_function.py
+  repository_tree:
+    status: captured
+    sha: 919f2ddc889ecddb582aa17f957e38765afbe8ac
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project is archived and read only.
+  why_used: This project is archived and read only.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/jest'
+    - '@types/node'
+    - aws-cdk
+    - aws-cdk-lib
+    - constructs
+    - jest
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/container-builder-stack.ts,
+    lib/container-puller-stack.ts, lib/lambda/add-omics-ecr-repo-policy/lambda_function.py, lib/lambda/parse-image-uri/lambda_function.py'
+  setup_and_usage:
+  - 'Usage: Deploy the AWS CloudFormation stacks used by the application in each region you intend to run AWS HealthOmics
+    Workflows using the following:'
+  - 'Usage: > Ensure you are in the same directory where this file is located'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-ecr-helper-for-aws-healthomics/blob/main/README.md
+  path: README.md
+  blob_sha: ee36e7f65c33dd88e8ab0cf6d3cd106539c59519
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: ce3e0c58690f353fc35d08d2cdc6a2fc05381a89
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 31862
+    Python: 3615
+    JavaScript: 2709
+- type: Git tree
+  status: captured
+  sha: 919f2ddc889ecddb582aa17f957e38765afbe8ac
+  truncated: false
+- type: source_file
+  path: lib/container-builder-stack.ts
+  blob_sha: a64562b196f9506b89f511152ab2fa6f0c1344ec
+  retrieved: true
+- type: source_file
+  path: lib/container-puller-stack.ts
+  blob_sha: f53534d729c889340532febc4be7f99574d04b5e
+  retrieved: true
+- type: source_file
+  path: lib/lambda/add-omics-ecr-repo-policy/lambda_function.py
+  blob_sha: 6e20f298bd36f85f09bf7324c057021066d3344d
+  retrieved: true
+- type: source_file
+  path: lib/lambda/parse-image-uri/lambda_function.py
+  blob_sha: a264ed38b8ab63d03da7b502c5c85e441da23a1e
+  retrieved: true

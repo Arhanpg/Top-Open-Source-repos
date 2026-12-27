@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T20:40:27+00:00
+- Captured: 2026-12-27T19:50:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -99,7 +99,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 3
 - Forks at capture: 1
 - Last updated: 2026-12-15T18:25:18Z
-- Last pushed: 2026-12-15T03:05:05Z
+- Last pushed: 2026-12-22T22:35:43Z
 - Topics: aws-iot, aws-iot-core, aws-iot-greengrass, physical-ai, robotics, ros, ros2
 
 ## Required manual review

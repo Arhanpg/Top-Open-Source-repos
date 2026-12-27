@@ -6,8 +6,8 @@
 - Repository: [google/android-auto-companion-app](https://github.com/google/android-auto-companion-app)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/android-auto-companion-app/blob/main/README.md)
-- README blob SHA: 9a0b01462834d2c7cff000bb43608cfd34d5ae52
-- README bytes captured: 1153
+- README blob SHA: 3aa4abb6110c437122164092679ba10a6eb7303b
+- README bytes captured: 3002
 - README truncated at capture limit: False
 - Repository ID: 468166326
 - Evidence state: evidence captured; manual review pending
@@ -23,26 +23,29 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T08:46:15+00:00
+- Captured: 2026-12-27T21:37:27+00:00
 
 ### Short excerpt (up to 300 words)
 
-> This application is built
+> **Flutter SDK**: Flutter 3.24+
 
 ### README headings
 
 - Android Auto Companion Reference App
-- Getting Started
-- Building iOS
+- Prerequisites & Toolchain Configuration
+- Running Unit & Widget Tests
 - Building Android
+- Build debug APK (outputs build/app/outputs/flutter-apk/app-debug.apk):
+- Build release APK (outputs build/app/outputs/flutter-apk/app-release.apk):
+- Building iOS (macOS)
 
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Getting started and usage: Getting Started
+### Technology and requirements: Prerequisites & Toolchain Configuration
 
-> This application is built
+> **Flutter SDK**: Flutter 3.24+
 
 ## GitHub language statistics
 
@@ -50,11 +53,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Dart | 223,002 |
-| Kotlin | 73,312 |
-| Swift | 53,646 |
+| Dart | 838,961 |
+| Kotlin | 90,610 |
+| Swift | 86,136 |
+| Java | 22,888 |
+| Objective-C | 18,789 |
 | Ruby | 1,355 |
-| Objective-C | 634 |
 
 ## Build and dependency manifest paths
 
@@ -72,10 +76,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 16
-- Forks at capture: 5
-- Last updated: 2026-07-21T09:23:50Z
-- Last pushed: 2025-02-03T21:10:13Z
+- Stars at capture: 17
+- Forks at capture: 6
+- Last updated: 2026-12-08T07:37:48Z
+- Last pushed: 2026-12-22T19:00:10Z
 - Topics: Not supplied
 
 ## Required manual review

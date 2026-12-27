@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T13:06:33+00:00
+- Captured: 2026-12-27T22:42:30+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -77,7 +77,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 2
 - Last updated: 2026-11-15T09:09:50Z
-- Last pushed: 2026-12-02T18:30:46Z
+- Last pushed: 2026-12-23T03:34:32Z
 - Topics: devops, github-actions, governance, microsoft-fabric, policy-as-code, powershell
 
 ## Required manual review

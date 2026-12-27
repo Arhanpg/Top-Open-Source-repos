@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T04:23:25+00:00
+- Captured: 2026-12-27T22:12:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -94,10 +94,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 85
+- Stars at capture: 89
 - Forks at capture: 36
-- Last updated: 2026-12-02T19:45:04Z
-- Last pushed: 2026-12-12T03:13:14Z
+- Last updated: 2026-12-26T21:14:27Z
+- Last pushed: 2026-12-23T05:52:36Z
 - Topics: evaluations, generative-ai
 
 ## Required manual review

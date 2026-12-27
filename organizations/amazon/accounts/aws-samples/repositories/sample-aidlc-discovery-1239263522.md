@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-aidlc-discovery](https://github.com/aws-samples/sample-aidlc-discovery)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-aidlc-discovery/blob/main/README.md)
-- README blob SHA: edc98c9518a334836082817c19e26694c6c15cf4
-- README bytes captured: 33815
+- README blob SHA: fe62ee677c14cff3c1f5f2b7bb54a93a1e1f35d2
+- README bytes captured: 33508
 - README truncated at capture limit: False
 - Repository ID: 1239263522
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T18:52:31+00:00
+- Captured: 2026-12-27T19:14:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,7 +72,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 358,632 |
+| Python | 336,131 |
 | HTML | 17,734 |
 
 ## Build and dependency manifest paths
@@ -90,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 30
-- Forks at capture: 4
-- Last updated: 2026-12-14T21:30:08Z
-- Last pushed: 2026-12-17T18:18:00Z
+- Stars at capture: 31
+- Forks at capture: 5
+- Last updated: 2026-12-22T15:58:46Z
+- Last pushed: 2026-12-24T11:57:19Z
 - Topics: agent-skills, ai-dlc, aws-quick, claude, kiro, product-discovery, prototyping, working-backwards
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T01:16:39+00:00
+- Captured: 2026-12-27T22:55:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -97,7 +97,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 19
 - Forks at capture: 28
 - Last updated: 2026-11-11T21:49:31Z
-- Last pushed: 2026-12-18T22:58:41Z
+- Last pushed: 2026-12-25T17:24:03Z
 - Topics: azure, edge, iot, sdk
 
 ## Required manual review

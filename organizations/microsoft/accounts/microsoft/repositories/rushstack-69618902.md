@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T09:23:05+00:00
+- Captured: 2026-12-27T22:45:09+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -51,8 +51,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 17,845,169 |
-| JavaScript | 271,854 |
+| TypeScript | 17,874,477 |
+| JavaScript | 295,730 |
 | CSS | 25,220 |
 | HTML | 12,070 |
 | SCSS | 10,910 |
@@ -80,10 +80,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 6517
-- Forks at capture: 745
-- Last updated: 2026-12-19T01:24:55Z
-- Last pushed: 2026-12-20T05:34:58Z
+- Stars at capture: 6520
+- Forks at capture: 756
+- Last updated: 2026-12-25T19:31:20Z
+- Last pushed: 2026-12-26T07:42:07Z
 - Topics: api, api-extractor, build, bulk-suppressions, eslint, hacktoberfest, heft, lockfile-explorer, monorepo, nodejs, orchestrator, rush, rushstack, toolchain, tsdoc, typescript
 
 ## Required manual review

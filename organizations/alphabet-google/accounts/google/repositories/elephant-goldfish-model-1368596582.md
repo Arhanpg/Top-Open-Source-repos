@@ -6,8 +6,8 @@
 - Repository: [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/elephant-goldfish-model/blob/main/README.md)
-- README blob SHA: 749863833815ef7071effafa9bbc3217a838d056
-- README bytes captured: 13124
+- README blob SHA: 95d211d8cefdf80919e0ee4b387de89727624ebf
+- README bytes captured: 13685
 - README truncated at capture limit: False
 - Repository ID: 1368596582
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T01:39:02+00:00
+- Captured: 2026-12-27T22:42:07+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -67,7 +67,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 550,779 |
+| Python | 564,205 |
 | JavaScript | 77,460 |
 | Astro | 53,376 |
 | TypeScript | 22,928 |
@@ -81,6 +81,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - pyproject.toml (capture: captured)
 - site/package.json (capture: captured) — dependency clues: @astrojs/check, @astrojs/markdown-remark, @astrojs/starlight, @material/web, astro, puppeteer-core, remark-gfm, remark-parse, remark-stringify, starlight-llms-txt, typescript, unified
 - tests/integration/opencode-ci/package.json (capture: captured) — dependency clues: opencode-linux-x64
+- tests/integration/openspec-ci/package.json (capture: captured) — dependency clues: @fission-ai/openspec
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -91,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 27677
-- Forks at capture: 2060
-- Last updated: 2026-12-20T06:30:32Z
-- Last pushed: 2026-12-20T04:46:39Z
+- Stars at capture: 28390
+- Forks at capture: 2121
+- Last updated: 2026-12-27T05:05:19Z
+- Last pushed: 2026-12-22T21:46:05Z
 - Topics: agent-skills, ai-agents, antigravity, claude-code, claude-code-plugin, claude-skills, codex, codex-plugin, coding-agents, context-engineering, developer-tools, gemini, llm, multi-agent, prompt-engineering, spec-driven-development
 
 ## Required manual review

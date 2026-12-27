@@ -6,8 +6,8 @@
 - Repository: [aws/aws-node-termination-handler](https://github.com/aws/aws-node-termination-handler)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/aws-node-termination-handler/blob/main/README.md)
-- README blob SHA: 92f7a0f3cd68c340031322deb89e0a9103009a4f
-- README bytes captured: 43785
+- README blob SHA: 62c8ac75b4cf92e3ec0ac050e1c11e89de7643dc
+- README bytes captured: 45139
 - README truncated at capture limit: False
 - Repository ID: 216631734
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T20:10:04+00:00
+- Captured: 2026-12-27T19:43:50+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,8 +92,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 414,928 |
-| Shell | 262,213 |
+| Go | 414,934 |
+| Shell | 262,716 |
 | Mustache | 9,224 |
 | Makefile | 7,654 |
 | PowerShell | 4,239 |
@@ -105,7 +105,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Dockerfile (capture: captured)
-- go.mod (capture: captured) — dependency clues: github.com/Azure/go-ansiterm, github.com/MakeNowJust/heredoc, github.com/Masterminds/goutils, github.com/Masterminds/semver/v3, github.com/Masterminds/sprig/v3, github.com/aws/aws-sdk-go, github.com/beorn7/perks, github.com/cespare/xxhash/v2, github.com/chai2010/gettext-go, github.com/davecgh/go-spew, github.com/emicklei/go-restful/v3, github.com/evanphx/json-patch, github.com/exponent-io/jsonpath, github.com/go-errors/errors, github.com/go-logr/logr, github.com/go-logr/stdr, github.com/go-logr/zerologr, github.com/go-openapi/jsonpointer, github.com/go-openapi/jsonreference, github.com/go-openapi/swag
+- go.mod (capture: captured) — dependency clues: github.com/Azure/go-ansiterm, github.com/MakeNowJust/heredoc, github.com/Masterminds/goutils, github.com/Masterminds/semver/v3, github.com/Masterminds/sprig/v3, github.com/aws/aws-sdk-go, github.com/beorn7/perks, github.com/blang/semver/v4, github.com/cespare/xxhash/v2, github.com/chai2010/gettext-go, github.com/davecgh/go-spew, github.com/emicklei/go-restful/v3, github.com/exponent-io/jsonpath, github.com/fxamacker/cbor/v2, github.com/go-errors/errors, github.com/go-logr/logr, github.com/go-logr/stdr, github.com/go-logr/zerologr, github.com/go-openapi/jsonpointer, github.com/go-openapi/jsonreference
 - Makefile (capture: captured)
 - test/webhook-test-proxy/Dockerfile (capture: captured)
 - config/helm/aws-node-termination-handler/Chart.yaml (capture: captured)
@@ -121,9 +121,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 1771
-- Forks at capture: 297
+- Forks at capture: 299
 - Last updated: 2026-12-19T09:10:07Z
-- Last pushed: 2026-12-18T22:30:28Z
+- Last pushed: 2026-12-24T18:31:28Z
 - Topics: aws-ec2, eks, golang, kubernetes, maintenance-events, spot-instances
 
 ## Required manual review

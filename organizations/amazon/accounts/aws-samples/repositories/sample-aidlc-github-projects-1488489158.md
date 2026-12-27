@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-aidlc-github-projects](https://github.com/aws-samples/sample-aidlc-github-projects)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-aidlc-github-projects/blob/main/README.md)
-- README blob SHA: 78ae1363a978d0039d63cb4847ce5ba124979826
-- README bytes captured: 22984
+- README blob SHA: 7acb7f2d17ea4deefcf8546f9775f9b1a1d1f277
+- README bytes captured: 23170
 - README truncated at capture limit: False
 - Repository ID: 1488489158
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T18:54:47+00:00
+- Captured: 2026-12-27T19:16:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -94,10 +94,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 1
+- Stars at capture: 2
 - Forks at capture: 0
-- Last updated: 2026-12-14T12:51:52Z
-- Last pushed: 2026-12-14T10:04:21Z
+- Last updated: 2026-12-25T07:30:31Z
+- Last pushed: 2026-12-22T06:12:01Z
 - Topics: agent-skills, ai-dlc, github-projects, kiro, software-development-lifecycle
 
 ## Required manual review

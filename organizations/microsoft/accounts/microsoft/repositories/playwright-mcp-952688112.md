@@ -6,8 +6,8 @@
 - Repository: [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/playwright-mcp/blob/main/README.md)
-- README blob SHA: 61252352aa374543cb0755381cc881cb3ea004ba
-- README bytes captured: 74122
+- README blob SHA: a97415cb94d22580abf2caee7e4422bdc062817d
+- README bytes captured: 74127
 - README truncated at capture limit: False
 - Repository ID: 952688112
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T03:31:45+00:00
+- Captured: 2026-12-27T21:04:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -103,10 +103,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 41250
-- Forks at capture: 3641
-- Last updated: 2026-12-20T06:18:06Z
-- Last pushed: 2026-12-17T23:28:40Z
+- Stars at capture: 41501
+- Forks at capture: 3679
+- Last updated: 2026-12-27T06:46:55Z
+- Last pushed: 2026-12-26T00:58:04Z
 - Topics: mcp, playwright
 
 ## Required manual review

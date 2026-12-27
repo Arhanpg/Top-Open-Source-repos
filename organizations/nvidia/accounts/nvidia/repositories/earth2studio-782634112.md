@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T22:35:52+00:00
+- Captured: 2026-12-27T20:26:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1295
-- Forks at capture: 316
-- Last updated: 2026-12-19T16:45:02Z
-- Last pushed: 2026-12-17T20:19:45Z
+- Stars at capture: 1299
+- Forks at capture: 323
+- Last updated: 2026-12-26T00:29:27Z
+- Last pushed: 2026-12-21T23:03:52Z
 - Topics: ai, climate-science, deep-learning, weather
 
 ## Required manual review

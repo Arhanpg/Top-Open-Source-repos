@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T22:50:48+00:00
+- Generated: 2026-12-27T23:03:17+00:00
 
 ## Project purpose
 
@@ -53,7 +53,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: ind
 - Manifests: package.json
 - Sampled source files: index.js, constants.js, eslint.config.js, index.test.js
 - Git tree state: captured
-- Evidence fingerprint: 97661d59f4097259f0f1a9068f747b1111e235872813a2596b394ee375377af0
+- Evidence fingerprint: 315c478b3181b7a7923e818b1c2202fb025ffc9bc07ff848cdd220b7a0cd71d9
 
 ## Unverified / unknown
 

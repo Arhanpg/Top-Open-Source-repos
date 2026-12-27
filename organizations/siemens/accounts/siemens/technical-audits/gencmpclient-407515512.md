@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T07:56:51+00:00
+- Generated: 2026-12-27T23:17:05+00:00
 
 ## Project purpose
 
@@ -66,7 +66,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt
 - Sampled source files: src/credential_loading.c, src/genericCMPClient.c, src/genericCMPClient_util.c, include/credential_loading.h
 - Git tree state: captured
-- Evidence fingerprint: f5a4c58e108830e331f950dfa4c2ceb59640070fb2b8715e414ad62da7e5a6cd
+- Evidence fingerprint: cb5e3bf4bd11a372df8e803d8fe1c9cce5b1613477a5a2b7ccb0719431af2b08
 
 ## Unverified / unknown
 

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T22:13:52+00:00
+- Captured: 2026-12-27T21:23:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,13 +53,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 13,770,984 |
-| HTML | 368,881 |
-| Shell | 168,515 |
+| Python | 14,004,862 |
+| HTML | 372,271 |
+| Shell | 173,082 |
 | HCL | 104,531 |
 | TypeScript | 94,577 |
 | Dockerfile | 37,158 |
-| JavaScript | 21,130 |
+| JavaScript | 35,469 |
 | Go Template | 4,375 |
 
 ## Build and dependency manifest paths
@@ -82,10 +82,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 61
+- Stars at capture: 65
 - Forks at capture: 37
-- Last updated: 2026-12-12T16:49:48Z
-- Last pushed: 2026-12-18T21:30:46Z
+- Last updated: 2026-12-24T03:55:54Z
+- Last pushed: 2026-12-23T19:37:45Z
 - Topics: agentic-ai, ai-agents, alphafold, bioinformatics, computational-biology, drug-discovery, gemini, gemini-enterprise, genomics, google-adk, google-cloud, healthcare, life-sciences, model-context-protocol, multi-agent-systems, pharma, protein-structure-prediction, python, regulatory-compliance, scientific-research
 
 ## Required manual review

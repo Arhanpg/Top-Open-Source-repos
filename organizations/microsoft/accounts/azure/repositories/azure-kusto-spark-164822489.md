@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T21:10:15+00:00
+- Captured: 2026-12-27T20:40:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -85,7 +85,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 82
 - Forks at capture: 42
 - Last updated: 2026-11-10T06:47:59Z
-- Last pushed: 2026-12-18T13:58:34Z
+- Last pushed: 2026-12-21T10:31:18Z
 - Topics: azure, kusto, scala, spark
 
 ## Required manual review

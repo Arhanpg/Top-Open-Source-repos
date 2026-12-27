@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T20:34:04+00:00
+- Captured: 2026-12-27T20:13:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -71,7 +71,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Kotlin | 2,772,003 |
+| Kotlin | 2,901,500 |
 | Smithy | 13,519 |
 
 ## Build and dependency manifest paths
@@ -96,8 +96,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 508
 - Forks at capture: 70
-- Last updated: 2026-12-12T13:27:36Z
-- Last pushed: 2026-12-19T00:06:01Z
+- Last updated: 2026-12-22T00:36:32Z
+- Last pushed: 2026-12-23T22:18:16Z
 - Topics: aws, kotlin, multiplatform, sdk, webservice-client
 
 ## Required manual review

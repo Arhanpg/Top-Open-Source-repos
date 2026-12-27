@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T21:47:16+00:00
+- Captured: 2026-12-27T21:03:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,7 +53,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 11,784,619 |
+| Java | 11,537,666 |
 | JavaScript | 466,479 |
 | HTML | 65,206 |
 | Shell | 57,731 |
@@ -86,10 +86,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1909
+- Stars at capture: 1910
 - Forks at capture: 2874
-- Last updated: 2026-12-19T22:33:54Z
-- Last pushed: 2026-12-19T02:46:25Z
+- Last updated: 2026-12-25T18:32:33Z
+- Last pushed: 2026-12-23T22:15:03Z
 - Topics: appengine, auth, automl, cdn, java, kotlin, samples, translate, video, vision
 
 ## Required manual review

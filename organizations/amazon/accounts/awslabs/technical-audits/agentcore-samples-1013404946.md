@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T03:43:24+00:00
+- Generated: 2026-12-27T23:14:01+00:00
 
 ## Project purpose
 
@@ -19,21 +19,21 @@ Amazon Bedrock Agentcore accelerates AI agents into production with the scale, r
 ## Core features
 
 - **Runtime** — Secure, serverless runtime for deploying agents and tools at scale: **Runtime** — Secure, serverless runtime for deploying agents and tools at scale
-  - Evidence: README.md#🧩 features/
+  - Evidence: README.md#🧩 01-features/
 - **Gateway** — Convert APIs, Lambda functions, and services into MCP-compatible tools: **Gateway** — Convert APIs, Lambda functions, and services into MCP-compatible tools
-  - Evidence: README.md#🧩 features/
+  - Evidence: README.md#🧩 01-features/
 - **Identity** — Agent identity and access management across AWS and third-party apps: **Identity** — Agent identity and access management across AWS and third-party apps
-  - Evidence: README.md#🧩 features/
+  - Evidence: README.md#🧩 01-features/
 - **Memory** — Managed memory infrastructure for personalized agent experiences: **Memory** — Managed memory infrastructure for personalized agent experiences
-  - Evidence: README.md#🧩 features/
+  - Evidence: README.md#🧩 01-features/
 - **Tools** — Built-in Code Interpreter, Browser Tool, Web Search Tool: **Tools** — Built-in Code Interpreter, Browser Tool, Web Search Tool
-  - Evidence: README.md#🧩 features/
+  - Evidence: README.md#🧩 01-features/
 - **Observability** — Trace, debug, and monitor agent performance with OpenTelemetry: **Observability** — Trace, debug, and monitor agent performance with OpenTelemetry
-  - Evidence: README.md#🧩 features/
+  - Evidence: README.md#🧩 01-features/
 - **Evaluation** — Built-in and custom evaluators for on-demand and online evaluation: **Evaluation** — Built-in and custom evaluators for on-demand and online evaluation
-  - Evidence: README.md#🧩 features/
+  - Evidence: README.md#🧩 01-features/
 - **Policy** — Fine-grained access control with Cedar policies: **Policy** — Fine-grained access control with Cedar policies
-  - Evidence: README.md#🧩 features/
+  - Evidence: README.md#🧩 01-features/
 
 ## Technology stack
 
@@ -62,11 +62,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/awslabs/agentcore-samples/blob/main/README.md
-- README SHA: 083cd5ac82e19b7c7b8423bb2bb25971e31fd7b5
+- README SHA: 06b40c49d886d85548bd6c4372a267185c8a2904
 - Manifests: pyproject.toml, requirements.txt, 01-features/01-harness/requirements.txt, 03-integrations/AgentOps-Langfuse/Dockerfile, 03-integrations/AgentOps-Langfuse/requirements.txt, 03-integrations/bedrock-agent/requirements.txt
 - Sampled source files: 00-getting-started/app/agent/main.py, 01-features/02-host-your-agent/01-runtime/03-advanced/03-bidirectional-streaming/04-pipecat-sonic-ws/client/src/app.js, 01-features/02-host-your-agent/01-runtime/03-advanced/03-bidirectional-streaming/05-bidirectional-streaming-webrtc/server/server.py, 01-features/02-host-your-agent/01-runtime/03-advanced/12-egress-coding-execution/broker/src/main.py
 - Git tree state: captured
-- Evidence fingerprint: 6caef9c8e23ad443d81f700bfda37303fa5ae047ece892715d6f80f61b532359
+- Evidence fingerprint: 06f9e877eba132c8ddaf96bca2687a4fd8fcc787cf1edd3e68a29f6485a0fcf2
 
 ## Unverified / unknown
 

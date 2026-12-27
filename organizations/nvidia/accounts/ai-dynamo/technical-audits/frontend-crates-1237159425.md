@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T22:42:45+00:00
+- Generated: 2026-12-27T23:00:38+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Cargo.toml, conformance/Cargo.toml, decisions/Cargo.toml, multimodal/Cargo.toml, protocols/Cargo.toml, renderer/Cargo.toml
 - Sampled source files: conformance/publisher/src/lib.rs, conformance/publisher/src/main.rs, conformance/src/lib.rs, decisions/src/lib.rs
 - Git tree state: captured
-- Evidence fingerprint: dbc755e79cbcbdcc5ca81ff17bd1b0a751e1f623c828243fcd93ea5c5909639e
+- Evidence fingerprint: 610ced4054fb97c19ef96ff2b33ea3d9abfedf987cabe68e1aba160f29765f05
 
 ## Unverified / unknown
 

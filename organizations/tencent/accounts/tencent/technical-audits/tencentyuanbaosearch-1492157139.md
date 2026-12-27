@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T04:00:36+00:00
+- Generated: 2026-12-27T23:17:12+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/Tencent/TencentYuanbaoSearch/blob/main/README.md
-- README SHA: 34f24f3d76c483b44a90c3f9e5ad80e1ac135e5e
+- README SHA: 803f907d0cd4d554333c6cacea2d9ab7953b9bf0
 - Manifests: none
 - Sampled source files: tencent-yuanbao-search/scripts/websearch.py
 - Git tree state: captured
-- Evidence fingerprint: 81eccbe4d7e8996fcb07b7410bf42b07acad8633cb4fead668189ec77d731d50
+- Evidence fingerprint: e26bdef4ad20da14b89b5080e5307e4d6c2f8854a6172af700dad5b1505d3bb3
 
 ## Unverified / unknown
 

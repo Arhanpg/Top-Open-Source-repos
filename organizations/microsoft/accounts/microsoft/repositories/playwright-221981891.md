@@ -6,8 +6,8 @@
 - Repository: [microsoft/playwright](https://github.com/microsoft/playwright)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/playwright/blob/main/README.md)
-- README blob SHA: 004d25f3376619a0338aa6eaa977b1eb09c8c9b8
-- README bytes captured: 11284
+- README blob SHA: aa50528c9fd359672ffa33df51e136c712468805
+- README bytes captured: 11174
 - README truncated at capture limit: False
 - Repository ID: 221981891
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T03:30:58+00:00
+- Captured: 2026-12-27T20:57:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,7 +72,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 13,252,253 |
+| TypeScript | 13,322,729 |
 | HTML | 506,518 |
 | CSS | 313,924 |
 | JavaScript | 76,148 |
@@ -105,10 +105,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 102943
-- Forks at capture: 7249
-- Last updated: 2026-12-20T06:32:30Z
-- Last pushed: 2026-12-20T05:18:38Z
+- Stars at capture: 103547
+- Forks at capture: 7328
+- Last updated: 2026-12-27T06:48:05Z
+- Last pushed: 2026-12-26T21:11:25Z
 - Topics: automation, chrome, chromium, e2e-testing, electron, end-to-end-testing, firefox, javascript, playwright, test, test-automation, testing, testing-tools, web, webkit
 
 ## Required manual review

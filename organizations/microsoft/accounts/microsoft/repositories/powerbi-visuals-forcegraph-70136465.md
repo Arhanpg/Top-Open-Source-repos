@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T00:56:53+00:00
+- Captured: 2026-12-27T21:30:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,7 +70,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 66
 - Forks at capture: 96
 - Last updated: 2026-10-26T05:15:58Z
-- Last pushed: 2026-08-24T11:57:12Z
+- Last pushed: 2026-12-24T11:48:12Z
 - Topics: powerbi, powerbi-visuals-forcegraph
 
 ## Required manual review

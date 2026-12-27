@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T19:38:16+00:00
+- Captured: 2026-12-27T20:16:50+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -106,7 +106,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 69
 - Forks at capture: 34
 - Last updated: 2026-12-18T15:17:49Z
-- Last pushed: 2026-12-18T14:38:30Z
+- Last pushed: 2026-12-21T10:01:16Z
 - Topics: agentcore, amazon-bedrock, aws, cloudops-automation, cloudops-engineer, devops-agent, durable-functions, genai-usecase
 
 ## Required manual review

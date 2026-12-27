@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T02:24:44+00:00
+- Generated: 2026-12-27T23:01:08+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, pyproject.toml
 - Sampled source files: src/identity.cc
 - Git tree state: captured
-- Evidence fingerprint: ea3f999a6be64dde79e1618c7904888339328bf33d89462c57992992ab39cb30
+- Evidence fingerprint: fd0e16fa317a9353506ea8cc39ee8ecc6cb9de41be7c343a292343aa180abede
 
 ## Unverified / unknown
 

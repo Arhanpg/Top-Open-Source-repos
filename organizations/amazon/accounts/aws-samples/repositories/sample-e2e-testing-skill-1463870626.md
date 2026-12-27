@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-e2e-testing-skill](https://github.com/aws-samples/sample-e2e-testing-skill)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-e2e-testing-skill/blob/main/README.md)
-- README blob SHA: 5ba250a0578435e8aebd374993f6574e4110254d
-- README bytes captured: 11352
+- README blob SHA: 74206de088441d316e745b2c921243ee4c5d5d48
+- README bytes captured: 13581
 - README truncated at capture limit: False
 - Repository ID: 1463870626
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T21:06:15+00:00
+- Captured: 2026-12-27T21:42:27+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Playwrightとplaywright-cliを使って、E2Eテストをゼロから対話的に作り、実行するためのAgent Skillです。 要件定義書やテストシナリオが無くても使えます。エージェントがアプリを実際に操作して動きを調べ、要件とテストシナリオを提案し、テストコードまで作ります。提案に添えられた疑問点に答えると、要件とテストシナリオが確定します。 要件定義書やテストシナリオがあれば、エージェントはそれを読んでアプリの動きと突き合わせ、資料に基づいた要件とテストシナリオを提案します。 要件とテストシナリオはGherkin記法で記載されたテストの仕様書になり、エージェントはそこからPlaywrightのテストコードを作って実行します。仕様書とテストの対応は、同梱の照合ツールが担保します。
+> Playwrightとplaywright-cliを使って、E2Eテストをゼロから対話的に作り、実行するためのAgent Skillです。ブラウザで操作する画面、画面を通さずに使うAPI、画面を持たないバッチ処理(ジョブ)の3つの入口を、同じテストの仕様書で、同じ扱いにします。 要件定義書やテストシナリオが無くても使えます。エージェントがアプリを実際に操作して動きを調べ、要件とテストシナリオを提案し、テストコードまで作ります。提案に添えられた疑問点に答えると、要件とテストシナリオが確定します。 要件定義書やテストシナリオがあれば、エージェントはそれを読んでアプリの動きと突き合わせ、資料に基づいた要件とテストシナリオを提案します。 要件とテストシナリオはGherkin記法で記載されたテストの仕様書になり、エージェントはそこからPlaywrightのテストコードを作って実行します。仕様書とテストの対応は、同梱の照合ツールが担保します。
 
 ### README headings
 
@@ -51,7 +51,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Introduction: sample-e2e-testing-skill
 
-> Playwrightとplaywright-cliを使って、E2Eテストをゼロから対話的に作り、実行するためのAgent Skillです。 要件定義書やテストシナリオが無くても使えます。エージェントがアプリを実際に操作して動きを調べ、要件とテストシナリオを提案し、テストコードまで作ります。提案に添えられた疑問点に答えると、要件とテストシナリオが確定します。 要件定義書やテストシナリオがあれば、エージェントはそれを読んでアプリの動きと突き合わせ、資料に基づいた要件とテストシナリオを提案します。 要件とテストシナリオはGherkin記法で記載されたテストの仕様書になり、エージェントはそこからPlaywrightのテストコードを作って実行します。仕様書とテストの対応は、同梱の照合ツールが担保します。
+> Playwrightとplaywright-cliを使って、E2Eテストをゼロから対話的に作り、実行するためのAgent Skillです。ブラウザで操作する画面、画面を通さずに使うAPI、画面を持たないバッチ処理(ジョブ)の3つの入口を、同じテストの仕様書で、同じ扱いにします。 要件定義書やテストシナリオが無くても使えます。エージェントがアプリを実際に操作して動きを調べ、要件とテストシナリオを提案し、テストコードまで作ります。提案に添えられた疑問点に答えると、要件とテストシナリオが確定します。 要件定義書やテストシナリオがあれば、エージェントはそれを読んでアプリの動きと突き合わせ、資料に基づいた要件とテストシナリオを提案します。 要件とテストシナリオはGherkin記法で記載されたテストの仕様書になり、エージェントはそこからPlaywrightのテストコードを作って実行します。仕様書とテストの対応は、同梱の照合ツールが担保します。
 
 ## GitHub language statistics
 
@@ -59,8 +59,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 971,091 |
-| TypeScript | 384,751 |
+| JavaScript | 971,775 |
+| TypeScript | 390,099 |
 | CSS | 8,248 |
 
 ## Build and dependency manifest paths
@@ -79,10 +79,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 8
+- Stars at capture: 10
 - Forks at capture: 1
-- Last updated: 2026-12-18T10:29:41Z
-- Last pushed: 2026-12-16T22:33:56Z
+- Last updated: 2026-12-23T04:50:08Z
+- Last pushed: 2026-12-22T12:24:30Z
 - Topics: Not supplied
 
 ## Required manual review

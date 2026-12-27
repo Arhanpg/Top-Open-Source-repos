@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T07:09:04+00:00
+- Generated: 2026-12-27T23:22:09+00:00
 
 ## Project purpose
 
@@ -24,7 +24,7 @@ No separately supported feature list extracted.
 
 - Languages: TypeScript, Shell, JavaScript, Makefile, Python
 - Frameworks/libraries: Unknown / not established
-- Dependency names: @aws-quickstart/eks-blueprints, @kubecost/kubecost-eks-blueprints-addon, @types/jest, @types/node, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, aws-cdk, aws-cdk-lib, aws-sdk, constructs, copyfiles, eks-blueprints-cdk-kubeflow-ext, eslint, jest, source-map-support, ts-jest, ts-node, typescript
+- Dependency names: @aws-quickstart/eks-blueprints, @aws-sdk/client-ssm, @types/jest, @types/node, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, aws-cdk, aws-cdk-lib, constructs, eslint, jest, source-map-support, ts-jest, ts-node, typescript
 - Build/package tools: npm-compatible manifest
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
@@ -47,11 +47,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: lib
 ## Evidence and provenance
 
 - README: https://github.com/aws-observability/cdk-aws-observability-accelerator/blob/main/README.md
-- README SHA: e3d3c74d36349af6e82790f57ac462a9ddea0f9f
+- README SHA: 89374b53331f99034c88d3d99dfeb46f71169d76
 - Manifests: Makefile, package.json
 - Sampled source files: lib/existing-eks-awsnative-observability-pattern/index.ts, lib/existing-eks-mixed-observability-pattern/index.ts, lib/existing-eks-opensource-observability-pattern/index.ts, lib/multi-acc-new-eks-mixed-observability-pattern/index.ts
 - Git tree state: captured
-- Evidence fingerprint: a1c87a357caac665be79ac3f975c0d32ec6998e33cdc72d8672580af72f59630
+- Evidence fingerprint: 41c051a1c7eaa6905c561dff9d4bca5f56bb085df351e93da10684cd512ce1b5
 
 ## Unverified / unknown
 

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T12:05:17+00:00
+- Captured: 2026-12-27T22:22:50+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,10 +76,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: CC-BY-4.0
-- Stars at capture: 19
+- Stars at capture: 22
 - Forks at capture: 2
-- Last updated: 2026-12-03T19:26:01Z
-- Last pushed: 2026-12-03T03:06:37Z
+- Last updated: 2026-12-17T22:37:33Z
+- Last pushed: 2026-12-25T00:08:54Z
 - Topics: aws, aws-security
 
 ## Required manual review

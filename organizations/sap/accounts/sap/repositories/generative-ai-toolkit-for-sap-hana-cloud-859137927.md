@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T21:29:00+00:00
+- Captured: 2026-12-27T19:00:18+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -96,7 +96,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 31
 - Forks at capture: 11
 - Last updated: 2026-11-07T23:34:32Z
-- Last pushed: 2026-11-20T09:29:00Z
+- Last pushed: 2026-12-22T02:33:45Z
 - Topics: generative-ai-hub-sdk, hana-ml, langchain, sap-hana
 
 ## Required manual review

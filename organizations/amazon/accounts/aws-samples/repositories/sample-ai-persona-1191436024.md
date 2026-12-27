@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T12:25:14+00:00
+- Captured: 2026-12-27T18:58:50+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,10 +64,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 6,886,975 |
-| HTML | 837,130 |
+| Python | 6,932,384 |
+| HTML | 840,924 |
 | TypeScript | 490,951 |
-| JavaScript | 117,006 |
+| JavaScript | 118,434 |
 | Shell | 74,639 |
 | CSS | 18,387 |
 | Dockerfile | 2,060 |
@@ -93,7 +93,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 27
 - Forks at capture: 8
 - Last updated: 2026-12-02T07:19:55Z
-- Last pushed: 2026-12-17T01:52:52Z
+- Last pushed: 2026-12-27T04:54:28Z
 - Topics: amazon-bedrock, aws
 
 ## Required manual review

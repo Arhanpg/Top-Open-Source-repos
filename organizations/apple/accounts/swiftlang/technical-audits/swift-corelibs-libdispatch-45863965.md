@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T03:58:45+00:00
+- Generated: 2026-12-27T23:22:49+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, dispatch/CMakeLists.txt, man/CMakeLists.txt, os/CMakeLists.txt, private/CMakeLists.txt, src/CMakeLists.txt
 - Sampled source files: src/allocator.c, src/allocator_internal.h, src/apply.c, src/benchmark.c
 - Git tree state: captured
-- Evidence fingerprint: 07134395529d530e6ae99e3d3159ca57a1761be8ab494964382c7d7dc44052c6
+- Evidence fingerprint: 1b799d5df752a82046cab39550d5411ea9097088d1f6121b8c0229e0fd266ae4
 
 ## Unverified / unknown
 

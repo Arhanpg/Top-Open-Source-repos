@@ -6,8 +6,8 @@
 - Repository: [google/cameratrapai](https://github.com/google/cameratrapai)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/cameratrapai/blob/main/README.md)
-- README blob SHA: 1461a469c64a73bc0946b545cb34f1899290a8d1
-- README bytes captured: 30511
+- README blob SHA: 468730c8df774d673d665167be65e87c54c1ed59
+- README bytes captured: 31586
 - README truncated at capture limit: False
 - Repository ID: 853459855
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T00:53:33+00:00
+- Captured: 2026-12-27T22:09:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,14 +75,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 437,213 |
-| Jupyter Notebook | 14,830 |
+| Python | 504,446 |
+| Jupyter Notebook | 13,597 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pyproject.toml (capture: captured) — dependency clues: absl-py, black, cloudpathlib, fastapi, huggingface_hub, humanfriendly, ipykernel, isort, kagglehub, litserve, matplotlib, numpy, onnx2torch, pandas, pillow, pylint, pymarkdownlnt, pyright, pytest, pytest-custom_exit_code
+- pyproject.toml (capture: captured) — dependency clues: absl-py, black, cloudpathlib, fastapi, huggingface_hub, humanfriendly, ipykernel, isort, kagglehub, litserve, matplotlib, megadetector-yolov5, numpy, onnx2torch, pandas, pillow, pylint, pymarkdownlnt, pyright, pytest
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -94,9 +94,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 603
-- Forks at capture: 75
-- Last updated: 2026-12-16T15:51:53Z
-- Last pushed: 2026-12-18T15:41:49Z
+- Forks at capture: 76
+- Last updated: 2026-12-27T03:49:06Z
+- Last pushed: 2026-12-27T00:45:59Z
 - Topics: Not supplied
 
 ## Required manual review

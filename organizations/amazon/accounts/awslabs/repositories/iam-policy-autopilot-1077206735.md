@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T20:32:28+00:00
+- Captured: 2026-12-27T19:44:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -86,7 +86,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 |---|---:|
 | Rust | 2,978,074 |
 | Python | 35,302 |
-| Shell | 31,304 |
+| Shell | 31,242 |
 | Go | 29,979 |
 | TypeScript | 14,895 |
 | JavaScript | 7,436 |
@@ -113,10 +113,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 510
-- Forks at capture: 64
-- Last updated: 2026-12-16T10:04:37Z
-- Last pushed: 2026-12-20T01:35:00Z
+- Stars at capture: 512
+- Forks at capture: 65
+- Last updated: 2026-12-25T05:45:22Z
+- Last pushed: 2026-12-27T01:57:49Z
 - Topics: aws, aws-iam, aws-iam-policies, aws-security, cli, cloud-security, code-analysis, iam, iam-policy, mcp, mcp-server, policy-generation, policy-generator, static-code-analysis
 
 ## Required manual review

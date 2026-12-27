@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T03:24:31+00:00
+- Captured: 2026-12-27T20:06:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -83,9 +83,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 1612
-- Forks at capture: 299
-- Last updated: 2026-12-16T23:26:37Z
-- Last pushed: 2026-12-17T21:24:17Z
+- Forks at capture: 301
+- Last updated: 2026-12-21T22:08:53Z
+- Last pushed: 2026-12-26T14:45:36Z
 - Topics: http, openapi
 
 ## Required manual review

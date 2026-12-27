@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T22:21:15+00:00
+- Captured: 2026-12-27T22:39:55+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -85,7 +85,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 3
 - Forks at capture: 1
 - Last updated: 2026-12-08T23:42:00Z
-- Last pushed: 2026-12-17T20:14:33Z
+- Last pushed: 2026-12-24T20:14:15Z
 - Topics: agent-skills, bedrock, fde, fde-enablement
 
 ## Required manual review

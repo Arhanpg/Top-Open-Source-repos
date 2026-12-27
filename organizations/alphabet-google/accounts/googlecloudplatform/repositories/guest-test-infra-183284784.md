@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T21:36:04+00:00
+- Captured: 2026-12-27T20:54:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,7 +76,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 46
 - Forks at capture: 55
 - Last updated: 2026-11-11T23:57:34Z
-- Last pushed: 2026-12-16T18:00:25Z
+- Last pushed: 2026-12-24T12:08:48Z
 - Topics: prow, test-infrastructure
 
 ## Required manual review

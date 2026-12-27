@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T07:40:00+00:00
+- Captured: 2026-12-27T20:53:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -105,7 +105,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 3
 - Forks at capture: 1
 - Last updated: 2026-10-01T12:48:56Z
-- Last pushed: 2026-12-10T14:34:31Z
+- Last pushed: 2026-12-23T17:58:36Z
 - Topics: automation, build, process, sap, sbpa
 
 ## Required manual review

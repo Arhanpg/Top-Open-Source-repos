@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T06:28:48+00:00
+- Captured: 2026-12-27T19:07:42+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -105,7 +105,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 393
 - Forks at capture: 89
 - Last updated: 2026-12-12T17:13:30Z
-- Last pushed: 2026-12-09T23:04:26Z
+- Last pushed: 2026-12-22T17:10:05Z
 - Topics: aws-ecs, aws-elastic-beanstalk, aws-lambda
 
 ## Required manual review

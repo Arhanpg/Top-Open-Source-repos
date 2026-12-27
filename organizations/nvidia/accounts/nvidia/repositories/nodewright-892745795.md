@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T01:08:06+00:00
+- Captured: 2026-12-27T21:45:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,8 +88,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 3,403,085 |
-| Shell | 162,425 |
+| Go | 3,407,724 |
+| Shell | 163,819 |
 | JavaScript | 104,631 |
 | Makefile | 69,685 |
 | Python | 37,193 |
@@ -117,9 +117,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 79
-- Forks at capture: 51
+- Forks at capture: 50
 - Last updated: 2026-12-15T02:33:34Z
-- Last pushed: 2026-12-19T02:51:24Z
+- Last pushed: 2026-12-25T05:08:15Z
 - Topics: kubernetes, linux, os, package-manager
 
 ## Required manual review

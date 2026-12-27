@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T23:52:46+00:00
+- Captured: 2026-12-27T22:05:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -71,9 +71,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 750
-- Forks at capture: 578
+- Forks at capture: 579
 - Last updated: 2026-12-19T20:44:35Z
-- Last pushed: 2026-12-19T08:06:43Z
+- Last pushed: 2026-12-25T18:18:58Z
 - Topics: avm, azure-verified-modules, bicep, iac, infrastructure-as-code
 
 ## Required manual review

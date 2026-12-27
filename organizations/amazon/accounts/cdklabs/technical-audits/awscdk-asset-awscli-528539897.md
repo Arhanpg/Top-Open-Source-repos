@@ -6,7 +6,7 @@
 - Default branch: awscli-v1/main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T22:46:45+00:00
+- Generated: 2026-12-27T23:04:21+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, layer/Dockerfile, layer/requirements.txt
 - Sampled source files: src/index.ts, src/awscli-asset.ts, .projenrc.ts, layer/build.sh
 - Git tree state: captured
-- Evidence fingerprint: 603523a5ba2aa721cedda4d17678009e1109dd933901b5a499fab52bd5589b32
+- Evidence fingerprint: 048d04a7a95d2b8920672ab55d184d288c48020acfdd4a8415d32fb0697a03a3
 
 ## Unverified / unknown
 

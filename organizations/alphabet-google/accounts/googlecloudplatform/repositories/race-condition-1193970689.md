@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T00:08:58+00:00
+- Captured: 2026-12-27T22:01:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -85,8 +85,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Python | 2,401,313 |
-| TypeScript | 882,329 |
-| Go | 498,540 |
+| TypeScript | 882,874 |
+| Go | 498,525 |
 | HCL | 168,671 |
 | SCSS | 117,544 |
 | HTML | 77,934 |
@@ -118,10 +118,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 252
-- Forks at capture: 90
-- Last updated: 2026-12-16T06:34:20Z
-- Last pushed: 2026-12-14T07:10:56Z
+- Stars at capture: 253
+- Forks at capture: 92
+- Last updated: 2026-12-21T12:55:27Z
+- Last pushed: 2026-12-21T07:22:25Z
 - Topics: agent-development-kit, ai-agents, angular, cloud-run, gemini, golang, google-cloud, multi-agent-systems, python, reference-architecture, threejs
 
 ## Required manual review

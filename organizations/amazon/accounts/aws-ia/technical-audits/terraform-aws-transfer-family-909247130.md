@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T21:44:00+00:00
+- Generated: 2026-12-27T23:13:36+00:00
 
 ## Project purpose
 
@@ -70,7 +70,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: .co
 - Manifests: .project_automation/functional_tests/Dockerfile, .project_automation/publication/Dockerfile, .project_automation/static_tests/Dockerfile, examples/sftp-automated-workflows-agentcore/agent-source-code/classification_agent/requirements.txt, examples/sftp-automated-workflows-agentcore/agent-source-code/damage_assessment_agent/requirements.txt, examples/sftp-automated-workflows-agentcore/agent-source-code/document_extraction_agent/requirements.txt
 - Sampled source files: .config/functional_tests/post-entrypoint-helpers.sh, .config/functional_tests/pre-entrypoint-helpers.sh, .config/static_tests/post-entrypoint-helpers.sh, .config/static_tests/pre-entrypoint-helpers.sh
 - Git tree state: captured
-- Evidence fingerprint: 60b599dc7dadc5f2bf339c709359b64c1d549410e30fe08305069137fbcdd3fb
+- Evidence fingerprint: aea323b9226e21249b5839afb8f1096e9b612f8d6f0f75a823f440f02b6784f1
 
 ## Unverified / unknown
 

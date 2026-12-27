@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T23:55:10+00:00
+- Captured: 2026-12-27T22:12:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -47,7 +47,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 26,580,866 |
+| Python | 26,622,337 |
 | Jupyter Notebook | 1,871,625 |
 | Dockerfile | 2,891 |
 | Shell | 1,385 |
@@ -74,10 +74,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 2272
-- Forks at capture: 1348
-- Last updated: 2026-12-16T21:16:42Z
-- Last pushed: 2026-12-20T00:18:37Z
+- Stars at capture: 2275
+- Forks at capture: 1354
+- Last updated: 2026-12-27T01:03:39Z
+- Last pushed: 2026-12-25T10:06:54Z
 - Topics: aws, huggingface, machine-learning, mxnet, python, pytorch, sagemaker, tensorflow
 
 ## Required manual review

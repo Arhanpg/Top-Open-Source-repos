@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/nccl-extensions](https://github.com/NVIDIA/nccl-extensions)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/nccl-extensions/blob/main/README.md)
-- README blob SHA: 22283c1c858ad183ac6ebd1404493766dcf8ffbe
-- README bytes captured: 5055
+- README blob SHA: eaa60ea0c40774ffd6f616d1832ad53f4a16049d
+- README bytes captured: 5486
 - README truncated at capture limit: False
 - Repository ID: 1292550079
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T00:52:22+00:00
+- Captured: 2026-12-27T21:29:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,14 +60,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Cuda | 5,851,406 |
-| C++ | 1,980,237 |
-| Python | 834,964 |
-| Cython | 411,870 |
-| C | 261,800 |
-| Makefile | 79,388 |
-| Shell | 58,003 |
-| CMake | 50,359 |
+| Cuda | 5,945,503 |
+| C++ | 2,099,402 |
+| Python | 878,097 |
+| Cython | 444,606 |
+| C | 263,744 |
+| Makefile | 81,344 |
+| Shell | 59,082 |
+| CMake | 50,419 |
 
 ## Build and dependency manifest paths
 
@@ -89,10 +89,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 91
+- Stars at capture: 94
 - Forks at capture: 38
-- Last updated: 2026-12-19T22:18:41Z
-- Last pushed: 2026-12-20T06:04:23Z
+- Last updated: 2026-12-22T08:43:16Z
+- Last pushed: 2026-12-23T00:24:26Z
 - Topics: Not supplied
 
 ## Required manual review

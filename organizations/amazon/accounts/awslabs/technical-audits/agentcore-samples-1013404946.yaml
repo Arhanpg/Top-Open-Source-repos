@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-21T03:43:24+00:00'
-evidence_fingerprint: 6caef9c8e23ad443d81f700bfda37303fa5ae047ece892715d6f80f61b532359
+generated_at: '2026-12-27T23:14:01+00:00'
+evidence_fingerprint: 06f9e877eba132c8ddaf96bca2687a4fd8fcc787cf1edd3e68a29f6485a0fcf2
 repository_metadata:
   company: Amazon
   account: awslabs
@@ -15,11 +15,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-18T07:23:20Z'
-  stars: 3596
+  pushed_at: '2026-12-24T01:34:56Z'
+  stars: 3608
   readme_url: https://github.com/awslabs/agentcore-samples/blob/main/README.md
   readme_path: README.md
-  readme_sha: 083cd5ac82e19b7c7b8423bb2bb25971e31fd7b5
+  readme_sha: 06b40c49d886d85548bd6c4372a267185c8a2904
   manifest_paths:
   - pyproject.toml
   - requirements.txt
@@ -34,7 +34,7 @@ repository_metadata:
   - 01-features/02-host-your-agent/01-runtime/03-advanced/12-egress-coding-execution/broker/src/main.py
   repository_tree:
     status: captured
-    sha: 6dbf76333fc58c04e6ca03e435d918da8a5a4392
+    sha: 295d581ad2dc3443f21f6eec8a425f17e3c62693
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -45,35 +45,35 @@ analysis:
   - name: '**Runtime** — Secure, serverless runtime for deploying agents and tools at scale'
     description: '**Runtime** — Secure, serverless runtime for deploying agents and tools at scale'
     evidence:
-    - README.md#🧩 features/
+    - README.md#🧩 01-features/
   - name: '**Gateway** — Convert APIs, Lambda functions, and services into MCP-compatible tools'
     description: '**Gateway** — Convert APIs, Lambda functions, and services into MCP-compatible tools'
     evidence:
-    - README.md#🧩 features/
+    - README.md#🧩 01-features/
   - name: '**Identity** — Agent identity and access management across AWS and third-party apps'
     description: '**Identity** — Agent identity and access management across AWS and third-party apps'
     evidence:
-    - README.md#🧩 features/
+    - README.md#🧩 01-features/
   - name: '**Memory** — Managed memory infrastructure for personalized agent experiences'
     description: '**Memory** — Managed memory infrastructure for personalized agent experiences'
     evidence:
-    - README.md#🧩 features/
+    - README.md#🧩 01-features/
   - name: '**Tools** — Built-in Code Interpreter, Browser Tool, Web Search Tool'
     description: '**Tools** — Built-in Code Interpreter, Browser Tool, Web Search Tool'
     evidence:
-    - README.md#🧩 features/
+    - README.md#🧩 01-features/
   - name: '**Observability** — Trace, debug, and monitor agent performance with OpenTelemetry'
     description: '**Observability** — Trace, debug, and monitor agent performance with OpenTelemetry'
     evidence:
-    - README.md#🧩 features/
+    - README.md#🧩 01-features/
   - name: '**Evaluation** — Built-in and custom evaluators for on-demand and online evaluation'
     description: '**Evaluation** — Built-in and custom evaluators for on-demand and online evaluation'
     evidence:
-    - README.md#🧩 features/
+    - README.md#🧩 01-features/
   - name: '**Policy** — Fine-grained access control with Cedar policies'
     description: '**Policy** — Fine-grained access control with Cedar policies'
     evidence:
-    - README.md#🧩 features/
+    - README.md#🧩 01-features/
   technology_stack:
     languages:
     - Python
@@ -134,7 +134,7 @@ evidence_sources:
 - type: README
   url: https://github.com/awslabs/agentcore-samples/blob/main/README.md
   path: README.md
-  blob_sha: 083cd5ac82e19b7c7b8423bb2bb25971e31fd7b5
+  blob_sha: 06b40c49d886d85548bd6c4372a267185c8a2904
   retrieved: true
 - type: manifest
   path: pyproject.toml
@@ -162,15 +162,15 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Python: 17594797
+    Python: 17600436
     TypeScript: 3204423
-    Shell: 1233539
+    Shell: 1233545
     JavaScript: 549796
     HTML: 477666
     HCL: 298374
     Jupyter Notebook: 276131
     CSS: 190761
-    Dockerfile: 79873
+    Dockerfile: 81102
     Java: 25659
     Makefile: 20651
     Cedar: 19953
@@ -182,7 +182,7 @@ evidence_sources:
     Batchfile: 437
 - type: Git tree
   status: captured
-  sha: 6dbf76333fc58c04e6ca03e435d918da8a5a4392
+  sha: 295d581ad2dc3443f21f6eec8a425f17e3c62693
   truncated: false
 - type: source_file
   path: 00-getting-started/app/agent/main.py

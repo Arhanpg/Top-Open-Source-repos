@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T03:32:09+00:00
+- Captured: 2026-12-27T21:07:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,9 +52,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 9,909,968 |
+| Python | 9,970,351 |
 | HTML | 462,054 |
-| JavaScript | 308,815 |
+| JavaScript | 311,406 |
 | CSS | 34,627 |
 | Shell | 15,216 |
 
@@ -76,10 +76,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 15187
-- Forks at capture: 1269
-- Last updated: 2026-12-20T03:06:54Z
-- Last pushed: 2026-12-20T01:14:42Z
+- Stars at capture: 15208
+- Forks at capture: 1276
+- Last updated: 2026-12-27T05:18:01Z
+- Last pushed: 2026-12-26T01:00:28Z
 - Topics: chromium, firefox, playwright, webkit
 
 ## Required manual review

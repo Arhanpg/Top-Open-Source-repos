@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T20:07:27+00:00
+- Captured: 2026-12-27T20:12:25+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,7 +68,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,021,442 |
+| Python | 1,068,104 |
 | Shell | 953 |
 
 ## Build and dependency manifest paths
@@ -87,9 +87,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 13
-- Forks at capture: 2
+- Forks at capture: 4
 - Last updated: 2026-12-17T09:08:16Z
-- Last pushed: 2026-12-18T07:00:19Z
+- Last pushed: 2026-12-24T01:14:12Z
 - Topics: a2a, agents, ai, ai-safety, ai-security, guardrails, input-sanitization, llm, pii, prompt-injection, python
 
 ## Required manual review

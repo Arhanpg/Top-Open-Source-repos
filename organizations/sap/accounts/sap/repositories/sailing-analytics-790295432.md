@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T20:43:29+00:00
+- Captured: 2026-12-27T20:48:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,13 +73,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Java | 45,372,157 |
-| JavaScript | 9,362,628 |
+| JavaScript | 9,392,976 |
 | HTML | 1,718,634 |
 | Objective-C | 1,301,114 |
-| Shell | 777,748 |
+| Shell | 778,424 |
 | Swift | 385,871 |
 | CSS | 262,356 |
-| Python | 117,279 |
+| Python | 128,509 |
 | Go | 94,974 |
 | Jupyter Notebook | 60,828 |
 | Mustache | 28,546 |
@@ -115,7 +115,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 39
 - Forks at capture: 18
 - Last updated: 2026-12-16T19:30:09Z
-- Last pushed: 2026-12-19T02:00:55Z
+- Last pushed: 2026-12-26T22:19:04Z
 - Topics: analytics, android, gwt, java, osgi, sailing, sap, web
 
 ## Required manual review

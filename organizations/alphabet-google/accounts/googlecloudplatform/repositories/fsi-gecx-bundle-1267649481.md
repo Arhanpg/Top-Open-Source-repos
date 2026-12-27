@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T20:27:52+00:00
+- Captured: 2026-12-27T20:11:02+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -114,7 +114,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 5
 - Forks at capture: 4
 - Last updated: 2026-11-10T01:22:11Z
-- Last pushed: 2026-12-17T16:44:19Z
+- Last pushed: 2026-12-26T19:12:16Z
 - Topics: agent-search, banking, bigquery, cx-agent-studio, document-ai, gcp, gecx, gemini-enterprise, vertex-ai-search
 
 ## Required manual review

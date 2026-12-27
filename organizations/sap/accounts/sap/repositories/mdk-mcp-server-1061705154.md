@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T19:47:27+00:00
+- Captured: 2026-12-27T19:51:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -111,9 +111,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 39
-- Forks at capture: 10
+- Forks at capture: 9
 - Last updated: 2026-12-15T13:44:31Z
-- Last pushed: 2026-12-18T10:14:29Z
+- Last pushed: 2026-12-25T10:37:53Z
 - Topics: ai, mcp, nodejs, sap-btp, sap-mdk
 
 ## Required manual review

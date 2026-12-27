@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T03:49:18+00:00
+- Generated: 2026-12-27T23:20:50+00:00
 
 ## Project purpose
 
@@ -43,20 +43,23 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: cap
 
 ## Limitations and caveats
 
+- Security & Sample Scope: This repository is a **learning and showcase sample**, not a production security baseline:
+- Security & Sample Scope: * **Domain services are intentionally public:** The Star Wars OData/REST/GraphQL services (StarWarsFilm, StarWarsPeople, StarWarsPlanet, StarWarsSpecies, StarWarsStarship, StarWarsVehicle, StarWarsShow, StarWarsEpisode) use @requires: 'any' in cap/srv/services-auth.cds so learners can explore every protocol and Fiori preview out of the box without 
+- Security & Sample Scope: * **DataService (/-data) requires admin by default:** Because DataService (which backs the custom /viewer browser) can read every persisted database table directly—bypassing service-layer authorization, including internal tables such as the outbox and change log—it defaults to @requires: 'admin' in cap/srv/services-auth.cds. Locally, log in as CAP'
+- Security & Sample Scope: * **Opt-in open mode for local demos:** If you want zero-login access to /viewer during a local demo or workshop, activate the open-viewer profile:
 - Known Issues: If you receive an error like the following when running the convertData script
 - Known Issues: [Error: SQLITE_BUSY: database is locked] {
 - Known Issues: query: 'DELETE FROM star_wars_People'
 - Known Issues: This is caused by the parallel nature of the loading of the data in SQLite. The default script with its parallel loading works fine when you use HANA as the target persistence. However if you are using SQLite for your tempoary testing persistence, then you can use the alternative convertDataLite script instead.
-- Known Issues: **Note**: due to some strange circumstances in the latest versions of CAP it seems the /gen/srv folder is getting cleared after any deployment to HANA. Therefore just execute a cds build or npm run build after any deployment to restore the /gen folder until we find the root cause of this issue.
 
 ## Evidence and provenance
 
 - README: https://github.com/SAP-samples/cloud-cap-hana-swapi/blob/main/README.md
-- README SHA: 7cb4a30108859a340e603f99aeb13d2de871bfe4
+- README SHA: 56c1a0b22e8a852cf3cfaa4460a48d24c7798026
 - Manifests: .devcontainer/Dockerfile, cap/package.json, site/package.json, cap/apis/package.json, scripts/scraper/package.json, cap/app/galaxy/package.json
 - Sampled source files: cap/app/viewer/app.js, cap/@cds-models/_/index.js, cap/@cds-models/_/index.ts, cap/@cds-models/AICore/index.js
 - Git tree state: captured
-- Evidence fingerprint: 5087540738a3363b77491571456b4a11c399473aca2a9b9dd10ff9fb5c534c8e
+- Evidence fingerprint: 19d000e043248cefb900449517f13a2d730b6d7081e46a48ef7da7ffc61df60a
 
 ## Unverified / unknown
 

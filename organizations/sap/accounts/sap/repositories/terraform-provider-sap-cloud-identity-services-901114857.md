@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T21:14:27+00:00
+- Captured: 2026-12-27T21:18:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -85,9 +85,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 11
-- Forks at capture: 8
+- Forks at capture: 7
 - Last updated: 2026-12-08T10:32:55Z
-- Last pushed: 2026-12-18T08:54:54Z
+- Last pushed: 2026-12-24T05:08:01Z
 - Topics: authentication, authorization, automation, cloud-identity, cloud-native, sap, security, terraform
 
 ## Required manual review

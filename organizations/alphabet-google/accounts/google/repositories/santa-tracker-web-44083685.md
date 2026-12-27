@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T20:23:41+00:00
+- Captured: 2026-12-27T19:11:50+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -62,9 +62,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 4,490,085 |
+| JavaScript | 4,492,632 |
 | HTML | 1,617,483 |
-| SCSS | 1,125,160 |
+| SCSS | 1,125,132 |
 | CSS | 24,681 |
 | Shell | 2,346 |
 | Go | 1,265 |
@@ -86,10 +86,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 678
-- Forks at capture: 191
-- Last updated: 2026-12-17T04:32:18Z
-- Last pushed: 2026-12-19T23:45:34Z
+- Stars at capture: 690
+- Forks at capture: 199
+- Last updated: 2026-12-26T18:28:07Z
+- Last pushed: 2026-12-23T22:13:16Z
 - Topics: hohoho, javascript, santa, santatracker
 
 ## Required manual review

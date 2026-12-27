@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-03T14:23:40+00:00
+- Generated: 2026-12-27T23:14:25+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, Makefile, pyproject.toml, benchmarks/pyproject.toml, docs/Makefile
 - Sampled source files: publications/pfl/fedml/cifar10/main.py, publications/pfl/flower/cifar10/main.py, publications/pfl/tff/cifar10/main.py
 - Git tree state: captured
-- Evidence fingerprint: e74f87159467d9efff47c3a9bed506d8b0a3866b3af36050e31a5db2e68ef867
+- Evidence fingerprint: 1716c9b9f0f827f311cb13c7b7aed2c02b8dc750b21689c053c52ca5c3f40f96
 
 ## Unverified / unknown
 

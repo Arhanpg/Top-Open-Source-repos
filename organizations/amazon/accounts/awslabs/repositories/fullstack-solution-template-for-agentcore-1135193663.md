@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T20:18:28+00:00
+- Captured: 2026-12-27T19:36:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -94,10 +94,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 615
+- Stars at capture: 617
 - Forks at capture: 198
-- Last updated: 2026-12-19T23:36:06Z
-- Last pushed: 2026-12-16T21:22:00Z
+- Last updated: 2026-12-27T02:28:35Z
+- Last pushed: 2026-12-23T12:31:03Z
 - Topics: agent, agentcore, agentic-ai, ai, artificial-intelligence, aws, cdk, full-stack, fullstack, infrastructure-as-code, react, runtime, template
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T21:25:04+00:00
+- Captured: 2026-12-27T19:29:02+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -69,10 +69,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 4,481,512 |
+| Go | 4,492,108 |
 | Shell | 112,853 |
 | Makefile | 29,927 |
-| Dockerfile | 16,366 |
+| Dockerfile | 19,441 |
 | Starlark | 5,031 |
 | Go Template | 3,108 |
 
@@ -96,10 +96,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 101
-- Forks at capture: 50
-- Last updated: 2026-12-11T03:37:00Z
-- Last pushed: 2026-12-18T18:52:59Z
+- Stars at capture: 102
+- Forks at capture: 49
+- Last updated: 2026-12-25T02:35:29Z
+- Last pushed: 2026-12-21T19:24:30Z
 - Topics: accelerators, gpu, kubernetes, performance
 
 ## Required manual review

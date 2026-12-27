@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T00:02:22+00:00
+- Captured: 2026-12-27T22:55:23+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -82,7 +82,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 20
 - Forks at capture: 10
 - Last updated: 2026-10-25T22:20:35Z
-- Last pushed: 2026-12-16T23:21:43Z
+- Last pushed: 2026-12-27T07:32:22Z
 - Topics: aws, cognito, mcp, remote-mcp-server
 
 ## Required manual review

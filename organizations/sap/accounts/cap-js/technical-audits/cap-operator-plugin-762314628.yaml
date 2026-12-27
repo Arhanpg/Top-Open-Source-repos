@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-15T09:32:51+00:00'
-evidence_fingerprint: a67f08af8217468d75d7da87a114c2f10cdb06461d4d3bc5d55272324d80d00a
+generated_at: '2026-12-27T23:11:11+00:00'
+evidence_fingerprint: d5ea17fd5926279f6f4e54e22122d5ed11a3b2d92d59cd703a106c64e4da091b
 repository_metadata:
   company: SAP
   account: cap-js
@@ -15,11 +15,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-08T13:26:15Z'
+  pushed_at: '2026-12-22T08:17:19Z'
   stars: 4
   readme_url: https://github.com/cap-js/cap-operator-plugin/blob/main/README.md
   readme_path: README.md
-  readme_sha: 19ae47ddb0ab03815d27dbdfe64b5de203e2c6f2
+  readme_sha: 24fc1e2ed0c73169b1238f7691e384977715607f
   manifest_paths:
   - package.json
   - hack/go.mod
@@ -30,7 +30,7 @@ repository_metadata:
   - lib/util.js
   repository_tree:
     status: captured
-    sha: 0de7835b5e63a27eb58c40205445eecf0f580fc3
+    sha: 2c2c18e116a6ec5c4126ce22b0baa687bacb1848
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -85,6 +85,8 @@ analysis:
     - github.com/modern-go/concurrent
     - github.com/modern-go/reflect2
     - github.com/munnerz/goautoneg
+    - github.com/pandatix/go-abnf
+    - github.com/pb33f/go-yaml
     - github.com/pb33f/ordered-map/v2
     - github.com/pmezard/go-difflib
     - github.com/prometheus/client_golang
@@ -96,7 +98,6 @@ analysis:
     - github.com/x448/float16
     - go.yaml.in/yaml/v2
     - go.yaml.in/yaml/v3
-    - go.yaml.in/yaml/v4
     - golang.org/x/net
     - golang.org/x/oauth2
     - golang.org/x/sync
@@ -143,29 +144,29 @@ evidence_sources:
 - type: README
   url: https://github.com/cap-js/cap-operator-plugin/blob/main/README.md
   path: README.md
-  blob_sha: 19ae47ddb0ab03815d27dbdfe64b5de203e2c6f2
+  blob_sha: 24fc1e2ed0c73169b1238f7691e384977715607f
   retrieved: true
 - type: manifest
   path: package.json
-  blob_sha: d1d4b61507a016dabdc54da3725e1c006f6f1981
+  blob_sha: 2d20b6c8bdbc7502db4202ae928c45b3042826f3
   retrieved: true
 - type: manifest
   path: hack/go.mod
-  blob_sha: cb05d647e50b061281d4be31889542849d8d8622
+  blob_sha: 47a248c9d32895223752b19a215aed6ac772b1ab
   retrieved: true
 - type: GitHub Languages API
   values:
-    JavaScript: 138466
+    JavaScript: 141811
     Handlebars: 13524
     Go Template: 7584
-    Go: 7042
+    Go: 7146
 - type: Git tree
   status: captured
-  sha: 0de7835b5e63a27eb58c40205445eecf0f580fc3
+  sha: 2c2c18e116a6ec5c4126ce22b0baa687bacb1848
   truncated: false
 - type: source_file
   path: lib/add.js
-  blob_sha: 54d0d47bf41fbbafc6333e028f95ccbe865a7fed
+  blob_sha: 6425e418469a02445207abf8dd28d0af46ddbe24
   retrieved: true
 - type: source_file
   path: lib/build.js
@@ -177,5 +178,5 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: lib/util.js
-  blob_sha: 3bf4dd73ad0f4687c9f5c62a781a053b759fbd88
+  blob_sha: fc42691283d7117453af67a579f10b9b71a8216a
   retrieved: true

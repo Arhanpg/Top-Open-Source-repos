@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T04:45:25+00:00
+- Captured: 2026-12-27T22:08:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,9 +92,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 266
-- Forks at capture: 71
+- Forks at capture: 70
 - Last updated: 2026-10-26T09:02:37Z
-- Last pushed: 2026-12-10T18:12:26Z
+- Last pushed: 2026-12-21T16:42:20Z
 - Topics: csi, gcp, gcp-secret-manager, google-cloud-platform, kubernetes, secrets
 
 ## Required manual review

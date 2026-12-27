@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T20:19:40+00:00
+- Captured: 2026-12-27T19:09:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,9 +61,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 4,677,392 |
-| CMake | 297,167 |
-| Starlark | 192,004 |
+| C++ | 4,698,183 |
+| CMake | 297,770 |
+| Starlark | 191,889 |
 | C | 129,286 |
 | Shell | 9,348 |
 | Assembly | 8,271 |
@@ -90,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1781
-- Forks at capture: 204
-- Last updated: 2026-12-16T17:29:25Z
-- Last pushed: 2026-12-16T14:57:55Z
+- Stars at capture: 1783
+- Forks at capture: 205
+- Last updated: 2026-12-24T08:16:15Z
+- Last pushed: 2026-12-23T14:40:06Z
 - Topics: apache-license-2, cplusplus, cplusplus-17, sandbox, sandboxing, sapi, security, security-hardening
 
 ## Required manual review

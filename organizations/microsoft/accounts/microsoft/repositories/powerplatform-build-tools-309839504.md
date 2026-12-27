@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T03:37:33+00:00
+- Captured: 2026-12-27T21:48:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -82,7 +82,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 314
 - Forks at capture: 71
 - Last updated: 2026-12-08T23:20:20Z
-- Last pushed: 2026-12-15T23:51:19Z
+- Last pushed: 2026-12-22T17:02:51Z
 - Topics: azure-devops, azure-devops-extension, ci-cd, dataverse, powerplattform
 
 ## Required manual review

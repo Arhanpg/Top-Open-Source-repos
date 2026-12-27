@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T00:40:58+00:00
+- Captured: 2026-12-27T21:14:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,8 +60,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 46,453,230 |
-| Shell | 157,426 |
+| Python | 47,485,436 |
+| Shell | 157,418 |
 | Standard ML | 41,341 |
 | C++ | 35,692 |
 | Jinja | 6,801 |
@@ -89,10 +89,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 18822
-- Forks at capture: 4893
-- Last updated: 2026-12-20T04:58:20Z
-- Last pushed: 2026-12-20T06:02:57Z
+- Stars at capture: 18895
+- Forks at capture: 4923
+- Last updated: 2026-12-27T06:34:33Z
+- Last pushed: 2026-12-27T07:14:31Z
 - Topics: distributed-training, generative-ai, large-language-models, mixture-of-experts, model-parallelism, multimodal, reinforcement-learning, transformers, vision-language-model
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T22:56:51+00:00
+- Generated: 2026-12-27T23:03:57+00:00
 
 ## Project purpose
 
@@ -51,7 +51,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: aws
 - Manifests: Dockerfile, package.json, aws-distro-opentelemetry-node-autoinstrumentation/package.json, cloudwatch-plugin-otel/package.json, docker-utils/package.json, lambda-layer/package.json
 - Sampled source files: aws-distro-opentelemetry-node-autoinstrumentation/src/dynamic-instrumentation/index.ts, aws-distro-opentelemetry-node-autoinstrumentation/src/serviceevents/collectors/index.ts, aws-distro-opentelemetry-node-autoinstrumentation/src/serviceevents/exporter/index.ts, aws-distro-opentelemetry-node-autoinstrumentation/src/serviceevents/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 4602e62319293a214c765597cce4904b1e3c82a4d1275a79b3237ba487a336b8
+- Evidence fingerprint: 2c1ff5818a510e215c95d83693b6e2e4c23ca862f703fed0df90967c4b433238
 
 ## Unverified / unknown
 

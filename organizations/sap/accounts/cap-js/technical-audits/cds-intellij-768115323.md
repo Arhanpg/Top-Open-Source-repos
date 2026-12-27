@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T23:04:20+00:00
+- Generated: 2026-12-27T23:24:01+00:00
 
 ## Project purpose
 
@@ -60,7 +60,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: build.gradle, lsp/package.json
 - Sampled source files: src/js/codestyle/patchJavaSrc.js, src/js/usersettings/patchUserSettingsJavaSrc.js, src/js/util/java.js, src/js/util/string.js
 - Git tree state: captured
-- Evidence fingerprint: 2e13ec65409eec993217c44b5e32ead47a065266ae2dc92eec2ff84d12355f1a
+- Evidence fingerprint: 1a5162f89c5f282a096e76eb78df75e70fdddda7db5ca4e4c62f950a4bd4c25d
 
 ## Unverified / unknown
 

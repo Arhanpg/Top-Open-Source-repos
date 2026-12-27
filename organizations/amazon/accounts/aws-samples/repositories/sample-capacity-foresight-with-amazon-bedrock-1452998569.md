@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-capacity-foresight-with-amazon-bedrock](https://github.com/aws-samples/sample-capacity-foresight-with-amazon-bedrock)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-capacity-foresight-with-amazon-bedrock/blob/main/README.md)
-- README blob SHA: 1d141206b243d174bf5368925f8c648f1920f9ff
-- README bytes captured: 18137
+- README blob SHA: 80391e7c3c8602b3ecb0964716d5bdc95248464c
+- README bytes captured: 18814
 - README truncated at capture limit: False
 - Repository ID: 1452998569
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T21:22:00+00:00
+- Captured: 2026-12-27T20:52:50+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,7 +72,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Python | 235,097 |
-| Shell | 8,277 |
+| Shell | 9,518 |
 
 ## Build and dependency manifest paths
 
@@ -92,7 +92,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-11-26T06:50:28Z
-- Last pushed: 2026-11-26T06:58:50Z
+- Last pushed: 2026-12-22T16:06:19Z
 - Topics: Not supplied
 
 ## Required manual review

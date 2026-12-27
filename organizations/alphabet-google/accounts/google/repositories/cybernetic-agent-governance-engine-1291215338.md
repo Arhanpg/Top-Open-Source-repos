@@ -6,7 +6,7 @@
 - Repository: [google/cybernetic-agent-governance-engine](https://github.com/google/cybernetic-agent-governance-engine)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/cybernetic-agent-governance-engine/blob/main/README.md)
-- README blob SHA: d03625b417bb29894fd992415fe60d10d55c7b60
+- README blob SHA: a37fb1db2442ea15b23249fec6d74050a5006bac
 - README bytes captured: 57479
 - README truncated at capture limit: False
 - Repository ID: 1291215338
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T01:15:27+00:00
+- Captured: 2026-12-27T22:29:20+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,10 +80,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 22,246,716 |
-| HCL | 1,289,118 |
-| Shell | 473,820 |
-| TLA | 58,788 |
+| Python | 22,525,180 |
+| HCL | 1,297,030 |
+| Shell | 491,627 |
+| TLA | 58,796 |
 | Dockerfile | 25,895 |
 | Open Policy Agent | 25,633 |
 | Makefile | 16,669 |
@@ -110,10 +110,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 69
-- Forks at capture: 24
-- Last updated: 2026-12-20T01:36:59Z
-- Last pushed: 2026-12-20T04:48:08Z
+- Stars at capture: 78
+- Forks at capture: 27
+- Last updated: 2026-12-27T05:55:56Z
+- Last pushed: 2026-12-26T23:09:49Z
 - Topics: Not supplied
 
 ## Required manual review

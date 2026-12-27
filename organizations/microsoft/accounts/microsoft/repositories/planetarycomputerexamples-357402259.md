@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T03:30:45+00:00
+- Captured: 2026-12-27T20:55:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -77,7 +77,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 469
 - Forks at capture: 229
 - Last updated: 2026-12-18T20:16:29Z
-- Last pushed: 2026-12-18T21:18:11Z
+- Last pushed: 2026-12-23T05:16:17Z
 - Topics: aiforearth
 
 ## Required manual review

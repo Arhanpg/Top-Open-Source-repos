@@ -6,8 +6,8 @@
 - Repository: [aws/deep-learning-containers](https://github.com/aws/deep-learning-containers)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/deep-learning-containers/blob/main/README.md)
-- README blob SHA: c24423d8c12a8c71d4a11ca1442ae07ab4e28861
-- README bytes captured: 18503
+- README blob SHA: 9d4402e6210edfc2eb012fd523141e224e32426d
+- README bytes captured: 17611
 - README truncated at capture limit: False
 - Repository ID: 234634164
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T21:53:52+00:00
+- Captured: 2026-12-27T21:21:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -65,9 +65,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,627,611 |
-| Shell | 448,793 |
-| Dockerfile | 166,367 |
+| Python | 1,626,013 |
+| Shell | 449,127 |
+| Dockerfile | 166,665 |
 | JavaScript | 8,358 |
 | Jinja | 625 |
 | C | 620 |
@@ -92,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 1214
-- Forks at capture: 586
-- Last updated: 2026-12-18T14:22:58Z
-- Last pushed: 2026-12-18T23:23:32Z
+- Stars at capture: 1216
+- Forks at capture: 570
+- Last updated: 2026-12-27T02:11:13Z
+- Last pushed: 2026-12-25T23:52:46Z
 - Topics: ai, aws, ml
 
 ## Required manual review

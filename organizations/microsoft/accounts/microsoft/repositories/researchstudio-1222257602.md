@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T15:33:22+00:00
+- Captured: 2026-12-27T22:36:19+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -62,7 +62,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 2,335,959 |
+| Python | 2,338,787 |
 | HTML | 842,744 |
 | Shell | 31,217 |
 | JavaScript | 20,427 |
@@ -86,10 +86,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 3934
-- Forks at capture: 235
-- Last updated: 2026-12-06T06:16:02Z
-- Last pushed: 2026-12-05T00:50:27Z
+- Stars at capture: 4100
+- Forks at capture: 244
+- Last updated: 2026-12-27T03:59:25Z
+- Last pushed: 2026-12-25T05:19:54Z
 - Topics: blog-generation, idea-generation, poster-generation, presentation, researchstudio-idea, researchstudio-reel, video-generation
 
 ## Required manual review

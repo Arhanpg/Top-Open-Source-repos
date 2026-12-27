@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T20:08:16+00:00
+- Captured: 2026-12-27T20:43:50+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -96,7 +96,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 2,508,618 |
+| TypeScript | 2,937,582 |
 | Python | 318,679 |
 | Shell | 24,750 |
 | JavaScript | 12,449 |
@@ -122,9 +122,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT-0
 - Stars at capture: 13
-- Forks at capture: 5
+- Forks at capture: 6
 - Last updated: 2026-10-28T23:57:59Z
-- Last pushed: 2026-12-19T20:26:00Z
+- Last pushed: 2026-12-23T18:40:08Z
 - Topics: amazon-bedrock, aws, aws-cdk, cloudscape, cost-management, finops, generative-ai, iam, sample, serverless, typescript
 
 ## Required manual review

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-27T13:21:56+00:00'
-evidence_fingerprint: 7923a632e4b01dce76ef1533429e2c7574e8ecf958fe6e17c994664a74100e8f
+generated_at: '2026-12-27T23:21:29+00:00'
+evidence_fingerprint: 86665ef74cf8f433377c20c526430ab0e9d578a2f11298e8dced4f000e6c7a77
 repository_metadata:
   company: Alphabet (Google)
   account: google
@@ -37,7 +37,13 @@ analysis:
   why_used: Copyright 2026 Google LLC
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Shell
+    - Rust
+    - Dockerfile
+    - HCL
+    - HTML
     frameworks_and_libraries: []
     dependencies:
     - carla
@@ -77,7 +83,13 @@ evidence_sources:
   blob_sha: 7933e85a663627181009e2d540ac80a67ae28833
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 256423
+    Shell: 73479
+    Rust: 24943
+    Dockerfile: 9797
+    HCL: 2793
+    HTML: 1801
 - type: Git tree
   status: captured
   sha: a2dee2b0af67f1cc9842a80c21ef23126532fdb6

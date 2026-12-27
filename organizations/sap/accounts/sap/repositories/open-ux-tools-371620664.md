@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T19:59:28+00:00
+- Captured: 2026-12-27T20:03:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,8 +73,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 24,859,278 |
-| JavaScript | 7,198,706 |
+| TypeScript | 24,875,114 |
+| JavaScript | 7,204,441 |
 | HTML | 287,225 |
 | CSS | 259,634 |
 | CAP CDS | 150,807 |
@@ -104,10 +104,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 164
+- Stars at capture: 166
 - Forks at capture: 74
-- Last updated: 2026-12-16T04:10:55Z
-- Last pushed: 2026-12-18T23:46:43Z
+- Last updated: 2026-12-24T10:57:46Z
+- Last pushed: 2026-12-25T02:30:57Z
 - Topics: fiori, fiori-elements, fiori-tools, ui5
 
 ## Required manual review

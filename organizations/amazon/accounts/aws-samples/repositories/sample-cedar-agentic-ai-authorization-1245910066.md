@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-cedar-agentic-ai-authorization](https://github.com/aws-samples/sample-cedar-agentic-ai-authorization)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-cedar-agentic-ai-authorization/blob/main/README.md)
-- README blob SHA: b316cfa410bd946ad96220dc1bfd9cc6230411b5
-- README bytes captured: 20673
+- README blob SHA: 8c10259f4c3fdd7280ab985ddd1c4cc0d13be4f5
+- README bytes captured: 21240
 - README truncated at capture limit: False
 - Repository ID: 1245910066
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T21:26:24+00:00
+- Captured: 2026-12-27T20:56:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,7 +88,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 553,479 |
+| Python | 556,746 |
+| Cedar | 6,886 |
 | Shell | 815 |
 
 ## Build and dependency manifest paths
@@ -110,7 +111,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 7
 - Forks at capture: 0
 - Last updated: 2026-11-30T13:23:29Z
-- Last pushed: 2026-07-03T13:54:05Z
+- Last pushed: 2026-12-23T01:35:41Z
 - Topics: Not supplied
 
 ## Required manual review

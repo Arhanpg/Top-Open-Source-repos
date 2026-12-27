@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T19:33:52+00:00
+- Captured: 2026-12-27T19:25:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,10 +52,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 869,407 |
-| PowerShell | 171,928 |
-| Python | 161,771 |
-| Shell | 105,150 |
+| Go | 873,002 |
+| PowerShell | 173,484 |
+| Python | 162,132 |
+| Shell | 109,619 |
 | Batchfile | 12,024 |
 | Dockerfile | 4,690 |
 | Go Template | 4,534 |
@@ -83,7 +83,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 219
 - Forks at capture: 168
 - Last updated: 2026-12-01T03:00:10Z
-- Last pushed: 2026-12-18T19:41:37Z
+- Last pushed: 2026-12-24T02:04:09Z
 - Topics: Not supplied
 
 ## Required manual review

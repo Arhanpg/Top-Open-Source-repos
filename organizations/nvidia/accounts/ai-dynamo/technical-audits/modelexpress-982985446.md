@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T22:53:30+00:00
+- Generated: 2026-12-27T23:10:32+00:00
 
 ## Project purpose
 
@@ -81,7 +81,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: mod
 - Manifests: Cargo.toml, .devcontainer/Dockerfile, ci/pyproject.toml, docker/Dockerfile, modelexpress_client/Cargo.toml, modelexpress_common/Cargo.toml
 - Sampled source files: modelexpress_client/src/lib.rs, modelexpress_common/src/lib.rs, modelexpress_server/src/lib.rs, modelexpress_server/src/main.rs
 - Git tree state: captured
-- Evidence fingerprint: 7a90eb26ca3f374d34421ad00f376cf3fb776a1d9c81e828a07556d0b8ece788
+- Evidence fingerprint: 4ac63e95d97f6729998d0e7c8f67918a2403975f6fce48ceb51918558fc0aa4a
 
 ## Unverified / unknown
 

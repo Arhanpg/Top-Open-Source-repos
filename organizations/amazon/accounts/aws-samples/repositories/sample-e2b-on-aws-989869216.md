@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-e2b-on-aws](https://github.com/aws-samples/sample-e2b-on-aws)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-e2b-on-aws/blob/main/README.md)
-- README blob SHA: c54ea0cc03260f1d3fb563c131bd2046ed351500
-- README bytes captured: 35052
+- README blob SHA: 792707f662ecce0a5439c26e213478093cccea8c
+- README bytes captured: 43420
 - README truncated at capture limit: False
 - Repository ID: 989869216
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T23:40:25+00:00
+- Captured: 2026-12-27T21:41:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,11 +84,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 7,811,553 |
-| Shell | 281,381 |
+| Go | 7,834,540 |
+| Shell | 283,141 |
 | Python | 122,649 |
 | PLpgSQL | 102,489 |
-| HCL | 100,820 |
+| HCL | 102,166 |
 | Makefile | 63,857 |
 | HTML | 31,627 |
 | Go Template | 13,832 |
@@ -120,10 +120,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 90
+- Stars at capture: 91
 - Forks at capture: 32
-- Last updated: 2026-11-13T12:36:45Z
-- Last pushed: 2026-11-26T07:39:59Z
+- Last updated: 2026-12-18T17:42:19Z
+- Last pushed: 2026-12-25T08:43:06Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-ai-security-closed-loop](https://github.com/aws-samples/sample-ai-security-closed-loop)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-ai-security-closed-loop/blob/main/README.md)
-- README blob SHA: e9f499ea0768d0d2ad3ebe0f1662291149b1d06b
-- README bytes captured: 28965
+- README blob SHA: 96a67cffc1a70ccb69d4abb8f6e4bc4e5e130263
+- README bytes captured: 42744
 - README truncated at capture limit: False
 - Repository ID: 1503089510
 - Evidence state: evidence captured; manual review pending
@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-<the description above>
+Sample AI-driven security closed loop on AWS: collects identity and CloudTrail findings into Security Hub, labels them high/medium/low, sends SES alerts, remediates with SSM Automation (auto or after approval), re-verifies and closes, with an S3 audit trail. Optional AWS Organizations mode and DevOps Agent investigations.
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T18:45:07+00:00
+- Captured: 2026-12-27T19:05:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -43,9 +43,12 @@ This is repository-owner metadata, not an independently verified technical summa
 - 第 5 步（可选）：开启组织管理
 - 验证与日常操作
 - 目录结构
+- GuardDuty 集成
+- 公网暴露（安全组 0.0.0.0/0）
+- 当月费用
 - 告警与处置流程
 - 附录
-- 信号来源（身份与访问管理）
+- 信号来源
 - CloudTrail 检测规则
 - 标签规则（全部）
 - Runbook
@@ -67,9 +70,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 248,589 |
-| JavaScript | 129,592 |
-| Shell | 31,122 |
+| Python | 407,827 |
+| JavaScript | 160,113 |
+| Shell | 40,161 |
 | HTML | 537 |
 
 ## Build and dependency manifest paths
@@ -89,8 +92,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT-0
 - Stars at capture: 0
 - Forks at capture: 0
-- Last updated: 2026-12-19T10:10:06Z
-- Last pushed: 2026-12-19T10:06:52Z
+- Last updated: 2026-12-22T05:57:57Z
+- Last pushed: 2026-12-26T14:32:34Z
 - Topics: aws, aws-organizations, aws-security-hub, cloudformation, cloudtrail, iam, incident-response, security-automation, ssm-automation, step-functions
 
 ## Required manual review

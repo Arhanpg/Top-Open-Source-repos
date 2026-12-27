@@ -6,8 +6,8 @@
 - Repository: [awslabs/DefectDetectionApplication](https://github.com/awslabs/DefectDetectionApplication)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/DefectDetectionApplication/blob/main/README.md)
-- README blob SHA: 68eab41add7ccedae452614cde4df744c7c89c9c
-- README bytes captured: 175282
+- README blob SHA: a1b24a619311e655922e68e70d9a55b546a14bbe
+- README bytes captured: 241169
 - README truncated at capture limit: False
 - Repository ID: 1025286809
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T19:56:28+00:00
+- Captured: 2026-12-27T19:14:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,21 +92,21 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 43,823,870 |
-| TypeScript | 11,155,548 |
-| Shell | 1,323,293 |
+| Python | 45,888,201 |
+| TypeScript | 11,275,384 |
+| Shell | 1,502,669 |
 | C++ | 1,131,558 |
 | Jupyter Notebook | 96,367 |
-| Dockerfile | 54,075 |
+| Dockerfile | 63,616 |
 | CMake | 38,342 |
 | SWIG | 22,439 |
+| JavaScript | 11,116 |
 | CSS | 9,547 |
-| JavaScript | 8,083 |
 | HTML | 7,138 |
+| C | 5,433 |
 | PowerShell | 4,069 |
-| C | 2,175 |
+| Batchfile | 1,337 |
 | Mako | 1,270 |
-| Batchfile | 769 |
 | SCSS | 766 |
 | Makefile | 638 |
 
@@ -133,7 +133,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 25
 - Forks at capture: 5
 - Last updated: 2026-12-12T11:22:12Z
-- Last pushed: 2026-12-20T02:46:39Z
+- Last pushed: 2026-12-27T07:02:36Z
 - Topics: Not supplied
 
 ## Required manual review

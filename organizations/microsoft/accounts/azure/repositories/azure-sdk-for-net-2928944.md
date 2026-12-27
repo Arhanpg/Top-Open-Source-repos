@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T21:52:53+00:00
+- Captured: 2026-12-27T21:17:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,8 +74,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 526,758,978 |
-| PowerShell | 2,258,994 |
+| C# | 525,971,779 |
+| PowerShell | 2,260,597 |
 | TypeScript | 829,004 |
 | TypeSpec | 173,847 |
 | Bicep | 113,515 |
@@ -109,10 +109,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 6077
-- Forks at capture: 5246
-- Last updated: 2026-12-18T18:19:21Z
-- Last pushed: 2026-12-19T23:58:07Z
+- Stars at capture: 6079
+- Forks at capture: 5250
+- Last updated: 2026-12-23T20:03:00Z
+- Last pushed: 2026-12-27T05:32:22Z
 - Topics: azure, azure-sdk, c-sharp, dotnet, hacktoberfest, microsoft
 
 ## Required manual review

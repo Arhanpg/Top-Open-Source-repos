@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T21:04:16+00:00
+- Captured: 2026-12-27T20:41:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,9 +66,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 141,511,792 |
+| Python | 144,715,002 |
 | Java | 38,318 |
-| Makefile | 14,365 |
+| Makefile | 17,852 |
 | HTML | 5,206 |
 
 ## Build and dependency manifest paths
@@ -77,10 +77,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - Makefile (capture: captured)
 - codegen/build.gradle.kts (capture: captured)
-- clients/aws-sdk-account/pyproject.toml (capture: captured) — dependency clues: smithy_aws_core, smithy_core, smithy_http
-- clients/aws-sdk-acm/pyproject.toml (capture: captured) — dependency clues: smithy_aws_core, smithy_core, smithy_http
-- clients/aws-sdk-amplify/pyproject.toml (capture: captured) — dependency clues: smithy_aws_core, smithy_core, smithy_http
-- clients/aws-sdk-api-gateway/pyproject.toml (capture: captured) — dependency clues: smithy_aws_core, smithy_core, smithy_http
+- clients/aws-sdk-account/pyproject.toml (capture: captured) — dependency clues: smithy-aws-core, smithy-core, smithy-http
+- clients/aws-sdk-acm/pyproject.toml (capture: captured) — dependency clues: smithy-aws-core, smithy-core, smithy-http
+- clients/aws-sdk-amplify/pyproject.toml (capture: captured) — dependency clues: smithy-aws-core, smithy-core, smithy-http
+- clients/aws-sdk-api-gateway/pyproject.toml (capture: captured) — dependency clues: smithy-aws-core, smithy-core, smithy-http
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -91,10 +91,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 191
-- Forks at capture: 26
-- Last updated: 2026-12-11T21:06:10Z
-- Last pushed: 2026-12-18T21:14:11Z
+- Stars at capture: 192
+- Forks at capture: 27
+- Last updated: 2026-12-26T16:33:03Z
+- Last pushed: 2026-12-24T20:32:07Z
 - Topics: Not supplied
 
 ## Required manual review

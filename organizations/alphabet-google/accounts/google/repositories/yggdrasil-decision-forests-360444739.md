@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T22:36:05+00:00
+- Captured: 2026-12-27T21:01:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -104,10 +104,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 682
-- Forks at capture: 88
-- Last updated: 2026-12-04T18:09:20Z
-- Last pushed: 2026-12-18T16:34:47Z
+- Stars at capture: 685
+- Forks at capture: 89
+- Last updated: 2026-12-26T23:05:05Z
+- Last pushed: 2026-12-21T09:55:21Z
 - Topics: cart, cli, cpp, decision-forest, decision-trees, distributed-computing, go, gradient-boosting, interpretability, javascript, machine-learning, ml, pypi, python, random-forest, tensorflow
 
 ## Required manual review

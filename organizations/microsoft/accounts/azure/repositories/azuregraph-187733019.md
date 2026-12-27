@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T21:50:19+00:00
+- Captured: 2026-12-27T21:52:02+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,7 +81,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 38
 - Forks at capture: 23
 - Last updated: 2026-11-11T14:26:38Z
-- Last pushed: 2026-11-11T13:26:43Z
+- Last pushed: 2026-12-26T09:43:24Z
 - Topics: azure-active-directory-graph-api, azure-sdk-r, microsoft-graph-api, r
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T09:19:29+00:00
+- Captured: 2026-12-27T22:31:31+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -93,9 +93,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 676
-- Forks at capture: 100
+- Forks at capture: 101
 - Last updated: 2026-11-11T09:05:54Z
-- Last pushed: 2026-12-19T00:04:07Z
+- Last pushed: 2026-12-26T02:55:01Z
 - Topics: android, ios, macos, react-native, testing, visionos, windows
 
 ## Required manual review

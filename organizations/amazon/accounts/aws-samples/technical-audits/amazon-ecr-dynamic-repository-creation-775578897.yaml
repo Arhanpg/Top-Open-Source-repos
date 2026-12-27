@@ -1,0 +1,80 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T23:18:24+00:00'
+evidence_fingerprint: fde0eeb9811693181be7d09432552b491abecc2c0c796a01ce24a90850bf4768
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-ecr-dynamic-repository-creation
+  repository_id: 775578897
+  url: https://github.com/aws-samples/amazon-ecr-dynamic-repository-creation
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-10T20:05:39Z'
+  stars: 15
+  readme_url: https://github.com/aws-samples/amazon-ecr-dynamic-repository-creation/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 774c2a29bac4ee8f77a355331a5607784499191a
+  manifest_paths: []
+  source_files_inspected:
+  - docker_retry.sh
+  - ecr/files/handler.py
+  repository_tree:
+    status: captured
+    sha: e2ae92d80e06afab38e5261536a6d717b79ada42
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon Elastic Container Registry (Amazon ECR) provides a fully managed container registry service, offering
+    high-performance hosting for reliably deploying application images anywhere. Amazon ECR service requires repositories
+    to pre-exist before pushing container images.
+  why_used: Amazon Elastic Container Registry (Amazon ECR) provides a fully managed container registry service,
+    offering high-performance hosting for reliably deploying application images anywhere. Amazon ECR service requires
+    repositories to pre-exist before pushing container images.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Shell
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: docker_retry.sh, ecr/files/handler.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-ecr-dynamic-repository-creation/blob/main/README.md
+  path: README.md
+  blob_sha: 774c2a29bac4ee8f77a355331a5607784499191a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 6479
+    Shell: 2079
+    Python: 1563
+- type: Git tree
+  status: captured
+  sha: e2ae92d80e06afab38e5261536a6d717b79ada42
+  truncated: false
+- type: source_file
+  path: docker_retry.sh
+  blob_sha: 3cb2671cffbb496d641553f13be483ec5342b122
+  retrieved: true
+- type: source_file
+  path: ecr/files/handler.py
+  blob_sha: f89c5b346cc1a3842369b6273f64ff98c5d60c7b
+  retrieved: true

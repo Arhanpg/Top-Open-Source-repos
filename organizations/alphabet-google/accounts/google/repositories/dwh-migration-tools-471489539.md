@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T01:31:27+00:00
+- Captured: 2026-12-27T22:37:19+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,7 +52,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 3,025,691 |
+| Java | 3,037,184 |
 | Thrift | 161,014 |
 | Python | 122,808 |
 | Groovy | 60,219 |
@@ -85,8 +85,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 61
 - Forks at capture: 75
-- Last updated: 2026-11-23T23:29:15Z
-- Last pushed: 2026-12-18T15:17:16Z
+- Last updated: 2026-12-26T11:42:21Z
+- Last pushed: 2026-12-23T16:54:05Z
 - Topics: Not supplied
 
 ## Required manual review

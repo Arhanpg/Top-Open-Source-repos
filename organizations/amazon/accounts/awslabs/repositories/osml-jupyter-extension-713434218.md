@@ -6,8 +6,8 @@
 - Repository: [awslabs/osml-jupyter-extension](https://github.com/awslabs/osml-jupyter-extension)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/osml-jupyter-extension/blob/main/README.md)
-- README blob SHA: 8c3e9e9ac5d39c4b5e9c22778476e94afbd2a973
-- README bytes captured: 7080
+- README blob SHA: a7052c6f7c1533b0e2147b963b7d282625692750
+- README bytes captured: 7534
 - README truncated at capture limit: False
 - Repository ID: 713434218
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T08:31:24+00:00
+- Captured: 2026-12-27T20:26:02+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -41,7 +41,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Development Install
 - Create development conda environment
 - Install dependencies and build
-- Install in development mode
+- Install in development mode and link the extension into JupyterLab
 - Development Workflow
 - Terminal 1: Watch for changes and auto-rebuild
 - Terminal 2: Run JupyterLab
@@ -79,18 +79,17 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 268,537 |
-| TypeScript | 256,251 |
+| Python | 268,504 |
+| TypeScript | 256,662 |
 | CSS | 8,043 |
-| JavaScript | 3,333 |
+| JavaScript | 3,478 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @cloudscape-design/components, @cloudscape-design/global-styles, @deck.gl/aggregation-layers, @deck.gl/core, @deck.gl/extensions, @deck.gl/geo-layers, @deck.gl/layers, @deck.gl/mesh-layers, @eslint/js, @jupyterlab/application, @jupyterlab/builder, @jupyterlab/launcher, @jupyterlab/logconsole, @jupyterlab/property-inspector, @jupyterlab/settingregistry, @jupyterlab/testutils, @jupyterlab/ui-components, @loaders.gl/core, @luma.gl/core, @luma.gl/engine
-- pyproject.toml (capture: captured) — dependency clues: hatchling, numpy, pillow, pytest, pytest-cov, pytest-mock, shapely
-- setup.py (capture: captured)
+- package.json (capture: captured) — dependency clues: @cloudscape-design/components, @cloudscape-design/global-styles, @deck.gl/aggregation-layers, @deck.gl/core, @deck.gl/extensions, @deck.gl/geo-layers, @deck.gl/layers, @deck.gl/mesh-layers, @eslint/js, @jupyter/builder, @jupyter/eslint-plugin, @jupyterlab/application, @jupyterlab/launcher, @jupyterlab/logconsole, @jupyterlab/property-inspector, @jupyterlab/settingregistry, @jupyterlab/testutils, @jupyterlab/ui-components, @loaders.gl/core, @luma.gl/core
+- pyproject.toml (capture: captured) — dependency clues: hatchling, jupyter-builder, jupyterlab, numpy, pillow, pytest, pytest-cov, pytest-mock, shapely
 - ui-tests/package.json (capture: captured) — dependency clues: @jupyterlab/galata, @playwright/test
 - src/kernel/pyproject.toml (capture: captured) — dependency clues: osml-imagery-io, osml-imagery-toolkit, pytest, pytest-cov, pytest-mock
 
@@ -106,7 +105,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 1
 - Last updated: 2026-09-21T13:51:14Z
-- Last pushed: 2026-12-10T01:10:42Z
+- Last pushed: 2026-12-24T05:20:19Z
 - Topics: geospatial, jupyterlab-extension, visualization
 
 ## Required manual review

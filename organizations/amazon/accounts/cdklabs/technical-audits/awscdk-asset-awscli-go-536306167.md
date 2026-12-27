@@ -6,7 +6,7 @@
 - Default branch: awscli.1
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-15T09:36:35+00:00
+- Generated: 2026-12-27T23:09:18+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: awscliv1/go.mod
 - Sampled source files: awscliv1/jsii/jsii.go
 - Git tree state: captured
-- Evidence fingerprint: 2c9ab2931baec8c8a793eb29b78e41cc4e5f8252faaff893193463b3b609159e
+- Evidence fingerprint: f956d815808d836eaa8851a85caeff7165b79f61e028c089d3052aba2f67daa7
 
 ## Unverified / unknown
 

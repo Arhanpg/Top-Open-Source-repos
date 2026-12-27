@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T00:52:57+00:00
+- Captured: 2026-12-27T22:41:43+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -71,10 +71,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1970
-- Forks at capture: 1070
-- Last updated: 2026-12-16T08:24:15Z
-- Last pushed: 2026-12-18T06:41:15Z
+- Stars at capture: 1971
+- Forks at capture: 1071
+- Last updated: 2026-12-25T14:43:55Z
+- Last pushed: 2026-12-23T09:45:28Z
 - Topics: alz, architecture, arm, azure, azure-landing-zones, azure-policy, enterprise-scale, eslz, landing-zone, landing-zones, policy-driven
 
 ## Required manual review

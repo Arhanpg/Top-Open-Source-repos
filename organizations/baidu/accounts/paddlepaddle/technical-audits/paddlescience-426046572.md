@@ -6,11 +6,11 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T22:52:50+00:00
+- Generated: 2026-12-27T23:09:52+00:00
 
 ## Project purpose
 
-> *Developed with PaddlePaddle*
+*基于 PaddlePaddle 开发*
 
 ## Why this project is used
 
@@ -24,7 +24,7 @@ No separately supported feature list extracted.
 
 - Languages: Python, Jupyter Notebook, Cuda, Shell, C, Dockerfile, Cython
 - Frameworks/libraries: Unknown / not established
-- Dependency names: Jinja2, colorlog, einops, h5py, hydra-core, imageio, matplotlib, meshio, mike, mkdocs, mkdocs-autorefs, mkdocs-git-revision-date-localized-plugin, mkdocs-glightbox, mkdocs-include-markdown-plugin, mkdocs-material, mkdocs-material-extensions, mkdocs-static-i18n, mkdocs-video, mkdocstrings, mkdocstrings-python, numpy, psutil, pyamg, pydantic, pyevtk, pymdown-extensions, pyyaml, requests, scikit-learn, scikit-optimize, scipy, seaborn, sympy, tqdm, typing-extensions, wget
+- Dependency names: Jinja2, colorlog, einops, h5py, hydra-core, imageio, matplotlib, meshio, mike, mkdocs, mkdocs-autorefs, mkdocs-git-revision-date-localized-plugin, mkdocs-glightbox, mkdocs-include-markdown-plugin, mkdocs-material, mkdocs-material-extensions, mkdocs-static-i18n, mkdocs-video, mkdocstrings, mkdocstrings-python, netCDF4, numcodecs, numpy, psutil, pyamg, pydantic, pyevtk, pymdown-extensions, pyyaml, requests, scikit-learn, scikit-optimize, scipy, seaborn, sympy, tqdm, typing-extensions, wget, xarray, zensical
 - Build/package tools: Docker build configuration, Python project manifest, pip requirements file
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/PaddlePaddle/PaddleScience/blob/develop/README.md
-- README SHA: ce8914fa9ab9680e7bff5cb89eaffe9e6371efd2
-- Manifests: pyproject.toml, requirements.txt, setup.py, docker/Dockerfile, docs/requirements.txt, examples/amgnet/requirements.txt
+- README SHA: fadfc38e97497620e9c404f24e2cfbb502632d09
+- Manifests: pyproject.toml, requirements.txt, docker/Dockerfile, docs/requirements.txt, examples/amgnet/requirements.txt, examples/aurora/requirements.txt
 - Sampled source files: jointContribution/AI_Disease_Climate/main.py, jointContribution/CFDGCN/main.py, jointContribution/CHGNet/main.py, jointContribution/DU_CNN/main.py
 - Git tree state: captured
-- Evidence fingerprint: 05a141f80d840b410dd9c9daa46d0e19018c00e9ae4fd17f0b0310872e086b9f
+- Evidence fingerprint: afde815a476f93e8ddb0cdfbcbf866cd9a7f225bf5fbeb401fa3e6a6a505dddd
 
 ## Unverified / unknown
 

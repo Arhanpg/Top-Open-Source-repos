@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T14:35:26+00:00
+- Captured: 2026-12-27T18:59:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,7 +53,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 848,190 |
+| C# | 835,554 |
 | HTML | 82,135 |
 | CSS | 24,545 |
 | JavaScript | 1,946 |
@@ -78,10 +78,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 194
-- Forks at capture: 53
-- Last updated: 2026-11-20T06:35:19Z
-- Last pushed: 2026-11-26T15:27:15Z
+- Stars at capture: 193
+- Forks at capture: 52
+- Last updated: 2026-12-16T23:27:14Z
+- Last pushed: 2026-12-21T05:26:52Z
 - Topics: dotnet, nuget, stats, trends
 
 ## Required manual review

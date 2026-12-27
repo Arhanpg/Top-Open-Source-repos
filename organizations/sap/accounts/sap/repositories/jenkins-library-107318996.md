@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T19:22:40+00:00
+- Captured: 2026-12-27T19:31:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -87,9 +87,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 822
-- Forks at capture: 631
-- Last updated: 2026-12-18T20:38:32Z
-- Last pushed: 2026-12-17T20:56:17Z
+- Forks at capture: 633
+- Last updated: 2026-12-20T23:34:57Z
+- Last pushed: 2026-12-27T06:27:16Z
 - Topics: ci-cd, cli, golang, jenkins, open-source
 
 ## Required manual review

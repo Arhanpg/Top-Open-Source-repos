@@ -6,8 +6,8 @@
 - Repository: [microsoft/playwright-cli](https://github.com/microsoft/playwright-cli)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/playwright-cli/blob/main/README.md)
-- README blob SHA: f926c875bcb58291a889cb807ee637b5a5901438
-- README bytes captured: 43789
+- README blob SHA: f60832edb04f5759f2a56831223b06ccbf5e341b
+- README bytes captured: 43826
 - README truncated at capture limit: False
 - Repository ID: 273562379
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T03:31:09+00:00
+- Captured: 2026-12-27T20:58:50+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,8 +84,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 10,906 |
-| JavaScript | 8,815 |
+| TypeScript | 11,335 |
+| JavaScript | 8,822 |
 
 ## Build and dependency manifest paths
 
@@ -102,10 +102,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 16114
-- Forks at capture: 1017
-- Last updated: 2026-12-20T05:51:03Z
-- Last pushed: 2026-12-17T23:28:33Z
+- Stars at capture: 16236
+- Forks at capture: 1027
+- Last updated: 2026-12-27T06:54:43Z
+- Last pushed: 2026-12-21T14:50:26Z
 - Topics: playwright
 
 ## Required manual review

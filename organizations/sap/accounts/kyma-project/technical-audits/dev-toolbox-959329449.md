@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T23:04:27+00:00
+- Generated: 2026-12-27T23:20:32+00:00
 
 ## Project purpose
 
@@ -56,7 +56,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, Makefile
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: eba2b16b0188ffdef0a963a86b5f25e20c5135669d536e80daa1724d341a4e45
+- Evidence fingerprint: 47ec40a837faa818695b2f602ae0e3b6ced86fa8160e6942c623545000903932
 
 ## Unverified / unknown
 

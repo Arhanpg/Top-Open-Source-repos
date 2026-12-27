@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T01:58:15+00:00
+- Captured: 2026-12-27T22:56:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 4183
-- Forks at capture: 732
-- Last updated: 2026-12-18T11:47:04Z
-- Last pushed: 2026-12-17T20:29:10Z
+- Stars at capture: 4198
+- Forks at capture: 738
+- Last updated: 2026-12-25T19:54:33Z
+- Last pushed: 2026-12-23T02:33:21Z
 - Topics: container, container-registry, docker, registry
 
 ## Required manual review

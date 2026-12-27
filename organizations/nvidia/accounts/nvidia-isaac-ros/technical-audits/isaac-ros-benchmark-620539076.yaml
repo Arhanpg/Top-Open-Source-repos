@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-27T07:09:05+00:00'
-evidence_fingerprint: 8fdcd4508caa969145b10878c73aade57a117d23deb59748418b0670d715ade8
+generated_at: '2026-12-27T23:00:54+00:00'
+evidence_fingerprint: ab5519283d1921f7f6f051ca440d5ccbd332a046ecd69deec165fc37746611f6
 repository_metadata:
   company: NVIDIA
   account: NVIDIA-ISAAC-ROS
@@ -14,26 +14,26 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-18T06:56:51Z'
+  pushed_at: '2026-12-22T00:23:45Z'
   stars: 39
   readme_url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_benchmark/blob/main/README.md
   readme_path: README.md
-  readme_sha: bda21e242b717a1188d1641f8723d971bd1c78f4
+  readme_sha: a94639dc7cde5599a1f189a51f04869c18baff68
   manifest_paths:
   - isaac_ros_benchmark/CMakeLists.txt
   - benchmarks/isaac_ros_apriltag_benchmark/CMakeLists.txt
+  - benchmarks/isaac_ros_benchmark_assets_install/CMakeLists.txt
   - benchmarks/isaac_ros_centerpose_benchmark/CMakeLists.txt
   - benchmarks/isaac_ros_detectnet_benchmark/CMakeLists.txt
   - benchmarks/isaac_ros_dnn_image_encoder_benchmark/CMakeLists.txt
-  - benchmarks/isaac_ros_dope_benchmark/CMakeLists.txt
   source_files_inspected:
   - isaac_ros_benchmark/src/buffer_monitor_node.cpp
   - isaac_ros_benchmark/src/buffer_playback_node.cpp
   - isaac_ros_benchmark/src/rosidl_buffer_topic_adapters.cpp
-  - benchmarks/isaac_ros_apriltag_benchmark/scripts/isaac_ros_apriltag_graph.py
+  - benchmarks/benchmark_asset_packages/isaac_ros_benchmark_asset_utils/scripts/isaac_ros_benchmark_install_asset.py
   repository_tree:
     status: captured
-    sha: c0fedd06d8a2d07df853cfea5afa54e05bcbe979
+    sha: 1fc09b4311cf58e97e6189f9694988bf9b295736
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -45,6 +45,7 @@ analysis:
     - Python
     - CMake
     - C++
+    - Shell
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -55,7 +56,7 @@ analysis:
     platforms: []
   architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: isaac_ros_benchmark/src/buffer_monitor_node.cpp,
     isaac_ros_benchmark/src/buffer_playback_node.cpp, isaac_ros_benchmark/src/rosidl_buffer_topic_adapters.cpp,
-    benchmarks/isaac_ros_apriltag_benchmark/scripts/isaac_ros_apriltag_graph.py'
+    benchmarks/benchmark_asset_packages/isaac_ros_benchmark_asset_utils/scripts/isaac_ros_benchmark_install_asset.py'
   setup_and_usage: []
   limitations: []
   unknowns:
@@ -66,15 +67,19 @@ evidence_sources:
 - type: README
   url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_benchmark/blob/main/README.md
   path: README.md
-  blob_sha: bda21e242b717a1188d1641f8723d971bd1c78f4
+  blob_sha: a94639dc7cde5599a1f189a51f04869c18baff68
   retrieved: true
 - type: manifest
   path: isaac_ros_benchmark/CMakeLists.txt
-  blob_sha: f7995164c0519ea7e8a45b1dd80250da3b50a114
+  blob_sha: d3a8cc0544379a446eb60751076e02096418fc04
   retrieved: true
 - type: manifest
   path: benchmarks/isaac_ros_apriltag_benchmark/CMakeLists.txt
   blob_sha: de5df8017f4eb0232e3e0a1d7f52afff06c68def
+  retrieved: true
+- type: manifest
+  path: benchmarks/isaac_ros_benchmark_assets_install/CMakeLists.txt
+  blob_sha: 422337e396d84f3c446e54c203cd51263f993dd7
   retrieved: true
 - type: manifest
   path: benchmarks/isaac_ros_centerpose_benchmark/CMakeLists.txt
@@ -88,18 +93,15 @@ evidence_sources:
   path: benchmarks/isaac_ros_dnn_image_encoder_benchmark/CMakeLists.txt
   blob_sha: e1f7f5f2a45172e5f35ac2cbfb46859a9af6f0d7
   retrieved: true
-- type: manifest
-  path: benchmarks/isaac_ros_dope_benchmark/CMakeLists.txt
-  blob_sha: 16181319a1b7cc7d3d74bbc1ff880d2f0208d535
-  retrieved: true
 - type: GitHub Languages API
   values:
-    Python: 529234
-    CMake: 48894
+    Python: 581293
+    CMake: 78658
     C++: 26635
+    Shell: 25138
 - type: Git tree
   status: captured
-  sha: c0fedd06d8a2d07df853cfea5afa54e05bcbe979
+  sha: 1fc09b4311cf58e97e6189f9694988bf9b295736
   truncated: false
 - type: source_file
   path: isaac_ros_benchmark/src/buffer_monitor_node.cpp
@@ -114,6 +116,6 @@ evidence_sources:
   blob_sha: 42c5ea2bca6a37571641b2a01b871aed406a0a9f
   retrieved: true
 - type: source_file
-  path: benchmarks/isaac_ros_apriltag_benchmark/scripts/isaac_ros_apriltag_graph.py
-  blob_sha: e6b9909820cf8e7ada9dda19e8be8d6b8f14130e
+  path: benchmarks/benchmark_asset_packages/isaac_ros_benchmark_asset_utils/scripts/isaac_ros_benchmark_install_asset.py
+  blob_sha: cd56240383c01a2a8085f8ccebbc675edfb18b4a
   retrieved: true

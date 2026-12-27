@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T22:59:24+00:00
+- Generated: 2026-12-27T23:20:25+00:00
 
 ## Project purpose
 
@@ -52,7 +52,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: lib
 - Manifests: package.json, test/ext-guard-it/package.json, test/scenarios/package.json, test/e2e/xflights/package.json, test/e2e/xtravels-j/package.json, test/e2e/xtravels-j/pom.xml
 - Sampled source files: lib/server.js, lib/audit-log.js, lib/build-plugin.js, lib/config-helper.js
 - Git tree state: captured
-- Evidence fingerprint: 7ca836c475ca119d94a062df6c12f90b9a10646b2c4e0e533afd1a8c968e634c
+- Evidence fingerprint: a3c0a9cad81c8f5a4937677d4ba5cc7479f273c179197e86c95a9f4cea278f26
 
 ## Unverified / unknown
 

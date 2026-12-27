@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T00:27:22+00:00
+- Captured: 2026-12-27T22:25:44+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -87,7 +87,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @azure/abort-controller, @azure/core-auth, @azure/core-paging, @azure/core-rest-pipeline, @azure/core-tracing, @azure/identity, @azure/logger, @types/jest, @types/node, eslint, jest, markdownlint-cli2, ts-jest, tslib, typedoc, typescript, typescript-eslint
+- package.json (capture: captured) — dependency clues: @azure/abort-controller, @azure/core-auth, @azure/core-paging, @azure/core-rest-pipeline, @azure/core-tracing, @azure/identity, @azure/logger, @types/jest, @types/node, @typescript/native, eslint, jest, markdownlint-cli2, ts-jest, tslib, typedoc, typescript, typescript-eslint
 - samples/package.json (capture: captured) — dependency clues: @azure/connectors, @azure/identity, tsx, typescript
 - samples/cjs/javascript/package.json (capture: captured) — dependency clues: @azure/connectors, @azure/identity
 - samples/cjs/typescript/package.json (capture: captured) — dependency clues: @azure/connectors, @azure/identity, @types/node, tsx, typescript
@@ -104,9 +104,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 0
-- Forks at capture: 5
+- Forks at capture: 6
 - Last updated: 2026-11-11T18:21:58Z
-- Last pushed: 2026-12-17T20:57:12Z
+- Last pushed: 2026-12-27T01:21:23Z
 - Topics: Not supplied
 
 ## Required manual review

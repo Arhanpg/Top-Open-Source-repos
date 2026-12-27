@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T19:58:52+00:00
+- Captured: 2026-12-27T19:28:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -87,10 +87,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 5668
-- Forks at capture: 665
-- Last updated: 2026-12-20T05:50:01Z
-- Last pushed: 2026-12-20T06:53:30Z
+- Stars at capture: 5671
+- Forks at capture: 667
+- Last updated: 2026-12-26T12:30:50Z
+- Last pushed: 2026-12-27T06:58:35Z
 - Topics: android, cross-platform, dot-net, dotnet, graphics, hacktoberfest, ios, macos, skia, skiasharp, windows, xamarin
 
 ## Required manual review

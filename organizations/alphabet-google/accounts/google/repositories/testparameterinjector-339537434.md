@@ -6,7 +6,7 @@
 - Repository: [google/TestParameterInjector](https://github.com/google/TestParameterInjector)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/TestParameterInjector/blob/main/README.md)
-- README blob SHA: c2d7b976bcacbb9cefbdf6f61bba00228972d330
+- README blob SHA: cfd1daa82c220c315925a118b5b0f058d8440a79
 - README bytes captured: 21508
 - README truncated at capture limit: False
 - Repository ID: 339537434
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T21:35:52+00:00
+- Captured: 2026-12-27T20:07:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -69,8 +69,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 530,872 |
-| Kotlin | 118,760 |
+| Java | 586,577 |
+| Kotlin | 159,380 |
 
 ## Build and dependency manifest paths
 
@@ -90,9 +90,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 426
-- Forks at capture: 41
+- Forks at capture: 43
 - Last updated: 2026-11-28T14:36:31Z
-- Last pushed: 2026-12-18T13:12:48Z
+- Last pushed: 2026-12-24T03:07:33Z
 - Topics: java, junit4, junit5, parameterized-tests, testing
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T22:59:32+00:00
+- Generated: 2026-12-27T23:16:09+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, pom.xml, app/package.json, db/package.json, srv/pom.xml, app/travels/package.json
 - Sampled source files: srv/src/main/java/sap/capire/xtravels/Application.java, app/travels/webapp/Component.js, srv/src/main/java/sap/capire/xtravels/handler/CreationHandler.java, srv/src/main/java/sap/capire/xtravels/handler/DeductDiscountHandler.java
 - Git tree state: captured
-- Evidence fingerprint: 9450dffd9414e0f4a7c226d665000fc84519b842f91e4b926e25afc588a0a899
+- Evidence fingerprint: dac61bd340c783c15aa50a5a2215eb3024ac77ae58ba641e50d1b2e75fbe5b48
 
 ## Unverified / unknown
 

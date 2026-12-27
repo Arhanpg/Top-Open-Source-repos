@@ -6,8 +6,8 @@
 - Repository: [google/b2-circuit-lower-bound](https://github.com/google/b2-circuit-lower-bound)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/b2-circuit-lower-bound/blob/main/README.md)
-- README blob SHA: 724d649a8d09568790a97a9049d1681d09b5d463
-- README bytes captured: 3767
+- README blob SHA: d681a741bb0551e0523f25c3353395e5a079868f
+- README bytes captured: 4406
 - README truncated at capture limit: False
 - Repository ID: 1483871787
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T00:31:33+00:00
+- Captured: 2026-12-27T21:51:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -34,6 +34,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Explicit Full-$B_2$ Circuit Lower Bound: $5.143470\,n$
 - Repository Contents
 - Reproducing the Verification Offline
+- Superlinear Follow-Up: $(28795/81843)\,N\sqrt{\log_2 N}$
 - Attribution
 - Security & Vulnerability Reporting
 - License
@@ -71,8 +72,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 0
 - Forks at capture: 1
-- Last updated: 2026-12-18T00:03:57Z
-- Last pushed: 2026-12-04T18:35:10Z
+- Last updated: 2026-12-22T18:26:31Z
+- Last pushed: 2026-12-22T18:26:29Z
 - Topics: Not supplied
 
 ## Required manual review

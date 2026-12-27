@@ -6,8 +6,8 @@
 - Repository: [Azure/FederalAVD](https://github.com/Azure/FederalAVD)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/FederalAVD/blob/main/README.md)
-- README blob SHA: d42b7b17be4ae5e83f7b2914eba1e43eb7cb11b2
-- README bytes captured: 22924
+- README blob SHA: 95942c765bf1b8eb69960c786dadfa0ab72a46ef
+- README bytes captured: 6976
 - README truncated at capture limit: False
 - Repository ID: 935422769
 - Evidence state: evidence captured; manual review pending
@@ -23,53 +23,36 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T00:55:58+00:00
+- Captured: 2026-12-27T22:43:19+00:00
 
 ### Short excerpt (up to 300 words)
 
-> ﻿# Federal Azure Virtual Ready to deploy? The This solution provides controls
+> **FederalAVD** is an open-source deployment and automation solution for Azure Virtual Desktop (AVD) in Azure Commercial and supported US Government clouds. It deploys AVD with
 
 ### README headings
 
-- Overview
-- Deployment sequence
-- What You Can Deploy
-- Cloud and Deployment-Method Boundaries
-- Quick Start
-- Capability Summary
-- Host Pools and Session Hosts
-- Images and Application Delivery
-- Identity, Profiles, and Data Protection
-- Monitoring, Governance, and Operations
-- Add-Ons
-- Operational Scripts
-- Zero Trust Security
-- Security Controls
-- 🌍 Identity Solutions
-- 📚 Documentation
-- Getting Started
-- Deployment Guides
-- Advanced Topics
-- Add-Ons
-- 🤝 Contributing
-- 📄 License
-- ™️ Trademarks
+- FederalAVD
+- What you get
+- Get Started
+- 1. Try FederalAVD
+- 2. Deploy a Host Pool
+- 3. Build and Customize
+- Built for compliance
+- How FederalAVD Works
+- Host Pool Management Options
+- After day 1
+- Azure Cloud Support
+- Documentation
+- Need Help?
+- Project Information
 
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Project overview: Introduction
+### Introduction: FederalAVD
 
-> ﻿# Federal Azure Virtual
-
-### Getting started and usage: Quick Start
-
-> Ready to deploy? The
-
-### Limitations and security: Zero Trust Security
-
-> This solution provides controls
+> **FederalAVD** is an open-source deployment and automation solution for Azure Virtual Desktop (AVD) in Azure Commercial and supported US Government clouds. It deploys AVD with
 
 ## GitHub language statistics
 
@@ -77,8 +60,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| PowerShell | 5,393,460 |
-| Bicep | 1,495,700 |
+| PowerShell | 5,515,955 |
+| Bicep | 1,502,155 |
 | HCL | 34,530 |
 
 ## Build and dependency manifest paths
@@ -96,10 +79,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 21
-- Forks at capture: 19
-- Last updated: 2026-11-27T11:47:46Z
-- Last pushed: 2026-12-20T02:40:36Z
+- Stars at capture: 22
+- Forks at capture: 20
+- Last updated: 2026-12-21T17:34:54Z
+- Last pushed: 2026-12-27T01:17:50Z
 - Topics: Not supplied
 
 ## Required manual review

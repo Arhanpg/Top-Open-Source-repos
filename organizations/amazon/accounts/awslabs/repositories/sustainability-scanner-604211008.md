@@ -6,8 +6,8 @@
 - Repository: [awslabs/sustainability-scanner](https://github.com/awslabs/sustainability-scanner)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/sustainability-scanner/blob/main/README.md)
-- README blob SHA: 3b0ed341f29ff5adac0eb7982e5ad69f2660c781
-- README bytes captured: 12404
+- README blob SHA: 627570b82dd54f354effdaab262eba483ac87cee
+- README bytes captured: 13985
 - README truncated at capture limit: False
 - Repository ID: 604211008
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T20:32:55+00:00
+- Captured: 2026-12-27T20:53:02+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -32,6 +32,7 @@ This is repository-owner metadata, not an independently verified technical summa
 ### README headings
 
 - Sustainability Scanner (SusScanner)
+- ⚠️ This project is being archived
 - Table of Contents
 - Installation
 - Prerequisites
@@ -92,14 +93,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 125
+- Stars at capture: 124
 - Forks at capture: 12
-- Last updated: 2026-10-02T14:20:23Z
-- Last pushed: 2024-08-29T08:48:01Z
+- Last updated: 2026-12-22T17:31:24Z
+- Last pushed: 2026-12-22T17:30:31Z
 - Topics: Not supplied
 
 ## Required manual review

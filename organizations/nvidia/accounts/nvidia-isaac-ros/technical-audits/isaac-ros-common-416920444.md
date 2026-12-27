@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T07:22:29+00:00
+- Generated: 2026-12-27T23:10:48+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_common/blob/main/README.md
-- README SHA: dcc47a8a5054ca21ef6e327625a84c461fccde81
+- README SHA: a5b0a7c7a8858b1002f7607bcee2a02400d74bce
 - Manifests: isaac_common/CMakeLists.txt, isaac_common_py/setup.py, isaac_ros_apriltag_interfaces/CMakeLists.txt, isaac_ros_common/CMakeLists.txt, isaac_ros_gpu_partitioning/CMakeLists.txt, isaac_ros_launch_utils/setup.py
 - Sampled source files: isaac_ros_common/src/cuda_stream.cpp, isaac_ros_common/src/qos.cpp, isaac_ros_gpu_partitioning/src/gpu_partition_test_node.cpp, isaac_ros_gpu_partitioning/src/gpu_partition_test_node.hpp
 - Git tree state: captured
-- Evidence fingerprint: 253cb0a8416d88cf50cf34b81c13ed8920285af0367aaf88c96953de1b677689
+- Evidence fingerprint: a219bc2517a513a8399a2c5b0afd80e96588a3000746505dda700afff78dfd20
 
 ## Unverified / unknown
 

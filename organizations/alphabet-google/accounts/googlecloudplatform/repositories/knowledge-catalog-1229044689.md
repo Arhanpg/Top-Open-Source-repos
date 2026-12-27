@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T22:01:40+00:00
+- Captured: 2026-12-27T21:15:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -51,8 +51,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 7,524,570 |
-| Python | 2,440,359 |
+| TypeScript | 7,256,375 |
+| Python | 2,556,468 |
 | HTML | 237,110 |
 | JavaScript | 15,550 |
 | CSS | 4,421 |
@@ -61,7 +61,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- kc-connector/pyproject.toml (capture: captured) — dependency clues: PyYAML, acryl-datahub, azure-core, azure-identity, azure-storage-blob, azure-storage-file-datalake, boto3, botocore, cachetools, datasketches, deltalake, google-auth, greenlet, more-itertools, parse, psycopg2-binary, pure-sasl, pyarrow, pymetastore, pymysql
+- kc-connector/pyproject.toml (capture: captured) — dependency clues: GeoAlchemy2, PyYAML, acryl-datahub, azure-core, azure-identity, azure-storage-blob, azure-storage-file-datalake, boto3, botocore, cachetools, datasketches, db-dtypes, deltalake, google-auth, greenlet, more-itertools, parse, psycopg2-binary, pure-sasl, pyarrow
 - okf/pyproject.toml (capture: captured) — dependency clues: google-adk, google-cloud-bigquery, markdownify, pydantic, pytest, pyyaml
 - samples/discovery/requirements.txt (capture: captured) — dependency clues: google-adk, google-api-core, google-cloud-dataplex
 - samples/governance-agent/Dockerfile (capture: captured)
@@ -77,10 +77,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 9819
-- Forks at capture: 827
-- Last updated: 2026-12-20T05:44:03Z
-- Last pushed: 2026-12-19T08:01:16Z
+- Stars at capture: 9841
+- Forks at capture: 828
+- Last updated: 2026-12-27T05:36:22Z
+- Last pushed: 2026-12-24T12:02:35Z
 - Topics: Not supplied
 
 ## Required manual review

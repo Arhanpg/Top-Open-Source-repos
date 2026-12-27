@@ -6,8 +6,8 @@
 - Repository: [microsoft/playwright-dotnet](https://github.com/microsoft/playwright-dotnet)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/playwright-dotnet/blob/main/README.md)
-- README blob SHA: deb51a8c8074d72f4c39a3fbd70667e84fbee2b8
-- README bytes captured: 1895
+- README blob SHA: 59cafb9d7746a764365644557a502e234db141df
+- README bytes captured: 1896
 - README truncated at capture limit: False
 - Repository ID: 235572844
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T03:31:22+00:00
+- Captured: 2026-12-27T21:00:39+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,9 +50,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 7,094,997 |
-| TypeScript | 164,522 |
-| JavaScript | 82,106 |
+| C# | 7,145,619 |
+| TypeScript | 178,302 |
+| JavaScript | 82,220 |
 | Shell | 14,566 |
 | PowerShell | 412 |
 
@@ -62,10 +62,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - src/Playwright.sln (capture: captured)
 - src/Playwright.CLI/Playwright.CLI.csproj (capture: captured)
-- src/Playwright.Examples/Playwright.Examples.csproj (capture: captured)
-- src/Playwright.LocalNugetTest/Playwright.LocalNugetTest.csproj (capture: captured)
-- src/Playwright.MSTest.v4/Playwright.MSTest.v4.csproj (capture: captured)
-- src/Playwright.MSTest/Playwright.MSTest.csproj (capture: captured)
+- src/Playwright.Driver/Playwright.Driver.linux-arm64.csproj (capture: captured)
+- src/Playwright.Driver/Playwright.Driver.linux-x64.csproj (capture: captured)
+- src/Playwright.Driver/Playwright.Driver.osx-arm64.csproj (capture: captured)
+- src/Playwright.Driver/Playwright.Driver.osx-x64.csproj (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -76,10 +76,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 3040
+- Stars at capture: 3045
 - Forks at capture: 313
-- Last updated: 2026-12-20T01:16:03Z
-- Last pushed: 2026-12-18T12:30:07Z
+- Last updated: 2026-12-25T04:07:48Z
+- Last pushed: 2026-12-23T10:05:39Z
 - Topics: chrome, chromium, csharp, firefox, playwright, webkit
 
 ## Required manual review

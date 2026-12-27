@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T19:18:15+00:00
+- Captured: 2026-12-27T19:27:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,7 +76,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 1
 - Last updated: 2026-11-12T05:06:29Z
-- Last pushed: 2026-12-20T01:53:53Z
+- Last pushed: 2026-12-24T02:15:02Z
 - Topics: invoke, linter, plugin, pylint, pylint-plugin, task
 
 ## Required manual review

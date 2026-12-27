@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T01:04:05+00:00
+- Captured: 2026-12-27T21:35:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,15 +48,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 521,736 |
-| JavaScript | 29,520 |
+| TypeScript | 536,659 |
+| JavaScript | 30,045 |
 | Less | 11,691 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @types/d3-array, @types/d3-axis, @types/d3-dispatch, @types/d3-scale, @types/d3-selection, @types/d3-shape, @types/jasmine, @types/karma, @typescript-eslint/eslint-plugin, coverage-istanbul-loader, css-loader, d3-array, d3-axis, d3-dispatch, d3-scale, d3-selection, d3-shape, eslint, eslint-plugin-powerbi-visuals, jasmine
+- package.json (capture: captured) — dependency clues: @types/d3-array, @types/d3-axis, @types/d3-dispatch, @types/d3-scale, @types/d3-selection, @types/d3-shape, @types/jasmine, @types/karma, @types/node, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, coverage-istanbul-loader, css-loader, d3-array, d3-axis, d3-dispatch, d3-scale, d3-selection, d3-shape, eslint
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -68,9 +68,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: NOASSERTION
 - Stars at capture: 58
-- Forks at capture: 34
+- Forks at capture: 35
 - Last updated: 2026-10-26T05:04:35Z
-- Last pushed: 2026-11-24T16:34:23Z
+- Last pushed: 2026-12-25T15:23:32Z
 - Topics: Not supplied
 
 ## Required manual review

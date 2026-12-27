@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-aws-self-hosted-sandbox](https://github.com/aws-samples/sample-aws-self-hosted-sandbox)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-aws-self-hosted-sandbox/blob/main/README.md)
-- README blob SHA: 12b7d5338f483e169ab7efa8bb017af82963716a
-- README bytes captured: 48522
+- README blob SHA: 4091ddd57a3fb44f5fdba5df1f2cc0a3bd4732e6
+- README bytes captured: 49429
 - README truncated at capture limit: False
 - Repository ID: 1271762224
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T07:09:36+00:00
+- Captured: 2026-12-27T20:27:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,8 +76,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 829,276 |
-| HCL | 191,636 |
+| Python | 871,187 |
+| HCL | 192,261 |
 | Shell | 145,741 |
 | TypeScript | 123,659 |
 | CSS | 22,827 |
@@ -101,10 +101,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 12
+- Stars at capture: 13
 - Forks at capture: 1
-- Last updated: 2026-11-09T10:19:31Z
-- Last pushed: 2026-11-09T08:13:54Z
+- Last updated: 2026-12-21T07:14:21Z
+- Last pushed: 2026-12-24T04:01:32Z
 - Topics: agent-sandbox, eks, firecracker, sandbox
 
 ## Required manual review

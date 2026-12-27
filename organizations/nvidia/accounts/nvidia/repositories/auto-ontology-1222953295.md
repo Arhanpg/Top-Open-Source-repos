@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/auto-ontology/blob/main/README.md)
-- README blob SHA: 335d5cd6257e17c6f7fea59d1d9822312e132062
-- README bytes captured: 27918
+- README blob SHA: c1ecac1fe856762b9eb1073d1b98e20d32c2795a
+- README bytes captured: 27941
 - README truncated at capture limit: False
 - Repository ID: 1222953295
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T21:05:16+00:00
+- Captured: 2026-12-27T19:13:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -32,17 +32,20 @@ This is repository-owner metadata, not an independently verified technical summa
 ### README headings
 
 - Auto Ontology
-- Quickstart
+- Introduction
 - How it works
+- Evaluate
 - Use it from your agent
 - MCP server
 - Agent skills
 - REST API
-- Connectors, models, and predictions
+- Interoperability
+- Connectors and models
 - Sources
 - Models
 - Predictions
-- Evaluate
+- Quickstart
+- Examples
 - Contributing
 - Reference
 - License
@@ -75,12 +78,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 7,475,422 |
-| TypeScript | 2,194,362 |
+| Python | 8,130,789 |
+| TypeScript | 2,210,055 |
 | PLpgSQL | 1,174,902 |
-| CSS | 29,733 |
-| Standard ML | 15,935 |
-| Dockerfile | 15,748 |
+| CSS | 30,079 |
+| Dockerfile | 16,426 |
+| Standard ML | 15,939 |
 | Shell | 10,568 |
 | Go Template | 7,859 |
 | Makefile | 5,545 |
@@ -107,10 +110,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 20588
-- Forks at capture: 1936
-- Last updated: 2026-12-20T06:39:02Z
-- Last pushed: 2026-12-20T04:45:13Z
+- Stars at capture: 21022
+- Forks at capture: 2026
+- Last updated: 2026-12-27T07:12:31Z
+- Last pushed: 2026-12-27T06:21:23Z
 - Topics: Not supplied
 
 ## Required manual review

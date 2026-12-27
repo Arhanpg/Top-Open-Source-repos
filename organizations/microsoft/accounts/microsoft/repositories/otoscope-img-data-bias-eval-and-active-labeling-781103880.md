@@ -6,8 +6,8 @@
 - Repository: [microsoft/otoscope-img.data-bias-eval-and-active-labeling](https://github.com/microsoft/otoscope-img.data-bias-eval-and-active-labeling)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/otoscope-img.data-bias-eval-and-active-labeling/blob/main/README.md)
-- README blob SHA: f1a8b569e8a335112c8eaea2e13221da6ceb306d
-- README bytes captured: 6281
+- README blob SHA: 17c1c575b0d0f5c1b78c9528cecef46c8e6ef957
+- README bytes captured: 7120
 - README truncated at capture limit: False
 - Repository ID: 781103880
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T23:01:56+00:00
+- Captured: 2026-12-27T20:31:50+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,14 +61,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 50,458 |
-| Jupyter Notebook | 42,268 |
+| Python | 53,036 |
+| Jupyter Notebook | 42,287 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- requirements.txt (capture: captured) — dependency clues: Babel, Bottleneck, ImageHash, Jinja2, MarkupSafe, PyQt5, PyQt5-sip, PyWavelets, PyYAML, Pygments, Send2Trash, aiohttp, aiosignal, anyio, argon2-cffi, argon2-cffi-bindings, asttokens, async-lru, attrs, beautifulsoup4
+- pyproject.toml (capture: captured) — dependency clues: fsspec, ipykernel, jupyterlab, matplotlib, numpy, opencv-python, pandas, pillow, scikit-learn, scipy, seaborn, soupsieve, torch, torchvision
+- requirements.txt (capture: captured) — dependency clues: anyio, appnope, argon2-cffi, argon2-cffi-bindings, arrow, asttokens, async-lru, attrs, babel, beautifulsoup4, certifi, cffi, charset-normalizer, cloudpickle, colorama, comm, contourpy, cuda-bindings, cuda-pathfinder, cuda-toolkit
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -80,9 +81,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 5
-- Forks at capture: 4
+- Forks at capture: 6
 - Last updated: 2026-09-28T12:13:23Z
-- Last pushed: 2025-06-26T20:22:10Z
+- Last pushed: 2026-12-22T01:32:09Z
 - Topics: Not supplied
 
 ## Required manual review

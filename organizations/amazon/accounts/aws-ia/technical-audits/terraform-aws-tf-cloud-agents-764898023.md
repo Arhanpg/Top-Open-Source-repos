@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T03:58:04+00:00
+- Generated: 2026-12-27T23:08:46+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/aws-ia/terraform-aws-tf-cloud-agents/blob/main/README.md
-- README SHA: 2aa8d5655bb3af68f61f406a8cce7bb615edc953
+- README SHA: 958864ac759c143be8f92cb69f200160f14fa8fe
 - Manifests: none
 - Sampled source files: .config/functional_tests/post-entrypoint-helpers.sh, .config/functional_tests/pre-entrypoint-helpers.sh, .config/static_tests/post-entrypoint-helpers.sh, .config/static_tests/pre-entrypoint-helpers.sh
 - Git tree state: captured
-- Evidence fingerprint: bb6428faa563eb96b63ab4fe98e42739b7d1c0ed2a125143fc3dbd7d30a6ea9a
+- Evidence fingerprint: 39e9ca698ce91a90a4dcf7ab85431bf71620e3cf258129a9f388e62dbaac8c86
 
 ## Unverified / unknown
 

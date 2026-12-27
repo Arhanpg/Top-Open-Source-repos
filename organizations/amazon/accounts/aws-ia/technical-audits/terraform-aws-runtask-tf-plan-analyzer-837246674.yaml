@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-15T09:30:03+00:00'
-evidence_fingerprint: a96940849389f108653c0381d7d356d15e84675fbd33bd60fae8e4ab829c3053
+generated_at: '2026-12-27T22:58:44+00:00'
+evidence_fingerprint: 32693b1abd470dd83578594a4e167df32da79c58a0ccf401bdc85af69465b84c
 repository_metadata:
   company: Amazon
   account: aws-ia
@@ -14,18 +14,18 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-05-16T19:21:11Z'
+  pushed_at: '2026-12-23T20:38:08Z'
   stars: 57
   readme_url: https://github.com/aws-ia/terraform-aws-runtask-tf-plan-analyzer/blob/main/README.md
   readme_path: README.md
-  readme_sha: 5507d26b880705d20928dd2c302aeebadedbd76e
+  readme_sha: 02c723de4eb19bf91d09090d94c34d92a0eaadc4
   manifest_paths:
   - Makefile
-  - .project_automation/functional_tests/Dockerfile
-  - .project_automation/publication/Dockerfile
-  - .project_automation/static_tests/Dockerfile
   - lambda/runtask_callback/Makefile
   - lambda/runtask_callback/requirements.txt
+  - lambda/runtask_edge/Makefile
+  - lambda/runtask_edge/requirements.txt
+  - lambda/runtask_eventbridge/Makefile
   source_files_inspected:
   - .config/functional_tests/post-entrypoint-helpers.sh
   - .config/functional_tests/pre-entrypoint-helpers.sh
@@ -33,7 +33,7 @@ repository_metadata:
   - .config/static_tests/pre-entrypoint-helpers.sh
   repository_tree:
     status: captured
-    sha: ad9d7fbfe1a3248293a097e9fa26615b2423f84a
+    sha: 5eafbc7f30052e5781c26cf61b26e659f12d6110
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -105,14 +105,12 @@ analysis:
     languages:
     - Python
     - HCL
-    - Shell
-    - Smarty
     - Makefile
-    - Dockerfile
+    - Smarty
+    - Shell
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
-    - Docker build configuration
     - pip requirements file
     runtimes: []
     databases_and_storage: []
@@ -124,7 +122,8 @@ analysis:
   - 'Getting Started: For detailed setup instructions and best practices, please refer to the sections below:'
   - 'Getting Started: Enhance your Terraform workflows with AI-powered insights while maintaining security and responsible
     AI practices.'
-  - 'Usage: * Build and package the Lambda files'
+  - 'Usage: * Build and package the Lambda files (needs make, python3 and pip3; the module also runs this during
+    apply)'
   - 'Usage: * Enable Bedrock model access for Claude 3 Sonnet. Refer to this guide for more info.'
   - 'Usage: * Reference the examples/basic folder on how to use this module'
   limitations: []
@@ -136,23 +135,11 @@ evidence_sources:
 - type: README
   url: https://github.com/aws-ia/terraform-aws-runtask-tf-plan-analyzer/blob/main/README.md
   path: README.md
-  blob_sha: 5507d26b880705d20928dd2c302aeebadedbd76e
+  blob_sha: 02c723de4eb19bf91d09090d94c34d92a0eaadc4
   retrieved: true
 - type: manifest
   path: Makefile
-  blob_sha: bbd191084212f0461cab9ea448b7cc449f497b41
-  retrieved: true
-- type: manifest
-  path: .project_automation/functional_tests/Dockerfile
-  blob_sha: f3d5a48fdb118812448266d88bb4ab9dfd78246c
-  retrieved: true
-- type: manifest
-  path: .project_automation/publication/Dockerfile
-  blob_sha: e24e1b5b67976bd4f9700e3f864fc118c2f53f85
-  retrieved: true
-- type: manifest
-  path: .project_automation/static_tests/Dockerfile
-  blob_sha: 11e2da9f832797db275356d29ba03caf08c12eda
+  blob_sha: e288c6357f70b4dcbeca8af08f07f9cdd053588a
   retrieved: true
 - type: manifest
   path: lambda/runtask_callback/Makefile
@@ -162,31 +149,42 @@ evidence_sources:
   path: lambda/runtask_callback/requirements.txt
   blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
   retrieved: false
+- type: manifest
+  path: lambda/runtask_edge/Makefile
+  blob_sha: e5530147c1c3c301f94459f39ff119722fab0ce9
+  retrieved: true
+- type: manifest
+  path: lambda/runtask_edge/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: lambda/runtask_eventbridge/Makefile
+  blob_sha: e5530147c1c3c301f94459f39ff119722fab0ce9
+  retrieved: true
 - type: GitHub Languages API
   values:
     Python: 47241
-    HCL: 46062
-    Shell: 10587
+    HCL: 46317
+    Makefile: 8118
     Smarty: 4806
-    Makefile: 2157
-    Dockerfile: 1973
+    Shell: 2087
 - type: Git tree
   status: captured
-  sha: ad9d7fbfe1a3248293a097e9fa26615b2423f84a
+  sha: 5eafbc7f30052e5781c26cf61b26e659f12d6110
   truncated: false
 - type: source_file
   path: .config/functional_tests/post-entrypoint-helpers.sh
-  blob_sha: 2adbe5f42fa86348589ac150a2f486c06e300b61
+  blob_sha: 55f71aef04a062bcf93e9928dae40e93fa4309e4
   retrieved: true
 - type: source_file
   path: .config/functional_tests/pre-entrypoint-helpers.sh
-  blob_sha: 63a3adda59b1260d98bf98285c579ca0fe0e4082
+  blob_sha: 670ace9acc02c251ff18dfbd575550bd00fc64ba
   retrieved: true
 - type: source_file
   path: .config/static_tests/post-entrypoint-helpers.sh
-  blob_sha: d63be05c45dd92df380181b84fb3adbada9c4841
+  blob_sha: 29267623c5efa109b729223343bc02ff371d70ea
   retrieved: true
 - type: source_file
   path: .config/static_tests/pre-entrypoint-helpers.sh
-  blob_sha: 87ab74d75db8f349833b77c8b91aa026b692dd05
+  blob_sha: 9fe990e31a70b470bf5a0c2b3243dea502a146be
   retrieved: true

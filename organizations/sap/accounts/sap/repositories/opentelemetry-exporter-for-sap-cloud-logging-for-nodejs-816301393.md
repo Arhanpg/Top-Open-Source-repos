@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T01:47:41+00:00
+- Captured: 2026-12-27T20:05:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -83,7 +83,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 7
 - Forks at capture: 4
 - Last updated: 2026-11-03T14:41:12Z
-- Last pushed: 2026-11-03T14:41:06Z
+- Last pushed: 2026-12-26T15:05:55Z
 - Topics: cloud-foundry, monitoring, observability, opentelemetry
 
 ## Required manual review

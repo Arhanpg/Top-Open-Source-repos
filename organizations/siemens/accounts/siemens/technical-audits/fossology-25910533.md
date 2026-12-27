@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T03:45:49+00:00
+- Generated: 2026-12-27T23:12:16+00:00
 
 ## Project purpose
 
@@ -52,7 +52,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, Dockerfile, install/CMakeLists.txt, src/CMakeLists.txt, src/composer.json, src/adj2nest/CMakeLists.txt
 - Sampled source files: src/nomos/agent_tests/testdata/NomosTestfiles/LGPL/main.cpp, src/nomos/agent_tests/testdata/NomosTestfiles/See-file/main.c, src/pkgagent/agent/main.c, src/scanoss/agent/main.c
 - Git tree state: captured
-- Evidence fingerprint: da746c9a7e8aa122d2b929b055f9b7763cf3300135d1348ab9191eea90be94d9
+- Evidence fingerprint: a0c774b208867f5548b35f4cb4306169b8f9b9ac6094850d7e00ab2c77f3d68c
 
 ## Unverified / unknown
 

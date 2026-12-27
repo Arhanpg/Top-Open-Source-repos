@@ -6,8 +6,8 @@
 - Repository: [awslabs/implement-from-spec](https://github.com/awslabs/implement-from-spec)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/implement-from-spec/blob/main/README.md)
-- README blob SHA: 0206ddae70ae231f52f05a7167b7af72837b3890
-- README bytes captured: 45381
+- README blob SHA: ad2f2bc58c589d57a7abbf328884ac7af14e592f
+- README bytes captured: 46337
 - README truncated at capture limit: False
 - Repository ID: 1453094958
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T07:40:59+00:00
+- Captured: 2026-12-27T19:46:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,7 +76,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 2,481,157 |
+| Python | 2,494,722 |
 | Shell | 23,722 |
 | PowerShell | 9,151 |
 
@@ -98,7 +98,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 1
 - Last updated: 2026-12-08T14:42:09Z
-- Last pushed: 2026-12-11T19:21:23Z
+- Last pushed: 2026-12-23T20:04:35Z
 - Topics: Not supplied
 
 ## Required manual review

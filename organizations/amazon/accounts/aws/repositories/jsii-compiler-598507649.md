@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T22:23:52+00:00
+- Captured: 2026-12-27T21:55:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,7 +74,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 1,985,502 |
+| TypeScript | 1,994,494 |
 | Shell | 932 |
 | JavaScript | 931 |
 | Batchfile | 30 |
@@ -100,9 +100,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 50
-- Forks at capture: 59
-- Last updated: 2026-12-19T13:15:50Z
-- Last pushed: 2026-12-20T05:10:56Z
+- Forks at capture: 62
+- Last updated: 2026-12-20T14:25:11Z
+- Last pushed: 2026-12-27T00:25:55Z
 - Topics: aws, cdk, compiler, typescript
 
 ## Required manual review

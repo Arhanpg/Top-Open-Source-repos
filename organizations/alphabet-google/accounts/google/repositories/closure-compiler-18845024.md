@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T01:04:17+00:00
+- Captured: 2026-12-27T22:17:39+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,8 +80,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 26,804,216 |
-| Java | 23,717,460 |
+| JavaScript | 26,806,463 |
+| Java | 23,808,086 |
 | Starlark | 30,646 |
 | Go Template | 28,906 |
 | Shell | 7,358 |
@@ -104,10 +104,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 7713
-- Forks at capture: 1196
-- Last updated: 2026-12-19T23:25:28Z
-- Last pushed: 2026-12-19T18:33:57Z
+- Stars at capture: 7715
+- Forks at capture: 1201
+- Last updated: 2026-12-26T16:50:19Z
+- Last pushed: 2026-12-23T22:58:03Z
 - Topics: closure-compiler, javascript, optimization, typechecking
 
 ## Required manual review

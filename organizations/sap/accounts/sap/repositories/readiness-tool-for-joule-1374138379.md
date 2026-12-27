@@ -6,8 +6,8 @@
 - Repository: [SAP/readiness-tool-for-joule](https://github.com/SAP/readiness-tool-for-joule)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP/readiness-tool-for-joule/blob/main/README.md)
-- README blob SHA: e3178f30345540a58943c8a292ebb6beac2a2552
-- README bytes captured: 11156
+- README blob SHA: 1d920b79b42eeb9e628c8e6b93ac40f8670e0af2
+- README bytes captured: 11718
 - README truncated at capture limit: False
 - Repository ID: 1374138379
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T20:29:27+00:00
+- Captured: 2026-12-27T20:34:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -65,8 +65,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| ABAP | 604,227 |
-| ABAP CDS | 36,777 |
+| ABAP | 605,269 |
+| ABAP CDS | 38,370 |
 | HTML | 8,959 |
 
 ## Build and dependency manifest paths
@@ -87,7 +87,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-11-12T04:22:26Z
-- Last pushed: 2026-12-20T01:16:26Z
+- Last pushed: 2026-12-25T18:52:05Z
 - Topics: configuration, diagnostics, joule, readiness, sap-fiori, sap-flp-plugin, sap-rap, sap-s4hana, sapui5
 
 ## Required manual review

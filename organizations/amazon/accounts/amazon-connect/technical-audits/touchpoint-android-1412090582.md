@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T22:55:47+00:00
+- Generated: 2026-12-27T23:21:45+00:00
 
 ## Project purpose
 
@@ -53,7 +53,7 @@ No setup information established.
 - Manifests: build.gradle.kts, Makefile, touchpoint-chat/build.gradle.kts, touchpoint-core-android/build.gradle.kts, touchpoint-core/build.gradle.kts, touchpoint-development/build.gradle.kts
 - Sampled source files: Scripts/lib/kotlin_source.py, touchpoint-chat/src/androidTest/kotlin/com/amazon/connect/touchpoint/chat/ui/AccessibilityAudit.kt, touchpoint-chat/src/androidTest/kotlin/com/amazon/connect/touchpoint/chat/ui/AuthenticationCardTest.kt, touchpoint-chat/src/androidTest/kotlin/com/amazon/connect/touchpoint/chat/ui/ChatSurfaceTest.kt
 - Git tree state: captured
-- Evidence fingerprint: 636e5afcfae318574feeb0cfa80e5b9a2a8aeb3aa709f7d678f48a08e42f5fc8
+- Evidence fingerprint: 57f362776badd0a937493e0318fc26edbacc949bcc26f80549a51c60439aa023
 
 ## Unverified / unknown
 

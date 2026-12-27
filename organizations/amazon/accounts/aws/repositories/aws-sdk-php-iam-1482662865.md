@@ -6,8 +6,8 @@
 - Repository: [aws/aws-sdk-php-iam](https://github.com/aws/aws-sdk-php-iam)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/aws-sdk-php-iam/blob/main/README.md)
-- README blob SHA: f137e5e51b911e3976ff1187d04a7a6ed820d382
-- README bytes captured: 17
+- README blob SHA: Not captured
+- README bytes captured: 0
 - README truncated at capture limit: False
 - Repository ID: 1482662865
 - Evidence state: evidence captured; manual review pending
@@ -21,9 +21,9 @@ This is repository-owner metadata, not an independently verified technical summa
 
 ## README capture
 
-- Status: captured
-- Unavailable reason: Not applicable
-- Captured: 2026-12-20T20:48:03+00:00
+- Status: unavailable
+- Unavailable reason: GitHub returned 404 for a README
+- Captured: 2026-12-27T20:25:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -31,7 +31,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 ### README headings
 
-- aws-sdk-php-iam
+- No headings captured
 
 ## README section evidence excerpts
 
@@ -45,27 +45,27 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Unknown | Not captured |
+| PHP | 4,625,315 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- No recognised manifests found or captured
+- composer.json (capture: captured) — dependency clues: aws-sdk/core, smithy/auth, smithy/client, smithy/core, smithy/http, smithy/protocol, smithy/protocol-aws
 
 - Manifest scan truncated by GitHub: False
-- Manifest capture state: none_found
+- Manifest capture state: captured
 
 ## Lifecycle metadata
 
 - Archived: False
 - Fork: False
 - Disabled: False
-- Licence SPDX: Unknown
+- Licence SPDX: Apache-2.0
 - Stars at capture: 0
-- Forks at capture: 0
-- Last updated: 2026-12-14T22:49:08Z
-- Last pushed: 2026-12-03T20:43:38Z
+- Forks at capture: 1
+- Last updated: 2026-12-21T00:52:17Z
+- Last pushed: 2026-12-22T22:57:33Z
 - Topics: Not supplied
 
 ## Required manual review

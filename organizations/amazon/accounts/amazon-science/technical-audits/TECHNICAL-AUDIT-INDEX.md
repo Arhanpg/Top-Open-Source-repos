@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-27T13:28:01+00:00
+Updated: 2026-12-27T23:24:19+00:00
 
 ## Status counts
 
-- evidence_only: 539
+- evidence_only: 540
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -144,6 +144,7 @@ Updated: 2026-12-27T13:28:01+00:00
 | datatuner-345994729 | evidence_only | [datatuner-345994729.md](datatuner-345994729.md) | [datatuner-345994729.yaml](datatuner-345994729.yaml) |
 | declarativedatapipeline-1089836996 | evidence_only | [declarativedatapipeline-1089836996.md](declarativedatapipeline-1089836996.md) | [declarativedatapipeline-1089836996.yaml](declarativedatapipeline-1089836996.yaml) |
 | deepmtl2r-954428956 | evidence_only | [deepmtl2r-954428956.md](deepmtl2r-954428956.md) | [deepmtl2r-954428956.yaml](deepmtl2r-954428956.yaml) |
+| degraded-clinical-dialogue-datasets-1507205653 | evidence_only | [degraded-clinical-dialogue-datasets-1507205653.md](degraded-clinical-dialogue-datasets-1507205653.md) | [degraded-clinical-dialogue-datasets-1507205653.yaml](degraded-clinical-dialogue-datasets-1507205653.yaml) |
 | dem-distribution-edited-model-935469631 | evidence_only | [dem-distribution-edited-model-935469631.md](dem-distribution-edited-model-935469631.md) | [dem-distribution-edited-model-935469631.yaml](dem-distribution-edited-model-935469631.yaml) |
 | detecting-adversarial-samples-using-sagemaker-452763965 | evidence_only | [detecting-adversarial-samples-using-sagemaker-452763965.md](detecting-adversarial-samples-using-sagemaker-452763965.md) | [detecting-adversarial-samples-using-sagemaker-452763965.yaml](detecting-adversarial-samples-using-sagemaker-452763965.yaml) |
 | dialogue-meaning-representation-488410050 | evidence_only | [dialogue-meaning-representation-488410050.md](dialogue-meaning-representation-488410050.md) | [dialogue-meaning-representation-488410050.yaml](dialogue-meaning-representation-488410050.yaml) |

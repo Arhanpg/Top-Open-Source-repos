@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T21:06:04+00:00
+- Captured: 2026-12-27T20:45:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -79,7 +79,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Ruby | 287,407,971 |
+| Ruby | 288,103,590 |
 | Gherkin | 271,765 |
 | Mustache | 60,651 |
 | JavaScript | 17,197 |
@@ -104,10 +104,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 3653
-- Forks at capture: 1230
-- Last updated: 2026-12-20T04:15:28Z
-- Last pushed: 2026-12-18T22:44:27Z
+- Stars at capture: 3652
+- Forks at capture: 1233
+- Last updated: 2026-12-21T03:50:35Z
+- Last pushed: 2026-12-24T20:56:16Z
 - Topics: aws, aws-sdk, cloud, ruby
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T22:28:26+00:00
+- Generated: 2026-12-27T23:20:01+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_cumotion/blob/main/README.md
-- README SHA: dbf2c59119983f755b0709189aeab908b98f5107
+- README SHA: cae003c1881026169934ddb854c6d41b84ed1780
 - Manifests: isaac_ros_cumotion/CMakeLists.txt, isaac_ros_cumotion_controllers/CMakeLists.txt, isaac_ros_cumotion_examples/setup.py, isaac_ros_cumotion_interfaces/CMakeLists.txt, isaac_ros_cumotion_moveit/CMakeLists.txt, isaac_ros_cumotion_object_attachment/CMakeLists.txt
 - Sampled source files: isaac_ros_cumotion/src/cumotion_planner.cpp, isaac_ros_cumotion/src/impl/cumotion_logger_bridge.cpp, isaac_ros_cumotion/src/impl/ik_solver_impl.cpp, isaac_ros_cumotion/src/impl/robot_manager_impl.cpp
 - Git tree state: captured
-- Evidence fingerprint: c5eecd4f8f4454a6540591d92b9ca05dab76c7ed88ebd33fc7f68fee9a56b18f
+- Evidence fingerprint: 27bc7cc69b7e4cb6806a89ab9994d46183fbcf645c58a3cef417b09df9e8ed97
 
 ## Unverified / unknown
 

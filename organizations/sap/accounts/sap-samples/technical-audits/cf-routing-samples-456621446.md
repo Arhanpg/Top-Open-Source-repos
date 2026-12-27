@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T23:04:52+00:00
+- Generated: 2026-12-27T23:16:41+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Go, Python, Java, Ruby, JavaScript, Procfile
+- Languages: Go, Java, Python, Ruby, JavaScript, Procfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @grpc/grpc-js, @grpc/proto-loader, golang.org/x/net, golang.org/x/sys, golang.org/x/text, google.golang.org/genproto/googleapis/rpc, google.golang.org/grpc, google.golang.org/protobuf
 - Build/package tools: Gradle build file, Go module manifest, npm-compatible manifest
@@ -51,7 +51,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: htt
 - Manifests: http2/build.gradle, ip-allow-listing-route-service/go.mod, http2/go-grpc/go.mod, http2/go-http2/go.mod, http2/node-grpc/package.json, http2/node-http2/package.json
 - Sampled source files: http2/go-grpc/main.go, http2/go-http2/main.go, http2/node-grpc/index.js, http2/node-http2/index.js
 - Git tree state: captured
-- Evidence fingerprint: 2efa84f32266b1167d0bc366a95c02677790e06a651385ff6fbc7bf876e65652
+- Evidence fingerprint: 843be3846e4ed80d8ea7c3b87a08482efccbe3df24af17bb7e622ccddfb2d139
 
 ## Unverified / unknown
 

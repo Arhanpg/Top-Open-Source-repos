@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-No GitHub description supplied.
+Brand knowledge graph for retail and CPG AI on AWS. An apparel ontology grounds LLMs and vision models on Amazon Bedrock so they describe every product in the same terms. GraphRAG on Amazon Neptune Analytics answers styling questions with the path behind each citation, next to RAG. The same graph supports merchandising and trend discovery.
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T08:06:00+00:00
+- Captured: 2026-12-27T20:47:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -97,10 +97,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 3
+- Stars at capture: 4
 - Forks at capture: 0
-- Last updated: 2026-12-02T23:01:13Z
-- Last pushed: 2026-12-08T22:39:45Z
+- Last updated: 2026-12-17T07:51:40Z
+- Last pushed: 2026-12-23T13:15:58Z
 - Topics: Not supplied
 
 ## Required manual review

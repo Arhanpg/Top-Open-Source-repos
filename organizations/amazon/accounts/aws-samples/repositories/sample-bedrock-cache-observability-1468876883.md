@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-bedrock-cache-observability](https://github.com/aws-samples/sample-bedrock-cache-observability)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-bedrock-cache-observability/blob/main/README.md)
-- README blob SHA: d8add0a14e8a18b2a7183e4b3ac6b410ba107bef
-- README bytes captured: 33111
+- README blob SHA: 423753f082d35b99d3a3a414755669cd68a78f6f
+- README bytes captured: 38228
 - README truncated at capture limit: False
 - Repository ID: 1468876883
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T20:02:15+00:00
+- Captured: 2026-12-27T20:40:14+00:00
 
 ### Short excerpt (up to 300 words)
 
-> AI agents and workflows Run from the repository An **AWS account** with
+> AI agents and workflows The following improvements are Run from the repository An **AWS account** with The following improvements are
 
 ### README headings
 
@@ -42,10 +42,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Manual deployment
 - 1. Create the log group + enable Bedrock invocation logging
 - Role Bedrock assumes to write logs (edit the JSONs to your account/region first)
-- Turn logging ON. The `cloudWatchConfig` block = "CloudWatch Logs" destination
-- (required for our subscription filter). `textDataDeliveryEnabled` = the "Text"
-- data type. To ALSO archive to S3 ("Both"), add an "s3Config" block — but
-- CloudWatch is the one this solution reads from; S3-only would NOT work.
+- Enable text-only delivery to the CloudWatch Logs subscription's log group.
 - 2. Deploy Lambda 1 — the log processor
 - Execution role: read its own logs + PutMetricData
 - Package + create
@@ -61,6 +58,9 @@ This is repository-owner metadata, not an independently verified technical summa
 - Metrics reference
 - Interpreting the metrics ("is that good or bad?")
 - If the hit rate is low: check what's in the cached prefix
+- Optimization and security tightening features
+- Optimization
+- Security tightening
 
 ## README section evidence excerpts
 
@@ -70,6 +70,10 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 > AI agents and workflows
 
+### Features and capabilities: Optimization and security tightening features
+
+> The following improvements are
+
 ### Getting started and usage: Quickstart
 
 > Run from the repository
@@ -78,13 +82,17 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 > An **AWS account** with
 
+### Limitations and security: Optimization and security tightening features
+
+> The following improvements are
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Python | 128,102 |
+| Python | 132,617 |
 | Shell | 2,537 |
 
 ## Build and dependency manifest paths
@@ -106,7 +114,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-12-16T02:09:21Z
-- Last pushed: 2026-11-23T14:43:27Z
+- Last pushed: 2026-12-24T19:46:53Z
 - Topics: bedrock, cache, cloudwatch-alarm, cloudwatch-dashboard, cloudwatchlogs
 
 ## Required manual review

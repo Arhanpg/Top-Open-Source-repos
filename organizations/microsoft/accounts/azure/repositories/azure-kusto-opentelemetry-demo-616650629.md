@@ -6,8 +6,8 @@
 - Repository: [Azure/Azure-kusto-opentelemetry-demo](https://github.com/Azure/Azure-kusto-opentelemetry-demo)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/Azure-kusto-opentelemetry-demo/blob/main/README.md)
-- README blob SHA: 27048f2007e9001f0c18007c51e94c74e4e25e5e
-- README bytes captured: 6514
+- README blob SHA: f49f5953a17fd51f70ee4f4fa5f22f97aa2eb14f
+- README bytes captured: 6493
 - README truncated at capture limit: False
 - Repository ID: 616650629
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T21:04:52+00:00
+- Captured: 2026-12-27T20:35:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,22 +53,22 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 102,567 |
+| TypeScript | 102,685 |
 | Elixir | 59,151 |
-| Go | 46,181 |
-| Dockerfile | 18,858 |
+| Go | 46,665 |
+| Python | 25,633 |
 | C# | 18,538 |
-| Python | 17,369 |
+| Dockerfile | 18,425 |
 | Rust | 15,102 |
 | C++ | 14,990 |
 | CSS | 14,369 |
 | HTML | 12,415 |
 | Java | 11,400 |
-| JavaScript | 10,489 |
+| JavaScript | 10,502 |
 | PHP | 7,159 |
 | Erlang | 7,092 |
-| Makefile | 6,528 |
-| Shell | 4,817 |
+| Makefile | 6,566 |
+| Shell | 6,083 |
 | CMake | 2,979 |
 | Kotlin | 1,778 |
 | Ruby | 1,766 |
@@ -97,7 +97,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 10
 - Forks at capture: 10
 - Last updated: 2026-11-02T07:43:27Z
-- Last pushed: 2026-12-18T07:29:43Z
+- Last pushed: 2026-12-21T09:31:07Z
 - Topics: Not supplied
 
 ## Required manual review

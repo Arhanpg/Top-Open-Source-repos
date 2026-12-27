@@ -6,8 +6,8 @@
 - Repository: [dotnet/roslynator](https://github.com/dotnet/roslynator)
 - Default branch: main
 - README: [Open upstream README](https://github.com/dotnet/roslynator/blob/main/README.md)
-- README blob SHA: 76ea563312159b7de7b7726e9be79ad408b72336
-- README bytes captured: 5911
+- README blob SHA: 53439efe15d9be4d80d25d42df85ce9da38deb27
+- README bytes captured: 6022
 - README truncated at capture limit: False
 - Repository ID: 57153744
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T19:36:52+00:00
+- Captured: 2026-12-27T19:10:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,8 +55,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 9,040,106 |
-| TypeScript | 68,773 |
+| C# | 9,260,953 |
+| TypeScript | 68,867 |
 | PowerShell | 26,841 |
 | Batchfile | 725 |
 
@@ -80,10 +80,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 3501
-- Forks at capture: 302
-- Last updated: 2026-12-19T01:16:05Z
-- Last pushed: 2026-12-17T21:54:23Z
+- Stars at capture: 3502
+- Forks at capture: 304
+- Last updated: 2026-12-24T07:23:46Z
+- Last pushed: 2026-12-26T22:39:09Z
 - Topics: csharp, dotnet, roslyn, visual-studio
 
 ## Required manual review

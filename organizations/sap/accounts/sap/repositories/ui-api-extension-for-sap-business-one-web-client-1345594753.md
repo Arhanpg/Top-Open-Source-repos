@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-A Visual Studio Code extension on GithubGitHub Copilot to support UI API development for SAP Business One, Web cClient UI API development.
+A Visual Studio Code extension on GithubGitHub Copilot to support UI API development for SAP Business One, Web Client UI API development.
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T08:10:36+00:00
+- Captured: 2026-12-27T21:21:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,10 +80,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1
-- Forks at capture: 0
-- Last updated: 2026-11-12T12:13:37Z
-- Last pushed: 2026-12-10T03:51:24Z
+- Stars at capture: 2
+- Forks at capture: 2
+- Last updated: 2026-12-24T21:09:45Z
+- Last pushed: 2026-12-24T02:38:52Z
 - Topics: ai, extension, sapbusinessone, uiapi, webclient
 
 ## Required manual review

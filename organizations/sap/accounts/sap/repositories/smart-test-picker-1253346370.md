@@ -6,8 +6,8 @@
 - Repository: [SAP/smart-test-picker](https://github.com/SAP/smart-test-picker)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP/smart-test-picker/blob/main/README.md)
-- README blob SHA: 5c8bb9d0ca1badbeb07d3f8e2517fc81e448dd8e
-- README bytes captured: 12606
+- README blob SHA: 90ecce5cc93de80714cb8be7871ac1dde29ecd8f
+- README bytes captured: 7860
 - README truncated at capture limit: False
 - Repository ID: 1253346370
 - Evidence state: evidence captured; manual review pending
@@ -23,20 +23,18 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T21:00:04+00:00
+- Captured: 2026-12-27T21:04:39+00:00
 
 ### Short excerpt (up to 300 words)
 
-> These examples use a Java 17 or later. Inventory follows the effective
+> Java 17 or later. Inventory follows the effective
 
 ### README headings
 
 - Smart Test Picker
 - Requirements and boundaries
-- Quick start: Gradle
-- Quick start: Maven
-- One-shard assignment
-- Quick start: CLI join and selection
+- Native v3 walkthrough
+- Local development snapshots
 - Safety and known limitations
 - Legacy workflows
 - Reference and development
@@ -44,10 +42,6 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
-
-### Getting started and usage: Quick start: Gradle
-
-> These examples use a
 
 ### Technology and requirements: Requirements and boundaries
 
@@ -63,7 +57,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 2,541,185 |
+| Java | 2,718,351 |
 | Python | 37,371 |
 | Shell | 1,985 |
 
@@ -90,7 +84,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 14
 - Forks at capture: 2
 - Last updated: 2026-12-16T06:50:01Z
-- Last pushed: 2026-12-19T22:47:09Z
+- Last pushed: 2026-12-25T15:16:27Z
 - Topics: ci-cd, code-coverage, developer-tools, git-diff, gradle-plugin, jacoco, java, junit5, maven-plugin, regression-testing, rts, test-optimization, test-selection
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/cosmos-framework](https://github.com/NVIDIA/cosmos-framework)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/cosmos-framework/blob/main/README.md)
-- README blob SHA: 168c8325e9030d78412a95f723c46dbc219857db
-- README bytes captured: 15135
+- README blob SHA: 7799bcc4904b3a2c50946b6d22be9a860eaa8c93
+- README bytes captured: 16910
 - README truncated at capture limit: False
 - Repository ID: 1243757086
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T21:32:16+00:00
+- Captured: 2026-12-27T19:33:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -41,7 +41,9 @@ This is repository-owner metadata, not an independently verified technical summa
 - Training
 - Transfer-Auto and Sim-Auto
 - Inference
-- Inference optimization with NVIDIA NIM
+- Serving
+- Optimized inference with NVIDIA NIM
+- Build your own NIM with the Cosmos3 NIM Recipe
 - Policy Server
 - Post-training and RL
 - Agent Skills
@@ -61,13 +63,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 52,155,672 |
+| Python | 58,146,389 |
 | C++ | 705,221 |
-| Shell | 217,420 |
+| Shell | 226,670 |
 | Cuda | 164,676 |
 | Dockerfile | 80,816 |
+| Jinja | 31,230 |
 | C | 20,033 |
-| Jinja | 13,557 |
 | Makefile | 7,105 |
 | Just | 6,850 |
 | CSS | 1,640 |
@@ -92,10 +94,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 704
+- Stars at capture: 711
 - Forks at capture: 237
-- Last updated: 2026-12-19T06:52:58Z
-- Last pushed: 2026-12-19T16:24:51Z
+- Last updated: 2026-12-25T04:33:02Z
+- Last pushed: 2026-12-24T18:25:57Z
 - Topics: Not supplied
 
 ## Required manual review

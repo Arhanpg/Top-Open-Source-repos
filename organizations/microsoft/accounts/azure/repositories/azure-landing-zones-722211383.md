@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T21:13:51+00:00
+- Captured: 2026-12-27T20:44:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -71,7 +71,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 108
 - Forks at capture: 75
 - Last updated: 2026-12-14T09:24:57Z
-- Last pushed: 2026-12-17T08:07:54Z
+- Last pushed: 2026-12-23T08:30:54Z
 - Topics: azure, azure-landing-zones, azurelandingzones
 
 ## Required manual review

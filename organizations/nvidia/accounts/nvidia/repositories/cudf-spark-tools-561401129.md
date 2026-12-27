@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T21:54:51+00:00
+- Captured: 2026-12-27T19:57:02+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -49,7 +49,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Scala | 3,488,218 |
-| Python | 1,544,417 |
+| Python | 1,613,937 |
 | Shell | 36,784 |
 | Gherkin | 14,092 |
 | jq | 6,797 |
@@ -74,7 +74,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 74
 - Forks at capture: 67
 - Last updated: 2026-12-17T14:32:24Z
-- Last pushed: 2026-12-15T08:47:09Z
+- Last pushed: 2026-12-23T14:15:18Z
 - Topics: Not supplied
 
 ## Required manual review

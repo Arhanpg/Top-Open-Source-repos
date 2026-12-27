@@ -6,8 +6,8 @@
 - Repository: [awslabs/support-solutions-aws](https://github.com/awslabs/support-solutions-aws)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/support-solutions-aws/blob/main/README.md)
-- README blob SHA: a86938d52d2303e1584166f132fa9218511d311d
-- README bytes captured: 4009
+- README blob SHA: 5d787aaa802e571b5f9887344a0040429f01b2a1
+- README bytes captured: 4409
 - README truncated at capture limit: False
 - Repository ID: 1321999653
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T08:57:36+00:00
+- Captured: 2026-12-27T20:51:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,17 +54,17 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 5,900,280 |
+| Python | 6,187,966 |
 | JavaScript | 1,194,662 |
 | TypeScript | 694,167 |
-| Shell | 143,674 |
+| Shell | 147,649 |
 | PowerShell | 61,939 |
 | HCL | 54,692 |
 | Jupyter Notebook | 27,833 |
+| HTML | 19,493 |
 | CSS | 8,296 |
-| Makefile | 4,113 |
+| Makefile | 6,715 |
 | Dockerfile | 3,569 |
-| HTML | 2,333 |
 
 ## Build and dependency manifest paths
 
@@ -87,9 +87,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT-0
 - Stars at capture: 5
-- Forks at capture: 6
+- Forks at capture: 7
 - Last updated: 2026-12-09T06:43:09Z
-- Last pushed: 2026-12-10T20:00:20Z
+- Last pushed: 2026-12-22T15:17:36Z
 - Topics: Not supplied
 
 ## Required manual review

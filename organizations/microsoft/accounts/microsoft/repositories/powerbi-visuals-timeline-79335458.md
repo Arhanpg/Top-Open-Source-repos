@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T03:36:33+00:00
+- Captured: 2026-12-27T21:42:50+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,7 +48,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 296,847 |
+| TypeScript | 297,102 |
 | Less | 3,072 |
 | JavaScript | 1,692 |
 
@@ -56,7 +56,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @types/d3-array, @types/d3-drag, @types/d3-selection, @types/d3-shape, @types/jasmine, @types/karma, @types/node, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, css-loader, d3-array, d3-drag, d3-selection, d3-shape, eslint, eslint-plugin-powerbi-visuals, jasmine, karma, karma-chrome-launcher, karma-coverage
+- package.json (capture: captured) — dependency clues: @types/d3-array, @types/d3-drag, @types/d3-selection, @types/d3-shape, @types/jasmine, @types/karma, @types/node, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, css-loader, d3-array, d3-drag, d3-selection, d3-shape, eslint, eslint-plugin-powerbi-visuals, karma, karma-chrome-launcher, karma-coverage, karma-jasmine
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -70,7 +70,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 54
 - Forks at capture: 62
 - Last updated: 2026-11-15T15:25:05Z
-- Last pushed: 2026-12-16T12:44:12Z
+- Last pushed: 2026-12-24T14:47:13Z
 - Topics: Not supplied
 
 ## Required manual review

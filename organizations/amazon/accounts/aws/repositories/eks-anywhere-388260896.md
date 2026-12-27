@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T22:00:17+00:00
+- Captured: 2026-12-27T21:28:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,7 +50,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 9,679,847 |
+| Go | 9,685,603 |
 | Shell | 124,554 |
 | Makefile | 58,935 |
 | Python | 26,468 |
@@ -80,7 +80,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2094
 - Forks at capture: 333
 - Last updated: 2026-12-17T20:40:08Z
-- Last pushed: 2026-12-18T03:20:04Z
+- Last pushed: 2026-12-23T20:47:30Z
 - Topics: aws, baremetal, baremetal-provisioning, docker, eks, k8s, kubernetes, kubernetes-cluster, kubernetes-deployment, tinkerbell, vmware
 
 ## Required manual review

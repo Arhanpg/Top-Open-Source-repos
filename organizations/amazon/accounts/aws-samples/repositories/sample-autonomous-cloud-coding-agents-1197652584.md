@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T19:19:04+00:00
+- Captured: 2026-12-27T19:52:02+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,7 +74,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 12,311,950 |
+| TypeScript | 12,313,040 |
 | Python | 3,079,629 |
 | JavaScript | 105,229 |
 | Shell | 74,618 |
@@ -102,10 +102,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 223
-- Forks at capture: 64
-- Last updated: 2026-12-19T16:06:58Z
-- Last pushed: 2026-12-19T06:25:39Z
+- Stars at capture: 225
+- Forks at capture: 65
+- Last updated: 2026-12-26T13:55:15Z
+- Last pushed: 2026-12-26T06:28:42Z
 - Topics: agent-sandbox, agentcore, autonomous-agents, aws, background-agents, code-sandbox, coding-agents, dark-factory, sandbox, software-factory
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T09:22:53+00:00
+- Captured: 2026-12-27T22:44:19+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 4378
-- Forks at capture: 621
-- Last updated: 2026-12-17T19:00:49Z
-- Last pushed: 2026-12-18T21:54:09Z
+- Stars at capture: 4381
+- Forks at capture: 622
+- Last updated: 2026-12-25T03:43:14Z
+- Last pushed: 2026-12-25T21:52:04Z
 - Topics: dotnet, engine, expression-evaluator, nuget, rules, rules-engine, workflow
 
 ## Required manual review

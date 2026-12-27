@@ -6,8 +6,8 @@
 - Repository: [microsoft/playwright-java](https://github.com/microsoft/playwright-java)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/playwright-java/blob/main/README.md)
-- README blob SHA: 0b13935a6a3bcf66342efc5a39e04b58b19e4566
-- README bytes captured: 2823
+- README blob SHA: 919681fc7e1a9b1344561e05ebc19d21f2ec7503
+- README bytes captured: 2824
 - README truncated at capture limit: False
 - Repository ID: 298640027
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T03:31:34+00:00
+- Captured: 2026-12-27T21:02:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,7 +50,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 7,195,744 |
+| Java | 7,271,256 |
 | HTML | 523,111 |
 | TypeScript | 39,020 |
 | CSS | 38,854 |
@@ -77,10 +77,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1579
-- Forks at capture: 313
-- Last updated: 2026-12-19T23:38:06Z
-- Last pushed: 2026-12-18T12:31:53Z
+- Stars at capture: 1580
+- Forks at capture: 314
+- Last updated: 2026-12-22T20:14:21Z
+- Last pushed: 2026-12-23T09:53:47Z
 - Topics: java, playwright
 
 ## Required manual review

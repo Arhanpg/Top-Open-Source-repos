@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T12:54:24+00:00
+- Generated: 2026-12-27T22:57:49+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: integration/package.json, Android/AmazonConnectInAppCallingAndroidSample/build.gradle, Backend/AmazonConnectNetraApiSample/package.json, Web/amazon-connect-ccp-web-calling-example/package.json, Web/amazon-connect-multi-user-web-calling-sample/package.json, Android/AmazonConnectInAppCallingAndroidSample/app/build.gradle
 - Sampled source files: Web/amazon-connect-multi-user-web-calling-sample/server/index.js, Web/amazon-connect-multi-user-web-calling-sample/client/index.js, Android/AmazonConnectInAppCallingAndroidSample/app/src/main/java/com/amazonaws/services/connect/inappcalling/sample/CallConfiguration.kt, Android/AmazonConnectInAppCallingAndroidSample/app/src/main/java/com/amazonaws/services/connect/inappcalling/sample/common/Extensions.kt
 - Git tree state: captured
-- Evidence fingerprint: 71012158a8ca13d69af7d02f3a8a7dcfd517e2620c21d15d5cae42f46c325b7a
+- Evidence fingerprint: a727c91db22980a6c65f3441f6c663c0c8f18d9eb20b82f52ef6dc3621b87913
 
 ## Unverified / unknown
 

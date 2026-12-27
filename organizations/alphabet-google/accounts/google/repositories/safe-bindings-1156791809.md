@@ -6,8 +6,8 @@
 - Repository: [google/safe-bindings](https://github.com/google/safe-bindings)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/safe-bindings/blob/main/README.md)
-- README blob SHA: 49fccaa1f5ff64625a561b93c27c72acbc0c0d47
-- README bytes captured: 1627
+- README blob SHA: 0fc04f4a0c035f4366cecd39d4896b386befddf1
+- README bytes captured: 1789
 - README truncated at capture limit: False
 - Repository ID: 1156791809
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T20:11:40+00:00
+- Captured: 2026-12-27T19:00:30+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -49,22 +49,22 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 1,312,960 |
-| Rust | 1,058,172 |
-| CMake | 34,582 |
-| C | 21,941 |
-| Shell | 21,119 |
+| C++ | 1,432,932 |
+| Rust | 1,120,831 |
+| CMake | 44,853 |
+| C | 24,707 |
+| Shell | 21,186 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
+- crubit_helpers/CMakeLists.txt (capture: captured)
 - deflate/CMakeLists.txt (capture: captured)
 - elf/Cargo.toml (capture: captured) — dependency clues: anyhow, crubit_annotate, elf, googletest
 - elf/CMakeLists.txt (capture: captured)
 - fft/CMakeLists.txt (capture: captured)
 - kamadak_exif/CMakeLists.txt (capture: captured)
-- lzma/CMakeLists.txt (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -75,10 +75,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 35
+- Stars at capture: 37
 - Forks at capture: 10
-- Last updated: 2026-12-16T14:54:13Z
-- Last pushed: 2026-12-19T22:08:25Z
+- Last updated: 2026-12-23T20:35:33Z
+- Last pushed: 2026-12-24T08:19:49Z
 - Topics: Not supplied
 
 ## Required manual review

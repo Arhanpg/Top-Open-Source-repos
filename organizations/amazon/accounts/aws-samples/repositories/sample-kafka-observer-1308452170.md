@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-kafka-observer](https://github.com/aws-samples/sample-kafka-observer)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-kafka-observer/blob/main/README.md)
-- README blob SHA: 5a9bfa46f8e51552a0166ff68f00642098b6f9a4
-- README bytes captured: 22973
+- README blob SHA: 9323a533ce75fb5105135aec55a0152d3379bd69
+- README bytes captured: 25113
 - README truncated at capture limit: False
 - Repository ID: 1308452170
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T17:09:15+00:00
+- Captured: 2026-12-27T22:35:07+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,7 +48,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Failure playbook
 - Version support — the full real-machine matrix
 - ZooKeeper mode (2.7 → 3.9)
-- KRaft mode (3.7 → 4.3)
+- KRaft mode (3.7 → 4.4)
 - Do I need a different patch per version?
 - Tunable timing (all defaults, all configurable)
 - Why 2.7 is the earliest supported version
@@ -77,7 +77,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Shell | 77,410 |
+| Shell | 80,159 |
 | Python | 73,633 |
 | HCL | 16,896 |
 | Dockerfile | 4,420 |
@@ -98,10 +98,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 4
+- Stars at capture: 6
 - Forks at capture: 0
-- Last updated: 2026-11-25T04:43:26Z
-- Last pushed: 2026-09-02T19:01:02Z
+- Last updated: 2026-12-17T06:10:15Z
+- Last pushed: 2026-12-21T14:28:21Z
 - Topics: apache-kafka, aws, disaster-recovery, exactly-once, high-availability, kafka, multi-az, replication, sample-code
 
 ## Required manual review

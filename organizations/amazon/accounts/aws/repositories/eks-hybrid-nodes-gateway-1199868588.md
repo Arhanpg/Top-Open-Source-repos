@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T09:03:36+00:00
+- Captured: 2026-12-27T21:39:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -112,7 +112,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 20
 - Forks at capture: 8
 - Last updated: 2026-12-01T21:08:52Z
-- Last pushed: 2026-12-13T07:22:34Z
+- Last pushed: 2026-12-23T21:38:40Z
 - Topics: aws, eks, helm, hybrid, hybrid-cloud, kubernetes, kubernetes-deployment
 
 ## Required manual review

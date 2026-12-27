@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/libfabric-gcp](https://github.com/GoogleCloudPlatform/libfabric-gcp)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/libfabric-gcp/blob/main/README.md)
-- README blob SHA: 1ea2a72e59f2f7c4fee5248a6b4ca24492f34716
-- README bytes captured: 16585
+- README blob SHA: 6b3e91ae457ddf0c5887ab7c4195d201a2a80406
+- README bytes captured: 18387
 - README truncated at capture limit: False
 - Repository ID: 1499465105
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T22:12:28+00:00
+- Captured: 2026-12-27T21:21:40+00:00
 
 ### Short excerpt (up to 300 words)
 
-> On Google Cloud H4D The usnic provider depends To report a security
+> On Google Cloud H4D Requires verbs and ofi_rxm, To report a security
 
 ### README headings
 
@@ -45,6 +45,8 @@ This is repository-owner metadata, not an independently verified technical summa
 - Examples
 - Validate installation
 - Providers
+- gprov
+- Dependencies
 - opx
 - psm2
 - psm3
@@ -59,8 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - Dependencies
 - shm
 - Dependencies
-- efa
-- WINDOWS Instructions
 
 ## README section evidence excerpts
 
@@ -72,7 +72,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Technology and requirements: Dependencies
 
-> The usnic provider depends
+> Requires verbs and ofi_rxm,
 
 ### Limitations and security: Security
 
@@ -84,10 +84,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C | 18,586,702 |
+| C | 18,586,849 |
 | Python | 222,941 |
 | M4 | 221,160 |
-| Shell | 156,136 |
+| Shell | 157,018 |
 | C++ | 103,399 |
 | Makefile | 42,134 |
 | Roff | 23,229 |
@@ -122,7 +122,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 2
 - Last updated: 2026-12-17T13:23:30Z
-- Last pushed: 2026-12-18T14:25:31Z
+- Last pushed: 2026-12-22T14:10:48Z
 - Topics: Not supplied
 
 ## Required manual review

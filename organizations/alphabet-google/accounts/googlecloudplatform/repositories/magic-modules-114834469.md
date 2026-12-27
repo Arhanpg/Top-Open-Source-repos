@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T22:18:04+00:00
+- Captured: 2026-12-27T21:28:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -45,13 +45,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go Template | 7,093,644 |
-| Go | 2,309,599 |
-| Python | 224,546 |
-| Shell | 52,056 |
-| HCL | 19,615 |
-| Starlark | 18,449 |
-| Makefile | 7,971 |
+| Go Template | 8,591,371 |
+| Go | 2,341,695 |
+| Python | 184,838 |
+| Shell | 46,282 |
+| HCL | 21,709 |
+| Starlark | 18,559 |
+| Makefile | 8,161 |
 | Dockerfile | 3,562 |
 | Kotlin | 789 |
 
@@ -60,11 +60,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - docs/go.mod (capture: captured) — dependency clues: github.com/alex-shpak/hugo-book/v12
-- mmv1/go.mod (capture: captured) — dependency clues: github.com/getkin/kin-openapi, github.com/go-openapi/jsonpointer, github.com/go-openapi/swag/jsonname, github.com/google/go-cmp, github.com/kr/pretty, github.com/oasdiff/yaml, github.com/oasdiff/yaml3, github.com/santhosh-tekuri/jsonschema/v6, golang.org/x/text, gopkg.in/yaml.v3
-- .ci/magician/go.mod (capture: captured) — dependency clues: cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/compute/metadata, github.com/GoogleCloudPlatform/magic-modules/tools/issue-labeler, github.com/cespare/xxhash/v2, github.com/felixge/httpsnoop, github.com/fsnotify/fsnotify, github.com/go-logr/logr, github.com/go-logr/stdr, github.com/google/go-cmp, github.com/google/go-github/v68, github.com/google/go-querystring, github.com/google/s2a-go, github.com/google/uuid, github.com/googleapis/enterprise-certificate-proxy, github.com/googleapis/gax-go/v2, github.com/inconshreveable/mousetrap, github.com/kr/text, github.com/spf13/cobra, github.com/spf13/pflag
+- gotools/go.mod (capture: captured) — dependency clues: github.com/bmatcuk/doublestar/v4, github.com/google/go-cmp, github.com/google/yamlfmt, github.com/mitchellh/mapstructure, github.com/sabhiram/go-gitignore, go.yaml.in/yaml/v3, sigs.k8s.io/yaml
+- mmv1/go.mod (capture: captured) — dependency clues: github.com/getkin/kin-openapi, github.com/go-openapi/jsonpointer, github.com/go-openapi/swag/jsonname, github.com/google/go-cmp, github.com/kr/pretty, github.com/oasdiff/yaml, github.com/oasdiff/yaml3, github.com/santhosh-tekuri/jsonschema/v6, go.yaml.in/yaml/v3, golang.org/x/text
+- .ci/magician/go.mod (capture: captured) — dependency clues: cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/compute/metadata, github.com/GoogleCloudPlatform/magic-modules/tools/issue-labeler, github.com/cespare/xxhash/v2, github.com/felixge/httpsnoop, github.com/fsnotify/fsnotify, github.com/go-logr/logr, github.com/go-logr/stdr, github.com/google/go-cmp, github.com/google/go-github/v68, github.com/google/go-querystring, github.com/google/s2a-go, github.com/google/uuid, github.com/googleapis/enterprise-certificate-proxy, github.com/googleapis/gax-go/v2, github.com/inconshreveable/mousetrap, github.com/spf13/cobra, github.com/spf13/pflag, github.com/stretchr/testify
 - mmv1/third_party/go.mod (capture: captured)
 - tools/diff-processor/go.mod (capture: captured) — dependency clues: github.com/GoogleCloudPlatform/magic-modules/tools/test-reader, github.com/agext/levenshtein, github.com/apparentlymart/go-textseg/v15, github.com/fatih/color, github.com/golang/protobuf, github.com/google/go-cmp, github.com/hashicorp/go-cty, github.com/hashicorp/go-hclog, github.com/hashicorp/go-uuid, github.com/hashicorp/go-version, github.com/hashicorp/hcl/v2, github.com/hashicorp/logutils, github.com/hashicorp/terraform-plugin-go, github.com/hashicorp/terraform-plugin-log, github.com/hashicorp/terraform-plugin-sdk/v2, github.com/inconshreveable/mousetrap, github.com/kr/pretty, github.com/mattn/go-colorable, github.com/mattn/go-isatty, github.com/mitchellh/copystructure
-- tools/go-changelog/go.mod (capture: captured) — dependency clues: dario.cat/mergo, github.com/Microsoft/go-winio, github.com/ProtonMail/go-crypto, github.com/cloudflare/circl, github.com/cyphar/filepath-securejoin, github.com/emirpasic/gods, github.com/go-git/gcfg, github.com/go-git/go-billy/v5, github.com/go-git/go-git/v5, github.com/golang/groupcache, github.com/google/go-github/v68, github.com/google/go-querystring, github.com/jbenet/go-context, github.com/kevinburke/ssh_config, github.com/klauspost/cpuid/v2, github.com/pjbgf/sha1cd, github.com/sergi/go-diff, github.com/skeema/knownhosts, github.com/xanzy/ssh-agent, golang.org/x/crypto
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -75,10 +75,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 981
-- Forks at capture: 2627
-- Last updated: 2026-12-15T04:34:32Z
-- Last pushed: 2026-12-19T02:44:58Z
+- Stars at capture: 982
+- Forks at capture: 2633
+- Last updated: 2026-12-23T08:56:17Z
+- Last pushed: 2026-12-24T00:27:00Z
 - Topics: gcp, go, golang, google-cloud, googlecloud, googlecloudplatform, magic-modules, terraform
 
 ## Required manual review

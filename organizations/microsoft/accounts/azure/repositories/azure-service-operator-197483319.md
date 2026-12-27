@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T22:02:29+00:00
+- Captured: 2026-12-27T21:27:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -83,10 +83,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 922
-- Forks at capture: 270
-- Last updated: 2026-12-19T11:11:40Z
-- Last pushed: 2026-12-15T07:25:55Z
+- Stars at capture: 923
+- Forks at capture: 272
+- Last updated: 2026-12-27T03:58:11Z
+- Last pushed: 2026-12-22T07:26:49Z
 - Topics: azure, kubernetes, kubernetes-operators, operators, service
 
 ## Required manual review

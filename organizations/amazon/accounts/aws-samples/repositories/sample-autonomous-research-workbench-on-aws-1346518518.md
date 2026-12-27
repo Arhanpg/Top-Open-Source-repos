@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T19:21:16+00:00
+- Captured: 2026-12-27T19:56:02+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -95,7 +95,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 7
 - Forks at capture: 0
 - Last updated: 2026-12-15T09:48:57Z
-- Last pushed: 2026-12-17T04:34:49Z
+- Last pushed: 2026-12-22T20:04:46Z
 - Topics: ai-agents, aws, research-tools
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T22:51:04+00:00
+- Generated: 2026-12-27T23:08:31+00:00
 
 ## Project purpose
 
@@ -56,7 +56,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json
 - Sampled source files: src/auth/AwsCredentials.ts, src/commands/Commands.ts, src/extension.ts, src/inlineCompletion/InlineCompletionProvider.ts
 - Git tree state: captured
-- Evidence fingerprint: 5ecfb909ebac689af6e09c7c409544b0bbe23bdf66187498bf05695e1df87bd3
+- Evidence fingerprint: 7d263e1cc7ba1cc3a730560f1721d6cdf9168d26bc4c90e05055a7f77ed2e1fb
 
 ## Unverified / unknown
 

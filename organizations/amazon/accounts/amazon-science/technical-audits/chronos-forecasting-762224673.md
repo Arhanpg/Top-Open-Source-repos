@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T12:48:31+00:00
+- Generated: 2026-12-27T22:57:56+00:00
 
 ## Project purpose
 
@@ -51,7 +51,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, docs/requirements.txt
 - Sampled source files: src/chronos/__init__.py, src/chronos/base.py, src/chronos/boto_utils.py, src/chronos/chronos.py
 - Git tree state: captured
-- Evidence fingerprint: 5ee80b05dc12a0132310fce0559383257603e09981c50c9d43dc92859fe02d47
+- Evidence fingerprint: e94d96ee2782cd3c4e5269048b88fdd5e2245b8eb5732456b286273607bebde4
 
 ## Unverified / unknown
 

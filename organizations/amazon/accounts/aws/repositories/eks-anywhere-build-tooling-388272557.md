@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T08:54:00+00:00
+- Captured: 2026-12-27T21:29:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,9 +52,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Go | 734,106 |
-| Makefile | 632,013 |
+| Makefile | 634,399 |
 | Shell | 318,450 |
-| Dockerfile | 57,219 |
+| Dockerfile | 57,518 |
 | Python | 22,315 |
 | HCL | 16,757 |
 | Go Template | 2,567 |
@@ -83,7 +83,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 63
 - Forks at capture: 98
 - Last updated: 2026-11-25T00:06:15Z
-- Last pushed: 2026-12-08T22:36:50Z
+- Last pushed: 2026-12-23T19:59:47Z
 - Topics: aws, ci-cd, eks, kubernetes-deployment
 
 ## Required manual review

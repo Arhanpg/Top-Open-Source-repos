@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/generative-ai](https://github.com/GoogleCloudPlatform/generative-ai)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/generative-ai/blob/main/README.md)
-- README blob SHA: 65eb54feb6e7107f9340c3c0a822ce7cfcaf31ea
-- README bytes captured: 8494
+- README blob SHA: 531e6bb3edabd77088ef3559620a68e103ac3518
+- README bytes captured: 10261
 - README truncated at capture limit: False
 - Repository ID: 636693030
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T20:51:28+00:00
+- Captured: 2026-12-27T20:32:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,13 +52,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Jupyter Notebook | 22,964,262 |
-| Python | 6,204,748 |
-| HTML | 1,749,790 |
-| JavaScript | 1,445,255 |
-| Go | 974,485 |
-| TypeScript | 736,107 |
-| Shell | 257,404 |
+| Jupyter Notebook | 21,284,264 |
+| Python | 6,192,491 |
+| HTML | 1,749,771 |
+| JavaScript | 1,445,145 |
+| Go | 997,273 |
+| TypeScript | 741,261 |
+| Shell | 256,926 |
 | CSS | 248,777 |
 | PLpgSQL | 32,919 |
 | Dart | 32,517 |
@@ -95,10 +95,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 18149
-- Forks at capture: 4560
-- Last updated: 2026-12-19T23:45:31Z
-- Last pushed: 2026-12-19T20:29:47Z
+- Stars at capture: 18180
+- Forks at capture: 4570
+- Last updated: 2026-12-27T06:00:09Z
+- Last pushed: 2026-12-23T13:07:27Z
 - Topics: agents, gcp, gemini, gemini-api, gemini-platform, gen-ai, generative-ai, google, google-cloud, google-gemini, langchain, large-language-models, llm, vertex-ai, vertex-ai-gemini-api, vertexai
 
 ## Required manual review

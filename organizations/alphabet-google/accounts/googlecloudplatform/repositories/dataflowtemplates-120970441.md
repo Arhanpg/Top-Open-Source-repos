@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T19:55:52+00:00
+- Captured: 2026-12-27T19:43:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,10 +59,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 24,081,779 |
+| Java | 24,263,904 |
 | HCL | 1,494,352 |
 | Python | 541,397 |
-| PLSQL | 242,968 |
+| PLSQL | 133,756 |
 | Go | 102,230 |
 | JavaScript | 34,339 |
 | Shell | 20,841 |
@@ -77,7 +77,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pom.xml (capture: captured) — dependency clues: aircompressor, avro, beam-sdks-java-google-cloud-platform-bom, checkstyle, commons-codec, commons-compress, commons-io, exec-maven-plugin, extra-enforcer-rules, guava, hadoop-yarn-client, httpclient5, httpcore5, httpcore5-h2, jackson-bom, jacoco-maven-plugin, jettison, jetty-alpn-client, jetty-client, jetty-ee8-servlet
+- pom.xml (capture: captured) — dependency clues: aircompressor, avro, beam-sdks-java-google-cloud-platform-bom, checkstyle, commons-codec, commons-compress, commons-io, commons-lang, exec-maven-plugin, extra-enforcer-rules, guava, hadoop-yarn-client, httpclient5, httpcore5, httpcore5-h2, jackson-bom, jacoco-maven-plugin, jettison, jetty-alpn-client, jetty-client
 - cicd/go.mod (capture: captured) — dependency clues: github.com/ProtonMail/go-crypto, github.com/agext/levenshtein, github.com/apparentlymart/go-textseg/v15, github.com/apparentlymart/go-textseg/v17, github.com/cloudflare/circl, github.com/google/go-cmp, github.com/hashicorp/errwrap, github.com/hashicorp/go-cleanhttp, github.com/hashicorp/go-multierror, github.com/hashicorp/go-retryablehttp, github.com/hashicorp/go-version, github.com/hashicorp/hc-install, github.com/hashicorp/hcl/v2, github.com/hashicorp/terraform-exec, github.com/hashicorp/terraform-json, github.com/inconshreveable/mousetrap, github.com/mitchellh/go-wordwrap, github.com/spf13/cobra, github.com/spf13/pflag, github.com/zclconf/go-cty
 - it/pom.xml (capture: captured) — dependency clues: *, auto-service, auto-value, commons-configuration2, commons-math3, failsafe, hadoop-common, integration-testing-lib, junit, maven-compiler-plugin, metadata, mockito-core, mockito-inline, slf4j-simple, spotless-maven-plugin, templates, truth
 - lt/pom.xml (capture: captured) — dependency clues: auto-value, it-google-cloud-platform, junit, lt, maven-compiler-plugin, metadata, slf4j-simple, spotless-maven-plugin, templates, truth
@@ -93,10 +93,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1323
-- Forks at capture: 1120
-- Last updated: 2026-12-19T09:04:56Z
-- Last pushed: 2026-12-19T12:06:04Z
+- Stars at capture: 1325
+- Forks at capture: 1124
+- Last updated: 2026-12-21T08:33:51Z
+- Last pushed: 2026-12-27T02:07:04Z
 - Topics: apache-beam, bigquery, bigtable, dataflow-templates, google-cloud-dataflow, google-cloud-spanner, google-cloud-storage
 
 ## Required manual review

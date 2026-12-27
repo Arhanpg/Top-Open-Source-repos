@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-eks-hybrid-outposts-local-zone](https://github.com/aws-samples/sample-eks-hybrid-outposts-local-zone)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-eks-hybrid-outposts-local-zone/blob/main/README.md)
-- README blob SHA: f1a6b904671c40a1538cb0c57e55bd7d197e243a
-- README bytes captured: 18455
+- README blob SHA: 5b518d95549e31cdf0f125f5005195c1e10ecc15
+- README bytes captured: 22483
 - README truncated at capture limit: False
 - Repository ID: 1458994486
 - Evidence state: evidence captured; manual review pending
@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-This sample deploys a multi-cluster Istio service mesh across two Amazon EKS clusters. One cluster runs worker nodes on an AWS Outposts rack. The other runs worker nodes in an AWS Local Zone. 
+Run workloads across AWS Outposts and AWS Local Zones as one Amazon EKS service mesh, with direct connectivity between the two locations through the Outposts local gateway and AWS Direct Connect
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T21:11:39+00:00
+- Captured: 2026-12-27T21:50:39+00:00
 
 ### Short excerpt (up to 300 words)
 
-> **hostPort east-west gateway.** NLBs An AWS Outposts rack Defaults: KMS encryption for
+> **hostPort east-west gateway, no An AWS Outposts rack Defaults: KMS encryption for
 
 ### README headings
 
@@ -36,13 +36,13 @@ This is repository-owner metadata, not an independently verified technical summa
 - Prerequisites
 - Quick start
 - 1. Discover your Outposts and Local Zone, and write starter tfvars files
-- 2. Review stacks/*/terraform.tfvars (see the *.tfvars.example files), then deploy all three stacks
+- 2. Add the instance types to stacks/20-clusters/terraform.tfvars (see step 2 below), then deploy all three stacks
 - 3. Prove cross-cluster traffic, mTLS, and discovery
 - 4. Remove everything
 - Step by step
 - 1. Network (`stacks/10-network`)
 - 2. Clusters (`stacks/20-clusters`)
-- set admin_cidrs to your egress IP: curl -s https://checkip.amazonaws.com
+- stacks/20-clusters/terraform.tfvars
 - 3. Mesh (`stacks/30-mesh`)
 - 4. Validate
 - 5. Direct connectivity between the Outposts and the Local Zone
@@ -64,7 +64,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Architecture and design: Design decisions
 
-> **hostPort east-west gateway.** NLBs
+> **hostPort east-west gateway, no
 
 ### Technology and requirements: Prerequisites
 
@@ -80,8 +80,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 153,491 |
-| Shell | 43,552 |
+| HCL | 155,529 |
+| Shell | 43,610 |
 | Makefile | 5,430 |
 | Smarty | 2,631 |
 | Go Template | 539 |
@@ -104,8 +104,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT-0
 - Stars at capture: 1
 - Forks at capture: 1
-- Last updated: 2026-11-24T21:27:23Z
-- Last pushed: 2026-12-19T17:52:31Z
+- Last updated: 2026-12-20T16:58:56Z
+- Last pushed: 2026-12-22T20:28:02Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-llm-search-citation-analysis-with-amazon-bedrock](https://github.com/aws-samples/sample-llm-search-citation-analysis-with-amazon-bedrock)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-llm-search-citation-analysis-with-amazon-bedrock/blob/main/README.md)
-- README blob SHA: 2dde19f31c951ef99465c4dadd47c5aabcbc0224
-- README bytes captured: 99072
+- README blob SHA: e14a884431af9eb3643c19553f71f416fcf2186f
+- README bytes captured: 99920
 - README truncated at capture limit: False
 - Repository ID: 1160213756
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T22:25:28+00:00
+- Captured: 2026-12-27T22:42:20+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -96,9 +96,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 7,455,545 |
-| TypeScript | 7,011,950 |
-| Shell | 106,578 |
+| Python | 7,475,177 |
+| TypeScript | 7,013,541 |
+| Shell | 106,610 |
 | JavaScript | 96,791 |
 | CSS | 29,776 |
 | HTML | 392 |
@@ -124,9 +124,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT-0
 - Stars at capture: 28
-- Forks at capture: 5
+- Forks at capture: 6
 - Last updated: 2026-12-18T21:54:25Z
-- Last pushed: 2026-12-18T11:01:46Z
+- Last pushed: 2026-12-24T13:25:29Z
 - Topics: aeo, ai-search, ai-visibility, amazon-bedrock, answer-engine-optimization, aws-cdk, bedrock-agentcore, brand-monitoring, citation-analysis, competitive-intelligence, gemini, generative-ai, generative-engine-optimization, geo, llm-seo, openai, perplexity, seo, serverless, step-functions
 
 ## Required manual review

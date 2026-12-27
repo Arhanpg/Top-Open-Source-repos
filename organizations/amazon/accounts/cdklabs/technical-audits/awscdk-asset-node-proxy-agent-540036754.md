@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T22:57:30+00:00
+- Generated: 2026-12-27T23:18:41+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, layer/Dockerfile, layer/package.json
 - Sampled source files: src/index.ts, src/node-proxy-agent-layer.ts, .projenrc.ts, layer/build.sh
 - Git tree state: captured
-- Evidence fingerprint: 566bb6cebaf250c9d9e6bbc6c78aaa62859cb9a5fe115d61449cbf5bfb152179
+- Evidence fingerprint: cbae8bf568ef76a245f1cc7f83e2b7a8f20ee124211d0f0b1938a7a351fa5e3c
 
 ## Unverified / unknown
 

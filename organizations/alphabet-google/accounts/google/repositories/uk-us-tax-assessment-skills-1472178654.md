@@ -6,8 +6,8 @@
 - Repository: [google/uk-us-tax-assessment-skills](https://github.com/google/uk-us-tax-assessment-skills)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/uk-us-tax-assessment-skills/blob/main/README.md)
-- README blob SHA: e2efd13835f517e2d7cf2667bae06d7ad38f365b
-- README bytes captured: 4458
+- README blob SHA: 80a19f7c2a818512891d1b50584384ced1a70ea0
+- README bytes captured: 4676
 - README truncated at capture limit: False
 - Repository ID: 1472178654
 - Evidence state: evidence captured; manual review pending
@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-No GitHub description supplied.
+Deterministic calculators and agent skills for UK HMRC Self Assessment and US-UK cross-border expat tax analysis.
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T22:01:27+00:00
+- Captured: 2026-12-27T20:28:49+00:00
 
 ### Short excerpt (up to 300 words)
 
-> This repository provides two Python 3.10+ absl-py>=2.0.0 Install
+> This repository provides two Python 3.10+ absl-py>=2.0.0 (optional
 
 ### README headings
 
@@ -54,7 +54,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Technology and requirements: Prerequisites
 
-> Python 3.10+ absl-py>=2.0.0 Install
+> Python 3.10+ absl-py>=2.0.0 (optional
 
 ## GitHub language statistics
 
@@ -62,7 +62,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 118,517 |
+| Python | 145,691 |
 
 ## Build and dependency manifest paths
 
@@ -79,11 +79,11 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 0
-- Forks at capture: 0
-- Last updated: 2026-12-19T20:21:12Z
-- Last pushed: 2026-11-26T14:14:41Z
-- Topics: Not supplied
+- Stars at capture: 3
+- Forks at capture: 1
+- Last updated: 2026-12-24T09:56:14Z
+- Last pushed: 2026-12-22T16:55:47Z
+- Topics: agent-skills, expat-tax, expat-taxes, hmrc, irs, python, self-assessment, uk-tax
 
 ## Required manual review
 

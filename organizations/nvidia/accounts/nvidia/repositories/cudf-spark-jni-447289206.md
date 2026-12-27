@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T21:53:16+00:00
+- Captured: 2026-12-27T19:55:02+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,11 +48,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Cuda | 2,326,733 |
-| Java | 2,115,648 |
-| C++ | 1,862,947 |
+| Cuda | 2,354,410 |
+| Java | 2,146,224 |
+| C++ | 1,919,369 |
 | Shell | 72,960 |
-| CMake | 60,674 |
+| CMake | 60,729 |
 | Groovy | 16,454 |
 | Python | 12,559 |
 | Dockerfile | 3,812 |
@@ -79,9 +79,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 65
-- Forks at capture: 104
+- Forks at capture: 103
 - Last updated: 2026-12-13T19:59:02Z
-- Last pushed: 2026-12-20T04:11:36Z
+- Last pushed: 2026-12-24T09:37:46Z
 - Topics: Not supplied
 
 ## Required manual review

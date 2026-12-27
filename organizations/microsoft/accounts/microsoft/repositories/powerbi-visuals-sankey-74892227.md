@@ -6,8 +6,8 @@
 - Repository: [microsoft/powerbi-visuals-sankey](https://github.com/microsoft/powerbi-visuals-sankey)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/powerbi-visuals-sankey/blob/main/README.md)
-- README blob SHA: 0c563b8478edd370edf025ae0b45d590d31ff5a3
-- README bytes captured: 1720
+- README blob SHA: 6bc972b2617028cc6c07eba9ccb2697f77bbe97a
+- README bytes captured: 2242
 - README truncated at capture limit: False
 - Repository ID: 74892227
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T01:07:41+00:00
+- Captured: 2026-12-27T21:41:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -34,6 +34,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - powerbi-visuals-sankey
 - Overview
 - Documentation
+- Development
 
 ## README section evidence excerpts
 
@@ -49,15 +50,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 216,219 |
+| TypeScript | 211,982 |
 | Less | 3,122 |
-| JavaScript | 1,952 |
+| JavaScript | 425 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @types/d3-array, @types/d3-color, @types/d3-drag, @types/d3-interpolate, @types/d3-scale, @types/d3-selection, @types/jasmine, @types/karma, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, d3-array, d3-color, d3-drag, d3-interpolate, d3-scale, d3-selection, eslint, eslint-plugin-powerbi-visuals, jasmine, jasmine-core
+- package.json (capture: captured) — dependency clues: @types/d3-array, @types/d3-color, @types/d3-drag, @types/d3-interpolate, @types/d3-scale, @types/d3-selection, @types/node, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, @vitest/browser-playwright, @vitest/coverage-v8, d3-array, d3-color, d3-drag, d3-interpolate, d3-scale, d3-selection, eslint, eslint-plugin-powerbi-visuals, less
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -71,7 +72,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 68
 - Forks at capture: 79
 - Last updated: 2026-10-03T21:05:58Z
-- Last pushed: 2026-08-24T14:33:10Z
+- Last pushed: 2026-12-21T12:30:57Z
 - Topics: Not supplied
 
 ## Required manual review

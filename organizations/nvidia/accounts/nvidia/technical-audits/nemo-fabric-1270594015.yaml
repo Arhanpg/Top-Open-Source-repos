@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-27T13:25:40+00:00'
-evidence_fingerprint: 4c4729728cab9f2d34e9c6649a25ecdfbc2d46caa3821e77aaefe0b6b4d76e4f
+generated_at: '2026-12-27T23:19:53+00:00'
+evidence_fingerprint: 47b9208b23d29190d66c1be4b1eff405e0821a3a49e4772ef0f4e04a5ce08b58
 repository_metadata:
   company: NVIDIA
   account: NVIDIA
@@ -42,7 +42,16 @@ analysis:
   why_used: NVIDIA NeMo Fabric
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Rust
+    - JavaScript
+    - TypeScript
+    - Just
+    - Shell
+    - Standard ML
+    - Go Template
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies:
     - fern-api
@@ -100,7 +109,16 @@ evidence_sources:
   blob_sha: 714974d8fa64299fd6038f76e9fc03f99bf877a5
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 6715402
+    Rust: 1866903
+    JavaScript: 919578
+    TypeScript: 667773
+    Just: 29210
+    Shell: 19303
+    Standard ML: 10158
+    Go Template: 5752
+    Dockerfile: 1762
 - type: Git tree
   status: captured
   sha: af25099c1ad7509f1ced81d4d961cdbad945adce

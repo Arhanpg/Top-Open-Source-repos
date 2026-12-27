@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-25T22:52:17+00:00
+- Generated: 2026-12-27T22:58:21+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, packages/amplify-codegen-e2e-core/package.json, packages/amplify-codegen-e2e-tests/package.json, packages/amplify-codegen/package.json, packages/appsync-modelgen-plugin/package.json, packages/graphql-docs-generator/package.json
 - Sampled source files: packages/amplify-codegen-e2e-core/src/categories/index.ts, packages/amplify-codegen-e2e-core/src/configure/index.ts, packages/amplify-codegen-e2e-core/src/index.ts, packages/amplify-codegen-e2e-core/src/init/index.ts
 - Git tree state: captured
-- Evidence fingerprint: ca0c91617ec2615a136f5bb8c6081f81f79479bc7b7f703801c57586b619686a
+- Evidence fingerprint: 3c833105d19f35609b1b9b5480b1b2ffeeb8c9082c6379c0d9c486289490a3e0
 
 ## Unverified / unknown
 

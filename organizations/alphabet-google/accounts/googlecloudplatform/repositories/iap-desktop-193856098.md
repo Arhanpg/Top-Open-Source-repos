@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T21:44:04+00:00
+- Captured: 2026-12-27T21:01:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,7 +57,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 6,974,787 |
+| C# | 6,978,308 |
 | PowerShell | 23,949 |
 | Makefile | 14,901 |
 | Batchfile | 3,499 |
@@ -83,10 +83,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 885
+- Stars at capture: 886
 - Forks at capture: 180
-- Last updated: 2026-12-13T22:14:25Z
-- Last pushed: 2026-12-16T23:35:48Z
+- Last updated: 2026-12-27T00:53:34Z
+- Last pushed: 2026-12-21T23:31:24Z
 - Topics: gcp, google-cloud, iap-desktop, rdp, remote-desktop, ssh, ssh-client, vm-instances, windows
 
 ## Required manual review

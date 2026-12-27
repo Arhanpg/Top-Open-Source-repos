@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T21:30:40+00:00
+- Captured: 2026-12-27T21:37:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -77,7 +77,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 16
 - Forks at capture: 16
 - Last updated: 2026-11-11T11:26:22Z
-- Last pushed: 2026-12-17T03:24:08Z
+- Last pushed: 2026-12-24T07:22:47Z
 - Topics: javascript, node, testing-framework, ui5, webdriverio
 
 ## Required manual review

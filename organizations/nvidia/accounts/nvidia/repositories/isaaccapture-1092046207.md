@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/IsaacCapture](https://github.com/NVIDIA/IsaacCapture)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/IsaacCapture/blob/main/README.md)
-- README blob SHA: af7f3dd8f46c1e7f02ed63e3e3e382ab41e4c5ae
-- README bytes captured: 5448
+- README blob SHA: 81131b40cbc55c6745761f5607d3585ff5f52a53
+- README bytes captured: 5441
 - README truncated at capture limit: False
 - Repository ID: 1092046207
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T00:12:10+00:00
+- Captured: 2026-12-27T20:55:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,11 +66,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 9,914,019 |
-| C++ | 5,503,786 |
-| CMake | 350,947 |
-| Shell | 113,227 |
+| Python | 9,967,694 |
+| C++ | 5,697,960 |
+| CMake | 368,238 |
+| Shell | 113,220 |
 | JavaScript | 17,972 |
+| Cuda | 6,463 |
 | GLSL | 2,869 |
 | Jinja | 198 |
 
@@ -94,10 +95,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 471
-- Forks at capture: 120
-- Last updated: 2026-12-19T16:43:10Z
-- Last pushed: 2026-12-19T04:23:04Z
+- Stars at capture: 474
+- Forks at capture: 121
+- Last updated: 2026-12-24T15:00:45Z
+- Last pushed: 2026-12-27T07:17:23Z
 - Topics: Not supplied
 
 ## Required manual review

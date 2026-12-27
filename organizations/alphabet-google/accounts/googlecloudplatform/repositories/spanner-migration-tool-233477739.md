@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T00:24:34+00:00
+- Captured: 2026-12-27T22:11:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,21 +54,20 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 3,929,596 |
+| Go | 3,961,649 |
 | PLpgSQL | 3,802,669 |
 | TypeScript | 522,478 |
 | HTML | 183,504 |
 | SCSS | 32,072 |
 | HCL | 10,810 |
 | Shell | 6,289 |
-| Dockerfile | 4,691 |
+| Dockerfile | 2,388 |
 | Makefile | 1,212 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- Dockerfile (capture: captured)
 - go.mod (capture: captured) — dependency clues: cel.dev/expr, cloud.google.com/go, cloud.google.com/go/aiplatform, cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/cloudsqlconn, cloud.google.com/go/compute/metadata, cloud.google.com/go/iam, cloud.google.com/go/longrunning, cloud.google.com/go/monitoring, cloud.google.com/go/secretmanager, cloud.google.com/go/spanner, cloud.google.com/go/storage, cloud.google.com/go/vertexai, filippo.io/edwards25519, github.com/DATA-DOG/go-sqlmock, github.com/GoogleCloudPlatform/grpc-gcp-go/grpcgcp, github.com/GoogleCloudPlatform/opentelemetry-operations-go/detectors/gcp, github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric, github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping
 - Makefile (capture: captured)
 - ui/package.json (capture: captured) — dependency clues: @angular-devkit/architect-cli, @angular/animations, @angular/build, @angular/cdk, @angular/common, @angular/compiler, @angular/compiler-cli, @angular/core, @angular/forms, @angular/material, @angular/platform-browser, @angular/platform-browser-dynamic, @angular/router, @ng-select/ng-select, @types/node, @vitest/coverage-v8, cypress, jsdom, jszip, rxjs
@@ -83,10 +82,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 156
-- Forks at capture: 89
-- Last updated: 2026-12-20T00:13:54Z
-- Last pushed: 2026-12-19T07:55:19Z
+- Stars at capture: 158
+- Forks at capture: 90
+- Last updated: 2026-12-25T14:59:49Z
+- Last pushed: 2026-12-24T06:20:08Z
 - Topics: database, gcp, spanner
 
 ## Required manual review

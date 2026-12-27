@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T03:38:21+00:00
+- Captured: 2026-12-27T21:51:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -71,8 +71,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 3,265,955 |
-| JavaScript | 49,925 |
+| TypeScript | 3,294,110 |
+| JavaScript | 53,084 |
 | Shell | 25 |
 | Batchfile | 15 |
 
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @fluidframework/azure-client, @istanbuljs/nyc-config-typescript, @microsoft/1ds-core-js, @microsoft/1ds-post-js, @microsoft/generator-powerpages, @playwright/test, @types/chai, @types/command-exists, @types/debug, @types/fs-extra, @types/glob, @types/jwt-decode, @types/mocha, @types/node, @types/node-fetch, @types/recursive-readdir, @types/sinon, @types/unzip-stream, @types/uuid, @types/vscode
+- package.json (capture: captured) — dependency clues: @eslint/js, @fluidframework/azure-client, @microsoft/1ds-core-js, @microsoft/1ds-post-js, @microsoft/generator-powerpages, @playwright/test, @types/chai, @types/command-exists, @types/debug, @types/fs-extra, @types/jwt-decode, @types/mocha, @types/node, @types/node-fetch, @types/recursive-readdir, @types/sinon, @types/unzip-stream, @types/uuid, @types/vscode, @types/vscode-webview
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -91,10 +91,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 284
+- Stars at capture: 285
 - Forks at capture: 63
-- Last updated: 2026-12-19T19:40:01Z
-- Last pushed: 2026-12-19T00:50:00Z
+- Last updated: 2026-12-25T01:29:52Z
+- Last pushed: 2026-12-26T12:08:45Z
 - Topics: pac, powerplatform, vscode-extension
 
 ## Required manual review

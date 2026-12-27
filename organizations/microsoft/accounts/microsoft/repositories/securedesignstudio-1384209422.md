@@ -6,8 +6,8 @@
 - Repository: [microsoft/SecureDesignStudio](https://github.com/microsoft/SecureDesignStudio)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/SecureDesignStudio/blob/main/README.md)
-- README blob SHA: c0c45c47d5ab01c7dc4f9321c99f34e181ab41f0
-- README bytes captured: 6817
+- README blob SHA: 0c53d20f9adc86978342645ca8a3ce5d5dfe9a95
+- README bytes captured: 6833
 - README truncated at capture limit: False
 - Repository ID: 1384209422
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T21:38:03+00:00
+- Captured: 2026-12-27T22:54:59+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,10 +52,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 1,906,338 |
-| TypeScript | 1,884,146 |
-| CSS | 152,112 |
-| PowerShell | 45,808 |
+| TypeScript | 2,110,135 |
+| JavaScript | 2,063,800 |
+| CSS | 171,756 |
+| PowerShell | 48,597 |
 | Shell | 1,292 |
 | HTML | 305 |
 
@@ -63,7 +63,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @azure/msal-browser, @azure/web-pubsub-client, @dagrejs/dagre, @types/react, @types/react-dom, @vitejs/plugin-react, @xmldom/xmldom, @xyflow/react, concurrently, fflate, playwright-core, react, react-dom, typescript, vite, y-indexeddb, yjs
+- package.json (capture: captured) — dependency clues: @azure/msal-browser, @azure/web-pubsub-client, @dagrejs/dagre, @github/copilot-sdk, @types/react, @types/react-dom, @vitejs/plugin-react, @xmldom/xmldom, @xyflow/react, concurrently, fflate, playwright-core, react, react-dom, typescript, vite, y-indexeddb, yjs
 - api/package.json (capture: captured) — dependency clues: @azure/functions, @azure/identity, @azure/web-pubsub, @types/node, typescript
 
 - Manifest scan truncated by GitHub: False
@@ -75,10 +75,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 20
-- Forks at capture: 4
-- Last updated: 2026-12-12T07:07:34Z
-- Last pushed: 2026-12-07T03:33:58Z
+- Stars at capture: 25
+- Forks at capture: 5
+- Last updated: 2026-12-27T00:29:12Z
+- Last pushed: 2026-12-26T21:18:21Z
 - Topics: Not supplied
 
 ## Required manual review

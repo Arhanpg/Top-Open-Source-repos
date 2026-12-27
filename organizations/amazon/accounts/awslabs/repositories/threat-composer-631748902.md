@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T21:52:40+00:00
+- Captured: 2026-12-27T20:56:39+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,7 +88,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | TypeScript | 1,669,049 |
-| Python | 667,502 |
+| Python | 678,025 |
 | JavaScript | 43,959 |
 | HTML | 2,604 |
 | Dockerfile | 2,119 |
@@ -114,10 +114,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 806
-- Forks at capture: 129
-- Last updated: 2026-12-18T06:53:49Z
-- Last pushed: 2026-12-16T19:44:28Z
+- Stars at capture: 809
+- Forks at capture: 128
+- Last updated: 2026-12-25T03:25:41Z
+- Last pushed: 2026-12-23T20:30:36Z
 - Topics: threat-modeling, threat-modeling-tool, threat-modelling-tool, threatmodeling, threatmodelling, vscode-extension
 
 ## Required manual review

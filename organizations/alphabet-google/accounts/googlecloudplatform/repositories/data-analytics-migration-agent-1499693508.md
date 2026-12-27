@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/data-analytics-migration-agent](https://github.com/GoogleCloudPlatform/data-analytics-migration-agent)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/data-analytics-migration-agent/blob/main/README.md)
-- README blob SHA: 5689d157116a7de9169d328f764e33e7c64496c5
-- README bytes captured: 15968
+- README blob SHA: 4dc175289d78ac09ea80832336f5026dbb3b0888
+- README bytes captured: 15938
 - README truncated at capture limit: False
 - Repository ID: 1499693508
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T19:49:51+00:00
+- Captured: 2026-12-27T19:35:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,8 +66,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 2,752,032 |
-| Shell | 37,901 |
+| Python | 2,792,256 |
+| Shell | 42,391 |
 | HTML | 21,283 |
 
 ## Build and dependency manifest paths
@@ -88,10 +88,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 0
-- Forks at capture: 1
-- Last updated: 2026-12-16T22:00:37Z
-- Last pushed: 2026-12-18T14:31:40Z
+- Stars at capture: 1
+- Forks at capture: 2
+- Last updated: 2026-12-26T07:24:07Z
+- Last pushed: 2026-12-23T14:12:23Z
 - Topics: Not supplied
 
 ## Required manual review

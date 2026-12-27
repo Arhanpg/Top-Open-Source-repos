@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T03:43:57+00:00
+- Generated: 2026-12-27T23:04:39+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Cargo.toml, package.json, pyproject.toml, packages/backend/package.json, packages/backend/pyproject.toml, packages/component/package.json
 - Sampled source files: packages/backend/src/anywidget/index.ts, packages/component/src/lib/embedding_view/worker/index.ts, packages/component/src/lib/index.ts, packages/density-clustering/density_clustering/src/lib.rs
 - Git tree state: captured
-- Evidence fingerprint: 8e175d330710a25c5d80a484f07fc60649f97788f93ff3b3914a7af56d2aeebe
+- Evidence fingerprint: f912df664c0709981b3c59ce0fed80aea66d954d5a96b48f436d3570b2b8519a
 
 ## Unverified / unknown
 

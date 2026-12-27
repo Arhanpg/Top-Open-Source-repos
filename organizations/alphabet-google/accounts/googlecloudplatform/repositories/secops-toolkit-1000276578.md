@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/secops-toolkit](https://github.com/GoogleCloudPlatform/secops-toolkit)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/secops-toolkit/blob/main/README.md)
-- README blob SHA: f41d2c83ea02f2f6a38d330185451f9746c5ac1b
-- README bytes captured: 14798
+- README blob SHA: 7a98d62f58350ba7f696bf068e3c27ac54ae27d2
+- README bytes captured: 14876
 - README truncated at capture limit: False
 - Repository ID: 1000276578
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T00:17:22+00:00
+- Captured: 2026-12-27T22:07:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,7 +55,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Python | 918,825 |
-| HCL | 446,575 |
+| HCL | 662,456 |
 | JavaScript | 10,554 |
 | Smarty | 7,673 |
 | Shell | 6,550 |
@@ -82,10 +82,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 98
+- Stars at capture: 99
 - Forks at capture: 29
-- Last updated: 2026-12-14T23:12:52Z
-- Last pushed: 2026-12-17T11:38:20Z
+- Last updated: 2026-12-22T08:30:06Z
+- Last pushed: 2026-12-23T12:02:06Z
 - Topics: Not supplied
 
 ## Required manual review

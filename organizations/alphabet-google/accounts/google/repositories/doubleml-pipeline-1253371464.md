@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T01:29:02+00:00
+- Captured: 2026-12-27T22:34:55+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -83,7 +83,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,998,786 |
+| Python | 2,049,433 |
 
 ## Build and dependency manifest paths
 
@@ -100,10 +100,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 140
+- Stars at capture: 142
 - Forks at capture: 14
-- Last updated: 2026-12-13T02:50:34Z
-- Last pushed: 2026-12-19T12:54:04Z
+- Last updated: 2026-12-27T00:41:55Z
+- Last pushed: 2026-12-22T04:16:48Z
 - Topics: automl, causal-inference, causal-ml, debiased-machine-learning, double-machine-learning, doubleml, econometrics, flaml, heterogeneous-treatment-effects, machine-learning, marketing-analytics, marketing-mix-modeling, meridian, pricing, promotion-analysis, python, retail-analytics, roi, sensitivity-analysis, treatment-effects
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T22:34:49+00:00
+- Generated: 2026-12-27T23:23:37+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_data_tools/blob/main/README.md
-- README SHA: 844e64fa039649ebdede3d10a4b6399c79bafa16
+- README SHA: 0602610bacdbb8d7be78ef5f5699cac259596c67
 - Manifests: isaac_ros_mcap_lerobot_converter/pyproject.toml, isaac_ros_mcap_lerobot_converter/setup.py, isaac_ros_tensor_inspector/setup.py
 - Sampled source files: isaac_ros_mcap_lerobot_converter/isaac_ros_mcap_lerobot_converter/__init__.py, isaac_ros_mcap_lerobot_converter/isaac_ros_mcap_lerobot_converter/codec.py, isaac_ros_mcap_lerobot_converter/isaac_ros_mcap_lerobot_converter/embodiments.py, isaac_ros_mcap_lerobot_converter/isaac_ros_mcap_lerobot_converter/mcap_to_lerobot.py
 - Git tree state: captured
-- Evidence fingerprint: 793e8a8a1b00ce7bd15b49f6a122e2e2e5fc3aead6932bcd8444b3df213d66b1
+- Evidence fingerprint: 46ec426ba9d7b25f0b22d18894403c647f313947a747054c7ad8ad2273fd4de5
 
 ## Unverified / unknown
 

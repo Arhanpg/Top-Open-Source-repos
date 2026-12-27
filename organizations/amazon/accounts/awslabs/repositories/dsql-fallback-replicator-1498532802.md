@@ -6,8 +6,8 @@
 - Repository: [awslabs/dsql-fallback-replicator](https://github.com/awslabs/dsql-fallback-replicator)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/dsql-fallback-replicator/blob/main/README.md)
-- README blob SHA: 71ad7013e69b8fda1f307275c97be0dda6dd9233
-- README bytes captured: 9759
+- README blob SHA: 3ec272a0429c92c49e94c7ca4298b84865ff809d
+- README bytes captured: 10739
 - README truncated at capture limit: False
 - Repository ID: 1498532802
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T20:02:27+00:00
+- Captured: 2026-12-27T19:19:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -33,6 +33,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - dsql-fallback-replicator
 - Why
+- Migrating to DSQL first
 - How it works
 - Before you rely on it
 - Requirements
@@ -65,8 +66,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 10,546,418 |
-| Shell | 102,011 |
+| Python | 10,856,949 |
+| Shell | 102,613 |
 
 ## Build and dependency manifest paths
 
@@ -83,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 0
+- Stars at capture: 1
 - Forks at capture: 0
-- Last updated: 2026-12-18T02:19:52Z
-- Last pushed: 2026-12-17T07:10:01Z
+- Last updated: 2026-12-24T22:58:25Z
+- Last pushed: 2026-12-25T07:27:38Z
 - Topics: Not supplied
 
 ## Required manual review

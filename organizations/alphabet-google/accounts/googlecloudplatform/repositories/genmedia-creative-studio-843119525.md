@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T20:53:16+00:00
+- Captured: 2026-12-27T20:34:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,15 +72,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Jupyter Notebook | 13,205,933 |
-| Python | 3,562,386 |
-| Go | 1,342,937 |
+| Python | 3,579,876 |
+| Go | 1,358,241 |
+| JavaScript | 175,499 |
 | Shell | 174,519 |
-| JavaScript | 169,583 |
 | HCL | 158,233 |
 | TypeScript | 121,240 |
 | CSS | 13,884 |
+| Dockerfile | 5,723 |
 | HTML | 5,447 |
-| Dockerfile | 4,969 |
 | Makefile | 3,296 |
 | MDX | 1,640 |
 | Procfile | 173 |
@@ -105,10 +105,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1259
-- Forks at capture: 376
-- Last updated: 2026-12-19T05:44:11Z
-- Last pushed: 2026-12-19T19:37:55Z
+- Stars at capture: 1270
+- Forks at capture: 378
+- Last updated: 2026-12-26T00:57:39Z
+- Last pushed: 2026-12-27T01:38:19Z
 - Topics: chirp, gemini, gemini-omni, gemini-tts, google-cloud, lyria, nano-banana, veo, vertex-ai
 
 ## Required manual review

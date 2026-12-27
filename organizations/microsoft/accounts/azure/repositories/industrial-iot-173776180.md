@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T13:24:27+00:00
+- Captured: 2026-12-27T22:54:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,7 +53,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 12,237,610 |
+| C# | 12,240,140 |
 | PowerShell | 292,543 |
 | Python | 45,772 |
 | Batchfile | 12,266 |
@@ -83,9 +83,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 578
-- Forks at capture: 221
+- Forks at capture: 223
 - Last updated: 2026-11-09T01:37:49Z
-- Last pushed: 2026-12-01T18:11:08Z
+- Last pushed: 2026-12-25T06:33:36Z
 - Topics: azure, azure-kubernetes-services, dotnet, edge, industrial-iot, iot, iot-edge, opc-ua
 
 ## Required manual review

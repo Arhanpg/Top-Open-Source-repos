@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-amazon-connect-posture-assessment](https://github.com/aws-samples/sample-amazon-connect-posture-assessment)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-amazon-connect-posture-assessment/blob/main/README.md)
-- README blob SHA: f249d00918d7df22c24e7f60367bb3aec81a459c
-- README bytes captured: 14684
+- README blob SHA: b8dddc61ca36b25dbd1364592f9b9df5ed5d152d
+- README bytes captured: 14946
 - README truncated at capture limit: False
 - Repository ID: 1331274061
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T05:01:33+00:00
+- Captured: 2026-12-27T19:23:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,7 +76,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 2,568,904 |
+| Python | 2,593,942 |
 | JavaScript | 139,898 |
 | HTML | 949 |
 
@@ -98,9 +98,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT-0
 - Stars at capture: 4
-- Forks at capture: 3
-- Last updated: 2026-11-27T02:40:06Z
-- Last pushed: 2026-12-06T02:40:52Z
+- Forks at capture: 4
+- Last updated: 2026-12-26T13:43:54Z
+- Last pushed: 2026-12-26T13:05:46Z
 - Topics: agentic-cx-designer, amazon-connect, amazon-connect-customer, assessment, contact-center, contact-flow-analysis, cost-optimization, resilience, security-audit, well-architected
 
 ## Required manual review

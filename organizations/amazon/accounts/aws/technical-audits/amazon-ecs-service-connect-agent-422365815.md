@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T07:48:51+00:00
+- Generated: 2026-12-27T23:13:04+00:00
 
 ## Project purpose
 
@@ -53,11 +53,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: age
 ## Evidence and provenance
 
 - README: https://github.com/aws/amazon-ecs-service-connect-agent/blob/main/README.md
-- README SHA: cd0a8c904e3ca73b4d55df07d67d0c251010ab23
+- README SHA: aec463ecbdf93419ef7b6d12c06c05933bf169fb
 - Manifests: agent/go.mod, agent/Makefile, agent/vendor/github.com/aws/smithy-go/Makefile, agent/vendor/github.com/gorilla/mux/Makefile, agent/vendor/github.com/hashicorp/go-retryablehttp/Makefile, agent/vendor/github.com/jmespath/go-jmespath/Makefile
 - Sampled source files: agent/server/agent_http_server.go, agent/agent.go, agent/agent_test.go, agent/client/agent_http_client.go
 - Git tree state: captured
-- Evidence fingerprint: ffcefc1a21b23035ed581297d5ce14748bc0007c7562b7f5c8acd4e4fafdd284
+- Evidence fingerprint: 809eb9e75295297a5665d5fce2ea598afbdeea62715decc1dab40403d621371d
 
 ## Unverified / unknown
 

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T05:10:36+00:00
+- Captured: 2026-12-27T22:17:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,9 +61,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 192,484 |
-| Go | 52,177 |
-| Makefile | 3,364 |
+| HCL | 206,473 |
+| Go | 52,627 |
+| Makefile | 3,948 |
 | Ruby | 1,202 |
 
 ## Build and dependency manifest paths
@@ -82,10 +82,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 212
-- Forks at capture: 167
-- Last updated: 2026-12-13T00:13:58Z
-- Last pushed: 2026-12-08T06:19:30Z
+- Stars at capture: 213
+- Forks at capture: 168
+- Last updated: 2026-12-25T15:40:10Z
+- Last pushed: 2026-12-23T19:04:53Z
 - Topics: cft-terraform, cloudrun, google-cloud-platform, serverless-computing, terraform-modules
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [SAP/sap-btp-service-operator](https://github.com/SAP/sap-btp-service-operator)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP/sap-btp-service-operator/blob/main/README.md)
-- README blob SHA: aed3ceb9b2cfdd3ff19c2cb6624320c0273b904a
-- README bytes captured: 55729
+- README blob SHA: 7aa9c229cec98b2e539d23caeaa2345282496405
+- README bytes captured: 57951
 - README truncated at capture limit: False
 - Repository ID: 333437150
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T20:47:27+00:00
+- Captured: 2026-12-27T20:52:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,7 +92,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 545,521 |
+| Go | 582,981 |
 | Shell | 6,777 |
 | Makefile | 3,248 |
 | Dockerfile | 776 |
@@ -118,7 +118,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 143
 - Forks at capture: 61
 - Last updated: 2026-11-06T04:58:06Z
-- Last pushed: 2026-12-16T12:01:41Z
+- Last pushed: 2026-12-24T11:12:44Z
 - Topics: Not supplied
 
 ## Required manual review

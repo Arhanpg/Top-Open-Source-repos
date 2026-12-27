@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T20:30:51+00:00
+- Captured: 2026-12-27T20:06:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 389
-- Forks at capture: 202
-- Last updated: 2026-10-22T15:53:58Z
-- Last pushed: 2026-08-12T18:36:10Z
+- Stars at capture: 388
+- Forks at capture: 204
+- Last updated: 2026-12-27T01:35:26Z
+- Last pushed: 2026-12-21T23:48:36Z
 - Topics: azure, azure-functions, hacktoberfest, openapi, power-platform, swagger-ui
 
 ## Required manual review

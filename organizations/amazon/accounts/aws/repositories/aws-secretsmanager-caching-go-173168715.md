@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T21:07:51+00:00
+- Captured: 2026-12-27T20:49:02+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,7 +54,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 88,122 |
+| Go | 88,100 |
 
 ## Build and dependency manifest paths
 
@@ -74,7 +74,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 103
 - Forks at capture: 32
 - Last updated: 2026-11-16T17:56:42Z
-- Last pushed: 2026-12-17T22:12:51Z
+- Last pushed: 2026-12-24T20:13:52Z
 - Topics: aws-secrets-manager, caching, golang, secret
 
 ## Required manual review

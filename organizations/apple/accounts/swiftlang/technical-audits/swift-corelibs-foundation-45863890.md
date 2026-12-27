@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T03:55:25+00:00
+- Generated: 2026-12-27T23:18:57+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, Sources/CMakeLists.txt, cmake/modules/CMakeLists.txt, Sources/_CFURLSessionInterface/CMakeLists.txt, Sources/_CFXMLInterface/CMakeLists.txt, Sources/CoreFoundation/CMakeLists.txt
 - Sampled source files: Package.swift, Sources/_CFURLSessionInterface/CFURLSessionInterface.c, Sources/_CFURLSessionInterface/include/CFURLSessionInterface.h, Sources/_CFXMLInterface/CFXMLInterface.c
 - Git tree state: captured
-- Evidence fingerprint: c6e5fd6a58366476f161a1184ace503232f268980018fe45afc6706fbd42c61d
+- Evidence fingerprint: 48b939260b71469cfd923c6d4823108aaa19441210d9f40aae6d68186299bc17
 
 ## Unverified / unknown
 

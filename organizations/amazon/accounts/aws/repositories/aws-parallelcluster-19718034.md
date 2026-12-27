@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T20:14:04+00:00
+- Captured: 2026-12-27T19:47:50+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -47,7 +47,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 6,918,961 |
+| Python | 6,918,663 |
 | Shell | 236,605 |
 | Smithy | 47,095 |
 | Dockerfile | 5,361 |
@@ -60,7 +60,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - api/build.gradle (capture: captured)
-- cli/requirements.txt (capture: captured) — dependency clues: PyYAML, aws-cdk.aws-batch, aws-cdk.aws-cloudformation, aws-cdk.aws-codebuild, aws-cdk.aws-dynamodb, aws-cdk.aws-ec2, aws-cdk.aws-efs, aws-cdk.aws-events, aws-cdk.aws-fsx, aws-cdk.aws-iam, aws-cdk.aws-imagebuilder, aws-cdk.aws-logs, aws-cdk.aws-route53, aws-cdk.aws-sqs, aws-cdk.aws-ssm, aws-cdk.core, aws_cdk.aws-cloudwatch, aws_cdk.aws-lambda, boto3, connexion
+- cli/requirements.txt (capture: captured) — dependency clues: PyYAML, aws-cdk.aws-batch, aws-cdk.aws-cloudformation, aws-cdk.aws-codebuild, aws-cdk.aws-dynamodb, aws-cdk.aws-ec2, aws-cdk.aws-efs, aws-cdk.aws-events, aws-cdk.aws-fsx, aws-cdk.aws-iam, aws-cdk.aws-imagebuilder, aws-cdk.aws-logs, aws-cdk.aws-route53, aws-cdk.aws-sqs, aws-cdk.aws-ssm, aws-cdk.core, aws_cdk.aws-cloudwatch, aws_cdk.aws-lambda, boto3, botocore
 - cli/setup.py (capture: captured)
 - api/client/requirements.txt (capture: captured) — dependency clues: boto3, click
 - api/tests/Dockerfile (capture: captured)
@@ -77,8 +77,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 885
 - Forks at capture: 314
-- Last updated: 2026-12-19T03:49:34Z
-- Last pushed: 2026-12-18T15:57:14Z
+- Last updated: 2026-12-22T13:32:47Z
+- Last pushed: 2026-12-22T21:14:05Z
 - Topics: Not supplied
 
 ## Required manual review

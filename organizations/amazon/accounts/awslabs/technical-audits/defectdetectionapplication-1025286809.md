@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-27T08:01:37+00:00
+- Generated: 2026-12-27T22:59:09+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, TypeScript, Shell, C++, Jupyter Notebook, Dockerfile, CMake, SWIG, JavaScript, CSS, HTML, C, PowerShell, Batchfile, Mako, SCSS, Makefile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @playwright/test, PyYAML, boto3, botocore, fast-check, jsdom, numpy, onnx, onnxruntime, onnxslim, typescript, ultralytics, vite, vitest
 - Build/package tools: npm-compatible manifest, Python project manifest, pip requirements file
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/awslabs/DefectDetectionApplication/blob/main/README.md
-- README SHA: 4f38e31365ba7cf8689ecbfe2241b5499398f2c5
+- README SHA: a1b24a619311e655922e68e70d9a55b546a14bbe
 - Manifests: pyproject.toml, setup.py, hmi/package.json, com.dda.InferenceUploader/artifacts/requirements.txt, datasets/detection_training/requirements.txt, edge-cv-portal/backend/requirements.txt
 - Sampled source files: edge-cv-portal/frontend/src/pages/node-designer/index.ts, edge-cv-portal/frontend/src/pages/workflows/index.ts, edge-cv-portal/frontend/src/types/index.ts, src/backend/app.py
 - Git tree state: captured
-- Evidence fingerprint: 19fdae775d725083ae7599ab294b1466c1f2482fbb6436db9357daebe8ad6230
+- Evidence fingerprint: e8ea22dd44d86ac98ecf60fb789ba83dd0711c85c2c5985f85a768af89c795dd
 
 ## Unverified / unknown
 

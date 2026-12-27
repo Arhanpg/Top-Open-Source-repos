@@ -6,8 +6,8 @@
 - Repository: [awslabs/dsql-migration-toolkit](https://github.com/awslabs/dsql-migration-toolkit)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/dsql-migration-toolkit/blob/main/README.md)
-- README blob SHA: d566026dbc94ce036ea2b5d801ea9b720f06ee97
-- README bytes captured: 26081
+- README blob SHA: c55c8aab0e30cd73c05807d2373922179bd6e313
+- README bytes captured: 6742
 - README truncated at capture limit: False
 - Repository ID: 1337772698
 - Evidence state: evidence captured; manual review pending
@@ -23,51 +23,38 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T20:04:28+00:00
+- Captured: 2026-12-27T19:21:26+00:00
 
 ### Short excerpt (up to 300 words)
 
-> **✅ Does** **Guided web Same tool, same UI The tool is a A source **RDS /
+> To run it locally, Connect → Evaluation → **Source:** RDS / Aurora
 
 ### README headings
 
 - Aurora DSQL Migration Toolkit
-- At a glance
-- What it does / doesn't do
-- Workflow
+- How it works
+- Architecture
 - Quick start
-- Local (fastest)
-- create + fill a .venv (needs uv)
-- ECS Fargate (real migrations)
-- EC2 host (from source — no container, no Lambda)
-- Full architecture
 - Prerequisites
-- Project layout
+- What to know first
 - Documentation
-- Deployment
-- Configuration (advanced — usually no need to touch)
-- Version / changelog
 - License
 
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Features and capabilities: What it does / doesn't do
-
-> **✅ Does** **Guided web
-
 ### Getting started and usage: Quick start
 
-> Same tool, same UI
+> To run it locally,
 
-### Architecture and design: Full architecture
+### Architecture and design: How it works
 
-> The tool is a
+> Connect → Evaluation →
 
 ### Technology and requirements: Prerequisites
 
-> A source **RDS /
+> **Source:** RDS / Aurora
 
 ## GitHub language statistics
 
@@ -75,16 +62,16 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 23,078,642 |
-| Java | 949,039 |
-| Shell | 31,429 |
+| Python | 25,410,421 |
+| Java | 1,024,896 |
+| Shell | 34,438 |
 | Dockerfile | 7,425 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pyproject.toml (capture: captured) — dependency clues: aws-msk-iam-sasl-signer-python, boto3, kafka-python, nicegui, psycopg, pydantic, pymysql, sqlalchemy, sqlglot
+- pyproject.toml (capture: captured) — dependency clues: aws-msk-iam-sasl-signer-python, boto3, kafka-python, nicegui, psycopg, pydantic, pymysql, pyyaml, sqlalchemy, sqlglot, tomli
 - deploy/Dockerfile (capture: captured)
 - connectors/dsql-sink/pom.xml (capture: captured) — dependency clues: cloudwatch, connect-api, dsql, dsql-sink-connector, junit-jupiter, maven-shade-plugin, maven-surefire-plugin, postgresql, slf4j-api
 
@@ -97,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 0
+- Stars at capture: 1
 - Forks at capture: 0
-- Last updated: 2026-11-11T04:54:15Z
-- Last pushed: 2026-12-19T23:33:01Z
+- Last updated: 2026-12-24T22:58:23Z
+- Last pushed: 2026-12-25T06:59:07Z
 - Topics: aurora-dsql, aws, cdc, database-migrations, debezium, dsql, mysql
 
 ## Required manual review

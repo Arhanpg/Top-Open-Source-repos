@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T20:44:16+00:00
+- Captured: 2026-12-27T21:23:39+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -98,7 +98,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 104
 - Forks at capture: 39
 - Last updated: 2026-11-27T09:13:26Z
-- Last pushed: 2026-12-17T13:50:11Z
+- Last pushed: 2026-12-23T11:56:37Z
 - Topics: amazon-bedrock, amazon-bedrock-knowledge-bases, aws, bedrock, claude-3, function-calling, genai, ollama, sagemaker
 
 ## Required manual review

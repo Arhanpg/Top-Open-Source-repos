@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T22:52:50+00:00'
-evidence_fingerprint: 05a141f80d840b410dd9c9daa46d0e19018c00e9ae4fd17f0b0310872e086b9f
+generated_at: '2026-12-27T23:09:52+00:00'
+evidence_fingerprint: afde815a476f93e8ddb0cdfbcbf866cd9a7f225bf5fbeb401fa3e6a6a505dddd
 repository_metadata:
   company: Baidu
   account: PaddlePaddle
@@ -15,18 +15,18 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-15T03:55:42Z'
+  pushed_at: '2026-12-26T03:40:46Z'
   stars: 455
   readme_url: https://github.com/PaddlePaddle/PaddleScience/blob/develop/README.md
   readme_path: README.md
-  readme_sha: ce8914fa9ab9680e7bff5cb89eaffe9e6371efd2
+  readme_sha: fadfc38e97497620e9c404f24e2cfbb502632d09
   manifest_paths:
   - pyproject.toml
   - requirements.txt
-  - setup.py
   - docker/Dockerfile
   - docs/requirements.txt
   - examples/amgnet/requirements.txt
+  - examples/aurora/requirements.txt
   source_files_inspected:
   - jointContribution/AI_Disease_Climate/main.py
   - jointContribution/CFDGCN/main.py
@@ -34,11 +34,11 @@ repository_metadata:
   - jointContribution/DU_CNN/main.py
   repository_tree:
     status: captured
-    sha: 92c35f4d180292dd1617083231f15690d43b5ee0
+    sha: e9af19f7a1aaafb41eff800dd8d557dc31094f9f
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
-  purpose: '> *Developed with PaddlePaddle*'
+  purpose: '*基于 PaddlePaddle 开发*'
   why_used: PaddleScience is SDK and library for developing AI-driven scientific computing applications based on
     PaddlePaddle.
   core_features: []
@@ -73,6 +73,8 @@ analysis:
     - mkdocs-video
     - mkdocstrings
     - mkdocstrings-python
+    - netCDF4
+    - numcodecs
     - numpy
     - psutil
     - pyamg
@@ -89,6 +91,8 @@ analysis:
     - tqdm
     - typing-extensions
     - wget
+    - xarray
+    - zensical
     build_and_package_tools:
     - Docker build configuration
     - Python project manifest
@@ -109,19 +113,15 @@ evidence_sources:
 - type: README
   url: https://github.com/PaddlePaddle/PaddleScience/blob/develop/README.md
   path: README.md
-  blob_sha: ce8914fa9ab9680e7bff5cb89eaffe9e6371efd2
+  blob_sha: fadfc38e97497620e9c404f24e2cfbb502632d09
   retrieved: true
 - type: manifest
   path: pyproject.toml
-  blob_sha: 129f6f32a18c7fcc30b98193916be0c626fbfe04
+  blob_sha: 25cf331182a53bef03384de77c4bad815c4e7fab
   retrieved: true
 - type: manifest
   path: requirements.txt
   blob_sha: 401a48d9fa477ccc16b782b0dcfea25244620112
-  retrieved: true
-- type: manifest
-  path: setup.py
-  blob_sha: be651f4b8f2813da96fc25ba7c74350817584591
   retrieved: true
 - type: manifest
   path: docker/Dockerfile
@@ -129,24 +129,28 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: docs/requirements.txt
-  blob_sha: 63176ff28b434c073fd520ef95ed41778658d8f2
+  blob_sha: a4645e2a1e26b0c9060910da30a2b75363a46a96
   retrieved: true
 - type: manifest
   path: examples/amgnet/requirements.txt
   blob_sha: 2bc47469db8a24bde9d97361582aa6024428c060
   retrieved: true
+- type: manifest
+  path: examples/aurora/requirements.txt
+  blob_sha: 301ac77ec18be9e1798240ea4b9b4cd303f7be7c
+  retrieved: true
 - type: GitHub Languages API
   values:
-    Python: 4813743
+    Python: 6715850
     Jupyter Notebook: 456501
     Cuda: 64420
-    Shell: 30672
+    Shell: 35672
     C: 20108
     Dockerfile: 3837
     Cython: 3099
 - type: Git tree
   status: captured
-  sha: 92c35f4d180292dd1617083231f15690d43b5ee0
+  sha: e9af19f7a1aaafb41eff800dd8d557dc31094f9f
   truncated: false
 - type: source_file
   path: jointContribution/AI_Disease_Climate/main.py

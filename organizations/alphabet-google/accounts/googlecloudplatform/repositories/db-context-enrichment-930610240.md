@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T19:59:51+00:00
+- Captured: 2026-12-27T19:47:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -63,7 +63,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 367,346 |
+| Python | 385,443 |
 | Go | 202,207 |
 | Shell | 13,223 |
 | Makefile | 710 |
@@ -85,10 +85,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 44
+- Stars at capture: 45
 - Forks at capture: 21
-- Last updated: 2026-12-16T23:04:38Z
-- Last pushed: 2026-12-18T14:46:12Z
+- Last updated: 2026-12-21T22:37:26Z
+- Last pushed: 2026-12-23T16:36:54Z
 - Topics: Not supplied
 
 ## Required manual review

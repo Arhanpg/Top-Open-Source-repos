@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-group-chat-ai](https://github.com/aws-samples/sample-group-chat-ai)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-group-chat-ai/blob/main/README.md)
-- README blob SHA: 6ce529ad73eae42436085e1c19f242aef3f2adb5
-- README bytes captured: 15149
+- README blob SHA: ae57b4bcbfcc11c948b04cfe199f7220f193819d
+- README bytes captured: 16689
 - README truncated at capture limit: False
 - Repository ID: 1059775467
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T21:49:16+00:00
+- Captured: 2026-12-27T22:23:56+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -96,8 +96,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 1,105,941 |
-| JavaScript | 172,393 |
+| TypeScript | 1,158,605 |
+| JavaScript | 172,752 |
 | CSS | 2,900 |
 | Dockerfile | 2,439 |
 | Shell | 1,592 |
@@ -124,9 +124,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 8
-- Forks at capture: 0
+- Forks at capture: 1
 - Last updated: 2026-12-09T15:59:39Z
-- Last pushed: 2026-12-17T17:30:46Z
+- Last pushed: 2026-12-24T07:26:36Z
 - Topics: genai, persona, simulation
 
 ## Required manual review

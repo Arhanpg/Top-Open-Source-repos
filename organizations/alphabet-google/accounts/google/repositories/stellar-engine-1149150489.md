@@ -6,8 +6,8 @@
 - Repository: [google/stellar-engine](https://github.com/google/stellar-engine)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/stellar-engine/blob/main/README.md)
-- README blob SHA: a3bdbb91200bac9fbd090924a261046f27bef631
-- README bytes captured: 14559
+- README blob SHA: 11df2027c5c8494cfe57b88b4c3663aada54a82e
+- README bytes captured: 14807
 - README truncated at capture limit: False
 - Repository ID: 1149150489
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T21:12:52+00:00
+- Captured: 2026-12-27T19:53:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -87,10 +87,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 5,507,639 |
-| Python | 2,168,547 |
-| Shell | 742,272 |
-| Smarty | 41,208 |
+| HCL | 5,557,728 |
+| Python | 2,380,975 |
+| Shell | 795,279 |
+| Smarty | 41,247 |
 | Jupyter Notebook | 14,864 |
 | Awk | 3,453 |
 | Dockerfile | 1,190 |
@@ -116,10 +116,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 70
-- Forks at capture: 34
-- Last updated: 2026-12-16T20:36:49Z
-- Last pushed: 2026-12-19T02:10:42Z
+- Stars at capture: 72
+- Forks at capture: 35
+- Last updated: 2026-12-25T11:58:07Z
+- Last pushed: 2026-12-23T18:24:24Z
 - Topics: Not supplied
 
 ## Required manual review

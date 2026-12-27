@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T09:25:41+00:00
+- Captured: 2026-12-27T22:51:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -107,7 +107,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 51
 - Forks at capture: 36
 - Last updated: 2026-12-19T04:32:57Z
-- Last pushed: 2026-12-20T00:37:34Z
+- Last pushed: 2026-12-22T21:43:44Z
 - Topics: ccf, cryptography, scitt, security, supply-chain
 
 ## Required manual review

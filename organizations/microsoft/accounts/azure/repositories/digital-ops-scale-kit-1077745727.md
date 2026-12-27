@@ -6,8 +6,8 @@
 - Repository: [Azure/digital-ops-scale-kit](https://github.com/Azure/digital-ops-scale-kit)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/digital-ops-scale-kit/blob/main/README.md)
-- README blob SHA: bcf7ae083b6406494c4e5a3f5bec68547760868d
-- README bytes captured: 10085
+- README blob SHA: fa83c303dc9f439a05190c22a9da43bf7ae9bfd1
+- README bytes captured: 10083
 - README truncated at capture limit: False
 - Repository ID: 1077745727
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T00:45:21+00:00
+- Captured: 2026-12-27T22:36:07+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,11 +57,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 7,568,585 |
+| Python | 8,502,888 |
 | PowerShell | 440,298 |
-| Bicep | 301,006 |
+| Bicep | 304,339 |
 | Shell | 55,043 |
-| Go Template | 3,790 |
+| Go Template | 4,016 |
 
 ## Build and dependency manifest paths
 
@@ -79,9 +79,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 7
-- Forks at capture: 10
+- Forks at capture: 11
 - Last updated: 2026-12-03T17:56:11Z
-- Last pushed: 2026-12-17T18:43:18Z
+- Last pushed: 2026-12-23T18:45:47Z
 - Topics: arm-templates, azure, bicep, digital-operations, fleet-deployment, iot-operations, orchestration, site-mgmt
 
 ## Required manual review

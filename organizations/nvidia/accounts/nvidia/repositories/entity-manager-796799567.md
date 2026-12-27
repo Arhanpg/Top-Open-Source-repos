@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T23:51:45+00:00
+- Captured: 2026-12-27T20:33:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,8 +59,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | C++ | 561,255 |
-| Python | 52,033 |
-| Meson | 35,772 |
+| Python | 52,721 |
+| Meson | 36,053 |
 | Shell | 1,401 |
 
 ## Build and dependency manifest paths
@@ -79,9 +79,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: NOASSERTION
 - Stars at capture: 2
-- Forks at capture: 4
+- Forks at capture: 3
 - Last updated: 2026-11-12T13:55:20Z
-- Last pushed: 2026-12-19T04:31:03Z
+- Last pushed: 2026-12-24T20:57:18Z
 - Topics: Not supplied
 
 ## Required manual review

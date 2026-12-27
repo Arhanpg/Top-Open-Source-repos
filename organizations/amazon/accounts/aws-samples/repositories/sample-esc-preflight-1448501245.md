@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-esc-preflight](https://github.com/aws-samples/sample-esc-preflight)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-esc-preflight/blob/main/README.md)
-- README blob SHA: f39aa9eb08830b1160e57a6f4d3738e502a4d449
-- README bytes captured: 4765
+- README blob SHA: 44f5181ef9728affdb8ec797ddf657d89654b0ec
+- README bytes captured: 5097
 - README truncated at capture limit: False
 - Repository ID: 1448501245
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T21:24:15+00:00
+- Captured: 2026-12-27T21:59:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -31,7 +31,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 ### README headings
 
-- 🛫 esc-preflight
+- 🛫 Preflight CLI for AWS European Sovereign Cloud
 - What Is It Good For?
 - Get Started
 - Agent Skill
@@ -58,15 +58,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 1,097,591 |
-| Python | 24,706 |
+| Rust | 1,458,063 |
+| Python | 24,899 |
 | Shell | 917 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- Cargo.toml (capture: captured) — dependency clues: aws-config, aws-credential-types, aws-sigv4, aws-types, clap, miniz_oxide, regex-lite, reqwest, saphyr, saphyr-parser, schemars, serde, serde_json, thiserror, tokio
+- Cargo.toml (capture: captured) — dependency clues: aws-config, aws-credential-types, aws-sigv4, aws-types, cdk-from-cfn, clap, miniz_oxide, regex-lite, reqwest, saphyr, saphyr-parser, schemars, serde, serde_json, serde_yaml, thiserror, tokio
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -78,9 +78,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT-0
 - Stars at capture: 4
-- Forks at capture: 0
+- Forks at capture: 1
 - Last updated: 2026-12-08T21:06:18Z
-- Last pushed: 2026-12-18T00:14:27Z
+- Last pushed: 2026-12-22T08:04:57Z
 - Topics: agent-skills, aws, cli, european-sovereign-cloud, infrastructure-as-code
 
 ## Required manual review

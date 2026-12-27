@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T19:33:27+00:00
+- Captured: 2026-12-27T19:43:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,9 +92,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 10
-- Forks at capture: 2
+- Forks at capture: 3
 - Last updated: 2026-11-11T16:13:18Z
-- Last pushed: 2026-12-20T00:25:56Z
+- Last pushed: 2026-12-26T13:29:10Z
 - Topics: imputation, machine-learning
 
 ## Required manual review

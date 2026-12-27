@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T22:21:53+00:00
+- Generated: 2026-12-27T23:15:37+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_compression/blob/main/README.md
-- README SHA: 680fc924e10274da13051349953c0ca33225dad9
+- README SHA: 8a1f7c04e54fa35c684fa615bd35dcea0a0dda9b
 - Manifests: codec/CMakeLists.txt, isaac_ros_h264_decoder/CMakeLists.txt, isaac_ros_h264_encoder/CMakeLists.txt
 - Sampled source files: isaac_ros_h264_decoder/src/decoder_node.cpp, isaac_ros_h264_decoder/src/decoder_v4l2_impl.cpp, isaac_ros_h264_decoder/src/decoder_v4l2_utils.cpp, isaac_ros_h264_encoder/src/encoder_node.cpp
 - Git tree state: captured
-- Evidence fingerprint: e3cc502d80000875b940e6bf499e5744a23e9b99701ab0bec18ca3c700afdbbf
+- Evidence fingerprint: bc8bd91420eb25261c30d05b0e41b4a519bbc940987b23febdcb5260e5e37fed
 
 ## Unverified / unknown
 

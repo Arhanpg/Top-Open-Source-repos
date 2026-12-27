@@ -6,8 +6,8 @@
 - Repository: [Azure/azure-guest-attestation-sdk](https://github.com/Azure/azure-guest-attestation-sdk)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/azure-guest-attestation-sdk/blob/main/README.md)
-- README blob SHA: 8c57c3028d58933dc7d297be117a127083f1b698
-- README bytes captured: 21582
+- README blob SHA: a415348c927f419c3c8fafa795c280192f9a0462
+- README bytes captured: 21465
 - README truncated at capture limit: False
 - Repository ID: 1062754063
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T20:26:40+00:00
+- Captured: 2026-12-27T20:13:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,9 +88,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 1,101,749 |
+| Rust | 1,171,217 |
 | HTML | 54,091 |
-| Shell | 45,200 |
+| Shell | 46,149 |
 | PowerShell | 44,076 |
 | JavaScript | 22,728 |
 | CSS | 9,452 |
@@ -100,11 +100,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Cargo.toml (capture: captured)
+- xtask/Cargo.toml (capture: captured) — dependency clues: anyhow, azure-guest-attestation-sdk, clap, reqwest, rustls, rustls-symcrypt, serde, serde_json, webpki-roots
 - crates/azure-guest-attestation-sdk/Cargo.toml (capture: captured) — dependency clues: aes-gcm, azure-tpm, base64, bitfield-struct, der, hex, injectorpp, num-bigint, rand, rcgen, reqwest, rustls, rustls-symcrypt, serde, serde_json, sha2, symcrypt, tracing, tracing-subscriber, webpki
 - crates/azure-tpm-testkit/Cargo.toml (capture: captured) — dependency clues: azure-tpm, getrandom, ms-tpm-20-ref
 - crates/azure-tpm/Cargo.toml (capture: captured) — dependency clues: bitfield-struct, hex, rand, serde, serde_json, sha1, sha2, symcrypt, tracing
 - tools/azure-guest-attest-web/Cargo.toml (capture: captured) — dependency clues: axum, azure-guest-attestation-sdk, base64, clap, hex, hyper, hyper-util, rcgen, rustls, rustls-symcrypt, serde, serde_json, symcrypt, tokio, tokio-rustls, tower, tracing, yasna
-- tools/azure-guest-attest/Cargo.toml (capture: captured) — dependency clues: anyhow, azure-guest-attestation-sdk, base64, clap, hex, jwt, serde, serde_json, x509-parser
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -118,7 +118,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 3
 - Forks at capture: 11
 - Last updated: 2026-11-02T23:22:39Z
-- Last pushed: 2026-12-19T02:05:44Z
+- Last pushed: 2026-12-25T20:24:59Z
 - Topics: Not supplied
 
 ## Required manual review

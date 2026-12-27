@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T01:00:21+00:00
+- Captured: 2026-12-27T21:38:39+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,9 +74,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 525
-- Forks at capture: 209
-- Last updated: 2026-12-15T15:14:50Z
-- Last pushed: 2026-12-18T04:50:44Z
+- Forks at capture: 211
+- Last updated: 2026-12-23T08:54:38Z
+- Last pushed: 2026-12-22T09:02:54Z
 - Topics: inverse-text-n, text-normalization
 
 ## Required manual review

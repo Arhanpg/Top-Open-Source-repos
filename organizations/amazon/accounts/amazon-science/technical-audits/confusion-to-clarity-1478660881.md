@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T22:04:27+00:00
+- Generated: 2026-12-27T23:03:01+00:00
 
 ## Project purpose
 
@@ -63,7 +63,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml
 - Sampled source files: src/classifier.py, src/data_loader.py, src/embeddings.py
 - Git tree state: captured
-- Evidence fingerprint: 020174781bc81433b1551ad1ef8ac74f8dd65fccd5bdae7326ce7a95ae4ae370
+- Evidence fingerprint: c274fcc8b61f42ae46322b0afac3e76dc33de943a814be82512f08ff482a5936
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T03:44:12+00:00
+- Generated: 2026-12-27T23:19:13+00:00
 
 ## Project purpose
 
@@ -53,7 +53,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: package.json
 - Sampled source files: src/components/ApiAuthForm/index.ts, src/components/ApiCard/index.ts, src/components/CodeSnippet/index.ts, src/components/ConnectBar/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 4e6c8dd1235830d40777009d9e5801a88ab3fa069bb5e6172dd33046696ffb8d
+- Evidence fingerprint: 5655190d9b4855556522b5ea4d364eab358ea1db9e8041d90fe67edc272f2226
 
 ## Unverified / unknown
 

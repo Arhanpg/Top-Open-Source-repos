@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T00:14:49+00:00
+- Captured: 2026-12-27T21:55:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -87,7 +87,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 15
 - Forks at capture: 5
 - Last updated: 2026-09-10T22:57:30Z
-- Last pushed: 2026-12-03T01:57:03Z
+- Last pushed: 2026-12-21T21:33:40Z
 - Topics: aws, embodied-ai, physical-ai
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T03:47:26+00:00
+- Generated: 2026-12-27T23:22:26+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: demos/domain-mri/package.json, modules/agent-context/pyproject.toml, modules/agent-factory/Makefile, modules/agent-factory/pyproject.toml, modules/gateway/Dockerfile, modules/gateway/pyproject.toml
 - Sampled source files: modules/agent-factory/agent/src/index.ts, modules/agent-factory/agent/src/invocability-probe/index.ts, modules/agent-factory/agent/src/types/index.ts, modules/agent-factory/agent/src/utils/spill/index.ts
 - Git tree state: captured
-- Evidence fingerprint: e470d2cc3b6d7b70f801e36f5b85c15ea2ddb8f29636e76b77095d9a82e44a14
+- Evidence fingerprint: 038fbe437ca94ca910386aa56909ad5685d3961577dd919ab1beb4be1bfcfba0
 
 ## Unverified / unknown
 

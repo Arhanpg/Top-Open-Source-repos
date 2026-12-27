@@ -6,8 +6,8 @@
 - Repository: [dotnet/WatsonWebserver](https://github.com/dotnet/WatsonWebserver)
 - Default branch: main
 - README: [Open upstream README](https://github.com/dotnet/WatsonWebserver/blob/main/README.md)
-- README blob SHA: 7007919e8e2b2bd3167b14efe2b005be87003b9c
-- README bytes captured: 55121
+- README blob SHA: 9ee6bfea88579f39fcb607c6163e661bafd6a04a
+- README bytes captured: 55606
 - README truncated at capture limit: False
 - Repository ID: 65032440
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T20:28:52+00:00
+- Captured: 2026-12-27T19:48:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -33,6 +33,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Watson Webserver
 - .NET Foundation
+- What's New In v8.1.2
 - What's New In v8.1.1
 - What's New In v8.1.0
 - What's New In v8.0.4
@@ -60,7 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - Settings
 - TLS expectations
 - WebSocket client package
-- Current limitations
 
 ## README section evidence excerpts
 
@@ -84,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 3,624,676 |
+| C# | 3,648,411 |
 | Python | 8,414 |
 | Batchfile | 675 |
 | PowerShell | 353 |
@@ -111,10 +111,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 505
+- Stars at capture: 506
 - Forks at capture: 105
-- Last updated: 2026-12-06T02:52:40Z
-- Last pushed: 2026-12-20T04:41:34Z
+- Last updated: 2026-12-21T06:27:40Z
+- Last pushed: 2026-12-20T23:06:07Z
 - Topics: cloud, dynamic-routes, endpoint, http, http-server, httpresponse, https, https-server, multithreading, nuget, rest, rest-api, restapi, restful, server, watson, watson-webserver, web, webapp, websockets
 
 ## Required manual review

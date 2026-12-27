@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T08:27:48+00:00
+- Captured: 2026-12-27T20:22:25+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -93,10 +93,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 27
+- Stars at capture: 28
 - Forks at capture: 6
-- Last updated: 2026-12-09T06:25:02Z
-- Last pushed: 2026-12-07T22:24:08Z
+- Last updated: 2026-12-23T06:19:35Z
+- Last pushed: 2026-12-23T16:22:05Z
 - Topics: aws, custom-lens, operational-readiness-review, public-sector, resilience, well-architected, well-architected-tool
 
 ## Required manual review

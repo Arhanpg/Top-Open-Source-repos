@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-27T08:04:09+00:00'
-evidence_fingerprint: 87a11fd04aa23899f56f21b332c2b64f89c3de18a7bfa61e11235fc5e62f650a
+generated_at: '2026-12-27T23:05:42+00:00'
+evidence_fingerprint: 2afe63d58ec671fc79b7f3a2cc1f20d69cf9a16681a1145c55b630794a8d4f3e
 repository_metadata:
   company: NVIDIA
   account: NVIDIA
@@ -41,7 +41,13 @@ analysis:
   why_used: GreenLiT is a comprehensive test framework for Linux-based distros.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - C
+    - Shell
+    - Makefile
+    - Assembly
+    - Cuda
     frameworks_and_libraries: []
     dependencies:
     - packaging
@@ -103,7 +109,13 @@ evidence_sources:
   blob_sha: 3a9d6bf4184d39b894cfd18ae95efd0951b3d580
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 4220898
+    C: 189384
+    Shell: 97079
+    Makefile: 12701
+    Assembly: 8019
+    Cuda: 3512
 - type: Git tree
   status: captured
   sha: 5eb8ec5b4553b289d0710c0300d09df357a134ae

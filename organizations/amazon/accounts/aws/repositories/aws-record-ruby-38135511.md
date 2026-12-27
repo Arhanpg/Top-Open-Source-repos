@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T05:27:58+00:00
+- Captured: 2026-12-27T19:57:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,7 +64,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Ruby | 457,805 |
+| Ruby | 461,616 |
 | Gherkin | 51,306 |
 | HTML | 1,065 |
 
@@ -83,10 +83,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 318
+- Stars at capture: 317
 - Forks at capture: 44
-- Last updated: 2026-10-08T21:26:16Z
-- Last pushed: 2026-10-08T21:26:13Z
+- Last updated: 2026-12-12T17:13:20Z
+- Last pushed: 2026-12-24T20:19:38Z
 - Topics: Not supplied
 
 ## Required manual review

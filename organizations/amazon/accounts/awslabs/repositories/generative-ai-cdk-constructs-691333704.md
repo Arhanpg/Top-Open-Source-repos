@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T20:20:28+00:00
+- Captured: 2026-12-27T19:38:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -105,7 +105,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 543
 - Forks at capture: 79
 - Last updated: 2026-12-13T03:04:18Z
-- Last pushed: 2026-12-20T00:09:22Z
+- Last pushed: 2026-12-27T05:33:09Z
 - Topics: agent, amazon-bedrock, appsync, aws, aws-cdk, content-generation, generative-ai, huggingface, knowledge-base, langchain, llm, opensearch, question-answering-system, retrieval-augmented-generation, sagemaker, step-functions, summarization
 
 ## Required manual review

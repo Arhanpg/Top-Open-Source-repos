@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T19:07:15+00:00
+- Captured: 2026-12-27T19:16:02+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -67,7 +67,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 200,064 |
+| Go | 212,292 |
 | Python | 89,650 |
 | HTML | 52,342 |
 | JavaScript | 13,133 |
@@ -94,9 +94,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 7
-- Forks at capture: 1
+- Forks at capture: 0
 - Last updated: 2026-12-16T04:47:08Z
-- Last pushed: 2026-12-18T08:29:56Z
+- Last pushed: 2026-12-24T05:06:43Z
 - Topics: ai, business-ai-platform, claude, copilot, iac, llm, sap, sdd, spec-kit, terraform
 
 ## Required manual review

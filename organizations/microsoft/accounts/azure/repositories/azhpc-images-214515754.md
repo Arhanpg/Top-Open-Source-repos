@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T19:17:27+00:00
+- Captured: 2026-12-27T19:08:30+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,7 +61,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Shell | 488,905 |
+| Shell | 490,276 |
 | HCL | 68,439 |
 | Python | 43,500 |
 | Cuda | 6,709 |
@@ -82,9 +82,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 133
-- Forks at capture: 116
+- Forks at capture: 117
 - Last updated: 2026-12-03T14:23:15Z
-- Last pushed: 2026-12-18T21:17:36Z
+- Last pushed: 2026-12-24T05:04:53Z
 - Topics: ai-image, alma-hpc, azhpc, centos-hpc, hpc-image, ubuntu-hpc
 
 ## Required manual review

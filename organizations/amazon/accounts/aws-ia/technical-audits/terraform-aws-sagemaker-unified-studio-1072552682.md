@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-15T09:40:59+00:00
+- Generated: 2026-12-27T23:03:49+00:00
 
 ## Project purpose
 
@@ -53,7 +53,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: .project_automation/functional_tests/Dockerfile, .project_automation/publication/Dockerfile, .project_automation/static_tests/Dockerfile
 - Sampled source files: .config/functional_tests/post-entrypoint-helpers.sh, .config/functional_tests/pre-entrypoint-helpers.sh, .config/static_tests/post-entrypoint-helpers.sh, .config/static_tests/pre-entrypoint-helpers.sh
 - Git tree state: captured
-- Evidence fingerprint: 6d25e789250902c81cd1b0d95cee4172818254314c631943200211f45774e8ab
+- Evidence fingerprint: 5551a8cb802f385856c957b4f184d1a01289c3be083922ac9a0c7ff02664da6e
 
 ## Unverified / unknown
 

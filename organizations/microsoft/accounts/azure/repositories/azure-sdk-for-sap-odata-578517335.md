@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T21:57:40+00:00
+- Captured: 2026-12-27T21:22:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,9 +92,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 8
-- Forks at capture: 11
+- Forks at capture: 12
 - Last updated: 2026-10-29T14:02:14Z
-- Last pushed: 2026-12-15T12:08:21Z
+- Last pushed: 2026-12-21T21:52:10Z
 - Topics: azure, azure-functions, dotnet, odata, sample, sap
 
 ## Required manual review

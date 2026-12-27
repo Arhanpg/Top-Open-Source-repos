@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/deploystack-auditlogs-to-bq](https://github.com/GoogleCloudPlatform/deploystack-auditlogs-to-bq)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/deploystack-auditlogs-to-bq/blob/main/README.md)
-- README blob SHA: 28a58794ad9e662a2de7610dceee9266452125b8
-- README bytes captured: 11658
+- README blob SHA: a6962f1ea505207807082b79b678d1fdd5165bc3
+- README bytes captured: 12231
 - README truncated at capture limit: False
 - Repository ID: 562493593
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T06:58:23+00:00
+- Captured: 2026-12-27T19:51:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,7 +74,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 11,433 |
+| HCL | 11,614 |
 
 ## Build and dependency manifest paths
 
@@ -94,7 +94,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 7
 - Forks at capture: 3
 - Last updated: 2026-10-29T16:49:07Z
-- Last pushed: 2026-12-08T15:04:52Z
+- Last pushed: 2026-12-21T19:52:55Z
 - Topics: Not supplied
 
 ## Required manual review

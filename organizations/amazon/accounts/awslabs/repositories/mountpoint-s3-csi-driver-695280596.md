@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T21:04:40+00:00
+- Captured: 2026-12-27T20:09:50+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,8 +73,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 911,645 |
-| Shell | 56,352 |
+| Go | 935,664 |
+| Shell | 57,972 |
 | Makefile | 10,304 |
 | Dockerfile | 7,959 |
 | Python | 5,646 |
@@ -102,9 +102,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 450
-- Forks at capture: 95
+- Forks at capture: 98
 - Last updated: 2026-12-14T11:32:23Z
-- Last pushed: 2026-12-19T06:10:56Z
+- Last pushed: 2026-12-24T18:48:15Z
 - Topics: aws, csi-driver, filesystem, fuse, kubernetes, s3
 
 ## Required manual review

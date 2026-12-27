@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-27T13:28:17+00:00
+Updated: 2026-12-27T23:24:29+00:00
 
 ## Status counts
 
-- evidence_only: 552
+- evidence_only: 558
 
 ## Repository dossiers
 
@@ -480,6 +480,12 @@ Updated: 2026-12-27T13:28:17+00:00
 | amazon-ec2-mssql-workshop-182835309 | evidence_only | [amazon-ec2-mssql-workshop-182835309.md](amazon-ec2-mssql-workshop-182835309.md) | [amazon-ec2-mssql-workshop-182835309.yaml](amazon-ec2-mssql-workshop-182835309.yaml) |
 | amazon-ec2-nice-dcv-samples-481787411 | evidence_only | [amazon-ec2-nice-dcv-samples-481787411.md](amazon-ec2-nice-dcv-samples-481787411.md) | [amazon-ec2-nice-dcv-samples-481787411.yaml](amazon-ec2-nice-dcv-samples-481787411.yaml) |
 | amazon-ec2-nice-dcv-semiconductor-wafer-data-219617328 | evidence_only | [amazon-ec2-nice-dcv-semiconductor-wafer-data-219617328.md](amazon-ec2-nice-dcv-semiconductor-wafer-data-219617328.md) | [amazon-ec2-nice-dcv-semiconductor-wafer-data-219617328.yaml](amazon-ec2-nice-dcv-semiconductor-wafer-data-219617328.yaml) |
+| amazon-ec2-running-apache-cloudstack-555594057 | evidence_only | [amazon-ec2-running-apache-cloudstack-555594057.md](amazon-ec2-running-apache-cloudstack-555594057.md) | [amazon-ec2-running-apache-cloudstack-555594057.yaml](amazon-ec2-running-apache-cloudstack-555594057.yaml) |
+| amazon-ecr-continuous-scan-211092486 | evidence_only | [amazon-ecr-continuous-scan-211092486.md](amazon-ecr-continuous-scan-211092486.md) | [amazon-ecr-continuous-scan-211092486.yaml](amazon-ecr-continuous-scan-211092486.yaml) |
+| amazon-ecr-cost-vulnerability-and-usage-reporting-887377055 | evidence_only | [amazon-ecr-cost-vulnerability-and-usage-reporting-887377055.md](amazon-ecr-cost-vulnerability-and-usage-reporting-887377055.md) | [amazon-ecr-cost-vulnerability-and-usage-reporting-887377055.yaml](amazon-ecr-cost-vulnerability-and-usage-reporting-887377055.yaml) |
+| amazon-ecr-cross-region-replication-207858071 | evidence_only | [amazon-ecr-cross-region-replication-207858071.md](amazon-ecr-cross-region-replication-207858071.md) | [amazon-ecr-cross-region-replication-207858071.yaml](amazon-ecr-cross-region-replication-207858071.yaml) |
+| amazon-ecr-dynamic-repository-creation-775578897 | evidence_only | [amazon-ecr-dynamic-repository-creation-775578897.md](amazon-ecr-dynamic-repository-creation-775578897.md) | [amazon-ecr-dynamic-repository-creation-775578897.yaml](amazon-ecr-dynamic-repository-creation-775578897.yaml) |
+| amazon-ecr-helper-for-aws-healthomics-740723231 | evidence_only | [amazon-ecr-helper-for-aws-healthomics-740723231.md](amazon-ecr-helper-for-aws-healthomics-740723231.md) | [amazon-ecr-helper-for-aws-healthomics-740723231.yaml](amazon-ecr-helper-for-aws-healthomics-740723231.yaml) |
 | amazon-eks-pod-logs-to-cloudtrail-lake-801303781 | evidence_only | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md) | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml) |
 | amazon-prometheus-bedrock-agent-example-842113150 | evidence_only | [amazon-prometheus-bedrock-agent-example-842113150.md](amazon-prometheus-bedrock-agent-example-842113150.md) | [amazon-prometheus-bedrock-agent-example-842113150.yaml](amazon-prometheus-bedrock-agent-example-842113150.yaml) |
 | amazon-s3-cache-with-amazon-elasticache-redis-175710154 | evidence_only | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.md](amazon-s3-cache-with-amazon-elasticache-redis-175710154.md) | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml](amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml) |

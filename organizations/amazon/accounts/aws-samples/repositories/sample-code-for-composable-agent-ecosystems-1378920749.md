@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-code-for-composable-agent-ecosystems](https://github.com/aws-samples/sample-code-for-composable-agent-ecosystems)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-code-for-composable-agent-ecosystems/blob/main/README.md)
-- README blob SHA: 418f3771e6fb13af8cdb57de32f20e98be636729
-- README bytes captured: 17024
+- README blob SHA: fb668512a28ee0fe355f661e53df6123b5a8e8b4
+- README bytes captured: 18611
 - README truncated at capture limit: False
 - Repository ID: 1378920749
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T08:31:12+00:00
+- Captured: 2026-12-27T21:12:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -82,9 +82,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 2,304,105 |
+| Python | 2,392,745 |
 | TypeScript | 1,141,782 |
-| HCL | 380,174 |
+| HCL | 382,064 |
 | HTML | 95,199 |
 | Shell | 59,948 |
 | CSS | 12,440 |
@@ -116,7 +116,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 5
 - Forks at capture: 0
 - Last updated: 2026-12-10T04:48:08Z
-- Last pushed: 2026-12-10T22:57:23Z
+- Last pushed: 2026-12-26T11:37:23Z
 - Topics: agentic-ai, ai-agents, amazon-bedrock, aws, bedrock-agentcore, generative-ai, multi-agent, step-functions, terraform, yaml
 
 ## Required manual review

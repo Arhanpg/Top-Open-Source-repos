@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T03:42:12+00:00
+- Generated: 2026-12-27T23:12:40+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, requirements.txt, setup.py, tools/docker_images/Dockerfile, perfkitbenchmarker/data/llm_eval/requirements.txt, perfkitbenchmarker/providers/alicloud/requirements.txt
 - Sampled source files: perfkitbenchmarker/data/docker/agentic/adk-agent/main.py, perfkitbenchmarker/data/llm_eval/main.py, perfkitbenchmarker/scripts/messaging_service_scripts/common/app.py, hooks/lib/check-boilerplate.sh
 - Git tree state: captured
-- Evidence fingerprint: c6277cb9155169223610202956b8ef71e4c166bd643930a3e71395430c0e9a1e
+- Evidence fingerprint: c2f03aaa8a6a98d0ecce2d1f36b4e910c1a4e86bead9a2d95748bd19e3c5d46b
 
 ## Unverified / unknown
 

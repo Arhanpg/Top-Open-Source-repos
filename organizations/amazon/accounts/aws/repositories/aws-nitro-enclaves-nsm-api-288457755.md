@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T21:58:32+00:00
+- Captured: 2026-12-27T19:41:50+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,10 +81,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 88
+- Stars at capture: 89
 - Forks at capture: 53
-- Last updated: 2026-11-23T07:10:28Z
-- Last pushed: 2026-11-24T18:29:40Z
+- Last updated: 2026-11-30T06:40:08Z
+- Last pushed: 2026-12-22T10:47:14Z
 - Topics: enclaves, nitro, nitro-enclaves
 
 ## Required manual review

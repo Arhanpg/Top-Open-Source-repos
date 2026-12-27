@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T22:07:15+00:00
+- Captured: 2026-12-27T21:33:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,7 +48,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | PowerShell | 38,474 |
-| Shell | 35,776 |
+| Shell | 37,001 |
 | Python | 10,841 |
 | JavaScript | 10,574 |
 | HTML | 3,702 |
@@ -70,9 +70,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 0
-- Forks at capture: 14
+- Forks at capture: 15
 - Last updated: 2026-11-10T10:11:57Z
-- Last pushed: 2026-12-16T12:54:01Z
+- Last pushed: 2026-12-23T14:30:30Z
 - Topics: Not supplied
 
 ## Required manual review

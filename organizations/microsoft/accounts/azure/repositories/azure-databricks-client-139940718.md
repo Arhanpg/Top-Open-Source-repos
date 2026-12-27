@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T23:05:34+00:00
+- Captured: 2026-12-27T19:40:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,10 +81,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 90
-- Forks at capture: 75
-- Last updated: 2026-12-03T10:42:10Z
-- Last pushed: 2026-12-02T20:03:19Z
+- Stars at capture: 87
+- Forks at capture: 77
+- Last updated: 2026-12-17T01:06:53Z
+- Last pushed: 2026-12-27T06:27:55Z
 - Topics: azure, databricks
 
 ## Required manual review

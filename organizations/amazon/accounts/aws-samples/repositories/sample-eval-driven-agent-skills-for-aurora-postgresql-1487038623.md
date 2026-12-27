@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-eval-driven-agent-skills-for-aurora-postgresql](https://github.com/aws-samples/sample-eval-driven-agent-skills-for-aurora-postgresql)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-eval-driven-agent-skills-for-aurora-postgresql/blob/main/README.md)
-- README blob SHA: ea40975df2c77e0822fde7d19b4f244a9154c622
-- README bytes captured: 17042
+- README blob SHA: 495e3c1bf9d6452b31e0ec905a25554b5c66be03
+- README bytes captured: 16948
 - README truncated at capture limit: False
 - Repository ID: 1487038623
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T04:06:37+00:00
+- Captured: 2026-12-27T22:00:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -41,6 +41,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Run it yourself
 - Repository layout
 - Validation
+- Every Python test, several processes at a time
 - CI checks both the default artifact and the hosted Node server artifact.
 - Learn more
 - Security and license
@@ -63,9 +64,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 9,027,399 |
-| TypeScript | 4,092,267 |
-| JavaScript | 1,769,808 |
+| Python | 9,084,765 |
+| TypeScript | 4,213,273 |
+| JavaScript | 1,803,200 |
 | Shell | 171,452 |
 | Java | 55,712 |
 | CSS | 39,950 |
@@ -96,7 +97,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-12-07T14:27:16Z
-- Last pushed: 2026-12-12T12:30:05Z
+- Last pushed: 2026-12-25T14:49:14Z
 - Topics: Not supplied
 
 ## Required manual review

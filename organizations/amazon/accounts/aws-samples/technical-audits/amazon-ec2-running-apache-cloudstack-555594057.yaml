@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-27T22:59:00+00:00'
+evidence_fingerprint: f55086476e61fff2a81a58aa209c6c5e46888f9f25db6efe13c25fe1f9a56728
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-ec2-running-apache-cloudstack
+  repository_id: 555594057
+  url: https://github.com/aws-samples/amazon-ec2-running-apache-cloudstack
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-09-13T22:06:41Z'
+  stars: 5
+  readme_url: https://github.com/aws-samples/amazon-ec2-running-apache-cloudstack/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5ac35076cd4deaa06bbbbe8da5dc1e0d1fb7105e
+  manifest_paths: []
+  source_files_inspected:
+  - common.sh
+  - configure_cloudstack_demo.sh
+  - install_cloudstack_agent_on_ec2.sh
+  - install_cloudstack_management_on_ec2.sh
+  repository_tree:
+    status: captured
+    sha: b064616cdf9d90478fcd2a06031d6f1526017eee
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.
+  why_used: Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: common.sh, configure_cloudstack_demo.sh,
+    install_cloudstack_agent_on_ec2.sh, install_cloudstack_management_on_ec2.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Security: The intent behind these scripts is to demonstrate ways to run Apache CloudStack on Amazon EC2. They
+    are not intended as a demonstration of security best practices. Please refer to the CloudStack Installation
+    Guide and AWS documentation for more information on security.'
+  - 'Security: Be aware that the installation scripts disable SELinux on the host instances. This is a'
+  - 'Security: CloudStack requirement.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-ec2-running-apache-cloudstack/blob/main/README.md
+  path: README.md
+  blob_sha: 5ac35076cd4deaa06bbbbe8da5dc1e0d1fb7105e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 65962
+- type: Git tree
+  status: captured
+  sha: b064616cdf9d90478fcd2a06031d6f1526017eee
+  truncated: false
+- type: source_file
+  path: common.sh
+  blob_sha: 3b6887900a0e229b53295746d6a5d000fff25fa3
+  retrieved: true
+- type: source_file
+  path: configure_cloudstack_demo.sh
+  blob_sha: 48a5aff17eb7c8c1e67d43a431abf82fbe2b7b00
+  retrieved: true
+- type: source_file
+  path: install_cloudstack_agent_on_ec2.sh
+  blob_sha: 95fda1ebff752f9b1b3d744b0ac310e49c471f4f
+  retrieved: true
+- type: source_file
+  path: install_cloudstack_management_on_ec2.sh
+  blob_sha: 447439bf7c2a53a75a5efdbf6f6f6ab4608dc5e8
+  retrieved: true

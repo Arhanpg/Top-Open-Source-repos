@@ -6,8 +6,8 @@
 - Repository: [awslabs/migration-assistant-for-apache-iceberg](https://github.com/awslabs/migration-assistant-for-apache-iceberg)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/migration-assistant-for-apache-iceberg/blob/main/README.md)
-- README blob SHA: 1644af60c3881165837b58c2f3bf264660a2c11f
-- README bytes captured: 13242
+- README blob SHA: ece0ed7fb322ae0e0f080d57476098ca6f9e7d8d
+- README bytes captured: 13325
 - README truncated at capture limit: False
 - Repository ID: 1371994357
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T20:57:28+00:00
+- Captured: 2026-12-27T20:04:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,9 +74,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,489,576 |
+| Python | 1,489,986 |
 | TypeScript | 428,493 |
-| Shell | 39,956 |
+| Shell | 45,446 |
 | Dockerfile | 7,733 |
 | CSS | 3,115 |
 | JavaScript | 726 |
@@ -105,7 +105,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 5
 - Forks at capture: 0
 - Last updated: 2026-11-25T21:52:21Z
-- Last pushed: 2026-12-18T21:57:58Z
+- Last pushed: 2026-12-22T20:11:37Z
 - Topics: aws, aws-analytics, iceberg, s3tables
 
 ## Required manual review

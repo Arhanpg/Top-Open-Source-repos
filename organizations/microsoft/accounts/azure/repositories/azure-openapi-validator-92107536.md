@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T07:39:21+00:00
+- Captured: 2026-12-27T20:49:39+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,15 +54,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 1,275,510 |
-| JavaScript | 343,356 |
+| TypeScript | 1,296,369 |
+| JavaScript | 338,934 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- .github/package.json (capture: captured) — dependency clues: @actions/github-script, @eslint/js, @tsconfig/node20, @types/node, @vitest/coverage-v8, autorest, cross-env, eslint, globals, prettier, prettier-plugin-organize-imports, semver, typescript, typescript-eslint, vitest
-- regression/package.json (capture: captured) — dependency clues: @types/glob, @types/jest, @types/jsonpath, @types/lodash, @types/node, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, autorest, eslint, eslint-plugin-import, eslint-plugin-jest, eslint-plugin-node, eslint-plugin-prettier, eslint-plugin-unicorn, glob, jest, jsonpath, lodash, prettier, ts-jest
+- package.json (capture: captured)
+- regression/package.json (capture: captured) — dependency clues: @types/jest, @types/jsonpath, @types/lodash, @types/node, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, autorest, eslint, eslint-plugin-import, eslint-plugin-jest, eslint-plugin-node, eslint-plugin-prettier, eslint-plugin-unicorn, jest, jsonpath, lodash, prettier, ts-jest, tslib, typescript
 - eng/scripts/package.json (capture: captured) — dependency clues: change-case
 - packages/rulesets/package.json (capture: captured) — dependency clues: @apidevtools/json-schema-ref-parser, @microsoft.azure/openapi-validator-core, @rollup/plugin-commonjs, @rollup/plugin-json, @stoplight/json-ref-resolver, @stoplight/spectral-core, @stoplight/spectral-formats, @stoplight/spectral-functions, @stoplight/types, @types/jest, @types/js-yaml, @types/lodash, @types/node, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, eslint, eslint-plugin-import, eslint-plugin-jest, eslint-plugin-node, eslint-plugin-prettier
 - packages/azure-openapi-validator/autorest/package.json (capture: captured) — dependency clues: @azure-tools/uri, @microsoft.azure/openapi-validator-core, @microsoft.azure/openapi-validator-rulesets, @stoplight/json-ref-resolver, @stoplight/spectral-core, @stoplight/types, @types/jest, @types/js-yaml, @types/node, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, eslint, eslint-plugin-import, eslint-plugin-jest, eslint-plugin-node, eslint-plugin-prettier, eslint-plugin-unicorn, jest, js-yaml, prettier
@@ -78,9 +78,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 53
-- Forks at capture: 57
+- Forks at capture: 58
 - Last updated: 2026-10-28T22:36:03Z
-- Last pushed: 2026-12-11T13:11:47Z
+- Last pushed: 2026-12-24T13:52:20Z
 - Topics: Not supplied
 
 ## Required manual review

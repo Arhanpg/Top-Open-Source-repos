@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T03:23:20+00:00
+- Captured: 2026-12-27T19:54:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,18 +52,18 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 184,318,728 |
-| Python | 14,140,630 |
-| Cuda | 8,224,694 |
-| C | 6,954,729 |
+| C++ | 185,154,112 |
+| Python | 14,293,410 |
+| Cuda | 8,634,091 |
+| C | 6,953,994 |
 | Assembly | 3,670,703 |
 | C# | 2,417,484 |
-| TypeScript | 2,138,195 |
-| CMake | 921,243 |
-| JavaScript | 854,623 |
+| TypeScript | 2,170,130 |
+| CMake | 928,462 |
+| JavaScript | 879,670 |
 | Java | 654,681 |
 | Rust | 254,244 |
-| Objective-C | 233,093 |
+| Objective-C | 235,279 |
 | Jupyter Notebook | 230,296 |
 | Objective-C++ | 196,593 |
 | Go | 164,825 |
@@ -78,7 +78,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Ruby | 3,146 |
 | Linker Script | 2,838 |
 | NASL | 2,628 |
-| Vue | 2,091 |
+| Vue | 2,213 |
 | CSS | 1,675 |
 | Pascal | 1,592 |
 | Just | 669 |
@@ -105,10 +105,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 229
-- Forks at capture: 145
-- Last updated: 2026-12-20T05:36:48Z
-- Last pushed: 2026-12-20T06:10:56Z
+- Stars at capture: 324
+- Forks at capture: 210
+- Last updated: 2026-12-27T06:42:17Z
+- Last pushed: 2026-12-27T04:08:00Z
 - Topics: ai-framework, deep-learning, hardware-acceleration, machine-learning, neural-networks, onnx, pytorch, scikit-learn, tensorflow
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T23:03:24+00:00
+- Generated: 2026-12-27T23:23:05+00:00
 
 ## Project purpose
 
@@ -79,7 +79,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: .devcontainer/Dockerfile, src/nerdbank-streams-rs/Cargo.toml, src/nerdbank-streams/package.json
 - Sampled source files: src/nerdbank-streams-rs/src/lib.rs, src/nerdbank-streams/src/index.ts, src/AssemblyInfo.cs, src/nerdbank-streams-rs/src/channel.rs
 - Git tree state: captured
-- Evidence fingerprint: cea93c393d152bce91bea65d14f575aaecd701f7edd8a22d8ed2e4c902b3b6eb
+- Evidence fingerprint: abe194f572dee7a3483a8c10545e325592f5ce96f9325a765be57c4e21f47eff
 
 ## Unverified / unknown
 

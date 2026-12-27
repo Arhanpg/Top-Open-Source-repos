@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T22:27:53+00:00
+- Generated: 2026-12-27T23:10:07+00:00
 
 ## Project purpose
 
@@ -51,7 +51,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: Ker
 - Manifests: none
 - Sampled source files: Kerberos.NET/Server/DefaultRealmSettings.cs, Kerberos.NET/Server/IAKerbAcceptor.cs, Kerberos.NET/Server/IAKerbAcceptorResult.cs, Kerberos.NET/Server/IRealmReferral.cs
 - Git tree state: captured
-- Evidence fingerprint: 19a1e98e00f4a9c5f141072ebed3ca0b0b32b0079b9b54f649d0c739b145777f
+- Evidence fingerprint: d9ef14483b0e066344ecf789c1ce5a26eda20fe6ebd8d98b736c21b48906bf4e
 
 ## Unverified / unknown
 

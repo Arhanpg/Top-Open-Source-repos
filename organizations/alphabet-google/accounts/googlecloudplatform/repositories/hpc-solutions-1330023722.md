@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T21:40:53+00:00
+- Captured: 2026-12-27T20:57:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,25 +52,25 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,885,690 |
+| Python | 2,485,725 |
 | Jupyter Notebook | 1,348,607 |
 | HTML | 178,203 |
-| Shell | 114,108 |
+| Shell | 122,075 |
 | HCL | 60,573 |
 | C++ | 54,548 |
-| Dockerfile | 40,298 |
+| Dockerfile | 41,291 |
 | Makefile | 2,802 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
+- solutions/csw_batch_mcp/Dockerfile (capture: captured)
 - solutions/alphaevolve/google_framework/pyproject.toml (capture: captured) — dependency clues: google-api-core, google-auth, google-cloud-batch, google-cloud-pubsub, google-cloud-storage, protobuf, pydantic, pyyaml, requests
 - solutions/alphaevolve/infrastructure/requirements.txt (capture: captured) — dependency clues: aiohappyeyeballs, aiohttp, aiosignal, annotated-types, asttokens, attrs, cachetools, certifi, cffi, charset-normalizer, contourpy, cryptography, cycler, decorator, executing, fonttools, frozenlist, google-api-core, google-auth, google-cloud-batch
 - solutions/alphaevolve/tools/monitoring/Dockerfile (capture: captured)
 - solutions/alphaevolve/user_examples/adaptive_sort_cpp/Makefile (capture: captured)
 - solutions/alphaevolve/user_examples/circle_packing_cloud_batch/Makefile (capture: captured)
-- solutions/alphaevolve/user_examples/drug_discovery_docking/requirements.txt (capture: captured) — dependency clues: rdkit
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -84,7 +84,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 1
 - Last updated: 2026-11-20T21:25:47Z
-- Last pushed: 2026-12-18T14:10:48Z
+- Last pushed: 2026-12-24T13:46:48Z
 - Topics: Not supplied
 
 ## Required manual review

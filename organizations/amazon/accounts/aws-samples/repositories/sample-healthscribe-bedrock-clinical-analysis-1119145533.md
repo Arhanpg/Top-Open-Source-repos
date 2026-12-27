@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-healthscribe-bedrock-clinical-analysis](https://github.com/aws-samples/sample-healthscribe-bedrock-clinical-analysis)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-healthscribe-bedrock-clinical-analysis/blob/main/README.md)
-- README blob SHA: 1d250fe6c9cc78ea3eb30076bd276c01b814456a
-- README bytes captured: 8608
+- README blob SHA: 1fa6b2be873784927fbe6c4435698b0468e2d294
+- README bytes captured: 11944
 - README truncated at capture limit: False
 - Repository ID: 1119145533
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T16:26:51+00:00
+- Captured: 2026-12-27T22:25:31+00:00
 
 ### Short excerpt (up to 300 words)
 
-> This solution combines cutting-edge brew install finch This solution uses a After cloning this project All data transmission uses
+> This solution combines cutting-edge brew install finch This solution uses a After cloning this project This is sample code
 
 ### README headings
 
@@ -49,6 +49,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Install frontend dependencies
 - For dev deployment
 - What Gets Deployed
+- Step 3: Add Users
 - 📊 System Components
 - AI Specialists
 - Core Pipeline
@@ -60,7 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - Common Issues
 - 🧹 Cleanup
 - Destroy CDK infrastructure (buckets auto-empty in dev)
-- 📞 Support
 
 ## README section evidence excerpts
 
@@ -84,7 +84,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Limitations and security: 🔒 Security Considerations
 
-> All data transmission uses
+> This is sample code
 
 ## GitHub language statistics
 
@@ -92,10 +92,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 157,109 |
+| TypeScript | 159,652 |
 | Python | 69,204 |
-| Shell | 21,666 |
-| JavaScript | 16,586 |
+| Shell | 21,667 |
+| JavaScript | 16,070 |
 | SCSS | 4,857 |
 | CSS | 1,760 |
 | HTML | 417 |
@@ -122,9 +122,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT-0
 - Stars at capture: 3
-- Forks at capture: 2
+- Forks at capture: 3
 - Last updated: 2026-09-09T19:21:54Z
-- Last pushed: 2026-04-07T04:16:10Z
+- Last pushed: 2026-12-23T16:57:19Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T22:26:39+00:00
+- Captured: 2026-12-27T21:57:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,7 +68,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 24
 - Forks at capture: 7
 - Last updated: 2026-10-20T13:09:03Z
-- Last pushed: 2026-12-15T18:15:42Z
+- Last pushed: 2026-12-21T17:52:35Z
 - Topics: go, golang, jsii
 
 ## Required manual review

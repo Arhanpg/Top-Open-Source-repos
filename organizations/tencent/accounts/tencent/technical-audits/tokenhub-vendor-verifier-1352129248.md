@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T04:03:49+00:00
+- Generated: 2026-12-27T23:21:21+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: thvv/eval/requirements.txt, thvv/perf/requirements.txt
 - Sampled source files: thvv/cli.py, thvv/__init__.py, thvv/eval/run.sh, thvv/eval/scripts/cache_stats.py
 - Git tree state: captured
-- Evidence fingerprint: a43c9496ae08805a03d93f5cdb69f50c8538009265022a2fc4f47fd8fee90cda
+- Evidence fingerprint: 5df426ad84f2ab9939d79fd7c8c7da9ee5ac8d4ed11b9e7b2e3cd38d48c96c2e
 
 ## Unverified / unknown
 

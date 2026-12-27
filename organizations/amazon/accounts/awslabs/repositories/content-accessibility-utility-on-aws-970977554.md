@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T06:55:00+00:00
+- Captured: 2026-12-27T19:05:50+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,7 +75,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,451,259 |
+| Python | 1,496,756 |
 | HTML | 16,042 |
 | Shell | 1,037 |
 
@@ -83,8 +83,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pyproject.toml (capture: captured) — dependency clues: Flask, Pillow, PyYaml, babel, beautifulsoup4, bedrock-agentcore, boto3, botocore, bs4, defusedcsv, langdetect, playwright, pydantic, pypdf, pytest, pytest-cov, strands-agents, strands-agents-tools, streamlit
-- requirements.txt (capture: captured) — dependency clues: Flask, Pillow, PyYaml, beautifulsoup4, boto3, botocore, bs4, defusedcsv, pydantic, pypdf
+- pyproject.toml (capture: captured) — dependency clues: Flask, Pillow, PyYaml, babel, beautifulsoup4, bedrock-agentcore, boto3, botocore, bs4, defusedcsv, langdetect, nh3, playwright, pydantic, pypdf, pytest, pytest-cov, strands-agents, strands-agents-tools, streamlit
+- requirements.txt (capture: captured) — dependency clues: Flask, Pillow, PyYaml, beautifulsoup4, boto3, botocore, bs4, defusedcsv, nh3, pydantic, pypdf
 - deployment/requirements.txt (capture: captured) — dependency clues: bedrock-agentcore
 - docs/Gemfile (capture: captured)
 - content_accessibility_utility_on_aws/deployment_assets/requirements.txt (capture: captured) — dependency clues: bedrock-agentcore, content-accessibility-utility-on-aws
@@ -101,7 +101,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 10
 - Forks at capture: 4
 - Last updated: 2026-11-06T18:45:30Z
-- Last pushed: 2026-12-08T21:56:27Z
+- Last pushed: 2026-12-23T17:23:54Z
 - Topics: accessibility, generative-ai, wcag
 
 ## Required manual review

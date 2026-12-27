@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T21:26:04+00:00
+- Captured: 2026-12-27T22:01:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -85,7 +85,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 35
 - Forks at capture: 17
 - Last updated: 2026-11-01T06:10:37Z
-- Last pushed: 2026-12-17T14:35:12Z
+- Last pushed: 2026-12-25T15:31:05Z
 - Topics: agentcore, fast, fullstack
 
 ## Required manual review

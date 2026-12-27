@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T22:40:02+00:00
+- Generated: 2026-12-27T22:58:28+00:00
 
 ## Project purpose
 
@@ -60,7 +60,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, cfn-init/go.mod
 - Sampled source files: cfn-init/cmd/main.go, tst/resources/templates/artifact/code/app.py, cfn-init/cmd/create.go, cfn-init/cmd/create_test.go
 - Git tree state: captured
-- Evidence fingerprint: 63c68a8ce99e73ab6c35f4c39bacea2cc6d875ccc9f2b7e2f4fc55c734a3e1e7
+- Evidence fingerprint: 63945cbeb26318c875080e3cb4c5a2f6f2d10e7fe5836f67d488e693b03e433c
 
 ## Unverified / unknown
 

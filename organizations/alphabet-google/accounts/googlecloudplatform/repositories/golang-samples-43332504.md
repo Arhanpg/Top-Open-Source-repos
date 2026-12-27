@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T21:18:28+00:00
+- Captured: 2026-12-27T20:39:50+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -78,10 +78,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 4666
-- Forks at capture: 1892
-- Last updated: 2026-12-19T22:32:53Z
-- Last pushed: 2026-12-19T02:55:25Z
+- Stars at capture: 4665
+- Forks at capture: 1897
+- Last updated: 2026-12-26T06:38:27Z
+- Last pushed: 2026-12-22T00:17:01Z
 - Topics: appengine, go, golang, google-appengine, google-cloud, sample, samples
 
 ## Required manual review

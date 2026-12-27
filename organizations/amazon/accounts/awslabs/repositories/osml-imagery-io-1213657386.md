@@ -6,8 +6,8 @@
 - Repository: [awslabs/osml-imagery-io](https://github.com/awslabs/osml-imagery-io)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/osml-imagery-io/blob/main/README.md)
-- README blob SHA: c07aeaf9344b2dfec04ee08e2c9987b9defc619d
-- README bytes captured: 12664
+- README blob SHA: 6c1948b59c7d37fb191c0fb8ad235df53d7e92e0
+- README bytes captured: 12674
 - README truncated at capture limit: False
 - Repository ID: 1213657386
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T21:20:52+00:00
+- Captured: 2026-12-27T20:24:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,10 +73,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 4,268,535 |
-| Python | 1,855,432 |
-| Kaitai Struct | 530,297 |
-| Shell | 82,530 |
+| Rust | 4,470,034 |
+| Python | 1,891,548 |
+| Kaitai Struct | 593,956 |
+| Shell | 82,551 |
 | Jupyter Notebook | 57,042 |
 | Handlebars | 870 |
 
@@ -100,10 +100,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 10
+- Stars at capture: 11
 - Forks at capture: 2
-- Last updated: 2026-11-02T17:03:41Z
-- Last pushed: 2026-12-19T21:23:41Z
+- Last updated: 2026-12-22T15:19:17Z
+- Last pushed: 2026-12-24T21:33:59Z
 - Topics: cloud-optimized-geotiff, geospatial, geotiff, jpeg2000, nitf, numpy, python, remote-sensing, rust, satellite-imagery, zarr
 
 ## Required manual review

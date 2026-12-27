@@ -6,7 +6,7 @@
 - Repository: [google/bazel-common](https://github.com/google/bazel-common)
 - Default branch: master
 - README: [Open upstream README](https://github.com/google/bazel-common/blob/master/README.md)
-- README blob SHA: 05f2107240ebb156c9a1d87e4950b9bd82336f1c
+- README blob SHA: e5b5a64e603547ea3e68efe5f47a8c0e440a30be
 - README bytes captured: 1289
 - README truncated at capture limit: False
 - Repository ID: 123311177
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T00:32:45+00:00
+- Captured: 2026-12-27T21:52:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,7 +70,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 89
 - Forks at capture: 48
 - Last updated: 2026-12-09T16:32:12Z
-- Last pushed: 2026-12-15T20:29:01Z
+- Last pushed: 2026-12-21T21:34:43Z
 - Topics: Not supplied
 
 ## Required manual review

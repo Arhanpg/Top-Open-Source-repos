@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T07:26:00+00:00
+- Captured: 2026-12-27T20:14:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -90,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1385
-- Forks at capture: 185
-- Last updated: 2026-12-11T19:16:05Z
-- Last pushed: 2026-12-10T21:58:15Z
+- Stars at capture: 1388
+- Forks at capture: 184
+- Last updated: 2026-12-26T20:15:07Z
+- Last pushed: 2026-12-23T20:39:33Z
 - Topics: cloud-functions, functions-as-a-service, google-cloud, nodejs
 
 ## Required manual review

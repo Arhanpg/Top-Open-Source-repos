@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T22:08:40+00:00
+- Captured: 2026-12-27T21:09:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -124,10 +124,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 162
-- Forks at capture: 74
-- Last updated: 2026-12-20T00:22:27Z
-- Last pushed: 2026-12-19T21:30:52Z
+- Stars at capture: 165
+- Forks at capture: 77
+- Last updated: 2026-12-25T04:59:38Z
+- Last pushed: 2026-12-27T04:52:20Z
 - Topics: 2d, 3d, datalake, digital-asset-management, extended-reality, metadata, physical-ai, pipelines, spatial-computing, spatial-data
 
 ## Required manual review

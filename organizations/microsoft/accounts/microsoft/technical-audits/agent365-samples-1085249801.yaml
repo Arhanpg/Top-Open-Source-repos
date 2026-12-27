@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-21T22:17:40+00:00'
-evidence_fingerprint: 7739eff04b9bb9c20bbdfdf575034379f8c8ceff879d64eaf16e6d29eb2cdbb9
+generated_at: '2026-12-27T23:10:16+00:00'
+evidence_fingerprint: 2c041b2e2ac858d19d1615b97094da8f52ee22f3798a12faf16389e7e2ae4965
 repository_metadata:
   company: Microsoft
   account: microsoft
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-16T23:44:18Z'
+  pushed_at: '2026-12-23T11:57:06Z'
   stars: 114
   readme_url: https://github.com/microsoft/Agent365-Samples/blob/main/README.md
   readme_path: README.md
@@ -25,7 +25,7 @@ repository_metadata:
   - python/observability-with-otlp/pyproject.toml
   - scenarios/career-coach/package.json
   - scenarios/chief-of-staff/package.json
-  - nodejs/autonomous/github-trending/package.json
+  - scenarios/scrum-master/package.json
   source_files_inspected:
   - nodejs/autonomous/github-trending/src/index.ts
   - nodejs/claude/quickstart-before/src/index.ts
@@ -33,7 +33,7 @@ repository_metadata:
   - nodejs/copilot-studio/sample-agent/src/index.ts
   repository_tree:
     status: captured
-    sha: f57098982364d62af949fe514bfba49e51101409
+    sha: 034b6c5c400c077c697a46c7481f6a2394f53b13
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -49,18 +49,9 @@ analysis:
     Copilot Studio, and Webchat.
   core_features: []
   technology_stack:
-    languages:
-    - TypeScript
-    - C#
-    - Python
-    - JavaScript
-    - Apex
-    - PowerShell
-    - HTML
-    - CSS
+    languages: []
     frameworks_and_libraries: []
     dependencies:
-    - '@azure/identity'
     - '@azure/msal-node'
     - '@microsoft/agents-a365-notifications'
     - '@microsoft/agents-a365-runtime'
@@ -75,16 +66,24 @@ analysis:
     - '@openai/agents'
     - '@opentelemetry/resources'
     - '@types/express'
+    - '@types/isomorphic-fetch'
+    - '@types/luxon'
     - '@types/node'
+    - '@types/node-cron'
+    - adaptivecards
     - axios
     - cron
+    - cross-spawn
     - dotenv
     - express
+    - follow-redirects
     - isomorphic-fetch
     - langchain-core
     - langchain-openai
     - langgraph
+    - luxon
     - microsoft-opentelemetry
+    - node-cron
     - nodemon
     - openai
     - openai-agents
@@ -137,22 +136,14 @@ evidence_sources:
   blob_sha: b0544791da0b773ec9e804af295d8c45cfc590ac
   retrieved: true
 - type: manifest
-  path: nodejs/autonomous/github-trending/package.json
-  blob_sha: 033d5d5b15de995da332097e3e81718cb2f4a2f5
+  path: scenarios/scrum-master/package.json
+  blob_sha: bb83b016276a213fa275adee5277e39e83437cb4
   retrieved: true
 - type: GitHub Languages API
-  values:
-    TypeScript: 1284251
-    C#: 682684
-    Python: 512019
-    JavaScript: 253104
-    Apex: 115767
-    PowerShell: 78491
-    HTML: 3166
-    CSS: 2731
+  values: {}
 - type: Git tree
   status: captured
-  sha: f57098982364d62af949fe514bfba49e51101409
+  sha: 034b6c5c400c077c697a46c7481f6a2394f53b13
   truncated: false
 - type: source_file
   path: nodejs/autonomous/github-trending/src/index.ts

@@ -6,8 +6,8 @@
 - Repository: [microsoft/planetary-computer-sdk-for-python](https://github.com/microsoft/planetary-computer-sdk-for-python)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/planetary-computer-sdk-for-python/blob/main/README.md)
-- README blob SHA: fc931f30409515738e7bc125c0dbb1d5e15b5181
-- README bytes captured: 5130
+- README blob SHA: 7b72ca6dfab00d8d4ed362d8cd1d3649c9dee7c4
+- README bytes captured: 5457
 - README truncated at capture limit: False
 - Repository ID: 353473410
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T03:30:21+00:00
+- Captured: 2026-12-27T20:51:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,7 +70,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 38,315 |
+| Python | 45,512 |
 | Shell | 996 |
 
 ## Build and dependency manifest paths
@@ -88,10 +88,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 85
-- Forks at capture: 21
-- Last updated: 2026-11-02T21:38:24Z
-- Last pushed: 2026-12-18T19:24:36Z
+- Stars at capture: 86
+- Forks at capture: 22
+- Last updated: 2026-12-24T16:36:07Z
+- Last pushed: 2026-12-21T16:32:02Z
 - Topics: aiforearth
 
 ## Required manual review

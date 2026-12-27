@@ -6,8 +6,8 @@
 - Repository: [awslabs/cognito-at-edge](https://github.com/awslabs/cognito-at-edge)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/cognito-at-edge/blob/main/README.md)
-- README blob SHA: ebc9e16c29475776c2ee724be6d9e1e2bdf8684f
-- README bytes captured: 9897
+- README blob SHA: cd29c8f9441a95a71eacb478b8ddcb8acdaa5fa0
+- README bytes captured: 10456
 - README truncated at capture limit: False
 - Repository ID: 220572706
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T19:40:27+00:00
+- Captured: 2026-12-27T18:59:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,7 +58,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 223,981 |
+| TypeScript | 289,373 |
 | JavaScript | 306 |
 | HTML | 38 |
 
@@ -80,7 +80,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 244
 - Forks at capture: 74
 - Last updated: 2026-12-13T02:59:11Z
-- Last pushed: 2026-12-16T19:36:45Z
+- Last pushed: 2026-12-21T16:59:29Z
 - Topics: Not supplied
 
 ## Required manual review

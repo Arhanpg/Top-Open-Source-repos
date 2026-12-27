@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-04T12:45:23+00:00
+- Generated: 2026-12-27T23:14:42+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: publish_scripts/requirements.txt, distributed/StrategyTest/requirements.txt, inference/python_api_test/requirements.txt, inference/serving_api_test/requirements.txt, models/AutomaticTestSystem/requirements.txt, models/PaddleClas_restruct/requirements.txt
 - Sampled source files: framework/fdtest/core/__init__.py, framework/fdtest/core/logger.py, framework/fdtest/core/request_template.py, framework/fdtest/core/test_compare_top_logprobs.py
 - Git tree state: captured
-- Evidence fingerprint: cf385150f12d910b174fd52c40897ea3ad74ff538fd748ed3906335084988b27
+- Evidence fingerprint: 9fd1d5e5ca92a6ea97e6a8ad40c31227e194572e396d3a117c574b4bb929ebab
 
 ## Unverified / unknown
 

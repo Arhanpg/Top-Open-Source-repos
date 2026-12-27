@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-biomed-ai-researcher](https://github.com/aws-samples/sample-biomed-ai-researcher)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-biomed-ai-researcher/blob/main/README.md)
-- README blob SHA: 802f2d44ba2fb10a0ec14acc1c12d99b32e64fc9
-- README bytes captured: 8970
+- README blob SHA: 7f4a372f0e427e60abb635d4302c0424a45ea60a
+- README bytes captured: 9059
 - README truncated at capture limit: False
 - Repository ID: 1284426391
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T20:12:16+00:00
+- Captured: 2026-12-27T20:45:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,11 +84,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 212,338 |
+| TypeScript | 210,634 |
 | Python | 96,277 |
 | CSS | 5,288 |
 | JavaScript | 2,862 |
-| Shell | 1,897 |
+| Shell | 1,776 |
 | HTML | 546 |
 | Batchfile | 377 |
 
@@ -112,10 +112,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 3
-- Forks at capture: 0
-- Last updated: 2026-10-01T20:18:12Z
-- Last pushed: 2026-12-13T15:59:09Z
+- Stars at capture: 4
+- Forks at capture: 1
+- Last updated: 2026-12-21T17:18:23Z
+- Last pushed: 2026-12-22T17:02:53Z
 - Topics: Not supplied
 
 ## Required manual review

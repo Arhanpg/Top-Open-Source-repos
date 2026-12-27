@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T03:49:32+00:00
+- Generated: 2026-12-27T23:21:04+00:00
 
 ## Project purpose
 
@@ -54,7 +54,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json
 - Sampled source files: webapp/Component.js, webapp/controller/App.controller.js, webapp/util/Helper.js
 - Git tree state: captured
-- Evidence fingerprint: 44658ec746730f613819ccfc4ad8f2018d8191be0ed87dddafe2f59b11c8a68c
+- Evidence fingerprint: 8ddf683d5be2898756d8454a50ff068c442a381e5972ab0d9337e0e669681e2f
 
 ## Unverified / unknown
 

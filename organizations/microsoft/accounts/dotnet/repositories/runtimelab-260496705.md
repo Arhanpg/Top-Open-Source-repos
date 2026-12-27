@@ -6,8 +6,8 @@
 - Repository: [dotnet/runtimelab](https://github.com/dotnet/runtimelab)
 - Default branch: docs
 - README: [Open upstream README](https://github.com/dotnet/runtimelab/blob/docs/README.md)
-- README blob SHA: 8f017048f634efe1eadf3e6987997ad2bab4ba60
-- README bytes captured: 5021
+- README blob SHA: f930a689cd4a988cf2c233f758cca71dbf729095
+- README bytes captured: 5213
 - README truncated at capture limit: False
 - Repository ID: 260496705
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T19:42:51+00:00
+- Captured: 2026-12-27T19:15:25+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,10 +70,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1630
-- Forks at capture: 235
-- Last updated: 2026-12-18T05:51:41Z
-- Last pushed: 2026-12-16T12:21:43Z
+- Stars at capture: 1631
+- Forks at capture: 237
+- Last updated: 2026-12-21T18:27:53Z
+- Last pushed: 2026-12-27T07:43:11Z
 - Topics: Not supplied
 
 ## Required manual review

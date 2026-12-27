@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T06:50:23+00:00
+- Captured: 2026-12-27T19:37:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,7 +74,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 85
 - Forks at capture: 37
 - Last updated: 2026-12-11T18:55:17Z
-- Last pushed: 2026-12-11T20:54:32Z
+- Last pushed: 2026-12-22T12:21:46Z
 - Topics: database, google-cloud-platform, google-cloud-sql, mssql, oracle, postgresql, sql
 
 ## Required manual review

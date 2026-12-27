@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T22:12:35+00:00
+- Generated: 2026-12-27T23:15:44+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: ci/maven-publish/argparse.sh, ci/maven-publish/maven_central_publish.sh, ci/maven-publish/maven_central_publish_steps.sh, ci/maven-publish/maven_snapshot_publish.sh
 - Git tree state: captured
-- Evidence fingerprint: ddf3b1e5903773ae749081c1cafbac32ac000ebed816cd66c5473bf4b430300c
+- Evidence fingerprint: 71ede39d227a1422769a2731517894387f733e703f96157e5b981061b317813b
 
 ## Unverified / unknown
 

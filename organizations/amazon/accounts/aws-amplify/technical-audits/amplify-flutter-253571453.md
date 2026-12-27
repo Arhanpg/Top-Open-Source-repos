@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T22:50:57+00:00
+- Generated: 2026-12-27T23:08:24+00:00
 
 ## Project purpose
 
@@ -64,7 +64,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: can
 - Manifests: .devcontainer/Dockerfile, actions/package.json, infra-gen2/package.json, infra/package.json, canaries/android/build.gradle.kts, infra-gen2/infra-common/package.json
 - Sampled source files: canaries/amplify/backend/function/canaries741cf74ePreSignup/src/index.js, infra-gen2/infra-common/src/index.ts, packages/amplify/amplify_flutter/example/windows/runner/main.cpp, packages/analytics/amplify_analytics_pinpoint/example/windows/runner/main.cpp
 - Git tree state: captured
-- Evidence fingerprint: 3648ac1eba62afc298a26ec1005c03023c93982cfa1d7322539198a4ca1038f9
+- Evidence fingerprint: 1e86f9d4b4368a2513df0d586b79de01b1202544000f7e236edce12a5bccfb28
 
 ## Unverified / unknown
 

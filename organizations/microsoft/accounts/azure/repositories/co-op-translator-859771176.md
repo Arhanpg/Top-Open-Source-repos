@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T00:17:46+00:00
+- Captured: 2026-12-27T22:19:39+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,7 +70,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,475,023 |
+| Python | 1,477,513 |
 | JavaScript | 6,726 |
 | Dockerfile | 2,122 |
 | Shell | 116 |
@@ -92,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 683
-- Forks at capture: 114
-- Last updated: 2026-12-20T01:56:00Z
-- Last pushed: 2026-12-16T05:35:10Z
+- Stars at capture: 685
+- Forks at capture: 115
+- Last updated: 2026-12-26T03:37:35Z
+- Last pushed: 2026-12-26T15:55:40Z
 - Topics: azure, azure-ai-vision, azure-openai, co-op-translator, image-translation, localization, markdown-translation, multilingual-translation, open-source, python-package
 
 ## Required manual review

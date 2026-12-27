@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T03:32:33+00:00
+- Captured: 2026-12-27T21:11:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,7 +58,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| MDX | 21,920,964 |
+| MDX | 21,945,095 |
 | JavaScript | 181,353 |
 | TypeScript | 95,036 |
 | CSS | 66,720 |
@@ -78,10 +78,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: CC-BY-4.0
-- Stars at capture: 197
+- Stars at capture: 199
 - Forks at capture: 131
-- Last updated: 2026-11-28T12:37:07Z
-- Last pushed: 2026-12-16T23:57:01Z
+- Last updated: 2026-12-24T16:48:31Z
+- Last pushed: 2026-12-24T17:29:58Z
 - Topics: playwright
 
 ## Required manual review
