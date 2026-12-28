@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T10:47:40+00:00
+- Generated: 2026-12-28T10:07:14+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml
 - Sampled source files: google/api/field_behavior_pb2.py, google/cloud/alloydb/connector/__init__.py, google/cloud/alloydb_connectors_v1/proto/__init__.py, google/cloud/alloydb_connectors_v1/proto/resources_pb2.py
 - Git tree state: captured
-- Evidence fingerprint: 39d75d15fc251024e6c5fa5ec9b87ee0128d1988987858b0d9743dcfe1e7b576
+- Evidence fingerprint: 0f4c255bc8522bc8dfb11593bf047ab66a170b1f79ab1cb75260f67431bf77cf
 
 ## Unverified / unknown
 

@@ -4,17 +4,17 @@
 - Account: sap-tutorials
 - Repository: https://github.com/sap-tutorials/sap-conversational-ai
 - Default branch: main
-- Audit status: evidence_only
-- Confidence: medium
-- Generated: 2026-12-21T10:47:08+00:00
+- Audit status: insufficient_evidence
+- Confidence: low
+- Generated: 2026-12-28T10:03:55+00:00
 
 ## Project purpose
 
-Welcome to the Markdown tutorial catalog for tutorials you can find on the SAP developer pages here: .
+Unknown from inspected evidence
 
 ## Why this project is used
 
-Welcome to the Markdown tutorial catalog for tutorials you can find on the SAP developer pages here: .
+Unknown from inspected evidence
 
 ## Core features
 
@@ -50,14 +50,14 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json
 - Sampled source files: test-last-commit.js, test.js, tests.sh
 - Git tree state: captured
-- Evidence fingerprint: e4a897d74712bdc17c9523d2cecdada451f3ae189e1700d44910f0f6823fd76a
+- Evidence fingerprint: ed340af408adc48d876aa1c5f0abbef4aa53d57c64d1b2a040276657bca9e59a
 
 ## Unverified / unknown
 
 - Semantic feature and architecture interpretation is pending.
 - Framework, database, runtime and infrastructure require direct evidence.
 
-> Evidence-only output; not a complete semantic, source-code, security or runtime audit. Configure model credentials for semantic interpretation.
+> Insufficient upstream evidence; unsupported facts are left unknown.
 
 ---
 

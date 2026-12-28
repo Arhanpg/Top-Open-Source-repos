@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T11:01:51+00:00
+- Generated: 2026-12-28T10:20:33+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: hug
 - Manifests: package.json, approuter-activity-badges/package.json, approuter/package.json, db-qa/package.json, hugo-apps/package.json, srv-mcp/package.json
 - Sampled source files: hugo-apps/src/channels-directory/index.ts, hugo-apps/src/channels-health/index.ts, hugo-apps/src/homepage-bands/index.ts, hugo-apps/src/homepage-explainers/index.ts
 - Git tree state: captured
-- Evidence fingerprint: bfe2cecf2f042c1eb42339eef48b1cd40216bf9ec27d5e1884aea9805701d550
+- Evidence fingerprint: ed9b177f81bbd035fc539a011cc6778b6fe35176ac806c328e18832b4021e588
 
 ## Unverified / unknown
 

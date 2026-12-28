@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T08:58:02+00:00
+- Generated: 2026-12-28T10:15:36+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/GoogleCloudPlatform/appengine-python-standard/blob/main/README.md
-- README SHA: 0eebd1be77f4657749072f96699340024a38d5c4
+- README SHA: cf0d5f2cea77b8dff1dab7c92973548ee7f3d5fe
 - Manifests: setup.py
 - Sampled source files: src/google/appengine/_internal/antlr3/main.py, src/google/__init__.py
 - Git tree state: captured
-- Evidence fingerprint: 105428f8aa419820757dbbfeaba2036b75741fb18f170a7c96ed0d33195ddfa6
+- Evidence fingerprint: 677aa4e9da942ae795d74041a8af2b10b6d5a745cd91cfdb6a8a3ce2d0366e4e
 
 ## Unverified / unknown
 

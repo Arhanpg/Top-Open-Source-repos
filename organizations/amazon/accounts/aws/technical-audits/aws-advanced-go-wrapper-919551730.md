@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T11:02:38+00:00
+- Generated: 2026-12-28T10:21:04+00:00
 
 ## Project purpose
 
@@ -52,7 +52,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: .test/go.mod, auth-helpers/go.mod, aws-secrets-manager/go.mod, awssql/go.mod, bun-pg-driver/go.mod, custom-endpoint/go.mod
 - Sampled source files: .test/test_framework/container/test_utils/aurora_test_utility.go, .test/test_framework/container/test_utils/driver_helper.go, .test/test_framework/container/test_utils/fixed_value_types.go, .test/test_framework/container/test_utils/perf_stat.go
 - Git tree state: captured
-- Evidence fingerprint: fa7dba3eb8375f38d29c765a7c91f5a24b00cbf082b84df152b30ae72693cfc8
+- Evidence fingerprint: a663a71eb41f1ff0af5c9eea1595b5ae76a50f55bfeb9c8d142ce4b61a56b8fc
 
 ## Unverified / unknown
 

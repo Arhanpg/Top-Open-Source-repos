@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T09:28:29+00:00
+- Generated: 2026-12-28T10:19:50+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Python, TypeScript, PLpgSQL, CSS, Standard ML, Dockerfile, Shell, Go Template, Makefile, JavaScript, Mako
+- Languages: Python, TypeScript, PLpgSQL, CSS, Dockerfile, Standard ML, Shell, Go Template, Makefile, JavaScript, Mako
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @better-auth/api-key, @better-auth/core, @better-auth/mcp, @better-auth/oauth-provider, @better-auth/sso, @nvidia/foundations-react-core, @prisma/adapter-pg, @prisma/client, @sigma/node-border, @svgr/webpack, @tailwindcss/postcss, @tanstack/react-query, @types/d3-force, @types/node, @types/pg, @types/react, @types/react-dom, alembic, apache-ossie-nvidia-auto-ontology, axios, better-auth, cryptography, d3-force, databricks-sql-connector, dayjs, dotenv, duckdb, eslint, eslint-config-next, fastapi, google-cloud-bigquery, graphology, httpx, hvac, importlib-metadata, langchain-core, langchain-nvidia-ai-endpoints, langchain-openai, langchain-postgres, mysql-connector-python, next, numpy, openai, oracledb, pandas, pg, prettier, prisma, psycopg, psycopg-pool, pure-sasl, pydantic, pyheavydb, pyhive, pyjks, python-dotenv, python-multipart, pyyaml, react, react-dom, regex, requests, sigma, snowflake-connector-python, sqlalchemy, sqlglot, tailwindcss, thrift, thrift-sasl, tqdm, trino, ts-morph, tsx, typescript, uvicorn, vite, vitest, zod
 - Build/package tools: Docker build configuration, npm-compatible manifest, Python project manifest
@@ -57,7 +57,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: aut
 - Manifests: Dockerfile, Makefile, pyproject.toml, frontend/Dockerfile, frontend/package.json, mcp/Dockerfile
 - Sampled source files: auto_ontology/server/__main__.py, auto_ontology/conversations/sources/app.py, auto_ontology/ingestion_service/__main__.py, auto_ontology/retrieval/text_to_sql/main.py
 - Git tree state: captured
-- Evidence fingerprint: fb50e929211a7259902bb1bec2fa8d4a2d0e22ba9365cb5e301223ecd9b2cdac
+- Evidence fingerprint: a66d391e639cfcdd1dcd50ca90f8ca51e62188a57f048acbcd1eaf6534761615
 
 ## Unverified / unknown
 

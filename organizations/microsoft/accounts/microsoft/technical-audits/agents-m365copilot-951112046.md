@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T22:32:43+00:00
+- Generated: 2026-12-28T10:19:27+00:00
 
 ## Project purpose
 
@@ -53,7 +53,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: typescript/package.json, python/packages/microsoft_agents_m365copilot/pyproject.toml, python/packages/microsoft_agents_m365copilot_beta/pyproject.toml, python/packages/microsoft_agents_m365copilot_core/pyproject.toml, typescript/packages/agents-m365copilot-beta/package.json, typescript/packages/agents-m365copilot-core/package.json
 - Sampled source files: typescript/packages/agents-m365copilot-core/src/adapter/index.ts, typescript/packages/agents-m365copilot-core/src/authentication/index.ts, typescript/packages/agents-m365copilot-core/src/http/index.ts, typescript/packages/agents-m365copilot-core/src/index.ts
 - Git tree state: captured
-- Evidence fingerprint: d922c0fd0779d2b857e9d5a0e1b02a7b5f75973de057d3e3cbdb28b2772d4937
+- Evidence fingerprint: a51aed43685c7fce1a2221d7ae1868eae0e30488bd1933b7523062088a9a1643
 
 ## Unverified / unknown
 

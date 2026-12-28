@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T22:18:11+00:00
+- Generated: 2026-12-28T10:20:06+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, tests/package.json
 - Sampled source files: src/App.tsx, src/calculatorFunctions/additionalConfig/calculateAdditionalCosts.test.ts, src/calculatorFunctions/additionalConfig/calculateAdditionalCosts.ts, src/calculatorFunctions/defaultVolumeSize/calculateDefaultVolumeSize.test.ts
 - Git tree state: captured
-- Evidence fingerprint: 97bf05704924c5e871284cfbeb527389c5e726f3450fe73883de363d8783335f
+- Evidence fingerprint: 932103dc17b9cc79ce1e210ca58d874802339f490ed05541389253ac6c32fb64
 
 ## Unverified / unknown
 

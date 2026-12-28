@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T10:57:09+00:00
+- Generated: 2026-12-28T10:16:09+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: package.json
 - Sampled source files: src/index.ts, src/autorollback/autorollback-function.ts, src/autorollback/autorollback.lambda.ts, src/autorollback/autorollback.ts
 - Git tree state: captured
-- Evidence fingerprint: 9ac8b29ebda20bd95f0f0226f043595ba6450b2261be5321662bb7f19e6c6886
+- Evidence fingerprint: 20822632625244eb28e8b8be29e8bd7e74d05c6df9c3b052349f3f346ca56478
 
 ## Unverified / unknown
 

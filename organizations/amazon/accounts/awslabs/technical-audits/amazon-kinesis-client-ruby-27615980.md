@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T10:57:01+00:00
+- Generated: 2026-12-28T10:04:50+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Gemfile, pom.xml
 - Sampled source files: lib/aws/kclrb.rb, lib/aws/kclrb/checkpointer.rb, lib/aws/kclrb/io_proxy.rb, lib/aws/kclrb/kcl_process.rb
 - Git tree state: captured
-- Evidence fingerprint: 46a256e46664ad7773e42f26a920c6d1f89c0485ce0ce0178e917b34698fd41a
+- Evidence fingerprint: 003ce700929e62b7633799373aa6be731df166a1a3f2252ca686aaecfeebd036
 
 ## Unverified / unknown
 

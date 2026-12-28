@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T00:49:15+00:00
+- Generated: 2026-12-28T10:04:33+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Gemfile
 - Sampled source files: lib/action_dispatch/session/dynamo_db_store.rb, lib/aws-actiondispatch-dynamodb.rb, lib/generators/dynamo_db/session_store_config/session_store_config_generator.rb, lib/generators/dynamo_db/session_store_migration/session_store_migration_generator.rb
 - Git tree state: captured
-- Evidence fingerprint: 277c2de12c5ee690942cb3770bc5e3eabbaf5a1e7c5750ea32ee9f1a3064c9ee
+- Evidence fingerprint: a2f90f4ed5e030a93f24f051825c6f7547b8a942b96d6828e0e8fc4feb449f0b
 
 ## Unverified / unknown
 

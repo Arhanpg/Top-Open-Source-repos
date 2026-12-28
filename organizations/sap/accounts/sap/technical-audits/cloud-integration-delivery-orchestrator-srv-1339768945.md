@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T10:55:41+00:00
+- Generated: 2026-12-28T10:22:47+00:00
 
 ## Project purpose
 
@@ -48,9 +48,9 @@ No setup information established.
 - README: https://github.com/SAP/cloud-integration-delivery-orchestrator-srv/blob/main/README.md
 - README SHA: 31a27cceb6356f48af8de8864c0afab9c49510cd
 - Manifests: go.mod, Makefile
-- Sampled source files: main.go, pkg/auth/config.go, pkg/auth/config_test.go, pkg/auth/middleware.go
+- Sampled source files: main.go, pkg/auth/config.go, pkg/auth/middleware.go
 - Git tree state: captured
-- Evidence fingerprint: c161918946b121af347d45d8edafbdd38c02c0c2f8c15506391b5f5cb36db4b1
+- Evidence fingerprint: cce62158b9a0a46696d3b501ae5a1428969c76178680e5bf9b91d406d92d6a49
 
 ## Unverified / unknown
 

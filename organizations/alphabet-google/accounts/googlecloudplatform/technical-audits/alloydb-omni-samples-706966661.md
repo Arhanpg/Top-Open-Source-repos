@@ -3,10 +3,10 @@
 - Company: Alphabet (Google)
 - Account: GoogleCloudPlatform
 - Repository: https://github.com/GoogleCloudPlatform/alloydb-omni-samples
-- Default branch: 1.7.0
+- Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T10:41:50+00:00
+- Generated: 2026-12-28T10:01:39+00:00
 
 ## Project purpose
 
@@ -24,8 +24,8 @@ No separately supported feature list extracted.
 
 - Languages: Go, Python, Shell, Go Template, Dockerfile
 - Frameworks/libraries: Unknown / not established
-- Dependency names: github.com/go-logr/logr, github.com/gogo/protobuf, github.com/google/gofuzz, github.com/json-iterator/go, github.com/modern-go/concurrent, github.com/modern-go/reflect2, golang.org/x/net, golang.org/x/text, gopkg.in/inf.v0, gopkg.in/yaml.v2, k8s.io/api, k8s.io/apimachinery, k8s.io/klog/v2, k8s.io/utils, sigs.k8s.io/json, sigs.k8s.io/structured-merge-diff/v4
-- Build/package tools: Docker build configuration, Go module manifest
+- Dependency names: click, github.com/go-logr/logr, github.com/gogo/protobuf, github.com/google/go-cmp, github.com/google/gofuzz, github.com/json-iterator/go, github.com/modern-go/concurrent, github.com/modern-go/reflect2, golang.org/x/net, golang.org/x/sys, golang.org/x/text, google.golang.org/genproto/googleapis/rpc, google.golang.org/grpc, google.golang.org/protobuf, gopkg.in/inf.v0, gopkg.in/yaml.v2, k8s.io/api, k8s.io/apimachinery, k8s.io/klog/v2, k8s.io/utils, sigs.k8s.io/json, sigs.k8s.io/structured-merge-diff/v4
+- Build/package tools: Docker build configuration, Go module manifest, Python project manifest
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
 - Infrastructure: Unknown / not established
@@ -33,7 +33,7 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: webhooks/alloydb-mutating-wh/main.go, webhooks/alloydb-nodeselector-mwh/main.go, debug-snapshot/snapshot.sh, experimental/pgrr/proxy.py
+Architecture is not interpreted in evidence-only mode. Sampled source files: experimental/alloydb-finance-ai/backend/app/main.py, experimental/anomaly-detection/v1/generator/src/main.go, experimental/alloydb-finance-ai/backend/synthetic-data/main.py, experimental/pgrr/pgrr/cli.py
 
 ## Setup and usage
 
@@ -47,12 +47,12 @@ No explicit limitations extracted; this does not mean none exist.
 
 ## Evidence and provenance
 
-- README: https://github.com/GoogleCloudPlatform/alloydb-omni-samples/blob/1.7.0/README.md
-- README SHA: a4190923c37b924879a84066a9e2cf9ae9b70694
-- Manifests: k8s/helm/Dockerfile, webhooks/alloydb-mutating-wh/Dockerfile, webhooks/alloydb-mutating-wh/go.mod, webhooks/alloydb-nodeselector-mwh/Dockerfile, webhooks/alloydb-nodeselector-mwh/go.mod
-- Sampled source files: webhooks/alloydb-mutating-wh/main.go, webhooks/alloydb-nodeselector-mwh/main.go, debug-snapshot/snapshot.sh, experimental/pgrr/proxy.py
+- README: https://github.com/GoogleCloudPlatform/alloydb-omni-samples/blob/main/README.md
+- README SHA: 49f7967a40ca95990ffe521fb762dfb69411e8d4
+- Manifests: experimental/anomaly-detection/go.mod, experimental/pgrr/pyproject.toml, k8s/helm/Dockerfile, webhooks/alloydb-mutating-wh/Dockerfile, webhooks/alloydb-mutating-wh/go.mod, webhooks/alloydb-nodeselector-mwh/Dockerfile
+- Sampled source files: experimental/alloydb-finance-ai/backend/app/main.py, experimental/anomaly-detection/v1/generator/src/main.go, experimental/alloydb-finance-ai/backend/synthetic-data/main.py, experimental/pgrr/pgrr/cli.py
 - Git tree state: captured
-- Evidence fingerprint: c7e67022e09ec2e496582964116b7be4f39065ed65464e090768c5a9d2976424
+- Evidence fingerprint: e237196abdef7dc9eb2a98a7b32eb9d57e86f99c9cff8c4679bc7c6ddd6d7d96
 
 ## Unverified / unknown
 

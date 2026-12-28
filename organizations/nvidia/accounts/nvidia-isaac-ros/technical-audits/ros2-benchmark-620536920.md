@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T23:11:57+00:00
+- Generated: 2026-12-28T10:27:41+00:00
 
 ## Project purpose
 
@@ -61,7 +61,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: ros
 - Manifests: ros2_benchmark/CMakeLists.txt, ros2_benchmark_interfaces/CMakeLists.txt
 - Sampled source files: ros2_benchmark/src/data_loader_node.cpp, ros2_benchmark/src/monitor_node.cpp, ros2_benchmark/src/playback_node.cpp, ros2_benchmark/include/ros2_benchmark/common.hpp
 - Git tree state: captured
-- Evidence fingerprint: dd15580838849673ec7d2dfe8dfa530d0cae464f91be8572c90cb916dd715c7c
+- Evidence fingerprint: 38e3dd7995cd13df14f6158b20867c4ec907572714fd7e147ea7b1a34e4c05c8
 
 ## Unverified / unknown
 

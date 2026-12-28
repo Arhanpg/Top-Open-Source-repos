@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T01:33:39+00:00
+- Generated: 2026-12-28T10:17:35+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: clone/Dockerfile, controlpanel-stub/Dockerfile, deployment-manager/Dockerfile, deployment-manager/package.json, exhaust/Dockerfile, keycloak/Dockerfile
 - Sampled source files: controlpanel/cad/src/app/utils/index.ts, controlpanel-stub/app.py, controlpanel/api/models/index.js, controlpanel/api/server.js
 - Git tree state: captured
-- Evidence fingerprint: f7f768e3a44a53c4b8509b962d38ffc0ae4e7da525d218e11e3dd41f01d77d38
+- Evidence fingerprint: e3d70ea519bc860a59a05f2d208ad2bc42cace4804823ed5355014d02445b72c
 
 ## Unverified / unknown
 

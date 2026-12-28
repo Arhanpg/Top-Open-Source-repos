@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-27T23:15:05+00:00'
-evidence_fingerprint: 62f53d9fdb71688fa41c2b53ce049e7ba981343f0b60e8d3244509c0f36eb0a1
+generated_at: '2026-12-28T10:08:28+00:00'
+evidence_fingerprint: 498fd4cd2a90b9e7c14ce9f44248f32352e1763cc0ef88efa16b1562d82dcecc
 repository_metadata:
   company: Microsoft
   account: microsoft
@@ -47,7 +47,9 @@ analysis:
     remain here.'
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - PowerShell
     frameworks_and_libraries: []
     dependencies:
     - PyJWT
@@ -102,7 +104,9 @@ evidence_sources:
   blob_sha: e4b57957ea7b26afb05a64ca9453266cd0ade1ce
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 649184
+    PowerShell: 387
 - type: Git tree
   status: captured
   sha: 9d86950f070aedb7c59107e1f4b244d6a7c61bfa

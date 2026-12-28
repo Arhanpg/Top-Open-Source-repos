@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T22:14:11+00:00
+- Generated: 2026-12-28T10:10:29+00:00
 
 ## Project purpose
 
@@ -64,7 +64,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: package.json, aws-sdk-build/package.json, eslint/package.json
 - Sampled source files: src/index.ts, aws-sdk-build/index.js, eslint/index.js, src/fips.spec.ts
 - Git tree state: captured
-- Evidence fingerprint: b3ecc90db19a9f172db08c7181afdf56b32222ef62f6536f32a69fe5cadc2fb2
+- Evidence fingerprint: 4ea19d0e6dd66ab52a1c0ad51b458d37bceae5510a6d5ba31b62a7e6cf3c4599
 
 ## Unverified / unknown
 

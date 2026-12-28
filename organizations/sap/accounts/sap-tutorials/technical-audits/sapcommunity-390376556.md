@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T10:55:56+00:00
+- Generated: 2026-12-28T10:12:20+00:00
 
 ## Project purpose
 
@@ -14,7 +14,7 @@ Welcome to the Markdown tutorial catalog for tutorials you can find on the SAP d
 
 ## Why this project is used
 
-Welcome to the Markdown tutorial catalog for tutorials you can find on the SAP developer pages here: .
+ARCHIVED - Retired legacy test repo; SAP Community tutorials live in sap-tutorials/community (#1729)
 
 ## Core features
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: 7402b655512da3a00de25fe86d91e18e4ed88920b4100defd58551df82774a09
+- Evidence fingerprint: b8e37ece3fe4fc116d3537cada288e6181f9193fd7db7a57f1f80da9ef544423
 
 ## Unverified / unknown
 

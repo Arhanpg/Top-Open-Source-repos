@@ -1,21 +1,21 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-21T11:04:30+00:00'
-evidence_fingerprint: 0da83f2781fef8204e88b8ec489cdc0b08245ac992e11c344c259402372da299
+generated_at: '2026-12-28T10:27:58+00:00'
+evidence_fingerprint: f5c0f4af73e517bed04fe084a3181ec0a34cc3091f067aa8e264ed1a9be3373f
 repository_metadata:
   company: SAP
   account: SAP
   full_name: SAP/cloud-mta-build-tool
   repository_id: 140429368
   url: https://github.com/SAP/cloud-mta-build-tool
-  description: Multi-Target Application (MTA) build tool for Cloud Applications https://sap.github.io/cloud-mta-build-tool
+  description: Multi-Target Application (MTA) build tool for Cloud Applications (MBT).
   default_branch: master
   license_spdx: Apache-2.0
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-16T09:01:33Z'
-  stars: 157
+  pushed_at: '2026-12-23T14:04:53Z'
+  stars: 158
   readme_url: https://github.com/SAP/cloud-mta-build-tool/blob/master/README.md
   readme_path: README.md
   readme_sha: bdb5d918eb9f7d786ea9662759a4dbb8e834d454
@@ -33,13 +33,13 @@ repository_metadata:
   - index.js
   repository_tree:
     status: captured
-    sha: d8a1dd9afaaa46ec6cff45d030c760951166ab0d
+    sha: b9fd71e727d34ebbc7c216e42971ad28ea20f5cd
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
   purpose: Before using this package, make sure that you are familiar with the multi-target application concept
     and terminology. For background and detailed information, see the Multi-Target Application Model v.2.
-  why_used: Multi-Target Application (MTA) build tool for Cloud Applications https://sap.github.io/cloud-mta-build-tool
+  why_used: Multi-Target Application (MTA) build tool for Cloud Applications (MBT).
   core_features: []
   technology_stack:
     languages:
@@ -125,7 +125,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: package.json
-  blob_sha: ea51d3c7b17addee9db3315a825815e702c42f3e
+  blob_sha: 3eafb190e2750df64a0f2dda588f5eec12b29e14
   retrieved: true
 - type: manifest
   path: npm-packages/mbt-darwin-arm64/package.json
@@ -141,14 +141,14 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Go: 602658
-    Shell: 5772
+    Go: 607021
+    Shell: 5831
     Makefile: 4039
     JavaScript: 1031
     Go Template: 85
 - type: Git tree
   status: captured
-  sha: d8a1dd9afaaa46ec6cff45d030c760951166ab0d
+  sha: b9fd71e727d34ebbc7c216e42971ad28ea20f5cd
   truncated: false
 - type: source_file
   path: cmd/testdata/mta-sbom/golang/main.go

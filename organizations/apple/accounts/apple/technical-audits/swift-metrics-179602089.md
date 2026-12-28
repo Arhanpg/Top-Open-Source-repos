@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-12T17:11:15+00:00
+- Generated: 2026-12-28T10:10:48+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: Pac
 - Manifests: CMakeLists.txt, Sources/CMakeLists.txt, cmake/modules/CMakeLists.txt, Sources/CoreMetrics/CMakeLists.txt, Sources/Metrics/CMakeLists.txt, Sources/MetricsTestKit/CMakeLists.txt
 - Sampled source files: Package.swift, Sources/CoreMetrics/Locks.swift, Sources/CoreMetrics/MappingMetricsFactory.swift, Sources/CoreMetrics/Metrics.swift
 - Git tree state: captured
-- Evidence fingerprint: c5bd9cb327bc4c4755b04f639381f9580e8be28edeb518b27e71e559c72b5210
+- Evidence fingerprint: 1a169c03092ff2f3d8dd4e3216ae3028dbd4ea88b0de4b11dced14e13b1f2181
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T22:16:51+00:00
+- Generated: 2026-12-28T10:13:18+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No setup information established.
 - Manifests: cdk/package.json, docker/Dockerfile, cdk/lambda/keycloak-config/package.json
 - Sampled source files: cdk/bin/app.ts, cdk/index.ts, cdk/lambda/keycloak-config/index.ts, cdk/lambda/keycloak-config/src/aws-utils.ts
 - Git tree state: captured
-- Evidence fingerprint: 5e23196cc988ef53b3aef708fd62b1f3846559842e74619250f547e5b3d3d675
+- Evidence fingerprint: abdd8f85264c31c92e88407dc549ddce8748df99537614363d760d2cde7ff9b9
 
 ## Unverified / unknown
 

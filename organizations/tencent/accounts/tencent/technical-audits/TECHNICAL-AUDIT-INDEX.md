@@ -1,10 +1,10 @@
 # Technical audits — tencent
 
-Updated: 2026-12-28T03:40:10+00:00
+Updated: 2026-12-28T10:28:41+00:00
 
 ## Status counts
 
-- evidence_only: 327
+- evidence_only: 328
 - insufficient_evidence: 3
 - manual_reviewed: 7
 
@@ -61,6 +61,7 @@ Updated: 2026-12-28T03:40:10+00:00
 | digitalhuman-975249395 | evidence_only | [digitalhuman-975249395.md](digitalhuman-975249395.md) | [digitalhuman-975249395.yaml](digitalhuman-975249395.yaml) |
 | dla-maxcut-barren-plateaus-1244135227 | evidence_only | [dla-maxcut-barren-plateaus-1244135227.md](dla-maxcut-barren-plateaus-1244135227.md) | [dla-maxcut-barren-plateaus-1244135227.yaml](dla-maxcut-barren-plateaus-1244135227.yaml) |
 | dogr-1033058239 | evidence_only | [dogr-1033058239.md](dogr-1033058239.md) | [dogr-1033058239.yaml](dogr-1033058239.yaml) |
+| dsh-lighthouse-expert-1505217147 | evidence_only | [dsh-lighthouse-expert-1505217147.md](dsh-lighthouse-expert-1505217147.md) | [dsh-lighthouse-expert-1505217147.yaml](dsh-lighthouse-expert-1505217147.yaml) |
 | dspine-1420739973 | evidence_only | [dspine-1420739973.md](dspine-1420739973.md) | [dspine-1420739973.yaml](dspine-1420739973.yaml) |
 | dvqa-245102723 | evidence_only | [dvqa-245102723.md](dvqa-245102723.md) | [dvqa-245102723.yaml](dvqa-245102723.yaml) |
 | dynahelix-1416642962 | evidence_only | [dynahelix-1416642962.md](dynahelix-1416642962.md) | [dynahelix-1416642962.yaml](dynahelix-1416642962.yaml) |

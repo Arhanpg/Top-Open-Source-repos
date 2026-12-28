@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T15:58:00+00:00
+- Generated: 2026-12-28T10:08:52+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_nvblox/blob/main/README.md
-- README SHA: 373aced912394de78a0f1eb55c95cc73b3c9c127
+- README SHA: 80815c59883f9244a5768b6b7ef8efcfab84edc8
 - Manifests: isaac_ros_nvblox/CMakeLists.txt, nvblox_foxglove/package.json, nvblox_message_adapters/CMakeLists.txt, nvblox_msgs/CMakeLists.txt, nvblox_nav2/CMakeLists.txt, nvblox_ros/CMakeLists.txt
-- Sampled source files: nvblox_foxglove/src/index.ts, nvblox_examples/multi_realsense_emitter_synchronizer/src/emitter_synchronizer.cpp, nvblox_examples/multi_realsense_emitter_synchronizer/src/multi_realsense_emitter_synchronizer_main.cpp, nvblox_examples/multi_realsense_emitter_synchronizer/src/multi_realsense_emitter_synchronizer_node.cpp
+- Sampled source files: nvblox_examples/multi_realsense_emitter_synchronizer/src/emitter_synchronizer.cpp, nvblox_examples/multi_realsense_emitter_synchronizer/src/multi_realsense_emitter_synchronizer_main.cpp, nvblox_examples/multi_realsense_emitter_synchronizer/src/multi_realsense_emitter_synchronizer_node.cpp
 - Git tree state: captured
-- Evidence fingerprint: d6396b2fcee7c75095379a38bae00f5a06f407e630786587d073e22b77e81b40
+- Evidence fingerprint: 8390bd6d2332b9a3facf8429627fac1da10df703e928cee707e52d17e0721952
 
 ## Unverified / unknown
 

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-21T10:51:18+00:00'
-evidence_fingerprint: 1b19f8678686842878e74374f676e95563620d1f0edd050a2bab055793deedc1
+generated_at: '2026-12-28T10:10:38+00:00'
+evidence_fingerprint: 342eaedcfb212ba3d19cc43b9d7ee41bec0cb3c667725f57965c9cebd9830e4a
 repository_metadata:
   company: Amazon
   account: cdklabs
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-17T10:26:03Z'
+  pushed_at: '2026-12-21T22:06:40Z'
   stars: 66
   readme_url: https://github.com/cdklabs/cdk-cloudformation/blob/main/README.md
   readme_path: README.md
@@ -27,13 +27,11 @@ repository_metadata:
   - packages/@cdk-cloudformation/aqua-enterprise-scanner/package.json
   - packages/@cdk-cloudformation/aqua-enterprise-server/package.json
   source_files_inspected:
-  - packages/@cdk-cloudformation/alexa-ask-skill/src/index.ts
   - packages/@cdk-cloudformation/aqua-enterprise-enforcer/src/index.ts
   - packages/@cdk-cloudformation/aqua-enterprise-kubeenforcer/src/index.ts
-  - packages/@cdk-cloudformation/aqua-enterprise-scanner/src/index.ts
   repository_tree:
     status: captured
-    sha: 3a611a34cda5e014e6331eefec73ad0c649e9be0
+    sha: 6f9c414b809a356fe30b9525333ccca80f5e44e1
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -102,7 +100,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: package.json
-  blob_sha: b0e75f524fe8a11b6322d6db216bf4c2c5cf7da9
+  blob_sha: 9305be21d74e199250db9efd1e9961d73ea29f60
   retrieved: true
 - type: manifest
   path: packages/@cdk-cloudformation/alexa-ask-skill/package.json
@@ -130,12 +128,12 @@ evidence_sources:
     JavaScript: 2302
 - type: Git tree
   status: captured
-  sha: 3a611a34cda5e014e6331eefec73ad0c649e9be0
+  sha: 6f9c414b809a356fe30b9525333ccca80f5e44e1
   truncated: false
 - type: source_file
   path: packages/@cdk-cloudformation/alexa-ask-skill/src/index.ts
   blob_sha: 563f20dee15da15bf21a88ef9d4cdb2202acc3a6
-  retrieved: true
+  retrieved: false
 - type: source_file
   path: packages/@cdk-cloudformation/aqua-enterprise-enforcer/src/index.ts
   blob_sha: 13abe9304c0ab445709ec4e05efefa2f62543d6e
@@ -147,4 +145,4 @@ evidence_sources:
 - type: source_file
   path: packages/@cdk-cloudformation/aqua-enterprise-scanner/src/index.ts
   blob_sha: c908160d10b8cd59e0c8d5c2510f9ead7856a5e1
-  retrieved: true
+  retrieved: false

@@ -1,10 +1,10 @@
 # Technical audits — sap-samples
 
-Updated: 2026-12-28T03:40:18+00:00
+Updated: 2026-12-28T10:29:01+00:00
 
 ## Status counts
 
-- evidence_only: 373
+- evidence_only: 374
 
 ## Repository dossiers
 
@@ -232,6 +232,7 @@ Updated: 2026-12-28T03:40:18+00:00
 | s4hana-avc-ui-extension-template-551559957 | evidence_only | [s4hana-avc-ui-extension-template-551559957.md](s4hana-avc-ui-extension-template-551559957.md) | [s4hana-avc-ui-extension-template-551559957.yaml](s4hana-avc-ui-extension-template-551559957.yaml) |
 | s4hana-gcts-badi-513002724 | evidence_only | [s4hana-gcts-badi-513002724.md](s4hana-gcts-badi-513002724.md) | [s4hana-gcts-badi-513002724.yaml](s4hana-gcts-badi-513002724.yaml) |
 | s4hana-hana-audit-policies-383866726 | evidence_only | [s4hana-hana-audit-policies-383866726.md](s4hana-hana-audit-policies-383866726.md) | [s4hana-hana-audit-policies-383866726.yaml](s4hana-hana-audit-policies-383866726.yaml) |
+| s4hana-online-validation-extension-508323673 | evidence_only | [s4hana-online-validation-extension-508323673.md](s4hana-online-validation-extension-508323673.md) | [s4hana-online-validation-extension-508323673.yaml](s4hana-online-validation-extension-508323673.yaml) |
 | sales-and-service-cloud-extensions-696500892 | evidence_only | [sales-and-service-cloud-extensions-696500892.md](sales-and-service-cloud-extensions-696500892.md) | [sales-and-service-cloud-extensions-696500892.yaml](sales-and-service-cloud-extensions-696500892.yaml) |
 | salt-879967554 | evidence_only | [salt-879967554.md](salt-879967554.md) | [salt-879967554.yaml](salt-879967554.yaml) |
 | sap-btp-ai-best-practices-944542015 | evidence_only | [sap-btp-ai-best-practices-944542015.md](sap-btp-ai-best-practices-944542015.md) | [sap-btp-ai-best-practices-944542015.yaml](sap-btp-ai-best-practices-944542015.yaml) |

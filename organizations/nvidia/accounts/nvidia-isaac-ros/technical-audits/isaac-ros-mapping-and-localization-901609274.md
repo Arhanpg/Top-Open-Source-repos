@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T15:03:08+00:00
+- Generated: 2026-12-28T10:03:14+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: isaac_mapping_ros/CMakeLists.txt, isaac_ros_occupancy_grid_localizer/CMakeLists.txt, isaac_ros_pointcloud_utils/CMakeLists.txt, isaac_ros_visual_global_localization/CMakeLists.txt, isaac_mapping_ros/tests/CMakeLists.txt
 - Sampled source files: isaac_mapping_ros/src/camera_frame_selection.cpp, isaac_mapping_ros/src/data_converter_utils.cpp, isaac_mapping_ros/src/decode_video.cpp, isaac_mapping_ros/src/mapping_pose_to_rosbag.cpp
 - Git tree state: captured
-- Evidence fingerprint: a135a0d4aa35b51e23d90f364a40695953490eb8ccb0ef45f39fb82ce766100a
+- Evidence fingerprint: 3bacd683470f1b85749c38ebfa875ea8c72519ab42a97d68323801bb6ec4e299
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T22:19:00+00:00
+- Generated: 2026-12-28T10:28:30+00:00
 
 ## Project purpose
 
@@ -24,7 +24,7 @@ No separately supported feature list extracted.
 
 - Languages: Java, Python, HCL, HTML, Shell, CSS, Dockerfile, JavaScript, Makefile
 - Frameworks/libraries: Unknown / not established
-- Dependency names: bank-of-anthos, cryptography, flask, google-auth, guava, gunicorn, jackson-databind, jacoco-maven-plugin, java-jwt, jib-maven-plugin, junit-jupiter-engine, ledgermonolith, lettuce-core, libraries-bom, log4j-api, log4j-core, maven-checkstyle-plugin, maven-compiler-plugin, maven-surefire-plugin, mockito-core, opentelemetry-exporter-gcp-trace, opentelemetry-instrumentation-flask, opentelemetry-instrumentation-jinja2, opentelemetry-instrumentation-requests, opentelemetry-propagator-gcp, opentelemetry-sdk, postgresql, pyjwt, requests, spring-boot-maven-plugin, spring-boot-starter, spring-boot-starter-actuator, spring-boot-starter-data-jpa, spring-boot-starter-log4j2, spring-boot-starter-logging, spring-boot-starter-parent, spring-boot-starter-web, spring-cloud-dependencies, spring-cloud-gcp-dependencies, spring-cloud-gcp-starter, spring-cloud-gcp-starter-trace, urllib3
+- Dependency names: bank-of-anthos, cryptography, flask, google-auth, guava, gunicorn, jackson-databind, jacoco-maven-plugin, java-jwt, jib-maven-plugin, junit-jupiter-engine, ledgermonolith, libraries-bom, log4j-api, log4j-core, maven-checkstyle-plugin, maven-compiler-plugin, maven-surefire-plugin, mockito-core, opentelemetry-exporter-gcp-trace, opentelemetry-instrumentation-flask, opentelemetry-instrumentation-jinja2, opentelemetry-instrumentation-requests, opentelemetry-propagator-gcp, opentelemetry-sdk, postgresql, pyjwt, requests, spring-boot-maven-plugin, spring-boot-starter, spring-boot-starter-actuator, spring-boot-starter-data-jpa, spring-boot-starter-log4j2, spring-boot-starter-logging, spring-boot-starter-parent, spring-boot-starter-web, spring-cloud-dependencies, spring-cloud-gcp-dependencies, spring-cloud-gcp-starter, spring-cloud-gcp-starter-trace, urllib3
 - Build/package tools: Docker build configuration, Maven project manifest, Python project manifest
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Makefile, pom.xml, src/frontend/Dockerfile, src/frontend/pyproject.toml, src/ledgermonolith/pom.xml, src/loadgenerator/Dockerfile
 - Sampled source files: src/frontend/static/scripts/index.js, .github/workflows/ui-tests/cypress/support/index.js, src/accounts/accounts-db/initdb/1-load-testdata.sh, src/accounts/contacts/__init__.py
 - Git tree state: captured
-- Evidence fingerprint: ac4cc63677aa2302f595002985268e66233166b3fbbedd8336c2911b9679ade1
+- Evidence fingerprint: 3a7dd92367b300c7ead8efd8183ea534900cf7f48b78ceb411a008b1d47ed56f
 
 ## Unverified / unknown
 

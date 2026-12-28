@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T10:56:30+00:00
+- Generated: 2026-12-28T10:12:56+00:00
 
 ## Project purpose
 
@@ -59,7 +59,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pom.xml, api/pom.xml, api_dev/pom.xml, api_legacy/pom.xml, appengine-api-1.0-sdk/pom.xml, appengine-api-stubs/pom.xml
 - Sampled source files: lib/tools_api/src/main/java/com/google/appengine/tools/admin/Application.java, api/src/main/java/com/google/appengine/api/appidentity/AppIdentityService.java, api/src/main/java/com/google/appengine/api/appidentity/AppIdentityServiceFactory.java, api/src/main/java/com/google/appengine/api/appidentity/AppIdentityServiceFactoryImpl.java
 - Git tree state: captured
-- Evidence fingerprint: 041ddf0ce6f2a62b652a6edff5e7b7729692d5b903b3fcecd769962683cfa535
+- Evidence fingerprint: 006d2a0d5d5f972b1b10fa6ad575fa909cb4c40d0f6272526a3e374c53e4c1b0
 
 ## Unverified / unknown
 

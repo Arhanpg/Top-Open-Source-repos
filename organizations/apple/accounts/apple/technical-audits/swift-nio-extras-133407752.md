@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T09:18:12+00:00
+- Generated: 2026-12-28T10:21:35+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/apple/swift-nio-extras/blob/main/README.md
-- README SHA: f4c3d42b2b0cba2b8cd47ddd4b9897d456e783fc
+- README SHA: b1e21b2518037d7581931381e1979639a926c8a6
 - Manifests: none
-- Sampled source files: dev/vendor-zlib.sh, Package.swift, Sources/CNIOExtrasZlib/adler32.c, Sources/CNIOExtrasZlib/crc32.c
+- Sampled source files: dev/vendor-zlib.sh, Package.swift, Sources/CNIOExtrasZlib/adler32.c
 - Git tree state: captured
-- Evidence fingerprint: 1682c5db3171fe66205d444c7b2fd4c16bdc7123661f3cb6249272afdb57cfd1
+- Evidence fingerprint: 715b7c05d75b5fb952fa389549f438313f9d2527fd7836b318787e6aea6311a6
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T16:08:42+00:00
+- Generated: 2026-12-28T10:14:32+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_physical_ai/blob/main/README.md
-- README SHA: c11a183e0139f4096c497319664e27a60822b993
+- README SHA: 51f142a15926105908fadddc123f1c9aefd9d165
 - Manifests: isaac_ros_data_flywheel/CMakeLists.txt, isaac_ros_unitree_g1_cloud_control_bringup/CMakeLists.txt, isaac_ros_unitree_g1_gr00t/CMakeLists.txt, isaac_ros_unitree_g1_recorder/CMakeLists.txt, isaac_ros_unitree_g1_teleop_bringup/CMakeLists.txt
 - Sampled source files: isaac_ros_unitree_g1_cloud_control_bringup/launch/algorithms/nvblox.launch.py, isaac_ros_unitree_g1_cloud_control_bringup/launch/algorithms/vslam.launch.py, isaac_ros_unitree_g1_cloud_control_bringup/launch/include/perception_include.launch.py, isaac_ros_unitree_g1_cloud_control_bringup/launch/include/sensors_include.launch.py
 - Git tree state: captured
-- Evidence fingerprint: b83691814af3b4bb03a23ebbe43c9ce9074e03546031c733ac17372d8e41332b
+- Evidence fingerprint: 0443e4a35a3aca0618a988b32b42f31f839a867fa8503f8d0bb554b61cd1ba7e
 
 ## Unverified / unknown
 

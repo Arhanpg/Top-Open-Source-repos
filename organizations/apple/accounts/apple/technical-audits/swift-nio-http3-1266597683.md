@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T09:02:10+00:00
+- Generated: 2026-12-28T10:26:42+00:00
 
 ## Project purpose
 
@@ -55,9 +55,9 @@ No explicit limitations extracted; this does not mean none exist.
 - README: https://github.com/apple/swift-nio-http3/blob/main/README.md
 - README SHA: a14855b43fc8ea4d1fd541221c2287a6e8e0b1f3
 - Manifests: none
-- Sampled source files: Benchmarks/Package.swift, Benchmarks/QPACKBenchmarks/QPACKBenchmarks.swift, Benchmarks/QPACKBenchmarks/QPACKCoderBenchmarks.swift, Package.swift
+- Sampled source files: Benchmarks/Package.swift, Benchmarks/QPACKBenchmarks/QPACKBenchmarks.swift, Package.swift
 - Git tree state: captured
-- Evidence fingerprint: 54a3779289298498c3e81bbab93a3feb8a4eaab705714b6d90c8ffb072e9b9fc
+- Evidence fingerprint: a78ee747215d31a7221fab25c9ce9262042ffe476d0c67c1844188bbfd0b9994
 
 ## Unverified / unknown
 

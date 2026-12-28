@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T00:57:07+00:00
+- Generated: 2026-12-28T10:10:13+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Gemfile
 - Sampled source files: lib/aws-actionmailer-ses.rb, lib/aws/action_mailer/railtie.rb, lib/aws/action_mailer/ses/mailer.rb, lib/aws/action_mailer/ses_v2/mailer.rb
 - Git tree state: captured
-- Evidence fingerprint: 96de788a6554f12761d0714d9fec93151a70da96c0decf65435918ef709534da
+- Evidence fingerprint: c036a8f40ce0ab61801efb52a838a446e1bdb17cba535cead3cb48fb7bf9e2cf
 
 ## Unverified / unknown
 

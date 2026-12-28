@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T10:44:45+00:00
+- Generated: 2026-12-28T10:04:26+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: skills/alloydb-agent-mode-quickstart/scripts/requirements.txt, skills/alloydb-agent-mode-quickstart/assets/agent_workspace/service/Dockerfile, skills/alloydb-agent-mode-quickstart/assets/agent_workspace/service/requirements.txt
 - Sampled source files: skills/alloydb-agent-mode-quickstart/assets/agent_workspace/service/server.py, evals/alloydb-agent-mode-quickstart/setup.sh, evals/alloydb-agent-mode-quickstart/teardown.sh, evals/substitute_env.py
 - Git tree state: captured
-- Evidence fingerprint: ce6256a78bff82d9e25551f0790661db64bad9e050cb1f6fb5c4529957feca3b
+- Evidence fingerprint: 5c7f7d705b3fc222942167565d8113db039872b319bbd2a7154d7915fe0c6003
 
 ## Unverified / unknown
 

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-21T11:04:22+00:00'
-evidence_fingerprint: 33bff0974175a0dd1b4dff9602256395c82230732a63c0b9150e7d8e6bbc6618
+generated_at: '2026-12-28T10:14:40+00:00'
+evidence_fingerprint: 148a3c765c01b439529a0585dd7b260f7d57c7bf397ab5fc048f438aef396050
 repository_metadata:
   company: SAP
   account: kyma-project
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-17T14:44:21Z'
+  pushed_at: '2026-12-26T17:41:46Z'
   stars: 0
   readme_url: https://github.com/kyma-project/modulectl/blob/main/README.md
   readme_path: README.md
@@ -25,12 +25,11 @@ repository_metadata:
   - tests/e2e/Makefile
   source_files_inspected:
   - cmd/main.go
-  - cmd/modulectl/cmd.go
   - cmd/modulectl/create/cmd.go
   - cmd/modulectl/create/cmd_test.go
   repository_tree:
     status: captured
-    sha: 7c3ea3adbc0ae2b3251320524c16c86dbad9c095
+    sha: 56f746b7996532b7c7c80b8fc8706ced1c71183c
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -54,7 +53,6 @@ analysis:
     - github.com/cyphar/filepath-securejoin
     - github.com/davecgh/go-spew
     - github.com/distribution/reference
-    - github.com/emicklei/go-restful/v3
     - github.com/emirpasic/gods
     - github.com/evanphx/json-patch/v5
     - github.com/fxamacker/cbor/v2
@@ -65,19 +63,10 @@ analysis:
     - github.com/go-logr/logr
     - github.com/go-openapi/jsonpointer
     - github.com/go-openapi/jsonreference
-    - github.com/go-openapi/swag
-    - github.com/go-openapi/swag/cmdutils
     - github.com/go-openapi/swag/conv
-    - github.com/go-openapi/swag/fileutils
-    - github.com/go-openapi/swag/jsonname
     - github.com/go-openapi/swag/jsonutils
-    - github.com/go-openapi/swag/loading
-    - github.com/go-openapi/swag/mangling
-    - github.com/go-openapi/swag/netutils
-    - github.com/go-openapi/swag/stringutils
+    - github.com/go-openapi/swag/pools
     - github.com/go-openapi/swag/typeutils
-    - github.com/go-openapi/swag/yamlutils
-    - github.com/go-openapi/testify/v2
     - github.com/go-task/slim-sprig/v3
     - github.com/golang/groupcache
     - github.com/google/gnostic-models
@@ -87,19 +76,14 @@ analysis:
     - github.com/google/uuid
     - github.com/inconshreveable/mousetrap
     - github.com/jbenet/go-context
-    - github.com/json-iterator/go
     - github.com/kevinburke/ssh_config
-    - github.com/klauspost/cpuid/v2
     - github.com/kyma-project/lifecycle-manager/api
-    - github.com/modern-go/concurrent
-    - github.com/modern-go/reflect2
     - github.com/monochromegane/go-gitignore
     - github.com/munnerz/goautoneg
     - github.com/onsi/ginkgo/v2
     - github.com/onsi/gomega
     - github.com/opencontainers/go-digest
     - github.com/pjbgf/sha1cd
-    - github.com/pmezard/go-difflib
     - github.com/sergi/go-diff
     - github.com/skeema/knownhosts
     - github.com/spf13/cobra
@@ -139,6 +123,7 @@ analysis:
     - sigs.k8s.io/kustomize/kyaml
     - sigs.k8s.io/randfill
     - sigs.k8s.io/structured-merge-diff/v6
+    - sigs.k8s.io/structured-merge-diff/v7
     - sigs.k8s.io/yaml
     build_and_package_tools:
     - Go module manifest
@@ -166,7 +151,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: cf7752b38a4066f55e9811b95eeafcd85094faf0
+  blob_sha: fbca19fb522370e3592ddb34a7e0097f967150d3
   retrieved: true
 - type: manifest
   path: Makefile
@@ -183,7 +168,7 @@ evidence_sources:
     Makefile: 2430
 - type: Git tree
   status: captured
-  sha: 7c3ea3adbc0ae2b3251320524c16c86dbad9c095
+  sha: 56f746b7996532b7c7c80b8fc8706ced1c71183c
   truncated: false
 - type: source_file
   path: cmd/main.go
@@ -192,7 +177,7 @@ evidence_sources:
 - type: source_file
   path: cmd/modulectl/cmd.go
   blob_sha: 6d031ae70cb323e65c53d6a2d1d542d3cc784aa6
-  retrieved: true
+  retrieved: false
 - type: source_file
   path: cmd/modulectl/create/cmd.go
   blob_sha: c10f323f5506f55300e9c4d5c6fa553691551859

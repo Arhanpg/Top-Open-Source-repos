@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T22:25:58+00:00
+- Generated: 2026-12-28T10:27:49+00:00
 
 ## Project purpose
 
@@ -55,9 +55,9 @@ No explicit limitations extracted; this does not mean none exist.
 - README: https://github.com/kyma-project/rt-bootstrapper/blob/main/README.md
 - README SHA: 663cf4e87007d16f1d0a2924e26122d782ddfaa9
 - Manifests: Dockerfile, go.mod, Makefile
-- Sampled source files: cmd/main.go, internal/webhook/server/server.go, internal/webhook/server/suite_test.go, pkg/api/v1/ctb_values.go
+- Sampled source files: cmd/main.go, internal/webhook/server/suite_test.go, pkg/api/v1/ctb_values.go
 - Git tree state: captured
-- Evidence fingerprint: d6d370693ed8c0b262a4e12d79b3dbcb832e6d36be1d56c73616d31e1f439392
+- Evidence fingerprint: 5c54cebda41490446b608b9f16a9a833b63ba31ff0003b975d6349f0723af78a
 
 ## Unverified / unknown
 

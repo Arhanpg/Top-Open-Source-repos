@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T22:15:48+00:00
+- Generated: 2026-12-28T10:12:16+00:00
 
 ## Project purpose
 
@@ -55,7 +55,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: use-cases/ai-log-analyzer/package.json, use-cases/intelligent-procurement-assistant-with-contracts/requirements.txt, use-cases/intelligent-procurement-assistant/requirements.txt, use-cases/purchase-order-extractor/package.json, use-cases/rfqx-doc-analysis-utilities/requirements.txt, use-cases/vendor-selection-optimization/requirements.txt
 - Sampled source files: best-practices/generative-ai/access-to-generative-ai-models/typescript/src/index.ts, best-practices/generative-ai/content-filtering/typescript/src/server.ts, best-practices/generative-ai/data-masking/typescript/src/server.ts, best-practices/generative-ai/prompt-registry/typescript/src/server.ts
 - Git tree state: captured
-- Evidence fingerprint: 674e84cf366dce8659f92787b7bb490175a2111c4e78830c28f1856faeccfa56
+- Evidence fingerprint: 44da25c172849611d372eb3dc2beb5530ae36dfc99ea23a5b05f8389b3bdcfec
 
 ## Unverified / unknown
 

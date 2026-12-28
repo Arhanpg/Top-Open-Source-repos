@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-21T22:35:22+00:00'
-evidence_fingerprint: 52b5a1acf0e416826a8267b67e0880f9bbc6e717fe47407cb1fa4fc06facb01c
+generated_at: '2026-12-28T10:11:35+00:00'
+evidence_fingerprint: 512e16395a9a74401b4f19461e864231934ca83e61e5bcea00031f2343c3312f
 repository_metadata:
   company: NVIDIA
   account: NVIDIA
@@ -14,8 +14,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-20T02:13:28Z'
-  stars: 1985
+  pushed_at: '2026-12-27T02:07:39Z'
+  stars: 1988
   readme_url: https://github.com/NVIDIA/aistore/blob/main/README.md
   readme_path: README.md
   readme_sha: 718ab279035d20ee708e1b799323bc8b8a2591d5
@@ -33,7 +33,7 @@ repository_metadata:
   - cmd/aisnodeprofile/main.go
   repository_tree:
     status: captured
-    sha: 8f4541b98163b8b0d45f3d211d6db5c20e771e84
+    sha: 174ccdb28a6d489a972b062a08ad4b55328d8704
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -151,6 +151,7 @@ analysis:
     dependencies:
     - PyYAML
     - braceexpand
+    - buf.build/gen/go/bufbuild/protovalidate/protocolbuffers/go
     - cel.dev/expr
     - cloud.google.com/go
     - cloud.google.com/go/auth
@@ -172,9 +173,7 @@ analysis:
     - github.com/OneOfOne/xxhash
     - github.com/VividCortex/ewma
     - github.com/acarl005/stripansi
-    - github.com/andybalholm/brotli
     - github.com/apache/arrow-go/v18
-    - github.com/apache/thrift
     - github.com/aws/aws-sdk-go-v2
     - github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream
     - github.com/aws/aws-sdk-go-v2/config
@@ -195,7 +194,7 @@ analysis:
     - github.com/aws/aws-sdk-go-v2/service/sts
     - github.com/aws/smithy-go
     - github.com/beorn7/perks
-    - github.com/cenkalti/backoff/v5
+    - github.com/cenkalti/backoff/v7
     - github.com/cespare/xxhash/v2
     - github.com/cncf/xds/go
     - github.com/cpuguy83/go-md2man/v2
@@ -211,6 +210,8 @@ analysis:
     - github.com/go-jose/go-jose/v4
     - github.com/go-logr/logr
     - github.com/go-logr/stdr
+    - github.com/go-openapi/core/json
+    - github.com/go-openapi/go-yaml
     - github.com/go-openapi/jsonpointer
     - github.com/go-openapi/jsonreference
     - github.com/go-openapi/swag
@@ -260,6 +261,7 @@ analysis:
     - github.com/munnerz/goautoneg
     - github.com/onsi/ginkgo/v2
     - github.com/onsi/gomega
+    - github.com/pandatix/go-abnf
     - github.com/philhofer/fwd
     - github.com/pierrec/lz4/v4
     - github.com/prometheus/client_golang
@@ -267,8 +269,6 @@ analysis:
     - github.com/prometheus/common
     - github.com/prometheus/procfs
     - github.com/russross/blackfriday/v2
-    - github.com/seiflotfy/cuckoofilter
-    - github.com/spf13/pflag
     build_and_package_tools:
     - Bundler manifest
     - Go module manifest
@@ -303,7 +303,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: 6121ca2488da4cc881e527a29851ddb6097b3674
+  blob_sha: 7b67bb7e2b99d178f432ec6ec690ee17d4223d24
   retrieved: true
 - type: manifest
   path: Makefile
@@ -323,13 +323,13 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: cmd/cli/go.mod
-  blob_sha: b9360280db48295dfcfada5fefa8efab1f0d4c20
+  blob_sha: 2a6d5a764e5dff396def61605e629b88e7032558
   retrieved: true
 - type: GitHub Languages API
   values:
-    Go: 9804530
+    Go: 9966545
     Python: 2113811
-    Shell: 437649
+    Shell: 438420
     Jupyter Notebook: 384085
     Makefile: 33575
     Dockerfile: 11418
@@ -337,7 +337,7 @@ evidence_sources:
     Jinja: 227
 - type: Git tree
   status: captured
-  sha: 8f4541b98163b8b0d45f3d211d6db5c20e771e84
+  sha: 174ccdb28a6d489a972b062a08ad4b55328d8704
   truncated: false
 - type: source_file
   path: cmd/aisinit/main.go

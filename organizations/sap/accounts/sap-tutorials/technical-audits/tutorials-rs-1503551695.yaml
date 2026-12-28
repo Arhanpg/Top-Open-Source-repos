@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-21T11:04:46+00:00'
-evidence_fingerprint: 47bec8e34c6b0ad5ff1f385cff1fac4d2bffac6cfc6396254f2a31e62b08cd02
+generated_at: '2026-12-28T10:23:06+00:00'
+evidence_fingerprint: d0d12a5b53731cf0384812c891d91917e8fffd612d28784c3134ffe9d058305e
 repository_metadata:
   company: SAP
   account: sap-tutorials
@@ -15,7 +15,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-19T22:48:10Z'
+  pushed_at: '2026-12-23T06:57:50Z'
   stars: 0
   readme_url: https://github.com/sap-tutorials/tutorials-rs/blob/main/README.md
   readme_path: README.md
@@ -34,7 +34,7 @@ repository_metadata:
   - bins/tutorials-lint-cli/src/main.rs
   repository_tree:
     status: captured
-    sha: 2d682070fda47a79374fd107b3fbfba696ec4d6c
+    sha: b3fca94a2714c930277bf6eac4591965511266a5
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -45,6 +45,7 @@ analysis:
   technology_stack:
     languages:
     - Rust
+    - JavaScript
     - Shell
     frameworks_and_libraries: []
     dependencies:
@@ -55,6 +56,7 @@ analysis:
     - chrono
     - clap
     - flate2
+    - futures
     - http-body-util
     - rayon
     - regex
@@ -124,7 +126,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: bins/tutorials-publisher-rs/Cargo.toml
-  blob_sha: b213ad104510211f952113728b4df57462266f80
+  blob_sha: f5fbc4b76feaeb3cb6de2c4d27d4a55351aa29b2
   retrieved: true
 - type: manifest
   path: bins/tutorials-sage-rs/Cargo.toml
@@ -132,11 +134,12 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Rust: 2032301
-    Shell: 661
+    Rust: 2211511
+    JavaScript: 6575
+    Shell: 1884
 - type: Git tree
   status: captured
-  sha: 2d682070fda47a79374fd107b3fbfba696ec4d6c
+  sha: b3fca94a2714c930277bf6eac4591965511266a5
   truncated: false
 - type: source_file
   path: bins/tutorials-highlight-cds/src/lib.rs

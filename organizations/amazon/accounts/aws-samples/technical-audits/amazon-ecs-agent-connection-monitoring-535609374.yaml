@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-28T10:18:28+00:00'
+evidence_fingerprint: 1419a922f079184d2fa8227351fe58c3a81081f8074643b47393929c33297f95
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-ecs-agent-connection-monitoring
+  repository_id: 535609374
+  url: https://github.com/aws-samples/amazon-ecs-agent-connection-monitoring
+  description: AWS ECS Agent Monitoring
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-26T12:14:42Z'
+  stars: 4
+  readme_url: https://github.com/aws-samples/amazon-ecs-agent-connection-monitoring/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a288f6e60e18e19918ad7690b1c19da8de3c691f
+  manifest_paths: []
+  source_files_inspected:
+  - code/commonlib/commonlib.py
+  - code/lambda_event_bridge_monitor.py
+  repository_tree:
+    status: captured
+    sha: 692e51112eed276f55b7f9ee00b057d3a42d4ef6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon Elastic Container Service Amazon ECS is a fully managed container orchestration service that allows
+    organizations to deploy, manage and scale containerized workloads. It is deeply integrated with the AWS ecosystem
+    in order to provide a secure and easy-to-use solution for managing applications not only in the cloud but now
+    also on your infrastructure with Amazon ECS Anywhere.
+  why_used: AWS ECS Agent Monitoring
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: code/__init__.py,
+    code/commonlib/__init__.py, code/commonlib/commonlib.py, code/lambda_event_bridge_monitor.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security disclosures: If you think you’ve found a potential security issue, please do not post it in the Issues.
+    Instead, please follow the instructions here or email AWS security directly at aws-security@amazon.com.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-ecs-agent-connection-monitoring/blob/main/README.md
+  path: README.md
+  blob_sha: a288f6e60e18e19918ad7690b1c19da8de3c691f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 14727
+- type: Git tree
+  status: captured
+  sha: 692e51112eed276f55b7f9ee00b057d3a42d4ef6
+  truncated: false
+- type: source_file
+  path: code/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: code/commonlib/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: code/commonlib/commonlib.py
+  blob_sha: 15603b78c43f5a5c9f36255133b95be3c6c26ab5
+  retrieved: true
+- type: source_file
+  path: code/lambda_event_bridge_monitor.py
+  blob_sha: 029191b961bc9cd9da78e7fed998750617e89d0d
+  retrieved: true

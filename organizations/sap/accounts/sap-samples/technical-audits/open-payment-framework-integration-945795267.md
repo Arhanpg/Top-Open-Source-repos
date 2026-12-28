@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T19:08:13+00:00
+- Generated: 2026-12-28T10:06:36+00:00
 
 ## Project purpose
 
@@ -49,9 +49,9 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: sam
 - README: https://github.com/SAP-samples/open-payment-framework-integration/blob/main/README.md
 - README SHA: 8a76fc9ceee3dd788d43c3204741330e14ee23b0
 - Manifests: samples/react-storefront/package.json
-- Sampled source files: samples/react-storefront/src/app/cart/page.tsx, samples/react-storefront/src/app/checkout/page.tsx, samples/react-storefront/src/app/components/button/index.tsx, samples/react-storefront/src/app/components/navbar/index.tsx
+- Sampled source files: samples/react-storefront/src/app/cart/page.tsx, samples/react-storefront/src/app/checkout/page.tsx, samples/react-storefront/src/app/components/navbar/index.tsx
 - Git tree state: captured
-- Evidence fingerprint: cd07909f89fe2d17eb248451637938e043c7e5ab2948283819b986f6ead8424e
+- Evidence fingerprint: 09745b309fc9ab88ba8e1b2c4884836be43891de192a75d4a94e42fba0774b16
 
 ## Unverified / unknown
 

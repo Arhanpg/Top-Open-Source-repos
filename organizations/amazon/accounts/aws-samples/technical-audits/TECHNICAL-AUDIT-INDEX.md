@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-28T03:40:12+00:00
+Updated: 2026-12-28T10:28:59+00:00
 
 ## Status counts
 
-- evidence_only: 559
+- evidence_only: 569
 
 ## Repository dossiers
 
@@ -487,6 +487,16 @@ Updated: 2026-12-28T03:40:12+00:00
 | amazon-ecr-dynamic-repository-creation-775578897 | evidence_only | [amazon-ecr-dynamic-repository-creation-775578897.md](amazon-ecr-dynamic-repository-creation-775578897.md) | [amazon-ecr-dynamic-repository-creation-775578897.yaml](amazon-ecr-dynamic-repository-creation-775578897.yaml) |
 | amazon-ecr-helper-for-aws-healthomics-740723231 | evidence_only | [amazon-ecr-helper-for-aws-healthomics-740723231.md](amazon-ecr-helper-for-aws-healthomics-740723231.md) | [amazon-ecr-helper-for-aws-healthomics-740723231.yaml](amazon-ecr-helper-for-aws-healthomics-740723231.yaml) |
 | amazon-ecr-ingestion-demo-724301597 | evidence_only | [amazon-ecr-ingestion-demo-724301597.md](amazon-ecr-ingestion-demo-724301597.md) | [amazon-ecr-ingestion-demo-724301597.yaml](amazon-ecr-ingestion-demo-724301597.yaml) |
+| amazon-ecr-kms-replication-589694652 | evidence_only | [amazon-ecr-kms-replication-589694652.md](amazon-ecr-kms-replication-589694652.md) | [amazon-ecr-kms-replication-589694652.yaml](amazon-ecr-kms-replication-589694652.yaml) |
+| amazon-ecr-orgpath-sample-322082956 | evidence_only | [amazon-ecr-orgpath-sample-322082956.md](amazon-ecr-orgpath-sample-322082956.md) | [amazon-ecr-orgpath-sample-322082956.yaml](amazon-ecr-orgpath-sample-322082956.yaml) |
+| amazon-ecr-privatelink-blog-203218327 | evidence_only | [amazon-ecr-privatelink-blog-203218327.md](amazon-ecr-privatelink-blog-203218327.md) | [amazon-ecr-privatelink-blog-203218327.yaml](amazon-ecr-privatelink-blog-203218327.yaml) |
+| amazon-ecr-replication-for-pub-container-images-273004836 | evidence_only | [amazon-ecr-replication-for-pub-container-images-273004836.md](amazon-ecr-replication-for-pub-container-images-273004836.md) | [amazon-ecr-replication-for-pub-container-images-273004836.yaml](amazon-ecr-replication-for-pub-container-images-273004836.yaml) |
+| amazon-ecr-repo-creation-crossaccount-396928179 | evidence_only | [amazon-ecr-repo-creation-crossaccount-396928179.md](amazon-ecr-repo-creation-crossaccount-396928179.md) | [amazon-ecr-repo-creation-crossaccount-396928179.yaml](amazon-ecr-repo-creation-crossaccount-396928179.yaml) |
+| amazon-ecr-repository-compliance-webhook-261268194 | evidence_only | [amazon-ecr-repository-compliance-webhook-261268194.md](amazon-ecr-repository-compliance-webhook-261268194.md) | [amazon-ecr-repository-compliance-webhook-261268194.yaml](amazon-ecr-repository-compliance-webhook-261268194.yaml) |
+| amazon-ecs-agent-connection-monitoring-535609374 | evidence_only | [amazon-ecs-agent-connection-monitoring-535609374.md](amazon-ecs-agent-connection-monitoring-535609374.md) | [amazon-ecs-agent-connection-monitoring-535609374.yaml](amazon-ecs-agent-connection-monitoring-535609374.yaml) |
+| amazon-ecs-and-aws-step-functions-design-patterns-starter-kit-331147151 | evidence_only | [amazon-ecs-and-aws-step-functions-design-patterns-starter-kit-331147151.md](amazon-ecs-and-aws-step-functions-design-patterns-starter-kit-331147151.md) | [amazon-ecs-and-aws-step-functions-design-patterns-starter-kit-331147151.yaml](amazon-ecs-and-aws-step-functions-design-patterns-starter-kit-331147151.yaml) |
+| amazon-ecs-anywhere-cdk-samples-394858214 | evidence_only | [amazon-ecs-anywhere-cdk-samples-394858214.md](amazon-ecs-anywhere-cdk-samples-394858214.md) | [amazon-ecs-anywhere-cdk-samples-394858214.yaml](amazon-ecs-anywhere-cdk-samples-394858214.yaml) |
+| amazon-ecs-anywhere-cicd-pipeline-cdk-sample-541112117 | evidence_only | [amazon-ecs-anywhere-cicd-pipeline-cdk-sample-541112117.md](amazon-ecs-anywhere-cicd-pipeline-cdk-sample-541112117.md) | [amazon-ecs-anywhere-cicd-pipeline-cdk-sample-541112117.yaml](amazon-ecs-anywhere-cicd-pipeline-cdk-sample-541112117.yaml) |
 | amazon-eks-pod-logs-to-cloudtrail-lake-801303781 | evidence_only | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md) | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml) |
 | amazon-prometheus-bedrock-agent-example-842113150 | evidence_only | [amazon-prometheus-bedrock-agent-example-842113150.md](amazon-prometheus-bedrock-agent-example-842113150.md) | [amazon-prometheus-bedrock-agent-example-842113150.yaml](amazon-prometheus-bedrock-agent-example-842113150.yaml) |
 | amazon-s3-cache-with-amazon-elasticache-redis-175710154 | evidence_only | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.md](amazon-s3-cache-with-amazon-elasticache-redis-175710154.md) | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml](amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml) |

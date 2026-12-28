@@ -1,10 +1,11 @@
 # Technical audits — sap-tutorials
 
-Updated: 2026-12-28T03:40:31+00:00
+Updated: 2026-12-28T10:28:33+00:00
 
 ## Status counts
 
 - evidence_only: 29
+- insufficient_evidence: 1
 
 ## Repository dossiers
 
@@ -29,10 +30,11 @@ Updated: 2026-12-28T03:40:31+00:00
 | sap-btp-sdk-ios-566332583 | evidence_only | [sap-btp-sdk-ios-566332583.md](sap-btp-sdk-ios-566332583.md) | [sap-btp-sdk-ios-566332583.yaml](sap-btp-sdk-ios-566332583.yaml) |
 | sap-build-apps-579694924 | evidence_only | [sap-build-apps-579694924.md](sap-build-apps-579694924.md) | [sap-build-apps-579694924.yaml](sap-build-apps-579694924.yaml) |
 | sap-build-process-automation-560030055 | evidence_only | [sap-build-process-automation-560030055.md](sap-build-process-automation-560030055.md) | [sap-build-process-automation-560030055.yaml](sap-build-process-automation-560030055.yaml) |
-| sap-conversational-ai-409082635 | evidence_only | [sap-conversational-ai-409082635.md](sap-conversational-ai-409082635.md) | [sap-conversational-ai-409082635.yaml](sap-conversational-ai-409082635.yaml) |
+| sap-conversational-ai-409082635 | insufficient_evidence | [sap-conversational-ai-409082635.md](sap-conversational-ai-409082635.md) | [sap-conversational-ai-409082635.yaml](sap-conversational-ai-409082635.yaml) |
 | sap-mobile-cards-567024496 | evidence_only | [sap-mobile-cards-567024496.md](sap-mobile-cards-567024496.md) | [sap-mobile-cards-567024496.yaml](sap-mobile-cards-567024496.yaml) |
 | sap-mobile-development-kit-545071476 | evidence_only | [sap-mobile-development-kit-545071476.md](sap-mobile-development-kit-545071476.md) | [sap-mobile-development-kit-545071476.yaml](sap-mobile-development-kit-545071476.yaml) |
 | sapcommunity-390376556 | evidence_only | [sapcommunity-390376556.md](sapcommunity-390376556.md) | [sapcommunity-390376556.yaml](sapcommunity-390376556.yaml) |
+| star-paws-1508274133 | evidence_only | [star-paws-1508274133.md](star-paws-1508274133.md) | [star-paws-1508274133.yaml](star-paws-1508274133.yaml) |
 | tutorial-actions-440833368 | evidence_only | [tutorial-actions-440833368.md](tutorial-actions-440833368.md) | [tutorial-actions-440833368.yaml](tutorial-actions-440833368.yaml) |
 | tutorial-ci-1346408105 | evidence_only | [tutorial-ci-1346408105.md](tutorial-ci-1346408105.md) | [tutorial-ci-1346408105.yaml](tutorial-ci-1346408105.yaml) |
 | tutorials-47708831 | evidence_only | [tutorials-47708831.md](tutorials-47708831.md) | [tutorials-47708831.yaml](tutorials-47708831.yaml) |

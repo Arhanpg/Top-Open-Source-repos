@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-21T10:55:34+00:00'
-evidence_fingerprint: 535f1cba710e2a89570a86eae7213ce9e5306078dd09242548b5314789945c4e
+generated_at: '2026-12-28T10:06:20+00:00'
+evidence_fingerprint: 6fcd3d8da6feaf08c106e0954fcce350b0ca860dc11fb2d8f4277d6a2b6b64af
 repository_metadata:
   company: SAP
   account: kyma-project
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-19T21:30:10Z'
+  pushed_at: '2026-12-26T22:01:14Z'
   stars: 12
   readme_url: https://github.com/kyma-project/lifecycle-manager/blob/main/README.md
   readme_path: README.md
@@ -33,7 +33,7 @@ repository_metadata:
   - cmd/composition/oci/repository.go
   repository_tree:
     status: captured
-    sha: 37056c94b7d3a81ed7708fe05e73e427df70347c
+    sha: 4f7fb637f0123c16bb683051eab7ec0e4d715eaf
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -58,6 +58,7 @@ analysis:
     - connectrpc.com/connect
     - cyphar.com/go-pathrs
     - dario.cat/mergo
+    - filippo.io/edwards25519
     - github.com/AliyunContainerService/ack-ram-tool/pkg/credentials/provider
     - github.com/AliyunContainerService/ack-ram-tool/pkg/ecsmetadata
     - github.com/Azure/azure-sdk-for-go
@@ -170,7 +171,6 @@ analysis:
     - github.com/go-openapi/swag/typeutils
     - github.com/go-openapi/swag/yamlutils
     - github.com/google/gnostic-models
-    - github.com/google/uuid
     build_and_package_tools:
     - Docker build configuration
     - Go module manifest
@@ -194,11 +194,11 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: Dockerfile
-  blob_sha: f0bf95ab11a44d93c110372858e13e149c687cfe
+  blob_sha: 5a4fc7efc0900f55a8cf748e7ac26e205e1491e4
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: f441029809255a0719fd1adbe5a4df2f045895f3
+  blob_sha: 7ccc2eeb440b2c7c1b01e4bb082e27d7ab60753a
   retrieved: true
 - type: manifest
   path: Makefile
@@ -206,7 +206,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: api/go.mod
-  blob_sha: 79ebf2eb013c83823a6de67b506b97ad573c8977
+  blob_sha: 7f47a5959e4a28bafbbdbf29340a83443336b8fc
   retrieved: true
 - type: manifest
   path: api/Makefile
@@ -224,7 +224,7 @@ evidence_sources:
     Dockerfile: 1443
 - type: Git tree
   status: captured
-  sha: 37056c94b7d3a81ed7708fe05e73e427df70347c
+  sha: 4f7fb637f0123c16bb683051eab7ec0e4d715eaf
   truncated: false
 - type: source_file
   path: cmd/main.go

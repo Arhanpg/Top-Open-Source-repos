@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T22:11:23+00:00
+- Generated: 2026-12-28T10:07:39+00:00
 
 ## Project purpose
 
@@ -81,9 +81,9 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: ben
 - README: https://github.com/awslabs/amazon-kinesis-video-streams-webrtc-sdk-c/blob/main/README.md
 - README SHA: 3d22ff123b8bea06c30a804848715b90d94c80e2
 - Manifests: CMakeLists.txt, bench/CMakeLists.txt, samples/CMakeLists.txt, src/CMakeLists.txt, tst/CMakeLists.txt, scripts/profile-stats/requirements.txt
-- Sampled source files: bench/main.cpp, tst/main.cpp, src/include/com/amazonaws/kinesis/video/webrtcclient/NullableDefs.h, src/include/com/amazonaws/kinesis/video/webrtcclient/Stats.h
+- Sampled source files: bench/main.cpp, src/include/com/amazonaws/kinesis/video/webrtcclient/NullableDefs.h, src/include/com/amazonaws/kinesis/video/webrtcclient/Stats.h
 - Git tree state: captured
-- Evidence fingerprint: a3eacf12f3e6b78eb2a0f91cec85b21686dc386b8100d09a5234095ed648e1b5
+- Evidence fingerprint: 9b56674be040bee49ae44f4b5745fe002f3d721b0786a6817651286b018794c9
 
 ## Unverified / unknown
 

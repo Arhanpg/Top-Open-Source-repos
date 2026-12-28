@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T09:30:45+00:00
+- Generated: 2026-12-28T10:22:24+00:00
 
 ## Project purpose
 
@@ -64,7 +64,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: aut
 - Manifests: pyproject.toml, docker/auto_ontology_agent/Dockerfile, resources_servers/auto_ontology_sql/requirements.txt, resources_servers/schema_only_sql/requirements.txt, responses_api_agents/auto_ontology_agent/requirements.txt
 - Sampled source files: auto_ontology_eval/bird_interact/server.py, main.py, resources_servers/auto_ontology_sql/app.py, resources_servers/schema_only_sql/app.py
 - Git tree state: captured
-- Evidence fingerprint: e0e726ac5ea04ed0616c7aeddff66d71ab3bdb74abbd832d091bad43308fb87d
+- Evidence fingerprint: e357f2fdb093606a5b1fecb404f69055b12672d2f1fb9cfb22d6736c2189ebbd
 
 ## Unverified / unknown
 

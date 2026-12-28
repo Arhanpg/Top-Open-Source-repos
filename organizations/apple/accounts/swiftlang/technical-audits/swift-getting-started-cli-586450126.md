@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T23:06:44+00:00
+- Generated: 2026-12-28T10:05:13+00:00
 
 ## Project purpose
 
@@ -33,7 +33,7 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, Sources/MyCLI.swift
+Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, Sources/MyCLI/MyCLI.swift
 
 ## Setup and usage
 
@@ -48,11 +48,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/swiftlang/swift-getting-started-cli/blob/main/README.md
-- README SHA: 93a1087dc570e89d715ac7694bf7cff6176e826a
+- README SHA: af9b03764bb237ad8f7f28d9b66bcac9c552ed54
 - Manifests: none
-- Sampled source files: Package.swift, Sources/MyCLI.swift
+- Sampled source files: Package.swift, Sources/MyCLI/MyCLI.swift
 - Git tree state: captured
-- Evidence fingerprint: 785e58bf676c86dde10563a21495edab54dac2a32baf5c6ec37a619e92cc277f
+- Evidence fingerprint: e426e53cc47b44a0ebe3d6f961fecd8fe6f0c1c684a6f1873e6d759f3e4b9bcc
 
 ## Unverified / unknown
 

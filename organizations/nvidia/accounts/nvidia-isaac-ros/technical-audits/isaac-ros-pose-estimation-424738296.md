@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T16:13:46+00:00
+- Generated: 2026-12-28T10:17:17+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_pose_estimation/blob/main/README.md
-- README SHA: 6da263deea6435b4816e1f9d8f78a18c5ef145b0
+- README SHA: 8d8bcf415d39310b65e23580c118da6785eb7cb5
 - Manifests: isaac_ros_centerpose/CMakeLists.txt, isaac_ros_dope/CMakeLists.txt, isaac_ros_foundationpose/CMakeLists.txt, isaac_ros_foundationpose_models_install/CMakeLists.txt, isaac_ros_pose_proc/CMakeLists.txt
-- Sampled source files: isaac_ros_centerpose/src/centerpose_decoder_node.cpp, isaac_ros_centerpose/src/centerpose_visualizer_node.cpp, isaac_ros_centerpose/src/cuboid3d.cpp, isaac_ros_centerpose/src/cuboid_pnp_solver.cpp
+- Sampled source files: isaac_ros_centerpose/src/centerpose_decoder_node.cpp, isaac_ros_centerpose/src/centerpose_visualizer_node.cpp, isaac_ros_centerpose/src/cuboid3d.cpp
 - Git tree state: captured
-- Evidence fingerprint: 83bdcb941482539c2978d1a7f4bb407f4d86db15bb7d24f9d8406adf1f5d067f
+- Evidence fingerprint: 298891772bd45cdbe291fcfae2268175fbe3c1cdc478b078ab9f29831bb4df8a
 
 ## Unverified / unknown
 

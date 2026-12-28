@@ -6,15 +6,15 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T19:35:42+00:00
+- Generated: 2026-12-28T10:23:20+00:00
 
 ## Project purpose
 
-A demo application that showcases the functionality of the Android Auto Companion Libraries. These libraries are available for both iOS and Android under the following repositories:
+A demo application showcasing the functionality of the Android Auto Companion Libraries on Android and iOS:
 
 ## Why this project is used
 
-A demo application that showcases the functionality of the Android Auto Companion Libraries. These libraries are available for both iOS and Android under the following repositories:
+A demo application showcasing the functionality of the Android Auto Companion Libraries on Android and iOS:
 
 ## Core features
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Dart, Kotlin, Swift, Ruby, Objective-C
+- Languages: Dart, Kotlin, Swift, Java, Objective-C, Ruby
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Gradle build file
@@ -33,13 +33,11 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: android/app/src/main/kotlin/com/google/automotive/companion/BluetoothStateChangeReceiver.kt, android/app/src/main/kotlin/com/google/automotive/companion/CalendarSyncConstants.kt, android/app/src/main/kotlin/com/google/automotive/companion/CalendarSyncMethodChannel.kt, android/app/src/main/kotlin/com/google/automotive/companion/CalendarViewItem.kt
+Architecture is not interpreted in evidence-only mode. Sampled source files: android/app/src/main/java/com/google/android/flutter/plugins/CalendarSync/Constants.java, android/app/src/main/java/com/google/android/libraries/car/calendarsync/flutter/CalendarSyncMethodCallHandler.java, android/app/src/main/java/com/google/android/libraries/car/calendarsync/flutter/CalendarViewItem.java, android/app/src/main/java/com/google/android/libraries/car/calendarsync/flutter/CalendarViewItemData.java
 
 ## Setup and usage
 
-- Getting Started: This application is built using Flutter. Refer to the
-- Getting Started: official documentation for how to set up your
-- Getting Started: environment for building Flutter.
+No setup information established.
 
 ## Limitations and caveats
 
@@ -48,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/google/android-auto-companion-app/blob/main/README.md
-- README SHA: 9a0b01462834d2c7cff000bb43608cfd34d5ae52
+- README SHA: 3aa4abb6110c437122164092679ba10a6eb7303b
 - Manifests: android/build.gradle, android/app/build.gradle
-- Sampled source files: android/app/src/main/kotlin/com/google/automotive/companion/BluetoothStateChangeReceiver.kt, android/app/src/main/kotlin/com/google/automotive/companion/CalendarSyncConstants.kt, android/app/src/main/kotlin/com/google/automotive/companion/CalendarSyncMethodChannel.kt, android/app/src/main/kotlin/com/google/automotive/companion/CalendarViewItem.kt
+- Sampled source files: android/app/src/main/java/com/google/android/flutter/plugins/CalendarSync/Constants.java, android/app/src/main/java/com/google/android/libraries/car/calendarsync/flutter/CalendarSyncMethodCallHandler.java, android/app/src/main/java/com/google/android/libraries/car/calendarsync/flutter/CalendarViewItem.java, android/app/src/main/java/com/google/android/libraries/car/calendarsync/flutter/CalendarViewItemData.java
 - Git tree state: captured
-- Evidence fingerprint: 8bc6c6c620af7c43b3324f9456a06a4d79bf2bd90f532174092334f1c8e2567a
+- Evidence fingerprint: a4f963587a1bc50722dc8685bb459e48e15a5ef5a5abe7d077e402b95d98ee8b
 
 ## Unverified / unknown
 

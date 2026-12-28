@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T08:56:14+00:00
+- Generated: 2026-12-28T10:25:06+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: C++, Shell, Python, CMake
+- Languages: Shell, C++, Python, CMake
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: CMake configuration
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_teleop/blob/main/README.md
-- README SHA: e01750513a9b3b65243e71bb06248164b6f0966a
+- README SHA: c9579b1c49a972890785fa0ee1e3edb7a499c59c
 - Manifests: isaac_ros_teleop/CMakeLists.txt, isaac_teleop_core/CMakeLists.txt, teleop_ros2_interfaces/CMakeLists.txt
 - Sampled source files: isaac_ros_teleop/src/pose_reset_main.cpp, isaac_ros_teleop/src/pose_reset_node.cpp, isaac_ros_teleop/include/isaac_ros_teleop/pose_reset_node.hpp, isaac_ros_teleop/launch/isaac_ros_teleop.launch.py
 - Git tree state: captured
-- Evidence fingerprint: 39663b4a5efa1e4e4ae4563b8a004108f700ca00151e2849046c7026d12ae931
+- Evidence fingerprint: 4c555d4c86d2f9d54d0f9d246b55a16de0706063a6507b74f3b9ef62bc616b9b
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T08:55:14+00:00
+- Generated: 2026-12-28T10:18:14+00:00
 
 ## Project purpose
 
@@ -53,7 +53,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, go.mod, .devcontainer/Dockerfile, internal/apiclient/go.mod, internal/client/go.mod, internal/clilog/go.mod
 - Sampled source files: cmd/integrationcli/integrationcli.go, internal/cmd/authconfigs/authconfigs.go, internal/cmd/authconfigs/create.go, internal/cmd/authconfigs/delete.go
 - Git tree state: captured
-- Evidence fingerprint: 7903b7252336c68af6b9721dfd6ebb049f3be0dce04b722b0eeb12db0aa7e3f1
+- Evidence fingerprint: 8de1bd551c9fa105026fa22591b93dec52d20a0622f6d1bc75feed0808aa5400
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T10:46:53+00:00
+- Generated: 2026-12-28T10:09:18+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, go.mod, Makefile
 - Sampled source files: main.go, pkg/operator/operator.go, api/v1alpha1/groupversion_info.go, api/v1alpha1/types.go
 - Git tree state: captured
-- Evidence fingerprint: e216e3f79907f2a3fc0b211d8137a0a7ea22fd1da2dee13c396167dc9f81244d
+- Evidence fingerprint: 6e5729f53c1e244f51e61ef44637630b222d4ab45db590cf524ebc141abd464c
 
 ## Unverified / unknown
 

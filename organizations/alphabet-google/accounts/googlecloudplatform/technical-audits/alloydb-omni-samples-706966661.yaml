@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-21T10:41:50+00:00'
-evidence_fingerprint: c7e67022e09ec2e496582964116b7be4f39065ed65464e090768c5a9d2976424
+generated_at: '2026-12-28T10:01:39+00:00'
+evidence_fingerprint: e237196abdef7dc9eb2a98a7b32eb9d57e86f99c9cff8c4679bc7c6ddd6d7d96
 repository_metadata:
   company: Alphabet (Google)
   account: GoogleCloudPlatform
@@ -9,30 +9,31 @@ repository_metadata:
   repository_id: 706966661
   url: https://github.com/GoogleCloudPlatform/alloydb-omni-samples
   description: null
-  default_branch: 1.7.0
+  default_branch: main
   license_spdx: Apache-2.0
   archived: false
   fork: false
   disabled: false
   pushed_at: '2026-12-17T09:11:52Z'
   stars: 11
-  readme_url: https://github.com/GoogleCloudPlatform/alloydb-omni-samples/blob/1.7.0/README.md
+  readme_url: https://github.com/GoogleCloudPlatform/alloydb-omni-samples/blob/main/README.md
   readme_path: README.md
-  readme_sha: a4190923c37b924879a84066a9e2cf9ae9b70694
+  readme_sha: 49f7967a40ca95990ffe521fb762dfb69411e8d4
   manifest_paths:
+  - experimental/anomaly-detection/go.mod
+  - experimental/pgrr/pyproject.toml
   - k8s/helm/Dockerfile
   - webhooks/alloydb-mutating-wh/Dockerfile
   - webhooks/alloydb-mutating-wh/go.mod
   - webhooks/alloydb-nodeselector-mwh/Dockerfile
-  - webhooks/alloydb-nodeselector-mwh/go.mod
   source_files_inspected:
-  - webhooks/alloydb-mutating-wh/main.go
-  - webhooks/alloydb-nodeselector-mwh/main.go
-  - debug-snapshot/snapshot.sh
-  - experimental/pgrr/proxy.py
+  - experimental/alloydb-finance-ai/backend/app/main.py
+  - experimental/anomaly-detection/v1/generator/src/main.go
+  - experimental/alloydb-finance-ai/backend/synthetic-data/main.py
+  - experimental/pgrr/pgrr/cli.py
   repository_tree:
     status: captured
-    sha: b0cd9ba8708559896452200b246c8bf63ed82940
+    sha: c5dc9a8227c519a5e0705f914fbba269752b3986
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -50,14 +51,20 @@ analysis:
     - Dockerfile
     frameworks_and_libraries: []
     dependencies:
+    - click
     - github.com/go-logr/logr
     - github.com/gogo/protobuf
+    - github.com/google/go-cmp
     - github.com/google/gofuzz
     - github.com/json-iterator/go
     - github.com/modern-go/concurrent
     - github.com/modern-go/reflect2
     - golang.org/x/net
+    - golang.org/x/sys
     - golang.org/x/text
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
     - gopkg.in/inf.v0
     - gopkg.in/yaml.v2
     - k8s.io/api
@@ -69,12 +76,14 @@ analysis:
     build_and_package_tools:
     - Docker build configuration
     - Go module manifest
+    - Python project manifest
     runtimes: []
     databases_and_storage: []
     infrastructure: []
     platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: webhooks/alloydb-mutating-wh/main.go,
-    webhooks/alloydb-nodeselector-mwh/main.go, debug-snapshot/snapshot.sh, experimental/pgrr/proxy.py'
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: experimental/alloydb-finance-ai/backend/app/main.py,
+    experimental/anomaly-detection/v1/generator/src/main.go, experimental/alloydb-finance-ai/backend/synthetic-data/main.py,
+    experimental/pgrr/pgrr/cli.py'
   setup_and_usage:
   - 'Quickstart: If you already have the operator running, you can deploy a sample minimal database in seconds by
     applying our base configuration:'
@@ -87,9 +96,17 @@ analysis:
   confidence: medium
 evidence_sources:
 - type: README
-  url: https://github.com/GoogleCloudPlatform/alloydb-omni-samples/blob/1.7.0/README.md
+  url: https://github.com/GoogleCloudPlatform/alloydb-omni-samples/blob/main/README.md
   path: README.md
-  blob_sha: a4190923c37b924879a84066a9e2cf9ae9b70694
+  blob_sha: 49f7967a40ca95990ffe521fb762dfb69411e8d4
+  retrieved: true
+- type: manifest
+  path: experimental/anomaly-detection/go.mod
+  blob_sha: c55b4e7ee6b60f4a0b285a8104642a24bb4d14f0
+  retrieved: true
+- type: manifest
+  path: experimental/pgrr/pyproject.toml
+  blob_sha: d5218123399bc363d262ac5088cc816632bb6c16
   retrieved: true
 - type: manifest
   path: k8s/helm/Dockerfile
@@ -107,10 +124,6 @@ evidence_sources:
   path: webhooks/alloydb-nodeselector-mwh/Dockerfile
   blob_sha: b626921b530f6a7b532dbe807f13f6a59dc0385d
   retrieved: true
-- type: manifest
-  path: webhooks/alloydb-nodeselector-mwh/go.mod
-  blob_sha: 4e32ecbef1457fc8f0f55c92a72b32a2ed3e8309
-  retrieved: true
 - type: GitHub Languages API
   values:
     Go: 35443
@@ -120,21 +133,21 @@ evidence_sources:
     Dockerfile: 1129
 - type: Git tree
   status: captured
-  sha: b0cd9ba8708559896452200b246c8bf63ed82940
+  sha: c5dc9a8227c519a5e0705f914fbba269752b3986
   truncated: false
 - type: source_file
-  path: webhooks/alloydb-mutating-wh/main.go
-  blob_sha: f2a6137e27674bc47a42d699a3a88deb5c1860d8
+  path: experimental/alloydb-finance-ai/backend/app/main.py
+  blob_sha: ca949392076213b2ef6508ffe5bedc83595da3a8
   retrieved: true
 - type: source_file
-  path: webhooks/alloydb-nodeselector-mwh/main.go
-  blob_sha: e11186269f116dba47687251eaa3c3e3974fc135
+  path: experimental/anomaly-detection/v1/generator/src/main.go
+  blob_sha: 0face45b62fc582e6787eb0a2208772b26a03349
   retrieved: true
 - type: source_file
-  path: debug-snapshot/snapshot.sh
-  blob_sha: e4fd4b97cac69cdda7dd536e5ca58ea9f575cda8
+  path: experimental/alloydb-finance-ai/backend/synthetic-data/main.py
+  blob_sha: a0e228f7d10eeff380c32d53743e17b85f5bfc0c
   retrieved: true
 - type: source_file
-  path: experimental/pgrr/proxy.py
-  blob_sha: c674de3959f1a19051d9a293de68b572764bf227
+  path: experimental/pgrr/pgrr/cli.py
+  blob_sha: 646d9f59cce084c4b156c716155b755d8d9cedc5
   retrieved: true

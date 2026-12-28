@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T16:03:31+00:00
+- Generated: 2026-12-28T10:11:42+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_object_detection/blob/main/README.md
-- README SHA: e64e84fae148ae056f7ab86374368308fff5ad8c
+- README SHA: f2716ad58f026378be0ee809fb9cc3989ba52cba
 - Manifests: isaac_ros_detectnet/CMakeLists.txt, isaac_ros_grounding_dino/CMakeLists.txt, isaac_ros_grounding_dino_interfaces/CMakeLists.txt, isaac_ros_grounding_dino_models_install/CMakeLists.txt, isaac_ros_peoplenet_models_install/CMakeLists.txt, isaac_ros_rtdetr/CMakeLists.txt
-- Sampled source files: isaac_ros_detectnet/src/detectnet_decoder_node.cpp, isaac_ros_grounding_dino/src/grounding_dino_decoder_node.cpp, isaac_ros_grounding_dino/src/grounding_dino_preprocessor_node.cpp, isaac_ros_rtdetr/src/rtdetr_decoder_node.cpp
+- Sampled source files: isaac_ros_grounding_dino/src/grounding_dino_decoder_node.cpp, isaac_ros_rtdetr/src/rtdetr_decoder_node.cpp
 - Git tree state: captured
-- Evidence fingerprint: 8ba79e40476abaa0979871a57be0ea7607b6cc898f070c60bb5a164051fc830d
+- Evidence fingerprint: a293c4fddcc1fff9b28686a4965e597b60d5f337097946971d5dbeb062c9e45d
 
 ## Unverified / unknown
 

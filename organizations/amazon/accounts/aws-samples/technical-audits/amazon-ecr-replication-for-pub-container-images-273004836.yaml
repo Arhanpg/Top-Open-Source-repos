@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-28T10:10:21+00:00'
+evidence_fingerprint: 50b9b11ac00ebe7f71d2fd3147dbe827431df1af125436a50e9bf74f5e8ada70
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-ecr-replication-for-pub-container-images
+  repository_id: 273004836
+  url: https://github.com/aws-samples/amazon-ecr-replication-for-pub-container-images
+  description: Amazon ECR replication for public container images
+  default_branch: master
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-11-23T17:21:30Z'
+  stars: 31
+  readme_url: https://github.com/aws-samples/amazon-ecr-replication-for-pub-container-images/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f8985f744937f7115581017aee0501309fb8ba0a
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - lib/pub-images-mirror-stack.ts
+  - bin/pub-images-mirror.ts
+  - buildspec/mirror-images.sh
+  - jest.config.js
+  repository_tree:
+    status: captured
+    sha: 2bf945300e9f4b2a1550440b778fd992441d7a15
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'In the container community, most public container images are located in Docker Hub, Quay, and GCR. In
+    order to get fast, stable, and secure access to these public images from Amazon ECS or EKS, it''s recommended
+    to replicate these images to Amazon ECR. There are 2 use cases to have replicated public container images in
+    your private ECR container registry: 1. Replicate frequently used container images into ECR to get fast and
+    stable access in conatiner platform. 2. Due to security and compliance consideration, you may need to have your
+    ECS/EKS cluster in subnet without Internet access and use VPC PrivateLink to get access to ECR.'
+  why_used: Amazon ECR replication for public container images
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Shell
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/jest'
+    - '@types/node'
+    - aws-cdk
+    - aws-cdk-lib
+    - constructs
+    - jest
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/pub-images-mirror-stack.ts,
+    bin/pub-images-mirror.ts, buildspec/mirror-images.sh, jest.config.js'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-ecr-replication-for-pub-container-images/blob/master/README.md
+  path: README.md
+  blob_sha: f8985f744937f7115581017aee0501309fb8ba0a
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 25a373cd123f9b7667eee126805cdab4404151a2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 3305
+    Shell: 2595
+    JavaScript: 340
+- type: Git tree
+  status: captured
+  sha: 2bf945300e9f4b2a1550440b778fd992441d7a15
+  truncated: false
+- type: source_file
+  path: lib/pub-images-mirror-stack.ts
+  blob_sha: dfb72cbafd9c4fb7b202fa9364ce417939c780a6
+  retrieved: true
+- type: source_file
+  path: bin/pub-images-mirror.ts
+  blob_sha: 395f1b0b38b0e7d81fc54a7fe0f74c86878e4b0e
+  retrieved: true
+- type: source_file
+  path: buildspec/mirror-images.sh
+  blob_sha: 13ca36f74db5465948499db1c021886c5d48cb74
+  retrieved: true
+- type: source_file
+  path: jest.config.js
+  blob_sha: 772f974903b79473434ed7c9f844f3c17bb12aab
+  retrieved: true

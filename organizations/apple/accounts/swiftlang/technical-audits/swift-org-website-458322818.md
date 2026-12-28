@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T22:34:42+00:00
+- Generated: 2026-12-28T10:24:16+00:00
 
 ## Project purpose
 
@@ -48,9 +48,9 @@ No explicit limitations extracted; this does not mean none exist.
 - README: https://github.com/swiftlang/swift-org-website/blob/main/README.md
 - README SHA: a2eba2c5345e0a6b57f17066e7417c4c1aa83f0e
 - Manifests: Dockerfile, Gemfile, Makefile, package.json
-- Sampled source files: _plugins/convert-header.rb, _plugins/liquid-in-yaml.rb, _plugins/packages.rb, assets/blog/improving-usability-of-c-libraries-in-swift/webgpu_apinotes.swift
+- Sampled source files: _plugins/liquid-in-yaml.rb, _plugins/packages.rb, assets/blog/improving-usability-of-c-libraries-in-swift/webgpu_apinotes.swift
 - Git tree state: captured
-- Evidence fingerprint: 033f6ace6c1a726a305285fe29241aa75868d76a9e501f5e219abfd766ac09aa
+- Evidence fingerprint: 268d93f286a350b2ce942172e3a071ff705497d93708f5ddd75eac423bf9c603
 
 ## Unverified / unknown
 

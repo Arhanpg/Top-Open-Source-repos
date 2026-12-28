@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T00:42:18+00:00
+- Generated: 2026-12-28T10:25:32+00:00
 
 ## Project purpose
 
@@ -53,7 +53,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: pac
 - Manifests: package.json, packages/server/package.json, packages/ui-admin/package.json, packages/ui-form/package.json
 - Sampled source files: packages/server/server.js, packages/server/srv/eventregistration-service.js, packages/ui-admin/webapp/Component.js, packages/ui-form/webapp/Component.js
 - Git tree state: captured
-- Evidence fingerprint: 62d44cc5161c77cb009bc901b3f0c4a6c2c6849758230b4faae179e404cf45f7
+- Evidence fingerprint: 72302e7c5b731f7a8d30352dd08f6ff259bc6ccc85c9be482c40ca76a4d5da17
 
 ## Unverified / unknown
 

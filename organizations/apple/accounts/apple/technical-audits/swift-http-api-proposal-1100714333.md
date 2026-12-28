@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T22:27:25+00:00
+- Generated: 2026-12-28T10:05:06+00:00
 
 ## Project purpose
 
@@ -53,7 +53,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: Sources/HTTPAPIs/Server/HTTPResponseSender.swift, Sources/HTTPAPIs/Server/HTTPServer.swift, Sources/HTTPAPIs/Server/HTTPServerCapability+HTTPVersion.swift, Sources/HTTPAPIs/Server/HTTPServerCapability+RequestContext.swift
 - Git tree state: captured
-- Evidence fingerprint: 2de479aab59e866b7f24a063b2f166637d2d1d2ffce115f50a64a893f12d88ab
+- Evidence fingerprint: fee30d0b1954a8c92563527a64d3294cb46c3cf3095ba832ed54971c2c0ede6c
 
 ## Unverified / unknown
 

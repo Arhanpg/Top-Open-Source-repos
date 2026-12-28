@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-22T20:31:32+00:00'
-evidence_fingerprint: 3f96a246fc79a819bdfe654c1610f01c00f1f4cb442615d489241be53e624fc6
+generated_at: '2026-12-28T10:27:33+00:00'
+evidence_fingerprint: 8796cb7cd2d63bdd94c7a3005d0299065646304602ec7f93a7bbfdbdcb5cc1da
 repository_metadata:
   company: NVIDIA
   account: NVIDIA
@@ -14,8 +14,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-20T05:49:19Z'
-  stars: 2618
+  pushed_at: '2026-12-26T13:43:34Z'
+  stars: 2621
   readme_url: https://github.com/NVIDIA/cccl/blob/main/README.md
   readme_path: README.md
   readme_sha: ecaf4bbec1f64f60176bd40332b800775beb062c
@@ -29,11 +29,10 @@ repository_metadata:
   source_files_inspected:
   - skills/cccl/evals/files/cccl-host-compiler-include/code/src/main.cpp
   - c/parallel.v2/src/hostjit/codegen/bitcode.cpp
-  - c/parallel.v2/src/hostjit/codegen/cub_call.cpp
   - c/parallel.v2/src/hostjit/codegen/iterators.cpp
   repository_tree:
     status: captured
-    sha: 1c563d5fb676cb29fb3ea670e26b04d7e9dad2e5
+    sha: 5a8c2184d885d02700b0428e66ecb8bb37e115ea
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -125,8 +124,8 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    C++: 39288675
-    Cuda: 22144681
+    C++: 39291025
+    Cuda: 22149527
     Python: 6045955
     C: 875814
     CMake: 694185
@@ -138,7 +137,7 @@ evidence_sources:
     GDB: 51
 - type: Git tree
   status: captured
-  sha: 1c563d5fb676cb29fb3ea670e26b04d7e9dad2e5
+  sha: 5a8c2184d885d02700b0428e66ecb8bb37e115ea
   truncated: false
 - type: source_file
   path: skills/cccl/evals/files/cccl-host-compiler-include/code/src/main.cpp
@@ -151,7 +150,7 @@ evidence_sources:
 - type: source_file
   path: c/parallel.v2/src/hostjit/codegen/cub_call.cpp
   blob_sha: 0f6b56fac4b245773d20195752a22f1b70e64c3e
-  retrieved: true
+  retrieved: false
 - type: source_file
   path: c/parallel.v2/src/hostjit/codegen/iterators.cpp
   blob_sha: 3da2b4500c969d23f022cd9fcf300d891ca26da5

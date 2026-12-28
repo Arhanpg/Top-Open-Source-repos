@@ -6,11 +6,11 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-12T17:22:09+00:00
+- Generated: 2026-12-28T10:18:56+00:00
 
 ## Project purpose
 
-The point of this repository is to be a collection of ready-to-use SwiftNIO example apps. The other apple/swift-nio repositories contain libraries which do sometimes contain example code but usually not whole applications.
+This example shows how you can propagate backpressure from the file system into the Channel.
 
 ## Why this project is used
 
@@ -45,12 +45,12 @@ No explicit limitations extracted; this does not mean none exist.
 
 ## Evidence and provenance
 
-- README: https://github.com/apple/swift-nio-examples/blob/main/README.md
-- README SHA: 4c2bcad1b946c12d05587e88ebd69565e48316c3
+- README: https://github.com/apple/swift-nio-examples/blob/main/backpressure-file-io-channel/README.md
+- README SHA: c2576887c7fdee38dfad0061e049eea39f5ab906
 - Manifests: none
 - Sampled source files: backpressure-file-io-channel/Package.swift, backpressure-file-io-channel/Sources/BackpressureChannelToFileIO/FileIOChannelWriteCoordinator.swift, backpressure-file-io-channel/Sources/BackpressureChannelToFileIO/SaveEverythingHTTPServer.swift, backpressure-file-io-channel/Sources/BackpressureChannelToFileIODemo/main.swift
 - Git tree state: captured
-- Evidence fingerprint: 2e8d63e4630c234825ab4d0806357507b88a93c254953e745cce61c283265c7f
+- Evidence fingerprint: be80bb2b40c3af516fc1716047dd79b113529d4ff497fc2ee7e01b34aad257e6
 
 ## Unverified / unknown
 

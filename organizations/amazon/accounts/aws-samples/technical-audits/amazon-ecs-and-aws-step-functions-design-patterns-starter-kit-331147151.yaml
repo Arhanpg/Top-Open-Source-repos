@@ -1,0 +1,146 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-28T10:21:12+00:00'
+evidence_fingerprint: d717ffda96944eb5acbfb464a77590709409606e3d0201a29c56c03346b5151f
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-ecs-and-aws-step-functions-design-patterns-starter-kit
+  repository_id: 331147151
+  url: https://github.com/aws-samples/amazon-ecs-and-aws-step-functions-design-patterns-starter-kit
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-14T22:36:38Z'
+  stars: 16
+  readme_url: https://github.com/aws-samples/amazon-ecs-and-aws-step-functions-design-patterns-starter-kit/blob/main/README.md
+  readme_path: README.md
+  readme_sha: be196d6fe34e0abd77fc1427e9405e6da81581b5
+  manifest_paths:
+  - pom.xml
+  - amazon-ecs-java-starter-kit-cdk/pom.xml
+  - amazon-ecs-java-starter-kit-task/Dockerfile
+  - amazon-ecs-java-starter-kit-task/pom.xml
+  - amazon-ecs-java-starter-kit-tasklauncher/pom.xml
+  - amazon-ecs-java-starter-kit-taskmonitor/pom.xml
+  source_files_inspected:
+  - amazon-ecs-java-starter-kit-cdk/src/main/java/software/aws/ecs/java/starterkit/cdk/CdkApp.java
+  - amazon-ecs-java-starter-kit-cdk/src/main/java/software/aws/ecs/java/starterkit/cdk/ECSTaskSubmissionFromLambdaPattern.java
+  - amazon-ecs-java-starter-kit-cdk/src/main/java/software/aws/ecs/java/starterkit/cdk/ECSTaskSubmissionFromStepFunctionsPattern.java
+  - amazon-ecs-java-starter-kit-task/src/main/java/software/aws/ecs/java/starterkit/task/ECSTask.java
+  repository_tree:
+    status: captured
+    sha: a43dcf7e56cd871e92233e57d0bd44d290e3ec70
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This starter kit demonstrates how to run Amazon Elastic Container Service (ECS) tasks using AWS Step
+    Functions. We will implement the following design patterns:'
+  why_used: 'This starter kit demonstrates how to run Amazon Elastic Container Service (ECS) tasks using AWS Step
+    Functions. We will implement the following design patterns:'
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - amazon-ecs-and-aws-step-functions-design-patterns-starter-kit
+    - amazon-ecs-java-starter-kit-cdk
+    - amazon-ecs-java-starter-kit-task
+    - amazon-ecs-java-starter-kit-tasklauncher
+    - assertj-core
+    - aws-lambda-java-core
+    - aws-lambda-java-events
+    - core
+    - dynamodb
+    - ec2
+    - ecs
+    - exec-maven-plugin
+    - gson
+    - guava
+    - junit-jupiter-api
+    - junit-jupiter-engine
+    - lambda
+    - maven-assembly-plugin
+    - maven-compiler-plugin
+    - maven-shade-plugin
+    - s3
+    - stepfunctions
+    - stepfunctions-tasks
+    build_and_package_tools:
+    - Docker build configuration
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: amazon-ecs-java-starter-kit-cdk/src/main/java/software/aws/ecs/java/starterkit/cdk/CdkApp.java,
+    amazon-ecs-java-starter-kit-cdk/src/main/java/software/aws/ecs/java/starterkit/cdk/ECSTaskSubmissionFromLambdaPattern.java,
+    amazon-ecs-java-starter-kit-cdk/src/main/java/software/aws/ecs/java/starterkit/cdk/ECSTaskSubmissionFromStepFunctionsPattern.java,
+    amazon-ecs-java-starter-kit-task/src/main/java/software/aws/ecs/java/starterkit/task/ECSTask.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-ecs-and-aws-step-functions-design-patterns-starter-kit/blob/main/README.md
+  path: README.md
+  blob_sha: be196d6fe34e0abd77fc1427e9405e6da81581b5
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 9fa04b61ec5815c30ba4c007ff07ab29d21a9d84
+  retrieved: true
+- type: manifest
+  path: amazon-ecs-java-starter-kit-cdk/pom.xml
+  blob_sha: 167965c64c73bdf2e0b0e807431ac63fe8909d12
+  retrieved: true
+- type: manifest
+  path: amazon-ecs-java-starter-kit-task/Dockerfile
+  blob_sha: 40863011455c76b5ad3e6848b19a96f58d0c8c4b
+  retrieved: true
+- type: manifest
+  path: amazon-ecs-java-starter-kit-task/pom.xml
+  blob_sha: 72f444993fc7038db964ae29faaee680f8e460d2
+  retrieved: true
+- type: manifest
+  path: amazon-ecs-java-starter-kit-tasklauncher/pom.xml
+  blob_sha: 9b72111fcbe425f45c1d03d77131361fe832be3c
+  retrieved: true
+- type: manifest
+  path: amazon-ecs-java-starter-kit-taskmonitor/pom.xml
+  blob_sha: ce629f0394a595e6891ec7c9c6b36f2712695da7
+  retrieved: false
+- type: GitHub Languages API
+  values:
+    Java: 81092
+    Shell: 4793
+    Dockerfile: 429
+- type: Git tree
+  status: captured
+  sha: a43dcf7e56cd871e92233e57d0bd44d290e3ec70
+  truncated: false
+- type: source_file
+  path: amazon-ecs-java-starter-kit-cdk/src/main/java/software/aws/ecs/java/starterkit/cdk/CdkApp.java
+  blob_sha: 18ec6ae5efebf3a98abea5fdb221df9574b0dcb2
+  retrieved: true
+- type: source_file
+  path: amazon-ecs-java-starter-kit-cdk/src/main/java/software/aws/ecs/java/starterkit/cdk/ECSTaskSubmissionFromLambdaPattern.java
+  blob_sha: 392b28ed418c330fb53a5b60a3082df4a2edb429
+  retrieved: true
+- type: source_file
+  path: amazon-ecs-java-starter-kit-cdk/src/main/java/software/aws/ecs/java/starterkit/cdk/ECSTaskSubmissionFromStepFunctionsPattern.java
+  blob_sha: 9cf8b2544598914d9d8626cf75afc25928ff0a22
+  retrieved: true
+- type: source_file
+  path: amazon-ecs-java-starter-kit-task/src/main/java/software/aws/ecs/java/starterkit/task/ECSTask.java
+  blob_sha: 7043cbb63025c61f01dc8fa68dd776bb7a26bcb4
+  retrieved: true

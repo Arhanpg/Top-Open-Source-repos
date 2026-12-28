@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T08:56:56+00:00
+- Generated: 2026-12-28T10:04:11+00:00
 
 ## Project purpose
 
@@ -55,7 +55,7 @@ No setup information established.
 - Manifests: Dockerfile, package.json
 - Sampled source files: src/index.ts, src/__tests__/alarm-tools.test.ts, src/__tests__/http-transport.test.ts, src/__tests__/log-enhancement-tools.test.ts
 - Git tree state: captured
-- Evidence fingerprint: c764abc22875cf972a4a26f5368ee0e76ebabf759f8c1ff0bb4989ef319a48fe
+- Evidence fingerprint: 6486fc6355be96fb2a412e31cfa451bd9adafabc001b36c70b1bf9440f8034b2
 
 ## Unverified / unknown
 

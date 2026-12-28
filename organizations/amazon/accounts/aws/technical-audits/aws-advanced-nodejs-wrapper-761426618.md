@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T22:13:55+00:00
+- Generated: 2026-12-28T10:26:11+00:00
 
 ## Project purpose
 
@@ -48,11 +48,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/aws/aws-advanced-nodejs-wrapper/blob/main/README.md
-- README SHA: cb0352c783b0c74126eada5dee72e8e05a5c4962
+- README SHA: 54b466044d2d8db3f1f516ab9bade0c86e165f97
 - Manifests: package.json, examples/javascript_example/package.json, examples/prisma_example/package.json, examples/typescript_example/package.json, tests/integration/host/build.gradle.kts
 - Sampled source files: common/lib/index.ts, mysql/lib/index.ts, pg/lib/index.ts, index.ts
 - Git tree state: captured
-- Evidence fingerprint: 286b3efb272d04c5505a2358b9b48007788683c62e1cb8c5d26971b8afbfa79a
+- Evidence fingerprint: d2a591cbf5a72856bedb9a60c37bc9807332ae1dc98964cc5d9de1078c8cda3b
 
 ## Unverified / unknown
 

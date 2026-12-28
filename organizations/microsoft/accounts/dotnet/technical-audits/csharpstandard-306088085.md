@@ -6,7 +6,7 @@
 - Default branch: draft-v8
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T22:32:33+00:00
+- Generated: 2026-12-28T10:27:07+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: tools/example-templates/additional-files/A.cs, tools/example-templates/additional-files/Acme.cs, tools/example-templates/additional-files/Attr1Attribute.cs, tools/example-templates/additional-files/Attr2Attribute.cs
 - Git tree state: captured
-- Evidence fingerprint: c55e5d255c69b69de8712d28276c93a35f24cd7882a1afd16d8d6135bea79cc0
+- Evidence fingerprint: 1f644c4eeaa86c33ebc881712058707d5e73a9af9e3ac7466a71f5d1a1f8c8f4
 
 ## Unverified / unknown
 

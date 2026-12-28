@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T22:05:56+00:00
+- Generated: 2026-12-28T10:14:00+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: 10.0/BlazorWebAssemblyReact/react/package.json, 10.0/DotNetOnWebWorkersReact/react/package.json, 10.0/DotNetWebAssemblyReact/app/package.json, 10.0/BlazorWebAssemblyReact/blazor/wwwroot/package.json, 10.0/DotNetWebAssemblyReact/qrlibrary/react/package.json, 10.0/DotNetWebAssemblyReact/qrlibrary/dotnet/wwwroot/package.json
 - Sampled source files: 10.0/BlazorWebAssemblyReact/react/src/index.js, 10.0/DotNetOnWebWorkersReact/react/src/App.js, 10.0/DotNetOnWebWorkersReact/react/src/index.js, 10.0/DotNetWebAssemblyReact/app/src/App.js
 - Git tree state: captured
-- Evidence fingerprint: 7e08d272565a3e352b17673faa618c2531dae4cc209944753a375eb2bf87a76f
+- Evidence fingerprint: d565ae18e64870ae245092ad727308ff05f2e61739bf9c03bd46dd0af1b30f99
 
 ## Unverified / unknown
 

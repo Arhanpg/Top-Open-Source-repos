@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T10:56:45+00:00
+- Generated: 2026-12-28T10:07:22+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Gemfile, spec/dummy/Gemfile
 - Sampled source files: app/controllers/action_mailbox/ingresses/ses/inbound_emails_controller.rb, lib/aws-actionmailbox-ses.rb, lib/aws/action_mailbox/ses/engine.rb, lib/aws/action_mailbox/ses/rspec.rb
 - Git tree state: captured
-- Evidence fingerprint: 37c46241956a9d1f4ede1d74f8c4e5d6407592f517367b3a1282b96f13388a31
+- Evidence fingerprint: 4ae552a0c7947ae95e4a916b1968fcbc3fc9294337991152bdb363b45e294762
 
 ## Unverified / unknown
 

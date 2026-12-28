@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T01:56:11+00:00
+- Generated: 2026-12-28T10:06:03+00:00
 
 ## Project purpose
 
@@ -33,7 +33,7 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: isaac_ros_nitros_bridge/isaac_ros_nitros_bridge_ros2/src/image_converter_node.cpp, isaac_ros_nitros_bridge/isaac_ros_nitros_bridge_ros2/src/tensor_list_converter_node.cpp, cuapriltags_vendor/cuapriltags/cuAprilTags.h, cumotion_vendor/aarch64_jetpack70/include/cumotion/collision_free_ik_solver.h
+Architecture is not interpreted in evidence-only mode. Sampled source files: isaac_ros_nitros_bridge/isaac_ros_nitros_bridge_ros2/src/image_converter_node.cpp, cuapriltags_vendor/cuapriltags/cuAprilTags.h, cumotion_vendor/aarch64_jetpack70/include/cumotion/collision_free_ik_solver.h, cumotion_vendor/aarch64_jetpack70/include/cumotion/collision_sphere_generator.h
 
 ## Setup and usage
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_nitros/blob/main/README.md
-- README SHA: 1929723dc9ce71b7420387bdbda43252d72d67b3
+- README SHA: fe06edd10c504a747e97ac4bd7917404d00b12e2
 - Manifests: cuapriltags_vendor/CMakeLists.txt, cumotion_vendor/CMakeLists.txt, cuvslam_vendor/CMakeLists.txt, isaac_ros_nitros_bridge/isaac_ros_nitros_bridge_ros2/CMakeLists.txt
-- Sampled source files: isaac_ros_nitros_bridge/isaac_ros_nitros_bridge_ros2/src/image_converter_node.cpp, isaac_ros_nitros_bridge/isaac_ros_nitros_bridge_ros2/src/tensor_list_converter_node.cpp, cuapriltags_vendor/cuapriltags/cuAprilTags.h, cumotion_vendor/aarch64_jetpack70/include/cumotion/collision_free_ik_solver.h
+- Sampled source files: isaac_ros_nitros_bridge/isaac_ros_nitros_bridge_ros2/src/image_converter_node.cpp, cuapriltags_vendor/cuapriltags/cuAprilTags.h, cumotion_vendor/aarch64_jetpack70/include/cumotion/collision_free_ik_solver.h, cumotion_vendor/aarch64_jetpack70/include/cumotion/collision_sphere_generator.h
 - Git tree state: captured
-- Evidence fingerprint: 3fe78e714237489e6a5d4ac34e2c5ebf7d19f9378d3c3c762e56af6eb9fbe033
+- Evidence fingerprint: d4dc78ceeeeb8b3aaf7417c9bad3c238b63bd8d97fddd55c30e9d1d90db75a9f
 
 ## Unverified / unknown
 

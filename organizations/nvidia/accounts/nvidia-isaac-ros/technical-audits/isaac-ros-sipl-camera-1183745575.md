@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T08:51:34+00:00
+- Generated: 2026-12-28T10:22:30+00:00
 
 ## Project purpose
 
@@ -53,11 +53,11 @@ No setup information established.
 ## Evidence and provenance
 
 - README: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_sipl_camera/blob/main/README.md
-- README SHA: cde0a9a2689b4dae0f983ef6a3682e1af9d41c32
+- README SHA: b87fb346873d0ee9c36f43688e0357c4a252073a
 - Manifests: isaac_ros_sipl_camera/CMakeLists.txt
 - Sampled source files: isaac_ros_sipl_camera/src/sipl_buffer_manager.cpp, isaac_ros_sipl_camera/src/sipl_multi_camera_node.cpp, isaac_ros_sipl_camera/src/sipl_stereo_camera_node.cpp, isaac_ros_sipl_camera/src/sipl_system_config.cpp
 - Git tree state: captured
-- Evidence fingerprint: 29c7eb528b70c6e3b0582c51458e8b6c5d96db7f38fa5abe0d0e6e0f417b6e0a
+- Evidence fingerprint: 02542da62084b063bac8c9f26111ed25fc3411d26e0d9310f2142f1d81afb7f6
 
 ## Unverified / unknown
 

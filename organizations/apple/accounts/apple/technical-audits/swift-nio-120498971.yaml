@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-22T09:15:49+00:00'
-evidence_fingerprint: d192eed6eb4f39fc96906aa3bfd62c855b0f4cbad292972bb299a01fc2a367ed
+generated_at: '2026-12-28T10:16:22+00:00'
+evidence_fingerprint: cd3ce088f4db1ff45f3dcd1bbeed62dc0c9490ee2f3e2a8fde837377207ea261
 repository_metadata:
   company: Apple
   account: apple
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-17T11:52:32Z'
-  stars: 8572
+  pushed_at: '2026-12-25T19:26:52Z'
+  stars: 8574
   readme_url: https://github.com/apple/swift-nio/blob/main/README.md
   readme_path: README.md
-  readme_sha: 60b03eb2cb0ecaf0f2ee6f198c440f74ea4278b2
+  readme_sha: fca9e7e7b5b9a01fae819efd1ddeca4e48fe8601
   manifest_paths:
   - CMakeLists.txt
   - Sources/CMakeLists.txt
@@ -33,7 +33,7 @@ repository_metadata:
   - IntegrationTests/allocation-counter-tests-framework/template/HookedFunctionsDoHook/Sources/HookedFunctions/src/hooked-functions-darwin.c
   repository_tree:
     status: captured
-    sha: 4ea7cc386ee9a4c4036874c0a83a23e259e9bbdd
+    sha: 1f35706b9151984ab865eafafcac6457b30cb69d
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -94,11 +94,11 @@ evidence_sources:
 - type: README
   url: https://github.com/apple/swift-nio/blob/main/README.md
   path: README.md
-  blob_sha: 60b03eb2cb0ecaf0f2ee6f198c440f74ea4278b2
+  blob_sha: fca9e7e7b5b9a01fae819efd1ddeca4e48fe8601
   retrieved: true
 - type: manifest
   path: CMakeLists.txt
-  blob_sha: 854db791bd3c0e76fa8f5411edf02e0721624e4f
+  blob_sha: 4ae4e1b4e98a7ce26be620318522dfdf11dfb07a
   retrieved: true
 - type: manifest
   path: Sources/CMakeLists.txt
@@ -122,10 +122,10 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Swift: 8325767
-    C: 440822
-    Shell: 180839
-    CMake: 48636
+    Swift: 8337583
+    C: 440909
+    Shell: 180782
+    CMake: 48360
     C++: 31953
     Python: 7102
     Ruby: 4971
@@ -133,7 +133,7 @@ evidence_sources:
     PowerShell: 2188
 - type: Git tree
   status: captured
-  sha: 4ea7cc386ee9a4c4036874c0a83a23e259e9bbdd
+  sha: 1f35706b9151984ab865eafafcac6457b30cb69d
   truncated: false
 - type: source_file
   path: IntegrationTests/allocation-counter-tests-framework/template/Sources/bootstrapDoHook/main.c
@@ -149,5 +149,5 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: IntegrationTests/allocation-counter-tests-framework/template/HookedFunctionsDoHook/Sources/HookedFunctions/src/hooked-functions-darwin.c
-  blob_sha: e9d430cd6741be10248ccfb812280c51881897b4
+  blob_sha: f3560f823ccf47f5f6ae094f0bd5faaabcf489d5
   retrieved: true

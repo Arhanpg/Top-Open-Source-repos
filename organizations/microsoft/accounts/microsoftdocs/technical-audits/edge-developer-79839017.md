@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T22:17:48+00:00
+- Generated: 2026-12-28T10:11:27+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: scripts/package.json
 - Sampled source files: scripts/compare-release-notes.js, scripts/find-unused-images.js, scripts/report-references-to-old-versions.js, scripts/web-platform-release-notes.js
 - Git tree state: captured
-- Evidence fingerprint: 4ecb70c2551cace5aef6fa1e7561cf4102f6a48bc103e7243980b0df41623dd9
+- Evidence fingerprint: e4e047d3f2eaf0dfad2333008f25e3cd4cfebef21e98bc974116df7e471792ad
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T22:27:58+00:00
+- Generated: 2026-12-28T10:16:53+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Admin-Dashboard/backend/Dockerfile, Admin-Dashboard/backend/pyproject.toml, Admin-Dashboard/backend/requirements.txt, Admin-Dashboard/frontend/Dockerfile, Admin-Dashboard/frontend/package.json, Agentic Shiksha Platform/Backend/Dockerfile
 - Sampled source files: Admin-Dashboard/backend/admin_backend/app.py, Admin-Dashboard/backend/main.py, Agentic Shiksha Platform/Backend/backend/app.py, Agentic Shiksha Platform/Backend/utils/tikzgeom/__main__.py
 - Git tree state: captured
-- Evidence fingerprint: 163d745f02bee96e248f2781909054b38111e47de9e0c121963563402a7da5d2
+- Evidence fingerprint: 73bac20e8ac67d93939a0d6723505fea14865f56ba0e3078616991f4c4a1827f
 
 ## Unverified / unknown
 

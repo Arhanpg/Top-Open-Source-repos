@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T22:11:48+00:00
+- Generated: 2026-12-28T10:02:27+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, icuSources/CMakeLists.txt, cmake/modules/CMakeLists.txt, icuSources/common/CMakeLists.txt, icuSources/i18n/CMakeLists.txt, icuSources/io/CMakeLists.txt
 - Sampled source files: ICUExport/Package.swift, ICUExport/Sources/main.swift, icuSources/common/aaplbfct.cpp, icuSources/common/aaplbfct.h
 - Git tree state: captured
-- Evidence fingerprint: b8e1e0339da1329b53ec651159924d27c973532fd6e5b5334172ef659e63bc1f
+- Evidence fingerprint: f7748c4e29952fbfeac5222ac13995459ffb4867842a55ab1ca2b4bce41eb129
 
 ## Unverified / unknown
 

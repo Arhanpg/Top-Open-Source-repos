@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T11:00:28+00:00
+- Generated: 2026-12-28T10:16:36+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: docs/Gemfile
 - Sampled source files: .github/scripts/request-blog-draft.py, .github/scripts/validate-blog.rb
 - Git tree state: captured
-- Evidence fingerprint: efaacde99a9121d658e5255cc5b56baa4fa2134d9e315d7d977553c1396c72af
+- Evidence fingerprint: 785beb32ee550d52b455a4ba1544a3490bd7262e50d3e86b6c30095cf91ed607
 
 ## Unverified / unknown
 

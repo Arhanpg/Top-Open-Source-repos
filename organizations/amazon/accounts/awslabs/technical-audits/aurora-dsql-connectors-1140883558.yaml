@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-21T22:29:30+00:00'
-evidence_fingerprint: 8e084575a84649cc09b6bcfbeab3d23a78079d8fde7d6a31fbd52653c9c7062e
+generated_at: '2026-12-28T10:23:53+00:00'
+evidence_fingerprint: 1371dcaf9e90fc29a6938eed71177321c382d5203151324d0f2270b9bc8a61e5
 repository_metadata:
   company: Amazon
   account: awslabs
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-18T22:51:16Z'
+  pushed_at: '2026-12-23T00:34:44Z'
   stars: 19
   readme_url: https://github.com/awslabs/aurora-dsql-connectors/blob/main/README.md
   readme_path: README.md
@@ -33,7 +33,7 @@ repository_metadata:
   - dotnet/npgsql/example/src/alternatives/ManualToken/ManualTokenExample.cs
   repository_tree:
     status: captured
-    sha: 855a1433b923162c782735196646e9def3e0d777
+    sha: 08df994056de4709c2145903fe5a65e0ce8dc8f2
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -69,7 +69,6 @@ analysis:
     - '@typescript-eslint/parser'
     - async-mutex
     - aws/aws-sdk-php
-    - boto3
     - depcheck
     - eslint
     - eslint-plugin-import-x
@@ -136,11 +135,11 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: go/pgx/go.mod
-  blob_sha: 77d31be329b0ec73a4dfb54a3514f5ca50670c57
+  blob_sha: ff906aa659bcd410e4239c885ae16efefd5b8028
   retrieved: true
 - type: manifest
   path: java/jdbc/build.gradle.kts
-  blob_sha: f531d40f5dcad5c7cc6783de020bf296a460765d
+  blob_sha: e1c59cdd51c1320d64f4711ac91db96ff091e81e
   retrieved: true
 - type: manifest
   path: node/node-postgres/package.json
@@ -157,7 +156,7 @@ evidence_sources:
 - type: manifest
   path: python/connector/pyproject.toml
   blob_sha: 9e35c863529871de5fb52366da1f92af7c5cd812
-  retrieved: true
+  retrieved: false
 - type: GitHub Languages API
   values:
     Java: 217903
@@ -172,7 +171,7 @@ evidence_sources:
     HTML: 258
 - type: Git tree
   status: captured
-  sha: 855a1433b923162c782735196646e9def3e0d777
+  sha: 08df994056de4709c2145903fe5a65e0ce8dc8f2
   truncated: false
 - type: source_file
   path: node/node-postgres/src/index.ts

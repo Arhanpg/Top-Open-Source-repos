@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T11:02:22+00:00
+- Generated: 2026-12-28T10:20:56+00:00
 
 ## Project purpose
 
@@ -48,9 +48,9 @@ No explicit limitations extracted; this does not mean none exist.
 - README: https://github.com/GoogleCloudPlatform/architecture-center-samples/blob/main/README.md
 - README SHA: 4c013e3e897895675a04477482f18d6162e102fa
 - Manifests: oracle-ebs-framework/Makefile, oracle-ebs-gemini-enterprise-mcp/Makefile, oracle-ebs-gemini-enterprise-mcp/requirements.txt, oracle-jde-framework/Makefile, oracle-jde-gemini-enterprise-mcp/Makefile, oracle-jde-gemini-enterprise-mcp/requirements.txt
-- Sampled source files: terraform-google-multi-tenant-agentic-ai/app/main.py, gen-ai-rag-vertex-ai-vector-search/function-source/main.py, oracle-jde-gemini-enterprise-mcp/MCPServers/mcp-jde-orchestrator/server.py, oracle-ebs-framework/scripts/app_startup.sh
+- Sampled source files: terraform-google-multi-tenant-agentic-ai/app/main.py, gen-ai-rag-vertex-ai-vector-search/function-source/main.py, oracle-ebs-framework/scripts/app_startup.sh
 - Git tree state: captured
-- Evidence fingerprint: f757f092fba5b1fbaa1e39a6e4c9f05e414e64f461e227d820d4b3640a63b852
+- Evidence fingerprint: 322f8ce0c33d8779d190a99419a45cdfa14f4ec5d3cecddc6197df308ecb5402
 
 ## Unverified / unknown
 

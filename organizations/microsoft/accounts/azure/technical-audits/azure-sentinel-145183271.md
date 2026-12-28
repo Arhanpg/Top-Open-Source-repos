@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T22:22:45+00:00
+- Generated: 2026-12-28T10:24:27+00:00
 
 ## Project purpose
 
@@ -48,9 +48,9 @@ No explicit limitations extracted; this does not mean none exist.
 - README: https://github.com/Azure/Azure-Sentinel/blob/master/README.md
 - README SHA: ce71a352b656047cfd95b342141127f31c99502e
 - Manifests: package.json, .github/actions/Dockerfile, DataConnectors/AWS-CloudTrail-AzureFunction/requirements.txt, DataConnectors/AWS-S3-AzureFunction/requirements.txt, DataConnectors/AWS-SecurityHubFindings/requirements.txt, DataConnectors/microsoft-logstash-output-azure-loganalytics/Gemfile
-- Sampled source files: Solutions/IPinfo/Data Connectors/Core/AzureFunctionIPinfoCore/main.py, Solutions/Auth0/Data Connectors/Auth0Connector/main.py, Solutions/Box/Data Connectors/AzureFunctionBox/main.py, Solutions/Cisco Secure Endpoint/Data Connectors/AzureFunctionCiscoSecureEndpoint/main.py
+- Sampled source files: Solutions/Auth0/Data Connectors/Auth0Connector/main.py, Solutions/Cisco Secure Endpoint/Data Connectors/AzureFunctionCiscoSecureEndpoint/main.py
 - Git tree state: captured
-- Evidence fingerprint: 0b5585349fb1ac30181c3127f1a72036b4ef46f1667413e5d13f3af80542df6b
+- Evidence fingerprint: a7aa72ee397d2b18a803080e9a5865014271aa94896111f663a086bb7d07d7fd
 
 ## Unverified / unknown
 

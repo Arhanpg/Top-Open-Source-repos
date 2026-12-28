@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T01:42:30+00:00
+- Generated: 2026-12-28T10:13:42+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: Package.swift, scripts/run-linkage-test.sh, Sources/CSwiftJavaJNI/dummy.c, Sources/CSwiftJavaJNI/include/CSwiftJavaJNI.h
 - Git tree state: captured
-- Evidence fingerprint: a2888e207cc7fbf9d36edbbc97ab71ebbe39de742f7100480204ce7fd347e8e9
+- Evidence fingerprint: 97f5eb9e8c708af2f7e193682a4a2d1e70d88085e80a87a6d560ea7cbd48a415
 
 ## Unverified / unknown
 

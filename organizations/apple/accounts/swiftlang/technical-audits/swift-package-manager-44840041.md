@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T22:37:06+00:00
+- Generated: 2026-12-28T10:26:54+00:00
 
 ## Project purpose
 
@@ -53,9 +53,9 @@ No explicit limitations extracted; this does not mean none exist.
 - README: https://github.com/swiftlang/swift-package-manager/blob/main/README.md
 - README SHA: 87e804608174eb8fa109188d92a7fc3ce9edebf0
 - Manifests: CMakeLists.txt, Sources/CMakeLists.txt, BuildSupport/SwiftSyntax/CMakeLists.txt, cmake/modules/CMakeLists.txt, Sources/_AsyncFileSystem/CMakeLists.txt, Sources/Basics/CMakeLists.txt
-- Sampled source files: Fixtures/CFamilyTargets/SwiftCMixed/Sources/CExec/main.c, Fixtures/Miscellaneous/PkgConfig/SystemModuleUserClang/Sources/main.c, Fixtures/Miscellaneous/TestableExe/Sources/TestableExe3/main.c, Fixtures/XCBuild/ExecutableProducts/Bar/Sources/cbar/main.c
+- Sampled source files: Fixtures/CFamilyTargets/SwiftCMixed/Sources/CExec/main.c, Fixtures/Miscellaneous/PkgConfig/SystemModuleUserClang/Sources/main.c, Fixtures/XCBuild/ExecutableProducts/Bar/Sources/cbar/main.c
 - Git tree state: captured
-- Evidence fingerprint: 55299a21cdc752df322ab9fddae6d2be1f510c5b85c6854588969656cccfc45a
+- Evidence fingerprint: c4da1dd245372eb8f793bd1e49791f385049077f4eb42329b195933dfa27906f
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T19:31:36+00:00
+- Generated: 2026-12-28T10:05:22+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No setup information established.
 - Manifests: pyproject.toml, requirements.txt
 - Sampled source files: src/phase2/orchestrator.py, src/phase2/pmc_packages.py, src/phase2/run.py
 - Git tree state: captured
-- Evidence fingerprint: 0572c9f61a1f88852c01be82ca00b744fb5cdc90e09dbedf5ad0be259909a763
+- Evidence fingerprint: a92cf4b17d0e38db737546623a246494b6c33891f4cc5fc99087f7375f6dcb3c
 
 ## Unverified / unknown
 

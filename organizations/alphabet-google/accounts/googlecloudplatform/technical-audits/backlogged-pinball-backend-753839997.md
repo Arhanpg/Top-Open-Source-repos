@@ -6,15 +6,15 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T08:39:48+00:00
+- Generated: 2026-12-28T10:26:03+00:00
 
 ## Project purpose
 
-This repository contains backend code and configuration for the Backlogged Pinball demo.
+This project is no longer actively developed or maintained.
 
 ## Why this project is used
 
-This repository contains backend code and configuration for the Backlogged Pinball demo.
+This project is no longer actively developed or maintained.
 
 ## Core features
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/GoogleCloudPlatform/backlogged-pinball-backend/blob/main/README.md
-- README SHA: 822c9188a93ac26c02dddbe6237c25d4007fd7b9
+- README SHA: 1ba318ad6f4867349ae3853c6b38186522118b81
 - Manifests: armor-up-api/package.json, baseline/requirements.txt, game-advisor/Dockerfile, game-advisor/package.json, ollama/Dockerfile, pinball-frontend/package.json
 - Sampled source files: armor-up-api/src/index.ts, game-advisor/src/index.ts, pinball-frontend-2025/svelte/src/lib/index.js, baseline/main.py
 - Git tree state: captured
-- Evidence fingerprint: eac4d1b716b322f5f92b31004627de52c900b027914bae622bd2209f0d31f2b9
+- Evidence fingerprint: c1e533b1b58db8b82bc98ef87351c75bcfdfbad55f466c5976bed41f53aee271
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T22:31:14+00:00
+- Generated: 2026-12-28T10:25:56+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: e2etests/go.mod, tools/baseimage/go.mod, base/cvd/host_tests/go.mod, container/src/podcvd/go.mod, frontend/src/host_orchestrator/go.mod, frontend/src/libhoclient/go.mod
 - Sampled source files: base/cvd/cuttlefish/host/commands/append_squashfs_overlay/src/main.rs, base/cvd/cuttlefish/host/commands/vhost_user_input/src/main.rs, base/cvd/cuttlefish/host/commands/vhost_user_media/emulated_camera/src/controls/mod.rs, base/cvd/cuttlefish/host/commands/vhost_user_media/emulated_camera/src/lib.rs
 - Git tree state: captured
-- Evidence fingerprint: 31c799b444a1f93fd833a14391c386dd094528d0d04d16a531b83de2b880a800
+- Evidence fingerprint: ec437fb079c32b3d42f1172003e83ea020f512ea0ca2e23cc79762d40a08793f
 
 ## Unverified / unknown
 

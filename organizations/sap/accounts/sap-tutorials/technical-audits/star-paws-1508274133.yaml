@@ -1,0 +1,162 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-28T10:15:04+00:00'
+evidence_fingerprint: dc513d143a09c9c313bc610491efc347f7b73bcd9cf695376fddb41c10880e7c
+repository_metadata:
+  company: SAP
+  account: sap-tutorials
+  full_name: sap-tutorials/star-paws
+  repository_id: 1508274133
+  url: https://github.com/sap-tutorials/star-paws
+  description: 'Star Paws: Kasimir Holiday Run - Pure-Rust 3D WebAssembly and WebGL2 Arcade Space Shooter on SAP
+    BTP'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-23T08:11:11Z'
+  stars: 1
+  readme_url: https://github.com/sap-tutorials/star-paws/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a5d874701946bef4cc7d259caa1872bdbd9beb15
+  manifest_paths:
+  - Cargo.toml
+  - bins/star-paws-btp/Cargo.toml
+  - crates/star-paws-wasm/Cargo.toml
+  source_files_inspected:
+  - bins/star-paws-btp/src/main.rs
+  - crates/star-paws-wasm/src/lib.rs
+  - site/static/app.js
+  - crates/star-paws-wasm/src/audio.rs
+  repository_tree:
+    status: captured
+    sha: 1298e8c0a2446cbd8a5fd144c932d5e0df0e6d20
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A standalone, pure-Rust **3D WebAssembly + WebGL2 Arcade Space Shooter** built as a holiday gift for
+    the SAP Developer Community — starring **Kasimir the Cat** in the **Sleigh-Fighter Mk. IX** alongside **21 SAP
+    Developer Advocate Co-Pilots**, served on **SAP BTP Cloud Foundry** via sap-tutorials/sap-btp-rs.
+  why_used: 'Star Paws: Kasimir Holiday Run - Pure-Rust 3D WebAssembly and WebGL2 Arcade Space Shooter on SAP BTP'
+  core_features:
+  - name: '**100% Safe Pure-Rust Stack (#![forbid(unsafe_code)], Edition 2024):**'
+    description: '**100% Safe Pure-Rust Stack (#![forbid(unsafe_code)], Edition 2024):**'
+    evidence:
+    - README.md#Architecture & Highlights
+  - name: '**Client (crates/star-paws-wasm):** ~121 KB gzipped .wasm binary (wasm32-unknown-unknown + +simd128),
+      custom WebGL2 (#version 300 es) pipeline with ray-cast Hol'
+    description: '**Client (crates/star-paws-wasm):** ~121 KB gzipped .wasm binary (wasm32-unknown-unknown + +simd128),
+      custom WebGL2 (#version 300 es) pipeline with ray-cast Holiday Nebulae, Ringed Ice Planet, 2048×2048 Cartoon
+      Squadron Livery UV atlases, cel-band + comic-ink silhouette shading, single-draw-call GPU-instanced streaking
+      stars/lasers/explosions, selective emissive Bloom, optional **8-Bit NES / Atari 2600 CRT** mode, and procedural
+      WebAudio *Carol of the Bells* synthwave + SFX.'
+    evidence:
+    - README.md#Architecture & Highlights
+  - name: '**Server (bins/star-paws-btp):** Built on sap-btp-env, sap-btp-observability, and sap-xs-router (xs-app.json
+      CSP with ''wasm-unsafe-eval'', ETag/304, Gzip compres'
+    description: '**Server (bins/star-paws-btp):** Built on sap-btp-env, sap-btp-observability, and sap-xs-router
+      (xs-app.json CSP with ''wasm-unsafe-eval'', ETag/304, Gzip compression, /health/live, /health/ready, and secret-redacted
+      /diagnostics). Deploys as a single static x86_64-unknown-linux-musl binary in **64M RAM** on cflinuxfs5 /
+      cflinuxfs4.'
+    evidence:
+    - README.md#Architecture & Highlights
+  - name: '**100% Serverless Persistence:** Local Top-10 Hall of Fame, Co-Pilot Completion Stars, and a client-side
+      downloadable **Holiday Pilot Score Card (PNG)**.'
+    description: '**100% Serverless Persistence:** Local Top-10 Hall of Fame, Co-Pilot Completion Stars, and a client-side
+      downloadable **Holiday Pilot Score Card (PNG)**.'
+    evidence:
+    - README.md#Architecture & Highlights
+  - name: '**Cross-OS & Mobile Ready:** Desktop Mouse + WASD/Arrows, HTML5 Gamepad, and auto-detected Mobile Virtual
+      Thumbstick + Arcade Buttons.'
+    description: '**Cross-OS & Mobile Ready:** Desktop Mouse + WASD/Arrows, HTML5 Gamepad, and auto-detected Mobile
+      Virtual Thumbstick + Arcade Buttons.'
+    evidence:
+    - README.md#Architecture & Highlights
+  technology_stack:
+    languages:
+    - Rust
+    - Python
+    - JavaScript
+    - CSS
+    - HTML
+    - Shell
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies:
+    - axum
+    - bytes
+    - flate2
+    - glam
+    - http
+    - http-body-util
+    - sap-btp-env
+    - sap-btp-observability
+    - sap-xs-router
+    - serde
+    - serde_json
+    - tempfile
+    - tokio
+    - tower
+    - tracing
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bins/star-paws-btp/src/main.rs,
+    crates/star-paws-wasm/src/lib.rs, site/static/app.js, crates/star-paws-wasm/src/audio.rs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/sap-tutorials/star-paws/blob/main/README.md
+  path: README.md
+  blob_sha: a5d874701946bef4cc7d259caa1872bdbd9beb15
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: 6b62b99833eb41f943ecd0356160321bc604b297
+  retrieved: true
+- type: manifest
+  path: bins/star-paws-btp/Cargo.toml
+  blob_sha: 65a8e1628cee3757d23180919d3ae9e01129de7f
+  retrieved: true
+- type: manifest
+  path: crates/star-paws-wasm/Cargo.toml
+  blob_sha: 411d13ff26adb08703c85fd6b74458be600f7fc5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 234548
+    Python: 97738
+    JavaScript: 20436
+    CSS: 14543
+    HTML: 10509
+    Shell: 3443
+    PowerShell: 2232
+- type: Git tree
+  status: captured
+  sha: 1298e8c0a2446cbd8a5fd144c932d5e0df0e6d20
+  truncated: false
+- type: source_file
+  path: bins/star-paws-btp/src/main.rs
+  blob_sha: 3f0ed48c112c207fffff44057dfea80b708c93c7
+  retrieved: true
+- type: source_file
+  path: crates/star-paws-wasm/src/lib.rs
+  blob_sha: 69be314e672b2d594cbfbfdf53a9b9241cac0406
+  retrieved: true
+- type: source_file
+  path: site/static/app.js
+  blob_sha: 7b86b116ba03d83e9f2b90d7e03ef4ab9e375243
+  retrieved: true
+- type: source_file
+  path: crates/star-paws-wasm/src/audio.rs
+  blob_sha: 8f40a50a8d6fa5945b48603ba8a740eef7678380
+  retrieved: true

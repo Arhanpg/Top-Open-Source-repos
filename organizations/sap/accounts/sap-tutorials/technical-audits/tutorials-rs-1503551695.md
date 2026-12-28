@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T11:04:46+00:00
+- Generated: 2026-12-28T10:23:06+00:00
 
 ## Project purpose
 
@@ -22,9 +22,9 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Rust, Shell
+- Languages: Rust, JavaScript, Shell
 - Frameworks/libraries: Unknown / not established
-- Dependency names: async-trait, axum, base64, bytes, chrono, clap, flate2, http-body-util, rayon, regex, reqwest, sap-btp-credstore, sap-btp-destination, sap-btp-env, sap-btp-observability, sap-btp-xssec, sap-hdbhelper-pool, serde, serde_json, thiserror, tokio, tower, tracing, tutorials-catalog-html, tutorials-cds-highlight, tutorials-images, tutorials-mcp-db, tutorials-naming, tutorials-parser, tutorials-publish-db, tutorials-renderer, tutorials-rules-vr, tutorials-sage-db, tutorials-shell, tutorials-step-slicer, tutorials-webhook, url, wiremock
+- Dependency names: async-trait, axum, base64, bytes, chrono, clap, flate2, futures, http-body-util, rayon, regex, reqwest, sap-btp-credstore, sap-btp-destination, sap-btp-env, sap-btp-observability, sap-btp-xssec, sap-hdbhelper-pool, serde, serde_json, thiserror, tokio, tower, tracing, tutorials-catalog-html, tutorials-cds-highlight, tutorials-images, tutorials-mcp-db, tutorials-naming, tutorials-parser, tutorials-publish-db, tutorials-renderer, tutorials-rules-vr, tutorials-sage-db, tutorials-shell, tutorials-step-slicer, tutorials-webhook, url, wiremock
 - Build/package tools: Cargo manifest
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Cargo.toml, bins/tutorials-highlight-cds/Cargo.toml, bins/tutorials-lint-cli/Cargo.toml, bins/tutorials-mcp-rs/Cargo.toml, bins/tutorials-publisher-rs/Cargo.toml, bins/tutorials-sage-rs/Cargo.toml
 - Sampled source files: bins/tutorials-highlight-cds/src/lib.rs, bins/tutorials-highlight-cds/src/main.rs, bins/tutorials-lint-cli/src/lib.rs, bins/tutorials-lint-cli/src/main.rs
 - Git tree state: captured
-- Evidence fingerprint: 47bec8e34c6b0ad5ff1f385cff1fac4d2bffac6cfc6396254f2a31e62b08cd02
+- Evidence fingerprint: d0d12a5b53731cf0384812c891d91917e8fffd612d28784c3134ffe9d058305e
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T22:11:31+00:00
+- Generated: 2026-12-28T10:23:59+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: cdklabscdkconstructconnectdatalake/go.mod
 - Sampled source files: cdklabscdkconstructconnectdatalake/main.go, cdklabscdkconstructconnectdatalake/DataLakeAccess.go, cdklabscdkconstructconnectdatalake/DataLakeAccess__checks.go, cdklabscdkconstructconnectdatalake/DataLakeAccess__no_checks.go
 - Git tree state: captured
-- Evidence fingerprint: 71778ff2e6fa39bd53ce5a5b69b1c3dfee8e9f92d2ea90b8c0441cd505ece2e8
+- Evidence fingerprint: 43917b944b4fcc09e99d9892114311c08826e861dabe631da420f0b24a471355
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T22:23:55+00:00
+- Generated: 2026-12-28T10:25:47+00:00
 
 ## Project purpose
 
@@ -61,7 +61,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: ext/lsm1/Makefile
 - Sampled source files: src/alter.c, src/analyze.c, src/attach.c, src/auth.c
 - Git tree state: captured
-- Evidence fingerprint: 4b9dcba62047e50f73c299b70865b6fd17819fa849ba8161f5f399584fbdf209
+- Evidence fingerprint: 83940041b24f48bdf2a6148c88a882d1a98e402e1e515fb9e54795321352372b
 
 ## Unverified / unknown
 

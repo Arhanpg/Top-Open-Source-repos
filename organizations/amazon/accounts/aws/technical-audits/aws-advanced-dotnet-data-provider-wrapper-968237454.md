@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T10:59:42+00:00
+- Generated: 2026-12-28T10:15:45+00:00
 
 ## Project purpose
 
@@ -53,7 +53,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: Aws
 - Manifests: test/integration/host/build.gradle.kts
 - Sampled source files: AwsWrapperDataProvider.Benchmarks/src/ConnectionPluginManagerBenchmarks.cs, AwsWrapperDataProvider.Benchmarks/src/Mocks/BenchmarkPlugin.cs, AwsWrapperDataProvider.Benchmarks/src/Mocks/BenchmarkPluginFactory.cs, AwsWrapperDataProvider.Benchmarks/src/Mocks/MockConnection.cs
 - Git tree state: captured
-- Evidence fingerprint: 8bea39b8e5143f37f56bb64445992360abaeefa818eba5eea1188f42fd1c92f0
+- Evidence fingerprint: c7d5e03bdaadde44e4291fdd3d2480946bfe95ee4c12f4be3abca94942a13f42
 
 ## Unverified / unknown
 

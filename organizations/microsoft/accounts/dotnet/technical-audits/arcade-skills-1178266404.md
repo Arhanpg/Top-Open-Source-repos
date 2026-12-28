@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T11:00:36+00:00
+- Generated: 2026-12-28T10:05:29+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: workflows/pr-docs-check/scripts/Lib/AuthorBody.cs, workflows/pr-docs-check/scripts/Lib/CliArgs.cs, workflows/pr-docs-check/scripts/Lib/Config.cs, workflows/pr-docs-check/scripts/Lib/FindExistingDraft.cs
 - Git tree state: captured
-- Evidence fingerprint: d8672bf4061eed6b846885ee427112c22485511e442d796d8c1ec79f235d06cf
+- Evidence fingerprint: ea18cba5e7b2294d7c1e7eec489f1867762d2bdc04022f167fa415dcd3e1dfe6
 
 ## Unverified / unknown
 

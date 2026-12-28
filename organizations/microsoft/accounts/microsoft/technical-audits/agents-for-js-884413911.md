@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T22:35:06+00:00
+- Generated: 2026-12-28T10:22:08+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, samples/package.json, packages/agents-activity/package.json, packages/agents-copilotstudio-client/package.json, packages/agents-hosting-dialogs/package.json, packages/agents-hosting-directline-namedpipes/package.json
 - Sampled source files: packages/agents-activity/src/index.ts, packages/agents-copilotstudio-client/src/index.ts, packages/agents-copilotstudio-client/src/observability/index.ts, packages/agents-hosting-dialogs/src/choices/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 19ea26b30c2094a7062d234eaca95b1af913b2810aef015965e6834843bc6d40
+- Evidence fingerprint: 6b1a85276b31312bef1c95f8a908dd8d70b9dff58ef915f65537e8fd3ea336fa
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T01:33:31+00:00
+- Generated: 2026-12-28T10:17:26+00:00
 
 ## Project purpose
 
@@ -53,7 +53,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, go.mod, Makefile, hack/ci/Makefile
 - Sampled source files: cmd/main.go, pkg/env/config.go, pkg/env/config_test.go, pkg/events/events.go
 - Git tree state: captured
-- Evidence fingerprint: 85b60a2d6bca4b53434be736abcaf1e8d7551c8d79d1c19fd02c49118e14f892
+- Evidence fingerprint: ee400d7c2024d0bfc65466f30261e6974a90edb5d4e2baf7c0bda9b11da4ac71
 
 ## Unverified / unknown
 

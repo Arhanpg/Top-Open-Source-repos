@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T01:00:59+00:00
+- Generated: 2026-12-28T10:13:01+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Gemfile
 - Sampled source files: lib/active_job/queue_adapters/sqs_adapter.rb, lib/active_job/queue_adapters/sqs_adapter/params.rb, lib/active_job/queue_adapters/sqs_async_adapter.rb, lib/aws-activejob-sqs.rb
 - Git tree state: captured
-- Evidence fingerprint: 7672c5f173286e473a78d8ccf710d52a8343000a7bf4b4b6a646d7d2ebf111fa
+- Evidence fingerprint: 98fea23ddde52a50a67321908764cffefc790a3f4d77d2503e9fc5fa42b97d28
 
 ## Unverified / unknown
 
