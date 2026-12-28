@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T04:03:41+00:00
+- Generated: 2026-12-28T03:25:39+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, go.mod, test/jquery_example/Dockerfile, test/jquery_example/go.mod, test/large_list_check/go.mod
 - Sampled source files: main.go, cmd/check.go, cmd/check_test.go, cmd/config_test.go
 - Git tree state: captured
-- Evidence fingerprint: 4de1ae8ede876eb3041255a6b6ad57a9986830c3cb059da592e13ee8267fddf3
+- Evidence fingerprint: 68a66dd47af2d4e7e853c4cd1a6fd8b9cd74ad22d03107cfa461fab40164d1c4
 
 ## Unverified / unknown
 

@@ -6,8 +6,8 @@
 - Repository: [aws-samples/aurora-dsql-loader](https://github.com/aws-samples/aurora-dsql-loader)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/aurora-dsql-loader/blob/main/README.md)
-- README blob SHA: 3f6f497f1874b306a513fe019ec9538de0ef965b
-- README bytes captured: 17872
+- README blob SHA: 78f77209029456f0aefd0944596816bb469f09f8
+- README bytes captured: 17874
 - README truncated at capture limit: False
 - Repository ID: 873903856
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T01:56:02+00:00
+- Captured: 2026-12-28T01:17:09+00:00
 
 ### Short excerpt (up to 300 words)
 
-> **Download pre-built binary:** Latest **Rust**: 1.85 or later
+> **Download pre-built binary:** Latest **Rust**: 1.94.1 or later
 
 ### README headings
 
@@ -72,7 +72,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Technology and requirements: Requirements
 
-> **Rust**: 1.85 or later
+> **Rust**: 1.94.1 or later
 
 ## GitHub language statistics
 
@@ -100,7 +100,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 9
 - Forks at capture: 6
 - Last updated: 2026-10-14T20:52:13Z
-- Last pushed: 2026-12-16T18:18:05Z
+- Last pushed: 2026-12-25T17:23:20Z
 - Topics: Not supplied
 
 ## Required manual review

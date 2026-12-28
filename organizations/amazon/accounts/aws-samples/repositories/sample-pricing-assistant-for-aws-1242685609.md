@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T10:26:14+00:00
+- Captured: 2026-12-28T00:17:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -117,7 +117,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 0
 - Last updated: 2026-11-28T11:42:49Z
-- Last pushed: 2026-12-05T00:50:34Z
+- Last pushed: 2026-12-25T16:16:03Z
 - Topics: amazon-bedrock, aws, aws-pricing, aws-samples, claude, cloudformation, cloudfront, codepipeline, cost-estimation, ecs-fargate, finops, generative-ai, gitops, llm, sample
 
 ## Required manual review

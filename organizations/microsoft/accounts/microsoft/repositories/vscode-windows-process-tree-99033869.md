@@ -6,8 +6,8 @@
 - Repository: [microsoft/vscode-windows-process-tree](https://github.com/microsoft/vscode-windows-process-tree)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/vscode-windows-process-tree/blob/main/README.md)
-- README blob SHA: 3b2d7b6c031cbc81a587821bb247840a3ccb1ffa
-- README bytes captured: 3391
+- README blob SHA: b9d49777a29d9b1a9816520e1b388ca2ee7e5307
+- README bytes captured: 4189
 - README truncated at capture limit: False
 - Repository ID: 99033869
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T04:49:36+00:00
+- Captured: 2026-12-28T01:43:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -33,6 +33,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - @vscode/windows-process-tree
 - Usage
+- Owner-only ACLs
 - Why a native node module?
 - Contributing
 
@@ -50,10 +51,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 30,491 |
-| C++ | 14,965 |
-| Python | 1,124 |
-| C | 766 |
+| TypeScript | 40,039 |
+| C++ | 26,846 |
+| Python | 1,499 |
+| C | 1,274 |
 
 ## Build and dependency manifest paths
 
@@ -73,7 +74,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 96
 - Forks at capture: 31
 - Last updated: 2026-11-05T17:53:38Z
-- Last pushed: 2026-12-11T23:23:12Z
+- Last pushed: 2026-12-25T23:23:15Z
 - Topics: Not supplied
 
 ## Required manual review

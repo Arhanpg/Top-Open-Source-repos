@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T20:12:06+00:00
+- Captured: 2026-12-28T02:45:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- go.mod (capture: captured) — dependency clues: github.com/Azure/azure-sdk-for-go/sdk/azcore, github.com/Azure/azure-sdk-for-go/sdk/azidentity, github.com/Azure/azure-sdk-for-go/sdk/internal, github.com/AzureAD/microsoft-authentication-library-for-go, github.com/golang-jwt/jwt/v5, github.com/google/uuid, github.com/kylelemons/godebug, github.com/pkg/browser, github.com/stretchr/testify, go.yaml.in/yaml/v3, golang.org/x/crypto, golang.org/x/net, golang.org/x/sync, golang.org/x/sys, golang.org/x/text
+- go.mod (capture: captured) — dependency clues: github.com/Azure/azure-sdk-for-go/sdk/azcore, github.com/Azure/azure-sdk-for-go/sdk/azidentity, github.com/Azure/azure-sdk-for-go/sdk/internal, github.com/AzureAD/microsoft-authentication-library-for-go, github.com/golang-jwt/jwt/v5, github.com/google/uuid, github.com/kylelemons/godebug, github.com/pkg/browser, github.com/stretchr/testify, go.yaml.in/yaml/v3, golang.org/x/crypto, golang.org/x/sync, golang.org/x/sys
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -96,9 +96,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 20
-- Forks at capture: 7
+- Forks at capture: 8
 - Last updated: 2026-11-10T14:54:07Z
-- Last pushed: 2026-12-11T02:02:38Z
+- Last pushed: 2026-12-20T12:38:44Z
 - Topics: api-client, fabric, go, golang, microsoft-fabric, sdk, sdk-go
 
 ## Required manual review

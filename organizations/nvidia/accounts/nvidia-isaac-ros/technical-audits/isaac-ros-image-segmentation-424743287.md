@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T21:19:37+00:00
+- Generated: 2026-12-28T03:33:16+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_image_segmentation/blob/main/README.md
-- README SHA: 802d0037369bb98f57e05f597ef3d1923fb3acf1
+- README SHA: ef88ebc8f13708a0d11471f4656a85d3c4ffabde
 - Manifests: isaac_ros_peoplesemseg_models_install/CMakeLists.txt, isaac_ros_segformer/CMakeLists.txt, isaac_ros_segment_anything/CMakeLists.txt, isaac_ros_segment_anything2/CMakeLists.txt, isaac_ros_segment_anything2_interfaces/CMakeLists.txt, isaac_ros_unet/CMakeLists.txt
 - Sampled source files: isaac_ros_segment_anything/src/segment_anything_data_encoder_node.cpp, isaac_ros_segment_anything/src/segment_anything_decoder_node.cpp, isaac_ros_segment_anything/src/segment_anything_dummy_mask_publisher_node.cpp, isaac_ros_segment_anything/src/segment_anything_point_triggered_node.cpp
 - Git tree state: captured
-- Evidence fingerprint: bdba8b2adf1e612446aa59dead1b96863547f8c265cc42cb3ec5d9f99e4f55ce
+- Evidence fingerprint: 15623fcd42f47fd1f9c7a3d67489a9bcd655592400566fe07e98d0aedf6ba0e0
 
 ## Unverified / unknown
 

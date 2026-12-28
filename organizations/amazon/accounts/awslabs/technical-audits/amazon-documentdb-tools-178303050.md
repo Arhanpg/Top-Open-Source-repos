@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T04:04:45+00:00
+- Generated: 2026-12-28T03:26:28+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: global-clusters-automation/requirements.txt, index-tool/Dockerfile, index-tool/requirements.txt, developer/amazon-documentdb-python-client/pyproject.toml, migration/data-differ/requirements.txt, migration/dms_buddy/requirements.txt
 - Sampled source files: migration/cosmos-db-migration-utility/src/configure/main.py, migration/cosmos-db-migration-utility/src/migrator-app/main.py, performance/prism/app.py, developer/amazon-documentdb-python-client/src/docdb/__init__.py
 - Git tree state: captured
-- Evidence fingerprint: 3f38d9879c118ede73f7ad29e5cd600944f42bb21ec2513b53c18f2fa67ff033
+- Evidence fingerprint: 4dedc11c69ac8513eb2e6409fb8acc7e82fabce610b449bf6c6865896ef7c70c
 
 ## Unverified / unknown
 

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T06:31:33+00:00
+- Captured: 2026-12-28T01:59:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,9 +73,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 2
-- Forks at capture: 1
+- Forks at capture: 2
 - Last updated: 2026-12-09T08:09:04Z
-- Last pushed: 2026-12-11T07:42:09Z
+- Last pushed: 2026-12-23T05:30:06Z
 - Topics: acp, agents, amplifier, mcp, minecraft
 
 ## Required manual review

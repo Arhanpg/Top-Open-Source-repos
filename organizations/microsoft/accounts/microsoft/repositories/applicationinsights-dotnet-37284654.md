@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T10:24:53+00:00
+- Captured: 2026-12-28T02:06:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -79,10 +79,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 614
-- Forks at capture: 302
-- Last updated: 2026-12-12T06:19:27Z
-- Last pushed: 2026-12-18T21:27:49Z
+- Stars at capture: 613
+- Forks at capture: 303
+- Last updated: 2026-12-25T06:39:19Z
+- Last pushed: 2026-12-21T18:32:13Z
 - Topics: application-insights, azure, distributed-tracing, logging, monitoring, observability, sdk, telemetry
 
 ## Required manual review

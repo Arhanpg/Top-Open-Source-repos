@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-strands-agents-hands-on-workshop](https://github.com/aws-samples/sample-strands-agents-hands-on-workshop)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-strands-agents-hands-on-workshop/blob/main/README.md)
-- README blob SHA: 0cad3fbeefd6e5db2a91c29e30d189f6df3377f9
-- README bytes captured: 11340
+- README blob SHA: d1009a8689b824a284f6354a8759b5972ecf1cdc
+- README bytes captured: 11347
 - README truncated at capture limit: False
 - Repository ID: 1258835798
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T07:33:47+00:00
+- Captured: 2026-12-28T00:48:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -100,10 +100,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 38
-- Forks at capture: 26
-- Last updated: 2026-12-04T18:43:08Z
-- Last pushed: 2026-11-11T23:31:06Z
+- Stars at capture: 39
+- Forks at capture: 28
+- Last updated: 2026-12-17T13:39:36Z
+- Last pushed: 2026-12-21T22:41:11Z
 - Topics: agentcore, agentcore-runtime, amazon-bedrock, aws, strands-agent-sdk, strands-agents
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [microsoft/vscode-remote-try-rust](https://github.com/microsoft/vscode-remote-try-rust)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/vscode-remote-try-rust/blob/main/README.md)
-- README blob SHA: 5209183f491d4c86994229f3e031043e231985b1
-- README bytes captured: 6264
+- README blob SHA: 84ae6f7743697529b424d6638c8951c9f855bb19
+- README bytes captured: 6288
 - README truncated at capture limit: False
 - Repository ID: 182420765
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T18:17:51+00:00
+- Captured: 2026-12-28T01:40:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -71,10 +71,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 340
-- Forks at capture: 171
-- Last updated: 2026-12-03T03:27:46Z
-- Last pushed: 2026-10-10T15:09:37Z
+- Stars at capture: 342
+- Forks at capture: 172
+- Last updated: 2026-12-18T06:43:58Z
+- Last pushed: 2026-12-26T10:05:09Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-21T10:46:45+00:00'
-evidence_fingerprint: 3401bf228bafd642bf62cbd73d94c09b33c8377b94e1d06541eb052f8d8e66b1
+generated_at: '2026-12-28T03:36:20+00:00'
+evidence_fingerprint: f4e0892e040211f1f491cb675776a320b628160d2c13f5d30b5342aa955e492c
 repository_metadata:
   company: SAP
   account: kyma-project
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-20T03:12:40Z'
+  pushed_at: '2026-12-25T15:28:05Z'
   stars: 7
   readme_url: https://github.com/kyma-project/kyma-companion/blob/main/README.md
   readme_path: README.md
@@ -25,14 +25,13 @@ repository_metadata:
   - doc_indexer/Dockerfile
   - doc_indexer/pyproject.toml
   - tests/blackbox/pyproject.toml
-  - scripts/python/wait-for-commit-check/requirements.txt
   source_files_inspected:
   - doc_indexer/src/main.py
   - src/conversation_segmentation/main.py
   - src/main.py
   repository_tree:
     status: captured
-    sha: 083dcce7ef88bc4732a90035a8fbcf652777c6f3
+    sha: 910b865c20db4af9cec3c85b75cd690cd330d894
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -73,7 +72,6 @@ analysis:
     build_and_package_tools:
     - Docker build configuration
     - Python project manifest
-    - pip requirements file
     runtimes: []
     databases_and_storage: []
     infrastructure: []
@@ -112,18 +110,14 @@ evidence_sources:
   path: tests/blackbox/pyproject.toml
   blob_sha: cd7f71a79b7be2e0adde4df7573b77b66dd5f457
   retrieved: true
-- type: manifest
-  path: scripts/python/wait-for-commit-check/requirements.txt
-  blob_sha: 480d0c4bbf83d5592bb40e502c798014992d7dba
-  retrieved: true
 - type: GitHub Languages API
   values:
-    Python: 1440080
+    Python: 1454870
     Dockerfile: 55609
     Shell: 41847
 - type: Git tree
   status: captured
-  sha: 083dcce7ef88bc4732a90035a8fbcf652777c6f3
+  sha: 910b865c20db4af9cec3c85b75cd690cd330d894
   truncated: false
 - type: source_file
   path: doc_indexer/src/main.py

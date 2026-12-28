@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T11:04:36+00:00
+- Generated: 2026-12-28T03:39:23+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/SAP-samples/lifecycle-operations-for-joule-studio/blob/main/README.md
-- README SHA: 2de2d11925d15b9336cf30b0f113c3cb2463f0e8
+- README SHA: 5bbf3e51423a407372973867fa5de36a2fd8c10c
 - Manifests: none
 - Sampled source files: bitbucket/.bitbucket/scripts/fetch.py, github-oidc/actions/token-fetch/fetch.py, github/actions/token-fetch/fetch.py, gitlab/scripts/fetch.py
 - Git tree state: captured
-- Evidence fingerprint: 2c41f536a55aa73004745f34fe2940ea4ac54902109db9e6501a88f7f6aa9d76
+- Evidence fingerprint: b99c15a8ed7f6601f761640f501d2936b7f3b6c5289ff59f3a6ac5e5c1fb7bf2
 
 ## Unverified / unknown
 

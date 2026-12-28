@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T19:00:16+00:00
+- Captured: 2026-12-28T02:15:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,9 +59,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 17,208,632 |
-| PowerShell | 5,803,923 |
-| JavaScript | 377,821 |
+| TypeScript | 15,502,827 |
+| PowerShell | 3,977,096 |
+| JavaScript | 385,281 |
 | C# | 179,911 |
 | HTML | 96,477 |
 | CSS | 11,340 |
@@ -81,7 +81,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - .github/workflows/package.json (capture: captured)
 - _generated/AzureCLIV1/package.json (capture: captured) — dependency clues: @types/mocha, @types/node, @types/q, azure-devops-node-api, azure-pipelines-task-lib, typescript
 - _generated/AzureCLIV1_Node24/package.json (capture: captured) — dependency clues: @types/mocha, @types/node, @types/q, azure-devops-node-api, azure-pipelines-task-lib, typescript
-- _generated/AzureCLIV2/package.json (capture: captured) — dependency clues: @types/mocha, @types/node, @types/q, azure-devops-node-api, azure-pipelines-task-lib, azure-pipelines-tasks-args-sanitizer, azure-pipelines-tasks-artifacts-common, azure-pipelines-tasks-azure-arm-rest, azure-pipelines-tasks-utility-common, typescript
+- _generated/BashV3/package.json (capture: captured) — dependency clues: @tsconfig/node10, @types/mocha, @types/node, azure-pipelines-task-lib, azure-pipelines-tasks-utility-common, typescript, uuid
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -93,9 +93,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 3660
-- Forks at capture: 2699
+- Forks at capture: 2702
 - Last updated: 2026-12-17T02:11:50Z
-- Last pushed: 2026-12-19T13:26:08Z
+- Last pushed: 2026-12-26T11:07:27Z
 - Topics: Not supplied
 
 ## Required manual review

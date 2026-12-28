@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T10:15:27+00:00
+- Captured: 2026-12-28T01:47:54+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -102,10 +102,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1041
-- Forks at capture: 344
-- Last updated: 2026-12-18T21:05:27Z
-- Last pushed: 2026-12-17T18:42:35Z
+- Stars at capture: 1040
+- Forks at capture: 345
+- Last updated: 2026-12-26T11:58:58Z
+- Last pushed: 2026-12-23T00:03:32Z
 - Topics: cpp, csharp, samples, window-11, windows, windows-10, windowsappsdk, winui
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T22:41:14+00:00
+- Generated: 2026-12-28T03:15:32+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_deploy/blob/main/README.md
-- README SHA: febfd380977a6c8907d278d71d60063d5f2be358
-- Manifests: isaac_ros_deploy/CMakeLists.txt, isaac_deploy/isaac_deploy_core/CMakeLists.txt, isaac_deploy/isaac_ros_deploy_bringup/CMakeLists.txt, isaac_deploy/isaac_ros_deploy_converters/CMakeLists.txt, isaac_deploy/isaac_ros_deploy_interfaces/CMakeLists.txt, isaac_deploy/isaac_ros_deploy_isaac_sim_extension/setup.py
+- README SHA: e2bf8304c334a1c508e3e6e450afdf650c178b28
+- Manifests: isaac_ros_deploy/CMakeLists.txt, isaac_deploy/isaac_deploy_core/CMakeLists.txt, isaac_deploy/isaac_ros_deploy_bringup/CMakeLists.txt, isaac_deploy/isaac_ros_deploy_converter_test_plugins/CMakeLists.txt, isaac_deploy/isaac_ros_deploy_converters/CMakeLists.txt, isaac_deploy/isaac_ros_deploy_converters_core/CMakeLists.txt
 - Sampled source files: isaac_deploy/isaac_deploy_core/core/error.hpp, isaac_deploy/isaac_deploy_core/core/tensor_utils.cpp, isaac_deploy/isaac_deploy_core/core/tensor_utils.hpp, isaac_deploy/isaac_deploy_core/core/tensor_utils_test.cpp
 - Git tree state: captured
-- Evidence fingerprint: 6ee5d5646cae9c7cfbfd58fcf806b0f1c68d83b6229d14155257b5b73ef94e48
+- Evidence fingerprint: 6e1427bbcc103c0fb1deef946448adf3d7466f534b721528c4864137e9aec4f5
 
 ## Unverified / unknown
 

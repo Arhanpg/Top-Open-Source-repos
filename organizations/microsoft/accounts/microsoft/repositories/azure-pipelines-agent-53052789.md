@@ -6,8 +6,8 @@
 - Repository: [microsoft/azure-pipelines-agent](https://github.com/microsoft/azure-pipelines-agent)
 - Default branch: master
 - README: [Open upstream README](https://github.com/microsoft/azure-pipelines-agent/blob/master/README.md)
-- README blob SHA: 2c7284df92ea0bca2f80415e0c7a1458eb4a4ba0
-- README bytes captured: 5360
+- README blob SHA: cec97c58ab52e9488f667c14d5b6c8ce8587b4e4
+- README bytes captured: 5605
 - README truncated at capture limit: False
 - Repository ID: 53052789
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T18:51:16+00:00
+- Captured: 2026-12-28T02:14:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,9 +60,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 6,785,228 |
-| PowerShell | 127,081 |
-| JavaScript | 125,183 |
+| C# | 6,806,543 |
+| PowerShell | 130,831 |
+| JavaScript | 126,967 |
 | Shell | 87,155 |
 | Batchfile | 9,199 |
 | HTML | 4,543 |
@@ -88,10 +88,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1928
-- Forks at capture: 941
-- Last updated: 2026-12-16T23:25:53Z
-- Last pushed: 2026-12-19T09:02:19Z
+- Stars at capture: 1927
+- Forks at capture: 943
+- Last updated: 2026-12-24T19:12:33Z
+- Last pushed: 2026-12-25T14:34:30Z
 - Topics: Not supplied
 
 ## Required manual review

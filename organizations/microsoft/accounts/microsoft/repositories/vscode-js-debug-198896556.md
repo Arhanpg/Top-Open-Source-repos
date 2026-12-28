@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T09:57:26+00:00
+- Captured: 2026-12-28T01:26:30+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -101,9 +101,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 2001
-- Forks at capture: 396
-- Last updated: 2026-12-18T20:52:57Z
-- Last pushed: 2026-12-18T21:45:26Z
+- Forks at capture: 399
+- Last updated: 2026-12-25T02:34:48Z
+- Last pushed: 2026-12-25T19:23:28Z
 - Topics: dap, debug, hacktoberfest, vscode, vscode-extension
 
 ## Required manual review

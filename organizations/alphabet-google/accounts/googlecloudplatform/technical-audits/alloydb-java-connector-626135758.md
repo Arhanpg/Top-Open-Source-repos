@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T04:07:17+00:00
+- Generated: 2026-12-28T03:37:15+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pom.xml, alloydb-jdbc-connector/pom.xml, samples/pom.xml, samples/install-without-bom/pom.xml, samples/snapshot/pom.xml, samples/snippets/pom.xml
 - Sampled source files: alloydb-jdbc-connector/src/main/java/com/google/cloud/alloydb/AccessTokenSupplier.java, alloydb-jdbc-connector/src/main/java/com/google/cloud/alloydb/AlloyDBAdminClientFactory.java, alloydb-jdbc-connector/src/main/java/com/google/cloud/alloydb/AsyncRateLimiter.java, alloydb-jdbc-connector/src/main/java/com/google/cloud/alloydb/AuthType.java
 - Git tree state: captured
-- Evidence fingerprint: 347eb2625bf3983ef4693b43d1258d03fd4eb281423ee81945dac7743da5e69f
+- Evidence fingerprint: f9679398faef618d230ec037fd97d2f199b9977cb4d20529e3ede44b5c86dbed
 
 ## Unverified / unknown
 

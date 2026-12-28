@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T09:35:02+00:00
+- Captured: 2026-12-28T00:32:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,7 +75,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Scala | 7,480,952 |
-| Python | 2,500,663 |
+| Python | 2,518,612 |
 | JavaScript | 125,724 |
 | Shell | 58,353 |
 | Dockerfile | 29,320 |
@@ -103,10 +103,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 5264
-- Forks at capture: 877
-- Last updated: 2026-12-18T15:55:01Z
-- Last pushed: 2026-12-19T22:24:54Z
+- Stars at capture: 5266
+- Forks at capture: 876
+- Last updated: 2026-12-24T08:59:41Z
+- Last pushed: 2026-12-24T02:52:44Z
 - Topics: ai, apache-spark, azure, big-data, cognitive-services, data-science, databricks, deep-learning, http, lightgbm, machine-learning, microsoft, ml, model-deployment, onnx, opencv, pyspark, scala, spark, synapse
 
 ## Required manual review

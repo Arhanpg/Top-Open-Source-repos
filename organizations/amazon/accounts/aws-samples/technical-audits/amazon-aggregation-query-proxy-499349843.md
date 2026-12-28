@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-27T08:01:12+00:00
+- Generated: 2026-12-28T03:17:15+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Java, Python, Dockerfile, Shell
 - Frameworks/libraries: Unknown / not established
 - Dependency names: amazon-aggregation-query-proxy, aws-sigv4-auth-cassandra-java-driver-plugin, bom, boto3, commons-lang3, dropwizard-auth, dropwizard-bom, dropwizard-core, dropwizard-dependencies, dropwizard-testing, duckdb_jdbc, dynamodb, jackson-databind, java-driver-core, junit-jupiter, kotlin-bom, kotlin-stdlib, locust, maven-compiler-plugin, maven-enforcer-plugin, maven-jar-plugin, maven-shade-plugin, maven-surefire-plugin, partiql-lang, query-app, unirest-java
 - Build/package tools: Docker build configuration, Maven project manifest, pip requirements file
@@ -57,7 +57,7 @@ No setup information established.
 - Manifests: pom.xml, build-script/Dockerfile, query-app/pom.xml, query-app/src/test/locust/ddb/requirements.txt
 - Sampled source files: query-app/src/main/java/com/aws/aqp/api/AqpExceptionMappers.java, query-app/src/main/java/com/aws/aqp/api/PingResource.java, query-app/src/main/java/com/aws/aqp/api/QueryRequest.java, query-app/src/main/java/com/aws/aqp/api/QueryRESTController.java
 - Git tree state: captured
-- Evidence fingerprint: 444a2b51ca0bed827cbddd19d3813c6f920294b26bdfc8d4b551686d3041cacb
+- Evidence fingerprint: c5480e69056eb27c4932d29bd3efde9b40ba99ef62a38497dae78033259100c7
 
 ## Unverified / unknown
 

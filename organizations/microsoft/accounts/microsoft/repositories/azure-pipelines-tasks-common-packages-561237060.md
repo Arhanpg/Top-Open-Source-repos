@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T19:02:28+00:00
+- Captured: 2026-12-28T02:15:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,7 +50,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 2,190,917 |
+| TypeScript | 2,212,138 |
 | PowerShell | 108,747 |
 | JavaScript | 40,317 |
 | C# | 3,157 |
@@ -63,7 +63,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Tests/package.json (capture: captured) — dependency clues: @types/mocha, @types/node, q, typescript
 - common-npm-packages/artifacts-common/package.json (capture: captured) — dependency clues: @types/fs-extra, @types/mocha, @types/node, @types/node-fetch, azure-devops-node-api, azure-pipelines-task-lib, fs-extra, node-fetch, semver, typescript
 - common-npm-packages/az-blobstorage-provider/package.json (capture: captured) — dependency clues: @azure/identity, @azure/storage-blob, @types/node, artifact-engine, azure-pipelines-task-lib, globalthis, q, typescript
-- common-npm-packages/azure-arm-rest/package.json (capture: captured) — dependency clues: @azure/identity, @types/jsonwebtoken, @types/mocha, @types/node, @types/q, async-mutex, azure-devops-node-api, azure-pipelines-task-lib, https-proxy-agent, jsonwebtoken, msalv1, msalv2, msalv3, nock, node-fetch, q, shelljs, typed-rest-client, typescript, xml2js
+- common-npm-packages/azure-arm-rest/package.json (capture: captured) — dependency clues: @azure/identity, @azure/msal-node, @types/jsonwebtoken, @types/mocha, @types/node, @types/q, async-mutex, azure-devops-node-api, azure-pipelines-task-lib, https-proxy-agent, jsonwebtoken, nock, node-fetch, q, shelljs, typed-rest-client, typescript, xml2js
 - common-npm-packages/azurermdeploycommon/package.json (capture: captured) — dependency clues: @types/mocha, @types/node, @types/q, archiver, azure-pipelines-task-lib, jsonwebtoken, ltx, node-stream-zip, q, typed-rest-client, typescript, uuid, winreg, xml2js
 
 - Manifest scan truncated by GitHub: False
@@ -76,9 +76,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 41
-- Forks at capture: 59
+- Forks at capture: 60
 - Last updated: 2026-12-15T08:12:05Z
-- Last pushed: 2026-12-18T14:18:57Z
+- Last pushed: 2026-12-25T14:30:35Z
 - Topics: Not supplied
 
 ## Required manual review

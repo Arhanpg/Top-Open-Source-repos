@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T07:54:31+00:00
+- Captured: 2026-12-28T01:21:54+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -108,7 +108,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 26
 - Forks at capture: 11
 - Last updated: 2026-07-21T23:48:06Z
-- Last pushed: 2026-11-25T19:17:09Z
+- Last pushed: 2026-12-22T01:27:05Z
 - Topics: do-framework, eks, hyperpod, model, sagemaker, slurm, training
 
 ## Required manual review

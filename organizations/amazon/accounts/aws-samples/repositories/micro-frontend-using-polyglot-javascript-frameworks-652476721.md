@@ -6,8 +6,8 @@
 - Repository: [aws-samples/micro-frontend-using-polyglot-javascript-frameworks](https://github.com/aws-samples/micro-frontend-using-polyglot-javascript-frameworks)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/micro-frontend-using-polyglot-javascript-frameworks/blob/main/README.md)
-- README blob SHA: e5b2c7dce9967f02c964677fe7afbb1f60435f27
-- README bytes captured: 11167
+- README blob SHA: 29b73e60ce765062e322daea66c8985d3a7ff51a
+- README bytes captured: 13022
 - README truncated at capture limit: False
 - Repository ID: 652476721
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T02:45:09+00:00
+- Captured: 2026-12-28T01:41:06+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,21 +88,21 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 31,688 |
-| JavaScript | 6,898 |
-| HTML | 1,925 |
-| CSS | 1,293 |
-| SCSS | 265 |
+| TypeScript | 48,240 |
+| JavaScript | 21,402 |
+| HTML | 1,679 |
+| CSS | 1,289 |
+| SCSS | 450 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- angular-charts-app/package.json (capture: captured) — dependency clues: @angular-architects/module-federation, @angular-devkit/build-angular, @angular/animations, @angular/cli, @angular/common, @angular/compiler, @angular/compiler-cli, @angular/core, @angular/forms, @angular/platform-browser, @angular/platform-browser-dynamic, @angular/router, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, echarts, eslint, eslint-plugin-import, kill-port, ngx-build-plus, ngx-echarts
-- backend/package.json (capture: captured) — dependency clues: @types/node, @types/prettier, aws-cdk, aws-cdk-lib, constructs, esbuild, eslint, eslint-config-semistandard, eslint-config-standard, eslint-plugin-import, eslint-plugin-n, eslint-plugin-promise, source-map-support, ts-node, typescript
-- react-charts-data-app/package.json (capture: captured) — dependency clues: @fortawesome/fontawesome-free, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, axios, brotli-webpack-plugin, compression-webpack-plugin, css-loader, eslint, eslint-plugin-import, html-webpack-plugin, kill-port, mdb-react-ui-kit, react, react-dom, react-scripts, style-loader, ts-loader, typescript, web-vitals, webpack
-- react-container-app/package.json (capture: captured) — dependency clues: @aws-amplify/ui-react, @fortawesome/fontawesome-free, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, aws-amplify, compression-webpack-plugin, copy-webpack-plugin, eslint, html-webpack-plugin, kill-port, mdb-react-ui-kit, mini-css-extract-plugin, react, react-dom, react-scripts, ts-loader, typescript, web-vitals, webpack, webpack-cli
-- backend/lambda/package.json (capture: captured) — dependency clues: @types/aws-lambda, @types/express, @types/node, aws-lambda, aws-sdk, esbuild, express, serverless-http
+- angular-charts-app/package.json (capture: captured) — dependency clues: @angular-architects/module-federation, @angular-builders/custom-webpack, @angular-devkit/build-angular, @angular/animations, @angular/cli, @angular/common, @angular/compiler, @angular/compiler-cli, @angular/core, @angular/forms, @angular/platform-browser, @angular/router, @stylistic/eslint-plugin, echarts, eslint, kill-port, ngx-echarts, rxjs, tslib, typescript
+- backend/package.json (capture: captured) — dependency clues: @eslint/js, @types/node, aws-cdk, aws-cdk-lib, constructs, esbuild, eslint, source-map-support, ts-node, typescript, typescript-eslint
+- react-charts-data-app/package.json (capture: captured) — dependency clues: @fortawesome/fontawesome-free, @stylistic/eslint-plugin, @types/react, @types/react-dom, axios, compression-webpack-plugin, css-loader, eslint, eslint-plugin-import-x, html-webpack-plugin, kill-port, mdb-react-ui-kit, react, react-dom, style-loader, ts-loader, typescript, typescript-eslint, webpack, webpack-cli
+- react-container-app/package.json (capture: captured) — dependency clues: @aws-amplify/ui-react, @fortawesome/fontawesome-free, @stylistic/eslint-plugin, @types/react, @types/react-dom, aws-amplify, compression-webpack-plugin, copy-webpack-plugin, css-loader, eslint, html-webpack-plugin, kill-port, mdb-react-ui-kit, mini-css-extract-plugin, react, react-dom, ts-loader, typescript, typescript-eslint, webpack
+- backend/lambda/package.json (capture: captured) — dependency clues: @aws-sdk/client-dynamodb, @aws-sdk/lib-dynamodb, @types/aws-lambda, @types/express, @types/node, esbuild, express, serverless-http
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -116,7 +116,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 13
 - Forks at capture: 4
 - Last updated: 2026-12-17T11:46:00Z
-- Last pushed: 2026-12-18T11:14:34Z
+- Last pushed: 2026-12-25T11:12:12Z
 - Topics: Not supplied
 
 ## Required manual review

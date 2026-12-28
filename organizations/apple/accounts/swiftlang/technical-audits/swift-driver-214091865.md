@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T10:48:37+00:00
+- Generated: 2026-12-28T03:26:51+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, Sources/CMakeLists.txt, cmake/modules/CMakeLists.txt, Sources/CSwiftScan/CMakeLists.txt, Sources/makeOptions/CMakeLists.txt, Sources/swift-build-sdk-interfaces/CMakeLists.txt
 - Sampled source files: Sources/makeOptions/main.cpp, .github/scripts/prebuild.sh, Package.swift, Sources/CSwiftScan/CSwiftScanImpl.c
 - Git tree state: captured
-- Evidence fingerprint: a73563a46402e670920a87be7643df128f21e47359195aa0e0a690373a7d5095
+- Evidence fingerprint: b4f0278864fa5d80b26aa10cc4b5d89a60224595cee1c917a4e9876e11456d97
 
 ## Unverified / unknown
 

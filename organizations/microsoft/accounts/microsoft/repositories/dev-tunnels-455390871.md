@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T22:21:40+00:00
+- Captured: 2026-12-28T02:33:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,8 +64,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | C# | 871,709 |
 | Rust | 664,375 |
 | TypeScript | 488,388 |
-| Go | 233,888 |
-| Java | 232,625 |
+| Java | 254,205 |
+| Go | 244,055 |
 | JavaScript | 30,019 |
 | PowerShell | 18,458 |
 
@@ -92,7 +92,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 7
 - Forks at capture: 4
 - Last updated: 2026-12-19T12:37:49Z
-- Last pushed: 2026-12-18T20:23:36Z
+- Last pushed: 2026-12-25T20:23:36Z
 - Topics: dev-tunnels, microsoft
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [microsoft/Generative-AI-for-beginners-dotnet](https://github.com/microsoft/Generative-AI-for-beginners-dotnet)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/Generative-AI-for-beginners-dotnet/blob/main/README.md)
-- README blob SHA: f12e5d2bece5658b48436b71bf7a38a55121a7c4
-- README bytes captured: 21113
+- README blob SHA: 558fc1ded28c6331b716e9b1dedb679956a4efc4
+- README bytes captured: 21539
 - README truncated at capture limit: False
 - Repository ID: 915016509
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T01:34:03+00:00
+- Captured: 2026-12-28T02:55:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -99,10 +99,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 3318
-- Forks at capture: 2325
-- Last updated: 2026-12-19T11:43:34Z
-- Last pushed: 2026-12-18T03:05:45Z
+- Stars at capture: 3349
+- Forks at capture: 2339
+- Last updated: 2026-12-27T06:10:36Z
+- Last pushed: 2026-12-25T03:05:25Z
 - Topics: ai, azure-ai, codespaces, github-models, semantic-kernel
 
 ## Required manual review

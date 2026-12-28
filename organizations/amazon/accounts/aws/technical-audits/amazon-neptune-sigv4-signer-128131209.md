@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-05T02:07:50+00:00
+- Generated: 2026-12-28T03:13:55+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pom.xml
 - Sampled source files: src/main/java/com/amazonaws/neptune/auth/NeptuneApacheHttpSigV4Signer.java, src/main/java/com/amazonaws/neptune/auth/NeptuneJavaHttpSigV4Signer.java, src/main/java/com/amazonaws/neptune/auth/NeptuneNettyHttpSigV4Signer.java, src/main/java/com/amazonaws/neptune/auth/NeptuneRequestMetadataSigV4Signer.java
 - Git tree state: captured
-- Evidence fingerprint: e9f01a34c0ab79a3821dc442a67f63e428606f177caaaa967e37395cd29a4cad
+- Evidence fingerprint: f614eadb31cebcedca04a3ecfde4cb8cbd3944595f8855f06121f1ac64a98678
 
 ## Unverified / unknown
 

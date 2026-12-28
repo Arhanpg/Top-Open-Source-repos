@@ -6,8 +6,8 @@
 - Repository: [Azure/terraform-azurerm-avm-res-network-privateendpoint](https://github.com/Azure/terraform-azurerm-avm-res-network-privateendpoint)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/terraform-azurerm-avm-res-network-privateendpoint/blob/main/README.md)
-- README blob SHA: c70c4bc97366c84ade91b7e0f476b7910000f6b3
-- README bytes captured: 21079
+- README blob SHA: 7a930185088c92e5e7fe0b660f3639130542d1fa
+- README bytes captured: 21494
 - README truncated at capture limit: False
 - Repository ID: 778740778
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T05:41:48+00:00
+- Captured: 2026-12-28T01:16:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -47,6 +47,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - <a name="input_enable_telemetry"></a> [enable\_telemetry](#input\_enable\_telemetry)
 - <a name="input_ignore_body_changes"></a> [ignore\_body\_changes](#input\_ignore\_body\_changes)
 - <a name="input_ip_configurations"></a> [ip\_configurations](#input\_ip\_configurations)
+- <a name="input_is_manual_connection"></a> [is\_manual\_connection](#input\_is\_manual\_connection)
 - <a name="input_lock"></a> [lock](#input\_lock)
 - <a name="input_private_dns_zone_group_name"></a> [private\_dns\_zone\_group\_name](#input\_private\_dns\_zone\_group\_name)
 - <a name="input_private_dns_zone_resource_ids"></a> [private\_dns\_zone\_resource\_ids](#input\_private\_dns\_zone\_resource\_ids)
@@ -60,7 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - Outputs
 - <a name="output_application_security_group_association_ids"></a> [application\_security\_group\_association\_ids](#output\_application\_security\_group\_association\_ids)
 - <a name="output_name"></a> [name](#output\_name)
-- <a name="output_network_interface_ids"></a> [network\_interface\_ids](#output\_network\_interface\_ids)
 
 ## README section evidence excerpts
 
@@ -84,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 43,884 |
+| HCL | 45,291 |
 
 ## Build and dependency manifest paths
 
@@ -104,7 +104,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 8
 - Forks at capture: 14
 - Last updated: 2026-11-09T15:00:39Z
-- Last pushed: 2026-12-09T23:13:30Z
+- Last pushed: 2026-12-23T15:13:00Z
 - Topics: avm, azure-verified-modules
 
 ## Required manual review

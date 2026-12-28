@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T09:47:14+00:00
+- Captured: 2026-12-28T01:07:21+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,7 +74,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 948
 - Forks at capture: 182
 - Last updated: 2026-12-19T23:01:22Z
-- Last pushed: 2026-12-19T16:31:53Z
+- Last pushed: 2026-12-22T00:04:34Z
 - Topics: dotnet, json-rpc, netstandard, rpc, stream, transport
 
 ## Required manual review

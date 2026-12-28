@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T01:43:42+00:00
+- Generated: 2026-12-28T03:36:36+00:00
 
 ## Project purpose
 
@@ -64,7 +64,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: mcp
 - Manifests: package.json, .devcontainer/Dockerfile, agent-instructions/package.json, docs/package.json, mcp-server/package.json, vscode-extension/package.json
 - Sampled source files: mcp-server/src/index.ts, bin/index.js, index.js, routes/index.js
 - Git tree state: captured
-- Evidence fingerprint: e3a1258a554bc58f9266b028ed89b7758ff754756ce542fa033ad768e3dba254
+- Evidence fingerprint: d51966cf3e852edf0c33cd8302527e7b2911cf69a342c4973843e5c06c488d6f
 
 ## Unverified / unknown
 

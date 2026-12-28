@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T09:37:36+00:00
+- Captured: 2026-12-28T00:42:09+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,10 +76,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MPL-2.0
-- Stars at capture: 131
-- Forks at capture: 37
-- Last updated: 2026-12-03T10:09:31Z
-- Last pushed: 2026-12-14T01:18:02Z
+- Stars at capture: 132
+- Forks at capture: 38
+- Last updated: 2026-12-27T03:26:46Z
+- Last pushed: 2026-12-25T18:24:28Z
 - Topics: fabric, microsoft-fabric, terraform, terraform-provider
 
 ## Required manual review

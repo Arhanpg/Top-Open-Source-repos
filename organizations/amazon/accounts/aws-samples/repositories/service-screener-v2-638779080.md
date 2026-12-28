@@ -6,8 +6,8 @@
 - Repository: [aws-samples/service-screener-v2](https://github.com/aws-samples/service-screener-v2)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/service-screener-v2/blob/main/README.md)
-- README blob SHA: c466e277b9654b16828e70e30ab5b862838f01de
-- README bytes captured: 15542
+- README blob SHA: 7691c676f8ee53929d4a053f6315d0cb901690a2
+- README bytes captured: 24154
 - README truncated at capture limit: False
 - Repository ID: 638779080
 - Evidence state: evidence captured; manual review pending
@@ -23,25 +23,28 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T01:26:51+00:00
+- Captured: 2026-12-28T01:00:22+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Service Screener is a **Enable beta features with 1. Log in to 1. Please review the See CONTRIBUTING for more
+> Service Screener is a **⚡ Concurrent Mode**: Parallel git clone https://github.com/aws-samples/service-screener-v2.git ~/service-screener-v2 The report opens in 1. Please review the See SECURITY.md and CONTRIBUTING
 
 ### README headings
 
 - Service Screener
-- 🎉 NEW: Enhanced Beta Features (v2.5.0-beta)
-- Latest Beta Features:
+- Trust and safety
+- Report UI: AWS Cloudscape Design System
 - Standard Features (Always Enabled):
 - Overview
 - How does it work?
 - How much does it cost?
 - Prerequisites
-- Why CloudFormation Permissions Are Required
 - Installing service-screener V2
 - Using Service Screener
+- Scan Groups
+- Show each group and its services
+- Scan foundation + core + data
+- Scan foundation + containers, plus Amazon S3
 - Performance Options
 - Disable Custom Pages
 - Resuming an Interrupted Scan
@@ -54,11 +57,10 @@ This is repository-owner metadata, not an independently verified technical summa
 - Combining Parameters
 - Downloading the report
 - Using the report
+- Modernize page
 - Contributing to service-screener
 - Development Guide
 - Contact
-- Security
-- License
 
 ## README section evidence excerpts
 
@@ -68,13 +70,17 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 > Service Screener is a
 
-### Features and capabilities: 🎉 NEW: Enhanced Beta Features (v2.5.0-beta)
+### Features and capabilities: Standard Features (Always Enabled):
 
-> **Enable beta features with
+> **⚡ Concurrent Mode**: Parallel
 
 ### Getting started and usage: Installing service-screener V2
 
-> 1. Log in to
+> git clone https://github.com/aws-samples/service-screener-v2.git ~/service-screener-v2
+
+### Architecture and design: Report UI: AWS Cloudscape Design System
+
+> The report opens in
 
 ### Technology and requirements: Prerequisites
 
@@ -82,7 +88,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Limitations and security: Security
 
-> See CONTRIBUTING for more
+> See SECURITY.md and CONTRIBUTING
 
 ## GitHub language statistics
 
@@ -90,21 +96,21 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 5,793,245 |
-| Shell | 748,407 |
-| JavaScript | 596,604 |
+| Python | 6,710,142 |
+| Shell | 961,634 |
+| JavaScript | 678,746 |
 | HTML | 241,010 |
 | CSS | 149,406 |
-| Dockerfile | 3,242 |
+| Dockerfile | 3,240 |
 | Batchfile | 437 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- requirements.txt (capture: captured) — dependency clues: XlsxWriter, beautifulsoup4, bleach, boto3, feedparser, hypothesis, multiprocess, netaddr, openpyxl, packaging, python-dateutil, requests, simple-term-menu
+- requirements.txt (capture: captured) — dependency clues: XlsxWriter, beautifulsoup4, bleach, boto3, botocore, feedparser, hypothesis, multiprocess, netaddr, openpyxl, packaging, python-dateutil, requests, s3transfer, simple-term-menu
 - setup.py (capture: captured)
-- cloudscape-ui/package.json (capture: captured) — dependency clues: @cloudscape-design/components, @cloudscape-design/global-styles, @testing-library/dom, @testing-library/jest-dom, @testing-library/react, @testing-library/user-event, @types/react, @types/react-dom, @vitejs/plugin-react, jsdom, react, react-dom, react-is, react-router, recharts, typescript, vite, vite-plugin-singlefile, vitest
+- cloudscape-ui/package.json (capture: captured) — dependency clues: @cloudscape-design/collection-hooks, @cloudscape-design/components, @cloudscape-design/design-tokens, @cloudscape-design/global-styles, @testing-library/dom, @testing-library/jest-dom, @testing-library/react, @testing-library/user-event, @types/react, @types/react-dom, @vitejs/plugin-react, jsdom, react, react-dom, react-is, react-router, recharts, typescript, vite, vite-plugin-singlefile
 - tests/emulator/Dockerfile (capture: captured)
 - usecases/mcp/mcp_server/requirements.txt (capture: captured) — dependency clues: mcp
 - usecases/scheduler/docker/Dockerfile (capture: captured)
@@ -120,8 +126,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 577
 - Forks at capture: 133
-- Last updated: 2026-12-13T03:00:35Z
-- Last pushed: 2026-12-16T00:15:20Z
+- Last updated: 2026-12-23T20:20:44Z
+- Last pushed: 2026-12-23T15:47:36Z
 - Topics: aws, cloudshell, cost-optimization, open-source, security, trusted-advisor, well-architected
 
 ## Required manual review

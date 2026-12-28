@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T01:49:26+00:00
+- Generated: 2026-12-28T03:38:35+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: validation/CloudAdvocateYamlModel.cs, validation/GitHubActionsConsoleLogFormatter.cs, validation/ImageService.cs, validation/Program.cs
 - Git tree state: captured
-- Evidence fingerprint: 1a34da8ac10da676c8f7f4c80f81d5247b27086c2828742e6aff8883f936f60b
+- Evidence fingerprint: 1d47eb499e1a50f7adfc5bc041e18588046791dcfa1eb7e15c18883a41dbbdf7
 
 ## Unverified / unknown
 

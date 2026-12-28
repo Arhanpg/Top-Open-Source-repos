@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T09:49:13+00:00
+- Captured: 2026-12-28T01:12:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -65,7 +65,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 4,286,558 |
+| TypeScript | 4,286,319 |
 | SCSS | 18,996 |
 | JavaScript | 9,747 |
 | Shell | 71 |
@@ -74,7 +74,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @azure/arm-appinsights, @azure/arm-appservice, @azure/arm-cosmosdb, @azure/arm-eventhub, @azure/arm-msi, @azure/arm-resourcegraph, @azure/arm-resources, @azure/arm-resources-profile-2020-09-01-hybrid, @azure/arm-servicebus, @azure/arm-sql, @azure/arm-storage, @azure/core-client, @azure/core-rest-pipeline, @azure/functions, @azure/functions-4-11, @azure/functions-4-12, @azure/functions-4-13, @azure/functions-4-14, @azure/identity, @azure/storage-blob
+- package.json (capture: captured) — dependency clues: @azure/arm-appinsights, @azure/arm-appservice, @azure/arm-cosmosdb, @azure/arm-eventhub, @azure/arm-msi, @azure/arm-resourcegraph, @azure/arm-resources, @azure/arm-servicebus, @azure/arm-sql, @azure/arm-storage, @azure/core-client, @azure/core-rest-pipeline, @azure/functions, @azure/functions-4-11, @azure/functions-4-12, @azure/functions-4-13, @azure/functions-4-14, @azure/identity, @azure/storage-blob, @fluentui/react-components
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -88,7 +88,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 323
 - Forks at capture: 163
 - Last updated: 2026-12-08T22:03:34Z
-- Last pushed: 2026-12-18T22:15:23Z
+- Last pushed: 2026-12-23T20:48:02Z
 - Topics: azure, functions, serverless, vscode
 
 ## Required manual review

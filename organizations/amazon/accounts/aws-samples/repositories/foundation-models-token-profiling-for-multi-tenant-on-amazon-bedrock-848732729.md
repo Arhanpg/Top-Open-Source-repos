@@ -6,8 +6,8 @@
 - Repository: [aws-samples/foundation-models-token-profiling-for-multi-tenant-on-amazon-bedrock](https://github.com/aws-samples/foundation-models-token-profiling-for-multi-tenant-on-amazon-bedrock)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/foundation-models-token-profiling-for-multi-tenant-on-amazon-bedrock/blob/main/README.md)
-- README blob SHA: f06fa3cb293f2a6c9d9206b03efe80a280e72b26
-- README bytes captured: 12180
+- README blob SHA: aad406e4c8801a7b58207523e86a9898c451f1bc
+- README bytes captured: 12601
 - README truncated at capture limit: False
 - Repository ID: 848732729
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T11:04:25+00:00
+- Captured: 2026-12-28T01:36:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -67,8 +67,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 74,323 |
-| JavaScript | 12,045 |
+| Python | 77,928 |
+| JavaScript | 12,053 |
 | HTML | 10,544 |
 | Shell | 1,631 |
 
@@ -91,7 +91,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 4
 - Forks at capture: 1
 - Last updated: 2026-06-25T07:28:00Z
-- Last pushed: 2026-07-28T15:58:43Z
+- Last pushed: 2026-12-21T08:15:44Z
 - Topics: Not supplied
 
 ## Required manual review

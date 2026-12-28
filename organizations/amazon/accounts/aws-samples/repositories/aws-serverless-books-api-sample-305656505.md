@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T02:17:30+00:00
+- Captured: 2026-12-28T01:27:54+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -94,7 +94,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 73
 - Forks at capture: 25
 - Last updated: 2026-10-05T13:35:19Z
-- Last pushed: 2026-12-16T08:54:36Z
+- Last pushed: 2026-12-25T11:38:15Z
 - Topics: amazon-api-gateway, amazon-cognito, amazon-dynamodb, aws-cdk, aws-lambda, aws-sam, aws-sam-cli, cicd, pipeline, x-ray
 
 ## Required manual review

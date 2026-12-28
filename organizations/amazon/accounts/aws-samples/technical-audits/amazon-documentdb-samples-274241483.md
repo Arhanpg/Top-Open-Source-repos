@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-27T13:10:28+00:00
+- Generated: 2026-12-28T03:29:08+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, JavaScript, HTML, HCL, Jupyter Notebook, Shell, CSS, TypeScript, Java, Makefile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @aws-sdk/client-secrets-manager, @types/node, Babel, Jinja2, MarkupSafe, Pillow, PyYAML, Pygments, Send2Trash, anyio, argon2-cffi, argon2-cffi-bindings, arrow, asttokens, async-lru, async-timeout, attrs, aws-cdk-lib, backcall, beautifulsoup4, bleach, boto3, botocore, certifi, cffi, charset-normalizer, comm, constructs, contourpy, cycler, debugpy, decorator, defusedxml, demo, dnspython, exceptiongroup, executing, fastjsonschema, fonttools, fqdn, idna, importlib-metadata, importlib-resources, ipykernel, ipython, isoduration, jedi, json5, jsonpointer, jsonschema, jsonschema-specifications, jupyter-events, jupyter-lsp, jupyter_client, jupyter_core, jupyter_server, jupyter_server_terminals, jupyterlab, jupyterlab-pygments, jupyterlab_server, kiwisolver, markdown-it-py, matplotlib, matplotlib-inline, mdurl, mistune, mongodb, nbclient, nbconvert, nbformat, nest-asyncio, notebook_shim, numpy, overrides, packaging, pandas, pandocfilters, parso, pexpect, pickleshare, pkgutil_resolve_name, platformdirs, prometheus-client, prompt-toolkit, psutil, ptyprocess, pure-eval, pycparser, pymongo, pyparsing, python-dateutil, python-decouple, python-json-logger, pytz, pyzmq, redis, referencing, requests, rfc3339-validator, rfc3986-validator, rich, rpds-py, simplejson, six, sniffio, soupsieve, source-map-support, spring-boot-maven-plugin, spring-boot-starter-data-mongodb, spring-boot-starter-parent, spring-boot-starter-test, stack-data, terminado, tinycss2, ts-node, typescript
 - Build/package tools: npm-compatible manifest, Maven project manifest, pip requirements file
@@ -54,7 +54,7 @@ No setup information established.
 - Manifests: blogs/appsync-docdb/Makefile, blogs/appsync-docdb/package.json, blogs/awsconfig-docdb/package.json, blogs/docdb-better_together/requirements.txt, blogs/docdb-springboot/pom.xml, blogs/geoapp-docdb/requirements.txt
 - Sampled source files: blogs/awsconfig-docdb/lib/functions/cluster-backup-retention-rule/index.js, blogs/awsconfig-docdb/lib/functions/cluster-deletion-protection-remediation/index.js, blogs/awsconfig-docdb/lib/functions/cluster-parameter-group-remediation/index.js, blogs/awsconfig-docdb/lib/functions/cluster-parameter-group-rule/index.js
 - Git tree state: captured
-- Evidence fingerprint: 491627b36dd3d09a9943349376fcd0f88bc9f396204f4c1e8a5c37e9ccde7e52
+- Evidence fingerprint: 22307a51c6f87f182e3b07ceb0ce201c837aba8da4606a726030e1890336269a
 
 ## Unverified / unknown
 

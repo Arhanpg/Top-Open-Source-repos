@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T10:47:25+00:00
+- Generated: 2026-12-28T03:25:47+00:00
 
 ## Project purpose
 
@@ -56,7 +56,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, requirements.txt, mmeb_v3_eval/requirements.txt, runtime/gguf/CMakeLists.txt, runtime/gguf/requirements.txt
 - Sampled source files: mmeb_v3_eval/src/arguments.py, mmeb_v3_eval/src/constant/dataset_hf_path.py
 - Git tree state: captured
-- Evidence fingerprint: 8cf14b55d077247c41aaa250575eb09959ca3b8dfafd575658b9da6e162d9375
+- Evidence fingerprint: cdeb390c4daa70381d5b4f343087b2cdd23fae3a52a55b3e863c9db2fb39f92d
 
 ## Unverified / unknown
 

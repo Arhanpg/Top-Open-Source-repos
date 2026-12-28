@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: unavailable
 - Unavailable reason: GitHub returned 404 for a README
-- Captured: 2026-12-21T02:24:56+00:00
+- Captured: 2026-12-28T00:53:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -63,9 +63,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Unknown
 - Stars at capture: 2
-- Forks at capture: 113
+- Forks at capture: 114
 - Last updated: 2026-12-19T05:41:53Z
-- Last pushed: 2026-12-20T00:03:21Z
+- Last pushed: 2026-12-25T00:03:31Z
 - Topics: Not supplied
 
 ## Required manual review

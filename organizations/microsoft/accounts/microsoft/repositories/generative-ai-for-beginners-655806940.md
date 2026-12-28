@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T01:33:15+00:00
+- Captured: 2026-12-28T02:55:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -97,10 +97,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 125685
-- Forks at capture: 67923
-- Last updated: 2026-12-20T06:22:35Z
-- Last pushed: 2026-12-20T03:28:24Z
+- Stars at capture: 126056
+- Forks at capture: 68148
+- Last updated: 2026-12-27T07:23:22Z
+- Last pushed: 2026-12-24T03:44:59Z
 - Topics: ai, azure, chatgpt, dall-e, generative-ai, generativeai, gpt, language-model, llms, microsoft-for-beginners, openai, prompt-engineering, semantic-search, transformers
 
 ## Required manual review

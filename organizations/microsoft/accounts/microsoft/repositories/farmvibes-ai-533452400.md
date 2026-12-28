@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-03T10:29:26+00:00
+- Captured: 2026-12-28T02:46:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 916
-- Forks at capture: 185
-- Last updated: 2026-11-28T00:01:35Z
-- Last pushed: 2026-11-03T04:25:02Z
+- Stars at capture: 926
+- Forks at capture: 188
+- Last updated: 2026-12-26T02:02:48Z
+- Last pushed: 2026-12-22T03:25:00Z
 - Topics: agriculture, ai, geospatial, geospatial-analytics, multi-modal, remote-sensing, stac, sustainability, weather
 
 ## Required manual review

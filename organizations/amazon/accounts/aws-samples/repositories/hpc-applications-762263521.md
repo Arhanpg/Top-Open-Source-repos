@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T02:39:57+00:00
+- Captured: 2026-12-28T01:38:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,9 +80,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT-0
 - Stars at capture: 27
-- Forks at capture: 5
+- Forks at capture: 6
 - Last updated: 2026-12-16T08:23:37Z
-- Last pushed: 2026-12-18T18:53:31Z
+- Last pushed: 2026-12-22T20:59:24Z
 - Topics: aws, bestpractices, cae, cfd, fea, hpc, hpc-applications
 
 ## Required manual review

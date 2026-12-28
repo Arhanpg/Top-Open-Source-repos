@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T22:05:53+00:00
+- Captured: 2026-12-28T02:30:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -90,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 19
-- Forks at capture: 3
-- Last updated: 2026-12-13T09:29:24Z
-- Last pushed: 2026-12-18T19:28:06Z
+- Stars at capture: 21
+- Forks at capture: 4
+- Last updated: 2026-12-25T09:59:06Z
+- Last pushed: 2026-12-24T17:49:34Z
 - Topics: ai-adoption, ai-governance, analytics-dashboard, azure, copilot-analytics, copilot-studio, microsoft-365-copilot, microsoft-copilot, microsoft-fabric, power-bi, purview
 
 ## Required manual review

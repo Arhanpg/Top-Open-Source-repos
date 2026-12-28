@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T04:17:54+00:00
+- Captured: 2026-12-28T01:09:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,7 +76,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 1
 - Last updated: 2026-10-16T20:04:23Z
-- Last pushed: 2026-10-16T20:04:25Z
+- Last pushed: 2026-12-23T22:23:32Z
 - Topics: amazon-keyspaces, apache-kafka, eks
 
 ## Required manual review

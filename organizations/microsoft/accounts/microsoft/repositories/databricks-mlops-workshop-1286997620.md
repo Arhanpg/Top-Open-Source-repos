@@ -6,8 +6,8 @@
 - Repository: [microsoft/databricks-mlops-workshop](https://github.com/microsoft/databricks-mlops-workshop)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/databricks-mlops-workshop/blob/main/README.md)
-- README blob SHA: 36dc5d55d225a7fb43ebebd2909aaa97878c620b
-- README bytes captured: 21108
+- README blob SHA: 5f9b2085b25bee89f1e2c536b0b139b5ecf05bef
+- README bytes captured: 21064
 - README truncated at capture limit: False
 - Repository ID: 1286997620
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T22:04:15+00:00
+- Captured: 2026-12-28T02:30:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -79,7 +79,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 290,483 |
+| Python | 286,098 |
 
 ## Build and dependency manifest paths
 
@@ -99,7 +99,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 7
 - Forks at capture: 7
 - Last updated: 2026-10-28T16:58:10Z
-- Last pushed: 2026-12-18T06:43:28Z
+- Last pushed: 2026-12-25T06:43:19Z
 - Topics: azure, databricks, machine-learning, mlops
 
 ## Required manual review

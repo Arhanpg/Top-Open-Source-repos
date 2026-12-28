@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T01:31:39+00:00
+- Captured: 2026-12-28T01:03:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -118,7 +118,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 500
 - Forks at capture: 94
 - Last updated: 2026-12-13T02:57:53Z
-- Last pushed: 2026-12-16T23:19:40Z
+- Last pushed: 2026-12-24T10:01:03Z
 - Topics: amazon-bedrock, aws, aws-well-architected, cdk, claude-ai, cloud-optimization, cloudformation, generative-ai, iac, iac-analyzer, infrastructure-as-code, terraform, typescript, well-architected, well-architected-tool
 
 ## Required manual review

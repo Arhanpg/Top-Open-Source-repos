@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-27T13:25:15+00:00
+- Generated: 2026-12-28T03:35:39+00:00
 
 ## Project purpose
 
@@ -27,7 +27,7 @@ Deployment of an Active Directory Tier Model structure to support Tier 0, Tier 1
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: PowerShell
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: 8f21325bbe023bf1f3d708cbbb12ceef9a87445ec3f270c141f99c5927c6b82e
+- Evidence fingerprint: 9aedfa8a976e0f4a9868f90df98f6987008a073ef8212c26106cc8e271536b2c
 
 ## Unverified / unknown
 

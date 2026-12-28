@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T00:07:57+00:00
+- Captured: 2026-12-28T00:02:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -78,10 +78,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 3
+- Stars at capture: 4
 - Forks at capture: 2
-- Last updated: 2026-12-10T19:44:54Z
-- Last pushed: 2026-12-17T01:25:03Z
+- Last updated: 2026-12-25T11:22:22Z
+- Last pushed: 2026-12-24T01:24:26Z
 - Topics: aws, aws-cdk, aws-samples, aws-vpc, cloudformation, infrastructure-as-code, network-access-analyzer, network-security
 
 ## Required manual review

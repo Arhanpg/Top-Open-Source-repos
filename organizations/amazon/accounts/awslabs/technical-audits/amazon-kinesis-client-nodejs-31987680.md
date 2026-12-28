@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T10:51:08+00:00
+- Generated: 2026-12-28T03:37:39+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, pom.xml
 - Sampled source files: index.js, lib/kcl/action_handler.js, lib/kcl/checkpointer.js, lib/kcl/io_handler.js
 - Git tree state: captured
-- Evidence fingerprint: 9d12dbd23c04abf8fff2ccc636822e84be3611bdb4bf4a455e606b712a77dd40
+- Evidence fingerprint: eacf2f9e7d2d541fe0ae4d371b1a147dea6ed3f796c4719d93c2b5372eae2bcc
 
 ## Unverified / unknown
 

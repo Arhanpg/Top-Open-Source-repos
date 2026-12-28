@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T19:21:54+00:00
+- Captured: 2026-12-28T02:39:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,7 +54,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 131,592 |
+| C# | 103,498 |
 | Jupyter Notebook | 17,507 |
 | Bicep | 10,870 |
 
@@ -62,12 +62,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
+- src/Tests/TimeOff.Samples.Tests/TimeOff.Samples.Tests.csproj (capture: captured)
 - src/3rdPartyIntegration/Export/Realtime/Integration.Realtime.sln (capture: captured)
 - src/3rdPartyIntegration/Export/TimeOffRequests/TimeOff.SampleClient.csproj (capture: captured)
 - src/3rdPartyIntegration/Export/TimeOffRequests/TimeOff.SampleClient.sln (capture: captured)
+- src/3rdPartyIntegration/Import/TimeOffBalance/TimeOffBalance.SampleClient.csproj (capture: captured)
 - src/3rdPartyIntegration/Export/Realtime/Integration.Realtime.Client/Integration.Realtime.Client.csproj (capture: captured)
-- src/3rdPartyIntegration/Export/Realtime/Integration.Realtime.Common/Integration.Realtime.Common.csproj (capture: captured)
-- src/3rdPartyIntegration/Export/Realtime/Integration.Realtime.Webhook/Integration.Realtime.Webhook.csproj (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -79,9 +79,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 2
-- Forks at capture: 2
+- Forks at capture: 3
 - Last updated: 2025-11-25T19:30:01Z
-- Last pushed: 2025-08-22T06:37:02Z
+- Last pushed: 2026-12-22T06:19:54Z
 - Topics: Not supplied
 
 ## Required manual review

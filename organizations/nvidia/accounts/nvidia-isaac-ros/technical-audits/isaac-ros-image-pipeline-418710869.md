@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T21:14:18+00:00
+- Generated: 2026-12-28T03:30:27+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_image_pipeline/blob/main/README.md
-- README SHA: 0a8e4ee2133a742e453abaf6aa45537ac2905a92
+- README SHA: c526e0b3891802d011c91f7a7e5d01d0143e5f86
 - Manifests: cvcuda_conversions/CMakeLists.txt, isaac_ros_cvcuda_utils/CMakeLists.txt, isaac_ros_depth_image_proc/CMakeLists.txt, isaac_ros_image_pipeline/CMakeLists.txt, isaac_ros_image_proc/CMakeLists.txt, isaac_ros_stereo_image_proc/CMakeLists.txt
 - Sampled source files: isaac_ros_cvcuda_utils/src/cvcuda_utilities.cpp, isaac_ros_depth_image_proc/src/align_depth_to_color_node.cpp, isaac_ros_depth_image_proc/src/convert_metric_node.cpp, isaac_ros_depth_image_proc/src/depth_mask_to_point_cloud.cpp
 - Git tree state: captured
-- Evidence fingerprint: bfaf87410c99b2fafaaedf11c19ab9c733ce1247bbf7ab05db8d5f819f0ada95
+- Evidence fingerprint: 140f45ce96478e49121131c1cd855e286bf70016e5bd658fa2108ca31e067cb9
 
 ## Unverified / unknown
 

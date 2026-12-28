@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T19:14:41+00:00
+- Generated: 2026-12-28T03:23:47+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, Examples/CMakeLists.txt, Sources/CMakeLists.txt, Tests/CMakeLists.txt, cmake/modules/CMakeLists.txt, Sources/ArgumentParser/CMakeLists.txt
 - Sampled source files: Tools/generate-manual/DSL/Core/Container.swift, Tools/generate-manual/DSL/Core/Empty.swift, Tools/generate-manual/DSL/Core/ForEach.swift, Tools/generate-manual/DSL/Core/MDocASTNodeWrapper.swift
 - Git tree state: captured
-- Evidence fingerprint: 0bb0af460726460600c609836964ffa74aad30bcadd60c5aa65d6778b624ebfb
+- Evidence fingerprint: 1ebd20d2e1c6b898bd6879a74003804913caae4d3a4fae28fea647b68f76ee3d
 
 ## Unverified / unknown
 

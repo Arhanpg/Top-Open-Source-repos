@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T01:40:14+00:00
+- Captured: 2026-12-28T00:21:21+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,7 +80,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 14
 - Forks at capture: 23
 - Last updated: 2026-09-21T10:26:16Z
-- Last pushed: 2026-12-19T11:38:11Z
+- Last pushed: 2026-12-26T12:27:29Z
 - Topics: kusto, logstash-plugin, ruby
 
 ## Required manual review

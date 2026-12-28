@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T09:33:36+00:00
+- Generated: 2026-12-28T03:38:51+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_learned_policies/blob/main/README.md
-- README SHA: 4eaadea914cad174941c7a9cae9f32e12b1696ec
+- README SHA: 00056fbcdc87bfa265813a214a4d3682df157927
 - Manifests: isaac_ros_agile_unitree_g1/CMakeLists.txt, isaac_ros_franka_fr3_reach/CMakeLists.txt, isaac_ros_gr00t_unitree_g1_install/CMakeLists.txt
 - Sampled source files: isaac_ros_gr00t_unitree_g1_install/asset_scripts/install_gr00t_unitree_g1.sh
 - Git tree state: captured
-- Evidence fingerprint: ee97d8f2cac3b29a6cdd8a10d4e777532052ae0a906442f1b461dbc93b92d412
+- Evidence fingerprint: b77c248e3de6fe5caa7a9347e8447b7850380ad0a51922a77f98543cccff38c3
 
 ## Unverified / unknown
 

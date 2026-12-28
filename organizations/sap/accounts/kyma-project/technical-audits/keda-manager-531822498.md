@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T04:06:13+00:00
+- Generated: 2026-12-28T03:30:44+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, go.mod, Makefile, examples/nats-jetstream-scaler/Makefile, examples/redis-scaler/Makefile, hack/ci/Makefile
 - Sampled source files: main.go, pkg/addon/addon.go, pkg/addon/addon_test.go, pkg/addon/istio.go
 - Git tree state: captured
-- Evidence fingerprint: 743f16478c5a335a13cd64af68af1c96c0bbb20b1995072e85885d0156f95956
+- Evidence fingerprint: e3e5533a081c6c0a965a00b0c00528ec73fdd7a161a81faf077508d1eab67786
 
 ## Unverified / unknown
 

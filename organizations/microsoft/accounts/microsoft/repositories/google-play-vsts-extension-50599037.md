@@ -6,8 +6,8 @@
 - Repository: [microsoft/google-play-vsts-extension](https://github.com/microsoft/google-play-vsts-extension)
 - Default branch: master
 - README: [Open upstream README](https://github.com/microsoft/google-play-vsts-extension/blob/master/README.md)
-- README blob SHA: 5f39102a0b741b6a138d7b21e241d4b266728faf
-- README bytes captured: 31905
+- README blob SHA: 77f154115d6dead739dec84ae7e57c182436adff
+- README bytes captured: 32195
 - README truncated at capture limit: False
 - Repository ID: 50599037
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T01:56:27+00:00
+- Captured: 2026-12-28T03:00:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -65,7 +65,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 158,087 |
+| TypeScript | 177,237 |
 | JavaScript | 54,779 |
 | PowerShell | 3,728 |
 | Shell | 2,105 |
@@ -77,7 +77,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - package.json (capture: captured) — dependency clues: @types/mocha, @types/mockery, @types/node, @types/sinon, del, minimatch, minimist, mocha, nodejs-file-downloader, q, semver, shelljs, sinon, tfx-cli, tslint, typescript, validator, yargs
 - Tasks/GooglePlayIncreaseRolloutV2/package.json (capture: captured) — dependency clues: @types/mocha, @types/node, azure-pipelines-task-lib, google-auth-library, googleapis, typescript
 - Tasks/GooglePlayPromoteV3/package.json (capture: captured) — dependency clues: @types/mocha, @types/node, azure-pipelines-task-lib, google-auth-library, googleapis, typescript
-- Tasks/GooglePlayReleaseV4/package.json (capture: captured) — dependency clues: @types/jsdom, @types/mocha, @types/node, azure-pipelines-task-lib, glob, googleapis, jsdom, typescript
+- Tasks/GooglePlayReleaseV4/package.json (capture: captured) — dependency clues: @types/mocha, @types/node, azure-pipelines-task-lib, glob, google-auth-library, googleapis, jsdom, typescript
 - Tasks/GooglePlayStatusUpdateV2/package.json (capture: captured) — dependency clues: @types/mocha, @types/node, azure-pipelines-task-lib, google-auth-library, googleapis, typescript
 
 - Manifest scan truncated by GitHub: False
@@ -92,7 +92,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 97
 - Forks at capture: 59
 - Last updated: 2026-10-03T21:02:12Z
-- Last pushed: 2026-12-15T12:41:34Z
+- Last pushed: 2026-12-25T12:59:33Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-quick-control](https://github.com/aws-samples/sample-quick-control)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-quick-control/blob/main/README.md)
-- README blob SHA: ca6f1a85a832230059d2fa4d9129c34da5c64bab
-- README bytes captured: 28603
+- README blob SHA: e290f1226f9f42c169b0f2deeca75fc8bde56333
+- README bytes captured: 37837
 - README truncated at capture limit: False
 - Repository ID: 1331933796
 - Evidence state: evidence captured; manual review pending
@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-Drive Amazon Quick on macOS programmatically - desktop app and web, one protocol (Chrome DevTools Protocol). Send messages, read replies, build dashboards and apps, run deep research, manage spaces. Python + uv; login markers and start URL are configurable.
+Drive Amazon Quick on macOS programmatically: desktop app, web and the official API. 155 commands to send messages, read replies, build dashboards and apps, run research and manage spaces. Python + uv.
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T00:40:21+00:00
+- Captured: 2026-12-28T00:21:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -32,8 +32,9 @@ This is repository-owner metadata, not an independently verified technical summa
 ### README headings
 
 - 🎛️ sample-quick-control
-- 🏗️ Architecture: two targets, one protocol (CDP)
+- 🏗️ Architecture: three channels
 - ✨ What it can do
+- 🔑 Connector sign-in
 - ✅ Prerequisites
 - Environment variables (all optional, all defaulted)
 - Typical setup: point at your own account and region
@@ -60,7 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - 4. If you installed it as a Claude Code Skill, remove the symlink (this does not delete your clone)
 - 5. Delete the clone itself
 - 🔐 Security
-- 🤝 Contributing
 
 ## README section evidence excerpts
 
@@ -70,7 +70,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 > git clone https://github.com/aws-samples/sample-quick-control.git cd
 
-### Architecture and design: 🏗️ Architecture: two targets, one protocol (CDP)
+### Architecture and design: 🏗️ Architecture: three channels
 
 > An orchestrator (Claude Code,
 
@@ -84,8 +84,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 303,178 |
-| Makefile | 1,687 |
+| Python | 569,305 |
+| Makefile | 1,907 |
 
 ## Build and dependency manifest paths
 
@@ -103,10 +103,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 36
+- Stars at capture: 29
 - Forks at capture: 1
-- Last updated: 2026-12-07T16:20:09Z
-- Last pushed: 2026-12-17T06:38:12Z
+- Last updated: 2026-12-25T07:20:30Z
+- Last pushed: 2026-12-25T07:18:42Z
 - Topics: amazon-quick, automation, browser-automation, cdp, chrome-devtools-protocol, macos, python, sample-code, uv
 
 ## Required manual review

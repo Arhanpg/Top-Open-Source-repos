@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T02:08:07+00:00
+- Captured: 2026-12-28T00:44:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| PowerShell | 1,622,893 |
+| PowerShell | 1,616,575 |
 | C# | 1,467,609 |
 | Bicep | 106,571 |
 | HTML | 17,438 |
@@ -106,10 +106,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 452
-- Forks at capture: 114
-- Last updated: 2026-12-17T13:30:58Z
-- Last pushed: 2026-12-17T15:22:20Z
+- Stars at capture: 453
+- Forks at capture: 116
+- Last updated: 2026-12-26T20:04:41Z
+- Last pushed: 2026-12-27T07:46:32Z
 - Topics: azure, azure-templates, cicd, devops, devops-tools, hacktoberfest, infrastructure-as-code, powershell, powershell-module, ps-rule, rule, testing-tools
 
 ## Required manual review

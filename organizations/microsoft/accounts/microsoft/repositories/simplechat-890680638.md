@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T09:28:46+00:00
+- Captured: 2026-12-28T00:15:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,11 +53,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 73,125,083 |
-| TypeScript | 13,321,891 |
-| JavaScript | 9,492,457 |
-| HTML | 3,587,157 |
-| CSS | 632,815 |
+| Python | 76,139,899 |
+| TypeScript | 13,621,896 |
+| JavaScript | 9,623,850 |
+| HTML | 3,588,710 |
+| CSS | 642,374 |
 | PowerShell | 522,450 |
 | Bicep | 198,129 |
 | Rust | 109,132 |
@@ -85,10 +85,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 163
+- Stars at capture: 165
 - Forks at capture: 125
-- Last updated: 2026-12-20T01:49:19Z
-- Last pushed: 2026-12-20T04:30:15Z
+- Last updated: 2026-12-24T00:04:52Z
+- Last pushed: 2026-12-24T15:31:57Z
 - Topics: ai-chatbot, azure, azure-openai, collaboration, document-chat, document-classification, modular, orchestrated, orchestration, rag, rbac, secure, sovereign, sovereign-ai
 
 ## Required manual review

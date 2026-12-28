@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T03:51:17+00:00
+- Generated: 2026-12-28T03:14:19+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No setup information established.
 - Manifests: backend/Dockerfile, backend/pyproject.toml, frontend/package.json, infra/requirements.txt, backend/app/templates/harness/pyproject.toml
 - Sampled source files: backend/app/main.py, frontend/src/components/chat/tool-uis/index.ts, infra/cdk/app.py, backend/app/__init__.py
 - Git tree state: captured
-- Evidence fingerprint: e252b8b69b4fdb273c8e55afaa624a062ede53d5db5b7ee2fe42215cde2d89c5
+- Evidence fingerprint: 8f97027b0969192f6f24a562e2cea446e430a90afd0aa31481afd997bc1e119d
 
 ## Unverified / unknown
 

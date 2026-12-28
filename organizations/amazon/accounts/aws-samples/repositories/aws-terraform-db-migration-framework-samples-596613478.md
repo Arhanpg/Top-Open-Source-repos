@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-03T14:09:26+00:00
+- Captured: 2026-12-28T01:29:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -69,8 +69,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 112,716 |
-| Shell | 17,968 |
+| HCL | 134,127 |
+| Shell | 19,725 |
 
 ## Build and dependency manifest paths
 
@@ -83,14 +83,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: True
+- Archived: False
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
 - Stars at capture: 10
 - Forks at capture: 5
-- Last updated: 2026-02-04T22:12:35Z
-- Last pushed: 2024-03-25T04:00:04Z
+- Last updated: 2026-12-22T00:20:05Z
+- Last pushed: 2026-12-22T06:34:12Z
 - Topics: Not supplied
 
 ## Required manual review

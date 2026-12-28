@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T22:41:54+00:00
+- Generated: 2026-12-28T03:18:59+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, go.mod, Makefile, hack/scripts/releaselabelvalidator/requirements.txt
 - Sampled source files: cmd/main.go, cmd/main_test.go, api/v1alpha1/eventingauth_types.go, api/v1alpha1/groupversion_info.go
 - Git tree state: captured
-- Evidence fingerprint: 6a8aa3e69f552912bb2acc4d862b438ecf5fe4ee5665b7427af108bbe316f318
+- Evidence fingerprint: 9257ab349b94f85fb865c7b0154f786905c9f77aa725204323624170bde98241
 
 ## Unverified / unknown
 

@@ -6,8 +6,8 @@
 - Repository: [microsoft/data-security-team-tech-time](https://github.com/microsoft/data-security-team-tech-time)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/data-security-team-tech-time/blob/main/README.md)
-- README blob SHA: d600434222449c81e3b7d3708ce175f3aafd4d93
-- README bytes captured: 11761
+- README blob SHA: 74d44ef994d21c61ae13d28d16e6e32a6211b253
+- README bytes captured: 11901
 - README truncated at capture limit: False
 - Repository ID: 1438406162
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T22:02:39+00:00
+- Captured: 2026-12-28T02:30:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,7 +53,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 43,015 |
+| Python | 50,150 |
 
 ## Build and dependency manifest paths
 
@@ -71,9 +71,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: CC-BY-4.0
 - Stars at capture: 0
-- Forks at capture: 0
+- Forks at capture: 1
 - Last updated: 2026-12-17T13:01:44Z
-- Last pushed: 2026-12-14T13:53:50Z
+- Last pushed: 2026-12-24T08:58:59Z
 - Topics: Not supplied
 
 ## Required manual review

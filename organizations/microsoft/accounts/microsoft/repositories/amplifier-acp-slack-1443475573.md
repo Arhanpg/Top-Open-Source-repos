@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T10:29:30+00:00
+- Captured: 2026-12-28T01:59:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,8 +52,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 1,538,785 |
-| Python | 808,709 |
+| Rust | 1,562,697 |
+| Python | 809,083 |
 | JavaScript | 68,704 |
 | HTML | 1,080 |
 | Shell | 117 |
@@ -76,9 +76,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 0
-- Forks at capture: 1
+- Forks at capture: 2
 - Last updated: 2026-11-12T13:33:02Z
-- Last pushed: 2026-12-20T06:02:53Z
+- Last pushed: 2026-12-26T10:32:59Z
 - Topics: agent-client-protocol, ai-agents, amplifier, rust, slack
 
 ## Required manual review

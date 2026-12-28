@@ -6,8 +6,8 @@
 - Repository: [google/jsonschema-go](https://github.com/google/jsonschema-go)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/jsonschema-go/blob/main/README.md)
-- README blob SHA: c3369811c78294327d208b724d038e42eb4c4865
-- README bytes captured: 1260
+- README blob SHA: 98dc1121216c7a2e004defde737c1333c231d706
+- README bytes captured: 1391
 - README truncated at capture limit: False
 - Repository ID: 1032578824
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T06:54:08+00:00
+- Captured: 2026-12-28T00:32:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,7 +50,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 208,134 |
+| Go | 217,706 |
 
 ## Build and dependency manifest paths
 
@@ -67,10 +67,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 495
-- Forks at capture: 49
-- Last updated: 2026-12-12T19:18:55Z
-- Last pushed: 2026-12-08T13:15:05Z
+- Stars at capture: 498
+- Forks at capture: 53
+- Last updated: 2026-12-27T02:24:48Z
+- Last pushed: 2026-12-25T18:55:04Z
 - Topics: Not supplied
 
 ## Required manual review

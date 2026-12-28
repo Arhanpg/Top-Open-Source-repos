@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T20:18:19+00:00
+- Captured: 2026-12-28T02:51:25+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -101,10 +101,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 8
-- Forks at capture: 1
-- Last updated: 2026-12-13T05:17:53Z
-- Last pushed: 2026-12-12T04:49:07Z
+- Stars at capture: 24
+- Forks at capture: 14
+- Last updated: 2026-12-27T02:43:29Z
+- Last pushed: 2026-12-24T07:11:55Z
 - Topics: ai-sdk, chat-completions, foundry-local, gpu-acceleration, local-ai, microsoft, on-device-inference, onnx-runtime, speech-to-text, whisper
 
 ## Required manual review

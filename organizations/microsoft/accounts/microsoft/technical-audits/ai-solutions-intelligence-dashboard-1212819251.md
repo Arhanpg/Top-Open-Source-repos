@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-27T08:10:08+00:00
+- Generated: 2026-12-28T03:21:15+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: PowerShell, Python, JavaScript
 - Frameworks/libraries: Unknown / not established
 - Dependency names: pptxgenjs
 - Build/package tools: npm-compatible manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: media/package.json
 - Sampled source files: archive/design-reference/v26-illustrative-preview/build_sample_preview_v26.py, build_v26_sample_data.py, media/build_v27_storyboard.js
 - Git tree state: captured
-- Evidence fingerprint: 2e7b9946bab0c6cc6c5b9af866152af8268958d9c77603e05298f75258efb3cc
+- Evidence fingerprint: e35e3d0737397fd4fc2e16235a39a98ca46f8371870c141298cafe66ba003081
 
 ## Unverified / unknown
 

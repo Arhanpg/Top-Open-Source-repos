@@ -6,8 +6,8 @@
 - Repository: [microsoft/amplifier-module-provider-openai-chatgpt](https://github.com/microsoft/amplifier-module-provider-openai-chatgpt)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/amplifier-module-provider-openai-chatgpt/blob/main/README.md)
-- README blob SHA: 64a694087568ba06e9e5f1ce8ea92de5bf003d3b
-- README bytes captured: 39316
+- README blob SHA: 50a9155f2e8bddf342f0855f39867dc61df7d6f6
+- README bytes captured: 39157
 - README truncated at capture limit: False
 - Repository ID: 1224594930
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T10:37:06+00:00
+- Captured: 2026-12-28T02:04:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,7 +92,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 724,327 |
+| Python | 817,995 |
 
 ## Build and dependency manifest paths
 
@@ -110,9 +110,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 4
-- Forks at capture: 3
+- Forks at capture: 4
 - Last updated: 2026-11-23T01:43:13Z
-- Last pushed: 2026-12-16T15:02:15Z
+- Last pushed: 2026-12-23T11:08:30Z
 - Topics: Not supplied
 
 ## Required manual review

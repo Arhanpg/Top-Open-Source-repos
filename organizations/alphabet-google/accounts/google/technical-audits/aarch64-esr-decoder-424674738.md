@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-27T13:27:40+00:00
+- Generated: 2026-12-28T03:16:51+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Rust, HTML, JavaScript, CSS
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @wasm-tool/wasm-pack-plugin, @webassemblyjs/ast, @webassemblyjs/wasm-edit, @webassemblyjs/wasm-parser, aarch64-esr-decoder, bit_field, console_error_panic_hook, copy-webpack-plugin, quick-xml, rimraf, serde, serde_json, thiserror, wasm-bindgen, wasm-bindgen-test, web-sys, webpack, webpack-cli, webpack-dev-server
 - Build/package tools: Cargo manifest, npm-compatible manifest
@@ -56,7 +56,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Cargo.toml, aarch64-esr-web/Cargo.toml, aarch64-esr-web/package.json, arm-sysregs-json/Cargo.toml, arm-sysregs-xml/Cargo.toml
 - Sampled source files: aarch64-esr-web/src/lib.rs, arm-sysregs-json/src/lib.rs, arm-sysregs-xml/src/lib.rs, src/esr/mod.rs
 - Git tree state: captured
-- Evidence fingerprint: f7397f3f6c2be6cbb02a5168b739afec4f0ca13f13bbe5289bbf4b036549d43f
+- Evidence fingerprint: d7c28f13ee7f20b816dd666870ea9e0c9cc57b8113700c92ad3743c57b14918f
 
 ## Unverified / unknown
 

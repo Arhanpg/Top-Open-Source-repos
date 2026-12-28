@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T04:05:48+00:00
+- Generated: 2026-12-28T03:15:23+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, plugins/response-cache-plugin/Cargo.toml
 - Sampled source files: plugins/response-cache-plugin/src/lib.rs, plugins/response-cache-plugin/src/record_replay/mod.rs, plugins/response-cache-plugin/src/anthropic.rs, plugins/response-cache-plugin/src/config.rs
 - Git tree state: captured
-- Evidence fingerprint: a36c873975880f6a1829c9bbc87439e1d45ce3ee051235c984ca3015c4111be0
+- Evidence fingerprint: 47c66bf8d20066bb949492165ffc37f0d5637aa40bb0fb2e03994ef664973674
 
 ## Unverified / unknown
 

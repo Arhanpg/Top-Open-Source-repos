@@ -6,8 +6,8 @@
 - Repository: [aws-samples/aurora-postgresql-pgvector](https://github.com/aws-samples/aurora-postgresql-pgvector)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/aurora-postgresql-pgvector/blob/main/README.md)
-- README blob SHA: 6819f50b948537dd84c80676128c0f8bd01b373a
-- README bytes captured: 15864
+- README blob SHA: e81dfb6f161da04a69a625a47dca8a1a29ce7b5b
+- README bytes captured: 15874
 - README truncated at capture limit: False
 - Repository ID: 663608515
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T07:23:33+00:00
+- Captured: 2026-12-28T01:18:21+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,9 +60,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,351,376 |
+| Python | 1,392,863 |
 | Jupyter Notebook | 36,669 |
 | PLpgSQL | 12,089 |
+| CSS | 9,978 |
 
 ## Build and dependency manifest paths
 
@@ -80,10 +81,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 73
+- Stars at capture: 74
 - Forks at capture: 26
-- Last updated: 2026-12-13T04:26:15Z
-- Last pushed: 2026-12-13T04:40:21Z
+- Last updated: 2026-12-15T17:37:53Z
+- Last pushed: 2026-12-23T09:21:08Z
 - Topics: amazon-bedrock, aurora-postgresql, aws-workshop, generative-ai, pgvector, postgresql, rag, semantic-search, strands-agents, vector-search
 
 ## Required manual review

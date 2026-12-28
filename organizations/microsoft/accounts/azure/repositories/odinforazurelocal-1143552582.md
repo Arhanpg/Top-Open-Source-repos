@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T01:50:38+00:00
+- Captured: 2026-12-28T00:29:21+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -111,7 +111,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 21
 - Forks at capture: 13
 - Last updated: 2026-12-09T12:29:58Z
-- Last pushed: 2026-12-18T11:07:22Z
+- Last pushed: 2026-12-24T19:04:05Z
 - Topics: azurelocal, sovereign-ai
 
 ## Required manual review

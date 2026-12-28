@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T09:15:24+00:00
+- Captured: 2026-12-28T01:08:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -95,9 +95,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 4
-- Forks at capture: 15
+- Forks at capture: 16
 - Last updated: 2026-10-23T11:35:13Z
-- Last pushed: 2026-12-09T21:49:22Z
+- Last pushed: 2026-12-21T06:27:53Z
 - Topics: avm, azure-verified-modules, canary
 
 ## Required manual review

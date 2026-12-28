@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T12:26:48+00:00
+- Captured: 2026-12-28T00:41:09+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -96,7 +96,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - package.json (capture: captured)
-- frontend/package.json (capture: captured) — dependency clues: @angular/animations, @angular/build, @angular/cdk, @angular/cli, @angular/common, @angular/compiler, @angular/compiler-cli, @angular/core, @angular/forms, @angular/material, @angular/platform-browser, @angular/platform-browser-dynamic, @angular/router, @aws-amplify/ui-angular, @types/jest, @types/uuid, aws-amplify, jest, rxjs, ts-jest
+- frontend/package.json (capture: captured) — dependency clues: @angular/animations, @angular/build, @angular/cdk, @angular/cli, @angular/common, @angular/compiler, @angular/compiler-cli, @angular/core, @angular/forms, @angular/material, @angular/platform-browser, @angular/platform-browser-dynamic, @angular/router, @aws-amplify/ui-angular, @types/jest, aws-amplify, jest, rxjs, ts-jest, tslib
 - infra/package.json (capture: captured) — dependency clues: @aws-lambda-powertools/logger, @aws-sdk/client-bedrock-data-automation-runtime, @aws-sdk/client-dynamodb, @aws-sdk/client-s3, @types/jest, aws-cdk, aws-cdk-lib, cdk-nag, constructs, esbuild, jest, source-map-support, ts-jest, ts-node, typescript
 
 - Manifest scan truncated by GitHub: False
@@ -111,7 +111,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 0
 - Last updated: 2026-10-09T14:50:39Z
-- Last pushed: 2026-10-30T18:15:04Z
+- Last pushed: 2026-12-23T15:28:26Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [microsoft/vscode-markdown-tm-grammar](https://github.com/microsoft/vscode-markdown-tm-grammar)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/vscode-markdown-tm-grammar/blob/main/README.md)
-- README blob SHA: 9a4f0343337d418bad5e6a7225f6c83652477f19
-- README bytes captured: 908
+- README blob SHA: c9738370b9ff9a76a543abb3f7907a5362e44caa
+- README bytes captured: 1297
 - README truncated at capture limit: False
 - Repository ID: 120688323
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T17:51:51+00:00
+- Captured: 2026-12-28T01:30:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -69,9 +69,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 80
-- Forks at capture: 67
+- Forks at capture: 69
 - Last updated: 2026-11-04T02:59:58Z
-- Last pushed: 2026-11-27T11:29:14Z
+- Last pushed: 2026-12-26T08:58:26Z
 - Topics: Not supplied
 
 ## Required manual review

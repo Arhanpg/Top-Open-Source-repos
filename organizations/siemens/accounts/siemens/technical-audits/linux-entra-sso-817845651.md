@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T10:41:24+00:00
+- Generated: 2026-12-28T03:31:15+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Makefile
 - Sampled source files: src/account.js, src/app-state.js, src/background.js, src/broker.js
 - Git tree state: captured
-- Evidence fingerprint: 9f00e6aa9d3b00aeb8da8c5912e97d1e016222403375b9bc9faa0c9aa6a67393
+- Evidence fingerprint: 1c8d25ff0c639cc3cf27ff38afbf1e04593ec4da9e74b2ab0f1c8881fa25b933
 
 ## Unverified / unknown
 

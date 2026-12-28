@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T16:10:34+00:00
+- Generated: 2026-12-28T03:13:39+00:00
 
 ## Project purpose
 
@@ -61,7 +61,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: Makefile, pyproject.toml
 - Sampled source files: src/ams/cli.py, src/ams/__init__.py, src/ams/concepts.py, src/ams/extractor.py
 - Git tree state: captured
-- Evidence fingerprint: b8dd0abb78a70cf90690baad88abdaa9f558251e96b9d006243bb9c8e765a887
+- Evidence fingerprint: b8ab07e7323bafa57b23dc9e42ef7f8bae5f3c450b23f35b5027b296f5cf5a23
 
 ## Unverified / unknown
 

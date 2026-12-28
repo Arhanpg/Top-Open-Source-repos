@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T21:41:52+00:00
+- Captured: 2026-12-28T02:28:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -105,10 +105,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 59
-- Forks at capture: 28
-- Last updated: 2026-12-16T05:16:53Z
-- Last pushed: 2026-12-19T22:19:02Z
+- Stars at capture: 60
+- Forks at capture: 29
+- Last updated: 2026-12-23T03:32:03Z
+- Last pushed: 2026-12-22T19:05:08Z
 - Topics: cbor, cose, cose-parser
 
 ## Required manual review

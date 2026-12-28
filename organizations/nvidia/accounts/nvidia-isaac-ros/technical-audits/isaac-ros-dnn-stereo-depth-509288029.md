@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T07:05:36+00:00
+- Generated: 2026-12-28T03:21:39+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_dnn_stereo_depth/blob/main/README.md
-- README SHA: 2c81a197172ec9c1127c2b677898f11fce68d79a
+- README SHA: 6fab43ae2e1775e7af86c6f306635481a1649cd3
 - Manifests: isaac_ros_dnn_stereo_decoder/CMakeLists.txt, isaac_ros_ess/CMakeLists.txt, isaac_ros_ess_models_install/CMakeLists.txt, isaac_ros_foundationstereo/CMakeLists.txt, isaac_ros_foundationstereo_models_install/CMakeLists.txt
 - Sampled source files: isaac_ros_dnn_stereo_decoder/src/dnn_stereo_decoder_node.cpp, isaac_ros_dnn_stereo_decoder/src/filter_disparity.cu.cpp, isaac_ros_dnn_stereo_decoder/include/isaac_ros_dnn_stereo_decoder/dnn_stereo_decoder_node.hpp, isaac_ros_dnn_stereo_decoder/include/isaac_ros_dnn_stereo_decoder/filter_disparity.cu.hpp
 - Git tree state: captured
-- Evidence fingerprint: 9ce4d15a4ab369a8826c54996cf881474ea5d614186422c39919f33d3df6b82c
+- Evidence fingerprint: 1b6ad2800cc87a31fc987500856880bf836821d339330f3a495347a6c571ce1b
 
 ## Unverified / unknown
 

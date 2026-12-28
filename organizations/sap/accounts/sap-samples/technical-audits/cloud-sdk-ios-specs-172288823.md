@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T10:41:09+00:00
+- Generated: 2026-12-28T03:19:15+00:00
 
 ## Project purpose
 
@@ -47,11 +47,11 @@ No setup information established.
 ## Evidence and provenance
 
 - README: https://github.com/SAP-samples/cloud-sdk-ios-specs/blob/main/README.md
-- README SHA: 390e04a40c009271e61c82371ba306490fba4d3f
+- README SHA: 67885d56aeae53ad468f234cc1b3dbec0c173a16
 - Manifests: Makefile
 - Sampled source files: .testing/TestApp/ContentView.swift, .testing/TestApp/SimpleAppApp.swift
 - Git tree state: captured
-- Evidence fingerprint: 81da5c0088c11d0fef154a6d6566a01c59baa276ed9af877160e2fd8fbe3a9c9
+- Evidence fingerprint: 0d267bc4e45102ed19a425eadee673ca5e531e6af3b2931a74a13b600eff6ca0
 
 ## Unverified / unknown
 

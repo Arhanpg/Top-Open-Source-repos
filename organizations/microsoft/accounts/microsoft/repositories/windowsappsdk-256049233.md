@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T10:15:15+00:00
+- Captured: 2026-12-28T01:47:42+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,7 +58,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | C++ | 7,136,262 |
-| PowerShell | 497,803 |
+| PowerShell | 497,770 |
 | C# | 342,512 |
 | C | 279,143 |
 | HTML | 215,205 |
@@ -87,10 +87,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 4755
-- Forks at capture: 496
-- Last updated: 2026-12-19T21:13:10Z
-- Last pushed: 2026-12-20T06:28:32Z
+- Stars at capture: 4761
+- Forks at capture: 498
+- Last updated: 2026-12-25T14:13:05Z
+- Last pushed: 2026-12-25T22:57:44Z
 - Topics: cpp, csharp, desktop, project-reunion, win32, winappsdk, windows, windows-10, windows-11, windows-app-sdk, winui, winui3, wpf
 
 ## Required manual review

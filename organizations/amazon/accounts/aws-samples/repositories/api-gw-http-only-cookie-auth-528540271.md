@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T01:54:26+00:00
+- Captured: 2026-12-28T01:15:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -79,7 +79,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 24
 - Forks at capture: 0
 - Last updated: 2026-10-23T15:01:43Z
-- Last pushed: 2026-12-18T04:26:15Z
+- Last pushed: 2026-12-25T04:26:13Z
 - Topics: api-gateway, aws, cognito, http-only-cookies
 
 ## Required manual review

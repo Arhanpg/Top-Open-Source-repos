@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T00:59:23+00:00
+- Generated: 2026-12-28T03:21:47+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml
 - Sampled source files: src/model.py, src/utils/metrics.py, src/utils/request.py, src/utils/vllm_backend_utils.py
 - Git tree state: captured
-- Evidence fingerprint: 9a771ff1b648e7d7e2cfd658d6ca066100975882379f9e77588d12317538310d
+- Evidence fingerprint: c157310451f0fafa6affe5607f99e474afe7562daf5e1f693e134f8e50c06224
 
 ## Unverified / unknown
 

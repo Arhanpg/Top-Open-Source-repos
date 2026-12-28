@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-storeai-retail-shopping-assistant](https://github.com/aws-samples/sample-storeai-retail-shopping-assistant)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-storeai-retail-shopping-assistant/blob/main/README.md)
-- README blob SHA: adddccb82046fa386d924d81bbb821cd5e5a1755
-- README bytes captured: 7904
+- README blob SHA: 3d890bf860839769aa85ef4f65a9ad58ed672930
+- README bytes captured: 8307
 - README truncated at capture limit: False
 - Repository ID: 1314591279
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T06:31:57+00:00
+- Captured: 2026-12-28T00:47:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,8 +72,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 781,328 |
-| TypeScript | 245,169 |
+| Python | 783,237 |
+| TypeScript | 246,483 |
 | HCL | 86,378 |
 | Shell | 85,002 |
 | HTML | 28,683 |
@@ -103,9 +103,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT-0
 - Stars at capture: 0
-- Forks at capture: 3
+- Forks at capture: 4
 - Last updated: 2026-09-15T16:56:01Z
-- Last pushed: 2026-12-10T21:59:28Z
+- Last pushed: 2026-12-24T12:21:29Z
 - Topics: Not supplied
 
 ## Required manual review

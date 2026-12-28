@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-spec-driven-presentation-maker](https://github.com/aws-samples/sample-spec-driven-presentation-maker)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-spec-driven-presentation-maker/blob/main/README.md)
-- README blob SHA: 50f240ca29361b3ed89ccd8fb5f2d49beb86f10b
-- README bytes captured: 13432
+- README blob SHA: ca8c0148e2e7801e1712ff59ec9204862c9a8dd1
+- README bytes captured: 13779
 - README truncated at capture limit: False
 - Repository ID: 1196740198
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T01:06:30+00:00
+- Captured: 2026-12-28T00:45:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,11 +72,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 7,244,783 |
-| TypeScript | 3,944,833 |
-| HTML | 209,952 |
+| Python | 7,247,331 |
+| TypeScript | 4,078,143 |
+| HTML | 210,733 |
 | JavaScript | 121,030 |
-| CSS | 112,532 |
+| CSS | 110,504 |
 | Shell | 65,436 |
 | PowerShell | 28,707 |
 | Dockerfile | 6,310 |
@@ -102,10 +102,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 142
-- Forks at capture: 26
-- Last updated: 2026-12-17T05:44:57Z
-- Last pushed: 2026-12-20T06:46:34Z
+- Stars at capture: 144
+- Forks at capture: 28
+- Last updated: 2026-12-25T14:53:22Z
+- Last pushed: 2026-12-23T05:50:23Z
 - Topics: Not supplied
 
 ## Required manual review

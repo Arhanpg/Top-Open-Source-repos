@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T03:56:21+00:00
+- Generated: 2026-12-28T03:24:52+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, tests/bookshop-mtx/package.json, tests/bookshop/package.json, tests/bookshop/pom.xml, tests/bookshop/srv/pom.xml, tests/performance/perf-bookshop/package.json
 - Sampled source files: lib/csn-enhancements/index.js, lib/addMigrationTable.js, lib/csn-enhancements/annotations.js, lib/csn-enhancements/dynamicLocalization.js
 - Git tree state: captured
-- Evidence fingerprint: 3404ddab6d373f1f74930586eb1ae1571c6e8f170a8f9b13fbfa589593ca0e2d
+- Evidence fingerprint: 820ebbd2b8aef280ec8d2b4f4f8c4803f5f952cb75254ef2eacf38a933deb592
 
 ## Unverified / unknown
 

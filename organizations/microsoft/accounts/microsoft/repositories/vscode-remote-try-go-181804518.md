@@ -6,8 +6,8 @@
 - Repository: [microsoft/vscode-remote-try-go](https://github.com/microsoft/vscode-remote-try-go)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/vscode-remote-try-go/blob/main/README.md)
-- README blob SHA: 10992f8570f118b9df48b67a7e1a4108a4b8181b
-- README bytes captured: 9670
+- README blob SHA: 76f358ed33efe28fb61c99b34a1517d2ac5ef304
+- README bytes captured: 9702
 - README truncated at capture limit: False
 - Repository ID: 181804518
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T18:15:51+00:00
+- Captured: 2026-12-28T01:38:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,9 +72,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 345
-- Forks at capture: 227
-- Last updated: 2026-11-12T04:20:38Z
-- Last pushed: 2026-10-10T15:05:40Z
+- Forks at capture: 226
+- Last updated: 2026-12-19T06:48:51Z
+- Last pushed: 2026-12-26T10:05:36Z
 - Topics: Not supplied
 
 ## Required manual review

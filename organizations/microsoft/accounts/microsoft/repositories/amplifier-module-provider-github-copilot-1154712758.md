@@ -6,8 +6,8 @@
 - Repository: [microsoft/amplifier-module-provider-github-copilot](https://github.com/microsoft/amplifier-module-provider-github-copilot)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/amplifier-module-provider-github-copilot/blob/main/README.md)
-- README blob SHA: 498eaf1191b4627c015d3d0a046387caa3b67d97
-- README bytes captured: 28894
+- README blob SHA: 3e98953c927ed394a4584888b10cbabf1decb8d1
+- README bytes captured: 29430
 - README truncated at capture limit: False
 - Repository ID: 1154712758
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T07:01:09+00:00
+- Captured: 2026-12-28T02:03:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -96,7 +96,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 2,393,516 |
+| Python | 2,449,081 |
 | Makefile | 4,713 |
 
 ## Build and dependency manifest paths
@@ -118,7 +118,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 4
 - Forks at capture: 13
 - Last updated: 2026-11-11T21:59:03Z
-- Last pushed: 2026-12-12T18:18:53Z
+- Last pushed: 2026-12-23T02:24:54Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T03:57:02+00:00
+- Generated: 2026-12-28T03:19:31+00:00
 
 ## Project purpose
 
@@ -53,7 +53,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, packages/dts-generator/package.json, packages/ts-interface-generator/package.json, scripts/generate-api-docs/package.json, test-packages/openui5-snapshot-test/package.json, test-packages/typed-json-model/package.json
 - Sampled source files: packages/dts-generator/src/index.ts, packages/dts-generator/src/checkCompile/check-compile.ts, packages/dts-generator/src/checkCompile/diagnostic-analysis.ts, packages/dts-generator/src/checkCompile/ignore-check.ts
 - Git tree state: captured
-- Evidence fingerprint: a1189c3dc9b6bd4f25b0f545890f44cf40668995bb4afd1082e2af53767491fb
+- Evidence fingerprint: e834cad3478452e29a052b8589b27d2c4623b58aaca169bd6800d7adfe1c9cdb
 
 ## Unverified / unknown
 

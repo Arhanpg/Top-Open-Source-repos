@@ -6,8 +6,8 @@
 - Repository: [microsoft/AI-Solutions-Intelligence-Dashboard](https://github.com/microsoft/AI-Solutions-Intelligence-Dashboard)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/AI-Solutions-Intelligence-Dashboard/blob/main/README.md)
-- README blob SHA: 68e9aae1d9d21c042688616d65beb6e657a8ac8a
-- README bytes captured: 34438
+- README blob SHA: 41e1a123911712713e5a143317e1603bbdf23cbb
+- README bytes captured: 35823
 - README truncated at capture limit: False
 - Repository ID: 1212819251
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T04:40:42+00:00
+- Captured: 2026-12-28T01:57:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -51,8 +51,8 @@ This is repository-owner metadata, not an independently verified technical summa
 - 9. Glossary & Data Dictionary
 - 10. Tier Comparison
 - Step 1. Collect Your Data (CSVs)
-- Path A — Setup without MDA (M365 E3/E5 + MDE Plan 2)
-- Path B — Setup with Full MDA (M365 E5 + MDE Plan 2 + MDA)
+- Path A — Setup without MDA (available or partial source coverage)
+- Path B — Setup with Full MDA source coverage
 - Step 2. Verify Prerequisites & Permissions
 - Option A: Software Requirements
 - Option B: Roles & Portal Permissions
@@ -79,9 +79,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| PowerShell | 344,208 |
+| PowerShell | 393,746 |
 | Python | 73,519 |
-| JavaScript | 47,725 |
+| JavaScript | 47,814 |
 
 ## Build and dependency manifest paths
 
@@ -98,10 +98,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 2
-- Forks at capture: 0
-- Last updated: 2026-09-05T14:12:31Z
-- Last pushed: 2026-09-05T14:12:27Z
+- Stars at capture: 3
+- Forks at capture: 3
+- Last updated: 2026-12-14T22:35:53Z
+- Last pushed: 2026-12-23T15:06:48Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T02:07:19+00:00
+- Captured: 2026-12-28T00:43:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -109,9 +109,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 65
-- Forks at capture: 27
+- Forks at capture: 28
 - Last updated: 2026-10-26T20:21:15Z
-- Last pushed: 2026-12-15T13:28:09Z
+- Last pushed: 2026-12-23T12:42:20Z
 - Topics: azure, devops, devops-tools, documentation-generator, infrastructure-as-code, markdown, powershell, psdocs
 
 ## Required manual review

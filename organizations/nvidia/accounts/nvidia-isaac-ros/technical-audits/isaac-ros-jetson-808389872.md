@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T21:24:42+00:00
+- Generated: 2026-12-28T03:36:03+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_jetson/blob/main/README.md
-- README SHA: bab559e65d806b99c08e5dc06c7461e5bc4ccd68
+- README SHA: 34d9929b324a0520dd33884bf15910e8f32360c6
 - Manifests: isaac_ros_jetson_stats/setup.py, isaac_ros_jetson_stats_services/CMakeLists.txt
 - Sampled source files: isaac_ros_jetson_stats/isaac_ros_jetson_stats/__init__.py, isaac_ros_jetson_stats/isaac_ros_jetson_stats/ros2_jtop_node.py, isaac_ros_jetson_stats/isaac_ros_jetson_stats/utils.py, isaac_ros_jetson_stats/launch/jtop.launch.py
 - Git tree state: captured
-- Evidence fingerprint: de1c0bb2e7d655f8db6342c346a62816005d3d46b50de71a47ed1722a718c2ba
+- Evidence fingerprint: 08bcec094def6f52b60d7d78202cc6739428f489d040c0b8bc8fc7823d474d2e
 
 ## Unverified / unknown
 

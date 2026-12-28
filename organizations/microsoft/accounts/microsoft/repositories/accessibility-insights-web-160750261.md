@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T05:54:03+00:00
+- Captured: 2026-12-28T01:51:42+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -90,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 965
-- Forks at capture: 187
-- Last updated: 2026-12-11T03:48:52Z
-- Last pushed: 2026-12-10T06:16:16Z
+- Stars at capture: 964
+- Forks at capture: 188
+- Last updated: 2026-12-16T23:27:23Z
+- Last pushed: 2026-12-24T13:24:31Z
 - Topics: accessibility, accessibility-insights, chromeextension, hacktoberfest, reactjs, typescript
 
 ## Required manual review

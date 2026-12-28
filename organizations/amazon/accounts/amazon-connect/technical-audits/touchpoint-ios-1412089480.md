@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T23:00:59+00:00
+- Generated: 2026-12-28T03:13:47+00:00
 
 ## Project purpose
 
@@ -24,8 +24,8 @@ No separately supported feature list extracted.
 
 - Languages: Swift, Shell, Python, Makefile
 - Frameworks/libraries: Unknown / not established
-- Dependency names: Unknown / not established
-- Build/package tools: Unknown / not established
+- Dependency names: @aws-crypto/sha256-js, @aws-sdk/client-cloudformation, @aws-sdk/client-cognito-identity-provider, @aws-sdk/client-connect, @aws-sdk/client-secrets-manager, @aws-sdk/client-sts, @aws-sdk/credential-providers, @smithy/signature-v4, @types/aws-lambda, @types/node, amazon-connect-acxd-sdk, aws-cdk, aws-cdk-lib, cdk-nag, constructs, esbuild, tsx, typescript
+- Build/package tools: npm-compatible manifest
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
 - Infrastructure: Unknown / not established
@@ -33,7 +33,7 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, Scripts/check-api-breaks.sh, Scripts/check-build-graph.sh, Scripts/check-competing-pins.sh
+Architecture is not interpreted in evidence-only mode. Sampled source files: Demo/backend/bin/app.ts, Demo/backend/lambda/acxd-deploy/index.ts, Demo/backend/lambda/demo-api/index.ts, Demo/backend/lib/agent-stack.ts
 
 ## Setup and usage
 
@@ -56,11 +56,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: Pac
 ## Evidence and provenance
 
 - README: https://github.com/amazon-connect/touchpoint-ios/blob/main/README.md
-- README SHA: c6280862c223a0126e26758acff2784d01217827
-- Manifests: Makefile
-- Sampled source files: Package.swift, Scripts/check-api-breaks.sh, Scripts/check-build-graph.sh, Scripts/check-competing-pins.sh
+- README SHA: f12dd9a598810f7f8f2b8cb13cd147f22bf56eb5
+- Manifests: Makefile, Demo/backend/package.json
+- Sampled source files: Demo/backend/bin/app.ts, Demo/backend/lambda/acxd-deploy/index.ts, Demo/backend/lambda/demo-api/index.ts, Demo/backend/lib/agent-stack.ts
 - Git tree state: captured
-- Evidence fingerprint: e099c9b439c832b05db627febbd5fb5efb9b886d35c04ea6136036785e6acbf5
+- Evidence fingerprint: 6038410f99c6bb9c14420cba3c215643983b7f954c8637a1d39635dd0805ba59
 
 ## Unverified / unknown
 

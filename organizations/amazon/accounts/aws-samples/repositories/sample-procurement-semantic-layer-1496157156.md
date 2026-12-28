@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-procurement-semantic-layer](https://github.com/aws-samples/sample-procurement-semantic-layer)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-procurement-semantic-layer/blob/main/README.md)
-- README blob SHA: d491d8d4bde37e5e26159dd73d4900b0eaab0170
-- README bytes captured: 11080
+- README blob SHA: cd4cda640fe3f98add5d4e41bd5d5753516e336b
+- README bytes captured: 11263
 - README truncated at capture limit: False
 - Repository ID: 1496157156
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T00:35:33+00:00
+- Captured: 2026-12-28T00:19:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,9 +58,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 342,685 |
+| Python | 353,978 |
 | HTML | 6,827 |
-| Shell | 4,280 |
+| Shell | 4,210 |
 | Makefile | 950 |
 
 ## Build and dependency manifest paths
@@ -83,7 +83,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 0
 - Last updated: 2026-12-17T10:05:50Z
-- Last pushed: 2026-12-17T15:36:02Z
+- Last pushed: 2026-12-26T02:15:49Z
 - Topics: Not supplied
 
 ## Required manual review

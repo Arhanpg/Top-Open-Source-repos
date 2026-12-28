@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T01:59:15+00:00
+- Captured: 2026-12-28T01:20:02+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -117,7 +117,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 107
 - Forks at capture: 69
 - Last updated: 2026-11-28T04:10:48Z
-- Last pushed: 2026-12-19T01:08:08Z
+- Last pushed: 2026-12-25T12:43:38Z
 - Topics: aws, base-blockchain, bitcoin, blockchain, bnb-smart-chain, ethereum, solana
 
 ## Required manual review

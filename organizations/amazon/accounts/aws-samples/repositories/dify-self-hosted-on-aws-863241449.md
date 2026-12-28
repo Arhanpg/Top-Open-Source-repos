@@ -6,8 +6,8 @@
 - Repository: [aws-samples/dify-self-hosted-on-aws](https://github.com/aws-samples/dify-self-hosted-on-aws)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/dify-self-hosted-on-aws/blob/main/README.md)
-- README blob SHA: ef08e8b5bd0ff5a7f3993baa11ae5e9352c04e89
-- README bytes captured: 16116
+- README blob SHA: 824d60e0b113c3ab755d4ee8b68785a65c436887
+- README bytes captured: 18342
 - README truncated at capture limit: False
 - Repository ID: 863241449
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-04T23:20:52+00:00
+- Captured: 2026-12-28T01:33:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -47,7 +47,9 @@ This is repository-owner metadata, not an independently verified technical summa
 - Deploying to a closed network (a.k.a 閉域要件)
 - Additional Environment Variables
 - Connect to Notion
+- Use difyctl
 - Setup Email (SMTP) for user invitation
+- Upgrading from Dify 1.13 to 1.18
 - Running commands in Dify container
 - Connecting to the Dify API container
 - Example output from deployment
@@ -82,9 +84,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 81,327 |
-| Python | 3,969 |
-| Shell | 2,340 |
+| TypeScript | 220,834 |
+| Python | 6,145 |
+| Shell | 4,326 |
 | Dockerfile | 796 |
 | JavaScript | 157 |
 
@@ -108,8 +110,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT-0
 - Stars at capture: 195
 - Forks at capture: 53
-- Last updated: 2026-11-20T09:43:11Z
-- Last pushed: 2026-11-11T11:33:13Z
+- Last updated: 2026-12-23T08:00:13Z
+- Last pushed: 2026-12-23T04:47:20Z
 - Topics: aws-cdk, dify
 
 ## Required manual review

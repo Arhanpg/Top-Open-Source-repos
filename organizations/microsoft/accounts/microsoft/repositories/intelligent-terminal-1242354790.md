@@ -6,8 +6,8 @@
 - Repository: [microsoft/intelligent-terminal](https://github.com/microsoft/intelligent-terminal)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/intelligent-terminal/blob/main/README.md)
-- README blob SHA: 462ffb76f9d1b19c31b3f5d0f0a318346fb96a66
-- README bytes captured: 22723
+- README blob SHA: d1fc7c8342e176c2122dd251b3770adda0021748
+- README bytes captured: 23942
 - README truncated at capture limit: False
 - Repository ID: 1242354790
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T02:20:19+00:00
+- Captured: 2026-12-28T03:04:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -33,6 +33,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Welcome to the Intelligent Terminal repo
 - What is Intelligent Terminal?
+- Try it in your workflow
 - Installing and running Intelligent Terminal
 - Microsoft Store (recommended)
 - WinGet
@@ -60,7 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - Contributing
 - Code of Conduct
 - Security
-- Trademarks
 
 ## README section evidence excerpts
 
@@ -80,15 +80,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 18,808,525 |
-| Rust | 8,710,287 |
-| PowerShell | 4,005,085 |
+| C++ | 18,945,412 |
+| Rust | 8,738,286 |
+| PowerShell | 4,007,306 |
 | C# | 534,865 |
-| C | 249,060 |
+| C | 249,089 |
 | JavaScript | 141,152 |
 | Batchfile | 78,725 |
 | Python | 43,456 |
-| HLSL | 21,372 |
+| HLSL | 21,569 |
 | Roff | 7,142 |
 | Jupyter Notebook | 4,741 |
 | CMake | 4,161 |
@@ -102,7 +102,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - installer/bootstrap/Cargo.toml (capture: captured)
 - samples/ReadConsoleInputStream/ReadConsoleInputStreamDemo.csproj (capture: captured)
 - samples/ReadConsoleInputStream/ReadConsoleInputStreamDemo.sln (capture: captured)
-- tools/wta/Cargo.toml (capture: captured) — dependency clues: agent-client-protocol, anyhow, async-trait, clap, crossterm, futures, image, notify, ratatui, reqwest, rust-i18n, rust-i18n-support, serde, serde_json, sha2, strsim, sys-locale, textwrap, time, tokio
+- tools/wta/Cargo.toml (capture: captured) — dependency clues: agent-client-protocol, anyhow, async-trait, clap, crossterm, futures, image, notify, ratatui, rust-i18n, rust-i18n-support, serde, serde_json, sha2, strsim, sys-locale, textwrap, time, tokio, tokio-util
 - samples/ConPTY/EchoCon/EchoCon.sln (capture: captured)
 
 - Manifest scan truncated by GitHub: False
@@ -114,10 +114,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 2384
-- Forks at capture: 196
-- Last updated: 2026-12-20T00:50:03Z
-- Last pushed: 2026-12-19T05:19:24Z
+- Stars at capture: 2398
+- Forks at capture: 197
+- Last updated: 2026-12-26T20:12:08Z
+- Last pushed: 2026-12-26T00:10:38Z
 - Topics: acp, agent, agent-client-protocol, agentic-ai, ai, cli, command-line, console, copilot, terminal, windows, windows-terminal
 
 ## Required manual review

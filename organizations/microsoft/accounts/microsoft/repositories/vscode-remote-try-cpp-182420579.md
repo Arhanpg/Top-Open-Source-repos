@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T18:14:39+00:00
+- Captured: 2026-12-28T01:37:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,7 +55,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Shell | 1,751 |
-| Dockerfile | 755 |
+| Dockerfile | 826 |
 | C++ | 224 |
 
 ## Build and dependency manifest paths
@@ -73,10 +73,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 206
+- Stars at capture: 207
 - Forks at capture: 156
-- Last updated: 2026-11-19T22:58:07Z
-- Last pushed: 2026-10-10T15:05:38Z
+- Last updated: 2026-12-18T06:43:58Z
+- Last pushed: 2026-12-26T10:04:53Z
 - Topics: Not supplied
 
 ## Required manual review

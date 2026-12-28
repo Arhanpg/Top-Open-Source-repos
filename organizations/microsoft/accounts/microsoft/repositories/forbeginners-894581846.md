@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T20:17:55+00:00
+- Captured: 2026-12-28T02:51:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -83,7 +83,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 28
 - Forks at capture: 11
 - Last updated: 2026-12-13T03:22:12Z
-- Last pushed: 2026-12-13T03:06:27Z
+- Last pushed: 2026-12-22T10:02:07Z
 - Topics: beginner-friendly, curriculum, generative-ai, microsoft, microsoft-for-beginners, open-source, workshop-materials
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [microsoft/vscode-remote-try-python](https://github.com/microsoft/vscode-remote-try-python)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/vscode-remote-try-python/blob/main/README.md)
-- README blob SHA: 94618464bced1f5e65a15f33c672a14bc7839009
-- README bytes captured: 9097
+- README blob SHA: a9cedfcd6a4639317346b3be6c1ca9163fb74482
+- README bytes captured: 9593
 - README truncated at capture limit: False
 - Repository ID: 181778131
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T18:17:27+00:00
+- Captured: 2026-12-28T01:40:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,10 +73,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 942
-- Forks at capture: 1763
-- Last updated: 2026-11-23T15:36:47Z
-- Last pushed: 2026-10-10T15:10:34Z
+- Stars at capture: 946
+- Forks at capture: 1757
+- Last updated: 2026-12-23T03:56:44Z
+- Last pushed: 2026-12-26T10:05:50Z
 - Topics: Not supplied
 
 ## Required manual review

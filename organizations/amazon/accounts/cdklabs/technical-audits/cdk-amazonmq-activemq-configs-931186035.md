@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T03:58:29+00:00
+- Generated: 2026-12-28T03:26:35+00:00
 
 ## Project purpose
 
@@ -58,7 +58,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, packages/@cdklabs/cdk-amazonmq-activemq-config-v5-15-16/package.json, packages/@cdklabs/cdk-amazonmq-activemq-config-v5-16-7/package.json, packages/@cdklabs/cdk-amazonmq-activemq-config-v5-17-6/package.json, packages/@cdklabs/cdk-amazonmq-activemq-config-v5-18-4/package.json, packages/@cdklabs/cdk-amazonmq-activemq-config-v5-19-1/package.json
 - Sampled source files: packages/@cdklabs/cdk-amazonmq-activemq-config-v5-15-16/src/index.ts, packages/@cdklabs/cdk-amazonmq-activemq-config-v5-16-7/src/index.ts, packages/@cdklabs/cdk-amazonmq-activemq-config-v5-17-6/src/index.ts, packages/@cdklabs/cdk-amazonmq-activemq-config-v5-18-4/src/index.ts
 - Git tree state: captured
-- Evidence fingerprint: c655e914271df239bfea2731a623dee2ddf7801bf667777cb6ad84831f74d877
+- Evidence fingerprint: 57aa03c6c1e629c33a4fbbf2b6cb0e2a72807eb84ce124b171c00ae32929c780
 
 ## Unverified / unknown
 

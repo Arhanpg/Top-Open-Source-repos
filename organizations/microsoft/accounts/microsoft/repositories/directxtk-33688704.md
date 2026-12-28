@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T23:45:37+00:00
+- Captured: 2026-12-28T02:34:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -82,10 +82,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 2883
-- Forks at capture: 541
-- Last updated: 2026-12-16T00:13:30Z
-- Last pushed: 2026-12-17T08:12:30Z
+- Stars at capture: 2884
+- Forks at capture: 543
+- Last updated: 2026-12-25T20:47:43Z
+- Last pushed: 2026-12-24T20:29:35Z
 - Topics: cpp-library, desktop, directx, directx-11, directxtk, graphics, microsoft, uwp, xbox
 
 ## Required manual review

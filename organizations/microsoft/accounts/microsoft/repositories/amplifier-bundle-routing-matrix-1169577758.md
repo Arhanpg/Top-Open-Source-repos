@@ -6,8 +6,8 @@
 - Repository: [microsoft/amplifier-bundle-routing-matrix](https://github.com/microsoft/amplifier-bundle-routing-matrix)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/amplifier-bundle-routing-matrix/blob/main/README.md)
-- README blob SHA: ef9e08c2932a95e7795e665329d134edab5c99c9
-- README bytes captured: 34197
+- README blob SHA: 088541793aeb41b37be889b56641b734e04633eb
+- README bytes captured: 33408
 - README truncated at capture limit: False
 - Repository ID: 1169577758
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T06:46:44+00:00
+- Captured: 2026-12-28T02:00:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,7 +75,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 950,629 |
+| Python | 919,859 |
 
 ## Build and dependency manifest paths
 
@@ -93,9 +93,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 3
-- Forks at capture: 12
+- Forks at capture: 13
 - Last updated: 2026-11-09T09:51:37Z
-- Last pushed: 2026-12-08T01:19:19Z
+- Last pushed: 2026-12-22T11:45:50Z
 - Topics: Not supplied
 
 ## Required manual review

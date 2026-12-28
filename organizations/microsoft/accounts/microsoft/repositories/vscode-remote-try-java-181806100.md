@@ -6,8 +6,8 @@
 - Repository: [microsoft/vscode-remote-try-java](https://github.com/microsoft/vscode-remote-try-java)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/vscode-remote-try-java/blob/main/README.md)
-- README blob SHA: 21ddc51664a5cb6bea96c8254886fb588d75c355
-- README bytes captured: 6536
+- README blob SHA: 4df0de33c0a6a41ddd148dc9d756f53fb5e81547
+- README bytes captured: 6461
 - README truncated at capture limit: False
 - Repository ID: 181806100
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T18:16:15+00:00
+- Captured: 2026-12-28T01:38:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -71,10 +71,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 436
-- Forks at capture: 618
-- Last updated: 2026-11-30T11:10:29Z
-- Last pushed: 2026-11-17T22:14:16Z
+- Stars at capture: 438
+- Forks at capture: 620
+- Last updated: 2026-12-18T06:43:54Z
+- Last pushed: 2026-12-26T10:04:01Z
 - Topics: Not supplied
 
 ## Required manual review

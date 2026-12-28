@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T01:07:30+00:00
+- Captured: 2026-12-28T00:46:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,9 +84,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 5,550,613 |
-| TypeScript | 1,469,213 |
-| CSS | 409,108 |
+| Python | 5,570,751 |
+| TypeScript | 1,490,701 |
+| CSS | 373,985 |
 | JavaScript | 136,710 |
 | PLpgSQL | 98,577 |
 | Shell | 2,373 |
@@ -116,7 +116,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 14
 - Forks at capture: 3
 - Last updated: 2026-12-03T03:05:37Z
-- Last pushed: 2026-12-15T10:49:01Z
+- Last pushed: 2026-12-23T05:23:44Z
 - Topics: agentcore, agentic-ai, amazon-aurora, amazon-bedrock, generative-ai, langgraph, model-context-protocol, pgvector, postgresql, strands-agents
 
 ## Required manual review

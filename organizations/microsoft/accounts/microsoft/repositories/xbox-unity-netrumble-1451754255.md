@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T05:46:51+00:00
+- Captured: 2026-12-28T01:50:18+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -96,7 +96,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-12-07T20:51:53Z
-- Last pushed: 2026-12-09T22:11:41Z
+- Last pushed: 2026-12-23T07:54:51Z
 - Topics: game-development, gamedev, gdk, matchmaking, microsoft-gdk, multiplayer, netcode-for-gameobjects, netrumble, playfab, sample, unity, unity-editor, unity-package, unity3d, unity3d-plugin, unity6, windows, xbox, xbox-live, xbox-series
 
 ## Required manual review

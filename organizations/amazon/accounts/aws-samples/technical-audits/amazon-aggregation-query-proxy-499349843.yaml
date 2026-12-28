@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-27T08:01:12+00:00'
-evidence_fingerprint: 444a2b51ca0bed827cbddd19d3813c6f920294b26bdfc8d4b551686d3041cacb
+generated_at: '2026-12-28T03:17:15+00:00'
+evidence_fingerprint: c5480e69056eb27c4932d29bd3efde9b40ba99ef62a38497dae78033259100c7
 repository_metadata:
   company: Amazon
   account: aws-samples
@@ -49,7 +49,11 @@ analysis:
     services.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Java
+    - Python
+    - Dockerfile
+    - Shell
     frameworks_and_libraries: []
     dependencies:
     - amazon-aggregation-query-proxy
@@ -127,7 +131,11 @@ evidence_sources:
   blob_sha: 2288cf8e94866a3681237acf1679210cbf9c15e5
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Java: 288335
+    Python: 12162
+    Dockerfile: 2353
+    Shell: 1260
 - type: Git tree
   status: captured
   sha: c95eefe5c7191043a58ba67061669c6523b3e914

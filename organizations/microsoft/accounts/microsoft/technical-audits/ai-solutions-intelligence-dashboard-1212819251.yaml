@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-27T08:10:08+00:00'
-evidence_fingerprint: 2e7b9946bab0c6cc6c5b9af866152af8268958d9c77603e05298f75258efb3cc
+generated_at: '2026-12-28T03:21:15+00:00'
+evidence_fingerprint: e35e3d0737397fd4fc2e16235a39a98ca46f8371870c141298cafe66ba003081
 repository_metadata:
   company: Microsoft
   account: microsoft
@@ -36,7 +36,10 @@ analysis:
   why_used: Utilizing MSFT Defender to gather analytics around several AI Solutions
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - PowerShell
+    - Python
+    - JavaScript
     frameworks_and_libraries: []
     dependencies:
     - pptxgenjs
@@ -65,7 +68,10 @@ evidence_sources:
   blob_sha: 9fb4b6be3333d4ed96a668bda0884a07e2a8cae8
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    PowerShell: 393746
+    Python: 73519
+    JavaScript: 47814
 - type: Git tree
   status: captured
   sha: a9262cdc7add37a467f166d2dbbda65a0d5a83bb

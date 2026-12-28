@@ -6,7 +6,7 @@
 - Repository: [microsoft/amplifier-constellation-runtime](https://github.com/microsoft/amplifier-constellation-runtime)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/amplifier-constellation-runtime/blob/main/README.md)
-- README blob SHA: ba505f2ec85ecd90ed5195f737094d8f9f9b90bc
+- README blob SHA: 44f79cb925f6e86e90709c3594e68ccc37afc2dc
 - README bytes captured: 4750
 - README truncated at capture limit: False
 - Repository ID: 1443469422
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T10:34:19+00:00
+- Captured: 2026-12-28T02:02:06+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,8 +53,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 1,061,051 |
-| Python | 427,826 |
+| Rust | 1,064,727 |
+| Python | 429,626 |
 | JavaScript | 4,666 |
 
 ## Build and dependency manifest paths
@@ -78,7 +78,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 1
 - Last updated: 2026-11-12T14:33:38Z
-- Last pushed: 2026-12-20T06:19:58Z
+- Last pushed: 2026-12-22T11:48:04Z
 - Topics: agent-client-protocol, agent-runtime, ai-agents, amplifier, constellation, rust
 
 ## Required manual review

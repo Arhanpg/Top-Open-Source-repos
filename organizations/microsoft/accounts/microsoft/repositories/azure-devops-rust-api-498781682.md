@@ -6,8 +6,8 @@
 - Repository: [microsoft/azure-devops-rust-api](https://github.com/microsoft/azure-devops-rust-api)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/azure-devops-rust-api/blob/main/README.md)
-- README blob SHA: 93e36049bee14e20260ebf0378f4057ef07752d9
-- README bytes captured: 5732
+- README blob SHA: d0f8a39c8c1c6a76427e6a0aa5f3d5884ece474e
+- README bytes captured: 5837
 - README truncated at capture limit: False
 - Repository ID: 498781682
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T20:46:32+00:00
+- Captured: 2026-12-28T02:13:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,10 +88,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 75
-- Forks at capture: 27
-- Last updated: 2026-11-01T16:13:50Z
-- Last pushed: 2026-10-26T18:50:30Z
+- Stars at capture: 76
+- Forks at capture: 28
+- Last updated: 2026-12-22T15:55:59Z
+- Last pushed: 2026-12-22T15:54:20Z
 - Topics: archived, deprecated
 
 ## Required manual review

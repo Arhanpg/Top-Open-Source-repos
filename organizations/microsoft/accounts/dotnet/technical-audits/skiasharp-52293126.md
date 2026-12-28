@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T03:59:02+00:00
+- Generated: 2026-12-28T03:24:12+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: samples/SkiaFiddle/scripts/package.json, utils/NativeLibraryMiniTest/docker/Dockerfile, .agents/skills/issue-triage/scripts/requirements.txt, .agents/skills/sample-scout/scripts/requirements.txt, .agents/skills/skia-analyst/scripts/requirements.txt, samples/Gallery/Uno/scripts/package.json
 - Sampled source files: .agents/skills/ci-status/scripts/ci-progress.py, .agents/skills/ci-status/scripts/ci-status.py, .agents/skills/ci-status/scripts/render-ci-status-md.py, .agents/skills/ci-status/scripts/render-ci-status.py
 - Git tree state: captured
-- Evidence fingerprint: 2e07c070033e18eb42b71df97e8464d227d099318c8293ffd1668e52a89afa54
+- Evidence fingerprint: abeb4f13f52aebf93eca41bb61b30ee12e1159573d15eea14710eea527c442ab
 
 ## Unverified / unknown
 

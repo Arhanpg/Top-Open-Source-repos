@@ -6,8 +6,8 @@
 - Repository: [microsoft/azure-databases-aspire](https://github.com/microsoft/azure-databases-aspire)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/azure-databases-aspire/blob/main/README.md)
-- README blob SHA: ff6dd231df9f0a788729bbb3d5fa2871f2022c16
-- README bytes captured: 4651
+- README blob SHA: 230eb8f3b54620da2033e0e6c9a4b1d6ea1ee7c2
+- README bytes captured: 5069
 - README truncated at capture limit: False
 - Repository ID: 1009763255
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T12:02:41+00:00
+- Captured: 2026-12-28T02:12:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -65,8 +65,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 1,449,495 |
-| Python | 166,201 |
+| C# | 1,465,520 |
+| Python | 166,255 |
 | Shell | 1,944 |
 
 ## Build and dependency manifest paths
@@ -90,9 +90,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 4
-- Forks at capture: 11
+- Forks at capture: 12
 - Last updated: 2026-11-10T22:06:04Z
-- Last pushed: 2026-12-18T12:17:26Z
+- Last pushed: 2026-12-25T12:16:17Z
 - Topics: Not supplied
 
 ## Required manual review

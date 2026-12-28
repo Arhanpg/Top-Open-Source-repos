@@ -6,8 +6,8 @@
 - Repository: [microsoft/vscode-remote-try-dotnet](https://github.com/microsoft/vscode-remote-try-dotnet)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/vscode-remote-try-dotnet/blob/main/README.md)
-- README blob SHA: 21c0be204ed2e9ce03e77728f42042911f80b4f3
-- README bytes captured: 8541
+- README blob SHA: 50147a13b03dcc9d8d3a754e8eda89d51e743f38
+- README bytes captured: 8871
 - README truncated at capture limit: False
 - Repository ID: 182343060
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T18:15:27+00:00
+- Captured: 2026-12-28T01:38:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -71,10 +71,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 283
-- Forks at capture: 244
-- Last updated: 2026-12-05T20:31:39Z
-- Last pushed: 2026-10-10T15:08:51Z
+- Stars at capture: 285
+- Forks at capture: 245
+- Last updated: 2026-12-22T02:20:34Z
+- Last pushed: 2026-12-26T10:04:15Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T18:49:56+00:00
+- Generated: 2026-12-28T03:30:52+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: cli/go.mod, cli/Makefile, ci/plugin/package.json, ci/evals/skills-e2e/go.mod
 - Sampled source files: ci/cli/buildmeta/main.go, ci/cli/contracts/helpdocs/main.go, ci/cli/contracts/snapshot/main.go, ci/contracts/main.go
 - Git tree state: captured
-- Evidence fingerprint: f96954179118e998ccc95fb84a1e23093a049d6727da488d51792a2fd79edea1
+- Evidence fingerprint: 1c2046e39f9f43eb34da6258f6d599e13312103b1525a18141fa63bf550c82fe
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T04:08:29+00:00
+- Generated: 2026-12-28T03:29:55+00:00
 
 ## Project purpose
 
@@ -62,7 +62,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: src/Test.Docker/Dockerfile
 - Sampled source files: src/Test.Aot/AotCreateUserRequest.cs, src/Test.Aot/AotJsonContext.cs, src/Test.Aot/AotTlsChainCheck.cs, src/Test.Aot/AotUnregistered.cs
 - Git tree state: captured
-- Evidence fingerprint: fc777dd86ca49b8498d14f6ab5e0033c710ffb11532ffd2fcbd529a421d5614e
+- Evidence fingerprint: a4789e942dcbc9352d90fc1daa1094278eafb432a7c312378e9c16a6d08134fc
 
 ## Unverified / unknown
 

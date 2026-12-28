@@ -6,8 +6,8 @@
 - Repository: [microsoft/azure-sub-migrator](https://github.com/microsoft/azure-sub-migrator)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/azure-sub-migrator/blob/main/README.md)
-- README blob SHA: cda3404c3a7b4a46e1c267f762f4a6e9993ad1e2
-- README bytes captured: 6183
+- README blob SHA: e7dd25184aed0cd414d80ff4ad6681bb4606759c
+- README bytes captured: 6186
 - README truncated at capture limit: False
 - Repository ID: 1180178238
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T19:17:51+00:00
+- Captured: 2026-12-28T02:16:33+00:00
 
 ### Short excerpt (up to 300 words)
 
-> 📊 **Dashboard** — view git clone https://github.com/microsoft/azure-sub-migrator.git cd azure_sub_migrator/ ├── __init__.py # Python 3.9+ Azure CLI If you discover a
+> 📊 **Dashboard** — view git clone https://github.com/microsoft/azure-sub-migrator.git cd azure_sub_migrator/ ├── __init__.py # Python 3.11+ Azure CLI If you discover a
 
 ### README headings
 
@@ -76,7 +76,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Technology and requirements: Prerequisites
 
-> Python 3.9+ Azure CLI
+> Python 3.11+ Azure CLI
 
 ### Limitations and security: Security
 
@@ -111,9 +111,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: NOASSERTION
 - Stars at capture: 12
-- Forks at capture: 8
+- Forks at capture: 9
 - Last updated: 2026-10-02T15:31:27Z
-- Last pushed: 2026-12-18T20:26:35Z
+- Last pushed: 2026-12-25T04:45:35Z
 - Topics: Not supplied
 
 ## Required manual review

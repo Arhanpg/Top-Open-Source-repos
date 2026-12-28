@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-27T13:13:00+00:00'
-evidence_fingerprint: 095383382e5284a4a2e988929ba154df859b14d2fbf98b8b4d0c5133283a0e63
+generated_at: '2026-12-28T03:30:03+00:00'
+evidence_fingerprint: 4c140c53285f4adf1b7847dbed963c004c8e55a41bd9353dbee8b29a50478446
 repository_metadata:
   company: Microsoft
   account: microsoft
@@ -40,7 +40,9 @@ analysis:
     within each category combined by OR.'
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Shell
     frameworks_and_libraries: []
     dependencies:
     - PyJWT
@@ -90,7 +92,9 @@ evidence_sources:
   blob_sha: 8b44e06390a321f9194889b0905b7e007a91e891
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 319419
+    Shell: 128891
 - type: Git tree
   status: captured
   sha: c48c63e5bd1e57e0d378c7fb564a82d1f0dae26a

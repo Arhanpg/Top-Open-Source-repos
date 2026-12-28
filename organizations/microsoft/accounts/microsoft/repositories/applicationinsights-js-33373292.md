@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T10:33:17+00:00
+- Captured: 2026-12-28T02:07:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -108,10 +108,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 689
+- Stars at capture: 688
 - Forks at capture: 269
-- Last updated: 2026-12-16T23:25:23Z
-- Last pushed: 2026-12-18T22:39:53Z
+- Last updated: 2026-12-21T17:55:37Z
+- Last pushed: 2026-12-25T07:24:56Z
 - Topics: analytics, application-insights, azure, javascript, monitoring, observability, pageviews, sdk, typescript, usage
 
 ## Required manual review

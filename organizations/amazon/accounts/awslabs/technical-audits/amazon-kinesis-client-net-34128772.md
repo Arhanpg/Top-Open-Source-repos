@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T10:48:12+00:00
+- Generated: 2026-12-28T03:34:51+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pom.xml
 - Sampled source files: .github/scripts/clean_up_stream_table.sh, .github/scripts/create_stream.sh, .github/scripts/manipulate_properties.sh, .github/scripts/put_words_to_stream.sh
 - Git tree state: captured
-- Evidence fingerprint: 44de222d29a8ac6709b7dea28e438ee7131578d7c4fdfc290c0e5481cdc685e3
+- Evidence fingerprint: c48f29ee02ce03c4ba30f20aa5fe3f7da6868fab31aa6c507ef0c4ce178dd712
 
 ## Unverified / unknown
 

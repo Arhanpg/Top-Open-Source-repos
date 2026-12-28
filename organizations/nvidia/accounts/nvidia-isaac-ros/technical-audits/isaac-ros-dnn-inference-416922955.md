@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T06:59:28+00:00
+- Generated: 2026-12-28T03:18:35+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_dnn_inference/blob/main/README.md
-- README SHA: 583a46b1f75ef067cdfdc32e0043c784a574b940
+- README SHA: 1bfbb309f2c16676aeb79c808ee6581b9ac17577
 - Manifests: isaac_ros_dnn_image_encoder/CMakeLists.txt, isaac_ros_tensor_proc/CMakeLists.txt, isaac_ros_tensor_rt/CMakeLists.txt, isaac_ros_triton/CMakeLists.txt, tensorrt_conversions/CMakeLists.txt, triton_conversions/CMakeLists.txt
 - Sampled source files: isaac_ros_tensor_proc/src/image_tensor_normalize_node.cpp, isaac_ros_tensor_proc/src/image_to_tensor_node.cpp, isaac_ros_tensor_proc/src/interleaved_to_planar_node.cpp, isaac_ros_tensor_proc/src/normalize_node.cpp
 - Git tree state: captured
-- Evidence fingerprint: f7dc72e1915bac6bc10a2abf910f8346c25dcf04eb84c6375b0c00f1ad158ddf
+- Evidence fingerprint: efd2d19ce6ce5807c9956e79a77b8287e10f5bc3ff2cce563e8343988f8714f3
 
 ## Unverified / unknown
 

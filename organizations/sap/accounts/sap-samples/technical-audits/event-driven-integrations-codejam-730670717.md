@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-12T17:12:18+00:00
+- Generated: 2026-12-28T03:28:12+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Gemfile, requirements.txt, .devcontainer/Dockerfile, exercises/08-cloudevents-sdk/code/package.json, exercises/10-consume-message-from-CAP/code/edi-codejam-cap-processor/Dockerfile, exercises/10-consume-message-from-CAP/code/edi-codejam-cap-processor/package.json
 - Sampled source files: .sap/code/08-cloud-events-sdk/app.js, .sap/code/10-consume-message-from-CAP/server.js, exercises/08-cloudevents-sdk/code/app.js, exercises/10-consume-message-from-CAP/code/edi-codejam-cap-processor/srv/server.js
 - Git tree state: captured
-- Evidence fingerprint: adcb7e9608d2584857c7fb6a41601af91601a0930c35bfca22b4199b51fd510a
+- Evidence fingerprint: 9bc928bf25f57532857d10f581939eb2a2836a9e4999a373d38ca0c8854e83b3
 
 ## Unverified / unknown
 

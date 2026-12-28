@@ -6,8 +6,8 @@
 - Repository: [microsoft/amplifier-module-provider-openai](https://github.com/microsoft/amplifier-module-provider-openai)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/amplifier-module-provider-openai/blob/main/README.md)
-- README blob SHA: 6bd92338ae7ab5ea81140aeb6b5493ff7dad9dd2
-- README bytes captured: 95320
+- README blob SHA: 70b0e9065a9e9db0ef309a923c74dc8d558a425e
+- README bytes captured: 95158
 - README truncated at capture limit: False
 - Repository ID: 1072547097
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T10:36:54+00:00
+- Captured: 2026-12-28T02:03:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 2,392,790 |
+| Python | 2,483,589 |
 
 ## Build and dependency manifest paths
 
@@ -102,9 +102,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 7
-- Forks at capture: 14
+- Forks at capture: 15
 - Last updated: 2026-11-08T11:00:19Z
-- Last pushed: 2026-12-16T18:06:38Z
+- Last pushed: 2026-12-26T10:35:15Z
 - Topics: Not supplied
 
 ## Required manual review

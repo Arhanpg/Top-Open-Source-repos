@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-27T23:24:29+00:00
+Updated: 2026-12-28T03:40:12+00:00
 
 ## Status counts
 
-- evidence_only: 558
+- evidence_only: 559
 
 ## Repository dossiers
 
@@ -486,6 +486,7 @@ Updated: 2026-12-27T23:24:29+00:00
 | amazon-ecr-cross-region-replication-207858071 | evidence_only | [amazon-ecr-cross-region-replication-207858071.md](amazon-ecr-cross-region-replication-207858071.md) | [amazon-ecr-cross-region-replication-207858071.yaml](amazon-ecr-cross-region-replication-207858071.yaml) |
 | amazon-ecr-dynamic-repository-creation-775578897 | evidence_only | [amazon-ecr-dynamic-repository-creation-775578897.md](amazon-ecr-dynamic-repository-creation-775578897.md) | [amazon-ecr-dynamic-repository-creation-775578897.yaml](amazon-ecr-dynamic-repository-creation-775578897.yaml) |
 | amazon-ecr-helper-for-aws-healthomics-740723231 | evidence_only | [amazon-ecr-helper-for-aws-healthomics-740723231.md](amazon-ecr-helper-for-aws-healthomics-740723231.md) | [amazon-ecr-helper-for-aws-healthomics-740723231.yaml](amazon-ecr-helper-for-aws-healthomics-740723231.yaml) |
+| amazon-ecr-ingestion-demo-724301597 | evidence_only | [amazon-ecr-ingestion-demo-724301597.md](amazon-ecr-ingestion-demo-724301597.md) | [amazon-ecr-ingestion-demo-724301597.yaml](amazon-ecr-ingestion-demo-724301597.yaml) |
 | amazon-eks-pod-logs-to-cloudtrail-lake-801303781 | evidence_only | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md) | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml) |
 | amazon-prometheus-bedrock-agent-example-842113150 | evidence_only | [amazon-prometheus-bedrock-agent-example-842113150.md](amazon-prometheus-bedrock-agent-example-842113150.md) | [amazon-prometheus-bedrock-agent-example-842113150.yaml](amazon-prometheus-bedrock-agent-example-842113150.yaml) |
 | amazon-s3-cache-with-amazon-elasticache-redis-175710154 | evidence_only | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.md](amazon-s3-cache-with-amazon-elasticache-redis-175710154.md) | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml](amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml) |

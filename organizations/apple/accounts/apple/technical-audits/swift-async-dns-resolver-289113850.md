@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T19:24:43+00:00
+- Generated: 2026-12-28T03:29:31+00:00
 
 ## Project purpose
 
@@ -55,7 +55,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: Package.swift, Sources/AsyncDNSResolver/AsyncDNSResolver.swift, Sources/AsyncDNSResolver/c-ares/AresChannel.swift, Sources/AsyncDNSResolver/c-ares/AresOptions.swift
 - Git tree state: captured
-- Evidence fingerprint: 04aa391ab0f225d4c697cbc004939556fa823ebd06d185fe69554d390068478c
+- Evidence fingerprint: 19bfb9aff77e61584bfc6a883f9a6732361db131711680923ce29cc429b8c79c
 
 ## Unverified / unknown
 

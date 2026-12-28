@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T02:43:33+00:00
+- Captured: 2026-12-28T03:10:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -89,9 +89,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 62
-- Forks at capture: 48
-- Last updated: 2026-11-13T17:55:01Z
-- Last pushed: 2026-12-18T14:33:09Z
+- Forks at capture: 49
+- Last updated: 2026-12-22T03:59:29Z
+- Last pushed: 2026-12-24T22:30:56Z
 - Topics: javascript, kiota, openapi, rest-api, typescript
 
 ## Required manual review

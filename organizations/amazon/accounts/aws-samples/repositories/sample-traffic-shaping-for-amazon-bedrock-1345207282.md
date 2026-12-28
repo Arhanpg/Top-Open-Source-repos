@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-traffic-shaping-for-amazon-bedrock](https://github.com/aws-samples/sample-traffic-shaping-for-amazon-bedrock)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-traffic-shaping-for-amazon-bedrock/blob/main/README.md)
-- README blob SHA: f7b06e23fbccbdda44f35e3f09f9e7d2e7d2d3d8
-- README bytes captured: 23725
+- README blob SHA: a91a16698906ef5da206367e85a9482d76abeb26
+- README bytes captured: 25361
 - README truncated at capture limit: False
 - Repository ID: 1345207282
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T06:39:09+00:00
+- Captured: 2026-12-28T00:50:09+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,6 +48,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Visualize and replay a real demo
 - When to use it
 - When not to use it
+- Upgrading an existing stack
 - Limitations and known constraints
 - Repository layout
 - Documentation
@@ -78,7 +79,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,065,362 |
+| Python | 1,094,080 |
 | Shell | 30,434 |
 | HTML | 23,094 |
 | Makefile | 20,337 |
@@ -104,7 +105,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 6
 - Forks at capture: 1
 - Last updated: 2026-11-04T01:16:06Z
-- Last pushed: 2026-12-11T23:24:45Z
+- Last pushed: 2026-12-25T23:24:00Z
 - Topics: Not supplied
 
 ## Required manual review

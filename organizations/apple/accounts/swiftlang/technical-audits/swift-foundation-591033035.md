@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T11:03:18+00:00
+- Generated: 2026-12-28T03:38:03+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, Sources/CMakeLists.txt, cmake/modules/CMakeLists.txt, Sources/_FoundationCShims/CMakeLists.txt, Sources/_FoundationInternationalizationData/CMakeLists.txt, Sources/FoundationEssentials/CMakeLists.txt
 - Sampled source files: Benchmarks/Benchmarks/AttributedString/BenchmarkAttributedString.swift, Benchmarks/Benchmarks/Base64/Base64.swift, Benchmarks/Benchmarks/CharacterSet/BenchmarkCharacterSet.swift, Benchmarks/Benchmarks/Data/BenchmarkData.swift
 - Git tree state: captured
-- Evidence fingerprint: 6a237d45394105151cf085d288fe8bedbe85dc527a00d6f41d8e939109bece5c
+- Evidence fingerprint: 3114c04ba74d18c1faef9ef5e4d96cff017b6d5c4f587343d0ead0520e395643
 
 ## Unverified / unknown
 

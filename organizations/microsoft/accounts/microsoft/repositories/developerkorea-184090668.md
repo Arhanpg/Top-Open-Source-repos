@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T14:56:26+00:00
+- Captured: 2026-12-28T02:33:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,9 +73,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 69
-- Forks at capture: 15
+- Forks at capture: 16
 - Last updated: 2026-10-07T08:02:12Z
-- Last pushed: 2026-11-20T04:56:01Z
+- Last pushed: 2026-12-25T10:23:16Z
 - Topics: azure, microsoft, microsoft365, power-platform
 
 ## Required manual review

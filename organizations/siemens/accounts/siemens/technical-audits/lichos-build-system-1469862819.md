@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-11T11:22:23+00:00
+- Generated: 2026-12-28T03:22:43+00:00
 
 ## Project purpose
 
@@ -64,7 +64,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: lic
 - Manifests: pyproject.toml, lichoscli/commands/setup.py
 - Sampled source files: lichoscli/__main__.py, lichoscli/cli.py, lichoscli/core/__init__.py, lichoscli/core/config.py
 - Git tree state: captured
-- Evidence fingerprint: 36163a9dc422c1c321a6ee73a13bc3ef68ae914808dd5c78085485e8f31d3e37
+- Evidence fingerprint: 6d2cab14c7cc4c4c78a55835b58399a045d54b6257af1feb8c71e1808b30dd65
 
 ## Unverified / unknown
 

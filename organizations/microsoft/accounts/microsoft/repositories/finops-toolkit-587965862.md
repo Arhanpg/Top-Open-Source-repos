@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T01:03:53+00:00
+- Captured: 2026-12-28T02:48:09+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,8 +53,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| PowerShell | 25,344,733 |
-| Bicep | 745,150 |
+| PowerShell | 25,370,917 |
+| Bicep | 754,207 |
 | Power Query | 51,122 |
 | JavaScript | 38,551 |
 | TSQL | 16,897 |
@@ -78,10 +78,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 640
-- Forks at capture: 277
-- Last updated: 2026-12-17T13:18:19Z
-- Last pushed: 2026-12-19T08:50:37Z
+- Stars at capture: 642
+- Forks at capture: 278
+- Last updated: 2026-12-26T03:44:44Z
+- Last pushed: 2026-12-27T07:04:57Z
 - Topics: azure, azure-cost-management, cost-management, finops, microsoft-cloud
 
 ## Required manual review

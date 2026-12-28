@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-offchain-to-onchain-settlement](https://github.com/aws-samples/sample-offchain-to-onchain-settlement)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-offchain-to-onchain-settlement/blob/main/README.md)
-- README blob SHA: ee49bd3ee2411501ce6632dec3464b5902c144be
-- README bytes captured: 13974
+- README blob SHA: a1c194455252f357d2141833710f1c7393cd1716
+- README bytes captured: 14184
 - README truncated at capture limit: False
 - Repository ID: 1197541725
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T00:10:22+00:00
+- Captured: 2026-12-28T00:04:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,11 +88,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 46,149 |
-| TypeScript | 36,546 |
-| Go | 29,436 |
+| Python | 92,885 |
+| TypeScript | 61,380 |
+| Go | 58,705 |
+| Rust | 24,770 |
 | Solidity | 20,687 |
-| Shell | 5,371 |
+| Shell | 12,127 |
 | JavaScript | 616 |
 | HTML | 372 |
 | CSS | 23 |
@@ -105,6 +106,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - cre/go.mod (capture: captured) — dependency clues: github.com/davecgh/go-spew, github.com/decred/dcrd/dcrec/secp256k1/v4, github.com/ethereum/go-ethereum, github.com/go-viper/mapstructure/v2, github.com/holiman/uint256, github.com/pmezard/go-difflib, github.com/shopspring/decimal, github.com/smartcontractkit/chainlink-protos/cre/go, github.com/smartcontractkit/cre-sdk-go, github.com/smartcontractkit/cre-sdk-go/capabilities/blockchain/evm, github.com/smartcontractkit/cre-sdk-go/capabilities/networking/http, github.com/smartcontractkit/cre-sdk-go/capabilities/scheduler/cron, github.com/stretchr/testify, golang.org/x/crypto, golang.org/x/sys, google.golang.org/protobuf, gopkg.in/yaml.v3
 - infra/requirements.txt (capture: captured) — dependency clues: aws-cdk-lib, cdk-nag, constructs
 - web-ui/package.json (capture: captured) — dependency clues: @eslint/js, @tailwindcss/vite, @tanstack/react-query, @types/node, @types/react, @types/react-dom, @vitejs/plugin-react, eslint, eslint-plugin-react-hooks, eslint-plugin-react-refresh, globals, react, react-dom, react-router-dom, tailwindcss, typescript, typescript-eslint, viem, vite
+- non-evm-deployments/solana/Cargo.toml (capture: captured)
+- non-evm-deployments/solana/package.json (capture: captured) — dependency clues: @coral-xyz/anchor, @noble/curves, @noble/hashes, @solana/spl-token, @solana/web3.js, @types/chai, @types/mocha, @types/node, chai, mocha, ts-mocha, ts-node, typescript
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -118,7 +121,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 10
 - Forks at capture: 1
 - Last updated: 2026-11-06T04:39:29Z
-- Last pushed: 2026-12-16T19:57:58Z
+- Last pushed: 2026-12-24T17:30:48Z
 - Topics: amazon-web-services, aws, blockchain, chainlink, cre, digital-asset-settlement, digital-assets, evm, financial-messaging, iso20022, orchestration, serverless, smart-contracts, solidity, stablecoin, swift, tokenization, tokenized-deposit, web3
 
 ## Required manual review

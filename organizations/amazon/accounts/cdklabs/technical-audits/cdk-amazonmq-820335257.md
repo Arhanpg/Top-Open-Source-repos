@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T03:55:08+00:00
+- Generated: 2026-12-28T03:23:39+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: package.json
 - Sampled source files: src/activemq/index.ts, src/activemq/lambda/index.ts, src/activemq/usermanagement/index.ts, src/index.ts
 - Git tree state: captured
-- Evidence fingerprint: bffe6a4cae0f1e2392fcf815bfb6d59898f50dc6df55a6ed04dfc8a1e357700a
+- Evidence fingerprint: 257fa1e4624db3b764585b578d4373f5c840972f40ade69ca6bd34eddbd11a61
 
 ## Unverified / unknown
 

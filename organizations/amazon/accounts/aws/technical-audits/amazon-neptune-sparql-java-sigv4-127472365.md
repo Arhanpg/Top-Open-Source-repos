@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-05T02:11:42+00:00
+- Generated: 2026-12-28T03:17:07+00:00
 
 ## Project purpose
 
@@ -54,7 +54,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pom.xml
 - Sampled source files: src/main/java/com/amazonaws/neptune/client/jena/AwsSigningHttpClient.java, src/main/java/com/amazonaws/neptune/client/jena/NeptuneJenaSigV4Example.java, src/main/java/com/amazonaws/neptune/client/rdf4j/NeptuneRdf4JSigV4Example.java, src/main/java/com/amazonaws/neptune/client/rdf4j/NeptuneSparqlRepository.java
 - Git tree state: captured
-- Evidence fingerprint: 0adaf7218292935471e3de2ba14886cb2b7445141a1667a47127d7b855a6894d
+- Evidence fingerprint: 86bd88e3737a713bd1f4d94001a8893300271642e8cbb797e3e25d2d1334142a
 
 ## Unverified / unknown
 

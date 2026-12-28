@@ -6,8 +6,8 @@
 - Repository: [microsoft/vscode-remote-try-php](https://github.com/microsoft/vscode-remote-try-php)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/vscode-remote-try-php/blob/main/README.md)
-- README blob SHA: cbddef726298c6f0ad15d26dd33207bd434a5af9
-- README bytes captured: 8031
+- README blob SHA: 8808c54d12f71b78119d33b1111e45b6b3e64179
+- README bytes captured: 7862
 - README truncated at capture limit: False
 - Repository ID: 182420419
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T18:17:03+00:00
+- Captured: 2026-12-28T01:39:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -71,10 +71,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 250
-- Forks at capture: 306
-- Last updated: 2026-11-12T04:20:34Z
-- Last pushed: 2026-10-10T15:05:06Z
+- Stars at capture: 252
+- Forks at capture: 307
+- Last updated: 2026-12-18T06:43:55Z
+- Last pushed: 2026-12-26T10:05:22Z
 - Topics: Not supplied
 
 ## Required manual review

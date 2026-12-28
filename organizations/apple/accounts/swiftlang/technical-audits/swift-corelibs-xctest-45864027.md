@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T04:01:56+00:00
+- Generated: 2026-12-28T03:14:43+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, Dockerfile, cmake/modules/CMakeLists.txt
 - Sampled source files: build_script.py, Package.swift, Sources/XCTest/Private/ArgumentParser.swift, Sources/XCTest/Private/IgnoredErrors.swift
 - Git tree state: captured
-- Evidence fingerprint: ac01d1c3154ec89d9c38e16e32983e1b7412f8ea2fbc51d142801460f76e5739
+- Evidence fingerprint: 1fb6915924285bce88b5f0a8b700cd71c0a81f206a89cb15b7e443cca310e7bc
 
 ## Unverified / unknown
 

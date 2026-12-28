@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T02:18:31+00:00
+- Captured: 2026-12-28T00:50:21+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,7 +57,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 3,836,714 |
+| Rust | 3,836,703 |
 | PowerShell | 21,558 |
 | Shell | 19,708 |
 | Dockerfile | 7,494 |
@@ -85,9 +85,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 18
-- Forks at capture: 24
+- Forks at capture: 25
 - Last updated: 2026-11-09T20:06:30Z
-- Last pushed: 2026-12-17T00:55:50Z
+- Last pushed: 2026-12-25T05:21:49Z
 - Topics: Not supplied
 
 ## Required manual review

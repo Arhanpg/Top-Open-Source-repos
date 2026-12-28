@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T02:41:09+00:00
+- Captured: 2026-12-28T03:09:35+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,9 +70,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 10
-- Forks at capture: 19
+- Forks at capture: 21
 - Last updated: 2026-11-11T12:03:35Z
-- Last pushed: 2026-12-17T13:42:09Z
+- Last pushed: 2026-12-22T14:09:42Z
 - Topics: go, go-sdk, golang, json, kiota, openapi
 
 ## Required manual review

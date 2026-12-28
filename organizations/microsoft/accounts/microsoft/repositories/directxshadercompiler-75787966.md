@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T22:37:05+00:00
+- Captured: 2026-12-28T02:34:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -107,10 +107,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 3727
-- Forks at capture: 933
-- Last updated: 2026-12-19T06:32:27Z
-- Last pushed: 2026-12-19T00:09:25Z
+- Stars at capture: 3730
+- Forks at capture: 939
+- Last updated: 2026-12-25T18:49:19Z
+- Last pushed: 2026-12-21T12:14:30Z
 - Topics: directx-shader-compiler, dxil, hlsl, shader-programs
 
 ## Required manual review

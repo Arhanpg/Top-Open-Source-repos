@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-27T07:53:51+00:00'
-evidence_fingerprint: b952a9bd6ada633c6fd95af0d894d387aead60e53e33bfa6eb75e355cac5cc01
+generated_at: '2026-12-28T03:14:12+00:00'
+evidence_fingerprint: 3f143074f7e11fdd04799ec4c89eb762da358c51600d05951dd4374175d87c68
 repository_metadata:
   company: Amazon
   account: aws-samples
@@ -47,7 +47,13 @@ analysis:
     Amazon Web Services (AWS).
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Jupyter Notebook
+    - Python
+    - JavaScript
+    - Shell
+    - HTML
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies:
     - aioboto3
@@ -111,7 +117,13 @@ evidence_sources:
   blob_sha: cdf35e624007031f9d0d2a9d57cd600df1dbcca4
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Jupyter Notebook: 13378649
+    Python: 5886124
+    JavaScript: 107309
+    Shell: 1752
+    HTML: 642
+    Dockerfile: 565
 - type: Git tree
   status: captured
   sha: 1d72f5c31aedd668fd57df1c4fe4289875f5f6db

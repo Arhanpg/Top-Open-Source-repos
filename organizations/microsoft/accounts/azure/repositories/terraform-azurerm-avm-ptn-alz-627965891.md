@@ -6,8 +6,8 @@
 - Repository: [Azure/terraform-azurerm-avm-ptn-alz](https://github.com/Azure/terraform-azurerm-avm-ptn-alz)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/terraform-azurerm-avm-ptn-alz/blob/main/README.md)
-- README blob SHA: a75e864e0a33a04162f2f7b22e7bbb0739bf8e72
-- README bytes captured: 53342
+- README blob SHA: ffc36b947b28d6d496dc41acd0cf289418f5425f
+- README bytes captured: 54089
 - README truncated at capture limit: False
 - Repository ID: 627965891
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T02:46:32+00:00
+- Captured: 2026-12-28T01:04:09+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,6 +48,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - <a name="input_delays"></a> [delays](#input\_delays)
 - <a name="input_enable_telemetry"></a> [enable\_telemetry](#input\_enable\_telemetry)
 - <a name="input_management_group_hierarchy_settings"></a> [management\_group\_hierarchy\_settings](#input\_management\_group\_hierarchy\_settings)
+- <a name="input_management_group_resource_provider_registrations"></a> [management\_group\_resource\_provider\_registrations](#input\_management\_group\_resource\_provider\_registrations)
 - <a name="input_management_group_role_assignments"></a> [management\_group\_role\_assignments](#input\_management\_group\_role\_assignments)
 - <a name="input_management_groups_dependencies"></a> [management\_groups\_dependencies](#input\_management\_groups\_dependencies)
 - <a name="input_override_policy_definition_parameter_assign_permissions_set"></a> [override\_policy\_definition\_parameter\_assign\_permissions\_set](#input\_override\_policy\_definition\_parameter\_assign\_permissions\_set)
@@ -60,7 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - <a name="input_policy_role_assignments_dependencies"></a> [policy\_role\_assignments\_dependencies](#input\_policy\_role\_assignments\_dependencies)
 - <a name="input_resource_types"></a> [resource\_types](#input\_resource\_types)
 - <a name="input_retries"></a> [retries](#input\_retries)
-- <a name="input_role_assignment_definition_lookup_enabled"></a> [role\_assignment\_definition\_lookup\_enabled](#input\_role\_assignment\_definition\_lookup\_enabled)
 
 ## README section evidence excerpts
 
@@ -84,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 140,677 |
+| HCL | 157,426 |
 | PowerShell | 706 |
 
 ## Build and dependency manifest paths
@@ -103,9 +103,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 133
-- Forks at capture: 48
+- Forks at capture: 49
 - Last updated: 2026-12-11T15:52:46Z
-- Last pushed: 2026-12-14T08:55:25Z
+- Last pushed: 2026-12-24T05:20:48Z
 - Topics: avm, azure-verified-modules
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T22:11:39+00:00
+- Generated: 2026-12-28T03:32:19+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Swift, CMake, Shell
+- Languages: Swift, CMake
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: CMake configuration
@@ -50,11 +50,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/apple/swift-certificates/blob/main/README.md
-- README SHA: 008fc0f125030331e65e9ac92b0645b6499ece29
+- README SHA: ef42ce78d9060999f9702b193fa964d787d3a9f2
 - Manifests: CMakeLists.txt, Sources/CMakeLists.txt, cmake/modules/CMakeLists.txt, Sources/_CertificateInternals/CMakeLists.txt, Sources/X509/CMakeLists.txt
 - Sampled source files: Benchmarks/Benchmarks/CertificatesBenchmark/Benchmarks.swift, Benchmarks/Benchmarks/CertificatesBenchmark/CACertificates.swift, Benchmarks/Benchmarks/CertificatesBenchmark/ParseWebPKI.swift, Benchmarks/Benchmarks/CertificatesBenchmark/TinyArrayAppend.swift
 - Git tree state: captured
-- Evidence fingerprint: 58040553e57a159794a38c728883e4c7058e73135a65b3942583f3d0ec9b55c3
+- Evidence fingerprint: 9b69e4a831d76f21a41550a44a12e1fd52ef255c083eb2797924078eaed3f632
 
 ## Unverified / unknown
 

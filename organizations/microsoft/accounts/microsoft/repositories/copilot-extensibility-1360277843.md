@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T21:24:51+00:00
+- Captured: 2026-12-28T02:26:09+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,10 +48,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Astro | 75,114 |
-| TypeScript | 17,780 |
+| Astro | 74,663 |
+| TypeScript | 18,914 |
 | CSS | 6,302 |
-| JavaScript | 603 |
+| JavaScript | 2,492 |
 
 ## Build and dependency manifest paths
 
@@ -69,9 +69,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 3
-- Forks at capture: 2
+- Forks at capture: 3
 - Last updated: 2026-12-20T00:52:09Z
-- Last pushed: 2026-12-17T16:35:47Z
+- Last pushed: 2026-12-22T13:55:34Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T02:41:57+00:00
+- Captured: 2026-12-28T03:09:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,7 +70,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 8
 - Forks at capture: 6
 - Last updated: 2026-11-11T14:27:59Z
-- Last pushed: 2026-12-17T13:56:02Z
+- Last pushed: 2026-12-22T14:09:30Z
 - Topics: go, kiota
 
 ## Required manual review

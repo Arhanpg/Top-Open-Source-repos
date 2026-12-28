@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-17T19:35:34+00:00'
-evidence_fingerprint: 876dcc76ac3bedfb7974f16180e3994796d4783549799f84bd4156e2deb9df87
+generated_at: '2026-12-28T03:31:24+00:00'
+evidence_fingerprint: 1076af34b021ff6fdc10336c9f948f6e37e80313eaef17714ad48fc6017c0fd6
 repository_metadata:
   company: Tencent
   account: Tencent
@@ -15,11 +15,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-10-27T07:28:33Z'
-  stars: 1064
+  pushed_at: '2026-12-23T12:30:27Z'
+  stars: 1068
   readme_url: https://github.com/Tencent/WeSmartFlow/blob/main/README.md
   readme_path: README.md
-  readme_sha: b5e35d694cf13a8811e37bd342495344e937ae6d
+  readme_sha: dbdf70f7e9990f6c8066993e50868b6b6c9869dc
   manifest_paths:
   - backend/requirements.txt
   - frontend/package.json
@@ -34,11 +34,11 @@ repository_metadata:
   - frontend/src/components/QuizCard/index.js
   repository_tree:
     status: captured
-    sha: 6304e9758ad5e8461c1e23a9c0871ce0951061c7
+    sha: ab71e39253683aee72a6ce885cb17d724192085c
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
-  purpose: '**让 AI 陪你理解、尝试、记住，也陪你走进知识发生的现场。**'
+  purpose: '**让 AI 陪你理解、尝试、记住，也把抽象知识变成看得见的 2D/3D 动态世界。**'
   why_used: Every question can open a new path. WeSmartFlow turns learning into conversation, exploration, stories,
     and hands-on discovery.
   core_features: []
@@ -47,17 +47,17 @@ analysis:
     - Python
     - Vue
     - JavaScript
+    - HTML
     - CSS
     - Shell
-    - HTML
     frameworks_and_libraries: []
     dependencies:
-    - 3d-force-graph
     - '@eslint/js'
     - '@stylistic/stylelint-plugin'
     - '@vitejs/plugin-vue'
     - PyJWT
     - PyYAML
+    - acorn
     - annotated-doc
     - annotated-types
     - anyio
@@ -80,13 +80,13 @@ analysis:
     - eslint-plugin-vue
     - fastapi
     - feedparser
-    - force-graph
     - globals
     - h11
     - htmldate
     - httpcore
     - httpx
     - idna
+    - imageio-ffmpeg
     - jiter
     - json_repair
     - jusText
@@ -94,8 +94,9 @@ analysis:
     - lxml
     - lxml_html_clean
     - marked
+    - mpmath
+    - numpy
     - openai
-    - pdf-lib
     - pdfjs-dist
     - pdfminer.six
     - pdfplumber
@@ -113,6 +114,7 @@ analysis:
     - qrcode
     - regex
     - requests
+    - scipy
     - sgmllib3k
     - six
     - sniffio
@@ -155,15 +157,15 @@ evidence_sources:
 - type: README
   url: https://github.com/Tencent/WeSmartFlow/blob/main/README.md
   path: README.md
-  blob_sha: b5e35d694cf13a8811e37bd342495344e937ae6d
+  blob_sha: dbdf70f7e9990f6c8066993e50868b6b6c9869dc
   retrieved: true
 - type: manifest
   path: backend/requirements.txt
-  blob_sha: d7e2ed9c542335854309b9e7902b990ee7ea422a
+  blob_sha: a98652ce9dfabd6a64b5f5d74e8a713c1b01c023
   retrieved: true
 - type: manifest
   path: frontend/package.json
-  blob_sha: 4ad13ede29c7e411d4b3f3980f767b4555c40103
+  blob_sha: 698048710068340d12426dffb98f1b5eec3cc309
   retrieved: true
 - type: manifest
   path: examples/chemastry_lab/package.json
@@ -183,19 +185,19 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Python: 2681247
-    Vue: 1040647
-    JavaScript: 133555
-    CSS: 18727
-    Shell: 3105
-    HTML: 1549
+    Python: 6731419
+    Vue: 1327224
+    JavaScript: 576192
+    HTML: 19489
+    CSS: 19105
+    Shell: 5434
 - type: Git tree
   status: captured
-  sha: 6304e9758ad5e8461c1e23a9c0871ce0951061c7
+  sha: ab71e39253683aee72a6ce885cb17d724192085c
   truncated: false
 - type: source_file
   path: frontend/src/api/index.js
-  blob_sha: f11b34865b9bc779d5a6cc1b5fbd059384d6fe26
+  blob_sha: 02ffa6347be3d841525ee3882310fc5fafaf71d9
   retrieved: true
 - type: source_file
   path: frontend/src/components/EduViz/index.js

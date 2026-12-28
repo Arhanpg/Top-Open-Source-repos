@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-27T13:03:08+00:00'
-evidence_fingerprint: f58d82c03dd84ba88001386379eee75624283777d033d7bfc8c11d2888519581
+generated_at: '2026-12-28T03:26:20+00:00'
+evidence_fingerprint: f19b745139d8446e32b62839963fe99f57adaeceec6bbd8e78c21db0957d2e72
 repository_metadata:
   company: Amazon
   account: aws-samples
@@ -40,7 +40,10 @@ analysis:
   why_used: This is a workshop designed for Amazon Bedrock a foundational model service.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Shell
     frameworks_and_libraries: []
     dependencies:
     - anthropic
@@ -109,7 +112,10 @@ evidence_sources:
   blob_sha: e9bf5c64b291fe98aeb6e0ec6349147cfd7e12f5
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Jupyter Notebook: 1354831
+    Python: 200750
+    Shell: 195
 - type: Git tree
   status: captured
   sha: 7324488b2fbd53ef5eb0da4206b2271f253368dc

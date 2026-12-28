@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T09:47:26+00:00
+- Captured: 2026-12-28T01:07:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,10 +73,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 1043
+- Stars at capture: 1044
 - Forks at capture: 166
-- Last updated: 2026-12-15T23:57:18Z
-- Last pushed: 2026-12-16T02:06:26Z
+- Last updated: 2026-12-24T14:55:50Z
+- Last pushed: 2026-12-26T03:43:12Z
 - Topics: analyzer, async, dotnet, netstandard, nuget, synchronization-primitives, threading, ui-thread
 
 ## Required manual review

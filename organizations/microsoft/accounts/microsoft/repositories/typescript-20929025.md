@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T09:42:15+00:00
+- Captured: 2026-12-28T00:53:35+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,7 +52,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Go | 26,493,725 |
-| TypeScript | 4,873,136 |
+| TypeScript | 4,877,195 |
 | JavaScript | 213,392 |
 | Assembly | 17,075 |
 | Shell | 265 |
@@ -77,10 +77,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 112103
-- Forks at capture: 13984
-- Last updated: 2026-12-20T05:29:55Z
-- Last pushed: 2026-12-20T01:18:44Z
+- Stars at capture: 112217
+- Forks at capture: 13950
+- Last updated: 2026-12-27T07:06:32Z
+- Last pushed: 2026-12-23T17:47:57Z
 - Topics: javascript, language, typechecker, typescript
 
 ## Required manual review

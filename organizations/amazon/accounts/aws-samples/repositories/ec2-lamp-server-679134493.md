@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T19:10:25+00:00
+- Captured: 2026-12-28T01:34:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -112,7 +112,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 28
 - Forks at capture: 15
 - Last updated: 2026-11-10T07:40:43Z
-- Last pushed: 2026-12-11T08:19:48Z
+- Last pushed: 2026-12-24T01:53:42Z
 - Topics: amazon-linux-2, amazon-linux-2023, apache2, aws-ec2, certbot, cloudformation, cloudwatch-agent, ec2, lamp-stack, lapp-stack, lemp-stack, lepp-stack, moodle, mountpoint-s3, nginx, nicedcv, php8, ubuntu2204, ubuntu2404, wordpress
 
 ## Required manual review

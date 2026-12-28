@@ -6,8 +6,8 @@
 - Repository: [Azure/osdu-spi-stack](https://github.com/Azure/osdu-spi-stack)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/osdu-spi-stack/blob/main/README.md)
-- README blob SHA: b30077ae5b79c66effe5345085632f5ca9fb033c
-- README bytes captured: 12963
+- README blob SHA: 9adac192494f26f965547819c45b159872347fd6
+- README bytes captured: 13005
 - README truncated at capture limit: False
 - Repository ID: 1256438122
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T02:00:14+00:00
+- Captured: 2026-12-28T00:38:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,7 +76,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 2,194,702 |
+| Python | 2,297,876 |
 | Bicep | 75,836 |
 | Shell | 40,734 |
 | Go Template | 5,730 |
@@ -100,9 +100,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 0
-- Forks at capture: 6
+- Forks at capture: 7
 - Last updated: 2026-11-06T22:07:52Z
-- Last pushed: 2026-12-18T16:07:10Z
+- Last pushed: 2026-12-24T15:04:18Z
 - Topics: Not supplied
 
 ## Required manual review

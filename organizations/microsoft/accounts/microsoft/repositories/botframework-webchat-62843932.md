@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T20:03:04+00:00
+- Captured: 2026-12-28T02:19:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -102,10 +102,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1786
-- Forks at capture: 1603
-- Last updated: 2026-12-20T01:16:40Z
-- Last pushed: 2026-12-18T20:55:09Z
+- Stars at capture: 1785
+- Forks at capture: 1599
+- Last updated: 2026-12-26T00:02:20Z
+- Last pushed: 2026-12-27T01:22:47Z
 - Topics: adaptive-cards, azure-bot-services, bot, bot-framework, chat, chatbot, conversational-ai, conversational-ui
 
 ## Required manual review

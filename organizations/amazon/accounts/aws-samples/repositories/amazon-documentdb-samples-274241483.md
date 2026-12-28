@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T22:17:35+00:00
+- Captured: 2026-12-28T01:07:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -51,7 +51,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Python | 200,892 |
-| JavaScript | 46,389 |
+| JavaScript | 46,507 |
 | HTML | 39,476 |
 | HCL | 27,059 |
 | Jupyter Notebook | 25,801 |
@@ -59,14 +59,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | CSS | 21,962 |
 | TypeScript | 10,312 |
 | Java | 10,065 |
-| Makefile | 336 |
+| Makefile | 466 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - blogs/appsync-docdb/Makefile (capture: captured)
-- blogs/appsync-docdb/package.json (capture: captured) — dependency clues: fs, mongodb
+- blogs/appsync-docdb/package.json (capture: captured) — dependency clues: @aws-sdk/client-secrets-manager, mongodb
 - blogs/awsconfig-docdb/package.json (capture: captured) — dependency clues: @types/node, aws-cdk-lib, constructs, source-map-support, ts-node, typescript
 - blogs/docdb-better_together/requirements.txt (capture: captured) — dependency clues: Babel, Jinja2, MarkupSafe, Pillow, PyYAML, Pygments, Send2Trash, anyio, argon2-cffi, argon2-cffi-bindings, arrow, asttokens, async-lru, async-timeout, attrs, backcall, beautifulsoup4, bleach, certifi, cffi
 - blogs/docdb-springboot/pom.xml (capture: captured) — dependency clues: demo, spring-boot-maven-plugin, spring-boot-starter-data-mongodb, spring-boot-starter-parent, spring-boot-starter-test
@@ -82,9 +82,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT-0
 - Stars at capture: 53
-- Forks at capture: 38
+- Forks at capture: 37
 - Last updated: 2026-11-03T14:32:23Z
-- Last pushed: 2026-11-16T13:47:57Z
+- Last pushed: 2026-12-23T14:13:14Z
 - Topics: Not supplied
 
 ## Required manual review

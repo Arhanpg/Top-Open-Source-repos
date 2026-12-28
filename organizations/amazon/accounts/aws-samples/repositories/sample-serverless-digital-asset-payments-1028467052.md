@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T06:21:31+00:00
+- Captured: 2026-12-28T00:40:21+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -118,9 +118,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT-0
 - Stars at capture: 25
-- Forks at capture: 11
+- Forks at capture: 12
 - Last updated: 2026-10-27T19:46:53Z
-- Last pushed: 2026-12-12T22:21:14Z
+- Last pushed: 2026-12-26T16:41:17Z
 - Topics: aws, aws-cdk, aws-lambda, blockchain, crypto-payments, cryptocurrency, digital-assets, erc-20, ethereum, evm, evm-compatible, payment-gateway, payments, serverless, solana, stablecoin, sui, typescript, web3
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T01:39:38+00:00
+- Captured: 2026-12-28T02:57:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -85,7 +85,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 4
 - Forks at capture: 5
 - Last updated: 2026-10-26T18:37:38Z
-- Last pushed: 2026-12-17T09:06:04Z
+- Last pushed: 2026-12-23T02:49:12Z
 - Topics: ai, canada, github-copilot, governance, learning-resources, microsoft
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [aws-samples/text-to-sql-with-bedrock-lambda-and-snowflake](https://github.com/aws-samples/text-to-sql-with-bedrock-lambda-and-snowflake)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/text-to-sql-with-bedrock-lambda-and-snowflake/blob/main/README.md)
-- README blob SHA: 22e83dec174151aaff84d606b755f0683fc6a870
-- README bytes captured: 16085
+- README blob SHA: effb3f93dfbfe3ca682e5c2cd801496a582b01eb
+- README bytes captured: 19196
 - README truncated at capture limit: False
 - Repository ID: 858336502
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T01:29:14+00:00
+- Captured: 2026-12-28T01:02:09+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,7 +64,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 118,633 |
+| TypeScript | 148,647 |
 
 ## Build and dependency manifest paths
 
@@ -85,7 +85,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 6
 - Forks at capture: 0
 - Last updated: 2026-11-08T15:29:49Z
-- Last pushed: 2026-12-17T13:29:28Z
+- Last pushed: 2026-12-25T15:01:24Z
 - Topics: bedrock, cdk, lambda, snowflake
 
 ## Required manual review

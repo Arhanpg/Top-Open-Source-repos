@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-security-radar](https://github.com/aws-samples/sample-security-radar)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-security-radar/blob/main/README.md)
-- README blob SHA: 3d8204ee9be26f7c45a717ea73e542df3c4ee8b8
-- README bytes captured: 23018
+- README blob SHA: 48a6a0d972180fa3598d6fb984d231693fb9948d
+- README bytes captured: 26312
 - README truncated at capture limit: False
 - Repository ID: 1439204963
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T00:56:46+00:00
+- Captured: 2026-12-28T00:36:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,11 +68,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 2,621,918 |
-| TypeScript | 868,592 |
+| Python | 3,272,425 |
+| TypeScript | 868,590 |
 | CSS | 111,468 |
 | JavaScript | 74,009 |
-| Shell | 28,484 |
+| Shell | 31,849 |
 | Solidity | 1,909 |
 | PHP | 940 |
 | HTML | 828 |
@@ -98,10 +98,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 12
+- Stars at capture: 13
 - Forks at capture: 3
-- Last updated: 2026-12-15T10:29:37Z
-- Last pushed: 2026-12-18T15:44:36Z
+- Last updated: 2026-12-25T11:20:59Z
+- Last pushed: 2026-12-25T15:43:53Z
 - Topics: amazon-inspector, aws, aws-cdk, aws-continuum, aws-security-agent, aws-security-hub, aws-waf, route53-resolver-dns-firewall, sample-code, security, serverless, threat-intelligence, web3-security
 
 ## Required manual review

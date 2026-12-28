@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T01:22:52+00:00
+- Captured: 2026-12-28T00:57:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -90,9 +90,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: NOASSERTION
 - Stars at capture: 1841
-- Forks at capture: 1064
-- Last updated: 2026-12-19T23:33:31Z
-- Last pushed: 2026-12-14T16:21:35Z
+- Forks at capture: 1066
+- Last updated: 2026-12-23T03:17:02Z
+- Last pushed: 2026-12-24T09:54:17Z
 - Topics: aws, awssam, serverless
 
 ## Required manual review

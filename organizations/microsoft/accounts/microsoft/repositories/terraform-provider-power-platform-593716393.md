@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T08:49:38+00:00
+- Captured: 2026-12-28T00:43:21+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,9 +74,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 67
-- Forks at capture: 26
-- Last updated: 2026-11-23T06:41:23Z
-- Last pushed: 2026-12-11T20:02:24Z
+- Forks at capture: 27
+- Last updated: 2026-12-20T02:23:19Z
+- Last pushed: 2026-12-22T20:02:32Z
 - Topics: power-platform, terraform, terraform-provider
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T07:29:07+00:00
+- Captured: 2026-12-28T00:56:21+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -108,10 +108,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 668
-- Forks at capture: 158
-- Last updated: 2026-11-19T21:53:01Z
-- Last pushed: 2026-10-20T07:11:52Z
+- Stars at capture: 670
+- Forks at capture: 159
+- Last updated: 2026-12-19T13:34:39Z
+- Last pushed: 2026-12-24T07:20:20Z
 - Topics: authentication, azure, azure-functions, cli, serverless, static, swa, swa-emulator, web, webapp
 
 ## Required manual review

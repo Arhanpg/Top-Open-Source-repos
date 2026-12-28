@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-serverless-ai-sandbox](https://github.com/aws-samples/sample-serverless-ai-sandbox)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-serverless-ai-sandbox/blob/main/README.md)
-- README blob SHA: e45b136db9d10b8d86058e60ac164f5169807553
-- README bytes captured: 38946
+- README blob SHA: aa3370b59885659122aac89d121156e48a4d48d4
+- README bytes captured: 39412
 - README truncated at capture limit: False
 - Repository ID: 1393419072
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T00:58:46+00:00
+- Captured: 2026-12-28T00:38:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,7 +92,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 3,635,265 |
+| Python | 3,644,606 |
 | TypeScript | 498,480 |
 | Dockerfile | 3,858 |
 | JavaScript | 3,855 |
@@ -123,7 +123,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 11
 - Forks at capture: 2
 - Last updated: 2026-12-17T05:44:24Z
-- Last pushed: 2026-12-17T18:38:37Z
+- Last pushed: 2026-12-25T19:24:28Z
 - Topics: Not supplied
 
 ## Required manual review

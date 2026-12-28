@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T10:17:01+00:00
+- Captured: 2026-12-28T00:15:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -104,7 +104,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-10-26T22:03:50Z
-- Last pushed: 2026-10-26T22:03:51Z
+- Last pushed: 2026-12-24T11:56:24Z
 - Topics: api-gateway, aws-cdk, cloudfront, ddos-protection, gaming, ja4-fingerprint, lambda, nginx, rate-limiting, serverless, shield-advanced, waf
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: unavailable
 - Unavailable reason: GitHub returned 404 for a README
-- Captured: 2026-12-21T10:15:39+00:00
+- Captured: 2026-12-28T01:48:06+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,8 +48,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | C# | 10,710,371 |
 | C++ | 4,178,917 |
 | C | 174,876 |
-| PowerShell | 141,813 |
-| Python | 28,734 |
+| PowerShell | 141,807 |
+| Python | 28,218 |
 | Moocode | 22,428 |
 | TypeScript | 22,390 |
 | CMake | 16,648 |
@@ -83,7 +83,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 7
 - Forks at capture: 7
 - Last updated: 2026-12-07T12:20:07Z
-- Last pushed: 2026-12-18T02:13:46Z
+- Last pushed: 2026-12-23T02:13:38Z
 - Topics: Not supplied
 
 ## Required manual review

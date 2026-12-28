@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T09:48:26+00:00
+- Captured: 2026-12-28T01:10:21+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -94,9 +94,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: NOASSERTION
 - Stars at capture: 74
-- Forks at capture: 68
+- Forks at capture: 69
 - Last updated: 2026-12-09T06:14:54Z
-- Last pushed: 2026-12-16T04:51:54Z
+- Last pushed: 2026-12-25T14:28:20Z
 - Topics: azure-iot, azure-iot-edge, azure-iot-toolkit, azure-iothub, iot, vscode-extension
 
 ## Required manual review

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-21T03:56:37+00:00'
-evidence_fingerprint: 54d7e958535f906b6cb4155dbaaf5c323d9800e0cc9a6e5bc315485758e8d648
+generated_at: '2026-12-28T03:25:08+00:00'
+evidence_fingerprint: 2d06f2861cd71e1a0ef0fec69709208def88b5d752b46c780ea9a26ad4a5a93c
 repository_metadata:
   company: SAP
   account: SAP
@@ -15,7 +15,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-20T06:11:26Z'
+  pushed_at: '2026-12-27T07:22:51Z'
   stars: 36
   readme_url: https://github.com/SAP/astonish/blob/main/README.md
   readme_path: README.md
@@ -34,7 +34,7 @@ repository_metadata:
   - tools/e2e-inspector/main.go
   repository_tree:
     status: captured
-    sha: d7d4731ea83c8c736a7a0891328d90a79fe5b52a
+    sha: 929fcffd7d00446c5d3a74191e66d69901f0bf7b
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -61,7 +61,9 @@ analysis:
     - '@codemirror/lang-json'
     - '@codemirror/lang-markdown'
     - '@codemirror/lang-yaml'
+    - '@codemirror/language'
     - '@codemirror/language-data'
+    - '@lezer/highlight'
     - '@m2d/remark-docx'
     - '@radix-ui/react-checkbox'
     - '@radix-ui/react-dialog'
@@ -147,7 +149,6 @@ analysis:
     - github.com/emersion/go-imap/v2
     - github.com/emersion/go-message
     - github.com/emersion/go-sasl
-    - github.com/emicklei/go-restful/v3
     - github.com/erikgeiser/coninput
     - github.com/fatih/color
     - github.com/felixge/httpsnoop
@@ -160,23 +161,22 @@ analysis:
     - github.com/go-openapi/inflect
     - github.com/go-openapi/jsonpointer
     - github.com/go-openapi/jsonreference
-    - github.com/go-openapi/swag
-    - github.com/go-openapi/swag/cmdutils
     - github.com/go-openapi/swag/conv
-    - github.com/go-openapi/swag/fileutils
     - github.com/go-openapi/swag/jsonutils
-    - github.com/go-openapi/swag/loading
-    - github.com/go-openapi/swag/mangling
-    - github.com/go-openapi/swag/netutils
     - github.com/go-openapi/swag/pools
-    - github.com/go-openapi/swag/stringutils
     - github.com/go-openapi/swag/typeutils
-    - github.com/go-openapi/swag/yamlutils
     - github.com/go-rod/rod
     - github.com/go-rod/stealth
     - github.com/go-shiori/dom
     - github.com/go-swiss/fonts
     - github.com/go-telegram-bot-api/telegram-bot-api/v5
+    - github.com/goccy/go-json
+    - github.com/gofrs/flock
+    - github.com/gogs/chardet
+    - github.com/golang-jwt/jwt/v5
+    - github.com/gomlx/exceptions
+    - github.com/gomlx/go-huggingface
+    - github.com/gomlx/go-xla
     build_and_package_tools:
     - Go module manifest
     - npm-compatible manifest
@@ -223,11 +223,11 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: 16d86b40a916b5055381f9d59a8a6169cfd62977
+  blob_sha: 3cb5d3845c79783f74a347594104d3a4e76ba2dc
   retrieved: true
 - type: manifest
   path: Makefile
-  blob_sha: 08c84139ceca73ecac928c9c3174e7773b9b226c
+  blob_sha: 8ecfa718cd143f7ce04cd973e07374ccb604f43d
   retrieved: true
 - type: manifest
   path: docs/Makefile
@@ -243,23 +243,23 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: web/package.json
-  blob_sha: b6f41e07259706fd50cd279c850b4500db17183c
+  blob_sha: 40bf8b4cfc8f6a225a6c32514e4ecd49f4bb0955
   retrieved: true
 - type: GitHub Languages API
   values:
-    Go: 36904265
-    TypeScript: 4967676
-    Python: 1455107
-    JavaScript: 253806
-    Shell: 106448
-    CSS: 58821
-    Makefile: 57561
-    Dockerfile: 27867
-    Go Template: 13616
+    Go: 22366560
+    TypeScript: 4667560
+    Python: 354970
+    JavaScript: 246341
+    Shell: 90824
+    CSS: 67612
+    Makefile: 66446
+    Dockerfile: 29034
+    Go Template: 10939
     HTML: 4196
 - type: Git tree
   status: captured
-  sha: d7d4731ea83c8c736a7a0891328d90a79fe5b52a
+  sha: 929fcffd7d00446c5d3a74191e66d69901f0bf7b
   truncated: false
 - type: source_file
   path: cmd/astonish-sandbox-base-tools-script/main.go
@@ -275,5 +275,5 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: tools/e2e-inspector/main.go
-  blob_sha: 61a638c3f04dd54c2ccb6604839d327055465be3
+  blob_sha: 30bc3575ed86f84ffbe4aa3a94cef545c59ce89d
   retrieved: true

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T09:53:02+00:00
+- Captured: 2026-12-28T01:22:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -82,10 +82,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 6727
-- Forks at capture: 5851
-- Last updated: 2026-12-18T19:05:59Z
-- Last pushed: 2026-12-19T02:25:21Z
+- Stars at capture: 6728
+- Forks at capture: 5858
+- Last updated: 2026-12-26T17:11:11Z
+- Last pushed: 2026-12-27T01:49:20Z
 - Topics: vscode
 
 ## Required manual review

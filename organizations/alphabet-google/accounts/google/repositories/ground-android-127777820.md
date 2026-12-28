@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T02:13:19+00:00
+- Captured: 2026-12-28T00:13:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -71,10 +71,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 299
-- Forks at capture: 158
-- Last updated: 2026-12-06T13:33:19Z
-- Last pushed: 2026-12-15T14:17:10Z
+- Stars at capture: 298
+- Forks at capture: 157
+- Last updated: 2026-12-24T17:12:14Z
+- Last pushed: 2026-12-21T16:21:51Z
 - Topics: environmental-monitoring, field-data-collection, field-survey, household-surveys, mobile-data-collection, natural-resources, offline-first, public-health, sustainability
 
 ## Required manual review

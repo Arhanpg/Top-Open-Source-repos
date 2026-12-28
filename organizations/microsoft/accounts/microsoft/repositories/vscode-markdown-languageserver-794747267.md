@@ -6,8 +6,8 @@
 - Repository: [microsoft/vscode-markdown-languageserver](https://github.com/microsoft/vscode-markdown-languageserver)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/vscode-markdown-languageserver/blob/main/README.md)
-- README blob SHA: 4114d2698bf6af5f973664de2e4274f2bafa786d
-- README bytes captured: 6977
+- README blob SHA: 95a16bc610552b7da835ba17e284b46df70cc4cb
+- README bytes captured: 7197
 - README truncated at capture limit: False
 - Repository ID: 794747267
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T09:21:48+00:00
+- Captured: 2026-12-28T01:29:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -62,7 +62,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 56,266 |
+| TypeScript | 57,485 |
 | JavaScript | 3,877 |
 
 ## Build and dependency manifest paths
@@ -83,7 +83,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 45
 - Forks at capture: 9
 - Last updated: 2026-11-11T22:24:37Z
-- Last pushed: 2026-12-08T00:15:11Z
+- Last pushed: 2026-12-26T08:57:49Z
 - Topics: Not supplied
 
 ## Required manual review

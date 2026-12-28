@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T02:31:57+00:00
+- Captured: 2026-12-28T01:33:30+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -86,7 +86,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 43
 - Forks at capture: 35
 - Last updated: 2026-11-05T14:44:32Z
-- Last pushed: 2026-12-16T08:36:39Z
+- Last pushed: 2026-12-24T09:21:55Z
 - Topics: aws, cdk, document-translation, easy-read, react, text-simplification, translation
 
 ## Required manual review

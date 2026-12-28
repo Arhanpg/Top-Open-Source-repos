@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T21:51:07+00:00
+- Captured: 2026-12-28T01:13:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -96,9 +96,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT-0
 - Stars at capture: 51
-- Forks at capture: 10
+- Forks at capture: 9
 - Last updated: 2026-07-21T21:02:09Z
-- Last pushed: 2026-07-21T21:01:16Z
+- Last pushed: 2026-12-22T16:06:00Z
 - Topics: architecture, fsi, java, quickfix
 
 ## Required manual review

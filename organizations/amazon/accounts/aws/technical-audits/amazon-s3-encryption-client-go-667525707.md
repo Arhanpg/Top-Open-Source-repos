@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T04:07:33+00:00
+- Generated: 2026-12-28T03:23:15+00:00
 
 ## Project purpose
 
@@ -24,7 +24,7 @@ No separately supported feature list extracted.
 
 - Languages: Go, TypeScript
 - Frameworks/libraries: Unknown / not established
-- Dependency names: @types/node, aws-cdk, aws-cdk-lib, constructs, github.com/aws/amazon-s3-encryption-client-go/v3, github.com/aws/amazon-s3-encryption-client-go/v4, github.com/aws/aws-sdk-go, github.com/aws/aws-sdk-go-v2, github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream, github.com/aws/aws-sdk-go-v2/config, github.com/aws/aws-sdk-go-v2/credentials, github.com/aws/aws-sdk-go-v2/feature/ec2/imds, github.com/aws/aws-sdk-go-v2/internal/configsources, github.com/aws/aws-sdk-go-v2/internal/endpoints/v2, github.com/aws/aws-sdk-go-v2/internal/ini, github.com/aws/aws-sdk-go-v2/internal/v4a, github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding, github.com/aws/aws-sdk-go-v2/service/internal/checksum, github.com/aws/aws-sdk-go-v2/service/internal/presigned-url, github.com/aws/aws-sdk-go-v2/service/internal/s3shared, github.com/aws/aws-sdk-go-v2/service/kms, github.com/aws/aws-sdk-go-v2/service/s3, github.com/aws/aws-sdk-go-v2/service/sso, github.com/aws/aws-sdk-go-v2/service/ssooidc, github.com/aws/aws-sdk-go-v2/service/sts, github.com/aws/smithy-go, github.com/jmespath/go-jmespath, golang.org/x/crypto, source-map-support, ts-node, typescript
+- Dependency names: @types/node, aws-cdk, aws-cdk-lib, constructs, github.com/aws/amazon-s3-encryption-client-go/v3, github.com/aws/amazon-s3-encryption-client-go/v4, github.com/aws/aws-sdk-go, github.com/aws/aws-sdk-go-v2, github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream, github.com/aws/aws-sdk-go-v2/config, github.com/aws/aws-sdk-go-v2/credentials, github.com/aws/aws-sdk-go-v2/feature/ec2/imds, github.com/aws/aws-sdk-go-v2/internal/configsources, github.com/aws/aws-sdk-go-v2/internal/endpoints/v2, github.com/aws/aws-sdk-go-v2/internal/ini, github.com/aws/aws-sdk-go-v2/internal/v4a, github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding, github.com/aws/aws-sdk-go-v2/service/internal/checksum, github.com/aws/aws-sdk-go-v2/service/internal/presigned-url, github.com/aws/aws-sdk-go-v2/service/internal/s3shared, github.com/aws/aws-sdk-go-v2/service/kms, github.com/aws/aws-sdk-go-v2/service/s3, github.com/aws/aws-sdk-go-v2/service/sso, github.com/aws/aws-sdk-go-v2/service/ssooidc, github.com/aws/aws-sdk-go-v2/service/sts, github.com/aws/smithy-go, github.com/google/uuid, github.com/gorilla/mux, github.com/jmespath/go-jmespath, golang.org/x/crypto, source-map-support, ts-node, typescript
 - Build/package tools: Go module manifest, npm-compatible manifest
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
@@ -33,7 +33,7 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: cdk/lib/cdk-stack.ts, v3/algorithms/algorithm_suite.go, v3/client/decrypt_middleware.go, v3/client/decrypt_middleware_matdesc_test.go
+Architecture is not interpreted in evidence-only mode. Sampled source files: test-server/server/main.go, test-server/v3-transition-server/main.go, cdk/lib/cdk-stack.ts, v3/algorithms/algorithm_suite.go
 
 ## Setup and usage
 
@@ -52,10 +52,10 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: cdk
 
 - README: https://github.com/aws/amazon-s3-encryption-client-go/blob/main/README.md
 - README SHA: 7297935c7ae49338e38f3940e912e95c55cba5fe
-- Manifests: cdk/package.json, v3/go.mod, v4/go.mod, v3/testvectors/go.mod, v4/testvectors/go.mod, examples/migration/v3-to-v4/go.mod
-- Sampled source files: cdk/lib/cdk-stack.ts, v3/algorithms/algorithm_suite.go, v3/client/decrypt_middleware.go, v3/client/decrypt_middleware_matdesc_test.go
+- Manifests: cdk/package.json, v3/go.mod, v4/go.mod, test-server/server/go.mod, test-server/v3-transition-server/go.mod, v3/testvectors/go.mod
+- Sampled source files: test-server/server/main.go, test-server/v3-transition-server/main.go, cdk/lib/cdk-stack.ts, v3/algorithms/algorithm_suite.go
 - Git tree state: captured
-- Evidence fingerprint: dc6aeedaf27aab878a6deeb255427938405a23bf0da94707d6da40cf98baf696
+- Evidence fingerprint: da364db9f3b755b03f349fadc1893ba73719a2c18be95955a2d9deba023a4633
 
 ## Unverified / unknown
 

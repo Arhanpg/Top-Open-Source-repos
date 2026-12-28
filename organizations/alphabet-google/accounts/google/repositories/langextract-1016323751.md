@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T02:41:21+00:00
+- Captured: 2026-12-28T00:38:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,462,213 |
+| Python | 1,505,107 |
 | Shell | 3,437 |
 | Dockerfile | 214 |
 
@@ -106,10 +106,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 39743
-- Forks at capture: 2799
-- Last updated: 2026-12-20T04:40:00Z
-- Last pushed: 2026-12-16T21:29:40Z
+- Stars at capture: 39794
+- Forks at capture: 2814
+- Last updated: 2026-12-27T04:45:25Z
+- Last pushed: 2026-12-23T23:07:39Z
 - Topics: gemini, gemini-ai, gemini-api, gemini-flash, gemini-pro, information-extration, large-language-models, llm, nlp, python, structured-data
 
 ## Required manual review

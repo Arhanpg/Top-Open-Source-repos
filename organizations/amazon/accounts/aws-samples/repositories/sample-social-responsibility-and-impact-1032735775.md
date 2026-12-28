@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T12:50:01+00:00
+- Captured: 2026-12-28T00:44:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,23 +48,22 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 2,124,084 |
-| TypeScript | 38,754 |
-| JavaScript | 26,304 |
-| CSS | 13,236 |
+| TypeScript | 45,042 |
+| Python | 31,278 |
+| JavaScript | 24,175 |
+| CSS | 13,495 |
 | HTML | 526 |
-| Shell | 90 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- Serverless-Weather-Alert-System/cdk/package.json (capture: captured) — dependency clues: @types/jest, @types/node, aws-cdk, aws-cdk-lib, cdk-nag, constructs, jest, ts-jest, ts-node, typescript
+- Serverless-Weather-Alert-System/cdk/package.json (capture: captured) — dependency clues: @aws-cdk/aws-lambda-python-alpha, @types/jest, @types/node, aws-cdk, aws-cdk-lib, cdk-nag, constructs, jest, ts-jest, ts-node, typescript
 - Serverless-Weather-Alert-System/scripts/requirements.txt (capture: captured) — dependency clues: boto3, openpyxl, pandas
-- Serverless-Weather-Alert-System/web-ui/package.json (capture: captured) — dependency clues: @aws-amplify/ui-react, aws-amplify, leaflet, react, react-device-frameset, react-dom, react-leaflet, react-scripts
+- Serverless-Weather-Alert-System/web-ui/package.json (capture: captured) — dependency clues: @aws-amplify/ui-react, aws-amplify, leaflet, react, react-device-frameset, react-dom, react-scripts
 - Serverless-Weather-Alert-System/lambda/message-generator/requirements.txt (capture: captured)
 - Serverless-Weather-Alert-System/lambda/recipients-to-locations/requirements.txt (capture: captured)
-- Serverless-Weather-Alert-System/lambda/send-sms/requirements.txt (capture: captured) — dependency clues: certifi, requests, urllib3
+- Serverless-Weather-Alert-System/lambda/send-sms/requirements.txt (capture: captured) — dependency clues: certifi, charset-normalizer, idna, requests, urllib3
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -77,8 +76,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT-0
 - Stars at capture: 1
 - Forks at capture: 1
-- Last updated: 2026-07-09T14:01:57Z
-- Last pushed: 2026-04-15T20:06:05Z
+- Last updated: 2026-12-24T21:15:11Z
+- Last pushed: 2026-12-24T20:32:22Z
 - Topics: aws-serverless-bedrock-lambda-cdk-weather-sqs
 
 ## Required manual review

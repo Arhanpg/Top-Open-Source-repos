@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T02:06:06+00:00
+- Captured: 2026-12-28T00:07:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -85,10 +85,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 6245
-- Forks at capture: 951
-- Last updated: 2026-12-18T18:39:35Z
-- Last pushed: 2026-12-18T23:31:33Z
+- Stars at capture: 6250
+- Forks at capture: 950
+- Last updated: 2026-12-27T03:15:05Z
+- Last pushed: 2026-12-24T03:22:14Z
 - Topics: formatter, java
 
 ## Required manual review

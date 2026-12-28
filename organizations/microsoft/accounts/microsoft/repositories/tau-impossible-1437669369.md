@@ -6,8 +6,8 @@
 - Repository: [microsoft/tau-impossible](https://github.com/microsoft/tau-impossible)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/tau-impossible/blob/main/README.md)
-- README blob SHA: fb6e3505de4fcf699ffb99f58d2ba7d73e75c183
-- README bytes captured: 23539
+- README blob SHA: b7f192cfded32c4d321fb376dc84a40e017bf86c
+- README bytes captured: 23966
 - README truncated at capture limit: False
 - Repository ID: 1437669369
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T09:35:48+00:00
+- Captured: 2026-12-28T00:35:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,17 +74,19 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 179,263 |
+| Python | 191,292 |
+| TeX | 128,099 |
 | Shell | 5,076 |
+| Makefile | 1,411 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- No recognised manifests found or captured
+- paper/Makefile (capture: captured)
 
 - Manifest scan truncated by GitHub: False
-- Manifest capture state: none_found
+- Manifest capture state: captured
 
 ## Lifecycle metadata
 
@@ -95,7 +97,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-12-14T21:12:20Z
-- Last pushed: 2026-12-18T00:08:06Z
+- Last pushed: 2026-12-24T12:06:17Z
 - Topics: Not supplied
 
 ## Required manual review

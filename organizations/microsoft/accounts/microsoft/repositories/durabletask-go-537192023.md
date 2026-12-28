@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T00:05:34+00:00
+- Captured: 2026-12-28T02:37:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 3,044,708 |
+| Go | 3,089,218 |
 | Shell | 2,386 |
 
 ## Build and dependency manifest paths
@@ -101,9 +101,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 316
-- Forks at capture: 78
+- Forks at capture: 77
 - Last updated: 2026-12-18T16:51:18Z
-- Last pushed: 2026-12-17T22:32:54Z
+- Last pushed: 2026-12-22T20:24:19Z
 - Topics: azure, durable, durable-agents, durable-entities, durable-execution, durable-task-scheduler, durable-workflows, durabletask
 
 ## Required manual review

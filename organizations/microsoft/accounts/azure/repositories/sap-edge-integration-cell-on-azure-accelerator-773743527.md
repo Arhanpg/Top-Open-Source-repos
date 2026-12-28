@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T02:15:18+00:00
+- Captured: 2026-12-28T00:47:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,7 +76,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 7
 - Forks at capture: 12
 - Last updated: 2026-09-03T12:37:21Z
-- Last pushed: 2026-12-16T15:40:09Z
+- Last pushed: 2026-12-21T12:25:14Z
 - Topics: aks, azure-kubernetes-service, sap-edge-integration-cell, sap-on-azure, terraform
 
 ## Required manual review

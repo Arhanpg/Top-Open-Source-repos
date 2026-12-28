@@ -6,8 +6,8 @@
 - Repository: [microsoft/azure-boards-split](https://github.com/microsoft/azure-boards-split)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/azure-boards-split/blob/main/readme.md)
-- README blob SHA: 56bee65e4535a225f02e38419de64e5b7895366c
-- README bytes captured: 3954
+- README blob SHA: 4a70d6bbcea5d4f026a763b0cac292e99b11805a
+- README bytes captured: 4031
 - README truncated at capture limit: False
 - Repository ID: 437125315
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T11:53:04+00:00
+- Captured: 2026-12-28T02:12:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -85,9 +85,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 10
-- Forks at capture: 5
+- Forks at capture: 7
 - Last updated: 2026-11-05T10:29:47Z
-- Last pushed: 2026-12-18T15:50:30Z
+- Last pushed: 2026-12-21T07:08:07Z
 - Topics: Not supplied
 
 ## Required manual review

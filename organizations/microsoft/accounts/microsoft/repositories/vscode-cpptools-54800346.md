@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T09:52:27+00:00
+- Captured: 2026-12-28T01:21:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,7 +60,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 1,995,289 |
+| TypeScript | 1,999,273 |
 | C++ | 102,454 |
 | JavaScript | 83,550 |
 | HTML | 37,024 |
@@ -86,10 +86,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 6195
-- Forks at capture: 1751
-- Last updated: 2026-12-16T02:56:36Z
-- Last pushed: 2026-12-17T22:43:46Z
+- Stars at capture: 6201
+- Forks at capture: 1752
+- Last updated: 2026-12-26T01:44:07Z
+- Last pushed: 2026-12-24T22:43:21Z
 - Topics: microsoft, typescript, vscode-extension
 
 ## Required manual review

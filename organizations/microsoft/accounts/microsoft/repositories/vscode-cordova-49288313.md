@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T09:52:01+00:00
+- Captured: 2026-12-28T01:20:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,7 +66,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 503,177 |
+| TypeScript | 507,291 |
 | JavaScript | 36,693 |
 | CSS | 3,719 |
 | HTML | 2,935 |
@@ -88,10 +88,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 299
-- Forks at capture: 78
-- Last updated: 2026-12-11T17:49:30Z
-- Last pushed: 2026-12-16T01:15:48Z
+- Stars at capture: 300
+- Forks at capture: 76
+- Last updated: 2026-12-23T19:12:37Z
+- Last pushed: 2026-12-22T07:53:39Z
 - Topics: cordova, debugger, extension, intellisense, ionic, vscode
 
 ## Required manual review

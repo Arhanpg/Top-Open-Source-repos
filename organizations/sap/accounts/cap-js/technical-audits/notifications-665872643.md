@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T10:49:33+00:00
+- Generated: 2026-12-28T03:38:59+00:00
 
 ## Project purpose
 
@@ -51,11 +51,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/cap-js/notifications/blob/main/README.md
-- README SHA: 5e901732b518537455702ad0f51f5013b1c88c37
+- README SHA: 92b7ae1492daa44035d1e2295183e79f7c9d2663
 - Manifests: package.json, tests/bookshop/package.json
 - Sampled source files: lib/build.js, lib/compile.js, lib/notificationTypes.js, lib/utils.js
 - Git tree state: captured
-- Evidence fingerprint: f1975c9337b565cbeef3aee3a0407fd8f4c788900407d9f01a2eb5fbf49c1252
+- Evidence fingerprint: 43608ddfd40db5cbb1c5bcde219264b8b000698a2b472619c910916c33189b4a
 
 ## Unverified / unknown
 

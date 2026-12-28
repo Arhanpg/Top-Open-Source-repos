@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T22:31:27+00:00
+- Captured: 2026-12-28T02:34:09+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -78,7 +78,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 758
 - Forks at capture: 209
 - Last updated: 2026-12-11T15:52:32Z
-- Last pushed: 2026-12-16T06:28:28Z
+- Last pushed: 2026-12-23T04:31:05Z
 - Topics: d3d12, directx, directx12, microsoft, wsl
 
 ## Required manual review

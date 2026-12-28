@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T02:02:55+00:00
+- Captured: 2026-12-28T00:04:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -69,10 +69,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | C | 3,725,353 |
-| Go | 1,385,616 |
-| Shell | 115,324 |
-| Dockerfile | 10,766 |
+| Go | 1,388,172 |
+| Shell | 105,189 |
 | M4 | 7,621 |
+| Dockerfile | 7,149 |
 | Makefile | 2,879 |
 | Python | 1,822 |
 
@@ -97,9 +97,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 313
-- Forks at capture: 126
+- Forks at capture: 127
 - Last updated: 2026-11-27T18:23:47Z
-- Last pushed: 2026-12-17T20:30:18Z
+- Last pushed: 2026-12-24T08:29:56Z
 - Topics: go, golang, remote-attestation, security, tpm, tpm2
 
 ## Required manual review

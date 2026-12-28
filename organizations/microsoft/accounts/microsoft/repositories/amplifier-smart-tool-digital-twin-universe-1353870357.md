@@ -6,7 +6,7 @@
 - Repository: [microsoft/amplifier-smart-tool-digital-twin-universe](https://github.com/microsoft/amplifier-smart-tool-digital-twin-universe)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/amplifier-smart-tool-digital-twin-universe/blob/main/README.md)
-- README blob SHA: e4d52f4c43b9135a5e2c0203f0343c433a1d3dbc
+- README blob SHA: 0091188c158c79be3bfb27a9e0c7bfd9dedd89e6
 - README bytes captured: 7799
 - README truncated at capture limit: False
 - Repository ID: 1353870357
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T09:11:11+00:00
+- Captured: 2026-12-28T02:04:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,13 +72,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 798,053 |
+| Python | 841,976 |
 | HTML | 754,797 |
 | TypeScript | 69,152 |
 | CSS | 51,479 |
 | JavaScript | 7,199 |
 | Dockerfile | 6,795 |
-| Shell | 1,780 |
+| Shell | 1,900 |
 
 ## Build and dependency manifest paths
 
@@ -101,9 +101,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 3
-- Forks at capture: 2
+- Forks at capture: 3
 - Last updated: 2026-12-10T18:47:39Z
-- Last pushed: 2026-12-18T19:24:13Z
+- Last pushed: 2026-12-23T17:15:35Z
 - Topics: Not supplied
 
 ## Required manual review

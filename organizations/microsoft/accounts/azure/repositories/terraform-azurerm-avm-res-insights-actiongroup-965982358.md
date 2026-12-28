@@ -6,7 +6,7 @@
 - Repository: [Azure/terraform-azurerm-avm-res-insights-actiongroup](https://github.com/Azure/terraform-azurerm-avm-res-insights-actiongroup)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/terraform-azurerm-avm-res-insights-actiongroup/blob/main/README.md)
-- README blob SHA: 1cd12885dd364a7f02f5dca3a548d2cb8c7cdb95
+- README blob SHA: 3e11d928bde9893a53310b18dca1fac37f0e18c2
 - README bytes captured: 37545
 - README truncated at capture limit: False
 - Repository ID: 965982358
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T04:55:24+00:00
+- Captured: 2026-12-28T01:14:21+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -104,7 +104,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 5
 - Last updated: 2026-11-12T02:30:01Z
-- Last pushed: 2026-12-09T22:31:57Z
+- Last pushed: 2026-12-24T10:38:53Z
 - Topics: avm, azure-verified-modules
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T03:59:49+00:00
+- Generated: 2026-12-28T03:24:59+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, go.mod, Makefile
 - Sampled source files: cmd/main.go, pkg/convert.go, pkg/convert_test.go, pkg/fetch.go
 - Git tree state: captured
-- Evidence fingerprint: d86f9495bd293345865c78444b9b5d3b91bc69558bfc8fbbbddec2e1c7a43964
+- Evidence fingerprint: 1f4702795ba46f454fa3f3d45ee81bc2c599dda8ad68c15f38877d5611fd9950
 
 ## Unverified / unknown
 

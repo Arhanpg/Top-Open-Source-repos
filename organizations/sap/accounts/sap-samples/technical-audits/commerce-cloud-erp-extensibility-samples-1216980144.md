@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T08:08:58+00:00
+- Generated: 2026-12-28T03:22:19+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/SAP-samples/commerce-cloud-erp-extensibility-samples/blob/main/README.md
-- README SHA: 0653e82f7dd4244d86a91c66a5f7ec8be550c9ea
+- README SHA: 396e028587a6c28f1235a1ee63449d418d790d99
 - Manifests: extensibility-quick-start/product-quantity-restriction-function/package.json
 - Sampled source files: extensibility-quick-start/product-quantity-restriction-storefront-customization/custom/quantity-validation/components/custom-add-to-cart/custom-add-to-cart.component.ts, extensibility-quick-start/product-quantity-restriction-storefront-customization/custom/quantity-validation/components/custom-added-to-cart-dialog/custom-added-to-cart-dialog.component.ts, extensibility-quick-start/product-quantity-restriction-storefront-customization/custom/quantity-validation/components/custom-cart-details/custom-cart-details.component.ts, extensibility-quick-start/product-quantity-restriction-storefront-customization/custom/quantity-validation/components/custom-cart-item-list-row/custom-cart-item-list-row.component.ts
 - Git tree state: captured
-- Evidence fingerprint: e09134c06f5d2aa4e2889b7cadb06bc52337e067df57aa629ac2118e8215b420
+- Evidence fingerprint: 28ddffe122355e9726c3d159c27684fe9d36020a8b0f0aa78ad2f702424c8280
 
 ## Unverified / unknown
 

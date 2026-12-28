@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T04:07:57+00:00
+- Generated: 2026-12-28T03:35:00+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No setup information established.
 - Manifests: package.json, mcp-appmod-catalog-blueprints/pyproject.toml, website/package.json, examples/rag-customer-support/package.json, examples/synthetic-dataset-generator/package.json, examples/chatbot/stockmarket-analysis-private-vpc/requirements.txt
 - Sampled source files: mcp-appmod-catalog-blueprints/src/mcp_server_constructs/__main__.py, mcp-appmod-catalog-blueprints/src/mcp_server_constructs/server.py, website/src/pages/index.js, use-cases/document-processing/adapter/index.ts
 - Git tree state: captured
-- Evidence fingerprint: f88e8fe80bd91d9f41a551ab8561ec3fb9a2799785e9135f1c9f729b01271757
+- Evidence fingerprint: a1594a3bbfaebe794afc868452c58b0700ffda20dff8a86242c564e26f2cc59d
 
 ## Unverified / unknown
 

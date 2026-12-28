@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T01:41:14+00:00
+- Captured: 2026-12-28T02:57:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,11 +59,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 1,855,649 |
-| JavaScript | 1,444,069 |
-| Python | 615,283 |
-| PowerShell | 448,169 |
-| Shell | 259,884 |
+| TypeScript | 1,922,963 |
+| JavaScript | 1,458,918 |
+| Python | 621,332 |
+| PowerShell | 450,142 |
+| Shell | 261,647 |
 | C# | 108,697 |
 | CSS | 62,598 |
 | Bicep | 60,421 |
@@ -96,9 +96,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: NOASSERTION
 - Stars at capture: 282
-- Forks at capture: 247
+- Forks at capture: 251
 - Last updated: 2026-12-19T13:14:43Z
-- Last pushed: 2026-12-18T22:45:18Z
+- Last pushed: 2026-12-23T21:59:29Z
 - Topics: agent-skills
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-suricata-generator](https://github.com/aws-samples/sample-suricata-generator)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-suricata-generator/blob/main/README.md)
-- README blob SHA: 9e1c92ea8ab80943a202347d07405bf370ab6052
-- README bytes captured: 185394
+- README blob SHA: 417250e0dded9a4f38b2891e4bf0f1ce6b901f4a
+- README bytes captured: 192319
 - README truncated at capture limit: False
 - Repository ID: 1093789896
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T01:09:24+00:00
+- Captured: 2026-12-28T00:49:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -96,7 +96,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 4,934,460 |
+| Python | 5,040,871 |
 
 ## Build and dependency manifest paths
 
@@ -116,7 +116,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 21
 - Forks at capture: 4
 - Last updated: 2026-12-04T16:12:43Z
-- Last pushed: 2026-12-14T19:45:03Z
+- Last pushed: 2026-12-26T15:36:26Z
 - Topics: Not supplied
 
 ## Required manual review

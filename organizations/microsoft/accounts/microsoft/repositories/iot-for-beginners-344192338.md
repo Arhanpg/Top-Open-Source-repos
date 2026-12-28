@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T02:21:12+00:00
+- Captured: 2026-12-28T03:05:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 17263
+- Stars at capture: 17264
 - Forks at capture: 2979
-- Last updated: 2026-12-20T00:46:32Z
-- Last pushed: 2026-12-20T05:04:20Z
+- Last updated: 2026-12-26T14:40:38Z
+- Last pushed: 2026-12-20T10:15:19Z
 - Topics: cpp, hacktoberfest, iot, iot-device, iot-edge, microcontroller, microsoft-for-beginners, python, raspberry-pi, rpi
 
 ## Required manual review

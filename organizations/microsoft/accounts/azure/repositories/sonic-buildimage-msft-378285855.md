@@ -6,8 +6,8 @@
 - Repository: [Azure/sonic-buildimage-msft](https://github.com/Azure/sonic-buildimage-msft)
 - Default branch: master
 - README: [Open upstream README](https://github.com/Azure/sonic-buildimage-msft/blob/master/README.md)
-- README blob SHA: 6440eca0487893aa161cb80e2ec825abee4f287e
-- README bytes captured: 26473
+- README blob SHA: 3ef58f5cf853a118ace29e40d67f0b1acbd1895d
+- README bytes captured: 29137
 - README truncated at capture limit: False
 - Repository ID: 378285855
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T02:24:11+00:00
+- Captured: 2026-12-28T00:52:46+00:00
 
 ### Short excerpt (up to 300 words)
 
-> *master builds*: *202605 builds*: For convenience, you can sudo apt-get install --allow-downgrades For convenience, you can
+> *master builds*: *202611 builds*: For convenience, you can sudo apt-get install --allow-downgrades For convenience, you can
 
 ### README headings
 
@@ -58,9 +58,9 @@ This is repository-owner metadata, not an independently verified technical summa
 - Execute Arm32 build using cross-compilation environment
 - Execute make configure once to configure ASIC and ARCH
 - example:
-- build debian stretch required targets
 - build ONIE image
 - build EOS image
+- Build debug dockers and debug SONiC installer image
 
 ## README section evidence excerpts
 
@@ -68,7 +68,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Project overview: Introduction
 
-> *master builds*: *202605 builds*:
+> *master builds*: *202611 builds*:
 
 ### Getting started and usage: Automated prerequisites installation and repository cloning
 
@@ -88,20 +88,27 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C | 49,766,075 |
-| Python | 28,047,713 |
-| Jinja | 5,331,688 |
-| Shell | 2,940,095 |
-| Makefile | 1,222,271 |
-| C++ | 580,120 |
-| Rust | 223,991 |
+| C | 47,493,355 |
+| Python | 34,601,468 |
+| Jinja | 5,540,675 |
+| Shell | 2,902,408 |
+| Makefile | 1,276,762 |
+| Starlark | 802,579 |
+| C++ | 587,935 |
+| Rust | 273,832 |
+| JavaScript | 224,322 |
+| CSS | 24,316 |
+| Go Template | 23,821 |
 | M4 | 20,092 |
+| HTML | 9,307 |
 | Assembly | 6,905 |
 | Perl | 5,949 |
-| HTML | 1,408 |
+| Go | 853 |
+| Awk | 577 |
 | Dockerfile | 486 |
+| jq | 448 |
 | Linker Script | 395 |
-| Vim Script | 234 |
+| Vim Script | 117 |
 
 ## Build and dependency manifest paths
 
@@ -124,9 +131,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: NOASSERTION
 - Stars at capture: 13
-- Forks at capture: 155
+- Forks at capture: 157
 - Last updated: 2026-12-19T05:41:50Z
-- Last pushed: 2026-12-19T23:23:47Z
+- Last pushed: 2026-12-25T13:16:18Z
 - Topics: Not supplied
 
 ## Required manual review

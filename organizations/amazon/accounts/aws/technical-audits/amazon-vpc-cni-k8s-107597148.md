@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T10:45:01+00:00
+- Generated: 2026-12-28T03:31:47+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No setup information established.
 - Manifests: go.mod, Makefile, test/agent/Dockerfile, test/agent/go.mod, test/agent/Makefile, test/_cmd/packet-verifier/Dockerfile
 - Sampled source files: cmd/aws-k8s-agent/main.go, cmd/aws-vpc-cni-init/main.go, cmd/aws-vpc-cni/main.go, cmd/cni-metrics-helper/main.go
 - Git tree state: captured
-- Evidence fingerprint: f53c8c7dd4a7860a1a261fc1043c422f08ace251d8e0260434e5bedc7f65ff42
+- Evidence fingerprint: 1da1f09e85743e692252b0125b0f882ed3f2ba3398091ee39af796b085e4f3c0
 
 ## Unverified / unknown
 

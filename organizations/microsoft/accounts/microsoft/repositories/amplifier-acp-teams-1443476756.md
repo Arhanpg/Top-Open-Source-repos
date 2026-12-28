@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T22:12:10+00:00
+- Captured: 2026-12-28T01:59:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,9 +76,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 0
-- Forks at capture: 0
+- Forks at capture: 2
 - Last updated: 2026-11-12T16:16:26Z
-- Last pushed: 2026-11-23T17:31:36Z
+- Last pushed: 2026-12-27T00:06:39Z
 - Topics: agent-client-protocol, ai-agents, amplifier, microsoft-teams, typescript
 
 ## Required manual review

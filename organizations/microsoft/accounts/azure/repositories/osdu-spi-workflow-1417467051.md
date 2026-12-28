@@ -6,8 +6,8 @@
 - Repository: [Azure/osdu-spi-workflow](https://github.com/Azure/osdu-spi-workflow)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/osdu-spi-workflow/blob/main/README.md)
-- README blob SHA: 34425b3f44c87312f1568c1397ece4a638f59bac
-- README bytes captured: 9115
+- README blob SHA: 1ddc001bc27e9527de59cddfd42b218c7afac278
+- README bytes captured: 9574
 - README truncated at capture limit: False
 - Repository ID: 1417467051
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T02:02:39+00:00
+- Captured: 2026-12-28T00:41:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,7 +55,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 1,353,357 |
+| Java | 1,370,302 |
 | Dockerfile | 12,785 |
 | Shell | 10,046 |
 | Python | 1,038 |
@@ -81,9 +81,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 0
-- Forks at capture: 0
+- Forks at capture: 2
 - Last updated: 2026-11-06T20:09:14Z
-- Last pushed: 2026-12-19T08:11:54Z
+- Last pushed: 2026-12-23T00:08:26Z
 - Topics: Not supplied
 
 ## Required manual review

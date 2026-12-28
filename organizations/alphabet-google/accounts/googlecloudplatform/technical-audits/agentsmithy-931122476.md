@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T23:09:02+00:00
+- Generated: 2026-12-28T03:23:07+00:00
 
 ## Project purpose
 
@@ -52,7 +52,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Makefile, pyproject.toml, deployment/cloud_run/Dockerfile, agent_bar_v2/subagents/cross_industry/meeting_intelligence/pyproject.toml, agent_bar_v2/subagents/media/content_archive_engine/pyproject.toml, agent_bar_v2/subagents/retail/global_campaign_manager/pyproject.toml
 - Sampled source files: deployment/cloud_run/main.py, agent_bar_v2/__init__.py, agent_bar_v2/agent.py, agent_bar_v2/agent_engine_app.py
 - Git tree state: captured
-- Evidence fingerprint: bedc9ad258ee25870fb54557ab2c97b7f84ea505843dcdfdfd527ccdc8671379
+- Evidence fingerprint: 86e39d5f52aba1780c6d28ed9d939b21b68812afebf9f6c9a13ef8dac9f25157
 
 ## Unverified / unknown
 

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T10:22:29+00:00
+- Captured: 2026-12-28T01:53:42+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -124,10 +124,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 6674
-- Forks at capture: 1094
-- Last updated: 2026-12-19T11:03:01Z
-- Last pushed: 2026-12-17T00:33:53Z
+- Stars at capture: 6866
+- Forks at capture: 1109
+- Last updated: 2026-12-27T05:15:06Z
+- Last pushed: 2026-12-26T23:47:00Z
 - Topics: agent-framework, ai-agents, ai-safety, compliance, governance, microsoft, owasp, policy-engine, python, security, trust, zero-trust
 
 ## Required manual review

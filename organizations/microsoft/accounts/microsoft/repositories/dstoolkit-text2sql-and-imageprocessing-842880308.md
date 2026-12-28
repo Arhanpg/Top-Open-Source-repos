@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T20:01:34+00:00
+- Captured: 2026-12-28T02:37:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,10 +74,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 109
+- Stars at capture: 110
 - Forks at capture: 22
-- Last updated: 2026-12-07T02:16:23Z
-- Last pushed: 2026-12-07T01:06:39Z
+- Last updated: 2026-12-17T22:55:59Z
+- Last pushed: 2026-12-23T01:18:06Z
 - Topics: ai, azure, entity-relationship, llm, nl2sql, query-builder, rag, search, sql, text2sql, vector
 
 ## Required manual review

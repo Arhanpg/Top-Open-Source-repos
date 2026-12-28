@@ -6,8 +6,8 @@
 - Repository: [microsoft/Kusto-Explorer-VsCode](https://github.com/microsoft/Kusto-Explorer-VsCode)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/Kusto-Explorer-VsCode/blob/main/README.md)
-- README blob SHA: 2b1e44c2ee819d6154e9dff27a7d92cfcdb0b42e
-- README bytes captured: 4057
+- README blob SHA: 027757c79d77c597a4d2599b3fff2faba2ad0826
+- README bytes captured: 4092
 - README truncated at capture limit: False
 - Repository ID: 1151803288
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T20:40:29+00:00
+- Captured: 2026-12-28T03:10:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -86,7 +86,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 6
 - Forks at capture: 8
 - Last updated: 2026-11-12T09:43:36Z
-- Last pushed: 2026-12-13T08:20:02Z
+- Last pushed: 2026-12-27T06:30:26Z
 - Topics: Not supplied
 
 ## Required manual review

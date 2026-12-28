@@ -6,8 +6,8 @@
 - Repository: [microsoft/vscode-markdown-languageservice](https://github.com/microsoft/vscode-markdown-languageservice)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/vscode-markdown-languageservice/blob/main/README.md)
-- README blob SHA: ffb5fdccc8d3c7b70f3754d011760ca95c5e8f5f
-- README bytes captured: 4348
+- README blob SHA: 087a649e745896c4d95127d403cbc85803a62ac9
+- README bytes captured: 4404
 - README truncated at capture limit: False
 - Repository ID: 512944461
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T10:00:49+00:00
+- Captured: 2026-12-28T01:30:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,7 +55,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 612,039 |
+| TypeScript | 632,114 |
 | JavaScript | 4,906 |
 
 ## Build and dependency manifest paths
@@ -75,8 +75,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT
 - Stars at capture: 440
 - Forks at capture: 30
-- Last updated: 2026-12-03T01:05:16Z
-- Last pushed: 2026-12-15T18:54:02Z
+- Last updated: 2026-12-25T05:16:56Z
+- Last pushed: 2026-12-27T01:34:00Z
 - Topics: lsp, markdown, vscode
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T07:11:32+00:00
+- Generated: 2026-12-28T03:24:43+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: isaac_ros_examples/setup.py, isaac_ros_realsense/setup.py, isaac_ros_usb_cam/setup.py, isaac_ros_zed/setup.py
 - Sampled source files: isaac_ros_examples/isaac_ros_examples/__init__.py, isaac_ros_examples/isaac_ros_examples/isaac_ros_launch_fragment.py, isaac_ros_examples/isaac_ros_examples/isaac_ros_launch_fragment_spec.py, isaac_ros_examples/launch/isaac_ros_examples.launch.py
 - Git tree state: captured
-- Evidence fingerprint: e6a767cc8cf4f3650eb1c5f8a390f4df01bf6e4632e3b48f217c4d4391cc7e7c
+- Evidence fingerprint: f7fc1e8a6a83d3e2dcd6e220bb7937514f783c8dec8802d30208193d5656aa4e
 
 ## Unverified / unknown
 

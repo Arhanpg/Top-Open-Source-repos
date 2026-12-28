@@ -6,8 +6,8 @@
 - Repository: [microsoft/GlobalSecureAccess](https://github.com/microsoft/GlobalSecureAccess)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/GlobalSecureAccess/blob/main/README.md)
-- README blob SHA: 2a8695afca808ee58064f71f3866c71a2bc6c45b
-- README bytes captured: 291
+- README blob SHA: 19dcfd1e739ca09f10b75ff1832425f96f1f56d8
+- README bytes captured: 616
 - README truncated at capture limit: False
 - Repository ID: 823338531
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T01:42:50+00:00
+- Captured: 2026-12-28T02:58:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -33,6 +33,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Welcome to the Global Secure Access Community Resources Hub
 - [aka.ms/GlobalSecureAccessCommunity](https://aka.ms/GlobalSecureAccessCommunity)
+- GitHub Pages workflow permissions
 
 ## README section evidence excerpts
 
@@ -48,8 +49,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 342,081 |
-| HTML | 104,057 |
+| JavaScript | 347,323 |
+| HTML | 114,468 |
 | CSS | 51,882 |
 | MDX | 3,195 |
 | PowerShell | 2,522 |
@@ -73,7 +74,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 20
 - Forks at capture: 14
 - Last updated: 2026-11-11T14:20:29Z
-- Last pushed: 2026-12-18T04:42:21Z
+- Last pushed: 2026-12-24T19:43:38Z
 - Topics: entra, gsa, sse
 
 ## Required manual review

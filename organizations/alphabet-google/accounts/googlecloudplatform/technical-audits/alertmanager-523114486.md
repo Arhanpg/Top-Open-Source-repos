@@ -6,7 +6,7 @@
 - Default branch: release-0.27.0-gmp
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T03:57:33+00:00
+- Generated: 2026-12-28T03:28:52+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, go.mod, Makefile, template/Makefile, ui/Dockerfile, doc/alertmanager-mixin/Makefile
 - Sampled source files: cmd/alertmanager/main.go, cmd/amtool/main.go, cmd/alertmanager/main_test.go, pkg/labels/matcher.go
 - Git tree state: captured
-- Evidence fingerprint: 8eadc8e1e08fe34bd2857eafa1295aa22fd125ffb9f385a1c0d303868de92cc5
+- Evidence fingerprint: 57e83ac01937eab52ee98d292909e67b10efb1f0cb3b9ef728490e9fd8a549d5
 
 ## Unverified / unknown
 

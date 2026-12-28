@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T10:29:05+00:00
+- Captured: 2026-12-28T02:07:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,9 +76,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: NOASSERTION
 - Stars at capture: 326
-- Forks at capture: 225
+- Forks at capture: 227
 - Last updated: 2026-12-07T03:23:13Z
-- Last pushed: 2026-12-18T21:12:06Z
+- Last pushed: 2026-12-21T21:36:14Z
 - Topics: application-insights, application-insights-sdk, azure, distributed-tracing, java, java-agent, java-sdk, monitoring, observability, sdk, sql
 
 ## Required manual review

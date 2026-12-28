@@ -6,8 +6,8 @@
 - Repository: [microsoft/Employee-Self-Service-Agent-Developer-Kit](https://github.com/microsoft/Employee-Self-Service-Agent-Developer-Kit)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/Employee-Self-Service-Agent-Developer-Kit/blob/main/README.md)
-- README blob SHA: de9627495cbefa8f25e60aba6bdb5893e846bb04
-- README bytes captured: 5026
+- README blob SHA: 3dea8c4b6ffdae6e50e2d9835a39de2896a00ae6
+- README bytes captured: 5274
 - README truncated at capture limit: False
 - Repository ID: 1205134278
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T00:26:22+00:00
+- Captured: 2026-12-28T02:41:46+00:00
 
 ### Short excerpt (up to 300 words)
 
-> One command installs everything
+> One command installs the
 
 ### README headings
 
@@ -46,7 +46,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Getting started and usage: Getting started
 
-> One command installs everything
+> One command installs the
 
 ## GitHub language statistics
 
@@ -54,11 +54,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 13,894,746 |
-| PowerShell | 192,956 |
+| Python | 13,942,225 |
+| PowerShell | 195,890 |
 | JavaScript | 113,544 |
-| Shell | 85,665 |
+| Shell | 88,043 |
 | HTML | 37,026 |
+| C# | 2,326 |
 
 ## Build and dependency manifest paths
 
@@ -82,8 +83,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT
 - Stars at capture: 34
 - Forks at capture: 21
-- Last updated: 2026-12-09T04:27:17Z
-- Last pushed: 2026-12-18T23:56:14Z
+- Last updated: 2026-12-22T22:49:09Z
+- Last pushed: 2026-12-25T01:18:58Z
 - Topics: Not supplied
 
 ## Required manual review

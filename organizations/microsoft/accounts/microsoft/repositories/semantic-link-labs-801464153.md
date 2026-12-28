@@ -6,8 +6,8 @@
 - Repository: [microsoft/semantic-link-labs](https://github.com/microsoft/semantic-link-labs)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/semantic-link-labs/blob/main/README.md)
-- README blob SHA: 0b9160d624e542e9f726bfd1178060004663562c
-- README bytes captured: 30447
+- README blob SHA: 86fe4c02a5a6446e15230f114ddfd265b3df2d4f
+- README bytes captured: 32116
 - README truncated at capture limit: False
 - Repository ID: 801464153
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T09:26:52+00:00
+- Captured: 2026-12-28T00:07:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -34,6 +34,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Semantic Link Labs
 - Featured Scenarios
 - Helper Notebooks
+- Walkthrough Videos
 - Install the library in a Fabric notebook
 - Once installed, run this code to import the library into your notebook
 - Load Semantic Link Labs into a custom [Fabric environment](https://learn.microsoft.com/fabric/data-engineering/create-and-use-environment)
@@ -83,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 7,026,211 |
+| Python | 7,632,616 |
 | Jupyter Notebook | 102,901 |
 | HTML | 2,646 |
 | Shell | 1,709 |
@@ -105,10 +106,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 607
+- Stars at capture: 610
 - Forks at capture: 211
-- Last updated: 2026-12-17T23:07:43Z
-- Last pushed: 2026-12-17T20:54:19Z
+- Last updated: 2026-12-27T03:25:43Z
+- Last pushed: 2026-12-24T20:53:22Z
 - Topics: analysis-services, analysis-services-tabular, dax, jupyter-notebook, microsoftfabric, powerbi, python
 
 ## Required manual review

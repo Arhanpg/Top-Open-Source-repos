@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T01:23:38+00:00
+- Captured: 2026-12-28T00:58:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -99,7 +99,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 222
 - Forks at capture: 71
 - Last updated: 2026-12-05T01:11:08Z
-- Last pushed: 2026-12-16T15:32:19Z
+- Last pushed: 2026-12-23T05:14:09Z
 - Topics: anthropic, claude, haiku, opensearch, opensearchserverless, rag, sonnet, strands, strands-agents
 
 ## Required manual review

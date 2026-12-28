@@ -6,7 +6,7 @@
 - Default branch: dev
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T10:59:09+00:00
+- Generated: 2026-12-28T03:36:59+00:00
 
 ## Project purpose
 
@@ -67,7 +67,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, .cnb/Dockerfile, .devcontainer/Dockerfile, examples/cherry-markdown-publish/package.json, examples/miniProgram/package.json, examples/react_demo/package.json
 - Sampled source files: packages/cherry-markdown/src/index.js, packages/cherry-markdown/src/locales/index.js, packages/cherry-markdown/src/utils/toolkit/index.js, packages/client/src-tauri/src/implement/mod.rs
 - Git tree state: captured
-- Evidence fingerprint: 3e076d834f5ebb6a542cf9da45cc6b351d21c39b9ac42858aca917fe5cc8e5c7
+- Evidence fingerprint: 34466436fbecb78c56cbc7ae9f8a820d7b1b8fe50993a543fe5d36b249b5477c
 
 ## Unverified / unknown
 

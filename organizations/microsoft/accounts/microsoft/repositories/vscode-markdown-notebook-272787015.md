@@ -6,8 +6,8 @@
 - Repository: [microsoft/vscode-markdown-notebook](https://github.com/microsoft/vscode-markdown-notebook)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/vscode-markdown-notebook/blob/main/README.md)
-- README blob SHA: da57ec6b250f8b745103ddaa13dcfef7f7c95b9a
-- README bytes captured: 1642
+- README blob SHA: 53072d2f65ea002f16b6597ec03b45c4702a2fa4
+- README bytes captured: 2056
 - README truncated at capture limit: False
 - Repository ID: 272787015
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T10:01:01+00:00
+- Captured: 2026-12-28T01:30:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -33,6 +33,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Markdown Notebook
 - Use
+- Development
 - Contributing
 
 ## README section evidence excerpts
@@ -67,10 +68,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 90
+- Stars at capture: 91
 - Forks at capture: 20
-- Last updated: 2026-11-17T08:12:23Z
-- Last pushed: 2026-12-20T06:22:00Z
+- Last updated: 2026-12-21T07:02:04Z
+- Last pushed: 2026-12-26T08:57:10Z
 - Topics: Not supplied
 
 ## Required manual review

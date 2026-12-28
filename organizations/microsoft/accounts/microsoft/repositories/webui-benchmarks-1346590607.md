@@ -6,7 +6,7 @@
 - Repository: [microsoft/webui-benchmarks](https://github.com/microsoft/webui-benchmarks)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/webui-benchmarks/blob/main/README.md)
-- README blob SHA: 97829f86a05b8a72c59b2012a8b42cfd7f72cbe8
+- README blob SHA: 5d2ed34aa9a070a42818759702bdd47c5bc6ae16
 - README bytes captured: 22441
 - README truncated at capture limit: False
 - Repository ID: 1346590607
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T10:12:38+00:00
+- Captured: 2026-12-28T01:45:30+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -89,7 +89,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 2
 - Last updated: 2026-12-12T04:20:54Z
-- Last pushed: 2026-12-19T07:42:11Z
+- Last pushed: 2026-12-25T01:03:37Z
 - Topics: Not supplied
 
 ## Required manual review

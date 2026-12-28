@@ -6,8 +6,8 @@
 - Repository: [aws-samples/biotech-blueprint-multi-account](https://github.com/aws-samples/biotech-blueprint-multi-account)
 - Default branch: mainline
 - README: [Open upstream README](https://github.com/aws-samples/biotech-blueprint-multi-account/blob/mainline/README.md)
-- README blob SHA: 68d2a68bed59dcff09c614a80b74b7ae7ea7ffd6
-- README bytes captured: 58501
+- README blob SHA: 9f1ea7d0f33d0eb211b0946f7b359b982814f31c
+- README bytes captured: 59592
 - README truncated at capture limit: False
 - Repository ID: 281685481
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-04T09:50:33+00:00
+- Captured: 2026-12-28T01:31:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,8 +74,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 41,235 |
-| JavaScript | 15,454 |
+| TypeScript | 56,689 |
 | Shell | 9,984 |
 | PostScript | 7,032 |
 | Python | 6,967 |
@@ -91,14 +90,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: Unknown
 - Stars at capture: 38
 - Forks at capture: 16
-- Last updated: 2026-10-06T20:37:15Z
-- Last pushed: 2022-01-19T16:57:28Z
+- Last updated: 2026-12-22T03:30:45Z
+- Last pushed: 2026-12-22T03:28:44Z
 - Topics: account-management, aws, aws-cdk, aws-iam, cdk, networking, sso, transit-gateway, vpn
 
 ## Required manual review

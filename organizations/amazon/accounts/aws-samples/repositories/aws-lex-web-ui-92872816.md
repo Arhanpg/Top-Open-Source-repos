@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-12T02:33:57+00:00
+- Captured: 2026-12-28T01:24:42+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -86,9 +86,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 |---|---:|
 | JavaScript | 380,797 |
 | Vue | 97,186 |
-| CSS | 27,913 |
+| CSS | 27,915 |
 | HTML | 24,107 |
-| Python | 15,863 |
+| Python | 15,661 |
 | Makefile | 15,094 |
 | Shell | 6,686 |
 
@@ -112,10 +112,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 816
-- Forks at capture: 505
-- Last updated: 2026-11-17T17:37:57Z
-- Last pushed: 2026-12-05T21:58:39Z
+- Stars at capture: 817
+- Forks at capture: 504
+- Last updated: 2026-12-16T09:32:14Z
+- Last pushed: 2026-12-23T18:30:24Z
 - Topics: ai, aws, aws-lex, bot, chat, chatbot, cloudformation, iframe, interface, lex, polly, polly-voice, ui, vue, vuejs, vuetify, vuex, web, webrtc, widget
 
 ## Required manual review

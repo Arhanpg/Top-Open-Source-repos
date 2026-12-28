@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T09:51:02+00:00
+- Captured: 2026-12-28T01:16:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,9 +58,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 2,973,734 |
+| TypeScript | 3,146,410 |
 | JavaScript | 94,124 |
-| CMake | 39,390 |
+| CMake | 39,687 |
 | C++ | 13,333 |
 | Dockerfile | 1,236 |
 | C | 228 |
@@ -87,10 +87,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1692
-- Forks at capture: 584
-- Last updated: 2026-12-17T17:49:00Z
-- Last pushed: 2026-12-18T23:16:43Z
+- Stars at capture: 1695
+- Forks at capture: 587
+- Last updated: 2026-12-25T14:36:25Z
+- Last pushed: 2026-12-27T04:22:37Z
 - Topics: c, cmake, cpp, ctest, debugging, intellisense, microsoft, tasks, visual-studio-code
 
 ## Required manual review

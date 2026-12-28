@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-21T10:39:09+00:00'
-evidence_fingerprint: 595157c634a0f816f10a017a79d0bd748f676f17d9d0aa839a8fa4026cdc8731
+generated_at: '2026-12-28T03:26:11+00:00'
+evidence_fingerprint: a4d2b39b86002643e3d93e507e7d2fec8344e9b1a62f30b41c9544145661a7cf
 repository_metadata:
   company: Amazon
   account: aws
@@ -15,7 +15,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-15T19:19:19Z'
+  pushed_at: '2026-12-24T19:09:54Z'
   stars: 33
   readme_url: https://github.com/aws/amazon-s3-encryption-client-java/blob/main/README.md
   readme_path: README.md
@@ -23,6 +23,7 @@ repository_metadata:
   manifest_paths:
   - Makefile
   - pom.xml
+  - test-server/server/build.gradle.kts
   - migration_examples/v3-to-v4/v3/pom.xml
   - migration_examples/v3-to-v4/v4/pom.xml
   source_files_inspected:
@@ -32,7 +33,7 @@ repository_metadata:
   - src/main/java/software/amazon/encryption/s3/internal/ApiNameVersion.java
   repository_tree:
     status: captured
-    sha: 8169b299bb403f8f46c422337a7fb14cf3c18d4e
+    sha: 506a4d5e0ef492d48e7d19ac4a9ec4c30c2debe3
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -79,6 +80,7 @@ analysis:
     - spotbugs-annotations
     - sts
     build_and_package_tools:
+    - Gradle Kotlin build file
     - Maven project manifest
     runtimes: []
     databases_and_storage: []
@@ -109,6 +111,10 @@ evidence_sources:
   blob_sha: 578f31a63a7541630dffa36c3fd3c5311a9990bd
   retrieved: true
 - type: manifest
+  path: test-server/server/build.gradle.kts
+  blob_sha: 335c371ed8a7a71a41117f84e7eee3cd0498b5f0
+  retrieved: true
+- type: manifest
   path: migration_examples/v3-to-v4/v3/pom.xml
   blob_sha: 6bbc31a8adf11bc54337f22e0be1d56293a87427
   retrieved: true
@@ -118,12 +124,12 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Java: 1689238
+    Java: 1718828
     Shell: 2026
     Makefile: 529
 - type: Git tree
   status: captured
-  sha: 8169b299bb403f8f46c422337a7fb14cf3c18d4e
+  sha: 506a4d5e0ef492d48e7d19ac4a9ec4c30c2debe3
   truncated: false
 - type: source_file
   path: src/main/java/software/amazon/encryption/s3/algorithms/AlgorithmConstants.java

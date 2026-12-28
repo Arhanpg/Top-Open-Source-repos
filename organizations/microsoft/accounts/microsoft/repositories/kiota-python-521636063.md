@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T02:37:57+00:00
+- Captured: 2026-12-28T03:08:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,7 +52,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,327,798 |
+| Python | 1,333,854 |
 | PowerShell | 1,576 |
 
 ## Build and dependency manifest paths
@@ -76,9 +76,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 31
-- Forks at capture: 52
+- Forks at capture: 56
 - Last updated: 2026-11-13T18:48:41Z
-- Last pushed: 2026-12-17T16:07:06Z
+- Last pushed: 2026-12-25T16:04:25Z
 - Topics: kiota, openapi, python
 
 ## Required manual review

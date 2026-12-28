@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-27T22:41:14+00:00'
-evidence_fingerprint: 6ee5d5646cae9c7cfbfd58fcf806b0f1c68d83b6229d14155257b5b73ef94e48
+generated_at: '2026-12-28T03:15:32+00:00'
+evidence_fingerprint: 6e1427bbcc103c0fb1deef946448adf3d7466f534b721528c4864137e9aec4f5
 repository_metadata:
   company: NVIDIA
   account: NVIDIA-ISAAC-ROS
@@ -14,18 +14,18 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-18T06:56:59Z'
+  pushed_at: '2026-12-22T00:23:53Z'
   stars: 11
   readme_url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_deploy/blob/main/README.md
   readme_path: README.md
-  readme_sha: febfd380977a6c8907d278d71d60063d5f2be358
+  readme_sha: e2bf8304c334a1c508e3e6e450afdf650c178b28
   manifest_paths:
   - isaac_ros_deploy/CMakeLists.txt
   - isaac_deploy/isaac_deploy_core/CMakeLists.txt
   - isaac_deploy/isaac_ros_deploy_bringup/CMakeLists.txt
+  - isaac_deploy/isaac_ros_deploy_converter_test_plugins/CMakeLists.txt
   - isaac_deploy/isaac_ros_deploy_converters/CMakeLists.txt
-  - isaac_deploy/isaac_ros_deploy_interfaces/CMakeLists.txt
-  - isaac_deploy/isaac_ros_deploy_isaac_sim_extension/setup.py
+  - isaac_deploy/isaac_ros_deploy_converters_core/CMakeLists.txt
   source_files_inspected:
   - isaac_deploy/isaac_deploy_core/core/error.hpp
   - isaac_deploy/isaac_deploy_core/core/tensor_utils.cpp
@@ -33,7 +33,7 @@ repository_metadata:
   - isaac_deploy/isaac_deploy_core/core/tensor_utils_test.cpp
   repository_tree:
     status: captured
-    sha: 042303620697c0b69d0be556671d761ac0172088
+    sha: eb03761f9578b4d6c02edec2487d89a902ca2593
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -67,7 +67,7 @@ evidence_sources:
 - type: README
   url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_deploy/blob/main/README.md
   path: README.md
-  blob_sha: febfd380977a6c8907d278d71d60063d5f2be358
+  blob_sha: e2bf8304c334a1c508e3e6e450afdf650c178b28
   retrieved: true
 - type: manifest
   path: isaac_ros_deploy/CMakeLists.txt
@@ -75,33 +75,33 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: isaac_deploy/isaac_deploy_core/CMakeLists.txt
-  blob_sha: 09ae43474df2336f2092859c4ac8623f0df2487b
+  blob_sha: 07454ca9e43de97da76b3dc20cfb708c0931f8cb
   retrieved: true
 - type: manifest
   path: isaac_deploy/isaac_ros_deploy_bringup/CMakeLists.txt
   blob_sha: b54099ea75820ffc01dc7318cae0c1ed18cc19fa
   retrieved: true
 - type: manifest
+  path: isaac_deploy/isaac_ros_deploy_converter_test_plugins/CMakeLists.txt
+  blob_sha: ecfdc188506d3202bdba52f3cbd058d72d0f74f9
+  retrieved: true
+- type: manifest
   path: isaac_deploy/isaac_ros_deploy_converters/CMakeLists.txt
-  blob_sha: 09dd9c358a7ed6e538c4292adb46eb3e184023db
+  blob_sha: ae9441bd315ee2cdc725e2ddd6e38e9cf065ad56
   retrieved: true
 - type: manifest
-  path: isaac_deploy/isaac_ros_deploy_interfaces/CMakeLists.txt
-  blob_sha: 3e79d54822ad871c2d4c4bdbc9a87e105397874d
-  retrieved: true
-- type: manifest
-  path: isaac_deploy/isaac_ros_deploy_isaac_sim_extension/setup.py
-  blob_sha: ddaee4f5a0f016bc30687464f70bbfc6b9434ade
+  path: isaac_deploy/isaac_ros_deploy_converters_core/CMakeLists.txt
+  blob_sha: 551ed944e3d41d0202c67f4de77a0cabb176b3b2
   retrieved: true
 - type: GitHub Languages API
   values:
-    C++: 880507
-    Python: 481839
-    CMake: 53391
+    C++: 992044
+    Python: 431826
+    CMake: 60749
     Shell: 757
 - type: Git tree
   status: captured
-  sha: 042303620697c0b69d0be556671d761ac0172088
+  sha: eb03761f9578b4d6c02edec2487d89a902ca2593
   truncated: false
 - type: source_file
   path: isaac_deploy/isaac_deploy_core/core/error.hpp

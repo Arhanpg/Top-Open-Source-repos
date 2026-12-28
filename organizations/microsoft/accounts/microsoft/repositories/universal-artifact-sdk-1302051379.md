@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T09:44:13+00:00
+- Captured: 2026-12-28T00:57:09+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -93,7 +93,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 2
 - Last updated: 2026-11-06T21:32:21Z
-- Last pushed: 2026-12-17T00:57:56Z
+- Last pushed: 2026-12-23T20:45:51Z
 - Topics: artifacts, evaluation, json-schema, open-science, reproducibility, research, sdk, typescript
 
 ## Required manual review

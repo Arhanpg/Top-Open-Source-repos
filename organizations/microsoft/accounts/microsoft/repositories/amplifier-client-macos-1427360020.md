@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T10:33:30+00:00
+- Captured: 2026-12-28T02:01:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,7 +58,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Swift | 2,292,584 |
-| Python | 787,348 |
+| Python | 792,016 |
 | C | 37,264 |
 | Shell | 26,685 |
 
@@ -78,9 +78,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 2
-- Forks at capture: 1
+- Forks at capture: 2
 - Last updated: 2026-12-17T18:17:26Z
-- Last pushed: 2026-12-19T20:09:19Z
+- Last pushed: 2026-12-23T13:40:43Z
 - Topics: amplifier, macos, native-client, swift
 
 ## Required manual review

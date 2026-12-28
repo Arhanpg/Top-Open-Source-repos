@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T01:32:26+00:00
+- Captured: 2026-12-28T01:04:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,7 +66,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 271,865 |
+| TypeScript | 271,867 |
 | Python | 133,486 |
 | Shell | 38,494 |
 | JavaScript | 550 |
@@ -94,7 +94,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 50
 - Forks at capture: 7
 - Last updated: 2026-08-16T04:05:09Z
-- Last pushed: 2026-12-18T05:22:12Z
+- Last pushed: 2026-12-25T03:37:15Z
 - Topics: amazon-bedrock, aws, aws-lambda, bedrock, claude, claude3, lambda, llm, python, typescript
 
 ## Required manual review

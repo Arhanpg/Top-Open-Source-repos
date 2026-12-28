@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T10:55:10+00:00
+- Generated: 2026-12-28T03:27:32+00:00
 
 ## Project purpose
 
@@ -58,7 +58,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: des
 - Manifests: Makefile, desktop/package.json, scripts/collectlogs/go.mod, scripts/inference-dispatcher/go.mod, services/eap-noob/go.mod, services/nvpair-cluster-manager/go.mod
 - Sampled source files: desktop/src/electron/connector/index.ts, desktop/src/electron/index.ts, desktop/src/electron/ipc/index.ts, desktop/src/electron/updater/index.ts
 - Git tree state: captured
-- Evidence fingerprint: a722bf4b55f89dc58f7b5730666cddbfad67653cf8553fb43c8f03b862273255
+- Evidence fingerprint: 578b7668b22acd3089e8aa234c8af8d474a70caa51daeb5f48f64f3a5eb64dfd
 
 ## Unverified / unknown
 

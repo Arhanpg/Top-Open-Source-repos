@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-12T17:15:06+00:00
+- Generated: 2026-12-28T03:30:59+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: 04-emis/simple-pub-sub/package.json, 03-event-hub/cap/ce-consumer/package.json, 04-emis/cap/coffee-roaster-consumer/package.json, 04-emis/cap/coffee-roaster-producer/package.json, .sap/03-event-hub/cap/ce-consumer/package.json
 - Sampled source files: .sap/04-emis/cap/coffee-roaster-consumer/srv/server.js, .sap/04-emis/cap/coffee-roaster-producer/srv/server.js, 04-emis/cap/coffee-roaster-consumer/srv/server.js, 04-emis/cap/coffee-roaster-producer/srv/server.js
 - Git tree state: captured
-- Evidence fingerprint: eb0571cdea3e7bd95bb4f046a8b95c10429cd55a3e40385171d58ee2ffc118ab
+- Evidence fingerprint: 2bfdc015189182a0c3fd0e3f4e74f619c57a0a58d545a835a0b3c073946cfb72
 
 ## Unverified / unknown
 

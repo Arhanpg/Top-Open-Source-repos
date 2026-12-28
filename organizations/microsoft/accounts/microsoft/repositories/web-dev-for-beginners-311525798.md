@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T05:04:01+00:00
+- Captured: 2026-12-28T01:45:07+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -99,10 +99,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 97321
-- Forks at capture: 16247
-- Last updated: 2026-12-13T12:53:28Z
-- Last pushed: 2026-12-11T01:21:34Z
+- Stars at capture: 97365
+- Forks at capture: 16285
+- Last updated: 2026-12-27T07:22:58Z
+- Last pushed: 2026-12-23T11:09:53Z
 - Topics: css, curriculum, education, html, javascript, learning, microsoft-for-beginners, tutorials
 
 ## Required manual review

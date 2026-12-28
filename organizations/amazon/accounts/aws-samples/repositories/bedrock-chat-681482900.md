@@ -6,8 +6,8 @@
 - Repository: [aws-samples/bedrock-chat](https://github.com/aws-samples/bedrock-chat)
 - Default branch: v3
 - README: [Open upstream README](https://github.com/aws-samples/bedrock-chat/blob/v3/README.md)
-- README blob SHA: cca7783dacfd52d31d7bf5f1d71e3b20a1f274e8
-- README bytes captured: 35915
+- README blob SHA: bf4b84fe89906e11ace235ce157ed017bff18180
+- README bytes captured: 36265
 - README truncated at capture limit: False
 - Repository ID: 681482900
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T02:26:21+00:00
+- Captured: 2026-12-28T01:30:42+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,8 +92,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 1,490,248 |
-| Python | 812,927 |
+| TypeScript | 1,516,243 |
+| Python | 862,573 |
 | JavaScript | 13,001 |
 | Shell | 6,072 |
 | CSS | 3,721 |
@@ -120,10 +120,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 1327
-- Forks at capture: 543
-- Last updated: 2026-12-18T13:16:09Z
-- Last pushed: 2026-12-16T20:27:05Z
+- Stars at capture: 1326
+- Forks at capture: 545
+- Last updated: 2026-12-23T07:58:51Z
+- Last pushed: 2026-12-27T00:32:22Z
 - Topics: aws, bedrock, chatbot, claude, docker, fastapi, generative-ai, lambda, llm, python, react, streaming-response, websockets
 
 ## Required manual review

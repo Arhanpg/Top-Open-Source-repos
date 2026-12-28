@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T10:52:14+00:00
+- Generated: 2026-12-28T03:24:36+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: projects/research/long-horizon-agent-evals/package.json, projects/tools/cedar-lexer/Makefile, projects/tools/cedar-lexer/pyproject.toml, projects/tools/openshell-agent-runner/Makefile, projects/tools/openshell-agent-runner/pyproject.toml, projects/tools/openshell-middleware-manager/Makefile
 - Sampled source files: projects/tools/openshell-agent-runner/src/openshell_agent_runner/cli.py, projects/tools/openshell-middleware-manager/src/openshell_middleware_manager/cli.py, projects/tools/openshell-middleware-manager/src/openshell_middleware_manager/templates/python/src/package/server.py, projects/tools/openshell-middleware-manager/src/openshell_middleware_manager/templates/rust/src/lib.rs
 - Git tree state: captured
-- Evidence fingerprint: 423ad2ef76b4be19ab36ffce266aa01e8728bb50bcdd9e2a2b1e635c930306b9
+- Evidence fingerprint: f96d76f4cf192f78505dfcdf2adb1928b6ca824993c1c657762f4929be85ea08
 
 ## Unverified / unknown
 

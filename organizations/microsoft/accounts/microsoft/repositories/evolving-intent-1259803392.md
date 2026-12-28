@@ -6,8 +6,8 @@
 - Repository: [microsoft/evolving-intent](https://github.com/microsoft/evolving-intent)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/evolving-intent/blob/main/README.md)
-- README blob SHA: 21f657825343408da5464de1c6dcef271f9b1753
-- README bytes captured: 10771
+- README blob SHA: 3643657333ae5832501cd5f771d78eb940723688
+- README bytes captured: 10800
 - README truncated at capture limit: False
 - Repository ID: 1259803392
 - Evidence state: evidence captured; manual review pending
@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-LLMs Get Lost in Evolving User Intent
+LLMs Get Lost in Evolving User Intent (ICLR 2027)
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T21:51:30+00:00
+- Captured: 2026-12-28T02:43:09+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -102,10 +102,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 31
-- Forks at capture: 8
-- Last updated: 2026-11-21T03:19:24Z
-- Last pushed: 2026-07-24T01:58:16Z
+- Stars at capture: 32
+- Forks at capture: 10
+- Last updated: 2026-12-23T17:59:15Z
+- Last pushed: 2026-12-23T18:00:37Z
 - Topics: Not supplied
 
 ## Required manual review

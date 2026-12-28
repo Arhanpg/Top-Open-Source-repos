@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T10:21:29+00:00
+- Captured: 2026-12-28T01:52:54+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -71,10 +71,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 3854
-- Forks at capture: 225
-- Last updated: 2026-12-20T05:14:48Z
-- Last pushed: 2026-12-20T00:50:01Z
+- Stars at capture: 3869
+- Forks at capture: 227
+- Last updated: 2026-12-25T11:50:06Z
+- Last pushed: 2026-12-24T14:33:53Z
 - Topics: agents, copilot
 
 ## Required manual review

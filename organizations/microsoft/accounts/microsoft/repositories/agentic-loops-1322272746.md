@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T11:34:12+00:00
+- Captured: 2026-12-28T01:55:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,10 +72,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 9
-- Forks at capture: 3
-- Last updated: 2026-11-29T08:11:10Z
-- Last pushed: 2026-11-27T18:21:43Z
+- Stars at capture: 12
+- Forks at capture: 4
+- Last updated: 2026-12-23T18:04:34Z
+- Last pushed: 2026-12-24T00:39:27Z
 - Topics: agentic-coding, agentic-workflow, agents, self-improvement
 
 ## Required manual review

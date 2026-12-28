@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T02:37:34+00:00
+- Captured: 2026-12-28T01:37:30+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,11 +66,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | HTML | 11,434,803 |
-| Python | 3,110,395 |
+| Python | 3,179,074 |
 | Jupyter Notebook | 1,221,996 |
-| JavaScript | 280,662 |
-| TypeScript | 195,116 |
-| Shell | 114,054 |
+| JavaScript | 292,349 |
+| TypeScript | 195,227 |
+| Shell | 116,565 |
 | PowerShell | 37,131 |
 | C# | 18,516 |
 | CSS | 12,614 |
@@ -87,7 +87,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - agents-quickstart-pocs/mcp-shipment-weather-monitor/requirements.txt (capture: captured) — dependency clues: aiohttp, mcp, rich, typer
 - genai-quickstart-pocs-dot-net/Genai.Quickstart.Pocs/Genai.Quickstart.Pocs.sln (capture: captured)
 - genai-quickstart-pocs-python/amazon-bedrock-alt-text-generator/requirements.txt (capture: captured) — dependency clues: boto3, botocore, langchain, langchain-aws, langchain-community, pillow, pymupdf, pypdf, python-dotenv, reportlab, streamlit
-- genai-quickstart-pocs-python/amazon-bedrock-amazon-athena-poc/requirements.txt (capture: captured) — dependency clues: boto3, botocore, python-dotenv, streamlit
+- genai-quickstart-pocs-python/amazon-bedrock-amazon-athena-poc/requirements.txt (capture: captured) — dependency clues: boto3, botocore, python-dotenv, sqlglot, streamlit
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -101,7 +101,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 408
 - Forks at capture: 163
 - Last updated: 2026-11-30T13:19:25Z
-- Last pushed: 2026-12-17T13:29:28Z
+- Last pushed: 2026-12-23T17:24:04Z
 - Topics: Not supplied
 
 ## Required manual review

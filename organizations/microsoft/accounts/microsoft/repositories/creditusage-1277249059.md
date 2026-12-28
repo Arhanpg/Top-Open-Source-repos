@@ -6,8 +6,8 @@
 - Repository: [microsoft/CreditUsage](https://github.com/microsoft/CreditUsage)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/CreditUsage/blob/main/README.md)
-- README blob SHA: b002bebcef084d8697689243164d2f681ef5cf2f
-- README bytes captured: 43065
+- README blob SHA: 17d002cc5fb07254674e6aa2de71b4d7b401f934
+- README bytes captured: 46351
 - README truncated at capture limit: False
 - Repository ID: 1277249059
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T21:48:15+00:00
+- Captured: 2026-12-28T02:28:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -95,9 +95,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 19
-- Forks at capture: 8
+- Forks at capture: 9
 - Last updated: 2026-11-10T16:53:20Z
-- Last pushed: 2026-12-16T19:57:19Z
+- Last pushed: 2026-12-22T01:04:39Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T00:15:10+00:00
+- Captured: 2026-12-28T00:07:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,9 +92,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 22,043,331 |
-| TypeScript | 7,803,005 |
-| CSS | 747,735 |
+| Python | 23,795,872 |
+| TypeScript | 7,843,032 |
+| CSS | 748,164 |
 | Shell | 125,200 |
 | Rust | 49,592 |
 | Dockerfile | 8,902 |
@@ -124,7 +124,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 3
 - Forks at capture: 1
 - Last updated: 2026-12-16T05:17:02Z
-- Last pushed: 2026-12-20T05:04:26Z
+- Last pushed: 2026-12-24T01:06:03Z
 - Topics: athena, aws-cdk, bedrock, knowledge-graph, mcp, neptune, ontology, text-to-sql
 
 ## Required manual review

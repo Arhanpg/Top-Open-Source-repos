@@ -6,7 +6,7 @@
 - Repository: [aws-samples/sample-reinvent-recap-2026](https://github.com/aws-samples/sample-reinvent-recap-2026)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-reinvent-recap-2026/blob/main/README.md)
-- README blob SHA: 8a8cbb49f5eb58e0e4bcc34a3bd85d57de85b2d1
+- README blob SHA: fcd0e91d1de79b599602c0eb8af2dcadd228a450
 - README bytes captured: 25748
 - README truncated at capture limit: False
 - Repository ID: 1492956534
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T00:46:22+00:00
+- Captured: 2026-12-28T00:27:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,7 +60,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Shell | 959,158 |
+| Shell | 961,500 |
 | Python | 806,158 |
 | Rust | 103,510 |
 | TypeScript | 62,476 |
@@ -91,9 +91,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT-0
 - Stars at capture: 1
-- Forks at capture: 0
+- Forks at capture: 1
 - Last updated: 2026-12-15T09:40:04Z
-- Last pushed: 2026-12-17T12:45:10Z
+- Last pushed: 2026-12-22T13:12:27Z
 - Topics: Not supplied
 
 ## Required manual review

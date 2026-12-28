@@ -6,8 +6,8 @@
 - Repository: [microsoft/AutoSaddler](https://github.com/microsoft/AutoSaddler)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/AutoSaddler/blob/main/README.md)
-- README blob SHA: 8b8303cd0c452fd8fd8e646492c955784cc496c8
-- README bytes captured: 14583
+- README blob SHA: 1408df2d0d2a8303782d782570c36203fed3875f
+- README bytes captured: 14735
 - README truncated at capture limit: False
 - Repository ID: 1235183972
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T11:32:40+00:00
+- Captured: 2026-12-28T02:10:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,7 +72,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,198,020 |
+| Python | 2,439,960 |
 | Shell | 13,259 |
 
 ## Build and dependency manifest paths
@@ -91,9 +91,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 266
-- Forks at capture: 26
-- Last updated: 2026-12-14T19:40:01Z
-- Last pushed: 2026-12-19T02:31:24Z
+- Forks at capture: 27
+- Last updated: 2026-12-25T03:13:03Z
+- Last pushed: 2026-12-21T01:04:20Z
 - Topics: Not supplied
 
 ## Required manual review

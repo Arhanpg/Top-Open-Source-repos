@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T01:24:27+00:00
+- Captured: 2026-12-28T00:59:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,14 +73,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 757,314 |
+| Python | 805,895 |
 | TypeScript | 569,523 |
-| JavaScript | 343,885 |
+| JavaScript | 386,035 |
 | Shell | 248,640 |
 | Java | 107,597 |
 | HCL | 85,165 |
 | HTML | 33,860 |
-| Velocity Template Language | 20,037 |
+| Velocity Template Language | 23,303 |
 | CSS | 16,688 |
 | PowerShell | 7,409 |
 | Dockerfile | 6,464 |
@@ -108,9 +108,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT-0
 - Stars at capture: 355
-- Forks at capture: 148
+- Forks at capture: 149
 - Last updated: 2026-12-17T20:38:01Z
-- Last pushed: 2026-12-16T22:50:26Z
+- Last pushed: 2026-12-27T00:15:16Z
 - Topics: api-gateway, lambda, serverless
 
 ## Required manual review

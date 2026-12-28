@@ -6,7 +6,7 @@
 - Default branch: dev
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T03:49:09+00:00
+- Generated: 2026-12-28T03:19:07+00:00
 
 ## Project purpose
 
@@ -52,11 +52,11 @@ No setup information established.
 ## Evidence and provenance
 
 - README: https://github.com/SAP/architecture-center/blob/dev/README.md
-- README SHA: c975093b4a52d33c536502e595ed3de56b1b1a3e
+- README SHA: af19a1815fe97e0e2047bbc5c5671a02740c443d
 - Manifests: package.json, .github/workflows/cspell/package.json, .github/workflows/workflow-security/package.json, .github/workflows/wrangler/package.json
 - Sampled source files: src/components/Editor/core/index.ts, src/plugins/asset-types/index.js, src/plugins/docs-feed-generator/index.js, src/plugins/drawio-resources/index.js
 - Git tree state: captured
-- Evidence fingerprint: 26c3c4924e28a185bf8b4e150da8d1902b8a9d151ce6f5cb39af2d4162ffea09
+- Evidence fingerprint: 5f095b357095c90fad5b8b482213bea4df70738d2668fdf6ea03bd88e2f87479
 
 ## Unverified / unknown
 

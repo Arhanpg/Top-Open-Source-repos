@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T10:45:17+00:00
+- Generated: 2026-12-28T03:32:03+00:00
 
 ## Project purpose
 
@@ -66,7 +66,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pom.xml, amazon-kinesis-client-multilang/pom.xml, amazon-kinesis-client/pom.xml
 - Sampled source files: amazon-kinesis-client-multilang/src/main/java/software/amazon/kinesis/coordinator/KinesisClientLibConfiguration.java, amazon-kinesis-client-multilang/src/main/java/software/amazon/kinesis/multilang/auth/KclStsAssumeRoleCredentialsProvider.java, amazon-kinesis-client-multilang/src/main/java/software/amazon/kinesis/multilang/config/AwsCredentialsProviderPropertyValueDecoder.java, amazon-kinesis-client-multilang/src/main/java/software/amazon/kinesis/multilang/config/BuilderDynaBean.java
 - Git tree state: captured
-- Evidence fingerprint: 3d60aa0854db5d3eabdfa2e36825fa717208ddbc1301457cec850a63c560fa52
+- Evidence fingerprint: a100c95ca073b2266939951022fdb5fa49efd6d0ab968903ef6158d498b5c3fa
 
 ## Unverified / unknown
 

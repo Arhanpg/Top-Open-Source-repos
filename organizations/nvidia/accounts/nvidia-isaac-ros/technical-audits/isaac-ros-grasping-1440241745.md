@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T21:08:53+00:00
+- Generated: 2026-12-28T03:27:39+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_grasping/blob/main/README.md
-- README SHA: 24b817ba3729078e4cdc246eac94a2a97139b98d
+- README SHA: 56d78d6260b0771fc4ea7396527004f99c14dd61
 - Manifests: isaac_ros_graspgenx/CMakeLists.txt, isaac_ros_graspgenx_interfaces/CMakeLists.txt, isaac_ros_graspgenx_models_install/CMakeLists.txt
 - Sampled source files: isaac_ros_graspgenx/src/generate_batch_input_node.cpp, isaac_ros_graspgenx/src/generate_grasp_node.cpp, isaac_ros_graspgenx/src/grasp_inference.cpp, isaac_ros_graspgenx/src/impl/transform_utils.cpp
 - Git tree state: captured
-- Evidence fingerprint: e4e6bf5836c6937f52644e11cf264c107fbc0192d63ed0bedbda8ad98797ed85
+- Evidence fingerprint: 82b1180e500a006c377bb1e590e0762fef967905e5b19953d8db9cb1a48bf7f6
 
 ## Unverified / unknown
 

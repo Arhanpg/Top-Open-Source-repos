@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T10:46:45+00:00
+- Generated: 2026-12-28T03:36:20+00:00
 
 ## Project purpose
 
@@ -25,7 +25,7 @@ No separately supported feature list extracted.
 - Languages: Python, Dockerfile, Shell
 - Frameworks/libraries: Unknown / not established
 - Dependency names: a2a-sdk, aiohttp, cryptography, fastapi, github-action-utils, hdbcli, kubernetes, langchain, langchain-community, langchain-core, langchain-hana, oauthlib, phonenumbers, prometheus-client, pydantic, python-decouple, python-json-logger, python-multipart, redis, requests, sap-ai-sdk-gen, tenacity, tiktoken, uvicorn
-- Build/package tools: Docker build configuration, Python project manifest, pip requirements file
+- Build/package tools: Docker build configuration, Python project manifest
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
 - Infrastructure: Unknown / not established
@@ -47,10 +47,10 @@ No explicit limitations extracted; this does not mean none exist.
 
 - README: https://github.com/kyma-project/kyma-companion/blob/main/README.md
 - README SHA: db387553c40cc4403e181db325f3ba53f687f886
-- Manifests: Dockerfile, pyproject.toml, doc_indexer/Dockerfile, doc_indexer/pyproject.toml, tests/blackbox/pyproject.toml, scripts/python/wait-for-commit-check/requirements.txt
+- Manifests: Dockerfile, pyproject.toml, doc_indexer/Dockerfile, doc_indexer/pyproject.toml, tests/blackbox/pyproject.toml
 - Sampled source files: doc_indexer/src/main.py, src/conversation_segmentation/main.py, src/main.py
 - Git tree state: captured
-- Evidence fingerprint: 3401bf228bafd642bf62cbd73d94c09b33c8377b94e1d06541eb052f8d8e66b1
+- Evidence fingerprint: f4e0892e040211f1f491cb675776a320b628160d2c13f5d30b5342aa955e492c
 
 ## Unverified / unknown
 

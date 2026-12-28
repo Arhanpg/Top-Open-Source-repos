@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T09:48:50+00:00
+- Captured: 2026-12-28T01:11:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -62,7 +62,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 502,847 |
+| TypeScript | 495,103 |
 | Shell | 5,823 |
 | C# | 4,025 |
 | JavaScript | 3,341 |
@@ -90,7 +90,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 120
 - Forks at capture: 102
 - Last updated: 2026-11-12T15:07:43Z
-- Last pushed: 2026-12-18T22:44:12Z
+- Last pushed: 2026-12-23T20:10:16Z
 - Topics: app-service, azure, vscode
 
 ## Required manual review

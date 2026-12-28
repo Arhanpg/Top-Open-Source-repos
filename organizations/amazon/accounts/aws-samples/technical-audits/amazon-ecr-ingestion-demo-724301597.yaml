@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-28T03:37:31+00:00'
+evidence_fingerprint: db1536bd83d94ccaef5bd1b2a4756b2223c6f71bf05db6cfb249d2762a4df4bd
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-ecr-ingestion-demo
+  repository_id: 724301597
+  url: https://github.com/aws-samples/amazon-ecr-ingestion-demo
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-06-17T22:22:49Z'
+  stars: 3
+  readme_url: https://github.com/aws-samples/amazon-ecr-ingestion-demo/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 86243014118d92a0c2842da6e832fa0c7740060b
+  manifest_paths:
+  - puller-lambda/requirements.txt
+  - signer-lambda/Dockerfile
+  - signer-lambda/requirements.txt
+  source_files_inspected:
+  - app.ts
+  - puller-lambda/lambda_function.py
+  - signer-lambda/lambda_function.py
+  repository_tree:
+    status: captured
+    sha: 97072c9c6a59ea1a4256bcd21a9c92d10582e5e3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Before running the CDK stack, you must build the PullerLambda layer zip file as well as enable Enhanced
+    Scanning in ECR. See below for instructions.
+  why_used: Before running the CDK stack, you must build the PullerLambda layer zip file as well as enable Enhanced
+    Scanning in ECR. See below for instructions.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-xray-sdk
+    - boto3
+    - botocore
+    - jmespath
+    - ptyprocess
+    - python-dateutil
+    - s3transfer
+    - six
+    - urllib3
+    - wrapt
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app.ts, puller-lambda/lambda_function.py,
+    signer-lambda/lambda_function.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-ecr-ingestion-demo/blob/main/README.md
+  path: README.md
+  blob_sha: 86243014118d92a0c2842da6e832fa0c7740060b
+  retrieved: true
+- type: manifest
+  path: puller-lambda/requirements.txt
+  blob_sha: bddb0d320d2da3e4e0f2cc27457fd15a347a1e61
+  retrieved: true
+- type: manifest
+  path: signer-lambda/Dockerfile
+  blob_sha: 467014f44812c60d4a24321d3c8cb7e8f27e07b3
+  retrieved: true
+- type: manifest
+  path: signer-lambda/requirements.txt
+  blob_sha: ce7de7ae6fce6864ee30951c6af7e089a4db9e57
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 9090
+    Python: 5797
+    Dockerfile: 1228
+- type: Git tree
+  status: captured
+  sha: 97072c9c6a59ea1a4256bcd21a9c92d10582e5e3
+  truncated: false
+- type: source_file
+  path: app.ts
+  blob_sha: 9c5ed95bd1a816c0d501ee536d24d51d6307dc81
+  retrieved: true
+- type: source_file
+  path: puller-lambda/lambda_function.py
+  blob_sha: 263f55344a3e010afd8cf4f646eb43178af46b75
+  retrieved: true
+- type: source_file
+  path: signer-lambda/lambda_function.py
+  blob_sha: 64efd6971277ba7bdff97875436d41de21662205
+  retrieved: true

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T00:29:34+00:00
+- Captured: 2026-12-28T00:15:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -111,10 +111,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 8
+- Stars at capture: 9
 - Forks at capture: 3
-- Last updated: 2026-12-18T07:11:16Z
-- Last pushed: 2026-12-17T15:37:37Z
+- Last updated: 2026-12-25T08:15:00Z
+- Last pushed: 2026-12-24T05:51:14Z
 - Topics: amazon-eks, cnoe, eks-capabilities, kubernetes, platform-engineering
 
 ## Required manual review

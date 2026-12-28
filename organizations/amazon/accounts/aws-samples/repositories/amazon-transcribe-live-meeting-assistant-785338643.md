@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T01:52:03+00:00
+- Captured: 2026-12-28T01:14:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,14 +64,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 14,875,859 |
-| TypeScript | 5,727,529 |
-| JavaScript | 4,984,123 |
+| Python | 15,141,440 |
+| TypeScript | 5,755,553 |
+| JavaScript | 4,991,843 |
 | C# | 481,978 |
 | Swift | 426,049 |
-| Shell | 149,277 |
+| Shell | 163,038 |
 | Velocity Template Language | 104,843 |
-| Makefile | 100,176 |
+| Makefile | 101,705 |
 | CSS | 68,209 |
 | PowerShell | 23,534 |
 | Dockerfile | 17,376 |
@@ -98,10 +98,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 177
-- Forks at capture: 63
-- Last updated: 2026-12-09T23:19:01Z
-- Last pushed: 2026-12-16T15:36:56Z
+- Stars at capture: 179
+- Forks at capture: 64
+- Last updated: 2026-12-26T15:26:42Z
+- Last pushed: 2026-12-26T13:58:04Z
 - Topics: ai, amazon-bedrock, amazon-transcribe, aws, meeting-assistant, real-time, summarization, transcription
 
 ## Required manual review

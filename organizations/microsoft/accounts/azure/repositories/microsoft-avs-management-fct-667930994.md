@@ -6,8 +6,8 @@
 - Repository: [Azure/Microsoft.AVS.Management-FCT](https://github.com/Azure/Microsoft.AVS.Management-FCT)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/Microsoft.AVS.Management-FCT/blob/main/README.md)
-- README blob SHA: a704689ecf788c843bf7c42bda0904db17d96ac6
-- README bytes captured: 13183
+- README blob SHA: 3eca02c69cdc13d8dc89c0574b84a1e9806aa5cf
+- README bytes captured: 13696
 - README truncated at capture limit: False
 - Repository ID: 667930994
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T13:17:41+00:00
+- Captured: 2026-12-28T00:23:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,8 +59,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | C# | 25,485 |
-| PowerShell | 7,835 |
-| Bicep | 5,280 |
+| PowerShell | 9,906 |
+| Bicep | 6,575 |
 
 ## Build and dependency manifest paths
 
@@ -81,7 +81,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 10
 - Last updated: 2026-05-07T18:15:56Z
-- Last pushed: 2026-06-26T17:51:58Z
+- Last pushed: 2026-12-22T18:05:43Z
 - Topics: Not supplied
 
 ## Required manual review

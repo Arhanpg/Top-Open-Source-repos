@@ -6,8 +6,8 @@
 - Repository: [aws-samples/aws-parallelcluster-monitoring](https://github.com/aws-samples/aws-parallelcluster-monitoring)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/aws-parallelcluster-monitoring/blob/main/README.md)
-- README blob SHA: cd9ffeb5d6bc5d24cc3e891b85fcb4964c6d7546
-- README bytes captured: 86221
+- README blob SHA: 7551927f69dcef29629fb0a83c404f24e68539b9
+- README bytes captured: 128257
 - README truncated at capture limit: False
 - Repository ID: 303421638
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T02:10:18+00:00
+- Captured: 2026-12-28T01:25:29+00:00
 
 ### Short excerpt (up to 300 words)
 
-> High-level cluster view: whether **Dual-platform**: works on both In your pcluster.yaml, add ParallelCluster HeadNode / PCS ParallelCluster 3.10–3.13 are past **Grafana password**: random 32-char
+> High-level cluster view: whether **Dual-platform**: works on both In your pcluster.yaml, add ParallelCluster HeadNode / PCS The nodes need outbound **Grafana password**: random 32-char
 
 ### README headings
 
@@ -82,9 +82,9 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 > ParallelCluster HeadNode / PCS
 
-### Technology and requirements: Supported platforms
+### Technology and requirements: Network requirements
 
-> ParallelCluster 3.10–3.13 are past
+> The nodes need outbound
 
 ### Limitations and security: Security
 
@@ -96,8 +96,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,102,701 |
-| Shell | 413,083 |
+| Python | 1,450,556 |
+| Shell | 639,346 |
 | JavaScript | 21,573 |
 | HTML | 7,455 |
 | Dockerfile | 643 |
@@ -121,7 +121,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 41
 - Forks at capture: 30
 - Last updated: 2026-11-27T01:46:41Z
-- Last pushed: 2026-12-20T03:10:14Z
+- Last pushed: 2026-12-21T21:29:56Z
 - Topics: aws, aws-parallelcluster, gpu, grafana-dashboard, hpc, metrics, monitoring, parallelcluster, res, slurm
 
 ## Required manual review

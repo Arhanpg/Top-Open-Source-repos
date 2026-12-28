@@ -6,8 +6,8 @@
 - Repository: [microsoft/Visual-Studio-Administrative-Templates](https://github.com/microsoft/Visual-Studio-Administrative-Templates)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/Visual-Studio-Administrative-Templates/blob/main/README.md)
-- README blob SHA: 2b26f6755dd6548b9b1d22d0906e863201069474
-- README bytes captured: 3519
+- README blob SHA: c9507d7f2f479b1a4c8982b2676bc43dc6c33c6d
+- README bytes captured: 6274
 - README truncated at capture limit: False
 - Repository ID: 404087925
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T16:07:51+00:00
+- Captured: 2026-12-28T01:03:09+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -36,6 +36,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Step 1: Download the templates or download the latest release
 - Step 2: Insert downloaded templates into the Windows policy definitions folder
 - Step 3: Test using the Local Group Policy Editor
+- SQL Server Management Studio policies
 - Contributing
 - Trademarks
 
@@ -53,8 +54,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| PowerShell | 13,054 |
-| C# | 8,611 |
+| PowerShell | 13,587 |
+| C# | 12,500 |
 
 ## Build and dependency manifest paths
 
@@ -75,9 +76,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 23
-- Forks at capture: 23
-- Last updated: 2026-11-26T05:53:29Z
-- Last pushed: 2026-11-18T06:43:20Z
+- Forks at capture: 24
+- Last updated: 2026-12-25T00:21:47Z
+- Last pushed: 2026-12-26T23:33:08Z
 - Topics: Not supplied
 
 ## Required manual review

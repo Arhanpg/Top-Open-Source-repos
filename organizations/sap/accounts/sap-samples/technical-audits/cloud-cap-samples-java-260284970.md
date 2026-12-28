@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T03:53:09+00:00
+- Generated: 2026-12-28T03:16:12+00:00
 
 ## Project purpose
 
@@ -86,7 +86,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: app
 - Manifests: package.json, pom.xml, app/package.json, db/package.json, integration-tests/pom.xml, srv/pom.xml
 - Sampled source files: app/vue/app.js, srv/src/main/java/my/bookshop/Application.java, app/addresses/webapp/Component.js, app/admin/webapp/Component.js
 - Git tree state: captured
-- Evidence fingerprint: b1cf2f6e26cbc2b7cb3d3440d6ecb1727561deb2ddd3bd359e44643f05f3a75f
+- Evidence fingerprint: 9880dbd1386d2c5fd64894ad61050fad8ec4f593b5707c35f4369c1dd397be44
 
 ## Unverified / unknown
 

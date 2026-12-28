@@ -6,8 +6,8 @@
 - Repository: [microsoft/vscode-markdown-it-katex](https://github.com/microsoft/vscode-markdown-it-katex)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/vscode-markdown-it-katex/blob/main/README.md)
-- README blob SHA: 89aa6e366fba45b577d57c0b9708f059e9648264
-- README bytes captured: 3233
+- README blob SHA: 6e0c9c3d7e84ef82df1e90596c142dea0cea1a93
+- README bytes captured: 3693
 - README truncated at capture limit: False
 - Repository ID: 353149152
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T17:50:15+00:00
+- Captured: 2026-12-28T01:29:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -32,6 +32,7 @@ This is repository-owner metadata, not an independently verified technical summa
 ### README headings
 
 - Markdown-it Katex
+- Development
 - Usage
 - Examples
 - Inline
@@ -61,7 +62,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @types/katex, @types/markdown-it, katex, markdown-it, markdown-it-testgen, tape, typescript
+- package.json (capture: captured) — dependency clues: @types/markdown-it, katex, markdown-it, markdown-it-testgen, tape, typescript
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -73,9 +74,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: NOASSERTION
 - Stars at capture: 76
-- Forks at capture: 32
+- Forks at capture: 33
 - Last updated: 2026-10-30T17:32:07Z
-- Last pushed: 2026-11-18T23:06:01Z
+- Last pushed: 2026-12-26T08:57:05Z
 - Topics: Not supplied
 
 ## Required manual review

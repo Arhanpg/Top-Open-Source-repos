@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-20T19:28:51+00:00
+- Captured: 2026-12-28T02:16:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,9 +75,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 6
-- Forks at capture: 25
+- Forks at capture: 27
 - Last updated: 2026-08-31T04:19:44Z
-- Last pushed: 2026-12-19T21:04:52Z
+- Last pushed: 2026-12-26T21:04:55Z
 - Topics: azure, azure-ai, azure-ai-foundry, azure-data, azure-databricks, azure-devops, azure-ml, azure-openai, azure-tech-blog, cloud, data-engineering, devsecops, fsi, generative-ai, korea, microsoft, microsoft-fabric, microsoft-korea, mlops, technical-blog
 
 ## Required manual review

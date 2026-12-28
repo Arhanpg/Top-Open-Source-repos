@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-21T02:27:09+00:00
+- Captured: 2026-12-28T01:31:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -107,7 +107,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 10
 - Forks at capture: 6
 - Last updated: 2026-12-14T21:22:33Z
-- Last pushed: 2026-12-17T14:23:01Z
+- Last pushed: 2026-12-22T20:16:57Z
 - Topics: aws, aws-cdk, besu, blockchain, distrubed-ledger, ethereum, hyperledger, ibft, ibft-consensus, private-blockchain, typescript, web3
 
 ## Required manual review
