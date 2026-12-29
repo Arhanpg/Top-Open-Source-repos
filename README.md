@@ -496,3 +496,8 @@ The catalogue is a discovery index, not an adoption verdict. Five levels are def
 Every adoption decision records exact repository commit, license scope (including models/data/assets), dependency health, tested code paths, reproducible environment, failure cases, security risk and maintainability cost. Generated/evidence-only dossier counts are not described as manual source reviews.
 
 See [Open-source adoption research architecture](docs/OPEN_SOURCE_ADOPTION_RESEARCH_ARCHITECTURE_2026-12-30.md).
+
+
+## Shared ecosystem contract schemas
+
+This repository's future cross-agent handoffs should adopt these contracts as appropriate: Source/code adoption evidence: EvidenceRecord, ClaimRecord, EvaluationRun, ArtifactRef. See the [v1.0.0 JSON Schemas](https://github.com/Arhanpg/New-Architecture-/tree/main/schemas/ecosystem/v1), the [repository adoption matrix](https://github.com/Arhanpg/New-Architecture-/blob/main/docs/SHARED_CONTRACT_ADOPTION_MATRIX_2026-12-30.md), and [validation status](https://github.com/Arhanpg/New-Architecture-/blob/main/docs/CONTRACT_VALIDATION_STATUS_2026-12-30.md). **Schema publication is not runtime integration**; this repository is not contract-ready until it implements and passes its own consumer tests.
