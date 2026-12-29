@@ -489,6 +489,10 @@ When adding records, preserve source URLs and evidence, update the relevant cate
 See [the research-backed ecosystem alignment](docs/ECOSYSTEM_ALIGNMENT_2026-12.md) for integration boundaries, data/rights handling and validation gates.
 
 
-## Research-grade architecture
+## Research-grade open-source adoption architecture
 
-See [the domain-specific architecture and reproducible benchmark plan](docs/OPEN_SOURCE_ADOPTION_RESEARCH_ARCHITECTURE_2026-12-30.md). Planned experiments are explicitly marked pending; no unrun benchmark is represented as a result.
+The catalogue is a discovery index, not an adoption verdict. Five levels are defined: metadata triage, dependency/security scan, source architecture audit, isolated reproduction, and a decision dossier combining evidence, license, threat model and benchmark. Popularity and README claims are not proof of quality.
+
+Every adoption decision records exact repository commit, license scope (including models/data/assets), dependency health, tested code paths, reproducible environment, failure cases, security risk and maintainability cost. Generated/evidence-only dossier counts are not described as manual source reviews.
+
+See [Open-source adoption research architecture](docs/OPEN_SOURCE_ADOPTION_RESEARCH_ARCHITECTURE_2026-12-30.md).
