@@ -1,0 +1,121 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T09:54:04+00:00'
+evidence_fingerprint: fe6ca978192d102b806ab8ad7c7eb2587033d14c73cf19a8b248494130d5dd31
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-ecs-firelens-under-the-hood
+  repository_id: 217163070
+  url: https://github.com/aws-samples/amazon-ecs-firelens-under-the-hood
+  description: null
+  default_branch: mainline
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-01-26T21:53:22Z'
+  stars: 26
+  readme_url: https://github.com/aws-samples/amazon-ecs-firelens-under-the-hood/blob/mainline/README.md
+  readme_path: README.md
+  readme_sha: 0555b0c4de9fd0ddd85d6d2c9a37d00d811a151c
+  manifest_paths:
+  - firelens-tests/logger/Dockerfile
+  - firelens-tests/validation-logic/clean_cloudwatch/Dockerfile
+  - firelens-tests/validation-logic/clean_s3/go.mod
+  - firelens-tests/validation-logic/validate_cloudwatch/Dockerfile
+  - firelens-tests/validation-logic/validate_s3/Dockerfile
+  - firelens-tests/validation-logic/validate_s3/go.mod
+  source_files_inspected:
+  - firelens-tests/logger/logger.py
+  - firelens-tests/scripts/cloudwatch_test.sh
+  - firelens-tests/scripts/cloudwatch_test_config.sh
+  - firelens-tests/scripts/firehose_test.sh
+  repository_tree:
+    status: captured
+    sha: 036f36a36d6b910c07e1845eb36863a8eff4105a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: https://aws.amazon.com/blogs/containers/under-the-hood-firelens-for-amazon-ecs-tasks/
+  why_used: https://aws.amazon.com/blogs/containers/under-the-hood-firelens-for-amazon-ecs-tasks/
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: firelens-tests/logger/logger.py,
+    firelens-tests/scripts/cloudwatch_test.sh, firelens-tests/scripts/cloudwatch_test_config.sh, firelens-tests/scripts/firehose_test.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-ecs-firelens-under-the-hood/blob/mainline/README.md
+  path: README.md
+  blob_sha: 0555b0c4de9fd0ddd85d6d2c9a37d00d811a151c
+  retrieved: true
+- type: manifest
+  path: firelens-tests/logger/Dockerfile
+  blob_sha: c8cd5dc899474de7dad7697f092a59b913f60f0f
+  retrieved: true
+- type: manifest
+  path: firelens-tests/validation-logic/clean_cloudwatch/Dockerfile
+  blob_sha: c014b9c5b3cc42c9464a378f75b3c2337b400f20
+  retrieved: true
+- type: manifest
+  path: firelens-tests/validation-logic/clean_s3/go.mod
+  blob_sha: 638854df6a3035b8bf1c22d4e57ea329ba42bdec
+  retrieved: true
+- type: manifest
+  path: firelens-tests/validation-logic/validate_cloudwatch/Dockerfile
+  blob_sha: b8c666f9831390fa69937e2ab626ef01b459d577
+  retrieved: true
+- type: manifest
+  path: firelens-tests/validation-logic/validate_s3/Dockerfile
+  blob_sha: e652c349908067202d7e695581860f00d802464f
+  retrieved: true
+- type: manifest
+  path: firelens-tests/validation-logic/validate_s3/go.mod
+  blob_sha: a9a1bbf7df140585a26bbb1ef10258e127f3eae8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 8677
+    Shell: 7761
+    Python: 3659
+    Dockerfile: 805
+- type: Git tree
+  status: captured
+  sha: 036f36a36d6b910c07e1845eb36863a8eff4105a
+  truncated: false
+- type: source_file
+  path: firelens-tests/logger/logger.py
+  blob_sha: b4523c5783f919497493af308ea89118d17ed82f
+  retrieved: true
+- type: source_file
+  path: firelens-tests/scripts/cloudwatch_test.sh
+  blob_sha: 3fc9ecd1090d07000ece67b161c8e0e711dbb0a9
+  retrieved: true
+- type: source_file
+  path: firelens-tests/scripts/cloudwatch_test_config.sh
+  blob_sha: 901c6f7e1c39f758b995110eefd351c41edd46da
+  retrieved: true
+- type: source_file
+  path: firelens-tests/scripts/firehose_test.sh
+  blob_sha: a779f3baa515a0b1b23101932c7dd4522e7ee74d
+  retrieved: true

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T09:14:34+00:00
+- Generated: 2026-12-29T10:10:21+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, examples/cloudrun/mysql/Dockerfile, examples/cloudrun/mysql/go.mod, examples/cloudrun/postgres/Dockerfile, examples/cloudrun/postgres/go.mod, examples/cloudrun/sqlserver/Dockerfile
 - Sampled source files: .github/actions/resolve-job-url/resolve-job-url.js, .github/actions/resolve-job-url/resolve-job-url.test.js, build.sh, credentials_universe_test.go
 - Git tree state: captured
-- Evidence fingerprint: 6271f2a4e9f5f761d68f01c03e95ed2679ad832b6e37e4dda55bf4e5e35f283d
+- Evidence fingerprint: 74ac2e1fb511189e4fa6b15ba340bab7e6491a44028343f003932f20c9f55a70
 
 ## Unverified / unknown
 

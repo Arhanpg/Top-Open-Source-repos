@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-23T08:57:31+00:00
+- Generated: 2026-12-29T10:13:41+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pom.xml, test-server/Makefile, test-server/server/build.gradle.kts, codebuild/ci/validate-consumer/pom.xml
 - Sampled source files: codebuild/ci/validate-consumer/src/main/java/validate/EsdkSmokeTest.java, src/main/java/com/amazonaws/encryptionsdk/AwsCrypto.java, src/main/java/com/amazonaws/encryptionsdk/caching/CachingCryptoMaterialsManager.java, src/main/java/com/amazonaws/encryptionsdk/caching/CryptoMaterialsCache.java
 - Git tree state: captured
-- Evidence fingerprint: f770d459b42d57fd4bcce4c2356cef3258693bee42a70fc365e75f50069d4f9d
+- Evidence fingerprint: b517a09a1ea0161981338480b2ae92f1fe214dbc69d9d4bf8c0a38a8ac850348
 
 ## Unverified / unknown
 

@@ -1,0 +1,135 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T10:08:04+00:00'
+evidence_fingerprint: d8555bfe17bde1b7dad75c28b1e3b1cd4b5878406ea66f708f6ec498afd0bcfc
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Broadcast-Development-Kit-Web-UI
+  repository_id: 377986196
+  url: https://github.com/microsoft/Broadcast-Development-Kit-Web-UI
+  description: Sample UI for controlling the Teams Broadcast Extension
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-04T10:19:14Z'
+  stars: 17
+  readme_url: https://github.com/microsoft/Broadcast-Development-Kit-Web-UI/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4cc38980aa71833210c8c959d6d0f36b491222e8
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/services/api/index.ts
+  - src/services/auth/index.ts
+  - src/services/store/index.ts
+  - src/stores/calls/actions/index.ts
+  repository_tree:
+    status: captured
+    sha: 2d3a8458b5236b8e255df8460b3564bf553ef552
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a **PRE-RELEASE** project and is still in development. This project uses the application-hosted
+    media bot SDKs and APIs, which are still in **BETA**.
+  why_used: Sample UI for controlling the Teams Broadcast Extension
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - CSS
+    - HTML
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@azure/msal-browser'
+    - '@material-ui/core'
+    - '@material-ui/icons'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@types/enzyme'
+    - '@types/enzyme-adapter-react-16'
+    - '@types/jest'
+    - '@types/react-redux'
+    - '@types/react-router-dom'
+    - '@types/redux-mock-store'
+    - '@types/uuid'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - antd
+    - axios
+    - connected-react-router
+    - enzyme
+    - enzyme-adapter-react-16
+    - enzyme-to-json
+    - eslint-plugin-react
+    - jest
+    - jest-sonar-reporter
+    - jwt-decode
+    - moment
+    - react
+    - react-dom
+    - react-redux
+    - react-router-dom
+    - react-scripts
+    - redux
+    - redux-devtools-extension
+    - redux-mock-store
+    - redux-thunk
+    - reselect
+    - ts-jest
+    - typescript
+    - uuid
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/services/api/index.ts,
+    src/services/auth/index.ts, src/services/store/index.ts, src/stores/calls/actions/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Broadcast-Development-Kit-Web-UI/blob/main/README.md
+  path: README.md
+  blob_sha: 4cc38980aa71833210c8c959d6d0f36b491222e8
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 65329809e710089fe8bc2af31c00293c5f2b6487
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 173676
+    CSS: 15468
+    HTML: 1808
+    JavaScript: 593
+- type: Git tree
+  status: captured
+  sha: 2d3a8458b5236b8e255df8460b3564bf553ef552
+  truncated: false
+- type: source_file
+  path: src/services/api/index.ts
+  blob_sha: dc1b47d15c0573d1458efd21bc071a7de8414d2c
+  retrieved: true
+- type: source_file
+  path: src/services/auth/index.ts
+  blob_sha: 972c15fd7287b57847c7e520b2a4b0a21e29267c
+  retrieved: true
+- type: source_file
+  path: src/services/store/index.ts
+  blob_sha: e46f05c07734e2ffd49c1d2c882f42df31385b3c
+  retrieved: true
+- type: source_file
+  path: src/stores/calls/actions/index.ts
+  blob_sha: 14b6b2954bec7ef2cde20c795c4a5fbff112aa22
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — sap
 
-Updated: 2026-12-29T00:21:19+00:00
+Updated: 2026-12-29T10:15:02+00:00
 
 ## Status counts
 
-- evidence_only: 272
+- evidence_only: 273
 - insufficient_evidence: 1
 - manual_reviewed: 8
 
@@ -117,6 +117,7 @@ Updated: 2026-12-29T00:21:19+00:00
 | dns-masquerading-operator-cop-652954251 | evidence_only | [dns-masquerading-operator-cop-652954251.md](dns-masquerading-operator-cop-652954251.md) | [dns-masquerading-operator-cop-652954251.yaml](dns-masquerading-operator-cop-652954251.yaml) |
 | dns-masquerading-operator-helm-652954239 | evidence_only | [dns-masquerading-operator-helm-652954239.md](dns-masquerading-operator-helm-652954239.md) | [dns-masquerading-operator-helm-652954239.yaml](dns-masquerading-operator-helm-652954239.yaml) |
 | e-mobility-charging-stations-simulator-493726338 | evidence_only | [e-mobility-charging-stations-simulator-493726338.md](e-mobility-charging-stations-simulator-493726338.md) | [e-mobility-charging-stations-simulator-493726338.yaml](e-mobility-charging-stations-simulator-493726338.yaml) |
+| easy-extension-framework-623996605 | evidence_only | [easy-extension-framework-623996605.md](easy-extension-framework-623996605.md) | [easy-extension-framework-623996605.yaml](easy-extension-framework-623996605.yaml) |
 | eslint-config-886628077 | evidence_only | [eslint-config-886628077.md](eslint-config-886628077.md) | [eslint-config-886628077.yaml](eslint-config-886628077.yaml) |
 | feature-toggle-node-248725196 | evidence_only | [feature-toggle-node-248725196.md](feature-toggle-node-248725196.md) | [feature-toggle-node-248725196.yaml](feature-toggle-node-248725196.yaml) |
 | flake8-tergeo-923567597 | evidence_only | [flake8-tergeo-923567597.md](flake8-tergeo-923567597.md) | [flake8-tergeo-923567597.yaml](flake8-tergeo-923567597.yaml) |

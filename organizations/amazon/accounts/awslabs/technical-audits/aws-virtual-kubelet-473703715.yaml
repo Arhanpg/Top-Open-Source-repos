@@ -1,0 +1,234 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T10:13:57+00:00'
+evidence_fingerprint: 2455d03a572be959466bd866303482ef2fd9213ccc0f5b72ba4a570ae6be33fe
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-virtual-kubelet
+  repository_id: 473703715
+  url: https://github.com/awslabs/aws-virtual-kubelet
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-10T17:33:48Z'
+  stars: 28
+  readme_url: https://github.com/awslabs/aws-virtual-kubelet/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 909bab7568f3015fa3553026a1e532596fe4e688
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - build/ci/Dockerfile
+  - deploy/vkstack/go.mod
+  - vendor/go.opencensus.io/Makefile
+  - vendor/google.golang.org/grpc/Makefile
+  source_files_inspected:
+  - cmd/virtual-kubelet/main.go
+  - deploy/vkstack/vkstack.go
+  - deploy/vkstack/vkstack_test.go
+  - internal/awsutils/ec2_client.go
+  repository_tree:
+    status: captured
+    sha: 24a89ab86dbdcff2749d5ea3b3506c57a2f6aacd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**This repository has been archived, and no additional maintenance, development, bug fixes, or security
+    fixes should be expected. No issues or pull requests will be addressed on this repository going forward. This
+    repository remains visible for historical reference, but we do not support or recommend usage of the contents
+    of this repository. If you fork this repository, please be mindful to respect the licensing and copyright attribution
+    of its contents, as archiving the repository does not change the ownership or permissions of the contents.**'
+  why_used: '**This repository has been archived, and no additional maintenance, development, bug fixes, or security
+    fixes should be expected. No issues or pull requests will be addressed on this repository going forward. This
+    repository remains visible for historical reference, but we do not support or recommend usage of the contents
+    of this repository. If you fork this repository, please be mindful to respect the licensing and copyright attribution
+    of its contents, as archiving the repository does not change the ownership or permissions of the contents.**'
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/PuerkitoBio/purell
+    - github.com/PuerkitoBio/urlesc
+    - github.com/aws/aws-cdk-go/awscdk/v2
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/ini
+    - github.com/aws/aws-sdk-go-v2/internal/v4a
+    - github.com/aws/aws-sdk-go-v2/service/ec2
+    - github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding
+    - github.com/aws/aws-sdk-go-v2/service/internal/checksum
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/internal/s3shared
+    - github.com/aws/aws-sdk-go-v2/service/s3
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/constructs-go/constructs/v10
+    - github.com/aws/jsii-runtime-go
+    - github.com/aws/smithy-go
+    - github.com/beorn7/perks
+    - github.com/blang/semver
+    - github.com/cespare/xxhash/v2
+    - github.com/creasty/defaults
+    - github.com/davecgh/go-spew
+    - github.com/docker/spdystream
+    - github.com/go-logr/logr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/spec
+    - github.com/go-openapi/swag
+    - github.com/gogo/googleapis
+    - github.com/gogo/protobuf
+    - github.com/golang/groupcache
+    - github.com/golang/mock
+    - github.com/golang/protobuf
+    - github.com/google/go-cmp
+    - github.com/google/gofuzz
+    - github.com/google/uuid
+    - github.com/googleapis/gnostic
+    - github.com/gorilla/mux
+    - github.com/hashicorp/golang-lru
+    - github.com/imdario/mergo
+    - github.com/inconshreveable/mousetrap
+    - github.com/jmespath/go-jmespath
+    - github.com/json-iterator/go
+    - github.com/mailru/easyjson
+    - github.com/matttproud/golang_protobuf_extensions
+    - github.com/mitchellh/go-homedir
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/pkg/errors
+    - github.com/pmezard/go-difflib
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/sirupsen/logrus
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/stretchr/testify
+    - github.com/virtual-kubelet/node-cli
+    - github.com/virtual-kubelet/virtual-kubelet
+    - go.opencensus.io
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    - google.golang.org/appengine
+    - google.golang.org/genproto
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - gopkg.in/inf.v0
+    - gopkg.in/yaml.v2
+    - gopkg.in/yaml.v3
+    - k8s.io/api
+    - k8s.io/apimachinery
+    - k8s.io/apiserver
+    - k8s.io/client-go
+    - k8s.io/component-base
+    - k8s.io/klog
+    - k8s.io/klog/v2
+    - k8s.io/kube-openapi
+    - k8s.io/utils
+    - sigs.k8s.io/apiserver-network-proxy/konnectivity-client
+    - sigs.k8s.io/controller-runtime
+    - sigs.k8s.io/structured-merge-diff/v4
+    - sigs.k8s.io/yaml
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/virtual-kubelet/main.go,
+    deploy/vkstack/vkstack.go, deploy/vkstack/vkstack_test.go, internal/awsutils/ec2_client.go'
+  setup_and_usage:
+  - 'Usage: 1. Create an ECR repository in your AWS account.'
+  - 'Usage: aws ecr create-repository --repository-name aws-virtual-kubelet'
+  - 'Usage: 2. in the Makefile, change the REGISTRY_ID to your AWS Account ID, the REGION to your desired AWS Region,
+    and the IMAGE_NAME to the name of the created ECR repository.'
+  - 'Usage: 3. Build the virtual kubelet docker image, and push it to ECR.'
+  - 'Usage: 4. Create an S3 Bucket'
+  - 'Usage: aws s3 mb s3://vk-bootstrap-agent'
+  - 'Usage: 5. Build the Bootstrap Agent and upload to s3'
+  - 'Usage: cd examples/bootstrap_agent'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-virtual-kubelet/blob/main/README.md
+  path: README.md
+  blob_sha: 909bab7568f3015fa3553026a1e532596fe4e688
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 9b9eb274a3502931926507ac367a49d381f38fe2
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 66f1876fa1128072c15da82c6c7350955e1311a6
+  retrieved: true
+- type: manifest
+  path: build/ci/Dockerfile
+  blob_sha: 577ac3ec96e53367cfb97ab23a14e50d7e48db37
+  retrieved: true
+- type: manifest
+  path: deploy/vkstack/go.mod
+  blob_sha: 3115b4e3706142df6bfa64fc69e10ff848022bed
+  retrieved: true
+- type: manifest
+  path: vendor/go.opencensus.io/Makefile
+  blob_sha: 457866cb1f2fd66a53dce4679b4683c7257be963
+  retrieved: true
+- type: manifest
+  path: vendor/google.golang.org/grpc/Makefile
+  blob_sha: 1f8960922b3bb2b11c89d4667ee16ed3631564c6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 198654
+    Makefile: 5506
+    Dockerfile: 1550
+    Shell: 668
+- type: Git tree
+  status: captured
+  sha: 24a89ab86dbdcff2749d5ea3b3506c57a2f6aacd
+  truncated: false
+- type: source_file
+  path: cmd/virtual-kubelet/main.go
+  blob_sha: 987b2bb65bb9a3ebf08a739db550658b716155b8
+  retrieved: true
+- type: source_file
+  path: deploy/vkstack/vkstack.go
+  blob_sha: f5f4a78cadf2a9c5204481b7897b70f35935a9f1
+  retrieved: true
+- type: source_file
+  path: deploy/vkstack/vkstack_test.go
+  blob_sha: fb1ce224ca651e47a4aef69256bff77eb0b2532e
+  retrieved: true
+- type: source_file
+  path: internal/awsutils/ec2_client.go
+  blob_sha: 2f84133990853827baf0fe2e16bee56099fc2e1b
+  retrieved: true

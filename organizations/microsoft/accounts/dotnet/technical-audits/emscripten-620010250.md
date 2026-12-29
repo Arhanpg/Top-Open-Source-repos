@@ -6,7 +6,7 @@
 - Default branch: dotnet/main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T20:49:22+00:00
+- Generated: 2026-12-29T09:59:50+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: C++, C, JavaScript, Python, Assembly, Shell, PowerShell, CMake, NASL, HTML, Makefile, Batchfile, Roff, CSS, sed, C#
+- Languages: C++, C, JavaScript, Python, Shell, Assembly, PowerShell, CMake, NASL, HTML, Makefile, Batchfile, Roff, CSS, sed, C#
 - Frameworks/libraries: Unknown / not established
 - Dependency names: acorn, acorn-import-phases, google-closure-compiler, html-minifier-terser
 - Build/package tools: CMake configuration, npm-compatible manifest, Python project manifest
@@ -56,7 +56,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Makefile, package.json, pyproject.toml, third_party/ply/setup.py, tools/websocket_to_posix_proxy/CMakeLists.txt, system/lib/libc/musl/Makefile
 - Sampled source files: tools/websocket_to_posix_proxy/src/main.cpp, src/audio_worklet.js, src/binaryDecode.js, src/build_as_worker.js
 - Git tree state: captured
-- Evidence fingerprint: 3ef441a9bd1fbf7ea06069382c085e7e7b1023db09255ab28a4b6bcee5cb1516
+- Evidence fingerprint: dde0a7e21f84bc4989f87900cfb0b99e4dbfb04bf8d4594b7efa53b159c894f0
 
 ## Unverified / unknown
 

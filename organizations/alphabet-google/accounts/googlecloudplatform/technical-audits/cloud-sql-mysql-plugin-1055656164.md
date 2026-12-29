@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T09:19:45+00:00
+- Generated: 2026-12-29T10:13:32+00:00
 
 ## Project purpose
 
@@ -33,7 +33,7 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: evals/substitute_env.py
+Architecture is not interpreted in evidence-only mode. Sampled source files: none
 
 ## Setup and usage
 
@@ -55,9 +55,9 @@ No explicit limitations extracted; this does not mean none exist.
 - README: https://github.com/GoogleCloudPlatform/cloud-sql-mysql-plugin/blob/main/README.md
 - README SHA: 17e86509af37119fcc24abf3725a970126d9a95d
 - Manifests: none
-- Sampled source files: evals/substitute_env.py
+- Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: 8cb89de4b4c87f723cebc6e7ed95811c5b8d62dc9ee7ce0c33ca9bda4dfed0d4
+- Evidence fingerprint: d6926aa8afa5d6b34c073c58129a7aeae617905a8f8998bbe20d47bff5810fc6
 
 ## Unverified / unknown
 

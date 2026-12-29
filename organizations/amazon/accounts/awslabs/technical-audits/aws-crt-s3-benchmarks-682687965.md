@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-23T09:17:43+00:00
+- Generated: 2026-12-29T09:50:44+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: scripts/requirements.txt, runners/s3-benchrunner-c/CMakeLists.txt, runners/s3-benchrunner-cpp/CMakeLists.txt, runners/s3-benchrunner-java/pom.xml, runners/s3-benchrunner-rust/Cargo.toml
 - Sampled source files: runners/s3-benchrunner-java/src/main/java/com/example/s3benchrunner/Main.java, runners/s3-benchrunner-rust/src/lib.rs, runners/s3-benchrunner-rust/src/main.rs, runners/s3-benchrunner-rust/src/telemetry/trace/mod.rs
 - Git tree state: captured
-- Evidence fingerprint: 6ea94d2a6643e4afa7cee6570b23c77abd8089426cbc034cee76a26271c30434
+- Evidence fingerprint: 6c64bc880b84e0d54783c67d97a78e59d096790a65235dca860a6fdff66a4c1a
 
 ## Unverified / unknown
 

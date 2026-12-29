@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T10:04:52+00:00'
+evidence_fingerprint: 1bc8e89caaa180a5f3c30725718a29707ce5f0b8f5bd4d75d86395183c4ecbb3
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Broadcast-Development-Kit
+  repository_id: 376153769
+  url: https://github.com/microsoft/Broadcast-Development-Kit
+  description: Tools for Broadcasters utilizing Teams
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-18T21:03:39Z'
+  stars: 67
+  readme_url: https://github.com/microsoft/Broadcast-Development-Kit/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8b95e5a6f5a0148c8df432b0f285e04f29342470
+  manifest_paths: []
+  source_files_inspected:
+  - src/Application/Call/Commands/DeleteCallContext.cs
+  - src/Application/Call/Commands/GenerateStreamKey.cs
+  - src/Application/Call/Commands/RequestEndCall.cs
+  - src/Application/Call/Commands/RequestInviteBot.cs
+  repository_tree:
+    status: captured
+    sha: 73c987019b0bf3293a7200ff70b6cfc735a98b94
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a **PRE-RELEASE** project and is still in development. This project uses the application-hosted
+    media bot SDKs and APIs, which are still in **BETA**.
+  why_used: Tools for Broadcasters utilizing Teams
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Application/Call/Commands/DeleteCallContext.cs,
+    src/Application/Call/Commands/GenerateStreamKey.cs, src/Application/Call/Commands/RequestEndCall.cs, src/Application/Call/Commands/RequestInviteBot.cs'
+  setup_and_usage:
+  - 'Getting Started: This section will guide you through the process of configuring the solution to run it locally
+    and/or in azure.'
+  limitations:
+  - 'Sharing a real-time conversation in a streaming platform: A simple use case is wanting to share a stream a
+    conversation to a streaming service, where the "camera" automatically switches to the participant that is speaking.
+    This can be achieved extracting the **primary speaker** from the meeting and sending it to the streaming service
+    using SRT (or RTMPS).'
+  - 'Limitations and known issues: There are some known issues in the current version of this solution:'
+  - 'Limitations and known issues: - When injecting content into a meeting using an RTMPS source in pull mode (i.e.
+    you give BDK an RTMPS URL to pull the content from it), if the source stops transmitting content while the injection
+    is still active, then an exception is thrown in the GStreamer pipeline once the injection is stopped in the
+    BDK. This exception causes the Bot Service r'
+  - 'Limitations and known issues: This solution currently has some limitations:'
+  - 'Limitations and known issues: - The audio of all teams participants is shared in a single audio feed. Although
+    all media extractions form the meeting contain both audio and video, the audio of all streams will be the combined
+    audio of the meeting. If you need to use several extractions in a video production solution, use the audio from
+    one of the feeds and mute the rest.'
+  - 'Limitations and known issues: - No composed view of the call (e.g. 4x4 or 9x9 participants) is available with
+    this solution.'
+  - 'Limitations and known issues: - The current implementation supports one meeting per VM, and only one VM. Therefore,
+    it can be used only in one meeting at a time. The solution can be updated to support more VM instances running
+    in parallel.'
+  - 'Limitations and known issues: - While this solution can extract the screen share feed, it cannot extract content
+    that is shared in the meeting. For example, if you share a Power Point presentation directly in the meeting,
+    this solution can not capture and extract that content. That is because while the screen share is a media feed,
+    the content shared directly in the meeting is '
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Broadcast-Development-Kit/blob/main/README.md
+  path: README.md
+  blob_sha: 8b95e5a6f5a0148c8df432b0f285e04f29342470
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 620518
+    PowerShell: 793
+- type: Git tree
+  status: captured
+  sha: 73c987019b0bf3293a7200ff70b6cfc735a98b94
+  truncated: false
+- type: source_file
+  path: src/Application/Call/Commands/DeleteCallContext.cs
+  blob_sha: 751903a7b3a9e21d2125c9fdfeb49c8231de5daa
+  retrieved: true
+- type: source_file
+  path: src/Application/Call/Commands/GenerateStreamKey.cs
+  blob_sha: 6248eef55dd5c8354a4609458f59588b10dd8c45
+  retrieved: true
+- type: source_file
+  path: src/Application/Call/Commands/RequestEndCall.cs
+  blob_sha: 946e250e7f7a2e5215db8e068700562dcc054e0d
+  retrieved: true
+- type: source_file
+  path: src/Application/Call/Commands/RequestInviteBot.cs
+  blob_sha: d6a2b837c0d5cfa233e6556136747a088bc1c0d2
+  retrieved: true

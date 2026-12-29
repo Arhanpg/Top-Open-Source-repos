@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T00:40:50+00:00
+- Generated: 2026-12-29T10:02:21+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, package.json, example-sources-to-deploy/golang/Dockerfile, example-sources-to-deploy/golang/go.mod, example-sources-to-deploy/java/pom.xml, example-sources-to-deploy/nodejs/package.json
 - Sampled source files: example-sources-to-deploy/golang/main.go, example-sources-to-deploy/nodejs/index.js, example-sources-to-deploy/python/pip-project/main.py, example-sources-to-deploy/python/pyproject-project/main.py
 - Git tree state: captured
-- Evidence fingerprint: 4beff21577bd6afe115b222bd41a5664f68d026d54f9dbf723cfb821f3b0073d
+- Evidence fingerprint: 4e0c1e5f2f19527e315d68233e05a9d9c857b2ae7cb0eb1b1a632e3b3274bb84
 
 ## Unverified / unknown
 

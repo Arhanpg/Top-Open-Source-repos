@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-26T19:02:48+00:00
+- Generated: 2026-12-29T10:02:45+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: cod
 - Manifests: build.gradle.kts, codegen/protocol-test-codegen-local/build.gradle.kts, codegen/protocol-test-codegen/build.gradle.kts, codegen/sdk-codegen/build.gradle.kts, codegen/smithy-aws-swift-codegen/build.gradle.kts, IntegrationTests/Services/AWSEC2IntegrationTests/Resources/IMDSIntegTestApp/Dockerfile
 - Sampled source files: codegen/smithy-aws-swift-codegen/src/main/kotlin/software/amazon/smithy/aws/swift/codegen/AddProtocols.kt, codegen/smithy-aws-swift-codegen/src/main/kotlin/software/amazon/smithy/aws/swift/codegen/AWSAuthUtils.kt, codegen/smithy-aws-swift-codegen/src/main/kotlin/software/amazon/smithy/aws/swift/codegen/AWSClientConfigurationIntegration.kt, codegen/smithy-aws-swift-codegen/src/main/kotlin/software/amazon/smithy/aws/swift/codegen/AWSHTTPProtocolCustomizations.kt
 - Git tree state: captured
-- Evidence fingerprint: 7c09793e924631031e77b44f15a3f76ea0717d57f4c6b2d66b444b2b1f8756d0
+- Evidence fingerprint: a0f42ee836c9388e294e4f6301b08ebd331b15bcdd9323dc9c6700d5bf5ddf64
 
 ## Unverified / unknown
 

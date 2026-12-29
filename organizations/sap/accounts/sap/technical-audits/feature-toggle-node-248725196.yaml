@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-12T17:28:17+00:00'
-evidence_fingerprint: 0009a330788e69254e1f6a88655579b49bedf4d3a1781eb519f266618be94307
+generated_at: '2026-12-29T10:08:29+00:00'
+evidence_fingerprint: 03d5c3636c2870e1a2f0915431e5cbbe91301f156bc4de0babd3e7c5a7c16b7c
 repository_metadata:
   company: SAP
   account: SAP
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-05-25T13:08:14Z'
+  pushed_at: '2026-12-23T14:02:47Z'
   stars: 3
   readme_url: https://github.com/SAP/feature-toggle-node/blob/master/README.md
   readme_path: README.md
-  readme_sha: ecf677f2d0f94b7946e924cab09f167209b543bf
+  readme_sha: dd7326a4665f78947a9fbda2794d40287ade5b1b
   manifest_paths:
   - package.json
   source_files_inspected:
@@ -28,7 +28,7 @@ repository_metadata:
   - src/current_context.ts
   repository_tree:
     status: captured
-    sha: e41edd83c7aa4842db32950e16e331fb560ae18f
+    sha: 2a69d3bd0b2631a56fedf5014d6de0f698628467
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -85,7 +85,17 @@ analysis:
   - 'Usage: Use the feature-toggle-node as follows:'
   - 'Usage: import { isFeatureEnabled } from "@sap-devx/feature-toggle-node";'
   - 'Usage: if (await isFeatureEnabled("EXTENSION_NAME", "FEATURE_TOGGLE_NAME")) {'
-  limitations: []
+  limitations:
+  - 'Security Considerations: - **Feature toggles are not an access-control mechanism.** Targeting (users, tenants,
+    subaccounts, workspaces, landscapes) is evaluated client-side from environment variables of the running process.
+    Anyone who controls the process environment can change the result. Never use isFeatureEnabled to protect data
+    or authorize actions; enforce those check'
+  - 'Security Considerations: - The default endpoint uses plain HTTP inside the Kubernetes cluster; transport encryption
+    there is expected to come from the service mesh (Istio mTLS). When the server is reached outside the mesh, set
+    FTM_HOST to an https:// URL. A warning is logged when plain HTTP is used for a non-cluster host.'
+  - 'Security Considerations: - The feature toggle server API is unauthenticated and returns the full toggle catalog,
+    including targeting lists. Restrict access to it on the server/network side (mesh authorization policy, network
+    policy).'
   unknowns:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
@@ -94,7 +104,7 @@ evidence_sources:
 - type: README
   url: https://github.com/SAP/feature-toggle-node/blob/master/README.md
   path: README.md
-  blob_sha: ecf677f2d0f94b7946e924cab09f167209b543bf
+  blob_sha: dd7326a4665f78947a9fbda2794d40287ade5b1b
   retrieved: true
 - type: manifest
   path: package.json
@@ -102,22 +112,22 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    TypeScript: 28473
+    TypeScript: 38774
 - type: Git tree
   status: captured
-  sha: e41edd83c7aa4842db32950e16e331fb560ae18f
+  sha: 2a69d3bd0b2631a56fedf5014d6de0f698628467
   truncated: false
 - type: source_file
   path: src/api.ts
-  blob_sha: f7803af41b393cd3577c5f613b65bcb9fdf4a388
+  blob_sha: 1aadd19d8fe590099a0287ac61d2d4470de1eeae
   retrieved: true
 - type: source_file
   path: src/cache.ts
-  blob_sha: 14d796c556c3ac9213b469aab7f01a015a6463d0
+  blob_sha: 93b559967f57e0628f514db982b7cb514d06cd6c
   retrieved: true
 - type: source_file
   path: src/client.ts
-  blob_sha: e2cd232c1d19b1e1c35caca493f57fc9358c5901
+  blob_sha: e9f3b6e98e43a8b225ab27da771451e046cadc56
   retrieved: true
 - type: source_file
   path: src/current_context.ts

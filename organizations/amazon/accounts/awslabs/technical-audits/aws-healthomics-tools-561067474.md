@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-25T09:19:37+00:00
+- Generated: 2026-12-29T09:54:12+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: omi
 - Manifests: Makefile, pyproject.toml
 - Sampled source files: omics/cli/rerun/__main__.py, omics/cli/run_analyzer/__main__.py, omics/cli/run_dashboard/__main__.py
 - Git tree state: captured
-- Evidence fingerprint: 9179119ab8ee2fd48e7565108cc430bfa56e959bbd0e2ec3dbc6cca55521ddc1
+- Evidence fingerprint: 5556235444582042036edbfeddf6d76bad35cdca969afa0648470697f4c8e289
 
 ## Unverified / unknown
 

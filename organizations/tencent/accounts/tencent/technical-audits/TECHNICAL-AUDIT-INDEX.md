@@ -1,10 +1,10 @@
 # Technical audits — tencent
 
-Updated: 2026-12-29T00:21:05+00:00
+Updated: 2026-12-29T10:15:32+00:00
 
 ## Status counts
 
-- evidence_only: 328
+- evidence_only: 331
 - insufficient_evidence: 3
 - manual_reviewed: 7
 
@@ -295,6 +295,7 @@ Updated: 2026-12-29T00:21:05+00:00
 | tsw-132575923 | evidence_only | [tsw-132575923.md](tsw-132575923.md) | [tsw-132575923.yaml](tsw-132575923.yaml) |
 | tubemq-207726223 | evidence_only | [tubemq-207726223.md](tubemq-207726223.md) | [tubemq-207726223.yaml](tubemq-207726223.yaml) |
 | turbotransformers-257236246 | evidence_only | [turbotransformers-257236246.md](turbotransformers-257236246.md) | [turbotransformers-257236246.yaml](turbotransformers-257236246.yaml) |
+| tvision-1468697250 | evidence_only | [tvision-1468697250.md](tvision-1468697250.md) | [tvision-1468697250.yaml](tvision-1468697250.yaml) |
 | ucl-mpcomm-1318005868 | evidence_only | [ucl-mpcomm-1318005868.md](ucl-mpcomm-1318005868.md) | [ucl-mpcomm-1318005868.yaml](ucl-mpcomm-1318005868.yaml) |
 | ui-mate-1333752187 | evidence_only | [ui-mate-1333752187.md](ui-mate-1333752187.md) | [ui-mate-1333752187.yaml](ui-mate-1333752187.yaml) |
 | unified-audio-schema-1200229994 | evidence_only | [unified-audio-schema-1200229994.md](unified-audio-schema-1200229994.md) | [unified-audio-schema-1200229994.yaml](unified-audio-schema-1200229994.yaml) |
@@ -313,6 +314,7 @@ Updated: 2026-12-29T00:21:05+00:00
 | videoharness-rsi-1356020565 | evidence_only | [videoharness-rsi-1356020565.md](videoharness-rsi-1356020565.md) | [videoharness-rsi-1356020565.yaml](videoharness-rsi-1356020565.yaml) |
 | vita-848268736 | evidence_only | [vita-848268736.md](vita-848268736.md) | [vita-848268736.yaml](vita-848268736.yaml) |
 | vulngym-1224330181 | evidence_only | [vulngym-1224330181.md](vulngym-1224330181.md) | [vulngym-1224330181.yaml](vulngym-1224330181.yaml) |
+| watt-1508286259 | evidence_only | [watt-1508286259.md](watt-1508286259.md) | [watt-1508286259.yaml](watt-1508286259.yaml) |
 | wave-mcp-1313770200 | evidence_only | [wave-mcp-1313770200.md](wave-mcp-1313770200.md) | [wave-mcp-1313770200.yaml](wave-mcp-1313770200.yaml) |
 | wcdb-90961634 | evidence_only | [wcdb-90961634.md](wcdb-90961634.md) | [wcdb-90961634.yaml](wcdb-90961634.yaml) |
 | webaggregator-1066266856 | evidence_only | [webaggregator-1066266856.md](webaggregator-1066266856.md) | [webaggregator-1066266856.yaml](webaggregator-1066266856.yaml) |
@@ -346,6 +348,7 @@ Updated: 2026-12-29T00:21:05+00:00
 | workrally-for-dsh-1495782857 | evidence_only | [workrally-for-dsh-1495782857.md](workrally-for-dsh-1495782857.md) | [workrally-for-dsh-1495782857.yaml](workrally-for-dsh-1495782857.yaml) |
 | wujie-508576019 | evidence_only | [wujie-508576019.md](wujie-508576019.md) | [wujie-508576019.yaml](wujie-508576019.yaml) |
 | wwsearch-221425374 | evidence_only | [wwsearch-221425374.md](wwsearch-221425374.md) | [wwsearch-221425374.yaml](wwsearch-221425374.yaml) |
+| xiaoyuan-bridge-1501550190 | evidence_only | [xiaoyuan-bridge-1501550190.md](xiaoyuan-bridge-1501550190.md) | [xiaoyuan-bridge-1501550190.yaml](xiaoyuan-bridge-1501550190.yaml) |
 | xlua-75811015 | evidence_only | [xlua-75811015.md](xlua-75811015.md) | [xlua-75811015.yaml](xlua-75811015.yaml) |
 | yadcc-371662186 | evidence_only | [yadcc-371662186.md](yadcc-371662186.md) | [yadcc-371662186.yaml](yadcc-371662186.yaml) |
 | yolo-master-1123023877 | evidence_only | [yolo-master-1123023877.md](yolo-master-1123023877.md) | [yolo-master-1123023877.yaml](yolo-master-1123023877.yaml) |

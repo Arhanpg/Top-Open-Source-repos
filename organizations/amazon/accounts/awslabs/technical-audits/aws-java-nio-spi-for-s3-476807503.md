@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-25T20:10:04+00:00
+- Generated: 2026-12-29T09:55:56+00:00
 
 ## Project purpose
 
@@ -64,7 +64,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: build.gradle, src/examples/Dockerfile
 - Sampled source files: src/integrationTest/java/software/amazon/nio/spi/s3/Containers.java, src/integrationTest/java/software/amazon/nio/spi/s3/FileChannelOpenTest.java, src/integrationTest/java/software/amazon/nio/spi/s3/FilesCopyTest.java, src/integrationTest/java/software/amazon/nio/spi/s3/FilesDirectoryStreamTest.java
 - Git tree state: captured
-- Evidence fingerprint: 959b883620deb935813bf4bcb6ef8726a47a4ba1e40eae7408c3b693ce98a59c
+- Evidence fingerprint: 27218f702d3e14fb63a36e819dc5e0be7168082434ba14de4404b7ccb4a2966c
 
 ## Unverified / unknown
 

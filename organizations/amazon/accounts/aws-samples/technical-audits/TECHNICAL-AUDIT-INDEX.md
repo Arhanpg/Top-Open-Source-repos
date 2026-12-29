@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-29T00:21:02+00:00
+Updated: 2026-12-29T10:15:22+00:00
 
 ## Status counts
 
-- evidence_only: 582
+- evidence_only: 598
 
 ## Repository dossiers
 
@@ -510,6 +510,22 @@ Updated: 2026-12-29T00:21:02+00:00
 | amazon-ecs-fargate-cdk-v2-cicd-542224801 | evidence_only | [amazon-ecs-fargate-cdk-v2-cicd-542224801.md](amazon-ecs-fargate-cdk-v2-cicd-542224801.md) | [amazon-ecs-fargate-cdk-v2-cicd-542224801.yaml](amazon-ecs-fargate-cdk-v2-cicd-542224801.yaml) |
 | amazon-ecs-fargate-clock-accuracy-685215425 | evidence_only | [amazon-ecs-fargate-clock-accuracy-685215425.md](amazon-ecs-fargate-clock-accuracy-685215425.md) | [amazon-ecs-fargate-clock-accuracy-685215425.yaml](amazon-ecs-fargate-clock-accuracy-685215425.yaml) |
 | amazon-ecs-fargate-consul-connect-example-355987158 | evidence_only | [amazon-ecs-fargate-consul-connect-example-355987158.md](amazon-ecs-fargate-consul-connect-example-355987158.md) | [amazon-ecs-fargate-consul-connect-example-355987158.yaml](amazon-ecs-fargate-consul-connect-example-355987158.yaml) |
+| amazon-ecs-fargate-nlb-external-deployment-with-scaledown-438295738 | evidence_only | [amazon-ecs-fargate-nlb-external-deployment-with-scaledown-438295738.md](amazon-ecs-fargate-nlb-external-deployment-with-scaledown-438295738.md) | [amazon-ecs-fargate-nlb-external-deployment-with-scaledown-438295738.yaml](amazon-ecs-fargate-nlb-external-deployment-with-scaledown-438295738.yaml) |
+| amazon-ecs-fargate-workshop-dev-ops-data-262180713 | evidence_only | [amazon-ecs-fargate-workshop-dev-ops-data-262180713.md](amazon-ecs-fargate-workshop-dev-ops-data-262180713.md) | [amazon-ecs-fargate-workshop-dev-ops-data-262180713.yaml](amazon-ecs-fargate-workshop-dev-ops-data-262180713.yaml) |
+| amazon-ecs-firelens-examples-209145609 | evidence_only | [amazon-ecs-firelens-examples-209145609.md](amazon-ecs-firelens-examples-209145609.md) | [amazon-ecs-firelens-examples-209145609.yaml](amazon-ecs-firelens-examples-209145609.yaml) |
+| amazon-ecs-firelens-under-the-hood-217163070 | evidence_only | [amazon-ecs-firelens-under-the-hood-217163070.md](amazon-ecs-firelens-under-the-hood-217163070.md) | [amazon-ecs-firelens-under-the-hood-217163070.yaml](amazon-ecs-firelens-under-the-hood-217163070.yaml) |
+| amazon-ecs-fluent-bit-daemon-service-195888501 | evidence_only | [amazon-ecs-fluent-bit-daemon-service-195888501.md](amazon-ecs-fluent-bit-daemon-service-195888501.md) | [amazon-ecs-fluent-bit-daemon-service-195888501.yaml](amazon-ecs-fluent-bit-daemon-service-195888501.yaml) |
+| amazon-ecs-for-azure-devops-hosted-agents-754028624 | evidence_only | [amazon-ecs-for-azure-devops-hosted-agents-754028624.md](amazon-ecs-for-azure-devops-hosted-agents-754028624.md) | [amazon-ecs-for-azure-devops-hosted-agents-754028624.yaml](amazon-ecs-for-azure-devops-hosted-agents-754028624.yaml) |
+| amazon-ecs-for-beginners-catsdogs-252660241 | evidence_only | [amazon-ecs-for-beginners-catsdogs-252660241.md](amazon-ecs-for-beginners-catsdogs-252660241.md) | [amazon-ecs-for-beginners-catsdogs-252660241.yaml](amazon-ecs-for-beginners-catsdogs-252660241.yaml) |
+| amazon-ecs-fullstack-app-terraform-368452345 | evidence_only | [amazon-ecs-fullstack-app-terraform-368452345.md](amazon-ecs-fullstack-app-terraform-368452345.md) | [amazon-ecs-fullstack-app-terraform-368452345.yaml](amazon-ecs-fullstack-app-terraform-368452345.yaml) |
+| amazon-ecs-gmsa-222813711 | evidence_only | [amazon-ecs-gmsa-222813711.md](amazon-ecs-gmsa-222813711.md) | [amazon-ecs-gmsa-222813711.yaml](amazon-ecs-gmsa-222813711.yaml) |
+| amazon-ecs-java-microservices-93787663 | evidence_only | [amazon-ecs-java-microservices-93787663.md](amazon-ecs-java-microservices-93787663.md) | [amazon-ecs-java-microservices-93787663.yaml](amazon-ecs-java-microservices-93787663.yaml) |
+| amazon-ecs-lambda-consul-example-577596003 | evidence_only | [amazon-ecs-lambda-consul-example-577596003.md](amazon-ecs-lambda-consul-example-577596003.md) | [amazon-ecs-lambda-consul-example-577596003.yaml](amazon-ecs-lambda-consul-example-577596003.yaml) |
+| amazon-ecs-multi-region-515974166 | evidence_only | [amazon-ecs-multi-region-515974166.md](amazon-ecs-multi-region-515974166.md) | [amazon-ecs-multi-region-515974166.yaml](amazon-ecs-multi-region-515974166.yaml) |
+| amazon-ecs-multicast-sample-467664747 | evidence_only | [amazon-ecs-multicast-sample-467664747.md](amazon-ecs-multicast-sample-467664747.md) | [amazon-ecs-multicast-sample-467664747.yaml](amazon-ecs-multicast-sample-467664747.yaml) |
+| amazon-ecs-multiple-loadbalancer-target-group-support-221529244 | evidence_only | [amazon-ecs-multiple-loadbalancer-target-group-support-221529244.md](amazon-ecs-multiple-loadbalancer-target-group-support-221529244.md) | [amazon-ecs-multiple-loadbalancer-target-group-support-221529244.yaml](amazon-ecs-multiple-loadbalancer-target-group-support-221529244.yaml) |
+| amazon-ecs-mythicalmysfits-workshop-169288962 | evidence_only | [amazon-ecs-mythicalmysfits-workshop-169288962.md](amazon-ecs-mythicalmysfits-workshop-169288962.md) | [amazon-ecs-mythicalmysfits-workshop-169288962.yaml](amazon-ecs-mythicalmysfits-workshop-169288962.yaml) |
+| amazon-ecs-stopped-tasks-cwlogs-273098830 | evidence_only | [amazon-ecs-stopped-tasks-cwlogs-273098830.md](amazon-ecs-stopped-tasks-cwlogs-273098830.md) | [amazon-ecs-stopped-tasks-cwlogs-273098830.yaml](amazon-ecs-stopped-tasks-cwlogs-273098830.yaml) |
 | amazon-eks-pod-logs-to-cloudtrail-lake-801303781 | evidence_only | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md) | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml) |
 | amazon-prometheus-bedrock-agent-example-842113150 | evidence_only | [amazon-prometheus-bedrock-agent-example-842113150.md](amazon-prometheus-bedrock-agent-example-842113150.md) | [amazon-prometheus-bedrock-agent-example-842113150.yaml](amazon-prometheus-bedrock-agent-example-842113150.yaml) |
 | amazon-s3-cache-with-amazon-elasticache-redis-175710154 | evidence_only | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.md](amazon-s3-cache-with-amazon-elasticache-redis-175710154.md) | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml](amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml) |

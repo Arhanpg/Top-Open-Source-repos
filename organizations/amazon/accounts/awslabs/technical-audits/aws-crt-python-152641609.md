@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-23T09:13:47+00:00
+- Generated: 2026-12-29T09:49:00+00:00
 
 ## Project purpose
 
@@ -55,7 +55,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, setup.py, crt/CMakeLists.txt, docsrc/Makefile
 - Sampled source files: .builder/actions/aws_crt_python.py, awscrt/__init__.py, awscrt/_test.py, awscrt/aio/__init__.py
 - Git tree state: captured
-- Evidence fingerprint: 502c9d9865ee036fe4e04ae1289fca1327c0b4513b1139601249d2c5e5af2d2a
+- Evidence fingerprint: 7219da1b3ede3e0ddc4437cbd56d7ced4d104d1c00c49aed685314305c9a959f
 
 ## Unverified / unknown
 

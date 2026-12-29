@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T10:12:52+00:00'
+evidence_fingerprint: 166a75a1792223e9da986dd36b33adf0a0741700d3ed0206fd621c67f477da38
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Build-CLI
+  repository_id: 1224025688
+  url: https://github.com/microsoft/Build-CLI
+  description: Experience Microsoft Build, directly from your terminal, with GitHub Copilot CLI and the Microsoft
+    Build CLI.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T00:21:59Z'
+  stars: 295
+  readme_url: https://github.com/microsoft/Build-CLI/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 886f3e94af2853a32cba9962ad321a14ff64797b
+  manifest_paths:
+  - cli/package.json
+  source_files_inspected:
+  - cli/src/index.ts
+  - cli/src/search/index.ts
+  - cli/src/commands/common.ts
+  - cli/src/commands/refresh.ts
+  repository_tree:
+    status: captured
+    sha: 311649b3e400bf4248b5682be33466eb626f515a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A GitHub Copilot CLI skill that connects your local project to Microsoft event session catalogs. It reads
+    your dependencies, finds relevant sessions, and helps you act on what you learn — all from your terminal.
+  why_used: Experience Microsoft Build, directly from your terminal, with GitHub Copilot CLI and the Microsoft Build
+    CLI.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/node'
+    - commander
+    - env-paths
+    - esbuild
+    - minisearch
+    - typescript
+    - vitest
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cli/src/index.ts,
+    cli/src/search/index.ts, cli/src/commands/common.ts, cli/src/commands/refresh.ts'
+  setup_and_usage:
+  - 'Quick Start: 1. Open **GitHub Copilot CLI** in any project and run:'
+  - 'Quick Start: /plugin install microsoft/Build-CLI'
+  - 'Quick Start: 2. Restart your Copilot CLI session:'
+  - 'Quick Start: What Ignite 2026 sessions are relevant to my project?'
+  - 'Quick Start: The skill reads package.json, requirements.txt, .csproj, go.mod, and other dependency files, maps
+    them to Microsoft products, and searches live event catalogs (default: Ignite 2026).'
+  limitations:
+  - 'Scope and Limitations: - **Event-scoped:** Defaults to Ignite 2026, with Build 2026 also available. The architecture
+    supports any event that uses the same catalog endpoints.'
+  - 'Scope and Limitations: - **Dependency-driven:** Recommendations are only as good as the dependency files in
+    your project root. If your project doesn''t have a manifest file, tell the skill your stack directly.'
+  - 'Scope and Limitations: - **Not offline:** Requires network access to query the catalog and Learn MCP server.
+    The M365 plugin is the exception: it searches catalog data bundled at build time, which goes stale until you
+    install a newer release or rebuild it.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Build-CLI/blob/main/README.md
+  path: README.md
+  blob_sha: 886f3e94af2853a32cba9962ad321a14ff64797b
+  retrieved: true
+- type: manifest
+  path: cli/package.json
+  blob_sha: f97b909c57063c61fbe901ad961fa12a37078fe8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 83848
+    JavaScript: 44245
+- type: Git tree
+  status: captured
+  sha: 311649b3e400bf4248b5682be33466eb626f515a
+  truncated: false
+- type: source_file
+  path: cli/src/index.ts
+  blob_sha: a98b21e27ce82089a8d3c07ca51b88368e174ec0
+  retrieved: true
+- type: source_file
+  path: cli/src/search/index.ts
+  blob_sha: 307bacfaa3ef44545852b5272a8b2a8e70e925c6
+  retrieved: true
+- type: source_file
+  path: cli/src/commands/common.ts
+  blob_sha: 175ed21d77e360025525d30739bf4f27276b2252
+  retrieved: true
+- type: source_file
+  path: cli/src/commands/refresh.ts
+  blob_sha: beddd4ec952f555e155049f8f12c526e96be95dd
+  retrieved: true

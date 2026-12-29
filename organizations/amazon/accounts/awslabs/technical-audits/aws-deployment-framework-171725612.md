@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-23T20:24:52+00:00
+- Generated: 2026-12-29T09:52:28+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Makefile, requirements.txt, samples/sample-cdk-app/package.json, samples/sample-ec2-java-app-codedeploy/pom.xml, samples/sample-fargate-node-app/Dockerfile, samples/sample-fargate-node-app/package.json
 - Sampled source files: samples/sample-ec2-java-app-codedeploy/src/main/java/hello/Application.java, samples/sample-python-cdk-app/src/lambda/sample_fn/app.py, src/lambda_codebase/account/main.py, src/lambda_codebase/cross_region_bucket/main.py
 - Git tree state: captured
-- Evidence fingerprint: 55a4807ae01cfb81588672d2251c018d5ec0fd10c4137e0599c10585d6f7cd3c
+- Evidence fingerprint: 368e71ddf66fcec48e005d4a03dd2daa313b7566ede3b243953a938f264cc63a
 
 ## Unverified / unknown
 

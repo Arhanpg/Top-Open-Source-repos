@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-26T09:08:36+00:00
+- Generated: 2026-12-29T10:11:01+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: packages/bicep-syntax/pyproject.toml
 - Sampled source files: src/PSRule.Rules.Azure.Benchmark/Program.cs, src/PSRule.Rules.Azure.Benchmark/PSRule.cs, src/PSRule.Rules.Azure.BuildTool/ClientBuilder.cs, src/PSRule.Rules.Azure.BuildTool/Models/AvailabilityZoneMapping.cs
 - Git tree state: captured
-- Evidence fingerprint: e65e9eb4a1e3bb4209726f2f7b9652e1830cfeaa1f8a756bbb5acb71287bbc3b
+- Evidence fingerprint: e7d50bac959012e3a03f100fcf27e737f1b09ebda6231064bc2fdb2018306f13
 
 ## Unverified / unknown
 

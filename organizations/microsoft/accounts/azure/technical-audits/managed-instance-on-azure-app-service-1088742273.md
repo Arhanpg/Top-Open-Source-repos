@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-25T20:23:40+00:00
+- Generated: 2026-12-29T10:03:00+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: DevShop/ApiKeyAuthorizeAttribute.cs, DevShop/App_Start/SwaggerConfig.cs, DevShop/Components/ProductsDB.cs, DevShop/Controllers/ProductInventoryController.cs
 - Git tree state: captured
-- Evidence fingerprint: d2a84da13a2470cff14a7432b30cc0b04b8874bbb5f27ff7c1db90050b1c82ab
+- Evidence fingerprint: 333b8054ed2b61148f62ebc3a611b7a54a252a9a036aed015765e0410ca2f322
 
 ## Unverified / unknown
 

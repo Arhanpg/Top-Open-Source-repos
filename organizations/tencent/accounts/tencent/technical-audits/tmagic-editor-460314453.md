@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T20:44:08+00:00
+- Generated: 2026-12-29T09:50:04+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, eslint-config/package.json, playground/package.json, packages/cli/package.json, packages/core/package.json, packages/data-source/package.json
 - Sampled source files: packages/cli/src/commands/index.ts, packages/cli/src/index.ts, packages/cli/src/utils/index.ts, packages/core/src/App.ts
 - Git tree state: captured
-- Evidence fingerprint: 1227d68015303f18c14df332e7fd128cebed97271f1dfb0d8ceefe500aa38b1c
+- Evidence fingerprint: 2fd320c98b54906eb4a43f653aabac420c4bd8e7cb7bfe6bf016d1467bbaeb4a
 
 ## Unverified / unknown
 

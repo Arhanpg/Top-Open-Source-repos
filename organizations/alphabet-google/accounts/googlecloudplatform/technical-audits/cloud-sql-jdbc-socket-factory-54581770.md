@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T09:18:02+00:00
+- Generated: 2026-12-29T10:11:57+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pom.xml, .kokoro/requirements.txt, core/pom.xml, schemas/pom.xml, jdbc/mariadb/pom.xml, jdbc/mysql-j-8/pom.xml
 - Sampled source files: core/src/main/java/com/google/cloud/sql/AuthType.java, core/src/main/java/com/google/cloud/sql/ConnectorConfig.java, core/src/main/java/com/google/cloud/sql/ConnectorRegistry.java, core/src/main/java/com/google/cloud/sql/core/AccessTokenSupplier.java
 - Git tree state: captured
-- Evidence fingerprint: d25c50f78a05630db4cb46b24d1ae3df363c0220866e1ffd3c2ee5b27eb56c3b
+- Evidence fingerprint: f9a4cb838ce7460f487167c70003001e392707ce0870a42c536f55abf91526e0
 
 ## Unverified / unknown
 

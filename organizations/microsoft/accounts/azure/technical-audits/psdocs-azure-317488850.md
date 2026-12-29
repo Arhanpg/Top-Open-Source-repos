@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-26T09:06:11+00:00
+- Generated: 2026-12-29T10:09:25+00:00
 
 ## Project purpose
 
@@ -59,7 +59,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: .devcontainer/Dockerfile, packages/vscode-extension/package.json
 - Sampled source files: packages/psdocs-azure/src/PSDocs.Azure/Configuration/OutputEncoding.cs, packages/psdocs-azure/src/PSDocs.Azure/Configuration/OutputOption.cs, packages/psdocs-azure/src/PSDocs.Azure/Configuration/PSDocumentOption.cs, packages/psdocs-azure/src/PSDocs.Azure/Data/Metadata/ITemplateLink.cs
 - Git tree state: captured
-- Evidence fingerprint: 54d5e189a4b2d5a8f5ed56d2b00f332d806fdfa776f66bf85bc32ba8f675e25b
+- Evidence fingerprint: 4abf766142aaa1398a72f37bf0c34918ebe8ac0be48110e0cbeb215f33cd6fe7
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-23T09:01:15+00:00
+- Generated: 2026-12-29T09:53:49+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: cli/go.mod, cli/Makefile, tflint-ruleset-blueprint/go.mod, tflint-ruleset-blueprint/Makefile, infra/blueprint-test/go.mod, infra/blueprint-test/Makefile
 - Sampled source files: cli/bpbuild/main.go, cli/bpcatalog/main.go, cli/bpmetadata/main.go, cli/bpmetadata/schema/main.go
 - Git tree state: captured
-- Evidence fingerprint: f91d8c099b004699e8c4733ef00a6b39f864dee658a9e1ff8f7ded9647d6b510
+- Evidence fingerprint: b8f1f2b43dcf1a2e5a07c0f25f06a54476fb96bacaeaa161bfb6c5cbbbad47cf
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T09:07:39+00:00
+- Generated: 2026-12-29T10:07:09+00:00
 
 ## Project purpose
 
@@ -86,7 +86,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: fro
 - Manifests: go.mod, requirements.txt, third_party/spanner_pg/src/Makefile, third_party/spanner_pg/src/backend/Makefile, third_party/spanner_pg/src/bin/Makefile, third_party/spanner_pg/src/common/Makefile
 - Sampled source files: frontend/server/environment.h, frontend/server/handler.cc, frontend/server/handler.h, frontend/server/handler_test.cc
 - Git tree state: captured
-- Evidence fingerprint: bf790f00ea07df4d3a149f96294e914a8ce417f1d0bf61301afba1ed4293f375
+- Evidence fingerprint: 9a08b47aa9cba14947651719b316508fc3928aa86e50b5d67ebab6567cb03bfc
 
 ## Unverified / unknown
 

@@ -1,0 +1,189 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T10:10:45+00:00'
+evidence_fingerprint: 6c06fc356139108fec18c4646048e8db74056823e176378c11600dd5354eb3dc
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-virtual-application-management
+  repository_id: 399564882
+  url: https://github.com/awslabs/aws-virtual-application-management
+  description: A solution designed to automate the curation of Amazon AppStream 2.0 Images and allows administrators
+    to create an application repository.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-08-15T22:02:09Z'
+  stars: 19
+  readme_url: https://github.com/awslabs/aws-virtual-application-management/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6980a6b4f3495829a31fd78e4fb2a8a5146660b6
+  manifest_paths:
+  - package.json
+  - main/integration-tests/package.json
+  - main/packages/assembly/package.json
+  - main/packages/main-commands/package.json
+  - main/packages/main-controllers/package.json
+  - main/packages/main-services/package.json
+  source_files_inspected:
+  - components/appstream-image-builder/packages/assembly/lib/index.js
+  - components/appstream-image-builder/packages/post-deployment-steps/lib/index.js
+  - components/appstream-image-builder/packages/workflow-steps/lib/index.js
+  - components/base-auth-cognito/packages/assembly/lib/index.js
+  repository_tree:
+    status: captured
+    sha: 861dcc638986d837bbc0e9f2695eefd1b4de978d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: VAM enables automation of AppStream images and helps manage AppStream fleets and stacks.
+  why_used: A solution designed to automate the curation of Amazon AppStream 2.0 Images and allows administrators
+    to create an application repository.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Shell
+    - CSS
+    - PowerShell
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-ee/appstream-image-builder-assembly'
+    - '@aws-ee/base-assembly'
+    - '@aws-ee/base-assembly-tasks'
+    - '@aws-ee/base-auth-cognito-assembly'
+    - '@aws-ee/base-auth-cognito-serverless-commands'
+    - '@aws-ee/base-cicd-assembly'
+    - '@aws-ee/base-controllers'
+    - '@aws-ee/base-post-deployment-assembly'
+    - '@aws-ee/base-rest-api-assembly'
+    - '@aws-ee/base-script-utils'
+    - '@aws-ee/base-serverless-settings-helper'
+    - '@aws-ee/base-serverless-solution-commands'
+    - '@aws-ee/base-services'
+    - '@aws-ee/base-services-container'
+    - '@aws-ee/base-ui-assembly'
+    - '@aws-ee/base-ui-public-hosting-assembly'
+    - '@aws-ee/base-workflow-assembly'
+    - '@aws-ee/eventbridge-assembly'
+    - '@aws-ee/main-assembly'
+    - '@aws-ee/main-commands'
+    - '@aws-ee/main-registry-docs'
+    - '@aws-ee/main-services'
+    - '@aws-ee/vam-api-assembly'
+    - '@aws-ee/vam-sample-applications-assembly'
+    - '@aws-ee/vam-silky-smooth-deployments-assembly'
+    - '@aws-ee/vam-ui-assembly'
+    - '@babel/cli'
+    - '@babel/core'
+    - '@babel/preset-env'
+    - '@babel/runtime'
+    - '@types/jest'
+    - eslint
+    - eslint-config-airbnb
+    - eslint-config-airbnb-base
+    - eslint-config-prettier
+    - eslint-import-resolver-node
+    - eslint-plugin-import
+    - eslint-plugin-jest
+    - eslint-plugin-jsx-a11y
+    - eslint-plugin-prettier
+    - fast-check
+    - fs-extra
+    - husky
+    - jest
+    - jest-fast-check
+    - jest-junit
+    - js-yaml
+    - lodash
+    - prettier
+    - pretty-quick
+    - regenerator-runtime
+    - request
+    - request-promise-native
+    - serverless
+    - source-map-support
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: components/appstream-image-builder/packages/assembly/lib/index.js,
+    components/appstream-image-builder/packages/post-deployment-steps/lib/index.js, components/appstream-image-builder/packages/workflow-steps/lib/index.js,
+    components/base-auth-cognito/packages/assembly/lib/index.js'
+  setup_and_usage:
+  - 'Installation: In the optional section of the CloudFormation parameters, specify the parameters VpcId, SubnetIds,'
+  - 'Installation: AdDomain, AdDomainName, Ou, DnsIpAddresses, DirectoryId, AppStreamServiceAccountSecretArn and'
+  - 'Installation: ImageBuilderServiceAccountSecretArn. If any Active Directory parameters are not specified the
+    solution'
+  - 'Installation: will deploy an AWS Managed Microsoft Active Directory to use.'
+  - 'Interactive Installation: Node.js v14.x or later is required.'
+  - 'Interactive Installation: Before you can build this project, you need to install pnpm. Run the following command:'
+  - 'Interactive Installation: $ npm install -g pnpm'
+  - 'Interactive Installation: Clone with submodules or download and extract the code on your computer at some location.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-virtual-application-management/blob/main/README.md
+  path: README.md
+  blob_sha: 6980a6b4f3495829a31fd78e4fb2a8a5146660b6
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: ebb7f5d38b7f688c0c84332b1c672d6fd45a132e
+  retrieved: true
+- type: manifest
+  path: main/integration-tests/package.json
+  blob_sha: 61e8dd37666a81fd138f13057ca0e4eddb8a1cc1
+  retrieved: true
+- type: manifest
+  path: main/packages/assembly/package.json
+  blob_sha: d4d7b9100e858c46d64ca46e56bb25cbe2c700a5
+  retrieved: true
+- type: manifest
+  path: main/packages/main-commands/package.json
+  blob_sha: d221ae1745768f0add914d9686768f6631ce941e
+  retrieved: true
+- type: manifest
+  path: main/packages/main-controllers/package.json
+  blob_sha: 8fa2372d40747af0df058d38aec95cc6d46952ac
+  retrieved: true
+- type: manifest
+  path: main/packages/main-services/package.json
+  blob_sha: 287ae5b4dc60b7ec526b6caffeeb11254ea4c50a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 3943323
+    Shell: 25138
+    CSS: 18481
+    PowerShell: 2121
+    HTML: 502
+- type: Git tree
+  status: captured
+  sha: 861dcc638986d837bbc0e9f2695eefd1b4de978d
+  truncated: false
+- type: source_file
+  path: components/appstream-image-builder/packages/assembly/lib/index.js
+  blob_sha: 3cef060a54b0281cf591ad5a655f317c90656e83
+  retrieved: true
+- type: source_file
+  path: components/appstream-image-builder/packages/post-deployment-steps/lib/index.js
+  blob_sha: 628908816c0da45d0438f1f20d521a2aad0cd96b
+  retrieved: true
+- type: source_file
+  path: components/appstream-image-builder/packages/workflow-steps/lib/index.js
+  blob_sha: 04a883fef23f3ea4a1e6c46d01aadf698bc1b677
+  retrieved: true
+- type: source_file
+  path: components/base-auth-cognito/packages/assembly/lib/index.js
+  blob_sha: e45472b1a700cba01f9f1dcd73be27c732e56b18
+  retrieved: true

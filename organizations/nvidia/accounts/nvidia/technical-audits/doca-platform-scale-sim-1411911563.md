@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-25T09:23:01+00:00
+- Generated: 2026-12-29T10:13:09+00:00
 
 ## Project purpose
 
@@ -75,7 +75,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: cmd
 - Manifests: Dockerfile, go.mod, Makefile, images/simfleet-node/Dockerfile, images/simfleet-node/Makefile
 - Sampled source files: cmd/main.go, api/v1alpha1/groupversion_info.go, api/v1alpha1/mock_phase_delays.go, api/v1alpha1/mock_redfish_operations.go
 - Git tree state: captured
-- Evidence fingerprint: 8fd3cfa69c3b176f9a5ee794104e195749be1c2ecf0222593b40def51f254280
+- Evidence fingerprint: bdde5124f6b9a3bdb9b535be501ddac252af04ccea82b4c4bd9ca3f4cb22b214
 
 ## Unverified / unknown
 

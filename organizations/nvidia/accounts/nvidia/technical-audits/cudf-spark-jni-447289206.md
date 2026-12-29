@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T09:22:34+00:00
+- Generated: 2026-12-29T09:55:00+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pom.xml, ci/Dockerfile, cpp/lib/CMakeLists.txt, .github/workflows/action-helper/Dockerfile, cpp/lib/tests/CMakeLists.txt, src/main/cpp/CMakeLists.txt
 - Sampled source files: cpp/lib/include/cudf_spark/case_when.hpp, cpp/lib/include/cudf_spark/decimal_utils.hpp, cpp/lib/include/cudf_spark/exception_with_row_index.hpp, cpp/lib/include/cudf_spark/exception_with_row_index_utilities.hpp
 - Git tree state: captured
-- Evidence fingerprint: 015a0d1777abada5ea29281af805741f5645630e42bd2046df3db3fa93ef6d53
+- Evidence fingerprint: 3ab9941befeba0d4c7e3c863714ce188f19741b68d49d8634e9e571474dd9e8c
 
 ## Unverified / unknown
 

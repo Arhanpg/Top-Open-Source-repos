@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-25T20:22:59+00:00
+- Generated: 2026-12-29T10:08:36+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: travis/upload_coveralls_report.sh
 - Git tree state: captured
-- Evidence fingerprint: bfda6d615ca8d95eb4ca8cd2c6e069b093a4dc5aa530d1c2c03f11d16f211f31
+- Evidence fingerprint: 3a2b6604c4ee3f5c039dca3f8dcc84b22ddb755921f5810298e8e622578cca0a
 
 ## Unverified / unknown
 

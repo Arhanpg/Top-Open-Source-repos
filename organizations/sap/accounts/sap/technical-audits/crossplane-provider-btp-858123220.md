@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T09:28:37+00:00
+- Generated: 2026-12-29T09:51:40+00:00
 
 ## Project purpose
 
@@ -53,7 +53,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: cmd
 - Manifests: go.mod, Makefile, .devcontainer/Dockerfile, cluster/images/provider-btp/Dockerfile, cluster/images/provider-btp/Makefile, internal/openapi_clients/btp-xsuaa-service-api-go/Makefile
 - Sampled source files: cmd/exporter/main.go, cmd/generator/main.go, cmd/provider/main.go, cmd/exporter/btpcli/btp.go
 - Git tree state: captured
-- Evidence fingerprint: 5a763539dec27afd99631b3160517b13795a9ea42e334f740241af6c664f48da
+- Evidence fingerprint: 549fcb85577a1bf24611526aaa1003b0cbe8af2660bd1463c6aecb7226113b93
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T09:40:45+00:00
+- Generated: 2026-12-29T09:53:56+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: package.json
 - Sampled source files: scripts/ai_review_telemetry.py, scripts/check_runtime_credentials.py, scripts/close_stale_issues.py, scripts/export_ai_review_telemetry.py
 - Git tree state: captured
-- Evidence fingerprint: 4dda35291c8c615a60009a4edf50f4034ede04c87ce0f0115232e001a84c50aa
+- Evidence fingerprint: f71755a76998860bf89595db9051cb0963f434345d1ee901fe40a631201bd873
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-23T20:21:31+00:00
+- Generated: 2026-12-29T09:50:59+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: constructs/azureImageBuilder/scripts/uploads/linux/Install-LinuxPowerShell.sh
 - Git tree state: captured
-- Evidence fingerprint: d9245f40565d67cb5b07050cbe11b6ebaf2e2278b496def689a82b478f6989c6
+- Evidence fingerprint: a35c3efe26d5a0af2a55c4cf03912373d6c594f62de09007f2e73767196146ba
 
 ## Unverified / unknown
 

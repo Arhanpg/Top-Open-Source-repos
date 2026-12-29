@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T09:52:20+00:00'
+evidence_fingerprint: db2c1bba6c2b6773daa31d2812093b3fbe893729cff73737212ba7a12a60a484
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-ecs-firelens-examples
+  repository_id: 209145609
+  url: https://github.com/aws-samples/amazon-ecs-firelens-examples
+  description: Sample logging architectures for FireLens on Amazon ECS and AWS Fargate.
+  default_branch: mainline
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-12-22T22:20:25Z'
+  stars: 336
+  readme_url: https://github.com/aws-samples/amazon-ecs-firelens-examples/blob/mainline/README.md
+  readme_path: README.md
+  readme_sha: a37774457cc0b983143bbd47dcc8522ef300b9f4
+  manifest_paths:
+  - examples/log-generator/Dockerfile
+  - examples/log-generator/go.mod
+  - examples/fluent-bit/config-file-type-file/Dockerfile
+  - examples/fluent-bit/ecs-log-deletion/Dockerfile
+  - examples/fluent-bit/send-fb-internal-metrics-to-cw/Dockerfile
+  - examples/fluentd/multiline-logs/Dockerfile
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 81297842b398523f61f1351c341add99b1834151
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Sample logging architectures for FireLens on Amazon ECS and AWS Fargate.
+  why_used: Sample logging architectures for FireLens on Amazon ECS and AWS Fargate.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/fluent/fluent-logger-golang
+    - github.com/philhofer/fwd
+    - github.com/tinylib/msgp
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-ecs-firelens-examples/blob/mainline/README.md
+  path: README.md
+  blob_sha: a37774457cc0b983143bbd47dcc8522ef300b9f4
+  retrieved: true
+- type: manifest
+  path: examples/log-generator/Dockerfile
+  blob_sha: 31da8ba97d1d9215b24a8fb887d176028ab4c470
+  retrieved: true
+- type: manifest
+  path: examples/log-generator/go.mod
+  blob_sha: 8bc31997f9924c40fb23de10a978ea97725d25f8
+  retrieved: true
+- type: manifest
+  path: examples/fluent-bit/config-file-type-file/Dockerfile
+  blob_sha: ceb803810d1debeb2470590fbac034efc9fc1875
+  retrieved: true
+- type: manifest
+  path: examples/fluent-bit/ecs-log-deletion/Dockerfile
+  blob_sha: 389d3ef86c5e22cf10252cd0ccc0e2c0a8f71fba
+  retrieved: true
+- type: manifest
+  path: examples/fluent-bit/send-fb-internal-metrics-to-cw/Dockerfile
+  blob_sha: 7f2476a5a6d0ba347d72f8cdf22770999e1955ec
+  retrieved: true
+- type: manifest
+  path: examples/fluentd/multiline-logs/Dockerfile
+  blob_sha: fee002920bc1d02ac499624d126a9e803626b4f1
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 81297842b398523f61f1351c341add99b1834151
+  truncated: false

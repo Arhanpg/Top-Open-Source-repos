@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-24T09:20:55+00:00'
-evidence_fingerprint: 8b7615547c4b4d907b28c6f679f1f7114134dfb2719b1d1d54e5e11240974841
+generated_at: '2026-12-29T09:53:16+00:00'
+evidence_fingerprint: 07c43f150ba06bffb1e8859a7fd7f3d1c5fa6d2f068e546189bcd91a6cd3b81a
 repository_metadata:
   company: NVIDIA
   account: NVIDIA
@@ -14,18 +14,18 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-17T06:22:18Z'
+  pushed_at: '2026-12-23T05:33:42Z'
   stars: 175
   readme_url: https://github.com/NVIDIA/cudf-spark-examples/blob/main/README.md
   readme_path: README.md
-  readme_sha: 1b1dc3cac3d347ac72c346df67b635cf5fba3726
+  readme_sha: 789c5d9f23c9d208af7d43e02b34ff208de7a02d
   manifest_paths:
   - dockerfile/Dockerfile
   - examples/XGBoost-Examples/pom.xml
   - examples/spark-connect-gpu/client/Dockerfile
   - examples/spark-connect-gpu/client/requirements.txt
+  - examples/SQL+DF-Examples/columnar-datasource-v2/pom.xml
   - examples/UDF-Examples/RAPIDS-accelerated-UDFs/Dockerfile
-  - examples/UDF-Examples/RAPIDS-accelerated-UDFs/pom.xml
   source_files_inspected:
   - scripts/encoding/python/com/nvidia/spark/encoding/main.py
   - scripts/encoding/python/main.py
@@ -33,7 +33,7 @@ repository_metadata:
   - scripts/csp-startup-scripts/emr/cgroup-bootstrap-action-emr6.sh
   repository_tree:
     status: captured
-    sha: fd234f576ca91d6db4d1432420a44d78f916898a
+    sha: 95646325a7b4e9829f30f09b95734f91197aefbf
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -52,25 +52,19 @@ analysis:
     - Dockerfile
     frameworks_and_libraries: []
     dependencies:
-    - apache-rat-plugin
-    - exec-maven-plugin
+    - columnar-datasource-v2-example
+    - junit
     - jupyterlab
     - matplotlib
-    - maven-antrun-plugin
     - maven-assembly-plugin
-    - maven-dependency-plugin
-    - maven-jar-plugin
-    - maven-resources-plugin
+    - maven-compiler-plugin
     - maven-scala-plugin
+    - maven-surefire-plugin
     - pyspark-client
-    - rapids-4-spark-udf-examples_2.12
-    - rapids-4-spark_${scala.binary.version}
     - sample_xgboost_examples
     - scala-library
-    - scala-maven-plugin
     - scalatest-maven-plugin
     - scalatest_${scala.binary.version}
-    - spark-hive_${scala.binary.version}
     - spark-mllib_${scala.binary.version}
     - spark-sql_${scala.binary.version}
     - xgboost4j-spark-gpu_${scala.binary.version}
@@ -94,7 +88,7 @@ evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/cudf-spark-examples/blob/main/README.md
   path: README.md
-  blob_sha: 1b1dc3cac3d347ac72c346df67b635cf5fba3726
+  blob_sha: 789c5d9f23c9d208af7d43e02b34ff208de7a02d
   retrieved: true
 - type: manifest
   path: dockerfile/Dockerfile
@@ -113,12 +107,12 @@ evidence_sources:
   blob_sha: 922dbf8bc6437c51eb49bc315738730931358c11
   retrieved: true
 - type: manifest
-  path: examples/UDF-Examples/RAPIDS-accelerated-UDFs/Dockerfile
-  blob_sha: 701713eed11447a13cd927c1375ff31f6e67b2b1
+  path: examples/SQL+DF-Examples/columnar-datasource-v2/pom.xml
+  blob_sha: ffde5b91a44fc10c534e36699c9d879311c5f61c
   retrieved: true
 - type: manifest
-  path: examples/UDF-Examples/RAPIDS-accelerated-UDFs/pom.xml
-  blob_sha: 16dee06b68de291b8ca9d9e695f12ef391c68de6
+  path: examples/UDF-Examples/RAPIDS-accelerated-UDFs/Dockerfile
+  blob_sha: e553e36d63e2ca8a719ad1434811110ade3f6fbf
   retrieved: true
 - type: GitHub Languages API
   values:
@@ -128,7 +122,7 @@ evidence_sources:
     Dockerfile: 2788
 - type: Git tree
   status: captured
-  sha: fd234f576ca91d6db4d1432420a44d78f916898a
+  sha: 95646325a7b4e9829f30f09b95734f91197aefbf
   truncated: false
 - type: source_file
   path: scripts/encoding/python/com/nvidia/spark/encoding/main.py

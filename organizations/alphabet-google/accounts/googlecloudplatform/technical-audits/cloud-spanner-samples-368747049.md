@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T09:11:06+00:00
+- Generated: 2026-12-29T10:08:45+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: banking/pom.xml, finance/pom.xml, iam-access-graph/Dockerfile, iam-access-graph/requirements.txt, orders-streaming-analytics/pyproject.toml, spanner-adk-agents/requirements.txt
 - Sampled source files: orders-streaming-analytics/src/java-tpch-stream-generator/src/main/java/com/google/tpch/Main.java, adk-knowledge-graph/adk-comic-generator/spanner-comics/spanner_comics/__main__.py, adk-knowledge-graph/knowledge-graph-loader/main.py, iam-access-graph/main.py
 - Git tree state: captured
-- Evidence fingerprint: 8c28f5d5cf9dcc238db4d2083120d4a4c2e0075a6549c4cb3ded0a792020c9c0
+- Evidence fingerprint: 6ce990b25a53d20cf6ecaf3c58605717fce8f7c6e63c706c1774a630c8d662a9
 
 ## Unverified / unknown
 

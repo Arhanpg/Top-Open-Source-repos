@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-26T00:30:20+00:00
+- Generated: 2026-12-29T09:59:25+00:00
 
 ## Project purpose
 
@@ -59,7 +59,7 @@ No setup information established.
 - Manifests: tests/requirements.txt, deployment/lambda_layer_factory/Dockerfile, docs/source/requirements.txt, source/frontend/package.json, source/gateway/requirements.txt, source/shared/requirements.txt
 - Sampled source files: samples/source/mre-fan-experience-frontend/src/App.js, samples/source/mre-fan-experience-frontend/src/index.js, samples/source/mre-live-news-segmenter/ui/src/api/index.ts, samples/source/mre-live-news-segmenter/ui/src/components/BaseAccordion/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 2db06c69bfc7a6e3f12a8061333f924108923c6c544a62c7b6ac56380c8630aa
+- Evidence fingerprint: 406df7e3e12e350716be892ca5d2f876c2e2b2d07702c1d9bb0f2681670f5100
 
 ## Unverified / unknown
 

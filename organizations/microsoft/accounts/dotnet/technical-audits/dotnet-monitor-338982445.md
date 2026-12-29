@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T20:39:20+00:00
+- Generated: 2026-12-29T09:51:08+00:00
 
 ## Project purpose
 
@@ -51,7 +51,7 @@ No setup information established.
 - Manifests: CMakeLists.txt, .devcontainer/glibc/Dockerfile, .devcontainer/musl/Dockerfile, src/Profilers/CMakeLists.txt, src/Profilers/CommonMonitorProfiler/CMakeLists.txt, src/Profilers/MonitorProfiler/CMakeLists.txt
 - Sampled source files: .github/actions/generate-release-notes/index.js, .github/actions/learning-path-staleness-check/index.js, .github/actions/update-releases-json/index.js, .github/actions/update-releases-md/index.js
 - Git tree state: captured
-- Evidence fingerprint: cc4feb4fb9512288ff1040b662108a3ca51a410924f2c7789526c03dfdbb4d59
+- Evidence fingerprint: fa35ea379ca0ff0169fa8d0485556b138f031c5c66089a6322fc075708902e45
 
 ## Unverified / unknown
 

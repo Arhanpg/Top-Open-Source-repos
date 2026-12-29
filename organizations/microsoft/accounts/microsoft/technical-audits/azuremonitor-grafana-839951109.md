@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-25T00:43:21+00:00
+- Generated: 2026-12-29T09:49:32+00:00
 
 ## Project purpose
 
@@ -51,7 +51,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, package.json, .devcontainer/Dockerfile
 - Sampled source files: pkg/main.go, pkg/plugin/app.go, pkg/plugin/resources.go, pkg/plugin/resources_test.go
 - Git tree state: captured
-- Evidence fingerprint: e15b0cac3ca5edaabc922443e222f9b86cea767369efca2d934d39e189aa4744
+- Evidence fingerprint: bdb25adce977e7ff0a9d82739d3e4bcaed21fcc903aa8b61e2ece63249bcc7dd
 
 ## Unverified / unknown
 

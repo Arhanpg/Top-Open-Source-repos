@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-23T09:13:15+00:00
+- Generated: 2026-12-29T09:55:32+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, go.mod
 - Sampled source files: cmd/manager/main.go, cmd/wrapper/main.go, cmd/manager/genworkflow_test.sh, cmd/manager/main_test.go
 - Git tree state: captured
-- Evidence fingerprint: 67e2adc60c2d15f6f2e648353dbc2638c07b7723f183d5918a9ebf03be7ff658
+- Evidence fingerprint: 381f24c95038a826bd3ba99de9f46667b25cda8c8f775b1f4d34b728cff55715
 
 ## Unverified / unknown
 

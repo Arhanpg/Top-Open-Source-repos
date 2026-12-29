@@ -6,7 +6,7 @@
 - Default branch: public-main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-25T09:21:34+00:00
+- Generated: 2026-12-29T10:11:33+00:00
 
 ## Project purpose
 
@@ -55,7 +55,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, go.mod, Makefile, hack/docker/release-manifest/Dockerfile, hack/docker/tested-services-bom/Dockerfile, hack/tools/dpfdev/go.mod
 - Sampled source files: cmd/cniinstaller/main.go, cmd/dpf-kms-plugin/main.go, cmd/dpf-ovs-cni/main.go, cmd/dpfctl/main.go
 - Git tree state: captured
-- Evidence fingerprint: c82092436a5ce3306f7395dd9f797068cdc5240723e20795a5d82613e069fd89
+- Evidence fingerprint: cfee841cbc1e70490ff372b4da067166347f70d276f8df5b0f593416a386d747
 
 ## Unverified / unknown
 

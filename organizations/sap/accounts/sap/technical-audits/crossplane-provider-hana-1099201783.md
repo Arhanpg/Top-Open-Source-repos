@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T09:35:25+00:00
+- Generated: 2026-12-29T09:56:52+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: cmd
 - Manifests: go.mod, Makefile, cluster/Dockerfile, cluster/images/provider-hana/Dockerfile, cluster/images/provider-hana/Makefile
 - Sampled source files: cmd/provider/main.go, apis/admin/admin.go, apis/admin/v1alpha1/auditpolicy_types.go, apis/admin/v1alpha1/certificate_types.go
 - Git tree state: captured
-- Evidence fingerprint: 1be1619d52568305f4332adb0e1ffc5ae31a8fc8c0a98233f13c84143799cf6d
+- Evidence fingerprint: 9d121c3fb7eaf02cbf32582ba3c62a8b7d8b378d3b788391979d8c4f0781056c
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-12T17:28:17+00:00
+- Generated: 2026-12-29T10:08:29+00:00
 
 ## Project purpose
 
@@ -48,16 +48,18 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 
 ## Limitations and caveats
 
-No explicit limitations extracted; this does not mean none exist.
+- Security Considerations: - **Feature toggles are not an access-control mechanism.** Targeting (users, tenants, subaccounts, workspaces, landscapes) is evaluated client-side from environment variables of the running process. Anyone who controls the process environment can change the result. Never use isFeatureEnabled to protect data or authorize actions; enforce those check
+- Security Considerations: - The default endpoint uses plain HTTP inside the Kubernetes cluster; transport encryption there is expected to come from the service mesh (Istio mTLS). When the server is reached outside the mesh, set FTM_HOST to an https:// URL. A warning is logged when plain HTTP is used for a non-cluster host.
+- Security Considerations: - The feature toggle server API is unauthenticated and returns the full toggle catalog, including targeting lists. Restrict access to it on the server/network side (mesh authorization policy, network policy).
 
 ## Evidence and provenance
 
 - README: https://github.com/SAP/feature-toggle-node/blob/master/README.md
-- README SHA: ecf677f2d0f94b7946e924cab09f167209b543bf
+- README SHA: dd7326a4665f78947a9fbda2794d40287ade5b1b
 - Manifests: package.json
 - Sampled source files: src/api.ts, src/cache.ts, src/client.ts, src/current_context.ts
 - Git tree state: captured
-- Evidence fingerprint: 0009a330788e69254e1f6a88655579b49bedf4d3a1781eb519f266618be94307
+- Evidence fingerprint: 03d5c3636c2870e1a2f0915431e5cbbe91301f156bc4de0babd3e7c5a7c16b7c
 
 ## Unverified / unknown
 

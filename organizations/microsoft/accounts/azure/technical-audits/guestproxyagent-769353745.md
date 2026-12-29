@@ -6,7 +6,7 @@
 - Default branch: dev
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T09:27:07+00:00
+- Generated: 2026-12-29T09:56:12+00:00
 
 ## Project purpose
 
@@ -54,7 +54,7 @@ No setup information established.
 - Manifests: Cargo.toml, proxy_agent/Cargo.toml, proxy_agent_extension/Cargo.toml, proxy_agent_setup/Cargo.toml, proxy_agent_shared/Cargo.toml, docker/linux/Dockerfile
 - Sampled source files: proxy_agent/src/main.rs, proxy_agent/src/proxy/canonical/mod.rs, proxy_agent_extension/src/main.rs, proxy_agent_setup/src/main.rs
 - Git tree state: captured
-- Evidence fingerprint: dc46ecee6576df069282181aafdd94789e08576c0f7e6fa270f07efd3fa99ef5
+- Evidence fingerprint: b9561ed8c90c6644e4b566964481251727779be70d71d79f0b71027609013e1c
 
 ## Unverified / unknown
 

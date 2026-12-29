@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-23T20:04:26+00:00
+- Generated: 2026-12-29T09:58:44+00:00
 
 ## Project purpose
 
@@ -14,7 +14,7 @@ WorkRally × DeepSeek Harness — 面向 AI Agent 的一站式 AIGC 漫剧 / 短
 
 ## Why this project is used
 
-workrally-for-dsh 是 WorkRally 的 DeepSeek Harness（DSH）插件，npm 包名为 dsh-workrally。装好后，DSH 里的 Agent 可以直接调用 WorkRally 生图、生视频、整理画布；插件同时带来一组创作技能，以及一个能看任务进度、成果和灵感模板的创作台。
+WorkRally 的 DeepSeek Harness（DSH）官方创作插件（npm: dsh-workrally）。
 
 ## Core features
 
@@ -24,7 +24,7 @@ No separately supported feature list extracted.
 
 - Languages: JavaScript, Python, Less, HTML
 - Frameworks/libraries: Unknown / not established
-- Dependency names: @deepseek-ai/dsh-client-ui-primitives, @eslint/js, esbuild, eslint, eslint-plugin-react-hooks, globals, less, prettier, react, react-dom, yaml
+- Dependency names: @deepseek-ai/dsh-client-ui-primitives, @eslint/js, esbuild, eslint, eslint-plugin-react, eslint-plugin-react-hooks, globals, less, prettier, react, react-dom, react-test-renderer, yaml
 - Build/package tools: npm-compatible manifest
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/Tencent/workrally-for-dsh/blob/main/README.md
-- README SHA: 0bcee6ebe95a7d2cc1b89786ce2c7d8c12a214a8
+- README SHA: c224a30c37de57711c194059de59b35b7675c2b5
 - Manifests: package.json
 - Sampled source files: src/client/index.js, src/index.js, src/account.js, src/catalog.js
 - Git tree state: captured
-- Evidence fingerprint: a0b4ecf2061adcb60f72a36c80e08a4a756867073fdcc1f633889a59feca7354
+- Evidence fingerprint: 8ffdf6257a1bc651f7e2ad7a20eeb1cddf06f581fc03668294f1b94f13b6ccc7
 
 ## Unverified / unknown
 

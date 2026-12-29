@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-26T00:25:40+00:00
+- Generated: 2026-12-29T10:04:36+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: samples/basic/Program.cs, samples/reactive/fn/eventHandlers.cs, samples/reactive/fn/fn.cs, samples/reactive/fn/program.cs
 - Git tree state: captured
-- Evidence fingerprint: dd9429a3fc3978ea476b7608cb10f56a711c91ede1dbdeb790da50acab1a7295
+- Evidence fingerprint: 16c57d88931f100482fabc49917e5e0f2020f982eb2f29fbadb5e7894ddeeea7
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T09:19:39+00:00
+- Generated: 2026-12-29T09:48:28+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, go.mod, fuzz/CMakeLists.txt, rust/Cargo.toml, rust/CMakeLists.txt, rust/bssl-crypto/Cargo.toml
 - Sampled source files: rust/bssl-crypto/src/cipher/mod.rs, rust/bssl-crypto/src/lib.rs, rust/bssl-macros/src/lib.rs, rust/bssl-rustls-adapters/src/lib.rs
 - Git tree state: captured
-- Evidence fingerprint: 3d8892b1ce1f4cfc673399ce63c593b1b3c232513869928de07cf2af3c8f91ec
+- Evidence fingerprint: b857ee49f9b0bb896339149fda3cb61be89a0a934537315aa7a65f7f9ad10f75
 
 ## Unverified / unknown
 

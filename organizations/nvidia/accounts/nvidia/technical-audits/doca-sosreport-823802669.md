@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-25T09:24:29+00:00
+- Generated: 2026-12-29T10:14:45+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, Makefile, requirements.txt, setup.py
 - Sampled source files: plugins_overview.py, scripts/report.sh, setup.py, sos/__init__.py
 - Git tree state: captured
-- Evidence fingerprint: b25e7a187bb29c87036e9a96c3a10814d5437116f79fa9b91c8217dde78917f7
+- Evidence fingerprint: 953f69de57cee11a36e583fe6979825d4050930054eb32a1c25ab085c3b13250
 
 ## Unverified / unknown
 

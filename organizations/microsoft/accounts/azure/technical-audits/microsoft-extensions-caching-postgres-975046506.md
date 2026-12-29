@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-26T00:30:27+00:00
+- Generated: 2026-12-29T10:07:48+00:00
 
 ## Project purpose
 
@@ -51,7 +51,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile
 - Sampled source files: src/AssemblyInfo.cs, src/CallerArgument/CallerArgumentExpressionAttribute.cs, src/Columns.cs, src/DatabaseOperations.cs
 - Git tree state: captured
-- Evidence fingerprint: f836fb177df8665b79c6de0031abf891ed24719426032e8234df28c191475b00
+- Evidence fingerprint: b627386d7e6a380eece9dc70344fe25439483579937b251d7a9e9d3442d1c6a9
 
 ## Unverified / unknown
 

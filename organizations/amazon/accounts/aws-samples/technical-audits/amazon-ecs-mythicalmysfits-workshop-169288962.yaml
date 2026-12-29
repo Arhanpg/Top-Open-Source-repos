@@ -1,0 +1,130 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T10:12:13+00:00'
+evidence_fingerprint: b1d17b194bb0e8e969bf15b19b218755a435e9e03609657868911e3a0e21c93c
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-ecs-mythicalmysfits-workshop
+  repository_id: 169288962
+  url: https://github.com/aws-samples/amazon-ecs-mythicalmysfits-workshop
+  description: 'A tutorial for developers who want to learn about how to containerized applications on top of AWS
+    using AWS Fargate. You will build a sample website that leverages infrastructure as code, containers, CI/CD,
+    and more! If you''re planning on running this, let us know @ aws-mythical-mysfits@amazon.com. At re:Invent 2018,
+    these sessions were run as CON214/CON321/CON322. '
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-09-12T04:42:29Z'
+  stars: 337
+  readme_url: https://github.com/aws-samples/amazon-ecs-mythicalmysfits-workshop/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 41862d629ef5de57869c061ee072fdce2a3b57ea
+  manifest_paths:
+  - workshop-1/app/like-service/Dockerfile
+  - workshop-2/app/like-service/Dockerfile
+  - workshop-2/app/monolith-service/Dockerfile
+  - workshop-3/app/like-service/Dockerfile
+  - workshop-3/app/monolith-service/Dockerfile
+  - workshop-3/app/xray/Dockerfile
+  source_files_inspected:
+  - workshop-1/app/like-service/service/mysfits_like.py
+  - workshop-1/app/monolith-service/service/mysfitsTableClient.py
+  - workshop-1/app/monolith-service/service/mythicalMysfitsService.py
+  - workshop-2/app/like-service/service/mysfits_like.py
+  repository_tree:
+    status: captured
+    sha: bd6e3f4d812c0ee4f8b4698274bca974bcd67485
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Mythical Mysfits** is a (fictional) pet adoption non-profit dedicated to helping abandoned, and often
+    misunderstood, mythical creatures find a new forever family! Mythical Mysfits believes that all creatures deserve
+    a second chance, even if they spent their first chance hiding under bridges and unapologetically robbing helpless
+    travelers.'
+  why_used: A tutorial for developers who want to learn about how to containerized applications on top of AWS using
+    AWS Fargate. You will build a sample website that leverages infrastructure as code, containers, CI/CD, and more!
+    If you're planning on running this, let us know @ aws-mythical-mysfits@amazon.com. At re:Invent 2018, these
+    sessions were run as CON214/CON321/CON322.
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - Shell
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: workshop-1/app/like-service/service/mysfits_like.py,
+    workshop-1/app/monolith-service/service/mysfitsTableClient.py, workshop-1/app/monolith-service/service/mythicalMysfitsService.py,
+    workshop-2/app/like-service/service/mysfits_like.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-ecs-mythicalmysfits-workshop/blob/master/README.md
+  path: README.md
+  blob_sha: 41862d629ef5de57869c061ee072fdce2a3b57ea
+  retrieved: true
+- type: manifest
+  path: workshop-1/app/like-service/Dockerfile
+  blob_sha: 6e903a23c9d76f7a8ff84522155e1c22f0eb326a
+  retrieved: true
+- type: manifest
+  path: workshop-2/app/like-service/Dockerfile
+  blob_sha: 78773e414b681cf112cd15fc60139502a175f291
+  retrieved: true
+- type: manifest
+  path: workshop-2/app/monolith-service/Dockerfile
+  blob_sha: fff74e979233d703bba8167dcc600795f8b4cf26
+  retrieved: true
+- type: manifest
+  path: workshop-3/app/like-service/Dockerfile
+  blob_sha: 6e903a23c9d76f7a8ff84522155e1c22f0eb326a
+  retrieved: true
+- type: manifest
+  path: workshop-3/app/monolith-service/Dockerfile
+  blob_sha: 17e555ede08a0f86668ae40b32004cf1cab072e4
+  retrieved: true
+- type: manifest
+  path: workshop-3/app/xray/Dockerfile
+  blob_sha: 6007513d5dcefb2972351851750eaf179e512887
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 75364
+    Shell: 69858
+    Python: 39909
+    Dockerfile: 5200
+- type: Git tree
+  status: captured
+  sha: bd6e3f4d812c0ee4f8b4698274bca974bcd67485
+  truncated: false
+- type: source_file
+  path: workshop-1/app/like-service/service/mysfits_like.py
+  blob_sha: 9fba36faf39be32ccbf126bb6130250189afb61d
+  retrieved: true
+- type: source_file
+  path: workshop-1/app/monolith-service/service/mysfitsTableClient.py
+  blob_sha: 6ae6f13a24da882816274b8c52f58d883fc299cc
+  retrieved: true
+- type: source_file
+  path: workshop-1/app/monolith-service/service/mythicalMysfitsService.py
+  blob_sha: 2d67c31b59a5848ce7708c9cabf65b097915f3c0
+  retrieved: true
+- type: source_file
+  path: workshop-2/app/like-service/service/mysfits_like.py
+  blob_sha: 5a3da1301212c253defd3e3c1051730a119b6356
+  retrieved: true

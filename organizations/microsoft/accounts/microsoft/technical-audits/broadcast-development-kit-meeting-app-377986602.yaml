@@ -1,0 +1,140 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T10:06:28+00:00'
+evidence_fingerprint: 29099c102bafc7d9ce1d03a5586e1f173a78cb4a4aef13f9d0b181defdf5f375
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Broadcast-Development-Kit-Meeting-App
+  repository_id: 377986602
+  url: https://github.com/microsoft/Broadcast-Development-Kit-Meeting-App
+  description: Sample meeting app for controlling the Teams Broadcast Extension
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-04T10:19:25Z'
+  stars: 20
+  readme_url: https://github.com/microsoft/Broadcast-Development-Kit-Meeting-App/blob/main/README.md
+  readme_path: README.md
+  readme_sha: adcfb894fad9991547b4eff134ad7806c6128c8a
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/services/api/index.ts
+  - src/services/auth/index.ts
+  - src/stores/calls/private-call/actions/index.ts
+  - src/stores/index.ts
+  repository_tree:
+    status: captured
+    sha: 0252d27442e42a79d9ac781cf1b6b70817642430
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a **PRE-RELEASE** project and is still in development. This project uses the application-hosted
+    media bot SDKs and APIs, which are still in **BETA**.
+  why_used: Sample meeting app for controlling the Teams Broadcast Extension
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - HTML
+    - JavaScript
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@azure/msal-browser'
+    - '@craco/craco'
+    - '@fluentui/react-northstar'
+    - '@iconify-icons/fluent'
+    - '@iconify/react'
+    - '@microsoft/teams-js'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@types/enzyme'
+    - '@types/enzyme-adapter-react-16'
+    - '@types/jest'
+    - '@types/react-redux'
+    - '@types/react-router-dom'
+    - '@types/redux-mock-store'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - axios
+    - connected-react-router
+    - craco-alias
+    - enzyme
+    - enzyme-adapter-react-16
+    - enzyme-to-json
+    - eslint-plugin-react
+    - jest
+    - jest-sonar-reporter
+    - jwt-decode
+    - moment
+    - msal
+    - msteams-react-base-component
+    - react
+    - react-copy-to-clipboard
+    - react-dom
+    - react-redux
+    - react-router-dom
+    - react-scripts
+    - redux
+    - redux-devtools-extension
+    - redux-mock-store
+    - redux-thunk
+    - reselect
+    - ts-jest
+    - typescript
+    - uuid
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/services/api/index.ts,
+    src/services/auth/index.ts, src/stores/calls/private-call/actions/index.ts, src/stores/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Broadcast-Development-Kit-Meeting-App/blob/main/README.md
+  path: README.md
+  blob_sha: adcfb894fad9991547b4eff134ad7806c6128c8a
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 6d3fa47289ea58d1a77c04c7ddcc65f58a086c4e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 191038
+    HTML: 1808
+    JavaScript: 1028
+    CSS: 656
+- type: Git tree
+  status: captured
+  sha: 0252d27442e42a79d9ac781cf1b6b70817642430
+  truncated: false
+- type: source_file
+  path: src/services/api/index.ts
+  blob_sha: 82589ffd4326ebf643489ca309e03686c7460c4f
+  retrieved: true
+- type: source_file
+  path: src/services/auth/index.ts
+  blob_sha: fa12e813d700aa5657a10849393aa2752c639609
+  retrieved: true
+- type: source_file
+  path: src/stores/calls/private-call/actions/index.ts
+  blob_sha: 61e759c88e951635bd61db04cb41aa95a5cc4ff0
+  retrieved: true
+- type: source_file
+  path: src/stores/index.ts
+  blob_sha: 36220722f9cd7464dc0b83314010cb24cc1faa1b
+  retrieved: true

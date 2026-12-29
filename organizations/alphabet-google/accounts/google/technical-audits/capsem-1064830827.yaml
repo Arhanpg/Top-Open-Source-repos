@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-25T20:08:04+00:00'
-evidence_fingerprint: b62b3a3faf6a8a3019a762a74e77b9b39430ede2936e31ad5fd409fb732b9990
+generated_at: '2026-12-29T10:03:49+00:00'
+evidence_fingerprint: 537719faae2d03e1734e3917f3fcbb5afbc6625b389b7ab69510a3569159954f
 repository_metadata:
   company: Alphabet (Google)
   account: google
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-15T22:35:30Z'
-  stars: 197
+  pushed_at: '2026-12-26T08:52:52Z'
+  stars: 203
   readme_url: https://github.com/google/capsem/blob/main/README.md
   readme_path: README.md
-  readme_sha: 82f802f38bc3cfd9dc949cda87f59f20b69b3c6b
+  readme_sha: 3a47e5a60733473eba395694d160856419617aad
   manifest_paths:
   - Cargo.toml
   - build_system/pyproject.toml
@@ -33,7 +33,7 @@ repository_metadata:
   - crates/capsem-api/src/lib.rs
   repository_tree:
     status: captured
-    sha: f5cb2f7f880d8359982d1e0e9796e660a4027374
+    sha: d0750708a93271bfc87bbe2c670b3aa40dec7eb7
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -47,8 +47,8 @@ analysis:
     - Rust
     - Python
     - TypeScript
-    - Shell
     - Svelte
+    - Shell
     - JavaScript
     - CSS
     - Astro
@@ -114,10 +114,10 @@ analysis:
   limitations:
   - 'Supported platforms: | System | Versions supported | Hardware |'
   - 'Supported platforms: | macOS | 14 (Sonoma) or later | Apple Silicon (M1 or newer) |'
-  - 'Supported platforms: | Ubuntu | 24.04 or later | x86_64 or arm64, KVM capable |'
-  - 'Supported platforms: | Debian | 13 or later | x86_64 or arm64, KVM capable |'
+  - 'Supported platforms: | Ubuntu | 22.04 or later | x86_64 or arm64, KVM capable |'
+  - 'Supported platforms: | Debian | 12 or later | x86_64 or arm64, KVM capable |'
   - 'Supported platforms: Capsem aims to run on every currently supported version of these operating'
-  - 'Supported platforms: systems. Not covered yet: Ubuntu 22.04 and Debian 12'
+  - 'Supported platforms: systems. Not covered yet: Alpine'
   - 'Supported platforms: Every release above is proved each gate run — the package is unpacked and run'
   - 'Supported platforms: on each one, and must be refused on the rest.'
   unknowns:
@@ -128,7 +128,7 @@ evidence_sources:
 - type: README
   url: https://github.com/google/capsem/blob/main/README.md
   path: README.md
-  blob_sha: 82f802f38bc3cfd9dc949cda87f59f20b69b3c6b
+  blob_sha: 3a47e5a60733473eba395694d160856419617aad
   retrieved: true
 - type: manifest
   path: Cargo.toml
@@ -156,23 +156,23 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Rust: 15089713
-    Python: 11963225
-    TypeScript: 1155020
-    Shell: 408789
-    Svelte: 308283
-    JavaScript: 79930
-    CSS: 78508
-    Astro: 66553
-    MDX: 40520
-    Just: 16621
-    Dockerfile: 12838
+    Rust: 18071140
+    Python: 12843830
+    TypeScript: 1577338
+    Svelte: 455777
+    Shell: 417125
+    JavaScript: 86625
+    CSS: 78753
+    Astro: 66693
+    MDX: 42239
+    Just: 16805
+    Dockerfile: 14925
     Jinja: 9841
     HTML: 1569
     AppleScript: 416
 - type: Git tree
   status: captured
-  sha: f5cb2f7f880d8359982d1e0e9796e660a4027374
+  sha: d0750708a93271bfc87bbe2c670b3aa40dec7eb7
   truncated: false
 - type: source_file
   path: crates/capsem-admin/src/channel_bootstrap/mod.rs
@@ -184,7 +184,7 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: crates/capsem-agent/src/main.rs
-  blob_sha: 031eff38d945e98359f7e49602b56c5613b27d77
+  blob_sha: 99ef5a47856515dd68183aee521d3932f983572c
   retrieved: true
 - type: source_file
   path: crates/capsem-api/src/lib.rs

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T19:11:16+00:00
+- Generated: 2026-12-29T10:08:53+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: website/package.json
 - Sampled source files: website/src/components/HomepageFeatures/index.js, website/src/pages/index.js, website/src/theme/SearchBar/index.js, website/src/theme/SearchBar/SearchBar.js
 - Git tree state: captured
-- Evidence fingerprint: fe617711354e524ea3e94db0e9aba3b7aec9b6c71a8987cfd1164172edbe6166
+- Evidence fingerprint: 6b6913bac544b066eada1592110bed22ced9efbf8c26d4ff30ca0ea28ef6de51
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-25T09:42:05+00:00
+- Generated: 2026-12-29T10:02:12+00:00
 
 ## Project purpose
 
@@ -24,7 +24,7 @@ No separately supported feature list extracted.
 
 - Languages: Python, Jupyter Notebook
 - Frameworks/libraries: Unknown / not established
-- Dependency names: absl-py, cloudpathlib, huggingface_hub, humanfriendly, kagglehub, matplotlib, numpy, onnx2torch, pandas, pillow, requests, reverse_geocoder, setuptools, torch, tqdm, yolov5
+- Dependency names: absl-py, cloudpathlib, huggingface_hub, humanfriendly, kagglehub, matplotlib, megadetector-yolov5, numpy, onnx2torch, pandas, pillow, requests, reverse_geocoder, torch, tqdm
 - Build/package tools: Python project manifest
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/google/cameratrapai/blob/main/README.md
-- README SHA: 1461a469c64a73bc0946b545cb34f1899290a8d1
+- README SHA: 468730c8df774d673d665167be65e87c54c1ed59
 - Manifests: pyproject.toml
 - Sampled source files: conftest.py, speciesnet/__init__.py, speciesnet/classifier.py, speciesnet/classifier_test.py
 - Git tree state: captured
-- Evidence fingerprint: 66330cd6dbcf723f4613cad2e6ae6a59960ca53a70dc7941ebe2c3c5a0b7a031
+- Evidence fingerprint: 96e00bf27149cce27e1dbaa75f0b9c6c618278ac2b3f69f2aa46228961e482de
 
 ## Unverified / unknown
 

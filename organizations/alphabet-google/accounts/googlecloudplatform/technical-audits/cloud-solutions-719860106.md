@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T09:05:55+00:00
+- Generated: 2026-12-29T10:05:33+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: docs/requirements.txt, projects/dataflow-bigquery-change-data-capture/build.gradle, projects/dataflow-gcs-to-alloydb/Dockerfile, projects/dataflow-gcs-to-alloydb/requirements.txt, projects/gecx-ticketing-creation/Dockerfile, projects/k8s-hybrid-neg-controller/go.mod
 - Sampled source files: projects/aegis-streaming-demo/hud/backend/src/main.py, projects/aegis-streaming-demo/hud/frontend/src/types/index.ts, projects/aegis-streaming-demo/telemetry-simulator/src/main.py, projects/agentic-security-log-analytics/app/main.py
 - Git tree state: captured
-- Evidence fingerprint: 95ca7c80afd0776c46f400007f475297fbc1ed7a104cfb8f9244a6b2c116894c
+- Evidence fingerprint: 42fb6301bb72150e3308059907f02eb93345ba30b347b43ddaef4a2f9b97aab0
 
 ## Unverified / unknown
 

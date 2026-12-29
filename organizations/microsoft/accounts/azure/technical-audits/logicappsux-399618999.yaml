@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-25T09:40:14+00:00'
-evidence_fingerprint: 67362d46b8dd58405031c86cedf2cfd820c62d8539f1530d784aab78e33e42a9
+generated_at: '2026-12-29T10:01:25+00:00'
+evidence_fingerprint: e9fa516e6221a4624fa6cff769710940cfdc53c92e001f3c7e1f201a92c74902
 repository_metadata:
   company: Microsoft
   account: Azure
@@ -14,8 +14,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-19T01:36:56Z'
-  stars: 118
+  pushed_at: '2026-12-24T17:05:34Z'
+  stars: 119
   readme_url: https://github.com/Azure/LogicAppsUX/blob/main/README.md
   readme_path: README.md
   readme_sha: 7107e4c8a8d84f223e6530bc7316bbb9837c3565
@@ -33,7 +33,7 @@ repository_metadata:
   - apps/Standalone/src/dataMapperV1/mapDefinitions/index.ts
   repository_tree:
     status: captured
-    sha: 4a52948e13142e48cceaa4f7d929e3bb638878ae
+    sha: b6603fa3cf72c5051a630d7ed500a2fdb87392bd
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -68,6 +68,7 @@ analysis:
     - '@azure/core-client'
     - '@azure/core-rest-pipeline'
     - '@azure/identity'
+    - '@azure/ms-rest-azure-env'
     - '@azure/storage-file-share'
     - '@biomejs/biome'
     - '@docusaurus/core'
@@ -177,7 +178,6 @@ analysis:
     - eslint-plugin-n
     - eslint-plugin-promise
     - eslint-plugin-react
-    - eslint-plugin-react-hooks
     build_and_package_tools:
     - npm-compatible manifest
     runtimes: []
@@ -219,7 +219,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: apps/vs-code-designer/package.json
-  blob_sha: c06936eaf817872ab46b4af82c8fb1e587c46f6a
+  blob_sha: 49dbfaedc778477f1cbd93fc06e4504c3695a237
   retrieved: true
 - type: manifest
   path: apps/vs-code-react/package.json
@@ -227,9 +227,9 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    TypeScript: 33633826
-    JavaScript: 750375
-    C#: 597093
+    TypeScript: 33713995
+    JavaScript: 756051
+    C#: 623815
     Less: 220428
     CSS: 103320
     MDX: 78374
@@ -241,7 +241,7 @@ evidence_sources:
     PowerShell: 2358
 - type: Git tree
   status: captured
-  sha: 4a52948e13142e48cceaa4f7d929e3bb638878ae
+  sha: b6603fa3cf72c5051a630d7ed500a2fdb87392bd
   truncated: false
 - type: source_file
   path: apps/iframe-app/src/components/ErrorDisplay/index.ts

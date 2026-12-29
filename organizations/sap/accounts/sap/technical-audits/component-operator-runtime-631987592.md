@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T09:26:21+00:00
+- Generated: 2026-12-29T09:49:56+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, Makefile, testing/environment/Makefile
 - Sampled source files: clm/cmd/apply.go, clm/cmd/delete.go, clm/cmd/list.go, clm/cmd/root.go
 - Git tree state: captured
-- Evidence fingerprint: b4adfc0b8914359e1f9698c992e799ab8f69aadade28b83bc686f54a5c50b673
+- Evidence fingerprint: 51ed32114505d505672560a9ea06347cbb5dd9f769395fcf0f847667060f96d4
 
 ## Unverified / unknown
 

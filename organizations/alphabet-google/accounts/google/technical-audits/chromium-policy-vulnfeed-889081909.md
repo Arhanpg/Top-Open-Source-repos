@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-26T19:08:14+00:00
+- Generated: 2026-12-29T10:11:48+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod
 - Sampled source files: src/main.go, src/main_test.go
 - Git tree state: captured
-- Evidence fingerprint: c78d3068aa5e5c276aa50794f03b60e3c1b9e019ddf42d1078ed0737d6368a25
+- Evidence fingerprint: 82857ac60e29730cbd8bb362692ac35e31735e90776800aab45324387cc43e27
 
 ## Unverified / unknown
 

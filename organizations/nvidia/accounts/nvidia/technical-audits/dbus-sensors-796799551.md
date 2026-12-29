@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-25T00:28:49+00:00
+- Generated: 2026-12-29T10:08:21+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: docs/mctp/Makefile
 - Sampled source files: src/nvidia-fw-write-protect/main.cpp, src/adc/ADCSensor.cpp, src/adc/ADCSensor.hpp, src/adc/ADCSensorMain.cpp
 - Git tree state: captured
-- Evidence fingerprint: 84cd9da0936880723a3168fa15f0754cc49e7efc754947aa90f37d81788b8709
+- Evidence fingerprint: 3667f72c568c2fa2a8d2a193420c5dba4df7d1323724f460ffae07d7e022a83a
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T20:37:51+00:00
+- Generated: 2026-12-29T10:10:04+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: pyproject.toml
 - Sampled source files: _flake8_tergeo/__init__.py, _flake8_tergeo/ast_util.py, _flake8_tergeo/base.py, _flake8_tergeo/checks/__init__.py
 - Git tree state: captured
-- Evidence fingerprint: fca2574316cf858a319ffb6e6b27050325220fc0a71b2a4747ceb4dfc009479d
+- Evidence fingerprint: 198746cbe53ee5f3730298b6f27364f9c41c83ef13b61a39e03fbf2e4f2c3eac
 
 ## Unverified / unknown
 

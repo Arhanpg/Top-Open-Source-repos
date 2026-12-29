@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T09:53:32+00:00'
+evidence_fingerprint: 083578f02398092e7c2efe645994860958925166a481989d00b24b8ddbec84fd
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/watt
+  repository_id: 1508286259
+  url: https://github.com/Tencent/watt
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-23T12:39:33Z'
+  stars: 0
+  readme_url: https://github.com/Tencent/watt/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 764d16b46411012e2083cae9f116edcd1f7762a6
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - __main__.py
+  - agent/cli.py
+  - build_ui/app.py
+  - webui/__main__.py
+  repository_tree:
+    status: captured
+    sha: 5ebdb4e482f0bc671924a230b448fc35e9a6afd6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**WATT Community v0.5.1** · Windows x64 · Wwise 2017.1–2026.1 · Apache-2.0'
+  why_used: '**WATT Community v0.5.1** · Windows x64 · Wwise 2017.1–2026.1 · Apache-2.0'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - JavaScript
+    - HTML
+    - CSS
+    - PowerShell
+    - Inno Setup
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - Send2Trash
+    - comtypes
+    - numpy
+    - psutil
+    - pythonnet
+    - pywebview
+    - soundfile
+    - waapi-client
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: __main__.py, agent/cli.py,
+    build_ui/app.py, webui/__main__.py'
+  setup_and_usage:
+  - 'Quickstart: WATT Community runs on Windows x64. The desktop app uses Microsoft Edge WebView2. Both prebuilt
+    formats include the Python runtime.'
+  - 'Quickstart: 1. For a fresh install, download the Windows installer or portable ZIP from Tencent/watt Releases.
+    Verify its SHA-256 against a trusted copy of WATT_v0.5.1_SHA256SUMS.txt.'
+  - 'Quickstart: 2. Run WATT_v0.5.1_Installer.exe for a per-user installation, or unpack WATT_v0.5.1.zip into a
+    new folder and keep WATT.exe beside _internal.'
+  - 'Quickstart: 3. Open **WATT Community → WATT** in the Start menu or double-click WATT.exe. Use a new terminal
+    if you chose to add WATT to PATH.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/watt/blob/main/README.md
+  path: README.md
+  blob_sha: 764d16b46411012e2083cae9f116edcd1f7762a6
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: f62f6dfcd2fc35bdfc2d78a6cd6b2afe255d2ef5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 5459210
+    JavaScript: 300173
+    HTML: 131231
+    CSS: 82139
+    PowerShell: 27618
+    Inno Setup: 6782
+    Batchfile: 979
+- type: Git tree
+  status: captured
+  sha: 5ebdb4e482f0bc671924a230b448fc35e9a6afd6
+  truncated: false
+- type: source_file
+  path: __main__.py
+  blob_sha: a11a7e4c869944b28063ee443518c8da308bab50
+  retrieved: true
+- type: source_file
+  path: agent/cli.py
+  blob_sha: e1fa5a0d14b41a309a289a9293627f31e5fe350d
+  retrieved: true
+- type: source_file
+  path: build_ui/app.py
+  blob_sha: b89353aa5a76d59567d3efc0b985ed5eed662406
+  retrieved: true
+- type: source_file
+  path: webui/__main__.py
+  blob_sha: 8f966ced2b704271f8ec31fb502e1dcfba5b4a64
+  retrieved: true

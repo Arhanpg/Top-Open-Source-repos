@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T09:30:53+00:00
+- Generated: 2026-12-29T09:53:24+00:00
 
 ## Project purpose
 
@@ -55,7 +55,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: cmd
 - Manifests: go.mod, Makefile, cluster/images/provider-cloudfoundry/Dockerfile, cluster/images/provider-cloudfoundry/Makefile
 - Sampled source files: cmd/exporter/main.go, cmd/provider/main.go, cmd/exporter/cf/app/app.go, cmd/exporter/cf/app/app_test.go
 - Git tree state: captured
-- Evidence fingerprint: c0feff5113ef2dc946f862d4478383e1308ffc6a59fa3e83d597a1f1858b367b
+- Evidence fingerprint: 291d6c6f2ccb9a39964ae80611434ec383a051bc82febe968ae08863b43519f9
 
 ## Unverified / unknown
 

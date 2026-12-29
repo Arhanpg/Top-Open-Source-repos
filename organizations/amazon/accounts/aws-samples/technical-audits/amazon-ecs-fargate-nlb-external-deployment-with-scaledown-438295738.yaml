@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T09:48:52+00:00'
+evidence_fingerprint: b15c5853f948996f615bf2c94b06fbba0629f05bf43961d51bf053403235dd51
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-ecs-fargate-nlb-external-deployment-with-scaledown
+  repository_id: 438295738
+  url: https://github.com/aws-samples/amazon-ecs-fargate-nlb-external-deployment-with-scaledown
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-12-22T19:23:52Z'
+  stars: 1
+  readme_url: https://github.com/aws-samples/amazon-ecs-fargate-nlb-external-deployment-with-scaledown/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d8dacd54a997bed68aaee7a05d7eaff869d44d4e
+  manifest_paths:
+  - step/package.json
+  source_files_inspected:
+  - step/external_deployment_check.js
+  - step/external_deployment_scaledown.js
+  - step/external_deployment_step.js
+  - step/external_deployment_swap.js
+  repository_tree:
+    status: captured
+    sha: 5173b0221b5aa5e29808dbec4954e3ec57d72fc1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: When you're using a Network Load Balancer (NLB) and have long-running connections, closing all tasks
+    at once will cause a spike in new inbound connections. This has the potential to overload your service or cause
+    unnecessary scale-up/increased latencies. This aws-samples show on how you can control the tasks running with
+    AWS Fargate on an Amazon Elastic Container Service (ECS) cluster through an _external deployment_ controller,
+    adding some capabilities that isn't currently possible through the CodeDeploy integration. It's aimed at being
+    triggered from a CI/CD pipeline, and the coordination of the AWS Lambdas involved is done through an AWS Step
+    Function, which allow the control over the whole process.
+  why_used: When you're using a Network Load Balancer (NLB) and have long-running connections, closing all tasks
+    at once will cause a spike in new inbound connections. This has the potential to overload your service or cause
+    unnecessary scale-up/increased latencies. This aws-samples show on how you can control the tasks running with
+    AWS Fargate on an Amazon Elastic Container Service (ECS) cluster through an _external deployment_ controller,
+    adding some capabilities that isn't currently possible through the CodeDeploy integration. It's aimed at being
+    triggered from a CI/CD pipeline, and the coordination of the AWS Lambdas involved is done through an AWS Step
+    Function, which allow the control over the whole process.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: step/external_deployment_check.js,
+    step/external_deployment_scaledown.js, step/external_deployment_step.js, step/external_deployment_swap.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-ecs-fargate-nlb-external-deployment-with-scaledown/blob/main/README.md
+  path: README.md
+  blob_sha: d8dacd54a997bed68aaee7a05d7eaff869d44d4e
+  retrieved: true
+- type: manifest
+  path: step/package.json
+  blob_sha: 0619a823295d0e1efbdd56b79a7566051e54fcee
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 12069
+    Shell: 2427
+- type: Git tree
+  status: captured
+  sha: 5173b0221b5aa5e29808dbec4954e3ec57d72fc1
+  truncated: false
+- type: source_file
+  path: step/external_deployment_check.js
+  blob_sha: 37b16fa671780e5691cb83988a5937bc332d0cf7
+  retrieved: true
+- type: source_file
+  path: step/external_deployment_scaledown.js
+  blob_sha: 44a050626b9de5d190b5055c94e73e8697d62576
+  retrieved: true
+- type: source_file
+  path: step/external_deployment_step.js
+  blob_sha: ab4642fd8567aedc92debb4b5e998f6531410a77
+  retrieved: true
+- type: source_file
+  path: step/external_deployment_swap.js
+  blob_sha: 25f4dbca9962e725ee2692889281cf5b7c44ec6b
+  retrieved: true

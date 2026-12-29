@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T09:26:03+00:00
+- Generated: 2026-12-29T09:58:29+00:00
 
 ## Project purpose
 
@@ -55,7 +55,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, pyproject.toml, requirements.txt, setup.py, aot/CMakeLists.txt, python/CMakeLists.txt
 - Sampled source files: aot/attention/src/aot_attention.cpp, aot/attention/src/assert_guard.h, aot/attention/src/decode_q8_q4.h, aot/attention/src/runtime_shim.cpp
 - Git tree state: captured
-- Evidence fingerprint: 8e9d1b0020dc8050dca90968fb002df0c6c33d700ecaef51e3a5994aff785825
+- Evidence fingerprint: d7a6978b14cb5f8ae4491535d0ca334af2264c30937753c2f1edfa39f5b0c4db
 
 ## Unverified / unknown
 

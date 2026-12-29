@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-25T09:42:05+00:00'
-evidence_fingerprint: 66330cd6dbcf723f4613cad2e6ae6a59960ca53a70dc7941ebe2c3c5a0b7a031
+generated_at: '2026-12-29T10:02:12+00:00'
+evidence_fingerprint: 96e00bf27149cce27e1dbaa75f0b9c6c618278ac2b3f69f2aa46228961e482de
 repository_metadata:
   company: Alphabet (Google)
   account: google
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-18T15:41:49Z'
+  pushed_at: '2026-12-27T00:45:59Z'
   stars: 603
   readme_url: https://github.com/google/cameratrapai/blob/main/README.md
   readme_path: README.md
-  readme_sha: 1461a469c64a73bc0946b545cb34f1899290a8d1
+  readme_sha: 468730c8df774d673d665167be65e87c54c1ed59
   manifest_paths:
   - pyproject.toml
   source_files_inspected:
@@ -28,7 +28,7 @@ repository_metadata:
   - speciesnet/classifier_test.py
   repository_tree:
     status: captured
-    sha: e476ef10b00e3389c3fa76cb13c8320532303afe
+    sha: 10a027077c26440838d7c59526b389ad263662c3
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -47,16 +47,15 @@ analysis:
     - humanfriendly
     - kagglehub
     - matplotlib
+    - megadetector-yolov5
     - numpy
     - onnx2torch
     - pandas
     - pillow
     - requests
     - reverse_geocoder
-    - setuptools
     - torch
     - tqdm
-    - yolov5
     build_and_package_tools:
     - Python project manifest
     runtimes: []
@@ -75,19 +74,19 @@ evidence_sources:
 - type: README
   url: https://github.com/google/cameratrapai/blob/main/README.md
   path: README.md
-  blob_sha: 1461a469c64a73bc0946b545cb34f1899290a8d1
+  blob_sha: 468730c8df774d673d665167be65e87c54c1ed59
   retrieved: true
 - type: manifest
   path: pyproject.toml
-  blob_sha: 325832e1b7d3940f1d2425e9eae5b68407b12276
+  blob_sha: 80aeeb719da90dc2bab90ce171db4aa5859ae299
   retrieved: true
 - type: GitHub Languages API
   values:
-    Python: 437213
-    Jupyter Notebook: 14830
+    Python: 504446
+    Jupyter Notebook: 13597
 - type: Git tree
   status: captured
-  sha: e476ef10b00e3389c3fa76cb13c8320532303afe
+  sha: 10a027077c26440838d7c59526b389ad263662c3
   truncated: false
 - type: source_file
   path: conftest.py
@@ -99,9 +98,9 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: speciesnet/classifier.py
-  blob_sha: a0aa7cde8b8922c1cdf5df35bbdcc95aaef82cab
+  blob_sha: fa64192f69f2e42a4d49d5648911851586e7b388
   retrieved: true
 - type: source_file
   path: speciesnet/classifier_test.py
-  blob_sha: beecf6da41640428ce98eaec6ccbce757c11b5d4
+  blob_sha: 162d88239509396e55f84577c3507b8362d4da63
   retrieved: true

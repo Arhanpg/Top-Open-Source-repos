@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T10:00:28+00:00'
+evidence_fingerprint: e3db18e4870013753f58b1a0bc53b7e70435a61fd5bad99163e389789a6b9500
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/xiaoyuan-bridge
+  repository_id: 1501550190
+  url: https://github.com/Tencent/xiaoyuan-bridge
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-24T06:34:39Z'
+  stars: 0
+  readme_url: https://github.com/Tencent/xiaoyuan-bridge/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 70489c6b27db92cea7bc5a3524586c4a38ebd90b
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - custom_components/yuanbao_bridge/__init__.py
+  - custom_components/yuanbao_bridge/account_errors.py
+  - custom_components/yuanbao_bridge/account_login.py
+  - custom_components/yuanbao_bridge/button.py
+  repository_tree:
+    status: captured
+    sha: 9114c09d05e7d907c4ffb48f8eab0b546f234ed2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Current version: 1.0.0.'
+  why_used: 'Current version: 1.0.0.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - aiohttp
+    - protobuf
+    - websockets
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: custom_components/yuanbao_bridge/__init__.py,
+    custom_components/yuanbao_bridge/account_errors.py, custom_components/yuanbao_bridge/account_login.py, custom_components/yuanbao_bridge/button.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/xiaoyuan-bridge/blob/main/README.md
+  path: README.md
+  blob_sha: 70489c6b27db92cea7bc5a3524586c4a38ebd90b
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: a4c76936595ce6ba246561305ff419d233c47537
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 342861
+- type: Git tree
+  status: captured
+  sha: 9114c09d05e7d907c4ffb48f8eab0b546f234ed2
+  truncated: false
+- type: source_file
+  path: custom_components/yuanbao_bridge/__init__.py
+  blob_sha: cdd9eb916b914ba823624647014ab810fbc36611
+  retrieved: true
+- type: source_file
+  path: custom_components/yuanbao_bridge/account_errors.py
+  blob_sha: e075dd387bd4450ad2f13ba32ad71c309e38e09f
+  retrieved: true
+- type: source_file
+  path: custom_components/yuanbao_bridge/account_login.py
+  blob_sha: 514c82f51a1c7312722a93eb44f9e16168306fb6
+  retrieved: true
+- type: source_file
+  path: custom_components/yuanbao_bridge/button.py
+  blob_sha: b0763d8c90f0675f8407b8c21a12200a816d7276
+  retrieved: true

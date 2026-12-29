@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T09:33:09+00:00
+- Generated: 2026-12-29T09:55:08+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: package.json
 - Sampled source files: src/pages/index.js, src/components/Badge.jsx, src/components/Roadmap.jsx, src/plugins/remark-image-light.js
 - Git tree state: captured
-- Evidence fingerprint: b75f9ed44f7639fa4b82e4c538ec6f5aa85baec246d185302435266aadce51b2
+- Evidence fingerprint: 14b93a5af310b1532da492dd568a8bb828bcdbcb822e4ccc1539f8d73d819aa3
 
 ## Unverified / unknown
 

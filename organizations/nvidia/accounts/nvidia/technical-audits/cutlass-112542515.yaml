@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-24T20:19:00+00:00'
-evidence_fingerprint: 9a13d03233410e99e8d4df0f08c6710baa87a1fdfd3272b646e08b3f4bd5fe46
+generated_at: '2026-12-29T10:03:33+00:00'
+evidence_fingerprint: 662db8c466d99ff35d9c7f7ab61d6307314951346217a8b4bee5a8f25fe7b7aa
 repository_metadata:
   company: NVIDIA
   account: NVIDIA
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-18T01:15:45Z'
-  stars: 10849
+  pushed_at: '2026-12-22T08:06:24Z'
+  stars: 10877
   readme_url: https://github.com/NVIDIA/cutlass/blob/main/README.md
   readme_path: README.md
-  readme_sha: 3c4758bca0ef8ee5eefadceb568b5381e99698a2
+  readme_sha: 23e543a77a4392702da036fbc5b3d92d78619309
   manifest_paths:
   - CMakeLists.txt
   - pyproject.toml
@@ -33,11 +33,11 @@ repository_metadata:
   - cutlass_compiler/base/lib/Conversion/BaseToTargets/AttachNVVMTarget.cpp
   repository_tree:
     status: captured
-    sha: 856b1d5aaf6b72c1c80f15f7c41bb629dec7c06b
+    sha: 150f553a379bf6b5135a26673af331049f752709
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
-  purpose: _CUTLASS 4.9.0 - Dec. 2026_
+  purpose: _CUTLASS 4.9.1 - Dec. 2026_
   why_used: CUDA Templates and Python DSLs for High-Performance Linear Algebra
   core_features: []
   technology_stack:
@@ -93,7 +93,7 @@ evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/cutlass/blob/main/README.md
   path: README.md
-  blob_sha: 3c4758bca0ef8ee5eefadceb568b5381e99698a2
+  blob_sha: 23e543a77a4392702da036fbc5b3d92d78619309
   retrieved: true
 - type: manifest
   path: CMakeLists.txt
@@ -113,7 +113,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: operators/pyproject.toml
-  blob_sha: e8b49b11d1613ed16e622c80835300bcfaeee6be
+  blob_sha: d3fa0d1e9f7acc08b2f451a3f633b24ee1330d15
   retrieved: true
 - type: manifest
   path: test/CMakeLists.txt
@@ -136,7 +136,7 @@ evidence_sources:
     Makefile: 639
 - type: Git tree
   status: captured
-  sha: 856b1d5aaf6b72c1c80f15f7c41bb629dec7c06b
+  sha: 150f553a379bf6b5135a26673af331049f752709
   truncated: false
 - type: source_file
   path: tools/profiler/src/main.cpp

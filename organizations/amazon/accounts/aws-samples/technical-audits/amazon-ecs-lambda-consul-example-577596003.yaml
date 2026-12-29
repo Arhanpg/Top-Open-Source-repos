@@ -1,0 +1,129 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T10:05:49+00:00'
+evidence_fingerprint: 987df820af663598863fd2a2e879c331df141f835d1e1c9878d458c8418d43a8
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-ecs-lambda-consul-example
+  repository_id: 577596003
+  url: https://github.com/aws-samples/amazon-ecs-lambda-consul-example
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-03-27T14:05:02Z'
+  stars: 1
+  readme_url: https://github.com/aws-samples/amazon-ecs-lambda-consul-example/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3b433924e8717eeec2279b40a59a832c790cacfa
+  manifest_paths:
+  - Makefile
+  - services/greeter/src/Dockerfile
+  - services/greeter/src/package.json
+  - services/greeting/src/Dockerfile
+  - services/greeting/src/package.json
+  - services/ingress/src/Dockerfile
+  source_files_inspected:
+  - lambda/greeter/src/index.js
+  - services/greeter/src/index.js
+  - services/greeting/src/index.js
+  - services/ingress/src/index.js
+  repository_tree:
+    status: captured
+    sha: 5beb942d5b2c71bf70bc4f5c1cd8a7d53b890739
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is an example for using Consul with AWS Lambda. Consul enables ECS services in its service mesh
+    to invoke Lambda functions and Lambda functions to call ECS services in the service mesh.
+  why_used: This is an example for using Consul with AWS Lambda. Consul enables ECS services in its service mesh
+    to invoke Lambda functions and Lambda functions to call ECS services in the service mesh.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - JavaScript
+    - Shell
+    - Dockerfile
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - express
+    - request
+    - request-promise-native
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lambda/greeter/src/index.js,
+    services/greeter/src/index.js, services/greeting/src/index.js, services/ingress/src/index.js'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-ecs-lambda-consul-example/blob/main/README.md
+  path: README.md
+  blob_sha: 3b433924e8717eeec2279b40a59a832c790cacfa
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: bd1714139a502620529e36b62a07ce3ffe61399c
+  retrieved: true
+- type: manifest
+  path: services/greeter/src/Dockerfile
+  blob_sha: 323933be4022fed7f6393c10620dd5788b7280aa
+  retrieved: true
+- type: manifest
+  path: services/greeter/src/package.json
+  blob_sha: c6c7968b8502ef20341cfea4a45a7ea60d725193
+  retrieved: true
+- type: manifest
+  path: services/greeting/src/Dockerfile
+  blob_sha: 323933be4022fed7f6393c10620dd5788b7280aa
+  retrieved: true
+- type: manifest
+  path: services/greeting/src/package.json
+  blob_sha: ae85f75fb1244a53378b90a0fde97f36a6125771
+  retrieved: true
+- type: manifest
+  path: services/ingress/src/Dockerfile
+  blob_sha: 323933be4022fed7f6393c10620dd5788b7280aa
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 49677
+    JavaScript: 4809
+    Shell: 4337
+    Dockerfile: 1208
+    Makefile: 116
+- type: Git tree
+  status: captured
+  sha: 5beb942d5b2c71bf70bc4f5c1cd8a7d53b890739
+  truncated: false
+- type: source_file
+  path: lambda/greeter/src/index.js
+  blob_sha: f0ea4e65e459f4f9007af747040eac8f722202a5
+  retrieved: true
+- type: source_file
+  path: services/greeter/src/index.js
+  blob_sha: d6be5365a6d9d26f36d9534791db6d313abc2169
+  retrieved: true
+- type: source_file
+  path: services/greeting/src/index.js
+  blob_sha: a088ed085cb8fada3360e4c2d9f160406b6f6863
+  retrieved: true
+- type: source_file
+  path: services/ingress/src/index.js
+  blob_sha: a755e53af6db5c74f2d046c1ae64d479e7f5e8ff
+  retrieved: true

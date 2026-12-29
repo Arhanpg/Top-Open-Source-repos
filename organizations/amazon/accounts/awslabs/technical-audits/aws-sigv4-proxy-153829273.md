@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-26T23:54:20+00:00
+- Generated: 2026-12-29T10:05:57+00:00
 
 ## Project purpose
 
@@ -56,7 +56,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, go.mod, vendor/github.com/jmespath/go-jmespath/Makefile
 - Sampled source files: cmd/aws-sigv4-proxy/main.go, .github/scripts/integ-tests.sh, handler/aws.go, handler/aws_test.go
 - Git tree state: captured
-- Evidence fingerprint: f88b7b2be881df8aeac376b93a5d4ea3caba0f055a8983d574195c2cdaec666b
+- Evidence fingerprint: 426d537494abd2b506f2b88055fe01e562a0175a320154c3036283b59d04d2fa
 
 ## Unverified / unknown
 

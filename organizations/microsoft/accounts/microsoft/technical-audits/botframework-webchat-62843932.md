@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-27T00:08:57+00:00
+- Generated: 2026-12-29T10:01:42+00:00
 
 ## Project purpose
 
@@ -53,7 +53,7 @@ No setup information established.
 - Manifests: package.json, samples/package.json, __tests__/bundlers/Dockerfile, packages/api-graph/package.json, packages/api-middleware/package.json, packages/api/package.json
 - Sampled source files: __tests__/bundlers/esbuild/src/app.js, __tests__/bundlers/esbuild/src/index.js, __tests__/bundlers/vite/src/app.js, __tests__/bundlers/vite/src/index.js
 - Git tree state: captured
-- Evidence fingerprint: 609649b167696a6622a39fb9b67419ddc7ea3e6730289aef0d7a068e00d4d17d
+- Evidence fingerprint: b5c84bf8603ed1c20be175e99011097e3a765adc70b45e1318d9fe3f7c08ccf2
 
 ## Unverified / unknown
 

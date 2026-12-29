@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-23T20:14:04+00:00
+- Generated: 2026-12-29T10:00:44+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, go.mod, Makefile
 - Sampled source files: cmd/gdch-cloud-controller-manager/main.go, integration/cmd/token-helper/main.go, gdc/pkg/auth/config.go, gdc/pkg/auth/jwt.go
 - Git tree state: captured
-- Evidence fingerprint: 6d81d113920909b74f777e8d5fe4c6b36914c633235a29e3b69595353fabb915
+- Evidence fingerprint: 8e2b9874d6f04a829dd4f707f5327c896057229553f1fd4b87cfd8975c573941
 
 ## Unverified / unknown
 

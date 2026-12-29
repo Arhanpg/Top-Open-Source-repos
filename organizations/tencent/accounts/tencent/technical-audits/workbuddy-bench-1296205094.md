@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-23T09:20:55+00:00
+- Generated: 2026-12-29T09:57:00+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, configs/harnesses/claude-code/docker/Dockerfile, configs/harnesses/codebuddy-code/docker/Dockerfile
 - Sampled source files: src/workbuddy_bench/proxy/__main__.py, src/workbuddy_bench/proxy/main.py
 - Git tree state: captured
-- Evidence fingerprint: 15eb7f0447ee17ae9758130880c297a96ea64f5ffc49896a53c9b1360921c9a3
+- Evidence fingerprint: 063081daeeb4c310936877562567b0b58c23305d9b69714cc408c71e6f27fcac
 
 ## Unverified / unknown
 

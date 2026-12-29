@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-29T00:21:13+00:00
+Updated: 2026-12-29T10:15:06+00:00
 
 ## Status counts
 
-- evidence_only: 508
+- evidence_only: 515
 - insufficient_evidence: 1
 - manual_reviewed: 3
 
@@ -517,7 +517,14 @@ Updated: 2026-12-29T00:21:13+00:00
 | briefcase-196644308 | evidence_only | [briefcase-196644308.md](briefcase-196644308.md) | [briefcase-196644308.yaml](briefcase-196644308.yaml) |
 | bringing-old-photos-back-to-life-274594200 | evidence_only | [bringing-old-photos-back-to-life-274594200.md](bringing-old-photos-back-to-life-274594200.md) | [bringing-old-photos-back-to-life-274594200.yaml](bringing-old-photos-back-to-life-274594200.yaml) |
 | brk142-finetuning-example-800185116 | evidence_only | [brk142-finetuning-example-800185116.md](brk142-finetuning-example-800185116.md) | [brk142-finetuning-example-800185116.yaml](brk142-finetuning-example-800185116.yaml) |
+| broadcast-development-kit-376153769 | evidence_only | [broadcast-development-kit-376153769.md](broadcast-development-kit-376153769.md) | [broadcast-development-kit-376153769.yaml](broadcast-development-kit-376153769.yaml) |
+| broadcast-development-kit-meeting-app-377986602 | evidence_only | [broadcast-development-kit-meeting-app-377986602.md](broadcast-development-kit-meeting-app-377986602.md) | [broadcast-development-kit-meeting-app-377986602.yaml](broadcast-development-kit-meeting-app-377986602.yaml) |
+| broadcast-development-kit-web-ui-377986196 | evidence_only | [broadcast-development-kit-web-ui-377986196.md](broadcast-development-kit-web-ui-377986196.md) | [broadcast-development-kit-web-ui-377986196.yaml](broadcast-development-kit-web-ui-377986196.yaml) |
 | bst-960566787 | evidence_only | [bst-960566787.md](bst-960566787.md) | [bst-960566787.yaml](bst-960566787.yaml) |
+| build-a2a-and-mcp-systems-using-swe-agents-and-agent-framework-1235609730 | evidence_only | [build-a2a-and-mcp-systems-using-swe-agents-and-agent-framework-1235609730.md](build-a2a-and-mcp-systems-using-swe-agents-and-agent-framework-1235609730.md) | [build-a2a-and-mcp-systems-using-swe-agents-and-agent-framework-1235609730.yaml](build-a2a-and-mcp-systems-using-swe-agents-and-agent-framework-1235609730.yaml) |
+| build-apache-provider-49690985 | evidence_only | [build-apache-provider-49690985.md](build-apache-provider-49690985.md) | [build-apache-provider-49690985.yaml](build-apache-provider-49690985.yaml) |
+| build-cli-1224025688 | evidence_only | [build-cli-1224025688.md](build-cli-1224025688.md) | [build-cli-1224025688.yaml](build-cli-1224025688.yaml) |
+| build-docker-provider-54077488 | evidence_only | [build-docker-provider-54077488.md](build-docker-provider-54077488.md) | [build-docker-provider-54077488.yaml](build-docker-provider-54077488.yaml) |
 | build25-lab331-972083267 | evidence_only | [build25-lab331-972083267.md](build25-lab331-972083267.md) | [build25-lab331-972083267.yaml](build25-lab331-972083267.yaml) |
 | build25-lab333-964764080 | evidence_only | [build25-lab333-964764080.md](build25-lab333-964764080.md) | [build25-lab333-964764080.yaml](build25-lab333-964764080.yaml) |
 | build25-lab334-964798286 | evidence_only | [build25-lab334-964798286.md](build25-lab334-964798286.md) | [build25-lab334-964798286.yaml](build25-lab334-964798286.yaml) |

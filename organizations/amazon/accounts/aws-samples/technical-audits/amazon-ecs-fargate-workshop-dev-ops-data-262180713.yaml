@@ -1,0 +1,160 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T09:50:36+00:00'
+evidence_fingerprint: 065577c212b71d5a99b8553eeb846a662326ff29f1462d276d412f9e7bf74a3a
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-ecs-fargate-workshop-dev-ops-data
+  repository_id: 262180713
+  url: https://github.com/aws-samples/amazon-ecs-fargate-workshop-dev-ops-data
+  description: Amazon ECS Fargate workshop for developers, operators, and data engineers
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2020-06-06T18:49:19Z'
+  stars: 21
+  readme_url: https://github.com/aws-samples/amazon-ecs-fargate-workshop-dev-ops-data/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c8ede5e69f357342ad89fb09a4e409e78d800dc1
+  manifest_paths:
+  - labs/requirements.txt
+  - labs/fargate-dev-workshop/Dockerfile
+  - labs/fargate-dev-workshop/requirements.txt
+  - labs/fargate-dev-workshop/setup.py
+  - labs/fargate-ops-cdk/requirements.txt
+  - labs/fargate-ops-cdk/setup.py
+  source_files_inspected:
+  - labs/batch-processing/sfn/app.py
+  - labs/batch-processing/sftp/app.py
+  - labs/fargate-dev-workshop/app.py
+  - labs/fargate-ops-cdk/app.py
+  repository_tree:
+    status: captured
+    sha: 86764ac33cc840e00fd7ac19ae16632107210378
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This workshop teaches you best practices for using ECS Fargate. It has three independent modules targeted
+    at different use cases.
+  why_used: Amazon ECS Fargate workshop for developers, operators, and data engineers
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Dockerfile
+    - Shell
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-cdk.aws-cloudformation
+    - aws-cdk.aws-codepipeline
+    - aws-cdk.aws-codepipeline-actions
+    - aws-cdk.aws-docdb
+    - aws-cdk.aws-ec2
+    - aws-cdk.aws-ecr
+    - aws-cdk.aws-ecr-assets
+    - aws-cdk.aws-events
+    - aws-cdk.aws-events-targets
+    - aws-cdk.aws-lambda
+    - aws-cdk.aws-msk
+    - aws-cdk.aws-s3
+    - aws-cdk.aws-s3-assets
+    - aws-cdk.aws-sqs
+    - aws-cdk.aws-ssm
+    - aws-cdk.aws_cloudtrail
+    - aws-cdk.aws_cloudwatch
+    - aws-cdk.aws_codebuild
+    - aws-cdk.aws_codecommit
+    - aws-cdk.aws_codepipeline
+    - aws-cdk.aws_codepipeline_actions
+    - aws-cdk.aws_ecr
+    - aws-cdk.aws_ecs_patterns
+    - aws-cdk.aws_events
+    - aws-cdk.aws_events_targets
+    - aws-cdk.aws_lambda
+    - aws-cdk.aws_servicediscovery
+    - aws-cdk.aws_transfer
+    - aws-cdk.core
+    - aws-cdk.cx-api
+    - aws-cdk.region-info
+    - aws_cdk.aws_autoscaling
+    - aws_cdk.aws_cloudwatch
+    - aws_cdk.aws_ecs_patterns
+    - aws_cdk.aws_elasticloadbalancingv2
+    - aws_cdk.aws_elasticloadbalancingv2_targets
+    - aws_cdk.aws_logs
+    - aws_cdk.custom-resources
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: labs/batch-processing/sfn/app.py,
+    labs/batch-processing/sftp/app.py, labs/fargate-dev-workshop/app.py, labs/fargate-ops-cdk/app.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-ecs-fargate-workshop-dev-ops-data/blob/master/README.md
+  path: README.md
+  blob_sha: c8ede5e69f357342ad89fb09a4e409e78d800dc1
+  retrieved: true
+- type: manifest
+  path: labs/requirements.txt
+  blob_sha: eb5f3067db560bcf5084ebd2faa8e17dc3b7476c
+  retrieved: true
+- type: manifest
+  path: labs/fargate-dev-workshop/Dockerfile
+  blob_sha: f9859744733386ca64b4f255bf7bd4f7f47e2574
+  retrieved: true
+- type: manifest
+  path: labs/fargate-dev-workshop/requirements.txt
+  blob_sha: 8b3c2139c817e1141f0ccb71ccc028590d40c171
+  retrieved: true
+- type: manifest
+  path: labs/fargate-dev-workshop/setup.py
+  blob_sha: 32fddcfdeb6388a524d653ce00aaac1fb0e00ce7
+  retrieved: true
+- type: manifest
+  path: labs/fargate-ops-cdk/requirements.txt
+  blob_sha: 16d8d40a5b514b3913c56db68b364f8e85e86a4a
+  retrieved: true
+- type: manifest
+  path: labs/fargate-ops-cdk/setup.py
+  blob_sha: 068ee453f6a3aaf22bf8e65ac4420f3fed463dc4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 93525
+    Dockerfile: 1610
+    Shell: 1293
+    HTML: 64
+- type: Git tree
+  status: captured
+  sha: 86764ac33cc840e00fd7ac19ae16632107210378
+  truncated: false
+- type: source_file
+  path: labs/batch-processing/sfn/app.py
+  blob_sha: 3ea4cd800c93bb9646f6ace9bfc6a51b8c82828f
+  retrieved: true
+- type: source_file
+  path: labs/batch-processing/sftp/app.py
+  blob_sha: 88057868f50d9caa2628fe80b1b0ae2dbe25fcef
+  retrieved: true
+- type: source_file
+  path: labs/fargate-dev-workshop/app.py
+  blob_sha: b803977f8831091a1da14bcb5bea995f2596ff53
+  retrieved: true
+- type: source_file
+  path: labs/fargate-ops-cdk/app.py
+  blob_sha: e6e5ec60548acdb9df4f8b70c70b459167a89330
+  retrieved: true

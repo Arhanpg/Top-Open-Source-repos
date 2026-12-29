@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T20:30:42+00:00
+- Generated: 2026-12-29T10:01:17+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json
 - Sampled source files: src/index.ts, src/stackset-stack.ts, src/stackset.ts, .projenrc.ts
 - Git tree state: captured
-- Evidence fingerprint: e57951fc325e03882bfbf944c6d29c4c47046fb7f118a4e1af22a4dc2ee2dceb
+- Evidence fingerprint: 51aca8515cc2a2760b47c622799db5e750b0255aefa95939ea51e105e1a8a5a6
 
 ## Unverified / unknown
 

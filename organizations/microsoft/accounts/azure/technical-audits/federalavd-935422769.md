@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T00:58:49+00:00
+- Generated: 2026-12-29T09:54:28+00:00
 
 ## Project purpose
 
@@ -24,8 +24,8 @@ No separately supported feature list extracted.
 
 - Languages: PowerShell, Bicep, HCL
 - Frameworks/libraries: Unknown / not established
-- Dependency names: Unknown / not established
-- Build/package tools: Unknown / not established
+- Dependency names: markdownlint-cli2
+- Build/package tools: npm-compatible manifest
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
 - Infrastructure: Unknown / not established
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/Azure/FederalAVD/blob/main/README.md
-- README SHA: 4f7a00f16a02ecd0b32dfd7a93d63340261e9595
-- Manifests: none
+- README SHA: 6d042abfad9c6a4e6a1a9f07af3e453bd4961391
+- Manifests: tools/markdownlint/package.json
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: 6e575a0a28d43407686a3433981f1f622c04d32f9ccadfa14b9deae280c01a2c
+- Evidence fingerprint: bf6127d4b1cc092a02b1327baabf8e7603a3bce01da8b44c1d2bef314981df72
 
 ## Unverified / unknown
 

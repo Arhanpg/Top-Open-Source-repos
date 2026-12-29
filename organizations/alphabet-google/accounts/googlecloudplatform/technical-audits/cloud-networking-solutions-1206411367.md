@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-23T20:02:51+00:00
+- Generated: 2026-12-29T09:59:00+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: codelabs/agw-multiproject/pyproject.toml, codelabs/agw-cuj-arun-egress-emcp/agent-datacommons/pyproject.toml, codelabs/agw-cuj-arun-egress-gmcp/agent-dj/pyproject.toml, codelabs/agw-cuj-arun-egress-vpc/agent-weather/pyproject.toml, codelabs/agw-cuj-arun-ingress-modar/agent-crm/pyproject.toml, codelabs/agw-multiproject/burger_a2a_service/Dockerfile
 - Sampled source files: codelabs/agw-common/v1/agent-adk/app/server.py, codelabs/agw-cuj-arun-egress-vpc/mcp-weather/server/server.py, demos/agent-gateway/src/corporate-email/main.py, demos/agent-gateway/src/income-verification-api/main.py
 - Git tree state: captured
-- Evidence fingerprint: b7ad3555b7159abe3b4cc4facaedaecd1bf2863e5aa4f99b3ba2a95144ee5f52
+- Evidence fingerprint: fab7622f9d088ba369fced955cec697ede4dc18ec87828a2756c6bc857c409cc
 
 ## Unverified / unknown
 

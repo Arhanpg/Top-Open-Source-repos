@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T20:37:20+00:00
+- Generated: 2026-12-29T09:49:24+00:00
 
 ## Project purpose
 
@@ -61,7 +61,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: samples/AspNetCoreNativeAot/Dockerfile, samples/AspNetCoreRazorApp/Dockerfile, samples/ConsoleApp/Dockerfile, samples/ConsoleAppSelfContained/Dockerfile, samples/ConsoleAppWithGlobalization/Dockerfile, samples/MultiProjectApp/Dockerfile
 - Sampled source files: .github/extensions/branch-manager/web/app.js, .github/extensions/branch-manager/web/port.js, .github/extensions/branch-manager/web/util.js, eng/announcement-templates/Render.cs
 - Git tree state: captured
-- Evidence fingerprint: a9f05cfb9bfa4804a96d5e64719047a89648fd7eb98d5478646f3a8d3927d7d4
+- Evidence fingerprint: 8d50e15c456db1f393f6bb62f121d583845331d4bcae0443c2241d763ebff1cb
 
 ## Unverified / unknown
 

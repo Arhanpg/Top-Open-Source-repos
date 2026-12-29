@@ -6,7 +6,7 @@
 - Default branch: preview
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T20:29:40+00:00
+- Generated: 2026-12-29T09:57:56+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No setup information established.
 - Manifests: deploy/kubernetes/debug/Dockerfile, samples/Netcap/src/Dockerfile
 - Sampled source files: samples/Netcap/src/Extensions.cs, samples/Netcap/src/Gateway.cs, samples/Netcap/src/Netcap.cs, samples/Netcap/src/Pcap.cs
 - Git tree state: captured
-- Evidence fingerprint: 89e25fcc1685482b546022ee247cab6bd082e57697f13577ce1190d542ec16d2
+- Evidence fingerprint: 8e2f1db94bd073c917775e96199c5e389e35ee4f6fce93c9db91962a9da5a12d
 
 ## Unverified / unknown
 

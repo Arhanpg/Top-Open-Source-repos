@@ -1,10 +1,10 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-29T00:21:17+00:00
+Updated: 2026-12-29T10:15:39+00:00
 
 ## Status counts
 
-- evidence_only: 552
+- evidence_only: 568
 - insufficient_evidence: 12
 
 ## Repository dossiers
@@ -488,6 +488,22 @@ Updated: 2026-12-29T00:21:17+00:00
 | office-developer-lync-evergreen-docs-128478847 | evidence_only | [office-developer-lync-evergreen-docs-128478847.md](office-developer-lync-evergreen-docs-128478847.md) | [office-developer-lync-evergreen-docs-128478847.yaml](office-developer-lync-evergreen-docs-128478847.yaml) |
 | office-developer-lync-persistent-chat-ref-dotnet-130735762 | evidence_only | [office-developer-lync-persistent-chat-ref-dotnet-130735762.md](office-developer-lync-persistent-chat-ref-dotnet-130735762.md) | [office-developer-lync-persistent-chat-ref-dotnet-130735762.yaml](office-developer-lync-persistent-chat-ref-dotnet-130735762.yaml) |
 | office-developer-lync-wfp-ref-dotnet-130733119 | evidence_only | [office-developer-lync-wfp-ref-dotnet-130733119.md](office-developer-lync-wfp-ref-dotnet-130733119.md) | [office-developer-lync-wfp-ref-dotnet-130733119.yaml](office-developer-lync-wfp-ref-dotnet-130733119.yaml) |
+| office-developer-managed-sip-api-ref-dotnet-130748937 | evidence_only | [office-developer-managed-sip-api-ref-dotnet-130748937.md](office-developer-managed-sip-api-ref-dotnet-130748937.md) | [office-developer-managed-sip-api-ref-dotnet-130748937.yaml](office-developer-managed-sip-api-ref-dotnet-130748937.yaml) |
+| office-developer-msproject-xml-docs-119624916 | evidence_only | [office-developer-msproject-xml-docs-119624916.md](office-developer-msproject-xml-docs-119624916.md) | [office-developer-msproject-xml-docs-119624916.yaml](office-developer-msproject-xml-docs-119624916.yaml) |
+| office-developer-o365-service-communications-ref-dotnet-130750911 | evidence_only | [office-developer-o365-service-communications-ref-dotnet-130750911.md](office-developer-o365-service-communications-ref-dotnet-130750911.md) | [office-developer-o365-service-communications-ref-dotnet-130750911.yaml](office-developer-o365-service-communications-ref-dotnet-130750911.yaml) |
+| office-developer-office-pia-ref-dotnet-130754107 | evidence_only | [office-developer-office-pia-ref-dotnet-130754107.md](office-developer-office-pia-ref-dotnet-130754107.md) | [office-developer-office-pia-ref-dotnet-130754107.yaml](office-developer-office-pia-ref-dotnet-130754107.yaml) |
+| office-developer-office-pia-ref-dotnet-de-de-141583772 | evidence_only | [office-developer-office-pia-ref-dotnet-de-de-141583772.md](office-developer-office-pia-ref-dotnet-de-de-141583772.md) | [office-developer-office-pia-ref-dotnet-de-de-141583772.yaml](office-developer-office-pia-ref-dotnet-de-de-141583772.yaml) |
+| office-developer-office-pia-ref-dotnet-es-es-141584043 | evidence_only | [office-developer-office-pia-ref-dotnet-es-es-141584043.md](office-developer-office-pia-ref-dotnet-es-es-141584043.md) | [office-developer-office-pia-ref-dotnet-es-es-141584043.yaml](office-developer-office-pia-ref-dotnet-es-es-141584043.yaml) |
+| office-developer-office-pia-ref-dotnet-fr-fr-141583692 | evidence_only | [office-developer-office-pia-ref-dotnet-fr-fr-141583692.md](office-developer-office-pia-ref-dotnet-fr-fr-141583692.md) | [office-developer-office-pia-ref-dotnet-fr-fr-141583692.yaml](office-developer-office-pia-ref-dotnet-fr-fr-141583692.yaml) |
+| office-developer-office-pia-ref-dotnet-ja-jp-141583867 | evidence_only | [office-developer-office-pia-ref-dotnet-ja-jp-141583867.md](office-developer-office-pia-ref-dotnet-ja-jp-141583867.md) | [office-developer-office-pia-ref-dotnet-ja-jp-141583867.yaml](office-developer-office-pia-ref-dotnet-ja-jp-141583867.yaml) |
+| office-developer-office-pia-ref-dotnet-pt-br-141583542 | evidence_only | [office-developer-office-pia-ref-dotnet-pt-br-141583542.md](office-developer-office-pia-ref-dotnet-pt-br-141583542.md) | [office-developer-office-pia-ref-dotnet-pt-br-141583542.yaml](office-developer-office-pia-ref-dotnet-pt-br-141583542.yaml) |
+| office-developer-office-pia-ref-dotnet-ru-ru-141583957 | evidence_only | [office-developer-office-pia-ref-dotnet-ru-ru-141583957.md](office-developer-office-pia-ref-dotnet-ru-ru-141583957.md) | [office-developer-office-pia-ref-dotnet-ru-ru-141583957.yaml](office-developer-office-pia-ref-dotnet-ru-ru-141583957.yaml) |
+| office-developer-office-pia-ref-dotnet-zh-cn-141583625 | evidence_only | [office-developer-office-pia-ref-dotnet-zh-cn-141583625.md](office-developer-office-pia-ref-dotnet-zh-cn-141583625.md) | [office-developer-office-pia-ref-dotnet-zh-cn-141583625.yaml](office-developer-office-pia-ref-dotnet-zh-cn-141583625.yaml) |
+| office-developer-outlook-pia-ref-dotnet-130754438 | evidence_only | [office-developer-outlook-pia-ref-dotnet-130754438.md](office-developer-outlook-pia-ref-dotnet-130754438.md) | [office-developer-outlook-pia-ref-dotnet-130754438.yaml](office-developer-outlook-pia-ref-dotnet-130754438.yaml) |
+| office-developer-project-class-web-ref-dotnet-130752249 | evidence_only | [office-developer-project-class-web-ref-dotnet-130752249.md](office-developer-project-class-web-ref-dotnet-130752249.md) | [office-developer-project-class-web-ref-dotnet-130752249.yaml](office-developer-project-class-web-ref-dotnet-130752249.yaml) |
+| office-developer-sharepoint-server-2013-ref-dotnet-130756806 | evidence_only | [office-developer-sharepoint-server-2013-ref-dotnet-130756806.md](office-developer-sharepoint-server-2013-ref-dotnet-130756806.md) | [office-developer-sharepoint-server-2013-ref-dotnet-130756806.yaml](office-developer-sharepoint-server-2013-ref-dotnet-130756806.yaml) |
+| office-developer-ucma-api-ref-dotnet-130749682 | evidence_only | [office-developer-ucma-api-ref-dotnet-130749682.md](office-developer-ucma-api-ref-dotnet-130749682.md) | [office-developer-ucma-api-ref-dotnet-130749682.yaml](office-developer-ucma-api-ref-dotnet-130749682.yaml) |
+| office-developer-ucma-voice-ref-dotnet-130750460 | evidence_only | [office-developer-ucma-voice-ref-dotnet-130750460.md](office-developer-ucma-voice-ref-dotnet-130750460.md) | [office-developer-ucma-voice-ref-dotnet-130750460.yaml](office-developer-ucma-voice-ref-dotnet-130750460.yaml) |
 | office365dsc-185458381 | evidence_only | [office365dsc-185458381.md](office365dsc-185458381.md) | [office365dsc-185458381.yaml](office365dsc-185458381.yaml) |
 | officedocs-exchange-test-pr-de-de-131181198 | evidence_only | [officedocs-exchange-test-pr-de-de-131181198.md](officedocs-exchange-test-pr-de-de-131181198.md) | [officedocs-exchange-test-pr-de-de-131181198.yaml](officedocs-exchange-test-pr-de-de-131181198.yaml) |
 | officedocs-exchange-test-pr-es-es-132021117 | evidence_only | [officedocs-exchange-test-pr-es-es-132021117.md](officedocs-exchange-test-pr-es-es-132021117.md) | [officedocs-exchange-test-pr-es-es-132021117.yaml](officedocs-exchange-test-pr-es-es-132021117.yaml) |

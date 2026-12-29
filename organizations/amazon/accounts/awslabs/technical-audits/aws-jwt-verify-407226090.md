@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-25T20:12:44+00:00
+- Generated: 2026-12-29T09:57:40+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: package.json, tests/cognito/package.json, tests/import-tests/package.json, tests/installation-and-basic-usage/package.json, tests/vite-app/package.json, tests/vite-app/util/package.json
 - Sampled source files: src/index.ts, src/alb-cache.ts, src/alb-verifier.ts, src/assert.ts
 - Git tree state: captured
-- Evidence fingerprint: e71fabe151df260480581c34115f10db6bf328d2d75469d6a914dbbad5fea3a9
+- Evidence fingerprint: e9e93d2886f4ffbfb621803e9f463521f4db3e1ca377686c5460632df6c651e4
 
 ## Unverified / unknown
 

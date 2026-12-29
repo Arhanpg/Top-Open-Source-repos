@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-23T08:59:15+00:00
+- Generated: 2026-12-29T09:52:04+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: tests/requirements.txt, tools/requirements.txt, tools/skill-turn-harness/requirements.txt, fast/project-templates/secops-anonymization-pipeline/source/requirements.txt, modules/cloud-config-container/__need_fixing/squid/docker/Dockerfile, tests/modules/geap_agent_runtime/assets/src/requirements.txt
 - Sampled source files: fast/project-templates/secops-anonymization-pipeline/source/main.py, modules/api-gateway/recipe-multi-region/function/main.py, tools/skill-eval/lib/__init__.py, tools/skill-eval/lib/agent_loop.py
 - Git tree state: captured
-- Evidence fingerprint: 333a7689f328975e99cb56dcd1c1c51e9e91b15447fbac217c8456c6be3c2942
+- Evidence fingerprint: 15381e0ddaf87c05ec3ff9b80d99c629bdb14f4bf8c11352829601688597df34
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-26T23:51:24+00:00
+- Generated: 2026-12-29T10:13:25+00:00
 
 ## Project purpose
 
@@ -62,7 +62,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json
 - Sampled source files: lib/base.js, lib/goog.js, lib/reflect.js, src/com/google/debugging/sourcemap/Base64.java
 - Git tree state: captured
-- Evidence fingerprint: 104e3116618961b356f2ab029441e8eb5384b04730d227a6919f2e8f1239ba24
+- Evidence fingerprint: 3c1321d81c2e5a2db50282ccbccfb38f79f7930c5f767eb43546bc7e49dc40cf
 
 ## Unverified / unknown
 

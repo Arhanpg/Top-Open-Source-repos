@@ -6,7 +6,7 @@
 - Default branch: dotnet/main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-23T09:06:12+00:00
+- Generated: 2026-12-29T10:09:34+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, clang-tools-extra/CMakeLists.txt, clang/CMakeLists.txt, compiler-rt/CMakeLists.txt, libc/CMakeLists.txt, libcxx/CMakeLists.txt
 - Sampled source files: llvm/lib/TableGen/Main.cpp, clang-tools-extra/clang-doc/assets/index.js, libc/utils/hdrgen/hdrgen/main.py, libc/utils/hdrgen/main.py
 - Git tree state: captured
-- Evidence fingerprint: c826510ed10e9d8094855ec65f5d3af9c6ae7be7b3d780980df2b9c546e0130e
+- Evidence fingerprint: 290b7de01111ca1a9a4ce8e46a315c27dcbf3a4cbe5c9110984f20e9a2419e29
 
 ## Unverified / unknown
 

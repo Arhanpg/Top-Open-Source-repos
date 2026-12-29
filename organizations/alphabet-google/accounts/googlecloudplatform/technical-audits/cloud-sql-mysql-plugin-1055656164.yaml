@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-24T09:19:45+00:00'
-evidence_fingerprint: 8cb89de4b4c87f723cebc6e7ed95811c5b8d62dc9ee7ce0c33ca9bda4dfed0d4
+generated_at: '2026-12-29T10:13:32+00:00'
+evidence_fingerprint: d6926aa8afa5d6b34c073c58129a7aeae617905a8f8998bbe20d47bff5810fc6
 repository_metadata:
   company: Alphabet (Google)
   account: GoogleCloudPlatform
@@ -14,17 +14,16 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-19T00:57:27Z'
+  pushed_at: '2026-12-22T00:50:04Z'
   stars: 12
   readme_url: https://github.com/GoogleCloudPlatform/cloud-sql-mysql-plugin/blob/main/README.md
   readme_path: README.md
   readme_sha: 17e86509af37119fcc24abf3725a970126d9a95d
   manifest_paths: []
-  source_files_inspected:
-  - evals/substitute_env.py
+  source_files_inspected: []
   repository_tree:
     status: captured
-    sha: 10d54e6c78f6e57cd21646e882c61973c4de59f9
+    sha: 271d3d8c30fcff5a90bd21852d05e1d583a2fd39
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -42,7 +41,7 @@ analysis:
     databases_and_storage: []
     infrastructure: []
     platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: evals/substitute_env.py'
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
   setup_and_usage:
   - 'Installation & Usage: To start interacting with your database, install the extension for your preferred AI
     agent, then launch the agent and use natural language to ask questions or perform tasks.'
@@ -70,9 +69,5 @@ evidence_sources:
     Python: 674
 - type: Git tree
   status: captured
-  sha: 10d54e6c78f6e57cd21646e882c61973c4de59f9
+  sha: 271d3d8c30fcff5a90bd21852d05e1d583a2fd39
   truncated: false
-- type: source_file
-  path: evals/substitute_env.py
-  blob_sha: 8505fc9a4102a1ceaca55a58980e8686c13fb8e2
-  retrieved: true

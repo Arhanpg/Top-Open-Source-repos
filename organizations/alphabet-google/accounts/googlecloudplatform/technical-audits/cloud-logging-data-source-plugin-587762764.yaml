@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-23T09:21:11+00:00'
-evidence_fingerprint: 1c5ca61aee572ba36c60a2f45592e95e232e34c7298055e96889f629f435a840
+generated_at: '2026-12-29T09:57:16+00:00'
+evidence_fingerprint: b922a023e18ce103f036ca71b10c59b8f9fc77608242f9f6c7425a54ab9d3324
 repository_metadata:
   company: Alphabet (Google)
   account: GoogleCloudPlatform
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-17T22:06:27Z'
+  pushed_at: '2026-12-24T18:24:01Z'
   stars: 24
   readme_url: https://github.com/GoogleCloudPlatform/cloud-logging-data-source-plugin/blob/main/README.md
   readme_path: README.md
-  readme_sha: b3c71071519baf00b19d66e1dd2aa47057518d03
+  readme_sha: 62aa29aac7be566920400b5cbdb39e7478bf0437
   manifest_paths:
   - go.mod
   - package.json
@@ -32,7 +32,7 @@ repository_metadata:
   - pkg/plugin/cloudlogging/client.go
   repository_tree:
     status: captured
-    sha: 26c0f555ffc7dd28755c470a93d8d6bc56f3c7c4
+    sha: 7a47fd1c503491741fdf2d9a35351026385742f3
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -43,8 +43,8 @@ analysis:
   core_features: []
   technology_stack:
     languages:
-    - TypeScript
     - Go
+    - TypeScript
     - JavaScript
     - Dockerfile
     - Shell
@@ -190,15 +190,15 @@ evidence_sources:
 - type: README
   url: https://github.com/GoogleCloudPlatform/cloud-logging-data-source-plugin/blob/main/README.md
   path: README.md
-  blob_sha: b3c71071519baf00b19d66e1dd2aa47057518d03
+  blob_sha: 62aa29aac7be566920400b5cbdb39e7478bf0437
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: 3d4bff9fa0aac531c5f32c4ef151a7598439c0c3
+  blob_sha: 77952eb7d88cd7cc15a2f522a47909a739f923a8
   retrieved: true
 - type: manifest
   path: package.json
-  blob_sha: 2b6ffee55ab4f2998e89fe366d23b4755a20dfa9
+  blob_sha: a93abe705b86ece4e31a9d5b9a24dab9a84cd243
   retrieved: true
 - type: manifest
   path: .config/Dockerfile
@@ -214,14 +214,14 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    TypeScript: 177916
-    Go: 162040
+    Go: 230804
+    TypeScript: 177833
     JavaScript: 5474
     Dockerfile: 3921
     Shell: 388
 - type: Git tree
   status: captured
-  sha: 26c0f555ffc7dd28755c470a93d8d6bc56f3c7c4
+  sha: 7a47fd1c503491741fdf2d9a35351026385742f3
   truncated: false
 - type: source_file
   path: pkg/main.go
@@ -237,5 +237,5 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: pkg/plugin/cloudlogging/client.go
-  blob_sha: 33ab0d8c4d47ad01246886ed18ddb2465a78f0ec
+  blob_sha: bb4ff435ea8a9494e2eaf653fdbd2131449e18de
   retrieved: true

@@ -6,7 +6,7 @@
 - Default branch: mainline
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T08:54:56+00:00
+- Generated: 2026-12-29T10:07:17+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: projects/enable-irsa/src/Dockerfile, projects/enable-irsa/src/requirements.txt
 - Sampled source files: projects/enable-irsa/src/main.py, github-sync.sh, projects/imds/imds.go, projects/imds/update.go
 - Git tree state: captured
-- Evidence fingerprint: cdfe2fa5d8298d0c0c9e75026cb38a0ed7dd6fc8e4c0d6f044ea3dc1c4f7e8ff
+- Evidence fingerprint: 8a40f720cf0f411c31173397e89d5032d72f182f042eb5c1a2eacab371d06616
 
 ## Unverified / unknown
 

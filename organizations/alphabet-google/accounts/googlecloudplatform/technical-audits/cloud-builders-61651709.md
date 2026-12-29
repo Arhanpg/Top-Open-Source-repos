@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T09:26:53+00:00
+- Generated: 2026-12-29T09:48:36+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: bazel/Dockerfile, curl/Dockerfile, dotnet/Dockerfile, gcloud/Dockerfile, gcloud/requirements.txt, gcs-fetcher/Dockerfile
 - Sampled source files: gcs-fetcher/cmd/gcs-fetcher/main.go, gcs-fetcher/cmd/gcs-uploader/main.go, gke-deploy/doc/app/app.py, gke-deploy/doc-gen/main.go
 - Git tree state: captured
-- Evidence fingerprint: 91a5ebbe4e133f41404b5b83205f7682261068bc36935a83947f7d7243535471
+- Evidence fingerprint: 5521b0b5b5bd3cacd0babfa78ffbae05daf02401ae0355dba5764feb30317549
 
 ## Unverified / unknown
 

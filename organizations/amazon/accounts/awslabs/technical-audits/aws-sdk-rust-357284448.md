@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-26T19:01:37+00:00
+- Generated: 2026-12-29T10:01:12+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: sdk
 - Manifests: Cargo.toml, sdk/abusesignal/Cargo.toml, sdk/accessanalyzer/Cargo.toml, sdk/account/Cargo.toml, sdk/accountaccess/Cargo.toml, sdk/accountaccessruntime/Cargo.toml
 - Sampled source files: sdk/abusesignal/src/lib.rs, sdk/accessanalyzer/src/lib.rs, sdk/account/src/lib.rs, sdk/accountaccess/src/lib.rs
 - Git tree state: captured
-- Evidence fingerprint: 9e4ebb4e676ce36113597c2acc50231c9cd40d3def827ee57245f4aceafa49fd
+- Evidence fingerprint: d67574a41aba86824638809eab2f500321fc456ce2bd4f4a7e2c9ce8426a465a
 
 ## Unverified / unknown
 

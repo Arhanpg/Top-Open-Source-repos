@@ -1,10 +1,10 @@
 # Technical audits — google
 
-Updated: 2026-12-29T00:21:16+00:00
+Updated: 2026-12-29T10:15:13+00:00
 
 ## Status counts
 
-- evidence_only: 536
+- evidence_only: 538
 - insufficient_evidence: 13
 - manual_reviewed: 8
 
@@ -428,6 +428,7 @@ Updated: 2026-12-29T00:21:16+00:00
 | charted-22396761 | evidence_only | [charted-22396761.md](charted-22396761.md) | [charted-22396761.yaml](charted-22396761.yaml) |
 | chartjs-dart-46298225 | evidence_only | [chartjs-dart-46298225.md](chartjs-dart-46298225.md) | [chartjs-dart-46298225.yaml](chartjs-dart-46298225.yaml) |
 | charts-124510032 | evidence_only | [charts-124510032.md](charts-124510032.md) | [charts-124510032.yaml](charts-124510032.yaml) |
+| chasm-1463433674 | evidence_only | [chasm-1463433674.md](chasm-1463433674.md) | [chasm-1463433674.yaml](chasm-1463433674.yaml) |
 | chat-enhanced-630700116 | evidence_only | [chat-enhanced-630700116.md](chat-enhanced-630700116.md) | [chat-enhanced-630700116.yaml](chat-enhanced-630700116.yaml) |
 | chatbase-dotnet-100193473 | evidence_only | [chatbase-dotnet-100193473.md](chatbase-dotnet-100193473.md) | [chatbase-dotnet-100193473.yaml](chatbase-dotnet-100193473.yaml) |
 | chatbase-node-90279413 | evidence_only | [chatbase-node-90279413.md](chatbase-node-90279413.md) | [chatbase-node-90279413.yaml](chatbase-node-90279413.yaml) |
@@ -475,6 +476,7 @@ Updated: 2026-12-29T00:21:16+00:00
 | closure-library-12169108 | evidence_only | [closure-library-12169108.md](closure-library-12169108.md) | [closure-library-12169108.yaml](closure-library-12169108.yaml) |
 | closure-linter-37577146 | evidence_only | [closure-linter-37577146.md](closure-linter-37577146.md) | [closure-linter-37577146.yaml](closure-linter-37577146.yaml) |
 | closure-net-751624325 | evidence_only | [closure-net-751624325.md](closure-net-751624325.md) | [closure-net-751624325.yaml](closure-net-751624325.yaml) |
+| closure-soundness-1490530641 | evidence_only | [closure-soundness-1490530641.md](closure-soundness-1490530641.md) | [closure-soundness-1490530641.yaml](closure-soundness-1490530641.yaml) |
 | closure-stylesheets-19253501 | evidence_only | [closure-stylesheets-19253501.md](closure-stylesheets-19253501.md) | [closure-stylesheets-19253501.yaml](closure-stylesheets-19253501.yaml) |
 | closure-templates-18845068 | evidence_only | [closure-templates-18845068.md](closure-templates-18845068.md) | [closure-templates-18845068.yaml](closure-templates-18845068.yaml) |
 | cloud-analytics-ts-244723789 | evidence_only | [cloud-analytics-ts-244723789.md](cloud-analytics-ts-244723789.md) | [cloud-analytics-ts-244723789.yaml](cloud-analytics-ts-244723789.yaml) |

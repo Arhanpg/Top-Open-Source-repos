@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-12T03:07:28+00:00
+- Generated: 2026-12-29T09:58:36+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: samples/custom-model-serving/Dockerfile, samples/datasphere-reader/pyproject.toml, samples/fde-a2a-minimal/Dockerfile, samples/fde-a2a-minimal/pyproject.toml, samples/hana-retrieval-agent/Dockerfile, samples/hana-retrieval-agent/pyproject.toml
 - Sampled source files: samples/fde-a2a-minimal/app/__main__.py, samples/hana-retrieval-agent/src/hana_retrieval/__main__.py, samples/production-order-agent/src/production_order_agent/__main__.py, samples/fde-a2a-minimal/app/__init__.py
 - Git tree state: captured
-- Evidence fingerprint: 74ad35c99efac63af7beb1cdb5e562a010b7d0c8e8e9b7921c6d5354ea5cf805
+- Evidence fingerprint: cf40dbe4f7dbe7724161302f03f3d1950ad842e650f686dcdea9733b41ea1404
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-23T08:58:03+00:00
+- Generated: 2026-12-29T09:49:16+00:00
 
 ## Project purpose
 
@@ -24,7 +24,7 @@ No separately supported feature list extracted.
 
 - Languages: TypeScript, JavaScript
 - Frameworks/libraries: Unknown / not established
-- Dependency names: @azure/abort-controller, @azure/connectors, @azure/core-auth, @azure/core-paging, @azure/core-rest-pipeline, @azure/core-tracing, @azure/identity, @azure/logger, @types/jest, @types/node, eslint, jest, markdownlint-cli2, ts-jest, tslib, tsx, typedoc, typescript, typescript-eslint
+- Dependency names: @azure/abort-controller, @azure/connectors, @azure/core-auth, @azure/core-paging, @azure/core-rest-pipeline, @azure/core-tracing, @azure/identity, @azure/logger, @types/jest, @types/node, @typescript/native, eslint, jest, markdownlint-cli2, ts-jest, tslib, tsx, typedoc, typescript, typescript-eslint
 - Build/package tools: npm-compatible manifest
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, samples/package.json, samples/cjs/javascript/package.json, samples/cjs/typescript/package.json, samples/esm/javascript/package.json, samples/esm/typescript/package.json
 - Sampled source files: src/azureConnectors/index.ts, src/azureConnectors/authentication.ts, src/azureConnectors/clientBase.ts, src/azureConnectors/connectorError.ts
 - Git tree state: captured
-- Evidence fingerprint: a8bb3c44e74061e997769f0d0a2b165068ff8f27b9ffab28fd74c3d9b17bebf5
+- Evidence fingerprint: 19cfcb37e92e63296a66a7e86a513dcfeb50d938e2fdb88b7ec438c0698e95fd
 
 ## Unverified / unknown
 

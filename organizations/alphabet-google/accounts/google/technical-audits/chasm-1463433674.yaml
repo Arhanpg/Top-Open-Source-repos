@@ -1,0 +1,135 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T10:10:13+00:00'
+evidence_fingerprint: fd4ff74a78bc473f062ab6c9e8951355023fd3da2b723a56b536a3906029c67c
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/chasm
+  repository_id: 1463433674
+  url: https://github.com/google/chasm
+  description: Declarative finite state machine spec and framework for Expect-like automation of network devices,
+    serial consoles, and interactive CLIs, providing transport-agnostic execution, data injection and harvesting,
+    full history, error handling, and more.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-23T06:03:12Z'
+  stars: 41
+  readme_url: https://github.com/google/chasm/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 626d6d529ca9bf1cf3cf43768c68c753dbe09b9c
+  manifest_paths:
+  - go/go.mod
+  - python/pyproject.toml
+  - typescript/package.json
+  source_files_inspected:
+  - go/cmd/chasm/main.go
+  - python/src/chasm/__main__.py
+  - python/src/chasm/cli.py
+  - typescript/src/index.ts
+  repository_tree:
+    status: captured
+    sha: 7bab6629efcdc9cf13edec932a53591254ec7c9b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Chasm is a transport-agnostic, declarative finite state machine (FSM) engine designed to automate text-based
+    command-line interface (CLI) interactions over network elements, terminal shells, and remote consoles.
+  why_used: Declarative finite state machine spec and framework for Expect-like automation of network devices, serial
+    consoles, and interactive CLIs, providing transport-agnostic execution, data injection and harvesting, full
+    history, error handling, and more.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Python
+    - TypeScript
+    - CSS
+    - HTML
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/node'
+    - PyYAML
+    - github.com/cbroglie/mustache
+    - github.com/creack/goselect
+    - github.com/creack/pty
+    - github.com/google/go-cmp
+    - github.com/inconshreveable/mousetrap
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - go.bug.st/serial
+    - go.yaml.in/yaml/v3
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/term
+    - google.golang.org/protobuf
+    - protobuf
+    - pyserial
+    - pystache
+    - typescript
+    build_and_package_tools:
+    - Go module manifest
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: go/cmd/chasm/main.go,
+    python/src/chasm/__main__.py, python/src/chasm/cli.py, typescript/src/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/chasm/blob/main/README.md
+  path: README.md
+  blob_sha: 626d6d529ca9bf1cf3cf43768c68c753dbe09b9c
+  retrieved: true
+- type: manifest
+  path: go/go.mod
+  blob_sha: 9095116c5005df158106503a7af184b229bffcc8
+  retrieved: true
+- type: manifest
+  path: python/pyproject.toml
+  blob_sha: fa5dfeabfc67a3e01da1f405aee0ae03abd2e215
+  retrieved: true
+- type: manifest
+  path: typescript/package.json
+  blob_sha: ecb7a8eabbe027c169d560cb2f38b72e67d87c04
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 316068
+    Python: 278048
+    TypeScript: 190166
+    CSS: 14050
+    HTML: 9164
+    JavaScript: 1763
+- type: Git tree
+  status: captured
+  sha: 7bab6629efcdc9cf13edec932a53591254ec7c9b
+  truncated: false
+- type: source_file
+  path: go/cmd/chasm/main.go
+  blob_sha: 1617b5ad900df6c88a95284af316d53f7a34cbe1
+  retrieved: true
+- type: source_file
+  path: python/src/chasm/__main__.py
+  blob_sha: 7925288543ef96236ebb8b3883498c279d4e3657
+  retrieved: true
+- type: source_file
+  path: python/src/chasm/cli.py
+  blob_sha: 5bb10d8b5d4fa7314c3fa81c3f88a2a310bbfe58
+  retrieved: true
+- type: source_file
+  path: typescript/src/index.ts
+  blob_sha: bcffc71381ab35da7922c8618344d269b11436df
+  retrieved: true

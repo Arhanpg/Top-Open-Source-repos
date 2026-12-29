@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T20:34:20+00:00
+- Generated: 2026-12-29T09:50:20+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: managed-connectivity/kc-connector/pyproject.toml, managed-connectivity/sample-custom-connector/Dockerfile, managed-connectivity/sample-custom-connector/requirements.txt, managed-connectivity/community-contributed-connectors/aws-glue-connector/Dockerfile, managed-connectivity/community-contributed-connectors/aws-glue-connector/requirements.txt, managed-connectivity/community-contributed-connectors/databricks-connector/Dockerfile
 - Sampled source files: managed-connectivity/kc-connector/kc_connector/core/cli.py, clouddq-migration/main.py, datascan/bulk-creation-scripts/dataquality/main.py, datascan/bulk-creation-scripts/main.py
 - Git tree state: captured
-- Evidence fingerprint: 2ea6f2d5df02c3cd01b651e2bd47437f61782bfacd91ae0b53b7f60606e06ce8
+- Evidence fingerprint: bd3cd30e4c90bd487916711ad0d6849ccf638af0247d3582be4ff3c2ffc441d4
 
 ## Unverified / unknown
 

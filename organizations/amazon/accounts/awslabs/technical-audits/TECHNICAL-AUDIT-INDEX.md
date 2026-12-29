@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-29T00:21:11+00:00
+Updated: 2026-12-29T10:15:36+00:00
 
 ## Status counts
 
-- evidence_only: 507
+- evidence_only: 512
 
 ## Repository dossiers
 
@@ -485,6 +485,11 @@ Updated: 2026-12-29T00:21:11+00:00
 | aws-transit-vpc-63368719 | evidence_only | [aws-transit-vpc-63368719.md](aws-transit-vpc-63368719.md) | [aws-transit-vpc-63368719.yaml](aws-transit-vpc-63368719.yaml) |
 | aws-trusted-advisor-explorer-253882573 | evidence_only | [aws-trusted-advisor-explorer-253882573.md](aws-trusted-advisor-explorer-253882573.md) | [aws-trusted-advisor-explorer-253882573.yaml](aws-trusted-advisor-explorer-253882573.yaml) |
 | aws-verification-model-for-libcrypto-290330746 | evidence_only | [aws-verification-model-for-libcrypto-290330746.md](aws-verification-model-for-libcrypto-290330746.md) | [aws-verification-model-for-libcrypto-290330746.yaml](aws-verification-model-for-libcrypto-290330746.yaml) |
+| aws-verified-access-poc-terraform-826433109 | evidence_only | [aws-verified-access-poc-terraform-826433109.md](aws-verified-access-poc-terraform-826433109.md) | [aws-verified-access-poc-terraform-826433109.yaml](aws-verified-access-poc-terraform-826433109.yaml) |
+| aws-video-transcriber-169293077 | evidence_only | [aws-video-transcriber-169293077.md](aws-video-transcriber-169293077.md) | [aws-video-transcriber-169293077.yaml](aws-video-transcriber-169293077.yaml) |
+| aws-virtual-application-management-399564882 | evidence_only | [aws-virtual-application-management-399564882.md](aws-virtual-application-management-399564882.md) | [aws-virtual-application-management-399564882.yaml](aws-virtual-application-management-399564882.yaml) |
+| aws-virtual-gpu-device-plugin-243640618 | evidence_only | [aws-virtual-gpu-device-plugin-243640618.md](aws-virtual-gpu-device-plugin-243640618.md) | [aws-virtual-gpu-device-plugin-243640618.yaml](aws-virtual-gpu-device-plugin-243640618.yaml) |
+| aws-virtual-kubelet-473703715 | evidence_only | [aws-virtual-kubelet-473703715.md](aws-virtual-kubelet-473703715.md) | [aws-virtual-kubelet-473703715.yaml](aws-virtual-kubelet-473703715.yaml) |
 | awscodepipeline-jenkins-awscodedeploy-windows-38643531 | evidence_only | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.md](awscodepipeline-jenkins-awscodedeploy-windows-38643531.md) | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml](awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml) |
 | chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204 | evidence_only | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md) | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml) |
 | clear-1200842024 | evidence_only | [clear-1200842024.md](clear-1200842024.md) | [clear-1200842024.yaml](clear-1200842024.yaml) |

@@ -1,0 +1,169 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T10:06:53+00:00'
+evidence_fingerprint: 9a56e2bd76a966f7786947bb1f99dacc58f47b2bc6cffbef68a82956ade7f7dd
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/easy-extension-framework
+  repository_id: 623996605
+  url: https://github.com/SAP/easy-extension-framework
+  description: Lightweight Framework to create Runtime Add-ons for SAP Commerce Cloud.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T12:37:50Z'
+  stars: 2
+  readme_url: https://github.com/SAP/easy-extension-framework/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5dca5e21989cc18ac3b3b4da8b45e153ea83d489
+  manifest_paths:
+  - requirements.txt
+  - easycore/hac/resources/package.json
+  - installer/recipes/cx-easy/build.gradle
+  source_files_inspected:
+  - easycore/hac/resources/src/app/components/index.ts
+  - easycore/hac/resources/src/app/constants/index.ts
+  - easycore/hac/resources/src/app/i18n/index.ts
+  - easycore/hac/resources/src/app/models/index.ts
+  repository_tree:
+    status: captured
+    sha: e070b1dcac78200780ab3127aadb6177e2224220
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Easy Extension Framework** is a cutting-edge, lightweight framework designed specifically for creating
+    runtime extensions for SAP Commerce Cloud.'
+  why_used: Lightweight Framework to create Runtime Add-ons for SAP Commerce Cloud.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - HTML
+    - TypeScript
+    - Groovy
+    - JavaScript
+    - CSS
+    - SCSS
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - '@analogjs/vite-plugin-angular'
+    - '@analogjs/vitest-angular'
+    - '@angular-devkit/build-angular'
+    - '@angular/cli'
+    - '@angular/common'
+    - '@angular/compiler'
+    - '@angular/compiler-cli'
+    - '@angular/core'
+    - '@angular/elements'
+    - '@angular/forms'
+    - '@angular/platform-browser'
+    - '@angular/platform-browser-dynamic'
+    - '@eslint/js'
+    - '@json-editor/json-editor'
+    - '@playwright/test'
+    - '@testing-library/jest-dom'
+    - '@ui5/webcomponents'
+    - '@ui5/webcomponents-fiori'
+    - '@ui5/webcomponents-icons'
+    - '@vitest/ui'
+    - autoprefixer
+    - concurrently
+    - eslint
+    - globals
+    - jsdom
+    - mike
+    - mkdocs-material
+    - mkdocs-minify-plugin
+    - msw
+    - postcss
+    - postcss-cli
+    - postcss-scss
+    - prettier
+    - rxjs
+    - sass
+    - stylelint
+    - stylelint-config-standard
+    - tslib
+    - typescript
+    - vite
+    - vitest
+    - zone.js
+    build_and_package_tools:
+    - Gradle build file
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: easycore/hac/resources/src/app/components/index.ts,
+    easycore/hac/resources/src/app/constants/index.ts, easycore/hac/resources/src/app/i18n/index.ts, easycore/hac/resources/src/app/models/index.ts'
+  setup_and_usage:
+  - 'Getting started: **Easy** repository contains the following building blocks:'
+  - 'Getting started: * Easy Core - Develop *Easy Extension* and deploy with “One-Click” installation button on
+    SAP Commerce Cloud'
+  - 'Getting started: * Easy REST - Expose Commerce API at runtime'
+  - 'Getting started: * Easy Type - Extend Type System at runtime'
+  - 'Getting started: * Easy Backoffice - Change Backoffice configuration at runtime'
+  - 'Getting started: If you are new to Easy, we highly recommend starting your journey by exploring the comprehensive
+    Easy Core documentation.'
+  - 'Getting started: Once you have gained a solid understanding of Easy''s concepts and principles, the next step
+    is to install Easy and deploy your first extension, the demo Easy extension from our sample repository located
+    at https://github.tools.sap/cx-boosters/easy-extension-samples.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/easy-extension-framework/blob/main/README.md
+  path: README.md
+  blob_sha: 5dca5e21989cc18ac3b3b4da8b45e153ea83d489
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: bf97f6f5ec144d510076afd3a01a3c7eb9b88d32
+  retrieved: true
+- type: manifest
+  path: easycore/hac/resources/package.json
+  blob_sha: 1a588ab1f928b23f587a7bdc57215c1b68c6dc52
+  retrieved: true
+- type: manifest
+  path: installer/recipes/cx-easy/build.gradle
+  blob_sha: 969a088ce71de1dccfc062e2dbf63d5f86aadabb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 1731990
+    HTML: 1389005
+    TypeScript: 313930
+    Groovy: 56619
+    JavaScript: 53060
+    CSS: 16665
+    SCSS: 13121
+    Python: 599
+- type: Git tree
+  status: captured
+  sha: e070b1dcac78200780ab3127aadb6177e2224220
+  truncated: false
+- type: source_file
+  path: easycore/hac/resources/src/app/components/index.ts
+  blob_sha: b77f46d8de751dbb0b3751b88125df296dec4d41
+  retrieved: true
+- type: source_file
+  path: easycore/hac/resources/src/app/constants/index.ts
+  blob_sha: cb8741db579c8c96dd62b12929677f1b495deb78
+  retrieved: true
+- type: source_file
+  path: easycore/hac/resources/src/app/i18n/index.ts
+  blob_sha: 49d986a01940785500bfe6ad2273196746b2c374
+  retrieved: true
+- type: source_file
+  path: easycore/hac/resources/src/app/models/index.ts
+  blob_sha: ed0fdd6b7a2f8fd15f0e9273cdb15f230e392a81
+  retrieved: true

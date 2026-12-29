@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-26T23:52:04+00:00
+- Generated: 2026-12-29T10:14:12+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: Terraform/WORKSPACES/export.sh, Terraform/WORKSPACES/export_cp.sh, Terraform/WORKSPACES/export_wl.sh
 - Git tree state: captured
-- Evidence fingerprint: 9b0256d0d80c3739436e75b0b457b1513aca36b0d52410da60fc94fac64acca9
+- Evidence fingerprint: 89a965d4f992251b3faf3c5710a4565957bd9155cec320869c4992c41799cbd5
 
 ## Unverified / unknown
 

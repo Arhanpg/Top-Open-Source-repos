@@ -6,7 +6,7 @@
 - Default branch: dev
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T09:24:18+00:00
+- Generated: 2026-12-29T09:56:44+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: core/pom.xml, user_tools/pyproject.toml
 - Sampled source files: core/src/main/scala/com/nvidia/spark/rapids/SparkRapidsBuildInfoEvent.scala, core/src/main/scala/com/nvidia/spark/rapids/ThreadFactoryBuilder.scala, core/src/main/scala/com/nvidia/spark/rapids/tool/analysis/AggRawMetricsResult.scala, core/src/main/scala/com/nvidia/spark/rapids/tool/analysis/AppAnalysisBase.scala
 - Git tree state: captured
-- Evidence fingerprint: 0fa7a35a2dc0524615635ada199be723ba0de0ebc35c2abf56f914fb2342c3d4
+- Evidence fingerprint: 759bdaded25c242a353808c0dad7f218b1796309d639b490c975ad7839859d8a
 
 ## Unverified / unknown
 

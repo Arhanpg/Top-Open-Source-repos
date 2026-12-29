@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T20:36:44+00:00
+- Generated: 2026-12-29T10:00:52+00:00
 
 ## Project purpose
 
@@ -62,7 +62,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: con
 - Manifests: pom.xml, conformance-tests-otel/pom.xml, conformance-tests-telemetry/pom.xml, conformance-tests/pom.xml, coverage-report/pom.xml, examples/pom.xml
 - Sampled source files: conformance-tests-otel/src/main/java/software/amazon/lambda/durable/conformance/otel/Otel10WaitForCallback.java, conformance-tests-otel/src/main/java/software/amazon/lambda/durable/conformance/otel/Otel11ChainedInvoke.java, conformance-tests-otel/src/main/java/software/amazon/lambda/durable/conformance/otel/Otel11InvokeTarget.java, conformance-tests-otel/src/main/java/software/amazon/lambda/durable/conformance/otel/Otel12ChildContextFailure.java
 - Git tree state: captured
-- Evidence fingerprint: b9fcb20e3fabf1a344afa23e30d9374544a521ea3e6e84a7b6aef92680de59c3
+- Evidence fingerprint: 86835c01703c9a0be2c99c5fba8e26915e6fb7611cfbf0cd42ab0abb0a446449
 
 ## Unverified / unknown
 

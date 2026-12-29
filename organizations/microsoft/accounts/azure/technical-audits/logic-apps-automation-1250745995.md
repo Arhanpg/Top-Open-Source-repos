@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-25T09:35:48+00:00
+- Generated: 2026-12-29T09:59:40+00:00
 
 ## Project purpose
 
@@ -51,7 +51,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: docs-site/package.json
 - Sampled source files: docs-site/src/content.config.ts, docs-site/scripts/validate_docs_site.py
 - Git tree state: captured
-- Evidence fingerprint: 5bdfd7aa70557da124673fc6b15bb358712ddd15f4ba2f339b7b184674e6d425
+- Evidence fingerprint: a31836e6824efbd3b2f304021ebd6a050d1270e40ef5f866df32a6c7bac95032
 
 ## Unverified / unknown
 
