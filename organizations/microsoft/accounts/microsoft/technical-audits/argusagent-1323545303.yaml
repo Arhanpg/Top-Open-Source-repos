@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-22T09:37:17+00:00'
-evidence_fingerprint: ff14d792e62ca8ca5637192f9f6802e18cd42cd24a39edda85ec773379f333e6
+generated_at: '2026-12-29T00:08:58+00:00'
+evidence_fingerprint: 5cd799459e4084270c0ad5f29613b9ff49154d441af12f1e4e73cfc441d7eb27
 repository_metadata:
   company: Microsoft
   account: microsoft
@@ -14,26 +14,26 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-19T09:24:46Z'
-  stars: 161
+  pushed_at: '2026-12-23T06:03:04Z'
+  stars: 163
   readme_url: https://github.com/microsoft/ArgusAgent/blob/main/README.md
   readme_path: README.md
-  readme_sha: 89523b036ac53bde04ee2f2528a1b4b2aade0591
+  readme_sha: 27bbe65e6cf287611decd302e204c22bf0d4f9f4
   manifest_paths:
-  - package.json
-  - desktop-tauri/package.json
+  - pyproject.toml
+  - desktop/package.json
   - technical_report/Makefile
-  - desktop-tauri/src-tauri/Cargo.toml
+  - argus_skill/tools/setup.py
   - frontend/core/package.json
-  - frontend/web/package.json
+  - frontend/tui/package.json
   source_files_inspected:
-  - desktop-tauri/src-tauri/src/lib.rs
-  - desktop-tauri/src-tauri/src/main.rs
-  - frontend/core/src/eventRender/index.ts
-  - packages/contracts/src/index.ts
+  - desktop/src/main/index.ts
+  - desktop/src/preload/index.ts
+  - frontend/core/src/index.ts
+  - argus_skill/__main__.py
   repository_tree:
     status: captured
-    sha: 6d2120056b670d6b43a301b61bda5dd1b5988988
+    sha: 823aab8b162ffe9f1bd6b00be5ed7c0bcddfe99a
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -55,71 +55,61 @@ analysis:
     - Makefile
     frameworks_and_libraries: []
     dependencies:
-    - '@fontsource-variable/geist'
-    - '@fontsource-variable/geist-mono'
-    - '@playwright/test'
-    - '@tanstack/react-query'
-    - '@tauri-apps/api'
-    - '@tauri-apps/cli'
+    - '@types/adm-zip'
     - '@types/node'
     - '@types/react'
-    - '@types/react-dom'
-    - '@types/react-test-renderer'
-    - '@types/three'
-    - '@vitejs/plugin-react'
-    - '@xyflow/react'
-    - anyhow
-    - autoprefixer
-    - base64
-    - chrono
+    - '@types/ws'
+    - PyYAML
+    - adm-zip
+    - ansi-escapes
+    - electron
+    - electron-builder
+    - electron-log
+    - electron-vite
     - esbuild
-    - katex
-    - lucide-react
-    - micromark-core-commonmark
-    - micromark-util-character
-    - micromark-util-types
-    - pdfjs-dist
-    - postcss
-    - qrcode.react
-    - rand
+    - fastapi
+    - ink
+    - jsonschema
+    - mcp
+    - portalocker
+    - pydantic-settings
+    - pypdf
+    - python-multipart
     - react
-    - react-dom
-    - react-markdown
-    - react-test-renderer
-    - rehype-katex
-    - remark-gfm
-    - remark-math-extended
-    - reqwest
-    - rfd
-    - semver
-    - serde
-    - serde_json
-    - tailwindcss
-    - tauri
-    - tauri-build
-    - tauri-plugin-notification
-    - tauri-plugin-single-instance
-    - tauri-plugin-updater
-    - tempfile
-    - three
-    - tokio
+    - react-devtools-core
+    - rich
+    - string-width
     - tsx
     - typescript
-    - urdf-loader
-    - url
+    - tzdata
+    - uvicorn
     - vite
-    - vitest
-    - zip
+    - websockets
+    - ws
     build_and_package_tools:
-    - Cargo manifest
     - npm-compatible manifest
+    - Python project manifest
     runtimes: []
     databases_and_storage: []
     infrastructure: []
     platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: desktop-tauri/src-tauri/src/lib.rs,
-    desktop-tauri/src-tauri/src/main.rs, frontend/core/src/eventRender/index.ts, packages/contracts/src/index.ts'
-  setup_and_usage: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: desktop/src/main/index.ts,
+    desktop/src/preload/index.ts, frontend/core/src/index.ts, argus_skill/__main__.py'
+  setup_and_usage:
+  - 'Recommended: Agent-assisted installation: Send this prompt to an already installed Code Agent:'
+  - 'Recommended: Agent-assisted installation: Read https://github.com/lbx154/Argus/blob/main/docs/agent-install.md
+    and install'
+  - 'Recommended: Agent-assisted installation: Argus using the section for this operating system. Prefer the Agent
+    CLI running'
+  - 'Recommended: Agent-assisted installation: this conversation as the Argus backend. Do not create a venv on Windows
+    or'
+  - 'Recommended: Agent-assisted installation: macOS; keep the documented venv on Linux. Run setup through its real
+    Agent-turn'
+  - 'Recommended: Agent-assisted installation: smoke test, then run argus doctor --deep --advisor auto. Before account
+    login,'
+  - 'Recommended: Agent-assisted installation: sudo, or global configuration changes, explain why and wait for approval.
+    Never'
+  - 'Recommended: Agent-assisted installation: ask me to paste a password, token, or API key into the conversation.'
   limitations: []
   unknowns:
   - Semantic feature and architecture interpretation is pending.
@@ -129,39 +119,39 @@ evidence_sources:
 - type: README
   url: https://github.com/microsoft/ArgusAgent/blob/main/README.md
   path: README.md
-  blob_sha: 89523b036ac53bde04ee2f2528a1b4b2aade0591
+  blob_sha: 27bbe65e6cf287611decd302e204c22bf0d4f9f4
   retrieved: true
 - type: manifest
-  path: package.json
-  blob_sha: 9c231a61f7878d36babd6cd9d44c41225a6094c9
+  path: pyproject.toml
+  blob_sha: b4b19939627ad3da2e76fd2615e2700efce46839
   retrieved: true
 - type: manifest
-  path: desktop-tauri/package.json
-  blob_sha: 3ae0049b3b96b2126a2870b2f8c50c8a3b5e1975
+  path: desktop/package.json
+  blob_sha: 432660ad674185e1ac750c4df02b6a1ad8b5be04
   retrieved: true
 - type: manifest
   path: technical_report/Makefile
   blob_sha: 2e28fd4b65ed858186c8b4270541e3b91b695023
   retrieved: true
 - type: manifest
-  path: desktop-tauri/src-tauri/Cargo.toml
-  blob_sha: 1179fc9df920eb6b571a80cee7bcba52fc0ac84e
+  path: argus_skill/tools/setup.py
+  blob_sha: eadd5626c69429b73cca9f95a343bba76e5b963f
   retrieved: true
 - type: manifest
   path: frontend/core/package.json
-  blob_sha: adfc4ba372374b05d9d5485c878d8cfd7090ecbe
+  blob_sha: c9e7215d9e6661cb406ec24995cff1124cf8610b
   retrieved: true
 - type: manifest
-  path: frontend/web/package.json
-  blob_sha: 2922dec09e480f368ee9ea84e0e94a456df56a3a
+  path: frontend/tui/package.json
+  blob_sha: 96e0cae822293689cdd737b676f5cecf1d687b59
   retrieved: true
 - type: GitHub Languages API
   values:
-    TypeScript: 3170166
+    TypeScript: 3214936
     Python: 1115932
     TeX: 301471
     CSS: 221862
-    Rust: 163061
+    Rust: 163571
     JavaScript: 86791
     HTML: 65993
     NSIS: 27644
@@ -170,21 +160,21 @@ evidence_sources:
     Makefile: 833
 - type: Git tree
   status: captured
-  sha: 6d2120056b670d6b43a301b61bda5dd1b5988988
+  sha: 823aab8b162ffe9f1bd6b00be5ed7c0bcddfe99a
   truncated: false
 - type: source_file
-  path: desktop-tauri/src-tauri/src/lib.rs
-  blob_sha: add794b1a1ed2c0ca3a94d88862cca180fae08c8
+  path: desktop/src/main/index.ts
+  blob_sha: e44a65bf487c0fa0394468949fc5b6bbfd0af9f3
   retrieved: true
 - type: source_file
-  path: desktop-tauri/src-tauri/src/main.rs
-  blob_sha: 1bd0b3cab9856c87d9d5d5af87e22cc3abf2b44e
+  path: desktop/src/preload/index.ts
+  blob_sha: 160138363d334e8152673fff0a8d74c76736b97d
   retrieved: true
 - type: source_file
-  path: frontend/core/src/eventRender/index.ts
-  blob_sha: d60af8b4d296b5687bc44cc07cd514cafff536bb
+  path: frontend/core/src/index.ts
+  blob_sha: d931dcbd66150e28289a0d505e7fd83f2b31c3ad
   retrieved: true
 - type: source_file
-  path: packages/contracts/src/index.ts
-  blob_sha: 181362e16f90629423b02a95a40a97575eb6eac0
+  path: argus_skill/__main__.py
+  blob_sha: d86c6691d93a3895ee8c8cf7ce5754d0e6b87538
   retrieved: true

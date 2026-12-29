@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T22:26:53+00:00
+- Generated: 2026-12-29T00:03:37+00:00
 
 ## Project purpose
 
@@ -22,9 +22,9 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Jinja, JavaScript, Python, CSS
+- Languages: Jinja, JavaScript, Python, CSS, MDX
 - Frameworks/libraries: Unknown / not established
-- Dependency names: @docusaurus/core, @docusaurus/preset-classic, @docusaurus/theme-mermaid, @mdx-js/react, @mermaid-js/layout-elk, Jinja2, PyYAML, clsx, prism-react-renderer, react, react-dom
+- Dependency names: @docusaurus/core, @docusaurus/preset-classic, @docusaurus/theme-mermaid, @mdx-js/react, @mermaid-js/layout-elk, Jinja2, PyYAML, clsx, markdown-it-py, mdit-py-plugins, prism-react-renderer, react, react-dom
 - Build/package tools: npm-compatible manifest, pip requirements file
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: requirements.txt, site/package.json
 - Sampled source files: site/src/components/ConfigBuilder/index.js, site/src/components/WrapperSwitcher/index.js, site/src/pages/index.js, site/src/clientModules/hashScroll.js
 - Git tree state: captured
-- Evidence fingerprint: 6608803a3c8adf194bbb7f54a9b4ad03651ecf59162b986c1baab836d81d5d15
+- Evidence fingerprint: 5da9c79b9ece459b25ce159fa4088beb6a08f1bdce731e3d97c1847d530efad9
 
 ## Unverified / unknown
 

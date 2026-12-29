@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T00:12:09+00:00'
+evidence_fingerprint: 5baee097ca5199b5e2411482df43f808567a1928c75f29f4f589c6ab01320595
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-ecs-dotnet-app-graviton
+  repository_id: 381314761
+  url: https://github.com/aws-samples/amazon-ecs-dotnet-app-graviton
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-09-30T10:52:57Z'
+  stars: 1
+  readme_url: https://github.com/aws-samples/amazon-ecs-dotnet-app-graviton/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 68eeb798924d4816d5bed89b583f3bbd0aea36b2
+  manifest_paths:
+  - Makefile
+  - requirements.txt
+  source_files_inspected:
+  - app/Attribute/EnforceChangePasswordAttribute.cs
+  - app/Controllers/AccountController.cs
+  - app/Controllers/HomeController.cs
+  - app/Data/AppRoleStore.cs
+  repository_tree:
+    status: captured
+    sha: 046c37bd88cd3c60fce4794839dad5fec316cf52
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains a sample application code, used in demonstrating the step-by-step guide to deploy
+    a .NET Application on Amazon ECS powered by Graviton2 based EC2 Instances.
+  why_used: This repository contains a sample application code, used in demonstrating the step-by-step guide to
+    deploy a .NET Application on Amazon ECS powered by Graviton2 based EC2 Instances.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - HTML
+    - Makefile
+    - CSS
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - awscli
+    - boto3
+    - bump2version
+    - cfn_lint
+    - pre-commit
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/Attribute/EnforceChangePasswordAttribute.cs,
+    app/Controllers/AccountController.cs, app/Controllers/HomeController.cs, app/Data/AppRoleStore.cs'
+  setup_and_usage:
+  - 'Code Usage: This is a sample application, only to be used for demonstration of deploying a .NET application
+    on Graviton2 instances behind Amazon ECS.'
+  - 'Code Usage: The getting started guide instructions will illustrate how to clone this repository into a Cloud9
+    environment, and create a Docker image, for deployment into ECS.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-ecs-dotnet-app-graviton/blob/main/README.md
+  path: README.md
+  blob_sha: 68eeb798924d4816d5bed89b583f3bbd0aea36b2
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 885114d7a0b1c91de778eb4162c1f59ee84a1d95
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: d4e2acee3fec3407fc1ff0291bdd663e614f134d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 39476
+    HTML: 15108
+    Makefile: 3059
+    CSS: 1346
+    JavaScript: 226
+- type: Git tree
+  status: captured
+  sha: 046c37bd88cd3c60fce4794839dad5fec316cf52
+  truncated: false
+- type: source_file
+  path: app/Attribute/EnforceChangePasswordAttribute.cs
+  blob_sha: 6ae915a0b35c3f096b2451a817d0e8bd3d3b9d96
+  retrieved: true
+- type: source_file
+  path: app/Controllers/AccountController.cs
+  blob_sha: 3cfc87cee2e9da2fb3be653663c898dc60842e4a
+  retrieved: true
+- type: source_file
+  path: app/Controllers/HomeController.cs
+  blob_sha: 38e627b5125e1ef1f0922ef46a788ab6ed5a89ed
+  retrieved: true
+- type: source_file
+  path: app/Data/AppRoleStore.cs
+  blob_sha: 265c3dfa7da56fae9c26a22003a2dec58f1e7864
+  retrieved: true

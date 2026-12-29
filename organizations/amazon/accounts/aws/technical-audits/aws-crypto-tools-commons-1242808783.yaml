@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-22T09:24:53+00:00'
-evidence_fingerprint: 010c1ebcca16efca63085320f66cf2dd3507d38ab256b02ba7d8c513042f8473
+generated_at: '2026-12-29T00:17:46+00:00'
+evidence_fingerprint: b1df359657a24e6bfa7c4ae33de10fba8669b4d5966d9c64fd0ac02ba8e90001
 repository_metadata:
   company: Amazon
   account: aws
@@ -14,8 +14,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-19T22:17:53Z'
-  stars: 1
+  pushed_at: '2026-12-24T22:14:45Z'
+  stars: 2
   readme_url: https://github.com/aws/aws-crypto-tools-commons/blob/main/README.md
   readme_path: README.md
   readme_sha: 6fc2e1109dbbbf83c8eca48cc4abd1a2f1f54707
@@ -30,10 +30,10 @@ repository_metadata:
   - api-examples/types/rust-scan/src/main.rs
   - test-server-common/tools/mutation/rust-control/src/lib.rs
   - test-server-common/tools/mutation/rust-schemata/src/main.rs
-  - test-server-common/tools/mutation/go-schemata/main.go
+  - s3ec/test-server/servers/cpp-v2-transition-server/main.cpp
   repository_tree:
     status: captured
-    sha: 473ea60ad18beb20d4146e5400ecb16a4e6b3eb7
+    sha: 627539ceb4651d34dc2978517b2ef7f0781a08f5
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -53,9 +53,13 @@ analysis:
     - CSS
     - Shell
     - Makefile
+    - C++
+    - C#
+    - Ruby
+    - PHP
     - TypeScript
     - Go
-    - C#
+    - CMake
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -66,7 +70,7 @@ analysis:
     platforms: []
   architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: api-examples/types/rust-scan/src/main.rs,
     test-server-common/tools/mutation/rust-control/src/lib.rs, test-server-common/tools/mutation/rust-schemata/src/main.rs,
-    test-server-common/tools/mutation/go-schemata/main.go'
+    s3ec/test-server/servers/cpp-v2-transition-server/main.cpp'
   setup_and_usage: []
   limitations:
   - 'Security: If you discover a potential security issue in this project'
@@ -85,7 +89,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: dbesdk/test-server/Makefile
-  blob_sha: 8fbf2b94ffd04e9e0d5e892aace7327cfddedada
+  blob_sha: f60ae7efc6d275e9ddd07cc5e6cacf50d0f978fe
   retrieved: true
 - type: manifest
   path: esdk/test-server/Makefile
@@ -101,7 +105,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: s3ec/test-server/Makefile
-  blob_sha: 8e7cf8e8915b4e048ced4a783fe0f3a8c726551f
+  blob_sha: 6880f01bf5c21989cab28cfccb9f7626157cb4c3
   retrieved: true
 - type: manifest
   path: test-server-common/orchestrator/build.gradle.kts
@@ -109,21 +113,25 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Java: 2581952
+    Java: 2672619
     JavaScript: 817479
     Python: 709927
     Rust: 579812
     HTML: 426958
-    Smithy: 128711
+    Smithy: 136156
     CSS: 90272
     Shell: 71918
-    Makefile: 56484
+    Makefile: 70350
+    C++: 64247
+    C#: 48737
+    Ruby: 42448
+    PHP: 37901
     TypeScript: 23054
     Go: 18652
-    C#: 17401
+    CMake: 3261
 - type: Git tree
   status: captured
-  sha: 473ea60ad18beb20d4146e5400ecb16a4e6b3eb7
+  sha: 627539ceb4651d34dc2978517b2ef7f0781a08f5
   truncated: false
 - type: source_file
   path: api-examples/types/rust-scan/src/main.rs
@@ -138,6 +146,6 @@ evidence_sources:
   blob_sha: 02b3443a4c5c36b80b57dd1257084528f6e509fe
   retrieved: true
 - type: source_file
-  path: test-server-common/tools/mutation/go-schemata/main.go
-  blob_sha: 69cd4ccc7ad0e7744ada244d18613eace608a082
+  path: s3ec/test-server/servers/cpp-v2-transition-server/main.cpp
+  blob_sha: 19a4457be8099fdd7e3f9814829b288e77f4019c
   retrieved: true

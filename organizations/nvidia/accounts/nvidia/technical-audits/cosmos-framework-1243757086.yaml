@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-23T20:07:47+00:00'
-evidence_fingerprint: 8c45c5a6b1de0139211900978eb4849c3feaf3a956c6aef6b542898569b54596
+generated_at: '2026-12-29T00:04:58+00:00'
+evidence_fingerprint: 1153e34143602d80cbefc228002f62185678cf070f8b3a5cbbc8544559cb7958
 repository_metadata:
   company: NVIDIA
   account: NVIDIA
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-19T16:24:51Z'
-  stars: 704
+  pushed_at: '2026-12-24T18:25:57Z'
+  stars: 711
   readme_url: https://github.com/NVIDIA/cosmos-framework/blob/main/README.md
   readme_path: README.md
-  readme_sha: 7799bcc4904b3a2c50946b6d22be9a860eaa8c93
+  readme_sha: 40de3a2f7d1f47673a5af5a41a5ee1842585f603
   manifest_paths:
   - Dockerfile
   - pyproject.toml
@@ -33,7 +33,7 @@ repository_metadata:
   - cosmos_framework/evaluation/tokenizer/visual/vision/cli.py
   repository_tree:
     status: captured
-    sha: f353043f5a8b0409a4f31d63209653efc7e9adb7
+    sha: dbca2489ef4b9bb8ef62bcc4cb82796316ed0505
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -47,8 +47,8 @@ analysis:
     - Shell
     - Cuda
     - Dockerfile
-    - C
     - Jinja
+    - C
     - Makefile
     - Just
     - CSS
@@ -104,7 +104,7 @@ evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/cosmos-framework/blob/main/README.md
   path: README.md
-  blob_sha: 7799bcc4904b3a2c50946b6d22be9a860eaa8c93
+  blob_sha: 40de3a2f7d1f47673a5af5a41a5ee1842585f603
   retrieved: true
 - type: manifest
   path: Dockerfile
@@ -132,19 +132,19 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Python: 52155672
+    Python: 58146389
     C++: 705221
-    Shell: 217420
+    Shell: 226670
     Cuda: 164676
     Dockerfile: 80816
+    Jinja: 31230
     C: 20033
-    Jinja: 13557
     Makefile: 7105
     Just: 6850
     CSS: 1640
 - type: Git tree
   status: captured
-  sha: f353043f5a8b0409a4f31d63209653efc7e9adb7
+  sha: dbca2489ef4b9bb8ef62bcc4cb82796316ed0505
   truncated: false
 - type: source_file
   path: .agents/skills/cosmos3-failuregen-yam-bimanual/assets/failuregen/src/failuregen/cli.py

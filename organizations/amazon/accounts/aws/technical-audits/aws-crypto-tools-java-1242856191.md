@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T09:27:09+00:00
+- Generated: 2026-12-29T00:19:30+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Java, Python, Shell, Kotlin
+- Languages: Java, Python, Shell, Kotlin, Makefile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Gradle Kotlin build file
@@ -33,7 +33,7 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: build-logic/src/main/kotlin/JacocoLcov.kt, mpl/src/main/java/software/amazon/cryptography/materialproviders/exceptions/ErrorKind.java, mpl/src/main/java/software/amazon/cryptography/materialproviders/exceptions/MaterialProvidersException.java, mpl/src/main/java/software/amazon/cryptography/materialproviders/exceptions/package-info.java
+Architecture is not interpreted in evidence-only mode. Sampled source files: build-logic/src/main/kotlin/JacocoLcov.kt, dbesdk/test-server/src/main/java/aws/cryptography/dbesdk/testserver/server/NotImplementedOperations.java, dbesdk/test-server/src/main/java/aws/cryptography/dbesdk/testserver/server/protocol/DiscriminatingCborCodec.java, dbesdk/test-server/src/main/java/aws/cryptography/dbesdk/testserver/server/protocol/DiscriminatingCborSerializer.java
 
 ## Setup and usage
 
@@ -51,9 +51,9 @@ No setup information established.
 - README: https://github.com/aws/aws-crypto-tools-java/blob/main/README.md
 - README SHA: d204a4c2b441c9950bcc7793b76346bccbd34342
 - Manifests: build.gradle.kts, build-logic/build.gradle.kts, dbesdk/build.gradle.kts, mpl/build.gradle.kts, sel/build.gradle.kts, build-logic/java-surface/build.gradle.kts
-- Sampled source files: build-logic/src/main/kotlin/JacocoLcov.kt, mpl/src/main/java/software/amazon/cryptography/materialproviders/exceptions/ErrorKind.java, mpl/src/main/java/software/amazon/cryptography/materialproviders/exceptions/MaterialProvidersException.java, mpl/src/main/java/software/amazon/cryptography/materialproviders/exceptions/package-info.java
+- Sampled source files: build-logic/src/main/kotlin/JacocoLcov.kt, dbesdk/test-server/src/main/java/aws/cryptography/dbesdk/testserver/server/NotImplementedOperations.java, dbesdk/test-server/src/main/java/aws/cryptography/dbesdk/testserver/server/protocol/DiscriminatingCborCodec.java, dbesdk/test-server/src/main/java/aws/cryptography/dbesdk/testserver/server/protocol/DiscriminatingCborSerializer.java
 - Git tree state: captured
-- Evidence fingerprint: cd165bddfdcaa1a645f324746ef200a6d7515564f43ae68adbe2956b52e13722
+- Evidence fingerprint: e16b48e83b00ce577426a4fa5d1cc69e816665fac40ebcd9b3ff1d8b57afac43
 
 ## Unverified / unknown
 

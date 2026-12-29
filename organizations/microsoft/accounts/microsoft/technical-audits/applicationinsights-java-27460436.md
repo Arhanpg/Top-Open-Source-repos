@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T09:30:29+00:00
+- Generated: 2026-12-29T00:02:34+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: build.gradle.kts, buildSrc/build.gradle.kts, dependencyManagement/build.gradle.kts, etw/build.gradle, perf-tests/build.gradle, agent/agent-bootstrap/build.gradle.kts
 - Sampled source files: agent/agent-bootstrap/src/main/java/com/microsoft/applicationinsights/agent/bootstrap/AzureFunctions.java, agent/agent-bootstrap/src/main/java/com/microsoft/applicationinsights/agent/bootstrap/AzureFunctionsCustomDimensions.java, agent/agent-bootstrap/src/main/java/com/microsoft/applicationinsights/agent/bootstrap/BytecodeUtil.java, agent/agent-bootstrap/src/main/java/com/microsoft/applicationinsights/agent/bootstrap/MicrometerUtil.java
 - Git tree state: captured
-- Evidence fingerprint: 9b058de5bc120d46f7dea0859dab761638a64470eb6f4e01518b03401e7b7aae
+- Evidence fingerprint: 36deab39b544fc286945d0324c000c24e58cda2b6c859aae1ed0ab234810af41
 
 ## Unverified / unknown
 

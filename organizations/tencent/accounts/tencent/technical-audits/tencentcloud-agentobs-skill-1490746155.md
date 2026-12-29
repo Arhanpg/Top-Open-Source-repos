@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T09:37:57+00:00
+- Generated: 2026-12-29T00:19:05+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: scripts/agentscope_java_integration.py, scripts/check_env.py, scripts/check_sdk_capabilities.py, scripts/cls_search.py
 - Git tree state: captured
-- Evidence fingerprint: bd7d52b67ebfbc52b60244d441b23d83c7d061cf394c0250653782c94fd3f602
+- Evidence fingerprint: ffb38cfff5858d0f716f6cda79d304a95f0236ff5a70f170142b2787d5ca8067
 
 ## Unverified / unknown
 

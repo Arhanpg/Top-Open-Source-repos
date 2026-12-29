@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-21T22:26:53+00:00'
-evidence_fingerprint: 6608803a3c8adf194bbb7f54a9b4ad03651ecf59162b986c1baab836d81d5d15
+generated_at: '2026-12-29T00:03:37+00:00'
+evidence_fingerprint: 5da9c79b9ece459b25ce159fa4088beb6a08f1bdce731e3d97c1847d530efad9
 repository_metadata:
   company: Amazon
   account: aws
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-17T16:41:41Z'
+  pushed_at: '2026-12-24T20:55:50Z'
   stars: 1
   readme_url: https://github.com/aws/aws-advanced-wrapper-docs/blob/main/README.md
   readme_path: README.md
@@ -29,7 +29,7 @@ repository_metadata:
   - site/src/clientModules/hashScroll.js
   repository_tree:
     status: captured
-    sha: b06eefdf639b9ee194901fdf998791e4f9fbc812
+    sha: e5e6f6691e090aaf589fc1f2bde96264e315b4db
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -42,6 +42,7 @@ analysis:
     - JavaScript
     - Python
     - CSS
+    - MDX
     frameworks_and_libraries: []
     dependencies:
     - '@docusaurus/core'
@@ -52,6 +53,8 @@ analysis:
     - Jinja2
     - PyYAML
     - clsx
+    - markdown-it-py
+    - mdit-py-plugins
     - prism-react-renderer
     - react
     - react-dom
@@ -78,7 +81,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: requirements.txt
-  blob_sha: d89ab7e100529dac23b78bc896007498cde66e28
+  blob_sha: a8ebf35228dac03f7ca1fdf8db98056c24ee8b25
   retrieved: true
 - type: manifest
   path: site/package.json
@@ -87,12 +90,13 @@ evidence_sources:
 - type: GitHub Languages API
   values:
     Jinja: 152828
-    JavaScript: 56349
-    Python: 38405
+    JavaScript: 56367
+    Python: 48633
     CSS: 8305
+    MDX: 652
 - type: Git tree
   status: captured
-  sha: b06eefdf639b9ee194901fdf998791e4f9fbc812
+  sha: e5e6f6691e090aaf589fc1f2bde96264e315b4db
   truncated: false
 - type: source_file
   path: site/src/components/ConfigBuilder/index.js

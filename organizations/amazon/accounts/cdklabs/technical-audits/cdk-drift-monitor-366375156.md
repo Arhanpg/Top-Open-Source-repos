@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T22:19:39+00:00
+- Generated: 2026-12-28T23:57:29+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: package.json
 - Sampled source files: src/index.ts, src/detect-drift-function.ts, src/detect-drift.lambda.ts, src/drift-monitor.ts
 - Git tree state: captured
-- Evidence fingerprint: fadae9fc73d10c841c48c9957c9e37362e6081cc4bc9db2f628d62c486bcc441
+- Evidence fingerprint: bc573bdaf0e2436928b33d5a46937d6bee5e5baffdd89a7d942051aaf707051a
 
 ## Unverified / unknown
 

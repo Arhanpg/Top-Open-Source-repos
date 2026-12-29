@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T22:16:36+00:00
+- Generated: 2026-12-28T23:54:41+00:00
 
 ## Project purpose
 
@@ -33,7 +33,7 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: driver/dialect/dialect.h, driver/dialect/dialect_aurora_mysql.h, driver/dialect/dialect_aurora_postgres.h, driver/driver.cpp
+Architecture is not interpreted in evidence-only mode. Sampled source files: driver/dialect/dialect.h, driver/dialect/dialect_aurora_dsql.h, driver/dialect/dialect_aurora_mysql.h, driver/dialect/dialect_aurora_postgres.h
 
 ## Setup and usage
 
@@ -46,11 +46,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: dri
 ## Evidence and provenance
 
 - README: https://github.com/aws/aws-advanced-odbc-wrapper/blob/main/README.md
-- README SHA: e79a5e51ecaad20cb44064b0b1bc721d8a3c56bb
+- README SHA: b2a7d72ece33ecdb150ccf52bec527b1d49ba7a9
 - Manifests: CMakeLists.txt, driver/CMakeLists.txt, scripts/requirements.txt, test/compatibility/CMakeLists.txt, test/compatibility/requirements.txt, test/integration/CMakeLists.txt
-- Sampled source files: driver/dialect/dialect.h, driver/dialect/dialect_aurora_mysql.h, driver/dialect/dialect_aurora_postgres.h, driver/driver.cpp
+- Sampled source files: driver/dialect/dialect.h, driver/dialect/dialect_aurora_dsql.h, driver/dialect/dialect_aurora_mysql.h, driver/dialect/dialect_aurora_postgres.h
 - Git tree state: captured
-- Evidence fingerprint: 524716abc599618f5228ba05e1686b0b9c56582603ba3a2e0ba4895848139ff0
+- Evidence fingerprint: 323a18729e72fafe9087a2c4434d4be5abc758cc544ccb09903d2b5d2e76ff66
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T22:28:22+00:00
+- Generated: 2026-12-28T23:56:17+00:00
 
 ## Project purpose
 
@@ -24,7 +24,7 @@ No separately supported feature list extracted.
 
 - Languages: Go, Makefile, Shell, Dockerfile
 - Frameworks/libraries: Unknown / not established
-- Dependency names: github.com/beorn7/perks, github.com/cespare/xxhash/v2, github.com/fxamacker/cbor/v2, github.com/go-logr/logr, github.com/go-logr/zapr, github.com/json-iterator/go, github.com/kyma-project/runtime-watcher/listener, github.com/modern-go/concurrent, github.com/modern-go/reflect2, github.com/munnerz/goautoneg, github.com/prometheus/client_golang, github.com/prometheus/client_model, github.com/prometheus/common, github.com/prometheus/procfs, github.com/sethgrid/pester, github.com/stretchr/testify, github.com/x448/float16, go.uber.org/multierr, go.uber.org/zap, go.yaml.in/yaml/v2, go.yaml.in/yaml/v3, golang.org/x/net, golang.org/x/sys, golang.org/x/text, google.golang.org/protobuf, gopkg.in/inf.v0, k8s.io/api, k8s.io/apimachinery, k8s.io/klog/v2, k8s.io/kube-openapi, k8s.io/utils, retract, sigs.k8s.io/json, sigs.k8s.io/randfill, sigs.k8s.io/structured-merge-diff/v6, sigs.k8s.io/yaml
+- Dependency names: github.com/beorn7/perks, github.com/cespare/xxhash/v2, github.com/fxamacker/cbor/v2, github.com/go-logr/logr, github.com/go-logr/zapr, github.com/kyma-project/runtime-watcher/listener, github.com/munnerz/goautoneg, github.com/prometheus/client_golang, github.com/prometheus/client_model, github.com/prometheus/common, github.com/prometheus/procfs, github.com/sethgrid/pester, github.com/stretchr/testify, github.com/x448/float16, go.uber.org/multierr, go.uber.org/zap, go.yaml.in/yaml/v2, go.yaml.in/yaml/v3, golang.org/x/net, golang.org/x/sys, golang.org/x/text, google.golang.org/protobuf, gopkg.in/inf.v0, k8s.io/api, k8s.io/apimachinery, k8s.io/klog/v2, k8s.io/utils, retract, sigs.k8s.io/json, sigs.k8s.io/randfill, sigs.k8s.io/structured-merge-diff/v7, sigs.k8s.io/yaml
 - Build/package tools: Docker build configuration, Go module manifest
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Makefile, listener/go.mod, listener/Makefile, runtime-watcher/Dockerfile, runtime-watcher/go.mod, runtime-watcher/Makefile
 - Sampled source files: runtime-watcher/main.go, listener/pkg/metrics/metrics.go, listener/pkg/v2/certificate/parse_certificate.go, listener/pkg/v2/certificate/parse_certificate_test.go
 - Git tree state: captured
-- Evidence fingerprint: 239c54a37ff133fb9e6a6be3b8a1a8640b2d14b13b43607ab1a5d29e99ff3a2e
+- Evidence fingerprint: 678ead093436e41938cd9ee6af02c263ced2a2d87e6aa1cb350499af979468fa
 
 ## Unverified / unknown
 

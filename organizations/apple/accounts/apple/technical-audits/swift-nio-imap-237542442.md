@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T09:23:01+00:00
+- Generated: 2026-12-28T23:55:13+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: dev/process_grammar.sh, Package.swift, Sources/IMAPCommands/AppendWriter.swift, Sources/IMAPCommands/CommandStreamPartQueue.swift
 - Git tree state: captured
-- Evidence fingerprint: d6def0a23c815bf0974ccf624d1753c768d4b3e1a1aeb55bed63a5e12e89f044
+- Evidence fingerprint: 0e15a5dc48a9598999630d7c5971d7ea9c11d2f57648bb77dcca5311a9f7c6e3
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T22:26:06+00:00
+- Generated: 2026-12-29T00:07:21+00:00
 
 ## Project purpose
 
@@ -80,7 +80,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: Makefile, pyproject.toml
 - Sampled source files: src/sap_cloud_sdk/__init__.py, src/sap_cloud_sdk/adms/__init__.py
 - Git tree state: captured
-- Evidence fingerprint: 38cf6053384048b5bdac54a4986187f8cc2ed9935c93d41da8b5445159b11d1a
+- Evidence fingerprint: 6c41687a49500a254be7b67728c8a2159acb3f81c6d6d9b0472f72234c4cf624
 
 ## Unverified / unknown
 

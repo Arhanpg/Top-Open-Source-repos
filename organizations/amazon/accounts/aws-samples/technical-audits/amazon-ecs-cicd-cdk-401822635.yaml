@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T00:01:36+00:00'
+evidence_fingerprint: 608d635f0670e4e06ce3f89c7c85a04395b3d3d9e3dec1f02212d3ff0dfdb523
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-ecs-cicd-cdk
+  repository_id: 401822635
+  url: https://github.com/aws-samples/amazon-ecs-cicd-cdk
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-09-10T19:21:34Z'
+  stars: 2
+  readme_url: https://github.com/aws-samples/amazon-ecs-cicd-cdk/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3b6c2ebf78c8399a33648df231ae19ad7f4da679
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/aws/pattern/cicd/CicdBlueGreenStack.java
+  - src/main/java/com/aws/pattern/EcsCicdCdkApp.java
+  - src/main/java/com/aws/pattern/infrastructure/EcsInfrastructureStack.java
+  - src/main/resources/cdk_custom_resources/create_deployment_group.py
+  repository_tree:
+    status: captured
+    sha: 75705e7a3fa3c3f74bad034d932743ab5accd274
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project provides sample code on how to deploy a containerized Java microservice with a Blue/Green
+    Deployment Strategy using AWS CodePipeline and to create the underlying Amazon ECS infrastructure using AWS
+    Cloud Development Kit (CDK) in Java.
+  why_used: This project provides sample code on how to deploy a containerized Java microservice with a Blue/Green
+    Deployment Strategy using AWS CodePipeline and to create the underlying Amazon ECS infrastructure using AWS
+    Cloud Development Kit (CDK) in Java.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - codepipeline-actions
+    - core
+    - ec2
+    - ecr
+    - ecs
+    - ecs-cicd-cdk
+    - ecs-patterns
+    - exec-maven-plugin
+    - lambda
+    - maven-compiler-plugin
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/aws/pattern/cicd/CicdBlueGreenStack.java,
+    src/main/java/com/aws/pattern/EcsCicdCdkApp.java, src/main/java/com/aws/pattern/infrastructure/EcsInfrastructureStack.java,
+    src/main/resources/cdk_custom_resources/create_deployment_group.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-ecs-cicd-cdk/blob/main/README.md
+  path: README.md
+  blob_sha: 3b6c2ebf78c8399a33648df231ae19ad7f4da679
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 1714ec490baa52c48229ac7d3ebe96ad21bdc8e3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 21544
+    Python: 9853
+- type: Git tree
+  status: captured
+  sha: 75705e7a3fa3c3f74bad034d932743ab5accd274
+  truncated: false
+- type: source_file
+  path: src/main/java/com/aws/pattern/cicd/CicdBlueGreenStack.java
+  blob_sha: 1ecfb326d63ce5e0c0b8de2f697014246c22a8a2
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/aws/pattern/EcsCicdCdkApp.java
+  blob_sha: 391e77ffdadf3da0c54810cc0040af8c80111054
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/aws/pattern/infrastructure/EcsInfrastructureStack.java
+  blob_sha: 605b52c3085d2e8bddcce739f1f1d19643daa53c
+  retrieved: true
+- type: source_file
+  path: src/main/resources/cdk_custom_resources/create_deployment_group.py
+  blob_sha: b80f1f42851211271d447cb128424b34874a9425
+  retrieved: true

@@ -1,0 +1,74 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T00:03:44+00:00'
+evidence_fingerprint: 3c1e9d558419b3a8f2f4a185c9a582522e756533366022ca776c01aeef57c640
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-ecs-cli-sample-app
+  repository_id: 227242757
+  url: https://github.com/aws-samples/amazon-ecs-cli-sample-app
+  description: null
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-04-06T03:52:34Z'
+  stars: 18
+  readme_url: https://github.com/aws-samples/amazon-ecs-cli-sample-app/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a43283ddf983e61486b0fae850513317cac7fd89
+  manifest_paths:
+  - Dockerfile
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: b85e497cd7664b3c3f073cbc5393f8e7d30a5201
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The ECS CLI is a tool for developers to create, release and manage production ready containerized applications
+    on ECS. From getting started, pushing to staging and releasing to production, the ECS CLI can help manage the
+    entire lifecycle of your application development.
+  why_used: The ECS CLI is a tool for developers to create, release and manage production ready containerized applications
+    on ECS. From getting started, pushing to staging and releasing to production, the ECS CLI can help manage the
+    entire lifecycle of your application development.
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-ecs-cli-sample-app/blob/master/README.md
+  path: README.md
+  blob_sha: a43283ddf983e61486b0fae850513317cac7fd89
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 5c7d5b6c16a4051ab59ff6559bd7d4faba4a32d9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 3165
+    Dockerfile: 50
+- type: Git tree
+  status: captured
+  sha: b85e497cd7664b3c3f073cbc5393f8e7d30a5201
+  truncated: false

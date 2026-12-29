@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T09:21:01+00:00
+- Generated: 2026-12-28T23:58:02+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, .devcontainer/Dockerfile, src/CMakeLists.txt, src/dbgshim/CMakeLists.txt, src/dbi/CMakeLists.txt, src/shared/CMakeLists.txt
 - Sampled source files: documentation/tutorial/src/triggerdump/CounterPayload.cs, documentation/tutorial/src/triggerdump/Program.cs, documentation/tutorial/src/uniquestacks/UniqueStack.cs, eng/release/DiagnosticsReleaseTool/Core/FileMapping.cs
 - Git tree state: captured
-- Evidence fingerprint: 1e6d6507d794d7ce57f341f74069c92fadd365801fafb80711c3414a2b8c101f
+- Evidence fingerprint: 413b15a33327710013229f9a92ab858f0bc9576daa49d0e164234435e53f2025
 
 ## Unverified / unknown
 

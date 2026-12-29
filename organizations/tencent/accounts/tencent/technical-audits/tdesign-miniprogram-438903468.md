@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T22:35:54+00:00
+- Generated: 2026-12-29T00:03:14+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, packages/components/package.json, packages/tdesign-miniprogram-chat/package.json, packages/tdesign-miniprogram/package.json, packages/tdesign-uniapp-chat/package.json, packages/tdesign-uniapp/package.json
 - Sampled source files: packages/components/common/src/index.ts, packages/tdesign-uniapp/example/src/pages/home/data/index.js, packages/uniapp-components/common/src/index.js, packages/components/action-sheet/_example/align/index.js
 - Git tree state: captured
-- Evidence fingerprint: 940e14d0bd1dc633fde226a25494108cfdab875ee592fa26a07c3bba4b29d8bf
+- Evidence fingerprint: 366659aaf4a218bf4576dd10bad26e8fdbad9d30a0378a7c90062eb033ee03e2
 
 ## Unverified / unknown
 

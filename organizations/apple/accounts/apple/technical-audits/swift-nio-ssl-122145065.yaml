@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-22T09:34:29+00:00'
-evidence_fingerprint: 49afc9754bfe72f3875c68c881a6b9a23a9d00527d238a512edc2bd0d7ec7f79
+generated_at: '2026-12-29T00:04:10+00:00'
+evidence_fingerprint: 0cf93665647ab44b7579a6d3d2616f18ac1059ebf0a072941d37ee70d3d0f6d5
 repository_metadata:
   company: Apple
   account: apple
@@ -14,18 +14,18 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-17T10:18:39Z'
+  pushed_at: '2026-12-23T18:24:34Z'
   stars: 448
   readme_url: https://github.com/apple/swift-nio-ssl/blob/main/README.md
   readme_path: README.md
   readme_sha: c225abde255536f83f3fcce0255369c177b49cef
   manifest_paths:
   - CMakeLists.txt
-  - docker/Dockerfile
   - Sources/CMakeLists.txt
   - cmake/modules/CMakeLists.txt
   - Sources/CNIOBoringSSL/CMakeLists.txt
   - Sources/CNIOBoringSSLShims/CMakeLists.txt
+  - Sources/NIOSSL/CMakeLists.txt
   source_files_inspected:
   - Benchmarks/Benchmarks/NIOSSLBenchmarks/Benchmarks.swift
   - Benchmarks/Benchmarks/NIOSSLBenchmarks/ManyWrites.swift
@@ -33,7 +33,7 @@ repository_metadata:
   - Benchmarks/Benchmarks/NIOSSLBenchmarks/SimpleHandshake.swift
   repository_tree:
     status: captured
-    sha: b8cea90a523846cc2168d4e34d145f51150093f0
+    sha: ec7632173231c3163fb21439fd5f1c332affd15f
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -52,12 +52,10 @@ analysis:
     - Python
     - CMake
     - Ruby
-    - Dockerfile
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
     - CMake configuration
-    - Docker build configuration
     runtimes: []
     databases_and_storage: []
     infrastructure: []
@@ -82,10 +80,6 @@ evidence_sources:
   blob_sha: 0e82f326f1d7b75313eb8d36e02511a18bdd564b
   retrieved: true
 - type: manifest
-  path: docker/Dockerfile
-  blob_sha: 74d06054a3b60faf9d93b3c0a6103523e2fa4307
-  retrieved: true
-- type: manifest
   path: Sources/CMakeLists.txt
   blob_sha: 313b75aa5c31f1629a81df42c4fdef4600ecde0d
   retrieved: true
@@ -101,21 +95,24 @@ evidence_sources:
   path: Sources/CNIOBoringSSLShims/CMakeLists.txt
   blob_sha: 09a3cfb4f1a5a1aad7ee64439fcf23fdb7f60051
   retrieved: true
+- type: manifest
+  path: Sources/NIOSSL/CMakeLists.txt
+  blob_sha: 1206de790f65544b271e75d70f07d9e9954bce4e
+  retrieved: true
 - type: GitHub Languages API
   values:
     C++: 5229565
     Assembly: 5081430
     C: 3931518
-    Swift: 1238455
+    Swift: 1240206
     NASL: 273002
     Shell: 30469
     Python: 28783
     CMake: 10880
     Ruby: 4965
-    Dockerfile: 1005
 - type: Git tree
   status: captured
-  sha: b8cea90a523846cc2168d4e34d145f51150093f0
+  sha: ec7632173231c3163fb21439fd5f1c332affd15f
   truncated: false
 - type: source_file
   path: Benchmarks/Benchmarks/NIOSSLBenchmarks/Benchmarks.swift

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T22:29:38+00:00
+- Generated: 2026-12-29T00:06:09+00:00
 
 ## Project purpose
 
@@ -53,7 +53,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: package.json, canary-src/package.json, test/nginx/Dockerfile
 - Sampled source files: src/api-canary/index.ts, src/ecs-appspec/index.ts, src/ecs-deployment-provider/index.ts, src/ecs-deployment/index.ts
 - Git tree state: captured
-- Evidence fingerprint: f752f35e264779904568820bfad6e4045165c07c811d992e9b4571d95436148b
+- Evidence fingerprint: 66f6c666d16eb96836c147a8718b2ee01796a166f81821d92819149d6feab720
 
 ## Unverified / unknown
 

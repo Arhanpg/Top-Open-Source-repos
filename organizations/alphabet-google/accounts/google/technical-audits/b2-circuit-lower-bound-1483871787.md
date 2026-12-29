@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T20:52:15+00:00
+- Generated: 2026-12-29T00:09:44+00:00
 
 ## Project purpose
 
@@ -51,7 +51,7 @@ No setup information established.
 - Manifests: none
 - Sampled source files: submission/energy.py, submission/gain.py, submission/moments.py, submission/replay.py
 - Git tree state: captured
-- Evidence fingerprint: c48f9d7b4f990f5368bebc4eefe5b1d324b44d4579f1b499aa90d585c12bae8f
+- Evidence fingerprint: 67b5f8908bddf0e8f7a9dbc9d2ead3db372bba19dbf8f3b6d2bf52c61eb8282a
 
 ## Unverified / unknown
 

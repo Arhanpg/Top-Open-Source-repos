@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T09:15:01+00:00
+- Generated: 2026-12-29T00:13:53+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: ces_tracing/src/Dockerfile, ces_tracing/src/requirements.txt, metadata_logging/src/Dockerfile, metadata_logging/src/requirements.txt
 - Sampled source files: ces_tracing/src/main.py, metadata_logging/src/main.py, ces_tracing/src/transform.py, metadata_logging/src/transform.py
 - Git tree state: captured
-- Evidence fingerprint: a2fa041af67c9f965f15fee929fde4dee469ff5f92a1d207e4ad43fec9b67f8c
+- Evidence fingerprint: a76b1ea1baada9f1ee4e141ebd97faf918d625baf9a12df126647f772b1eba28
 
 ## Unverified / unknown
 

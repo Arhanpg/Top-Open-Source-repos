@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-28T23:57:13+00:00'
+evidence_fingerprint: dc6a0fde181fc847ee324d223fe1f2abe6d5e1d40c3c7cb1e55826262df844f2
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-ecs-catsndogs-workshop
+  repository_id: 123351689
+  url: https://github.com/aws-samples/amazon-ecs-catsndogs-workshop
+  description: This is self-paced workshop designed to allow developers and system administrators to get hands on
+    with Amazon Elastic Container Service concepts such as service and container-instance auto-scaling, spot-fleet
+    integration, container placement strategies, service discovery, secrets management with AWS Systems Manager
+    Parameter Store, time-based and event-based scheduling, and automated deployment pipelines.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2020-10-18T10:43:20Z'
+  stars: 169
+  readme_url: https://github.com/aws-samples/amazon-ecs-catsndogs-workshop/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 97bb42734e019e20e0167b515b9b391c78b7faa0
+  manifest_paths:
+  - Lab-3-Artifacts/cats_v2/Dockerfile
+  - Lab-6-Artifacts/dogs/Dockerfile
+  source_files_inspected:
+  - Lab-3-Artifacts/cats_v2/app.js
+  - Lab-3-Artifacts/cats_v2/cats-api.py
+  - Lab-3-Artifacts/cats_v2/init.sh
+  - scripts/ide-build-script.sh
+  repository_tree:
+    status: captured
+    sha: c1ebd400c0a776bff406df2e202dda109eca31ed
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Welcome to catsndogs.lol, the fifth most highly rated cat and dog meme sharing website in Australia and
+    New Zealand. Our mission is to serve a wide range quality of cat and dog memes to our customers. Memes come
+    and go quickly, and we are starting to see larger and larger surges in customer demand. catsndogs.lol uses Docker
+    containers to host our application. Until today we’ve run everything on a spare laptop, but now we’re moving
+    to the Amazon Elastic Container Service (ECS). Our DevOps Shepherd wants to take advantage of the latest and
+    greatest features of the ECS platform. We also have several new initiatives that the developers and data science
+    teams are keen to release. As the new DevOps team, you will create the ECS environment, deploy the cats and
+    dogs applications, cope with our hoped-for scaling issues, and enable the other teams to release new features
+    to make our customers hap
+  why_used: This is self-paced workshop designed to allow developers and system administrators to get hands on with
+    Amazon Elastic Container Service concepts such as service and container-instance auto-scaling, spot-fleet integration,
+    container placement strategies, service discovery, secrets management with AWS Systems Manager Parameter Store,
+    time-based and event-based scheduling, and automated deployment pipelines.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - HTML
+    - Python
+    - Dockerfile
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Lab-3-Artifacts/cats_v2/app.js,
+    Lab-3-Artifacts/cats_v2/cats-api.py, Lab-3-Artifacts/cats_v2/init.sh, scripts/ide-build-script.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-ecs-catsndogs-workshop/blob/master/README.md
+  path: README.md
+  blob_sha: 97bb42734e019e20e0167b515b9b391c78b7faa0
+  retrieved: true
+- type: manifest
+  path: Lab-3-Artifacts/cats_v2/Dockerfile
+  blob_sha: 79aee6fb9419e44c78a626a44625c6c820475a87
+  retrieved: true
+- type: manifest
+  path: Lab-6-Artifacts/dogs/Dockerfile
+  blob_sha: 933912b97ce8d210c5ab9833ecd8bf2cea545665
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 2187
+    HTML: 2080
+    Python: 1795
+    Dockerfile: 1453
+    JavaScript: 33
+- type: Git tree
+  status: captured
+  sha: c1ebd400c0a776bff406df2e202dda109eca31ed
+  truncated: false
+- type: source_file
+  path: Lab-3-Artifacts/cats_v2/app.js
+  blob_sha: 23d79bf804be759537c38d830ae61d8b917b88c0
+  retrieved: true
+- type: source_file
+  path: Lab-3-Artifacts/cats_v2/cats-api.py
+  blob_sha: 5968621d55060f97fef5897f2f8a7eec567c5938
+  retrieved: true
+- type: source_file
+  path: Lab-3-Artifacts/cats_v2/init.sh
+  blob_sha: 165cd7c30a0a9d71d3fc17fd4a43690c93d2ae39
+  retrieved: true
+- type: source_file
+  path: scripts/ide-build-script.sh
+  blob_sha: 440bcf22f5da615ee7e7499305516676f379b89a
+  retrieved: true

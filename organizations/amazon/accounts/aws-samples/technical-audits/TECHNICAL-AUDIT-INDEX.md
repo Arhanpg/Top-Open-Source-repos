@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-28T10:28:59+00:00
+Updated: 2026-12-29T00:21:02+00:00
 
 ## Status counts
 
-- evidence_only: 569
+- evidence_only: 582
 
 ## Repository dossiers
 
@@ -497,6 +497,19 @@ Updated: 2026-12-28T10:28:59+00:00
 | amazon-ecs-and-aws-step-functions-design-patterns-starter-kit-331147151 | evidence_only | [amazon-ecs-and-aws-step-functions-design-patterns-starter-kit-331147151.md](amazon-ecs-and-aws-step-functions-design-patterns-starter-kit-331147151.md) | [amazon-ecs-and-aws-step-functions-design-patterns-starter-kit-331147151.yaml](amazon-ecs-and-aws-step-functions-design-patterns-starter-kit-331147151.yaml) |
 | amazon-ecs-anywhere-cdk-samples-394858214 | evidence_only | [amazon-ecs-anywhere-cdk-samples-394858214.md](amazon-ecs-anywhere-cdk-samples-394858214.md) | [amazon-ecs-anywhere-cdk-samples-394858214.yaml](amazon-ecs-anywhere-cdk-samples-394858214.yaml) |
 | amazon-ecs-anywhere-cicd-pipeline-cdk-sample-541112117 | evidence_only | [amazon-ecs-anywhere-cicd-pipeline-cdk-sample-541112117.md](amazon-ecs-anywhere-cicd-pipeline-cdk-sample-541112117.md) | [amazon-ecs-anywhere-cicd-pipeline-cdk-sample-541112117.yaml](amazon-ecs-anywhere-cicd-pipeline-cdk-sample-541112117.yaml) |
+| amazon-ecs-anywhere-container-in-container-with-docker-393195847 | evidence_only | [amazon-ecs-anywhere-container-in-container-with-docker-393195847.md](amazon-ecs-anywhere-container-in-container-with-docker-393195847.md) | [amazon-ecs-anywhere-container-in-container-with-docker-393195847.yaml](amazon-ecs-anywhere-container-in-container-with-docker-393195847.yaml) |
+| amazon-ecs-catsndogs-workshop-123351689 | evidence_only | [amazon-ecs-catsndogs-workshop-123351689.md](amazon-ecs-catsndogs-workshop-123351689.md) | [amazon-ecs-catsndogs-workshop-123351689.yaml](amazon-ecs-catsndogs-workshop-123351689.yaml) |
+| amazon-ecs-chargeback-149483532 | evidence_only | [amazon-ecs-chargeback-149483532.md](amazon-ecs-chargeback-149483532.md) | [amazon-ecs-chargeback-149483532.yaml](amazon-ecs-chargeback-149483532.yaml) |
+| amazon-ecs-cicd-cdk-401822635 | evidence_only | [amazon-ecs-cicd-cdk-401822635.md](amazon-ecs-cicd-cdk-401822635.md) | [amazon-ecs-cicd-cdk-401822635.yaml](amazon-ecs-cicd-cdk-401822635.yaml) |
+| amazon-ecs-cli-sample-app-227242757 | evidence_only | [amazon-ecs-cli-sample-app-227242757.md](amazon-ecs-cli-sample-app-227242757.md) | [amazon-ecs-cli-sample-app-227242757.yaml](amazon-ecs-cli-sample-app-227242757.yaml) |
+| amazon-ecs-compliance-as-code-opa-337295559 | evidence_only | [amazon-ecs-compliance-as-code-opa-337295559.md](amazon-ecs-compliance-as-code-opa-337295559.md) | [amazon-ecs-compliance-as-code-opa-337295559.yaml](amazon-ecs-compliance-as-code-opa-337295559.yaml) |
+| amazon-ecs-configmaps-example-528423951 | evidence_only | [amazon-ecs-configmaps-example-528423951.md](amazon-ecs-configmaps-example-528423951.md) | [amazon-ecs-configmaps-example-528423951.yaml](amazon-ecs-configmaps-example-528423951.yaml) |
+| amazon-ecs-demo-with-node-express-322831576 | evidence_only | [amazon-ecs-demo-with-node-express-322831576.md](amazon-ecs-demo-with-node-express-322831576.md) | [amazon-ecs-demo-with-node-express-322831576.yaml](amazon-ecs-demo-with-node-express-322831576.yaml) |
+| amazon-ecs-dotnet-app-graviton-381314761 | evidence_only | [amazon-ecs-dotnet-app-graviton-381314761.md](amazon-ecs-dotnet-app-graviton-381314761.md) | [amazon-ecs-dotnet-app-graviton-381314761.yaml](amazon-ecs-dotnet-app-graviton-381314761.yaml) |
+| amazon-ecs-fargate-aspnetcore-130748693 | evidence_only | [amazon-ecs-fargate-aspnetcore-130748693.md](amazon-ecs-fargate-aspnetcore-130748693.md) | [amazon-ecs-fargate-aspnetcore-130748693.yaml](amazon-ecs-fargate-aspnetcore-130748693.yaml) |
+| amazon-ecs-fargate-cdk-v2-cicd-542224801 | evidence_only | [amazon-ecs-fargate-cdk-v2-cicd-542224801.md](amazon-ecs-fargate-cdk-v2-cicd-542224801.md) | [amazon-ecs-fargate-cdk-v2-cicd-542224801.yaml](amazon-ecs-fargate-cdk-v2-cicd-542224801.yaml) |
+| amazon-ecs-fargate-clock-accuracy-685215425 | evidence_only | [amazon-ecs-fargate-clock-accuracy-685215425.md](amazon-ecs-fargate-clock-accuracy-685215425.md) | [amazon-ecs-fargate-clock-accuracy-685215425.yaml](amazon-ecs-fargate-clock-accuracy-685215425.yaml) |
+| amazon-ecs-fargate-consul-connect-example-355987158 | evidence_only | [amazon-ecs-fargate-consul-connect-example-355987158.md](amazon-ecs-fargate-consul-connect-example-355987158.md) | [amazon-ecs-fargate-consul-connect-example-355987158.yaml](amazon-ecs-fargate-consul-connect-example-355987158.yaml) |
 | amazon-eks-pod-logs-to-cloudtrail-lake-801303781 | evidence_only | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md) | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml) |
 | amazon-prometheus-bedrock-agent-example-842113150 | evidence_only | [amazon-prometheus-bedrock-agent-example-842113150.md](amazon-prometheus-bedrock-agent-example-842113150.md) | [amazon-prometheus-bedrock-agent-example-842113150.yaml](amazon-prometheus-bedrock-agent-example-842113150.yaml) |
 | amazon-s3-cache-with-amazon-elasticache-redis-175710154 | evidence_only | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.md](amazon-s3-cache-with-amazon-elasticache-redis-175710154.md) | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml](amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml) |

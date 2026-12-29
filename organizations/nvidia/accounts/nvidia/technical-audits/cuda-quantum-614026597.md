@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T00:59:24+00:00
+- Generated: 2026-12-29T00:15:14+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, pyproject.toml, requirements.txt, cmake/CMakeLists.txt, cudaq/CMakeLists.txt, docs/CMakeLists.txt
 - Sampled source files: .github/actions/matrix-outputs-read/merge/index.js, .github/actions/matrix-outputs-write/prepare/index.js, unittests/main.cpp, cudaq/lib/Frontend/nvqpp/ASTBridge.cpp
 - Git tree state: captured
-- Evidence fingerprint: 8523ee73c9d3dd76faef0da85dd5ebdf31942645998625afda5cf92fe057fb9b
+- Evidence fingerprint: 8f90acc24670001f524111f8004a626ab97af1ca29c5ad83e4263e5f0e73c9b0
 
 ## Unverified / unknown
 

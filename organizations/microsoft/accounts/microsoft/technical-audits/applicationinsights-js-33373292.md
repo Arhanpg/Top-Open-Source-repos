@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T09:28:13+00:00
+- Generated: 2026-12-29T00:00:26+00:00
 
 ## Project purpose
 
@@ -58,7 +58,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, AISKU/package.json, AISKULight/package.json, channels/1ds-post-js/package.json, channels/applicationinsights-channel-js/package.json, channels/offline-channel-js/package.json
 - Sampled source files: AISKULight/src/index.ts, channels/1ds-post-js/src/Index.ts, shared/1ds-core-js/src/Index.ts, shared/AppInsightsCore/src/index.ts
 - Git tree state: captured
-- Evidence fingerprint: c9dc9ddbce5846726a50d6d4d47c2053a322091e72e6380a755962868f7ecd10
+- Evidence fingerprint: 8a4dcf5b7613d33524087c5c59504085c3017f43a0a017abbef6d4cfd0254910
 
 ## Unverified / unknown
 

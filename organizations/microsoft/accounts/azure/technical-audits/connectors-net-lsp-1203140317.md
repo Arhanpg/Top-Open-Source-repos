@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T20:51:12+00:00
+- Generated: 2026-12-29T00:20:01+00:00
 
 ## Project purpose
 
@@ -82,7 +82,7 @@ No setup information established.
 - Manifests: vscode-extension/package.json
 - Sampled source files: Server/BufferManager.cs, Server/Diagnostics/DiagnosticCodes.cs, Server/Diagnostics/DiagnosticPublisher.cs, Server/Diagnostics/IDiagnosticValidator.cs
 - Git tree state: captured
-- Evidence fingerprint: d61c00d91975263ecf1951a77e9fa6bbf51944d93191a4581ac7fc0ae0c93704
+- Evidence fingerprint: 79887ef429d782bddfe4d035da1d19a7cf4e34acb5fb2956c5949d2b086c8abc
 
 ## Unverified / unknown
 

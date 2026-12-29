@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-23T09:09:47+00:00
+- Generated: 2026-12-29T00:19:46+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, package.json, canary/mqtt5/package.json, scripts/build_dependencies/package.json, samples/browser/http/package.json, samples/browser/pub_sub/package.json
 - Sampled source files: lib/index.ts, samples/browser/http/index.ts, samples/browser/pub_sub/index.ts, lib/browser.ts
 - Git tree state: captured
-- Evidence fingerprint: d7f351776c48d665a7bfbff8398846e34f8bc93103a955455f90bb50d45e54fe
+- Evidence fingerprint: 23c2ed4fa8b875a2dda8a8c0446d6acd4de6f243ad0f756157cfe3cbd558bd6f
 
 ## Unverified / unknown
 

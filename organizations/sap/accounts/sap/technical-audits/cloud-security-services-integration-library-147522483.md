@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T22:30:50+00:00
+- Generated: 2026-12-29T00:11:30+00:00
 
 ## Project purpose
 
@@ -64,7 +64,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: sam
 - Manifests: pom.xml, bom/pom.xml, env/pom.xml, java-api/pom.xml, java-security-core/pom.xml, java-security-it/pom.xml
 - Sampled source files: samples/spring-security-basic-auth/src/main/java/sample/spring/xsuaa/Application.java, samples/spring-security-hybrid-usage/src/main/java/sample/spring/security/Application.java, samples/spring-webflux-security-hybrid-usage/src/main/java/sample/spring/webflux/hybrid/Application.java, env/src/main/java/com/sap/cloud/security/config/Environments.java
 - Git tree state: captured
-- Evidence fingerprint: 09905469458a8e224cd580a391788fcc91c2eb4c94fda318e5895cfb616199d5
+- Evidence fingerprint: 19ab77d731687ffb15ecfcf17ffec13354ca37e442af79a9cce1250017f7c2b4
 
 ## Unverified / unknown
 

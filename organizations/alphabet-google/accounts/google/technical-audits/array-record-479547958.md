@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T09:26:45+00:00
+- Generated: 2026-12-29T00:03:21+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: setup.py, docs/Makefile, docs/requirements.txt, oss/Dockerfile, beam/examples/requirements.txt
 - Sampled source files: beam/__init__.py, beam/arrayrecordio.py, beam/demo.py
 - Git tree state: captured
-- Evidence fingerprint: 6cf6c5b265eed38707a3eb12ff79b0a10d2e910d345c3dacc1ffef50f2c1097e
+- Evidence fingerprint: e1151b8d4ee81817317b99919e9c507fc91b0171f22d51e687faa92b3ea550c7
 
 ## Unverified / unknown
 

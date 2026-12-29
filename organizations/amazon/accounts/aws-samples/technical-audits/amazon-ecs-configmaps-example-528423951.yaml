@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T00:08:00+00:00'
+evidence_fingerprint: a5dfee36750e8672402f48d1efde1d18e86b6805706b912cd89a8d9e28fa6344
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-ecs-configmaps-example
+  repository_id: 528423951
+  url: https://github.com/aws-samples/amazon-ecs-configmaps-example
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-26T11:39:54Z'
+  stars: 14
+  readme_url: https://github.com/aws-samples/amazon-ecs-configmaps-example/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 771a6b0222a242ca0cbef557783789df0b5bb51e
+  manifest_paths:
+  - src/Dockerfile
+  source_files_inspected:
+  - src/entrypoint.sh
+  repository_tree:
+    status: captured
+    sha: 84f9d7741a5905e703f535255c5818495f0f82a4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: When running a containerized workload it is best practice to remove all environment specific code, such
+    as database passwords or API URLs, from your container image. This ensures the workload is 1. portable and 2.
+    does not contain any sensitive data. It is then recommended to either use [Environment Variables](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/taskdef-envfiles.html)
+    or Secrets to pass the environment specific data back in at runtime.
+  why_used: When running a containerized workload it is best practice to remove all environment specific code, such
+    as database passwords or API URLs, from your container image. This ensures the workload is 1. portable and 2.
+    does not contain any sensitive data. It is then recommended to either use [Environment Variables](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/taskdef-envfiles.html)
+    or Secrets to pass the environment specific data back in at runtime.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/entrypoint.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Create a docker-container builder for multi-platform zstd builds (one-time setup): docker buildx create \'
+  - 'Create a docker-container builder for multi-platform zstd builds (one-time setup): --name zstd-builder \'
+  - 'Create a docker-container builder for multi-platform zstd builds (one-time setup): --driver docker-container
+    \'
+  - 'Create a docker-container builder for multi-platform zstd builds (one-time setup): --driver-opt image=moby/buildkit:latest
+    \'
+  - 'Build and push a multi-platform image with zstd compressed layers: docker buildx build \'
+  - 'Build and push a multi-platform image with zstd compressed layers: --platform linux/amd64,linux/arm64 \'
+  - 'Build and push a multi-platform image with zstd compressed layers: --output type=image,name=$IMAGE_URI:$IMAGE_TAG,oci-mediatypes=true,compression=zstd,compression-level=3,force-compression=true,push=true
+    \'
+  - 'Build and push a multi-platform image with zstd compressed layers: zstd compressed layers decompress faster
+    than gzip, so tasks start faster on'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-ecs-configmaps-example/blob/main/README.md
+  path: README.md
+  blob_sha: 771a6b0222a242ca0cbef557783789df0b5bb51e
+  retrieved: true
+- type: manifest
+  path: src/Dockerfile
+  blob_sha: 8a499a26afe48d7116826b19fd036deca9066c10
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 1638
+    Dockerfile: 732
+- type: Git tree
+  status: captured
+  sha: 84f9d7741a5905e703f535255c5818495f0f82a4
+  truncated: false
+- type: source_file
+  path: src/entrypoint.sh
+  blob_sha: 773b79424d972ca4f41e4f45c72f02c519904d7d
+  retrieved: true

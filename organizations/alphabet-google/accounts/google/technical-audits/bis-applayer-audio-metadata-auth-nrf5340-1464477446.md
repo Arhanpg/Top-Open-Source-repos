@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T00:45:55+00:00
+- Generated: 2026-12-29T00:20:59+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No setup information established.
 - Manifests: tests/CMakeLists.txt, apps/assistant/CMakeLists.txt, apps/broadcaster/CMakeLists.txt, apps/earbud/CMakeLists.txt, tests/zephyr/asst_gate/CMakeLists.txt, tests/zephyr/asst_pipe/CMakeLists.txt
 - Sampled source files: apps/assistant/src/main.c, apps/broadcaster/src/main.c, apps/earbud/src/main.c, tools/scope/app.js
 - Git tree state: captured
-- Evidence fingerprint: 94b868ef64159476897b74608803cad1ee08cb53d485d26562c160bad4c0a03c
+- Evidence fingerprint: b96b04519908543a3a12322f45f1fff62e07b242e246ea85bfce84982e0fa0c2
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T22:15:39+00:00
+- Generated: 2026-12-28T23:58:40+00:00
 
 ## Project purpose
 
@@ -33,7 +33,7 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, pre_10_update_version.sh, update_version.sh
+Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, update_version.sh
 
 ## Setup and usage
 
@@ -50,9 +50,9 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: Pac
 - README: https://github.com/SAP/cloud-sdk-ios/blob/main/README.md
 - README SHA: 782b119d554d7b2842ef14bfc611823783c34199
 - Manifests: none
-- Sampled source files: Package.swift, pre_10_update_version.sh, update_version.sh
+- Sampled source files: Package.swift, update_version.sh
 - Git tree state: captured
-- Evidence fingerprint: d4f039359a4784288dfe5c0eec1a7dd5d93074f88cccec7aaf2c7793af1740e9
+- Evidence fingerprint: 72377e58088cad9c094e2b9be0721c708762ebb5f098f3fda2cf490b2f4e60f8
 
 ## Unverified / unknown
 

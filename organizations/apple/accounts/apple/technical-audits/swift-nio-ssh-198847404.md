@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T09:32:13+00:00
+- Generated: 2026-12-29T00:02:00+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Swift, Shell
+- Languages: Swift
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/apple/swift-nio-ssh/blob/main/README.md
-- README SHA: c2bee350f74be637865aff1f2b4e287651f4e746
+- README SHA: a1e986161439dec9966b2cb9897a29115f2f6397
 - Manifests: none
 - Sampled source files: Benchmarks/Benchmarks/NIOSSHBenchmarks/Benchmarks.swift, Benchmarks/Benchmarks/NIOSSHBenchmarks/ManySmallCommandsPerConnection.swift, Benchmarks/Benchmarks/NIOSSHBenchmarks/OneCommandPerConnection.swift, Benchmarks/Benchmarks/NIOSSHBenchmarks/Shared.swift
 - Git tree state: captured
-- Evidence fingerprint: 1d01377556336799b7cd4f0116938d5e926a1df247be39328277ed5ec1d681ef
+- Evidence fingerprint: 5b4f19b22dab7d56308088cb9659c0c5f17f710cdb499415d3f3330c8fde8a13
 
 ## Unverified / unknown
 

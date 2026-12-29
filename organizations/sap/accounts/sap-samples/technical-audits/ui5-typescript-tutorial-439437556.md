@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T00:56:12+00:00
+- Generated: 2026-12-28T23:58:50+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: TypeScript, HTML, JavaScript
+- Languages: TypeScript, JavaScript, HTML
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @eslint/js, @openui5/types, @prettier/plugin-xml, @ui5/cli, @ui5/linter, @ui5/ts-interface-generator, @yeoman/adapter, @yeoman/types, babel-plugin-istanbul, chalk, eslint, eslint-plugin-jsdoc, glob, globals, husky, js-yaml, lint-staged, mem-fs, nominatim-client, nyc, package-json, prettier, prettier-plugin-properties, pretty-quick, puppeteer, rimraf, semver, typescript, typescript-eslint, ui5-middleware-livereload, ui5-test-runner, ui5-tooling-modules, ui5-tooling-transpile, upath, yeoman-environment, yeoman-generator, yeoman-test, yosay
 - Build/package tools: npm-compatible manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: generator/package.json, exercises/ex1/com.myorg.myapp/package.json, exercises/ex2/com.myorg.myapp/package.json, exercises/ex3/com.myorg.myapp/package.json, exercises/ex4/com.myorg.myapp/package.json, exercises/ex5/com.myorg.myapp/package.json
 - Sampled source files: generator/generators/app/index.js, generator/generators/app/templates/webapp/Component.ts, generator/generators/app/templates/webapp/controller/App.controller.ts, generator/generators/app/templates/webapp/controller/BaseController.ts
 - Git tree state: captured
-- Evidence fingerprint: cdd7909a753c3fa336d1ac4613cbb42b7c7f17b120fd8c750c561938043a06dd
+- Evidence fingerprint: 9ab4f1d8f8016c3366b8829929e2f1030cb4f52968d132d6fb62f1ad3dd597aa
 
 ## Unverified / unknown
 

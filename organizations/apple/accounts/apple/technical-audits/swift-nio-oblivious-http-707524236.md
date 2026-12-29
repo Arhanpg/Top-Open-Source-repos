@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T09:25:25+00:00
+- Generated: 2026-12-28T23:57:37+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/apple/swift-nio-oblivious-http/blob/main/README.md
-- README SHA: bbedd732f9951d0c622065fd904c9feda391bdf9
+- README SHA: 7ea160e0d42a3f9f35b0d2caed4e81701dbe4298
 - Manifests: none
 - Sampled source files: Package.swift, Sources/ObliviousDoH/Errors.swift, Sources/ObliviousDoH/ODoHRoutine.swift, Sources/ObliviousHTTP/BHTTPParser.swift
 - Git tree state: captured
-- Evidence fingerprint: 66026a8be8f78fbd9a99e736607341d308940fe26b672d7d117e447186bb7d04
+- Evidence fingerprint: 9a5d84e421e0f42ce17fbdbc389bba3e7693601531a64a2364454820f722ae79
 
 ## Unverified / unknown
 

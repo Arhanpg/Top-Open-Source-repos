@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-23T08:59:47+00:00
+- Generated: 2026-12-29T00:14:17+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: requirements.txt, setup.py, .github/actions/check-submodules/package.json, .github/actions/release-tag/package.json, .github/docker-images/al2-x64/Dockerfile, .github/docker-images/al2012-x64/Dockerfile
 - Sampled source files: .github/actions/check-submodules/index.js, .github/actions/release-tag/index.js, builder/__main__.py, builder/main.py
 - Git tree state: captured
-- Evidence fingerprint: 4394e062c43102dac59b383be3d7e4fb2077cfadd879affdaf7f90b8dd74bb7e
+- Evidence fingerprint: d61d38e0f78ae88851204f87e0e5c31c60cde953b9e5751485e3efd29653b949
 
 ## Unverified / unknown
 

@@ -1,10 +1,10 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-28T10:28:51+00:00
+Updated: 2026-12-29T00:21:17+00:00
 
 ## Status counts
 
-- evidence_only: 539
+- evidence_only: 552
 - insufficient_evidence: 12
 
 ## Repository dossiers
@@ -475,6 +475,19 @@ Updated: 2026-12-28T10:28:51+00:00
 | objectivec-ref-template-115095508 | evidence_only | [objectivec-ref-template-115095508.md](objectivec-ref-template-115095508.md) | [objectivec-ref-template-115095508.yaml](objectivec-ref-template-115095508.yaml) |
 | odata-docs-168217431 | evidence_only | [odata-docs-168217431.md](odata-docs-168217431.md) | [odata-docs-168217431.yaml](odata-docs-168217431.yaml) |
 | odata-sandbox-106953343 | evidence_only | [odata-sandbox-106953343.md](odata-sandbox-106953343.md) | [odata-sandbox-106953343.yaml](odata-sandbox-106953343.yaml) |
+| odata-sandbox2-105035369 | evidence_only | [odata-sandbox2-105035369.md](odata-sandbox2-105035369.md) | [odata-sandbox2-105035369.yaml](odata-sandbox2-105035369.yaml) |
+| office-365-management-api-140318949 | evidence_only | [office-365-management-api-140318949.md](office-365-management-api-140318949.md) | [office-365-management-api-140318949.yaml](office-365-management-api-140318949.yaml) |
+| office-developer-client-docs-127955284 | evidence_only | [office-developer-client-docs-127955284.md](office-developer-client-docs-127955284.md) | [office-developer-client-docs-127955284.yaml](office-developer-client-docs-127955284.yaml) |
+| office-developer-excel-pia-ref-dotnet-130752808 | evidence_only | [office-developer-excel-pia-ref-dotnet-130752808.md](office-developer-excel-pia-ref-dotnet-130752808.md) | [office-developer-excel-pia-ref-dotnet-130752808.yaml](office-developer-excel-pia-ref-dotnet-130752808.yaml) |
+| office-developer-exchange-docs-129274656 | evidence_only | [office-developer-exchange-docs-129274656.md](office-developer-exchange-docs-129274656.md) | [office-developer-exchange-docs-129274656.yaml](office-developer-exchange-docs-129274656.yaml) |
+| office-developer-exchange-ews-managed-api-ref-dotnet-130732414 | evidence_only | [office-developer-exchange-ews-managed-api-ref-dotnet-130732414.md](office-developer-exchange-ews-managed-api-ref-dotnet-130732414.md) | [office-developer-exchange-ews-managed-api-ref-dotnet-130732414.yaml](office-developer-exchange-ews-managed-api-ref-dotnet-130732414.yaml) |
+| office-developer-exchange-ews-proxy-ref-dotnet-130731692 | evidence_only | [office-developer-exchange-ews-proxy-ref-dotnet-130731692.md](office-developer-exchange-ews-proxy-ref-dotnet-130731692.md) | [office-developer-exchange-ews-proxy-ref-dotnet-130731692.yaml](office-developer-exchange-ews-proxy-ref-dotnet-130731692.yaml) |
+| office-developer-infopath-external-automation-ref-dotnet-130751279 | evidence_only | [office-developer-infopath-external-automation-ref-dotnet-130751279.md](office-developer-infopath-external-automation-ref-dotnet-130751279.md) | [office-developer-infopath-external-automation-ref-dotnet-130751279.yaml](office-developer-infopath-external-automation-ref-dotnet-130751279.yaml) |
+| office-developer-infopath-form-templates-ref-dotnet-130751851 | evidence_only | [office-developer-infopath-form-templates-ref-dotnet-130751851.md](office-developer-infopath-form-templates-ref-dotnet-130751851.md) | [office-developer-infopath-form-templates-ref-dotnet-130751851.yaml](office-developer-infopath-form-templates-ref-dotnet-130751851.yaml) |
+| office-developer-lync-client-ref-dotnet-130732743 | evidence_only | [office-developer-lync-client-ref-dotnet-130732743.md](office-developer-lync-client-ref-dotnet-130732743.md) | [office-developer-lync-client-ref-dotnet-130732743.yaml](office-developer-lync-client-ref-dotnet-130732743.yaml) |
+| office-developer-lync-evergreen-docs-128478847 | evidence_only | [office-developer-lync-evergreen-docs-128478847.md](office-developer-lync-evergreen-docs-128478847.md) | [office-developer-lync-evergreen-docs-128478847.yaml](office-developer-lync-evergreen-docs-128478847.yaml) |
+| office-developer-lync-persistent-chat-ref-dotnet-130735762 | evidence_only | [office-developer-lync-persistent-chat-ref-dotnet-130735762.md](office-developer-lync-persistent-chat-ref-dotnet-130735762.md) | [office-developer-lync-persistent-chat-ref-dotnet-130735762.yaml](office-developer-lync-persistent-chat-ref-dotnet-130735762.yaml) |
+| office-developer-lync-wfp-ref-dotnet-130733119 | evidence_only | [office-developer-lync-wfp-ref-dotnet-130733119.md](office-developer-lync-wfp-ref-dotnet-130733119.md) | [office-developer-lync-wfp-ref-dotnet-130733119.yaml](office-developer-lync-wfp-ref-dotnet-130733119.yaml) |
 | office365dsc-185458381 | evidence_only | [office365dsc-185458381.md](office365dsc-185458381.md) | [office365dsc-185458381.yaml](office365dsc-185458381.yaml) |
 | officedocs-exchange-test-pr-de-de-131181198 | evidence_only | [officedocs-exchange-test-pr-de-de-131181198.md](officedocs-exchange-test-pr-de-de-131181198.md) | [officedocs-exchange-test-pr-de-de-131181198.yaml](officedocs-exchange-test-pr-de-de-131181198.yaml) |
 | officedocs-exchange-test-pr-es-es-132021117 | evidence_only | [officedocs-exchange-test-pr-es-es-132021117.md](officedocs-exchange-test-pr-es-es-132021117.md) | [officedocs-exchange-test-pr-es-es-132021117.yaml](officedocs-exchange-test-pr-es-es-132021117.yaml) |

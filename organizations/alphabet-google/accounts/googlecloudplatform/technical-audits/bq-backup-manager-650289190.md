@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T08:17:18+00:00
+- Generated: 2026-12-29T00:03:30+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: services/pom.xml, services/configurator-app/pom.xml, services/dispatcher-app/pom.xml, services/library/pom.xml, services/snapshoter-bq-app/pom.xml, services/snapshoter-gcs-app/pom.xml
 - Sampled source files: services/configurator-app/src/main/java/com/google/cloud/pso/bq_snapshot_manager/configurator/ConfiguratorController.java, services/configurator-app/src/main/java/com/google/cloud/pso/bq_snapshot_manager/configurator/Environment.java, services/dispatcher-app/src/main/java/com/google/cloud/pso/bq_snapshot_manager/dispatcher/DispatcherController.java, services/dispatcher-app/src/main/java/com/google/cloud/pso/bq_snapshot_manager/dispatcher/Environment.java
 - Git tree state: captured
-- Evidence fingerprint: c8931529b8f5a58a66df6b0388ce5cc55a6022e2b3b315c14dfdacdcf4fac92b
+- Evidence fingerprint: bdfe54e2746367dd7b062cc741c227e40d11288e3aaa01dcca95dadc032022f0
 
 ## Unverified / unknown
 

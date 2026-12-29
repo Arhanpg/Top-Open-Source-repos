@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T22:21:38+00:00
+- Generated: 2026-12-28T23:56:56+00:00
 
 ## Project purpose
 
@@ -33,7 +33,7 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: evals/substitute_env.py, scripts/adc-headers.sh
+Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/adc-headers.sh
 
 ## Setup and usage
 
@@ -55,9 +55,9 @@ No explicit limitations extracted; this does not mean none exist.
 - README: https://github.com/GoogleCloudPlatform/bigquery-data-analytics-plugin/blob/main/README.md
 - README SHA: f7127d90ba9d7902b689532645a3761ea088eafc
 - Manifests: none
-- Sampled source files: evals/substitute_env.py, scripts/adc-headers.sh
+- Sampled source files: scripts/adc-headers.sh
 - Git tree state: captured
-- Evidence fingerprint: ebd8f8aa3f2ea22c6ddc6c7fdc084a37afad17918155a13712bef50565716e94
+- Evidence fingerprint: b8f8d8d6720d68e508f825240392fe8f5c70383909585f2df444cfd965ee182d
 
 ## Unverified / unknown
 

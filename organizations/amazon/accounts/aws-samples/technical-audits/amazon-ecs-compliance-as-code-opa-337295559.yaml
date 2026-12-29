@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T00:05:52+00:00'
+evidence_fingerprint: 00e6e3d1d8fb605179f6f5b70f147cb4458eb40fca9bfecedde0eca119a08f36
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-ecs-compliance-as-code-opa
+  repository_id: 337295559
+  url: https://github.com/aws-samples/amazon-ecs-compliance-as-code-opa
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-01-03T16:49:33Z'
+  stars: 8
+  readme_url: https://github.com/aws-samples/amazon-ecs-compliance-as-code-opa/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 34b00052410e287e496431b4a68fa954708bc4f0
+  manifest_paths:
+  - Makefile
+  - ecs-opa/go.mod
+  source_files_inspected:
+  - ecs-opa/main.go
+  repository_tree:
+    status: captured
+    sha: d0f6dbca9bac9c586b773443d35c15036e8a1b92
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository illustrates a way to implement Compliance as Code practices for Amazon Elastic Container
+    Service (Amazon ECS) using Open Policy Agent (OPA)
+  why_used: This repository illustrates a way to implement Compliance as Code practices for Amazon Elastic Container
+    Service (Amazon ECS) using Open Policy Agent (OPA)
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/aws/aws-lambda-go
+    - github.com/aws/aws-sdk-go
+    - github.com/open-policy-agent/opa
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ecs-opa/main.go'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-ecs-compliance-as-code-opa/blob/main/README.md
+  path: README.md
+  blob_sha: 34b00052410e287e496431b4a68fa954708bc4f0
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: a6699b6e82cde83cd6827c99c61a9078cc3c4250
+  retrieved: true
+- type: manifest
+  path: ecs-opa/go.mod
+  blob_sha: b2b7d481e6d3028253ba1075284032005dd02f5d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 10815
+    Makefile: 33
+- type: Git tree
+  status: captured
+  sha: d0f6dbca9bac9c586b773443d35c15036e8a1b92
+  truncated: false
+- type: source_file
+  path: ecs-opa/main.go
+  blob_sha: 7daaeae28ac19a1a510bcf6efca6045d0d802fd5
+  retrieved: true

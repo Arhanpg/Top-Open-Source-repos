@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T09:19:17+00:00
+- Generated: 2026-12-29T00:18:58+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: JavaScript, TypeScript, Shell
+- Languages: JavaScript, Shell, TypeScript
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: npm-compatible manifest
@@ -57,7 +57,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: .gi
 - Manifests: plugins/cce-platform/skills/cce-extensibility/evals/fixtures/existing-csf-untrusted/package.json, plugins/cce-platform/skills/cce-extensibility/evals/fixtures/existing-csf/package.json, plugins/cce-platform/skills/cce-extensibility/evals/fixtures/existing-service/package.json
 - Sampled source files: .github/scripts/check_agent_commands.py, .github/scripts/sarif_summary.py, .github/scripts/test_check_agent_commands.py, .github/scripts/test_ci_config.py
 - Git tree state: captured
-- Evidence fingerprint: fd679450f485ff9e688397d3710236446bc776493ac3b98cad710cc6e388f085
+- Evidence fingerprint: 002736f78c48c01b5d3983c28725ad3a401d72465ab896694900f9f2746142fa
 
 ## Unverified / unknown
 

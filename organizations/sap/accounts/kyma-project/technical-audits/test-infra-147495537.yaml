@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-22T09:23:57+00:00'
-evidence_fingerprint: 5b0d1f1c43eaf7d68484e7ad8fd8b06ed50755c8fe1042ae7cd9c9245f12ed2e
+generated_at: '2026-12-29T00:09:22+00:00'
+evidence_fingerprint: d12626b23e41d6b38d53773a77797b1d4516922d0b790734c3db253c353197b2
 repository_metadata:
   company: SAP
   account: kyma-project
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-19T22:57:05Z'
+  pushed_at: '2026-12-26T15:49:38Z'
   stars: 39
   readme_url: https://github.com/kyma-project/test-infra/blob/main/README.md
   readme_path: README.md
@@ -33,7 +33,7 @@ repository_metadata:
   - cmd/cloud-run/github-webhook-gateway/github-webhook-gateway.go
   repository_tree:
     status: captured
-    sha: b00f9b7663aa3bdce0655e12150c11e629edad1f
+    sha: 691877d9d0dbdff346470416cf50bbac5e24777a
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -179,19 +179,19 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: fe750092f4e05fd8ad523b18c24a541dededef9a
+  blob_sha: 66bcee19c8e6c85e279e94bf7b6cbead8afd0d1b
   retrieved: true
 - type: manifest
   path: cmd/image-builder/Dockerfile
-  blob_sha: edfaac14efecb9c8d92519d58549bbc7b5887230
+  blob_sha: 0b07c98eb65a5955cb5d3345ec7592868921e985
   retrieved: true
 - type: manifest
   path: cmd/oidc-token-verifier/Dockerfile
-  blob_sha: 3d9aaaaf4ba4da81ecf92c8439e0496206bb4361
+  blob_sha: a798ed2cad6a8a56dd61485f61f0a5c867eff397
   retrieved: true
 - type: manifest
   path: cmd/cloud-run/github-webhook-gateway/Dockerfile
-  blob_sha: c8bdd0790428c287ca71d37b7a9ded4a6e281450
+  blob_sha: 8526e98cb4a4ec9ee3097418adbabec96c95b54a
   retrieved: true
 - type: manifest
   path: cmd/cloud-run/slackmessagesender/Dockerfile
@@ -203,13 +203,13 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Go: 391495
+    Go: 396721
     HCL: 156734
     Python: 7940
     Dockerfile: 3543
 - type: Git tree
   status: captured
-  sha: b00f9b7663aa3bdce0655e12150c11e629edad1f
+  sha: 691877d9d0dbdff346470416cf50bbac5e24777a
   truncated: false
 - type: source_file
   path: cmd/image-builder/main.go
@@ -217,7 +217,7 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: cmd/oidc-token-verifier/main.go
-  blob_sha: 079d82ee3017ff35ae79926c3bcbdfb34a408c34
+  blob_sha: aec73c4273a8c2bf61305dac9ffe1933580287f3
   retrieved: true
 - type: source_file
   path: .github/actions/expose-jwt-action/index.js

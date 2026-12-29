@@ -1,0 +1,70 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-28T23:54:48+00:00'
+evidence_fingerprint: 77b507421098671a4ab426068a50a393263578409b9fdfc226581bca99ba8db4
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-ecs-anywhere-container-in-container-with-docker
+  repository_id: 393195847
+  url: https://github.com/aws-samples/amazon-ecs-anywhere-container-in-container-with-docker
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-08-05T23:45:23Z'
+  stars: 4
+  readme_url: https://github.com/aws-samples/amazon-ecs-anywhere-container-in-container-with-docker/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 016781b5980e0e1e785a2ec8310dbdeb8c62d45e
+  manifest_paths:
+  - Dockerfile
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: f54cf46c1f3f1b93cf1ddf643f3fdf1d280d5730
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: In order to run ECS Anywhere you need systemd and Docker. This repository is an approach for running
+    that *within* Docker using a Docker-in-Docker approach.
+  why_used: In order to run ECS Anywhere you need systemd and Docker. This repository is an approach for running
+    that *within* Docker using a Docker-in-Docker approach.
+  core_features: []
+  technology_stack:
+    languages:
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-ecs-anywhere-container-in-container-with-docker/blob/main/README.md
+  path: README.md
+  blob_sha: 016781b5980e0e1e785a2ec8310dbdeb8c62d45e
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 9e2480fb2377c455214c1f30bb89587dfa18a1e5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Dockerfile: 899
+- type: Git tree
+  status: captured
+  sha: f54cf46c1f3f1b93cf1ddf643f3fdf1d280d5730
+  truncated: false

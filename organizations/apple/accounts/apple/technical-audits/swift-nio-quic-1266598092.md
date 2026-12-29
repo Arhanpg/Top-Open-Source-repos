@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T09:27:41+00:00
+- Generated: 2026-12-28T23:59:52+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: Package.swift, Sources/NIOQUIC/BufferPool.swift, Sources/NIOQUIC/Collections/PagedBuffer.swift, Sources/NIOQUIC/ConnectionAdmissionController.swift
 - Git tree state: captured
-- Evidence fingerprint: 28db2a857bb9837c0bb6606480daa4d740f10b3b9d2f2111497dd558ea09fadf
+- Evidence fingerprint: da9eddb16c93be34a9fb2db7cadddb5cad83ce2260ce06a6595ad579a9ffed6b
 
 ## Unverified / unknown
 

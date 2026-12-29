@@ -6,15 +6,15 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T09:25:32+00:00
+- Generated: 2026-12-29T00:02:09+00:00
 
 ## Project purpose
 
-Unknown from inspected evidence
+A common set of APIs for recording the results of build, test, and other software development activities in a unified format, with tooling for processing the data. The design is described in the proposal, 0001 - Swift Structured Results.
 
 ## Why this project is used
 
-Unknown from inspected evidence
+A common set of APIs for recording the results of build, test, and other software development activities in a unified format, with tooling for processing the data. The design is described in the proposal, 0001 - Swift Structured Results.
 
 ## Core features
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Swift
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -33,7 +33,7 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: none
+Architecture is not interpreted in evidence-only mode. Sampled source files: Benchmarks/Package.swift, Benchmarks/Sources/ssr-bench/Attachments.swift, Benchmarks/Sources/ssr-bench/Batching.swift, Benchmarks/Sources/ssr-bench/Encoding.swift
 
 ## Setup and usage
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/swiftlang/swift-structured-results/blob/main/README.md
-- README SHA: 28dce8598993a0769a807ba3d55c2d17a17e2d36
+- README SHA: d50a61ee748c37b3225f9acc062a6ec62fb21625
 - Manifests: none
-- Sampled source files: none
+- Sampled source files: Benchmarks/Package.swift, Benchmarks/Sources/ssr-bench/Attachments.swift, Benchmarks/Sources/ssr-bench/Batching.swift, Benchmarks/Sources/ssr-bench/Encoding.swift
 - Git tree state: captured
-- Evidence fingerprint: 55db6fddd3c13cd865c00b89d328af8b954b124e71b8bd09b60f1a0e0d212700
+- Evidence fingerprint: 0c596a32b0802eb1b682f3d826aff6bb93b5460c4cb1796b5608e23da536e5f6
 
 ## Unverified / unknown
 

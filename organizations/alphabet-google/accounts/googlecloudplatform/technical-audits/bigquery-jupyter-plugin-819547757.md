@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T23:48:13+00:00
+- Generated: 2026-12-28T23:59:13+00:00
 
 ## Project purpose
 
@@ -55,7 +55,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, pyproject.toml, setup.py, ui-tests/package.json
 - Sampled source files: src/index.ts, style/index.js, src/common/dataframe.ts, src/common/format.spec.ts
 - Git tree state: captured
-- Evidence fingerprint: eafc686f298c8f0fb6bcbba471edca5e56c7441a5593ad3f23cf7d1df3933ded
+- Evidence fingerprint: 6304f9739ff8dff4b76fc233d044d80bb8c743126a4f71c80550da8b5703d861
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T09:19:49+00:00
+- Generated: 2026-12-29T00:15:46+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, pyproject.toml, apps/build-runner/Dockerfile, presentations/md2tty/package.json, apps/devcontainers/node-demo/package.json, apps/workstations/android-studio-for-platform/Dockerfile
 - Sampled source files: apps/devcontainers/node-demo/src/index.ts, apps/go-hello-world/src/go-hello-world/main.go, apps/java-hello-world/src/java-hello-world/src/main/java/hello/Application.java, apps/node-hello-world/src/node-hello-world/index.js
 - Git tree state: captured
-- Evidence fingerprint: d0aeff40989ea536b552c506d79bd2f14b7c77c364751c1e2aebc806a0b0967d
+- Evidence fingerprint: fbfa806ee72e3df637aa33e3038c5ca024bd1fa2cbf53eb49ef1ea19f87de610
 
 ## Unverified / unknown
 

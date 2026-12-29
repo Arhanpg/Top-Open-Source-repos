@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T09:24:53+00:00
+- Generated: 2026-12-29T00:17:46+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Java, JavaScript, Python, Rust, HTML, Smithy, CSS, Shell, Makefile, TypeScript, Go, C#
+- Languages: Java, JavaScript, Python, Rust, HTML, Smithy, CSS, Shell, Makefile, C++, C#, Ruby, PHP, TypeScript, Go, CMake
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Gradle Kotlin build file
@@ -33,7 +33,7 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: api-examples/types/rust-scan/src/main.rs, test-server-common/tools/mutation/rust-control/src/lib.rs, test-server-common/tools/mutation/rust-schemata/src/main.rs, test-server-common/tools/mutation/go-schemata/main.go
+Architecture is not interpreted in evidence-only mode. Sampled source files: api-examples/types/rust-scan/src/main.rs, test-server-common/tools/mutation/rust-control/src/lib.rs, test-server-common/tools/mutation/rust-schemata/src/main.rs, s3ec/test-server/servers/cpp-v2-transition-server/main.cpp
 
 ## Setup and usage
 
@@ -51,9 +51,9 @@ No setup information established.
 - README: https://github.com/aws/aws-crypto-tools-commons/blob/main/README.md
 - README SHA: 6fc2e1109dbbbf83c8eca48cc4abd1a2f1f54707
 - Manifests: dbesdk/test-server/Makefile, esdk/test-server/Makefile, mpl/test-server/Makefile, primitives/test-server/Makefile, s3ec/test-server/Makefile, test-server-common/orchestrator/build.gradle.kts
-- Sampled source files: api-examples/types/rust-scan/src/main.rs, test-server-common/tools/mutation/rust-control/src/lib.rs, test-server-common/tools/mutation/rust-schemata/src/main.rs, test-server-common/tools/mutation/go-schemata/main.go
+- Sampled source files: api-examples/types/rust-scan/src/main.rs, test-server-common/tools/mutation/rust-control/src/lib.rs, test-server-common/tools/mutation/rust-schemata/src/main.rs, s3ec/test-server/servers/cpp-v2-transition-server/main.cpp
 - Git tree state: captured
-- Evidence fingerprint: 010c1ebcca16efca63085320f66cf2dd3507d38ab256b02ba7d8c513042f8473
+- Evidence fingerprint: b1df359657a24e6bfa7c4ae33de10fba8669b4d5966d9c64fd0ac02ba8e90001
 
 ## Unverified / unknown
 

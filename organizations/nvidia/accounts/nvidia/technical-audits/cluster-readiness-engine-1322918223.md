@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-23T09:00:36+00:00
+- Generated: 2026-12-29T00:00:42+00:00
 
 ## Project purpose
 
@@ -78,7 +78,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, go.mod, Makefile, fern/package.json, images/cutlass-gemm/Dockerfile, test/uat/mokka/gemm-stub/Dockerfile
 - Sampled source files: cmd/manager/main.go, cmd/nvcrectl/main.go, cmd/integration/deadline_test.go, cmd/integration/deletion_wait_test.go
 - Git tree state: captured
-- Evidence fingerprint: 10ed4360f0d3e05fa864d5ed01a2fa266f6d34ed0283e822b218954c8c7cc800
+- Evidence fingerprint: d321781c35e9cb5aba365f342f1b3f7355899970b631bf2824b0d2f7a25eed93
 
 ## Unverified / unknown
 

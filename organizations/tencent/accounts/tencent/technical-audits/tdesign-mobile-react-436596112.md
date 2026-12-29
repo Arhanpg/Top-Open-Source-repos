@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T09:17:09+00:00
+- Generated: 2026-12-29T00:07:29+00:00
 
 ## Project purpose
 
@@ -59,7 +59,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json
 - Sampled source files: src/action-sheet/style/index.js, src/avatar/index.ts, src/avatar/style/index.js, src/back-top/index.ts
 - Git tree state: captured
-- Evidence fingerprint: ad5b94e28c4c0bf963ac89b3fb1aa68a0eed19615c455fd958e632a79eccf542
+- Evidence fingerprint: 015449af4d737bcbd08533ba733dc55cb63e2b5e5b2c1655fe9d098c9800a334
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T00:46:57+00:00
+- Generated: 2026-12-29T00:18:33+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: LINUX/Synapse-TestConnection-linux.sh, MAC/Synapse-TestConnection-mac.sh, MAC/Test-Synapse-TestConnection-mac.sh
 - Git tree state: captured
-- Evidence fingerprint: 078e02444fe98d0abe80a62633349ba255879df08268f33cee488db39a240867
+- Evidence fingerprint: 9c5d56a81963925f217481df64c1d65bee70718ec6820640185eac5821f9a9ba
 
 ## Unverified / unknown
 

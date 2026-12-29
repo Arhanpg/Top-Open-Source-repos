@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T09:28:53+00:00
+- Generated: 2026-12-29T00:15:30+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, internal/builds/package.json, internal/tests/package.json, internal/utils/package.json, packages/auto-import-resolver/package.json, packages/components/package.json
 - Sampled source files: packages/auto-import-resolver/src/index.ts, packages/tdesign-vue-next-nuxt/src/config/index.ts, packages/tdesign-vue-next/site/src/router/index.ts, internal/builds/mobile-vue/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 293a2b8cdb55eacfb1b01ff8f75cca9e9ea383d9873059b94f090bc15b4531b7
+- Evidence fingerprint: ee05568d21fd6aea7e0c61931bd368dbe8dc08209ca07c11e3d20957e4cc990c
 
 ## Unverified / unknown
 

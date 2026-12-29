@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T00:35:01+00:00
+- Generated: 2026-12-29T00:09:13+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: cuequivariance/pyproject.toml, cuequivariance_jax/pyproject.toml, cuequivariance_torch/pyproject.toml, docs/requirements.txt, skills/cuequivariance-jax/scripts/requirements.txt, skills/cuequivariance-torch/scripts/requirements.txt
 - Sampled source files: cuequivariance/cuequivariance/__main__.py, cuequivariance_jax/cuequivariance_jax/__main__.py, cuequivariance_torch/cuequivariance_torch/__main__.py, .github/evals/cueq_challenges.py
 - Git tree state: captured
-- Evidence fingerprint: 2fbeaa1af1961d468cd62a1a3d0bc05f4b69ec76ee9a6fff0de5966458b176a1
+- Evidence fingerprint: 4cd72bd8a2455d4fb6290cc8a9d308f7330db529b3431e4a77072da965ced0bf
 
 ## Unverified / unknown
 

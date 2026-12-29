@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T20:31:15+00:00
+- Generated: 2026-12-29T00:14:57+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: AutomationCatalogForPowerPlatform/ACPP.Client/package.json
 - Sampled source files: AutomationCatalogForPowerPlatform/ACPP.Client/src/i18n/index.ts, AutomationCatalogForPowerPlatform/ACPP.Client/src/apiRoutes.ts, AutomationCatalogForPowerPlatform/ACPP.Client/src/common.styles.ts, AutomationCatalogForPowerPlatform/ACPP.Client/src/common/contexts/AppContext.ts
 - Git tree state: captured
-- Evidence fingerprint: c720a3a450910329a9a5d7bc209f887b867d183a113310c46e1eb22d2716d61e
+- Evidence fingerprint: e5a66652eef3689a4f75c7a2d020f5dc849ac59f67dd513f08f408a9b04f5258
 
 ## Unverified / unknown
 

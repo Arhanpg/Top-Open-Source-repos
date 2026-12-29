@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T09:36:45+00:00
+- Generated: 2026-12-29T00:06:16+00:00
 
 ## Project purpose
 
@@ -53,11 +53,11 @@ No setup information established.
 ## Evidence and provenance
 
 - README: https://github.com/apple/swift-nio-transport-services/blob/main/README.md
-- README SHA: 7f231ab6aa7a4da24a774a1d9141c76cac046707
+- README SHA: 7e200f54dede56957e541bc3701c88c20aa09f47
 - Manifests: none
 - Sampled source files: Package.swift, Sources/NIOTransportServices/AcceptHandler.swift, Sources/NIOTransportServices/Datagram/NIOTSDatagramConnectionBootstrap.swift, Sources/NIOTransportServices/Datagram/NIOTSDatagramConnectionChannel.swift
 - Git tree state: captured
-- Evidence fingerprint: 244420044663de79d305f25c9f69f70cc02a78a366e22dcb39c3f898097c02d4
+- Evidence fingerprint: 68df9579ec53d519ec6632a602220cf8263cf15cddaf5e61e79592e3d943c567
 
 ## Unverified / unknown
 

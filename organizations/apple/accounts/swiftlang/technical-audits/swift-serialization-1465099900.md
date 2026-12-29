@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T09:20:45+00:00
+- Generated: 2026-12-28T23:57:45+00:00
 
 ## Project purpose
 
@@ -56,7 +56,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: Ben
 - Manifests: none
 - Sampled source files: Benchmarks/Benchmarks/JSON/Catalog.swift, Benchmarks/Benchmarks/JSON/CatalogCommon.swift, Benchmarks/Benchmarks/JSON/CoordinateFormat.swift, Benchmarks/Benchmarks/JSON/CoordinateFormatCommon.swift
 - Git tree state: captured
-- Evidence fingerprint: 8a7d5bf4aab2d9d2a2f740bfb5977c9205c13266d94f5708779891ffd317ad89
+- Evidence fingerprint: 70e6bc6b4ca2629dcb5d5936f2e0adedf1db2b076d9cf79b5c24581f364fe5df
 
 ## Unverified / unknown
 

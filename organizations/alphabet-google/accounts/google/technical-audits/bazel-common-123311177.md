@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-23T09:11:07+00:00
+- Generated: 2026-12-29T00:11:44+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: tools/jarjar/jarjar_runner.sh, tools/jarjar/jarjar_validator.sh
 - Git tree state: captured
-- Evidence fingerprint: 97efb0c752cd507d113fcf8c869ba8c5eedade3fbe1d6f87de243b56929f99d4
+- Evidence fingerprint: fbad21623642b6936d7e61a49f3d9ccc19d3fbbedb097c7423fc3765dd1fe9bb
 
 ## Unverified / unknown
 

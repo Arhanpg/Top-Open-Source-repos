@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T08:58:34+00:00
+- Generated: 2026-12-29T00:12:01+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/aws/aws-cdk-rfcs/blob/main/README.md
-- README SHA: 068e0f6eb538c0864025ca227ec2df2d8974e929
+- README SHA: 0fadb71b9aadcf38041243bac56b6aa66f81b63d
 - Manifests: tools/linters/package.json, tools/rfc-render/package.json
 - Sampled source files: lint.sh, render-table.sh, tools/rfc-render/fetch-issues.js, tools/rfc-render/inject-table.js
 - Git tree state: captured
-- Evidence fingerprint: 63a3eeb391de513772a7d39a693fcd3c9ff7d854a5345e00b5809732bb0c6a13
+- Evidence fingerprint: 5ce8a4e52f289ab72a96f197914a04c311b0f475cfe9ebda90faeb9b1bba68fc
 
 ## Unverified / unknown
 

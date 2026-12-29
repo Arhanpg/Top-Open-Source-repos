@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-22T09:18:37+00:00'
-evidence_fingerprint: 74e7a5522f0334bb011223b1bbee54dbb9835a9de575203063a6dcb9ca103378
+generated_at: '2026-12-28T23:55:38+00:00'
+evidence_fingerprint: 0fc879399b02efc2c25afa6c07810cfb2d7bfcb428a51c90314e4bf03f49ec62
 repository_metadata:
   company: Microsoft
   account: dotnet
@@ -14,18 +14,18 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-19T11:03:18Z'
+  pushed_at: '2026-12-23T14:58:13Z'
   stars: 861
   readme_url: https://github.com/dotnet/dev-proxy/blob/main/README.md
   readme_path: README.md
-  readme_sha: dd08afd39e17e6bc62fbca0b501f2c95586ccfc6
+  readme_sha: e4f72bf20fa6212b9f7647981ca63fd8a2485608
   manifest_paths:
   - Dockerfile
   - npm/cli/package.json
+  - samples/ci-integration/package.json
   - tests/clients/python/requirements.txt
   - tests/emulators/github/package.json
   - features/test/dev-proxy/no_trust_certificate/Dockerfile
-  - features/test/dev-proxy/non_root_user/Dockerfile
   source_files_inspected:
   - features/src/dev-proxy/install.sh
   - features/src/dev-proxy/scripts/post-create.sh
@@ -33,7 +33,7 @@ repository_metadata:
   - npm/cli/lib/shim.js
   repository_tree:
     status: captured
-    sha: 5ba7a0223928b1365fd7245351e5be643fc80f40
+    sha: ed0394289762b55a7a2d7cd37acefbef4678f597
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -49,17 +49,22 @@ analysis:
     - Inno Setup
     - Python
     - Dockerfile
+    - Go
     frameworks_and_libraries: []
     dependencies:
+    - '@devproxy/cli'
     - anyio
     - certifi
+    - charset-normalizer
     - emulate
     - exceptiongroup
     - h11
     - httpcore
     - httpx
     - idna
+    - requests
     - typing_extensions
+    - urllib3
     - websockets
     build_and_package_tools:
     - Docker build configuration
@@ -81,7 +86,7 @@ evidence_sources:
 - type: README
   url: https://github.com/dotnet/dev-proxy/blob/main/README.md
   path: README.md
-  blob_sha: dd08afd39e17e6bc62fbca0b501f2c95586ccfc6
+  blob_sha: e4f72bf20fa6212b9f7647981ca63fd8a2485608
   retrieved: true
 - type: manifest
   path: Dockerfile
@@ -92,8 +97,12 @@ evidence_sources:
   blob_sha: 4593e10dd3a2158f754f9c30267fdbd07fed988d
   retrieved: true
 - type: manifest
+  path: samples/ci-integration/package.json
+  blob_sha: de831814a55a8b848477576372d09377b52748f2
+  retrieved: true
+- type: manifest
   path: tests/clients/python/requirements.txt
-  blob_sha: 3e036342d603b08a5faa1f616d2b4f022983f6bb
+  blob_sha: bf9934962773b25ea383807be777af52682ce3ed
   retrieved: true
 - type: manifest
   path: tests/emulators/github/package.json
@@ -103,22 +112,19 @@ evidence_sources:
   path: features/test/dev-proxy/no_trust_certificate/Dockerfile
   blob_sha: e7b3a543f8a321a9922bde7061a7eb518188b580
   retrieved: true
-- type: manifest
-  path: features/test/dev-proxy/non_root_user/Dockerfile
-  blob_sha: e7b3a543f8a321a9922bde7061a7eb518188b580
-  retrieved: true
 - type: GitHub Languages API
   values:
-    C#: 3744280
-    Shell: 47397
-    JavaScript: 43028
-    PowerShell: 17451
+    C#: 4233677
+    Shell: 63223
+    JavaScript: 43805
+    PowerShell: 20968
     Inno Setup: 5991
-    Python: 3871
+    Python: 4728
     Dockerfile: 2257
+    Go: 600
 - type: Git tree
   status: captured
-  sha: 5ba7a0223928b1365fd7245351e5be643fc80f40
+  sha: ed0394289762b55a7a2d7cd37acefbef4678f597
   truncated: false
 - type: source_file
   path: features/src/dev-proxy/install.sh

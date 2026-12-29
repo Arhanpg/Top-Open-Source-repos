@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-23T20:11:16+00:00
+- Generated: 2026-12-29T00:16:49+00:00
 
 ## Project purpose
 
@@ -71,7 +71,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, packages/ccf-database/package.json, packages/ledger-parser/package.json, packages/scitt-wasm/package.json
 - Sampled source files: packages/ccf-database/src/index.ts, packages/ledger-parser/src/index.ts, src/components/chat/index.ts, src/components/governance/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 815143f88180cb3ff1a427af42ef9e68161b285cf43bb2f7fd8d7d1266a1ec7c
+- Evidence fingerprint: fcbc9d3296f40febc922679b2c30c0b4753fb878dcc0acce1421f57b85de9ed3
 
 ## Unverified / unknown
 

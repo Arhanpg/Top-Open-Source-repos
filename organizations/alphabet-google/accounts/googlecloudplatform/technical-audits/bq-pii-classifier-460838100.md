@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T08:22:54+00:00
+- Generated: 2026-12-29T00:05:37+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: services/pom.xml, helpers/bq-list-locations/requirements.txt, services/dispatcher-inspection-app/pom.xml, services/dispatcher-tagging-app/pom.xml, services/inspector-app/pom.xml, services/library/pom.xml
 - Sampled source files: helpers/bq-list-locations/main.py, helpers/bq-remote-functions/get-policy-tags/main.py, services/dispatcher-inspection-app/src/main/java/com/google/cloud/pso/bq_pii_classifier/dispatcher/Environment.java, services/dispatcher-inspection-app/src/main/java/com/google/cloud/pso/bq_pii_classifier/dispatcher/InspectionDispatcherController.java
 - Git tree state: captured
-- Evidence fingerprint: 22355fc467727d92d9835f08399f73beb9f58323e1f4937091dc259c5e5fa5b7
+- Evidence fingerprint: 615360566ec7638988192900ee4645dab841904a935255071b457664fa1c03da
 
 ## Unverified / unknown
 

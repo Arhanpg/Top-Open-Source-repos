@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T23:57:33+00:00
+- Generated: 2026-12-29T00:12:32+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: Benchmarks/Benchmarks/ServiceContextBenchmarks/Benchmarks.swift, Benchmarks/Benchmarks/ServiceContextBenchmarks/PassAroundStaticStrings.swift, Benchmarks/Benchmarks/ServiceContextBenchmarks/Shared.swift, Benchmarks/Package.swift
 - Git tree state: captured
-- Evidence fingerprint: fe29c9479684af5e0029fdc24cfcfd212130bcb54349700dbcf363a2c62c2d58
+- Evidence fingerprint: 96bfb5b24d8aeaa0b8c30c1ea89ab53888e2c4ef18614ef44c26de596556ca07
 
 ## Unverified / unknown
 

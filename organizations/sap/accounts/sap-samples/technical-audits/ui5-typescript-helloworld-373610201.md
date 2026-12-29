@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T00:54:26+00:00
+- Generated: 2026-12-28T23:56:32+00:00
 
 ## Project purpose
 
@@ -51,7 +51,7 @@ No setup information established.
 - Manifests: package.json
 - Sampled source files: webapp/Component.ts, webapp/controller/App.controller.ts
 - Git tree state: captured
-- Evidence fingerprint: ec05643fa7033eaab3ad07f8c4e18c9e671e1d01888361f139ae3dbd6a903ef3
+- Evidence fingerprint: 814fca6a7b30a6420d5595c8010e06a6c06fd69d5b37cd5d970bbaf177277d33
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-23T20:08:19+00:00
+- Generated: 2026-12-29T00:13:45+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, pyproject.toml, setup.py, src/CMakeLists.txt, test/CMakeLists.txt, tools/requirements.txt
 - Sampled source files: bindings/rust/src/lib.rs, bindings/rust/src/ffi.rs, bindings/rust/src/rust_api.cc, bindings/rust/src/rust_api.h
 - Git tree state: captured
-- Evidence fingerprint: acad15dba4673e0eece8127a44296e3ec4d84dc418594d6a36b19480da68b1ed
+- Evidence fingerprint: 194b9be6084b87a3a5caac00463b3a6c7c1bdf0135d0f34e6982ba9865298439
 
 ## Unverified / unknown
 

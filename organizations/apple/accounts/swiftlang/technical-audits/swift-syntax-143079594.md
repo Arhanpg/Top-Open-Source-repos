@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T09:27:49+00:00
+- Generated: 2026-12-29T00:04:17+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, Sources/CMakeLists.txt, cmake/modules/CMakeLists.txt, Sources/_SwiftLibraryPluginProviderCShims/CMakeLists.txt, Sources/_SwiftSyntaxCShims/CMakeLists.txt, Sources/SwiftBasicFormat/CMakeLists.txt
 - Sampled source files: Sources/_InstructionCounter/src/InstructionsExecuted.c, SwiftParserCLI/Sources/InstructionCounter/src/InstructionsExecuted.c, CodeGeneration/Package.swift, CodeGeneration/Sources/generate-swift-syntax/ChildNodeChoices.swift
 - Git tree state: captured
-- Evidence fingerprint: a731bfb5bdf999caa223adbb3ff59101362f83c2c6dbad58291ad302aabcf63b
+- Evidence fingerprint: a948585e1700c89dc1370b11e58653506465021a2ecd564aeb8edefe3b992027
 
 ## Unverified / unknown
 

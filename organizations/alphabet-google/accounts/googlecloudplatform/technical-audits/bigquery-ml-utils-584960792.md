@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T22:24:11+00:00
+- Generated: 2026-12-29T00:01:21+00:00
 
 ## Project purpose
 
@@ -56,7 +56,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: requirements.txt, setup.py
 - Sampled source files: __init__.py, build_pip_pkg.sh, configure.py, inference/__init__.py
 - Git tree state: captured
-- Evidence fingerprint: fdb74e9d723e0a94f7672db94df949bcc379935aa9a24c64a686ebba8a78ac0c
+- Evidence fingerprint: 8938fb671e8406e59cae08381fa2835ae7d20b62be725c401495f2a8057e56ad
 
 ## Unverified / unknown
 

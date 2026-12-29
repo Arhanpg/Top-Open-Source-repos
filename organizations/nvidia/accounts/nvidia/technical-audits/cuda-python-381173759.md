@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T00:55:56+00:00
+- Generated: 2026-12-29T00:13:22+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: ci/pyproject.toml, cuda_bindings_12/pyproject.toml, cuda_bindings_12/setup.py, cuda_bindings_13/pyproject.toml, cuda_bindings_13/setup.py, cuda_core/pyproject.toml
 - Sampled source files: benchmarks/cuda_bindings/runner/main.py, cuda_core/cuda/core/__init__.py, cuda_core/cuda/core/_bindings_floor.py, cuda_core/cuda/core/_cpp/rt/api.hpp
 - Git tree state: captured
-- Evidence fingerprint: ebef9c69879962069e18b6644bfc0c83e28b31e16fe278c43e92be22bab406d1
+- Evidence fingerprint: c26f5a82e3130ca6f7c1ab11dc0bab5606245dfd8e6cf49b6148f43620783ff1
 
 ## Unverified / unknown
 

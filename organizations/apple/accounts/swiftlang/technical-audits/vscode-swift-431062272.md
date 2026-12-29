@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T09:41:25+00:00
+- Generated: 2026-12-29T00:12:41+00:00
 
 ## Project purpose
 
@@ -69,7 +69,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, .devcontainer/Dockerfile, assets/test/cmake-compile-flags/CMakeLists.txt, assets/test/cmake/CMakeLists.txt
 - Sampled source files: src/process-list/index.ts, src/sourcekit-lsp/extensions/index.ts, scripts/lib/utilities.ts, src/askpass/askpass-main.ts
 - Git tree state: captured
-- Evidence fingerprint: 1b677ff093c76f679284cb410297caa43116bd25198029344b1ee02a87d722bb
+- Evidence fingerprint: 200968e774f9a20a0c97c9a56b6256106bf1dba0bb7b7ed9687c935a1bbb54f4
 
 ## Unverified / unknown
 

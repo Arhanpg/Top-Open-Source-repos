@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T09:39:33+00:00
+- Generated: 2026-12-29T00:13:05+00:00
 
 ## Project purpose
 
@@ -66,7 +66,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml
 - Sampled source files: src/autosaddler/v1/adapters/meta_are_adapter/__main__.py, src/autosaddler/v1/proposer/autosaddler/cli.py, src/autosaddler/v2/cli.py, src/autosaddler/v3/cli.py
 - Git tree state: captured
-- Evidence fingerprint: 704498407f1ea307c1bb76e0db88aed3fca231e238d64f5745b4e0a37a5ea9a2
+- Evidence fingerprint: 25bcf2c640731ae8420f335b1993514e8a1ab6662bae892a815d3c13a7134890
 
 ## Unverified / unknown
 

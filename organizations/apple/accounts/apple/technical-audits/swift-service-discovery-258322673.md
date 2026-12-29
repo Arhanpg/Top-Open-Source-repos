@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T00:00:05+00:00
+- Generated: 2026-12-29T00:14:32+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: Package.swift, Sources/ServiceDiscovery/FilterInstanceServiceDiscovery.swift, Sources/ServiceDiscovery/HostPort.swift, Sources/ServiceDiscovery/InMemoryServiceDiscovery.swift
 - Git tree state: captured
-- Evidence fingerprint: 7f7853eec88d43a54b7f73e5b6cefc9713e9a3441403284b570c6d126291284a
+- Evidence fingerprint: c17968ad8f3e2640af66e0eb8efd5d52287dce295e664134bcd80f022b5a025b
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T09:32:45+00:00
+- Generated: 2026-12-29T00:04:41+00:00
 
 ## Project purpose
 
@@ -54,7 +54,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: BASE/src/Microsoft.ApplicationInsights/Channel/ITelemetry.cs, BASE/src/Microsoft.ApplicationInsights/DataContracts/AvailabilityTelemetry.cs, BASE/src/Microsoft.ApplicationInsights/DataContracts/DependencyTelemetry.cs, BASE/src/Microsoft.ApplicationInsights/DataContracts/EventTelemetry.cs
 - Git tree state: captured
-- Evidence fingerprint: f19bccfefe390be880e91202a4f96dedebca20927cdc2220bf7e28fade0f88ec
+- Evidence fingerprint: d5d67a392be83712edf27b024770d23319475773b8d4261ac35fc38007584b8f
 
 ## Unverified / unknown
 

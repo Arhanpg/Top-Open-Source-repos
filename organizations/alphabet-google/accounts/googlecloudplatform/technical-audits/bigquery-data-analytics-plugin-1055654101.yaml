@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-21T22:21:38+00:00'
-evidence_fingerprint: ebd8f8aa3f2ea22c6ddc6c7fdc084a37afad17918155a13712bef50565716e94
+generated_at: '2026-12-28T23:56:56+00:00'
+evidence_fingerprint: b8f8d8d6720d68e508f825240392fe8f5c70383909585f2df444cfd965ee182d
 repository_metadata:
   company: Alphabet (Google)
   account: GoogleCloudPlatform
@@ -14,18 +14,17 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-19T00:57:45Z'
-  stars: 56
+  pushed_at: '2026-12-22T00:50:31Z'
+  stars: 57
   readme_url: https://github.com/GoogleCloudPlatform/bigquery-data-analytics-plugin/blob/main/README.md
   readme_path: README.md
   readme_sha: f7127d90ba9d7902b689532645a3761ea088eafc
   manifest_paths: []
   source_files_inspected:
-  - evals/substitute_env.py
   - scripts/adc-headers.sh
   repository_tree:
     status: captured
-    sha: 0e6e216c4050c9fcec0be25a9a8baae3fda684f9
+    sha: c06b791c845ed6dc11cbf61dbbc04bb1b353d060
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -44,8 +43,7 @@ analysis:
     databases_and_storage: []
     infrastructure: []
     platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: evals/substitute_env.py,
-    scripts/adc-headers.sh'
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/adc-headers.sh'
   setup_and_usage:
   - 'Installation & Usage: To start interacting with your database, install the extension for your preferred AI
     agent, then launch the agent and use natural language to ask questions or perform tasks.'
@@ -74,12 +72,8 @@ evidence_sources:
     Shell: 151
 - type: Git tree
   status: captured
-  sha: 0e6e216c4050c9fcec0be25a9a8baae3fda684f9
+  sha: c06b791c845ed6dc11cbf61dbbc04bb1b353d060
   truncated: false
-- type: source_file
-  path: evals/substitute_env.py
-  blob_sha: 4ec23f66021b19f20e99ccfa2e9db4d50d47cec3
-  retrieved: true
 - type: source_file
   path: scripts/adc-headers.sh
   blob_sha: b698df496785f210cf4ecc7b40e019eec9318ee3

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T19:08:00+00:00
+- Generated: 2026-12-29T00:05:21+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json
 - Sampled source files: app.js, components/filter-popup/index.js, components/filter/index.js, components/goods-card/index.js
 - Git tree state: captured
-- Evidence fingerprint: 55981c39e712d1998855229fec9ba43a523bd8e27eef2a3307ad0ac3df0b3fbc
+- Evidence fingerprint: b5fe6933ca49d367d285aea0460ac74e695d4d4131dd1c2fbcb2216e65edf856
 
 ## Unverified / unknown
 

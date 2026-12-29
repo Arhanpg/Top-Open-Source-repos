@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-23T09:07:47+00:00
+- Generated: 2026-12-29T00:18:02+00:00
 
 ## Project purpose
 
@@ -53,7 +53,7 @@ No setup information established.
 - Manifests: build.gradle.kts, CMakeLists.txt, pom.xml, android/build.gradle, android/crt/build.gradle, samples/CustomKeyOps/pom.xml
 - Sampled source files: android/crt/src/main/java/software/amazon/awssdk/crt/android/CrtPlatformImpl.java, android/crt/src/main/java/software/amazon/awssdk/crt/io/TlsAndroidPrivateKeyOperationHandler.java, samples/CustomKeyOps/src/main/java/com/example/customkeyops/CustomKeyOps.java, samples/mqtt5/src/main/java/com/example/mqtt5/Mqtt5Sample.java
 - Git tree state: captured
-- Evidence fingerprint: 106ae4c4dee4ebf644c0367783aac357d59d6d14360b595a472d8898f35e7115
+- Evidence fingerprint: 2b41605f8bc8dc1339a7b0e0cb3e7c1234cc93e17b3fe4b5147980ac7a5fbf63
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T23:23:09+00:00
+- Generated: 2026-12-29T00:11:05+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No setup information established.
 - Manifests: appium-mcp-server/pyproject.toml, bdd_ai_toolkit/package.json, behave-demo/pyproject.toml, docs/Dockerfile, docs/package.json, pywinauto-mcp-server/pyproject.toml
 - Sampled source files: bdd_ai_toolkit/src/bdd-feature-support/cache/index.ts, bdd_ai_toolkit/src/bdd-feature-support/core/gherkin/index.ts, bdd_ai_toolkit/src/bdd-feature-support/core/index.ts, bdd_ai_toolkit/src/bdd-feature-support/core/matching/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 75e8467a5e3741f4373c743df1cc9e8e3432f0e9148442099743991dc3645ed9
+- Evidence fingerprint: 524230974b7c5a5540a1f9c5b01df486b6cc40b955fae0c9216277ce77918db4
 
 ## Unverified / unknown
 

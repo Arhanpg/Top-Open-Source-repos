@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T19:30:50+00:00
+- Generated: 2026-12-28T23:54:57+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: dsql-lint/Cargo.toml, flyway/build.gradle, dsql-lint/pypi/pyproject.toml, vscode/sqltools-driver/package.json, dsql-lint/npm/dsql-lint-darwin-arm64/package.json, dsql-lint/npm/dsql-lint-darwin-x64/package.json
 - Sampled source files: dsql-lint/src/grammar/mod.rs, dsql-lint/src/lib.rs, dsql-lint/src/main.rs, dsql-lint/src/rules/mod.rs
 - Git tree state: captured
-- Evidence fingerprint: 73037392225e1c5cd2c18dcb5da230a8d8235f72ff377165c9dab19725877889
+- Evidence fingerprint: d810b177d51ac7165c68a1a6e5a699b12d880215c86b1aa8b5f18d54211ab256
 
 ## Unverified / unknown
 

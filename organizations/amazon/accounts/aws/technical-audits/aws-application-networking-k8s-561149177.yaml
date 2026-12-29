@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-21T22:31:38+00:00'
-evidence_fingerprint: dbda8beeed9cee9392a28f9983e7de734c2df2f0f97043af114a4eeb84aba89d
+generated_at: '2026-12-29T00:05:45+00:00'
+evidence_fingerprint: 6c33f2865ae25f72e1df5e498ba2341aec28ccfa77d967e2a8e1bb72db38799b
 repository_metadata:
   company: Amazon
   account: aws
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-19T00:53:15Z'
-  stars: 281
+  pushed_at: '2026-12-24T19:24:04Z'
+  stars: 277
   readme_url: https://github.com/aws/aws-application-networking-k8s/blob/main/README.md
   readme_path: README.md
-  readme_sha: 5a6ca9185746d76f7f1416f52d0e34dd17757bb0
+  readme_sha: 176035ff49e04ed8cfe039294ac089d0077726f8
   manifest_paths:
   - Dockerfile
   - go.mod
@@ -32,7 +32,7 @@ repository_metadata:
   - pkg/apis/applicationnetworking/v1alpha1/common.go
   repository_tree:
     status: captured
-    sha: ff37ff9df4a15600f76112df4e04b34e80b386cf
+    sha: 785cf3fffe1a6a5baa60e96dac271a5c389111ef
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -127,9 +127,7 @@ analysis:
     - github.com/gorilla/websocket
     - github.com/hashicorp/golang-lru/v2
     - github.com/imdario/mergo
-    - github.com/josharian/intern
     - github.com/json-iterator/go
-    - github.com/mailru/easyjson
     - github.com/miekg/dns
     - github.com/moby/spdystream
     - github.com/modern-go/concurrent
@@ -170,6 +168,8 @@ analysis:
     - gopkg.in/evanphx/json-patch.v4
     - gopkg.in/inf.v0
     - gopkg.in/tomb.v1
+    - gopkg.in/yaml.v3
+    - idna
     build_and_package_tools:
     - Docker build configuration
     - Go module manifest
@@ -194,7 +194,7 @@ evidence_sources:
 - type: README
   url: https://github.com/aws/aws-application-networking-k8s/blob/main/README.md
   path: README.md
-  blob_sha: 5a6ca9185746d76f7f1416f52d0e34dd17757bb0
+  blob_sha: 176035ff49e04ed8cfe039294ac089d0077726f8
   retrieved: true
 - type: manifest
   path: Dockerfile
@@ -202,7 +202,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: 4749cef9d784e200d986bb5db88b9b486bee306f
+  blob_sha: 7068b65eddfa52bf9b6c0fc381f2a0123eb53b16
   retrieved: true
 - type: manifest
   path: Makefile
@@ -210,7 +210,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: requirements.txt
-  blob_sha: 8e485d403808e75045fcb64162b232db71d0d489
+  blob_sha: 562c2c3e497da4389389e92a149f129b2dcf5325
   retrieved: true
 - type: manifest
   path: test/go.mod
@@ -218,18 +218,18 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Go: 2532968
+    Go: 2618084
     Shell: 36493
     Makefile: 10927
     Go Template: 6476
     Dockerfile: 1052
 - type: Git tree
   status: captured
-  sha: ff37ff9df4a15600f76112df4e04b34e80b386cf
+  sha: 785cf3fffe1a6a5baa60e96dac271a5c389111ef
   truncated: false
 - type: source_file
   path: cmd/aws-application-networking-k8s/main.go
-  blob_sha: a8777c35339ec5cf9cfed63b006ef8f9c1581741
+  blob_sha: 8cecac47aa7ff86d6e97e2169f923d5286327714
   retrieved: true
 - type: source_file
   path: pkg/apis/applicationnetworking/v1alpha1/accesslogpolicy_types.go

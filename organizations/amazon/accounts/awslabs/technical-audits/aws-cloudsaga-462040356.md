@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T20:34:51+00:00
+- Generated: 2026-12-29T00:12:17+00:00
 
 ## Project purpose
 
@@ -58,7 +58,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: clo
 - Manifests: pyproject.toml
 - Sampled source files: cloudsaga/cloudsaga.py, cloudsaga/scenarios/iam_credentials.py
 - Git tree state: captured
-- Evidence fingerprint: d9ca436e50e607cbe1aef2b282249d5e58027259a8e2156aacaa2f70c6489e1d
+- Evidence fingerprint: 40f9617f888cd7901ed9cc76342f3e5d3cca53fb8c593b997962ff571a14d8d5
 
 ## Unverified / unknown
 

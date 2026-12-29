@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T19:04:17+00:00
+- Generated: 2026-12-29T00:01:06+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, packages/angular/package.json, packages/react-native/package.json, packages/react/package.json, packages/svg/package.json, packages/view/package.json
 - Sampled source files: packages/react/src/iconfont/type/index.ts, packages/react/src/index.ts, packages/view/src/i18n/index.js, packages/view/src/utils/index.js
 - Git tree state: captured
-- Evidence fingerprint: 7bd9e448277edd381e0409fc2331da136b47d7f7fa8258728e765b20c5393402
+- Evidence fingerprint: a61399bd22bbc9aa5b2e1f2302aa5a04ae726f432f92d73363ab2047ceba6bc1
 
 ## Unverified / unknown
 
