@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-25T09:40:53+00:00
+- Generated: 2026-12-29T21:44:36+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod
 - Sampled source files: api/cloud.google.com/v1/doc.go, api/cloud.google.com/v1/integration_test.go, api/cloud.google.com/v1/node_system_config.go, api/cloud.google.com/v1/node_system_config_test.go
 - Git tree state: captured
-- Evidence fingerprint: f2f11fab0c7acc8e98757f4b4cc91e4ccebe15592938ea7491e58f4d74c47c20
+- Evidence fingerprint: c03745de798b04fd93a810cee7d360a9629e29a2b54e3ec1aa6316e3afc98b00
 
 ## Unverified / unknown
 

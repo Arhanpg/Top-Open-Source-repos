@@ -1,0 +1,126 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T21:36:48+00:00'
+evidence_fingerprint: 6d5263df628b7d1492d4a5e7e4381788c6057c7697d43fa5d2dfac5e59d58bcb
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-eks-argo-rollouts
+  repository_id: 533712411
+  url: https://github.com/aws-samples/amazon-eks-argo-rollouts
+  description: Sample code for blue/green and canary deployments on Amazon EKS using AWS App Mesh/Istio and Argo
+    Rollouts
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-05-12T05:28:17Z'
+  stars: 10
+  readme_url: https://github.com/aws-samples/amazon-eks-argo-rollouts/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 968f0554d09d565b1e8d76a0c4cd992564adb14d
+  manifest_paths:
+  - app/v1/demo-app/Dockerfile
+  - app/v1/demo-app/requirements.txt
+  - app/v2-fix/demo-app/Dockerfile
+  - app/v2-fix/demo-app/requirements.txt
+  - app/v2/demo-app/Dockerfile
+  - app/v2/demo-app/requirements.txt
+  source_files_inspected:
+  - app/v1/demo-app/app.py
+  - app/v2-fix/demo-app/app.py
+  - app/v2/demo-app/app.py
+  - app/v1/demo-app/__init__.py
+  repository_tree:
+    status: captured
+    sha: 68697452a9889acdbc0f370df5a249c0c68015a2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: For simplicity, we will not cover basics of best practices when deploying resources via Terraform. Please
+    see check this link for remote state management.
+  why_used: Sample code for blue/green and canary deployments on Amazon EKS using AWS App Mesh/Istio and Argo Rollouts
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Python
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask-API
+    - flask
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/v1/demo-app/app.py,
+    app/v2-fix/demo-app/app.py, app/v2/demo-app/app.py, app/v1/demo-app/__init__.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-eks-argo-rollouts/blob/main/README.md
+  path: README.md
+  blob_sha: 968f0554d09d565b1e8d76a0c4cd992564adb14d
+  retrieved: true
+- type: manifest
+  path: app/v1/demo-app/Dockerfile
+  blob_sha: 059f08f531065bd0734d52f7f299c4dbeef4e387
+  retrieved: true
+- type: manifest
+  path: app/v1/demo-app/requirements.txt
+  blob_sha: 0d3d764208f7a1e09de6020b17a57bd3711f092b
+  retrieved: true
+- type: manifest
+  path: app/v2-fix/demo-app/Dockerfile
+  blob_sha: 059f08f531065bd0734d52f7f299c4dbeef4e387
+  retrieved: true
+- type: manifest
+  path: app/v2-fix/demo-app/requirements.txt
+  blob_sha: 0d3d764208f7a1e09de6020b17a57bd3711f092b
+  retrieved: true
+- type: manifest
+  path: app/v2/demo-app/Dockerfile
+  blob_sha: 059f08f531065bd0734d52f7f299c4dbeef4e387
+  retrieved: true
+- type: manifest
+  path: app/v2/demo-app/requirements.txt
+  blob_sha: 0d3d764208f7a1e09de6020b17a57bd3711f092b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 7219
+    Python: 4964
+    Dockerfile: 1569
+    Shell: 111
+- type: Git tree
+  status: captured
+  sha: 68697452a9889acdbc0f370df5a249c0c68015a2
+  truncated: false
+- type: source_file
+  path: app/v1/demo-app/app.py
+  blob_sha: 71824fc059d4e78dc3d778a50330660c11549bca
+  retrieved: true
+- type: source_file
+  path: app/v2-fix/demo-app/app.py
+  blob_sha: 71824fc059d4e78dc3d778a50330660c11549bca
+  retrieved: true
+- type: source_file
+  path: app/v2/demo-app/app.py
+  blob_sha: a396f7fd56b1105d09d93e60d9c0bad077320314
+  retrieved: true
+- type: source_file
+  path: app/v1/demo-app/__init__.py
+  blob_sha: 3c7668fc2b16aacaf2c1bafb7e01a3f9118ea6c1
+  retrieved: true

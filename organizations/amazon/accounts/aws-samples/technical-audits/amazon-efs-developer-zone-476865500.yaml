@@ -1,0 +1,166 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T21:27:01+00:00'
+evidence_fingerprint: bf8914b270594d4b200dfb132e57ec1c8b92f652f7a7163f8bdc4e192562a490
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-efs-developer-zone
+  repository_id: 476865500
+  url: https://github.com/aws-samples/amazon-efs-developer-zone
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-11-18T17:14:19Z'
+  stars: 36
+  readme_url: https://github.com/aws-samples/amazon-efs-developer-zone/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 817f5896d6440a9b4f2947dfd15b0b37ac0055b5
+  manifest_paths:
+  - application-integration/serverless/ml-inference-with-aws-lambda-for-hugging-face/requirements.txt
+  - application-integration/container/ecs/ecs-efs-demo/package.json
+  - application-integration/container/eks/dynamic_provisioning/requirements.txt
+  - application-integration/container/eks/static_provisioning/requirements.txt
+  - application-integration/serverless/efs-lambda-apigw/hello_efs/requirements.txt
+  - application-integration/serverless/media-file-processing/processFile/package.json
+  source_files_inspected:
+  - application-integration/container/ecs/simple-file-manager-for-amazon-efs-development/source/api/app.py
+  - application-integration/serverless/efs-lambda-apigw/hello_efs/app.py
+  - application-integration/serverless/media-file-processing/processFile/app.js
+  - application-integration/serverless/ml-inference-with-aws-lambda-for-hugging-face/app.py
+  repository_tree:
+    status: captured
+    sha: 71aa1d2295edea4a0510565f1c6256a31b95b82c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Welcome to Amazon Elastic File System(Amazon EFS) Developer Zone, your one shop store for all things
+    around Amazon EFS and beyond. This page is intended to all the builders who are new to Amazon EFS and would
+    like to learn more about it. You will also get a better understanding of how Amazon EFS works and integrates
+    with other AWS services and most importantly how you can leverage Amazon EFS for your application, whether your
+    application runs on virtual machine, container, or is completely serverless.
+  why_used: Welcome to Amazon Elastic File System(Amazon EFS) Developer Zone, your one shop store for all things
+    around Amazon EFS and beyond. This page is intended to all the builders who are new to Amazon EFS and would
+    like to learn more about it. You will also get a better understanding of how Amazon EFS works and integrates
+    with other AWS services and most importantly how you can leverage Amazon EFS for your application, whether your
+    application runs on virtual machine, container, or is completely serverless.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Go
+    - HCL
+    - Vue
+    - Jupyter Notebook
+    - TypeScript
+    - CMake
+    - Dockerfile
+    - Makefile
+    - JavaScript
+    - Smarty
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/aws-ec2'
+    - '@aws-cdk/aws-ecs'
+    - '@aws-cdk/aws-ecs-patterns'
+    - '@aws-cdk/aws-efs'
+    - '@aws-cdk/core'
+    - '@aws-cdk/custom-resources'
+    - '@types/node'
+    - PyYAML
+    - aws-cdk
+    - aws-cdk-lib
+    - boto3
+    - constructs
+    - source-map-support
+    - ts-node
+    - tslint
+    - typescript
+    - var_dump
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: application-integration/container/ecs/simple-file-manager-for-amazon-efs-development/source/api/app.py,
+    application-integration/serverless/efs-lambda-apigw/hello_efs/app.py, application-integration/serverless/media-file-processing/processFile/app.js,
+    application-integration/serverless/ml-inference-with-aws-lambda-for-hugging-face/app.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-efs-developer-zone/blob/main/README.md
+  path: README.md
+  blob_sha: 817f5896d6440a9b4f2947dfd15b0b37ac0055b5
+  retrieved: true
+- type: manifest
+  path: application-integration/serverless/ml-inference-with-aws-lambda-for-hugging-face/requirements.txt
+  blob_sha: de9d6d332fc1a8a5fddd7373e2277fa544594956
+  retrieved: true
+- type: manifest
+  path: application-integration/container/ecs/ecs-efs-demo/package.json
+  blob_sha: 1c75b0d948485d961a7951be6e8cfdd2fe31ce28
+  retrieved: true
+- type: manifest
+  path: application-integration/container/eks/dynamic_provisioning/requirements.txt
+  blob_sha: f8e99affd94f5375bd802b2b69aaefeebcb044c8
+  retrieved: true
+- type: manifest
+  path: application-integration/container/eks/static_provisioning/requirements.txt
+  blob_sha: f8e99affd94f5375bd802b2b69aaefeebcb044c8
+  retrieved: true
+- type: manifest
+  path: application-integration/serverless/efs-lambda-apigw/hello_efs/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: application-integration/serverless/media-file-processing/processFile/package.json
+  blob_sha: bef3ef494e8fc4940c0ad7ffb1fe77d7b8529869
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 436752
+    Shell: 194539
+    Go: 54842
+    HCL: 39257
+    Vue: 35560
+    Jupyter Notebook: 27405
+    TypeScript: 19622
+    CMake: 9389
+    Dockerfile: 7090
+    Makefile: 6624
+    JavaScript: 6410
+    Smarty: 1079
+    HTML: 613
+- type: Git tree
+  status: captured
+  sha: 71aa1d2295edea4a0510565f1c6256a31b95b82c
+  truncated: false
+- type: source_file
+  path: application-integration/container/ecs/simple-file-manager-for-amazon-efs-development/source/api/app.py
+  blob_sha: 2390b43f7ff014ec646d927acab492a2e657091e
+  retrieved: true
+- type: source_file
+  path: application-integration/serverless/efs-lambda-apigw/hello_efs/app.py
+  blob_sha: 51e0d477dab8e2e17ab731578a7fd0cf282bee1c
+  retrieved: true
+- type: source_file
+  path: application-integration/serverless/media-file-processing/processFile/app.js
+  blob_sha: 212c22198f6a70d206c83085c373237c3dd7b8dd
+  retrieved: true
+- type: source_file
+  path: application-integration/serverless/ml-inference-with-aws-lambda-for-hugging-face/app.py
+  blob_sha: 83deabfe039cb9a84548f1e20c8a849d21fc6959
+  retrieved: true

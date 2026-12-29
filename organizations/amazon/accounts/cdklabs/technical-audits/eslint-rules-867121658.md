@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T20:55:04+00:00
+- Generated: 2026-12-29T21:28:49+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, test/rules/fixtures/node_modules/@aws-cdk/aws-kinesisfirehose-alpha/package.json
 - Sampled source files: src/index.ts, src/private/import-cache.ts, src/private/is-prod-file.ts, src/private/match-ast.ts
 - Git tree state: captured
-- Evidence fingerprint: fa650e80142e91d19cd9a9b2282ce1fd27b0406fd66893d91812123e008a37b2
+- Evidence fingerprint: 41517379bf6dc9edd99623e20b6bc8bc14cb9a72be77e5a4fcb1c10111e6bcaa
 
 ## Unverified / unknown
 

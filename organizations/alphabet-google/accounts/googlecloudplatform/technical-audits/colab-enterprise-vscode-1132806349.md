@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-25T09:20:29+00:00
+- Generated: 2026-12-29T21:41:28+00:00
 
 ## Project purpose
 
@@ -60,7 +60,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: package.json
 - Sampled source files: src/auth/auth-provider.ts, src/auth/auth-provider.unit.test.ts, src/auth/code-manager.ts, src/auth/code-manager.unit.test.ts
 - Git tree state: captured
-- Evidence fingerprint: c38d9c4a4fe4eed12f691f5079d44181ace6e5432325a45857b7c7cb83d64df6
+- Evidence fingerprint: f5d4f068b17c1f538f0ee8ab25832ae16c470e4f293213f457292b071b999f4f
 
 ## Unverified / unknown
 

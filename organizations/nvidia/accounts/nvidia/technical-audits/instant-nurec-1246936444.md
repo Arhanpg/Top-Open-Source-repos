@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-26T19:11:43+00:00
+- Generated: 2026-12-29T21:50:32+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml
 - Sampled source files: instant_nurec/cli.py, conftest.py, instant_nurec/__init__.py, instant_nurec/config_schema/__init__.py
 - Git tree state: captured
-- Evidence fingerprint: 087ec3da0c7ef6d53d98492915805e8a176e2244fbf3fce68bf6a75a01bcdce5
+- Evidence fingerprint: e2ffe7399d6e508e2e788dd83836fee5e54035263b731134c17b6a93f1e28a8e
 
 ## Unverified / unknown
 

@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T21:32:05+00:00'
+evidence_fingerprint: f25e6f7cde7df27d7c1182a308f017a753c94255788540805e8c005ff05c1a56
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-web3-ws-provider
+  repository_id: 350829834
+  url: https://github.com/awslabs/aws-web3-ws-provider
+  description: NPM package for Signature Version 4 authentication on Amazon Managed Blockchain
+  default_branch: main
+  license_spdx: LGPL-3.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-05-06T05:15:23Z'
+  stars: 4
+  readme_url: https://github.com/awslabs/aws-web3-ws-provider/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cc5fe457f901d89d7797e1d361fc628a7d0a9244
+  manifest_paths:
+  - package.json
+  - test/package.json
+  source_files_inspected:
+  - index.js
+  repository_tree:
+    status: captured
+    sha: 7750645f83b01b1a870abc0442ac51c2f839d241
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is an NPM package that takes care of Signature Version 4 authentication for websocket connections
+    to Ethereum nodes on Amazon Managed Blockchain.
+  why_used: NPM package for Signature Version 4 authentication on Amazon Managed Blockchain
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws/web3-ws-provider'
+    - aws-sdk
+    - web3
+    - web3-providers-ws
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: index.js'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-web3-ws-provider/blob/main/README.md
+  path: README.md
+  blob_sha: cc5fe457f901d89d7797e1d361fc628a7d0a9244
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: e5f1ae446b6865a7fdac8b5fc69188706144d77d
+  retrieved: true
+- type: manifest
+  path: test/package.json
+  blob_sha: 38171fc7bfe51eecc15f385ffb5b6d10aec0b359
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 2169
+- type: Git tree
+  status: captured
+  sha: 7750645f83b01b1a870abc0442ac51c2f839d241
+  truncated: false
+- type: source_file
+  path: index.js
+  blob_sha: 224d4c008c736d88f5cd175e5d4518b02e36e6f1
+  retrieved: true

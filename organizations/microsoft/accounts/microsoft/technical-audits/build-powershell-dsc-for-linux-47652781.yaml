@@ -1,0 +1,70 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T21:30:59+00:00'
+evidence_fingerprint: e774a3f608be937f4c7b56fb50328ca2da538f9f760855b73e4a3fb9bdd1e7ee
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Build-PowerShell-DSC-for-Linux
+  repository_id: 47652781
+  url: https://github.com/microsoft/Build-PowerShell-DSC-for-Linux
+  description: Build projects required for DSC (Desired State Configuration)
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-13T17:53:33Z'
+  stars: 36
+  readme_url: https://github.com/microsoft/Build-PowerShell-DSC-for-Linux/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 26ff52daff98df5306be40dcad0f0572fabbf884
+  manifest_paths: []
+  source_files_inspected:
+  - updateVersion.sh
+  repository_tree:
+    status: captured
+    sha: 22f22f219bbcd01fb149a41fd18517e0acd2a5c1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The primary purpose of this project is to build universal Linux .rpm and .deb packages for distribution.
+    The ULinux build of Powershell DSC for Linux is built upon the OMI, PAL and the ostc-openssl projects.
+  why_used: Build projects required for DSC (Desired State Configuration)
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: updateVersion.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Build-PowerShell-DSC-for-Linux/blob/master/README.md
+  path: README.md
+  blob_sha: 26ff52daff98df5306be40dcad0f0572fabbf884
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 2254
+    Makefile: 868
+- type: Git tree
+  status: captured
+  sha: 22f22f219bbcd01fb149a41fd18517e0acd2a5c1
+  truncated: false
+- type: source_file
+  path: updateVersion.sh
+  blob_sha: 3c502d4124bdcec5c9700d7bf3ee913fc168bd10
+  retrieved: true

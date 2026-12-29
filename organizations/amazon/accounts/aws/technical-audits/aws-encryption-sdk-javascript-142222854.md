@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-23T08:59:31+00:00
+- Generated: 2026-12-29T21:25:14+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, stream_mem_stress_test/package.json, test-server/Makefile, test-server/package.json, modules/branch-keystore-node/package.json, modules/cache-material/package.json
 - Sampled source files: modules/branch-keystore-node/src/index.ts, modules/cache-material/src/index.ts, modules/caching-materials-manager-browser/src/index.ts, modules/caching-materials-manager-node/src/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 44573c9ce660ff28679fc568bbc4dd268dc1c048f39c83f7c2cac6c83c02f4ce
+- Evidence fingerprint: 3533783361b862eefde91fb164ba600423f0c640bedf6081197fc27c5d360fc1
 
 ## Unverified / unknown
 

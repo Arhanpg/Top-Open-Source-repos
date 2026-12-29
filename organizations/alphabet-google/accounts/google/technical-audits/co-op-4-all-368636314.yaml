@@ -1,0 +1,152 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T21:47:36+00:00'
+evidence_fingerprint: 4eff6f5983225766f3111573f18bcc065e25e84952cf797b5b8c1dbd3c350b4d
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/co-op-4-all
+  repository_id: 368636314
+  url: https://github.com/google/co-op-4-all
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-10T00:28:41Z'
+  stars: 11
+  readme_url: https://github.com/google/co-op-4-all/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8c93289b395d8ceebdf887d6677f23957d7e50b5
+  manifest_paths:
+  - backend/requirements.txt
+  - frontend/package.json
+  - backend/proxy/requirements.txt
+  source_files_inspected:
+  - backend/main.py
+  - backend/proxy/main.py
+  - backend/core/__init__.py
+  - backend/core/blueprints/coop_configurations/__init__.py
+  repository_tree:
+    status: captured
+    sha: 893037a21357e5ea4cc0edc383f9b0f2665e978e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Co-op4All is a platform to run co-marketing campaigns between brands and retailers, providing campaign
+    performance dashboards and smart bidding optimization capabilities (offline conversions).
+  why_used: Co-op4All is a platform to run co-marketing campaigns between brands and retailers, providing campaign
+    performance dashboards and smart bidding optimization capabilities (offline conversions).
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    - HTML
+    - CSS
+    - Shell
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@angular-devkit/build-angular'
+    - '@angular/animations'
+    - '@angular/cdk'
+    - '@angular/cli'
+    - '@angular/common'
+    - '@angular/compiler'
+    - '@angular/compiler-cli'
+    - '@angular/core'
+    - '@angular/forms'
+    - '@angular/material'
+    - '@angular/platform-browser'
+    - '@angular/platform-browser-dynamic'
+    - '@angular/router'
+    - '@types/jasmine'
+    - '@types/node'
+    - Flask
+    - Jinja2
+    - Werkzeug
+    - db-dtypes
+    - google-api-python-client
+    - google-auth
+    - google-cloud-bigquery
+    - google-cloud-datastore
+    - google-cloud-logging
+    - google-cloud-secret-manager
+    - jasmine-core
+    - karma
+    - karma-chrome-launcher
+    - karma-coverage
+    - karma-jasmine
+    - karma-jasmine-html-reporter
+    - oauth2client
+    - pandas
+    - pyarrow
+    - pydantic
+    - requests
+    - rxjs
+    - tslib
+    - typescript
+    - zone.js
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: backend/main.py, backend/proxy/main.py,
+    backend/core/__init__.py, backend/core/blueprints/coop_configurations/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/co-op-4-all/blob/main/README.md
+  path: README.md
+  blob_sha: 8c93289b395d8ceebdf887d6677f23957d7e50b5
+  retrieved: true
+- type: manifest
+  path: backend/requirements.txt
+  blob_sha: 3e48dd061c540ab06b4386b9877aa7997bac68bd
+  retrieved: true
+- type: manifest
+  path: frontend/package.json
+  blob_sha: b3e479771da7762dde13aa4a505e2af1679715d9
+  retrieved: true
+- type: manifest
+  path: backend/proxy/requirements.txt
+  blob_sha: f6a2ee33cccfa12f807304be8485ba9bc1ec938b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 102543
+    Python: 62760
+    HTML: 23457
+    CSS: 11426
+    Shell: 7132
+    JavaScript: 1425
+- type: Git tree
+  status: captured
+  sha: 893037a21357e5ea4cc0edc383f9b0f2665e978e
+  truncated: false
+- type: source_file
+  path: backend/main.py
+  blob_sha: 31994976da83359d5fd63bf0e85ef77b40bfc4ac
+  retrieved: true
+- type: source_file
+  path: backend/proxy/main.py
+  blob_sha: 604e9cd90414d9018fde4b05f0496ab6039cab4e
+  retrieved: true
+- type: source_file
+  path: backend/core/__init__.py
+  blob_sha: 30e455136da81b1652c0453c6c65f762c8cdad8c
+  retrieved: true
+- type: source_file
+  path: backend/core/blueprints/coop_configurations/__init__.py
+  blob_sha: d0ae62a199f77f5a497d788d84a0e47046b0244e
+  retrieved: true

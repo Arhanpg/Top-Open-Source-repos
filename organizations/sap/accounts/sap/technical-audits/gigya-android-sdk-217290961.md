@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T20:45:52+00:00
+- Generated: 2026-12-29T21:28:01+00:00
 
 ## Project purpose
 
@@ -52,7 +52,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: build.gradle, example/build.gradle, sdk-auth/build.gradle, sdk-biometric/build.gradle, sdk-core/build.gradle, sdk-nss/build.gradle
 - Sampled source files: example/src/androidTest/java/com/gigya/android/sample/SanityTest.kt, example/src/androidTest/java/com/gigya/android/sample/SanityTestRunner.kt, example/src/androidTest/java/com/gigya/android/sample/ScreenSetSanityTest.kt, example/src/androidTest/java/com/gigya/android/sample/SSOSanitySuite.kt
 - Git tree state: captured
-- Evidence fingerprint: 4f4689210568fba26c5f8df4e916cb858bcfd37af00e59ef538da90698613e0e
+- Evidence fingerprint: 81535ce6f652076d0b396f2825d81ea394e3fc17263260e24555ff9147c21b38
 
 ## Unverified / unknown
 

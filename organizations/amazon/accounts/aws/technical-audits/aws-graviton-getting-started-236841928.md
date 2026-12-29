@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T00:06:29+00:00
+- Generated: 2026-12-29T21:33:26+00:00
 
 ## Project purpose
 
@@ -51,7 +51,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: sample-code/numerical-validation/Makefile, video-encoding/ffmpeg-build/Dockerfile, aws-lambda/GravitonLambdaNumber/src/Dockerfile, aws-lambda/GravitonLambdaNumber/src/package.json, tools/skills/cost/graviton-savings-assessment/scripts/requirements.txt
 - Sampled source files: aws-lambda/GravitonLambdaNumber/src/app.js, aws-lambda/PythonPrime/src/app.py, HPC/scripts-code_saturne/cs_user_parameters.c, HPC/scripts-code_saturne/install-codesaturne-gcc-mpi4.sh
 - Git tree state: captured
-- Evidence fingerprint: 7308741c329a66fad7de8511b80ee6a2c7dde6bf15e27537b1fe2061cf95225f
+- Evidence fingerprint: a04ad56a1de15bd29ebda363a93c54bc9ffc014d889794f168aa2eff53f81b4a
 
 ## Unverified / unknown
 

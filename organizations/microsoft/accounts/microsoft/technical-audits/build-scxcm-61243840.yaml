@@ -1,0 +1,71 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T21:32:37+00:00'
+evidence_fingerprint: d41d89153900e891fabacef9571723ab853e36faa9a2dd9077479e2f63a6fc75
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Build-SCXcm
+  repository_id: 61243840
+  url: https://github.com/microsoft/Build-SCXcm
+  description: Build projects required for SCXcm (Configuration Manager) agent
+  default_branch: master
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-12T18:31:13Z'
+  stars: 6
+  readme_url: https://github.com/microsoft/Build-SCXcm/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 717d2447759698277d59300184289ff8986ef02c
+  manifest_paths: []
+  source_files_inspected:
+  - updateVersion.sh
+  repository_tree:
+    status: captured
+    sha: 3ffb7413bdc00d2670082c6345ea378dccd9bfb8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project has adopted the [Microsoft Open Source Code of Conduct] (https://opensource.microsoft.com/codeofconduct/).
+    For more information see the [Code of Conduct FAQ] (https://opensource.microsoft.com/codeofconduct/faq/) or
+    contact opencode@microsoft.com with any additional questions or comments.
+  why_used: Build projects required for SCXcm (Configuration Manager) agent
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: updateVersion.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Build-SCXcm/blob/master/README.md
+  path: README.md
+  blob_sha: 717d2447759698277d59300184289ff8986ef02c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 2254
+    Makefile: 988
+- type: Git tree
+  status: captured
+  sha: 3ffb7413bdc00d2670082c6345ea378dccd9bfb8
+  truncated: false
+- type: source_file
+  path: updateVersion.sh
+  blob_sha: 3c502d4124bdcec5c9700d7bf3ee913fc168bd10
+  retrieved: true

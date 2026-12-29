@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-25T20:09:32+00:00
+- Generated: 2026-12-29T21:47:45+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: cleanerupper_container/Dockerfile, cleanerupper_container/go.mod, cli_tools/go.mod, cli_tools_tests/go.mod, common/go.mod, gce_export/go.mod
 - Sampled source files: cleanerupper_container/main.go, cli_tools/diagnostics/main.go, cli_tools_tests/e2e/gce_windows_upgrade/main.go, gce_export/main.go
 - Git tree state: captured
-- Evidence fingerprint: 7bd72c280ef265e7b9bdf40d8874e59e37874104b7f72c676c49847a98f28fd2
+- Evidence fingerprint: 46cc162dd85920e92a15b6f5ea2326b0b121590838e5709d12f848e1d3928b79
 
 ## Unverified / unknown
 

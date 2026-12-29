@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T21:49:52+00:00'
+evidence_fingerprint: 0993e6a31a414a055d489b1c7b3d9ae4e695346b29342559758c07d8c87832df
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/barkml
+  repository_id: 776159520
+  url: https://github.com/awslabs/barkml
+  description: Declarative configuration language for generative and operational uses
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-05-15T18:09:41Z'
+  stars: 10
+  readme_url: https://github.com/awslabs/barkml/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5e6badfc041e67266888ee055fec1f9d368af852
+  manifest_paths:
+  - Cargo.toml
+  source_files_inspected:
+  - src/ast/mod.rs
+  - src/lib.rs
+  - src/load/mod.rs
+  - src/syn/mod.rs
+  repository_tree:
+    status: captured
+    sha: 6147e3a7b3f09c7c5da706b8ba26e6ead2686e36
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: BarkML is a declarative configuration format that is inspired by other languages shuch as toml, hcl and
+    more. It was created initially to be used with operational tools and generative tooling. The language defaults
+    to utf-8 parsing and the language supports self-referential macro replacements.
+  why_used: Declarative configuration language for generative and operational uses
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    frameworks_and_libraries: []
+    dependencies:
+    - assert_matches
+    - base64
+    - indexmap
+    - logos
+    - semver
+    - serde
+    - serde_json
+    - snafu
+    - uuid
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/ast/mod.rs, src/lib.rs,
+    src/load/mod.rs, src/syn/mod.rs'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/barkml/blob/main/README.md
+  path: README.md
+  blob_sha: 5e6badfc041e67266888ee055fec1f9d368af852
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: 3d8ee2f4ae9cfc019f3bde4788618d3977d70730
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 142648
+- type: Git tree
+  status: captured
+  sha: 6147e3a7b3f09c7c5da706b8ba26e6ead2686e36
+  truncated: false
+- type: source_file
+  path: src/ast/mod.rs
+  blob_sha: 75bbe66d2783fc4a4fc929f67242ebd3145ef272
+  retrieved: true
+- type: source_file
+  path: src/lib.rs
+  blob_sha: 7b3fbcc79784418932c5990d0b304fc399b14630
+  retrieved: true
+- type: source_file
+  path: src/load/mod.rs
+  blob_sha: 7ca88b5d1927d7a51470ebac0b6f48dbda5eb9fd
+  retrieved: true
+- type: source_file
+  path: src/syn/mod.rs
+  blob_sha: 36f546ae9cd9757fc2e8be687aa903b00372dbd3
+  retrieved: true

@@ -1,0 +1,140 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T21:25:24+00:00'
+evidence_fingerprint: d88bf58cb2870dae6e574bb3e93f479a2f12e8c662b7109477dba4fdebda9c75
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-ecs-windows-authentication-blog
+  repository_id: 331120818
+  url: https://github.com/aws-samples/amazon-ecs-windows-authentication-blog
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-17T07:22:22Z'
+  stars: 8
+  readme_url: https://github.com/aws-samples/amazon-ecs-windows-authentication-blog/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2bc1febe20f07e5098e5a976da6a1a672bd2ad82
+  manifest_paths:
+  - cdk/package.json
+  - kerberos-renewal-sidecar/Dockerfile
+  - web-site/Dockerfile
+  - web-site/cdk/package.json
+  source_files_inspected:
+  - cdk/lib/cdk-stack.ts
+  - web-site/cdk/lib/application-stack.ts
+  - web-site/cdk/lib/database-stack.ts
+  - cdk/bin/cdk.ts
+  repository_tree:
+    status: captured
+    sha: b1f03f4acffefac7f187a09c0e45cfea234203c5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains sample code for the AWS Blog Post "Using Windows Authentication with Linux Containers
+    on Amazon ECS".
+  why_used: This repository contains sample code for the AWS Blog Post "Using Windows Authentication with Linux
+    Containers on Amazon ECS".
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - C#
+    - HTML
+    - Dockerfile
+    - Shell
+    - JavaScript
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/assert'
+    - '@aws-cdk/aws-directoryservice'
+    - '@aws-cdk/aws-ec2'
+    - '@aws-cdk/aws-ecr'
+    - '@aws-cdk/aws-ecs'
+    - '@aws-cdk/aws-ecs-patterns'
+    - '@aws-cdk/aws-iam'
+    - '@aws-cdk/aws-rds'
+    - '@aws-cdk/aws-secretsmanager'
+    - '@aws-cdk/aws-servicediscovery'
+    - '@aws-cdk/aws-ssm'
+    - '@aws-cdk/core'
+    - '@types/jest'
+    - '@types/node'
+    - aws-cdk
+    - jest
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cdk/lib/cdk-stack.ts,
+    web-site/cdk/lib/application-stack.ts, web-site/cdk/lib/database-stack.ts, cdk/bin/cdk.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-ecs-windows-authentication-blog/blob/main/README.md
+  path: README.md
+  blob_sha: 2bc1febe20f07e5098e5a976da6a1a672bd2ad82
+  retrieved: true
+- type: manifest
+  path: cdk/package.json
+  blob_sha: dac123be78e254cbe481af4fb31af8fe98f7f983
+  retrieved: true
+- type: manifest
+  path: kerberos-renewal-sidecar/Dockerfile
+  blob_sha: 85bb373e56824598b8d9e4db98b63f1bd6e836e9
+  retrieved: true
+- type: manifest
+  path: web-site/Dockerfile
+  blob_sha: 5143749d01fc7e3b8857bc3550f9e6b4b6d7309a
+  retrieved: true
+- type: manifest
+  path: web-site/cdk/package.json
+  blob_sha: 7c23961bca7f91ecacbff29df9872fb4839f26a9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 19236
+    C#: 5198
+    HTML: 3692
+    Dockerfile: 2132
+    Shell: 1775
+    JavaScript: 1616
+    CSS: 545
+- type: Git tree
+  status: captured
+  sha: b1f03f4acffefac7f187a09c0e45cfea234203c5
+  truncated: false
+- type: source_file
+  path: cdk/lib/cdk-stack.ts
+  blob_sha: d83ddca6c5ec22e858e2caf7a1bc319a201503da
+  retrieved: true
+- type: source_file
+  path: web-site/cdk/lib/application-stack.ts
+  blob_sha: 1b3d259a98005eb887322ca352eb12636fb0e068
+  retrieved: true
+- type: source_file
+  path: web-site/cdk/lib/database-stack.ts
+  blob_sha: 5d8f26bc1345c60aba1ec7a61229916f0852ea7e
+  retrieved: true
+- type: source_file
+  path: cdk/bin/cdk.ts
+  blob_sha: 77d2c3b4615e6b73247192cc8b208571792cdf7f
+  retrieved: true

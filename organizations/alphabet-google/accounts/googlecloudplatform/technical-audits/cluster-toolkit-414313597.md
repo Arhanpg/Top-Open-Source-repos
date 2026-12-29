@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-25T00:48:26+00:00
+- Generated: 2026-12-29T21:39:52+00:00
 
 ## Project purpose
 
@@ -62,7 +62,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: com
 - Manifests: go.mod, Makefile, community/cluster-health-check/Dockerfile, community/cluster-health-check/go.mod, community/goog-gpu-bug-report/Dockerfile, community/h4d-hpc-benchmarks/requirements.txt
 - Sampled source files: community/cluster-health-check/cmd/dcgm-healthcheck/main.go, community/goog-gpu-health-recovery/gpu-health-recovery/engine/cmd/gpu_health_recovery/main.go, community/goog-gpu-health-recovery/gpu-health-recovery/spec/plugin/dsx_hv/cmd/dsx_hv/main.go, community/goog-gpu-health-recovery/gpu-health-recovery/spec/plugin/gce_emergent_maintenance/cmd/gce_emergent_maintenance/main.go
 - Git tree state: captured
-- Evidence fingerprint: 77a67c085ce3fdfaf0d1d628cb6fb2df6bf1ebc04e45a25cfb9a913ec5dae319
+- Evidence fingerprint: dd1f68bbe994cc101d90a4d62813d5ea959a4dc57365fa2f2950b8c6b9adb514
 
 ## Unverified / unknown
 

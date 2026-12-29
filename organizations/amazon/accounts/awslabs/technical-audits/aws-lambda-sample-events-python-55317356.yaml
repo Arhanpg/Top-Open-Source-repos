@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T21:36:53+00:00'
+evidence_fingerprint: 2543563bd660e62b804720d57cef1c07517ff96be95ae38263520023090c5d02
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws_lambda_sample_events_python
+  repository_id: 55317356
+  url: https://github.com/awslabs/aws_lambda_sample_events_python
+  description: 'A Python module for creating sample events to test AWS Lambda functions. '
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-13T16:44:40Z'
+  stars: 58
+  readme_url: https://github.com/awslabs/aws_lambda_sample_events_python/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 894a826f5d8d1f22b6860531a08c00ce9403b37a
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - aws_lambda_sample_events/__init__.py
+  - aws_lambda_sample_events/sample_event.py
+  - aws_lambda_sample_events/unknown_service_error.py
+  - setup.py
+  repository_tree:
+    status: captured
+    sha: 970f6f32cca317e8138639cf96ee4cdd2abf554a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This small module is meant to help test Python based AWS Lambda functions that get triggered by other
+    AWS services (ex: CodePipeline action). The module will generate an "event" that appears to come from a specified
+    service which can be used to simulate an actual invocation of the function.'
+  why_used: A Python module for creating sample events to test AWS Lambda functions.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - pytest
+    - pytest-cov
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: aws_lambda_sample_events/__init__.py,
+    aws_lambda_sample_events/sample_event.py, aws_lambda_sample_events/unknown_service_error.py, setup.py'
+  setup_and_usage:
+  - 'Installation: pip install aws_lambda_sample_events'
+  - 'Usage Example: from aws_lambda_sample_events import SampleEvent'
+  - 'Usage Example: from pprint import pprint'
+  - 'Usage Example: codepipeline = SampleEvent(''codepipeline'')'
+  - 'Usage Example: pprint(codepipeline.event)'
+  - 'Usage Example: SampleEvent() expects a single string argument representing the name of the AWS Service you
+    would like a sample event for.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws_lambda_sample_events_python/blob/master/README.md
+  path: README.md
+  blob_sha: 894a826f5d8d1f22b6860531a08c00ce9403b37a
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 87763c766b7432993421a8703202388ce3a62b6d
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: b0eebd34568ae956f262d5777c7c39a6378673ad
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 6123
+- type: Git tree
+  status: captured
+  sha: 970f6f32cca317e8138639cf96ee4cdd2abf554a
+  truncated: false
+- type: source_file
+  path: aws_lambda_sample_events/__init__.py
+  blob_sha: 5b074858067ac9acc83d7065454514cff811f542
+  retrieved: true
+- type: source_file
+  path: aws_lambda_sample_events/sample_event.py
+  blob_sha: 863d416ccdc9df63f422279ac465a51752c94680
+  retrieved: true
+- type: source_file
+  path: aws_lambda_sample_events/unknown_service_error.py
+  blob_sha: 8bd9e191585b5498ae829db4ed5484b1ee8ae30e
+  retrieved: true
+- type: source_file
+  path: setup.py
+  blob_sha: b0eebd34568ae956f262d5777c7c39a6378673ad
+  retrieved: true

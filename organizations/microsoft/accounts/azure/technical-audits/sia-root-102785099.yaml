@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T21:35:34+00:00'
+evidence_fingerprint: c5de7a718aa434150b94a359121957b64eb7b624f9ed0f47bb785d1f3caf3295
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Sia-Root
+  repository_id: 102785099
+  url: https://github.com/Azure/Sia-Root
+  description: Meta repository for SRE Incident Assistant
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-07-06T18:37:58Z'
+  stars: 8
+  readme_url: https://github.com/Azure/Sia-Root/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 8645f284dec0178f7b341267b0ddc52c9b8d0f34
+  manifest_paths: []
+  source_files_inspected:
+  - Domain/Sia.Core/Authentication/AAD/AzureActiveDirectoryAuthenticationInfo.cs
+  - Domain/Sia.Core/Authentication/AAD/NaiveSessionCache.cs
+  - Domain/Sia.Core/Authentication/AuthenticationExtensions.cs
+  - Domain/Sia.Core/Authentication/Certificates/CertificateRetrievalException.cs
+  repository_tree:
+    status: captured
+    sha: 96da8707be2e42d9fcac1843b46dc2c07f30a0c5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: SIA is a new incident management tool that reads from event sources and recommends courses of action
+    that help mitigate incidents quickly. SIA can read from nearly any event stream or ticketing system, and works
+    with many live site response models.
+  why_used: Meta repository for SRE Incident Assistant
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Domain/Sia.Core/Authentication/AAD/AzureActiveDirectoryAuthenticationInfo.cs,
+    Domain/Sia.Core/Authentication/AAD/NaiveSessionCache.cs, Domain/Sia.Core/Authentication/AuthenticationExtensions.cs,
+    Domain/Sia.Core/Authentication/Certificates/CertificateRetrievalException.cs'
+  setup_and_usage:
+  - 'Quick Start: Get up and running with a local resources.'
+  - 'Quick Start: * Install prerequisites'
+  - 'Quick Start: * For Windows Users, the PowerShell script (installEventUI.ps1) can help installing the prerequisites,
+    as well as cloning the UI repos.'
+  - 'Quick Start: * **Gateway:** https://github.com/Azure/Sia-Gateway (Make sure to initalize the submodules)'
+  - 'Quick Start: git clone https://github.com/Azure/Sia-Gateway'
+  - 'Quick Start: * **UI:** git clone https://github.com/Azure/Sia-EventUi'
+  - 'Quick Start: git clone https://github.com/Azure/Sia-EventUi'
+  - 'Quick Start: * Update the configurations'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Sia-Root/blob/master/README.md
+  path: README.md
+  blob_sha: 8645f284dec0178f7b341267b0ddc52c9b8d0f34
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 93908
+    PowerShell: 7714
+    Shell: 389
+- type: Git tree
+  status: captured
+  sha: 96da8707be2e42d9fcac1843b46dc2c07f30a0c5
+  truncated: false
+- type: source_file
+  path: Domain/Sia.Core/Authentication/AAD/AzureActiveDirectoryAuthenticationInfo.cs
+  blob_sha: f5d106b2d72247981da37162ceb26c8ce32a6256
+  retrieved: true
+- type: source_file
+  path: Domain/Sia.Core/Authentication/AAD/NaiveSessionCache.cs
+  blob_sha: 5e5ba418cc85141b336c127f693640968caa1f92
+  retrieved: true
+- type: source_file
+  path: Domain/Sia.Core/Authentication/AuthenticationExtensions.cs
+  blob_sha: 24c922e661b57f5562c43d79ebab043718ccab28
+  retrieved: true
+- type: source_file
+  path: Domain/Sia.Core/Authentication/Certificates/CertificateRetrievalException.cs
+  blob_sha: b754aa41204d1f68c3bdc7b8e186387811c616b4
+  retrieved: true

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T09:21:26+00:00
+- Generated: 2026-12-29T21:25:09+00:00
 
 ## Project purpose
 
@@ -61,7 +61,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: package.json, examples/cloudrun/knex/mysql2/Dockerfile, examples/cloudrun/knex/mysql2/package.json, examples/cloudrun/knex/pg/Dockerfile, examples/cloudrun/knex/pg/package.json, examples/cloudrun/knex/tedious/Dockerfile
 - Sampled source files: src/index.ts, src/auth-types.ts, src/cloud-sql-instance.ts, src/connector.ts
 - Git tree state: captured
-- Evidence fingerprint: f1a72598dde8993544f1697ef3dc19135510dc53a6cc80d299bcd2363a920afe
+- Evidence fingerprint: 7834bcebe6ed3c514041a9e95d8dfacd547f9dd5b20f2e539cbbaedd3b16e3f6
 
 ## Unverified / unknown
 

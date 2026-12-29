@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-26T23:59:48+00:00
+- Generated: 2026-12-29T21:24:55+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Java, Starlark, JavaScript, Python, TypeScript, HTML, Closure Templates, SCSS
+- Languages: Java, JavaScript, Starlark, Python, TypeScript, HTML, Closure Templates, SCSS
 - Frameworks/libraries: Unknown / not established
 - Dependency names: ant, args4j, asm, asm-analysis, asm-commons, asm-util, auto-value, auto-value-annotations, build-helper-maven-plugin, checker-qual, error_prone_annotations, escapevelocity, exec-maven-plugin, extra-enforcer-rules, fences-maven-enforcer-rule, flogger, flogger-system-backend, google-extensions, gson, guava, guava-testlib, guice, icu4j, javacc, javacc-maven-plugin, javax.inject, json, jsr305, junit, maven-antrun-plugin, maven-compiler-plugin, maven-enforcer-plugin, maven-gpg-plugin, maven-help-plugin, maven-jar-plugin, maven-javadoc-plugin, maven-shade-plugin, maven-source-plugin, maven-surefire-plugin, nexus-staging-maven-plugin, protobuf-java, protoc-jar-maven-plugin, soy, truth, truth-java8-extension, types
 - Build/package tools: Maven project manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pom.xml
 - Sampled source files: java/src/com/google/template/soy/AbstractSoyCompiler.java, java/src/com/google/template/soy/base/internal/AbstractSoyFileSupplier.java, java/src/com/google/template/soy/base/internal/BaseUtils.java, java/src/com/google/template/soy/base/internal/FixedIdGenerator.java
 - Git tree state: captured
-- Evidence fingerprint: 555187c3bb0d0ab8253d7dda08abcdb80fb63779a9a2389016e53c0b743272ec
+- Evidence fingerprint: dcdaa3a53366684395e8929737064b35cf2f2ae3663d44ae0050b0a5af6e7ea8
 
 ## Unverified / unknown
 

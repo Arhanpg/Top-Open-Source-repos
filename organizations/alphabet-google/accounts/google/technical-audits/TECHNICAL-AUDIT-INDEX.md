@@ -1,11 +1,11 @@
 # Technical audits — google
 
-Updated: 2026-12-29T10:15:13+00:00
+Updated: 2026-12-29T21:52:04+00:00
 
 ## Status counts
 
-- evidence_only: 538
-- insufficient_evidence: 13
+- evidence_only: 553
+- insufficient_evidence: 14
 - manual_reviewed: 8
 
 ## Repository dossiers
@@ -493,6 +493,22 @@ Updated: 2026-12-29T10:15:13+00:00
 | cloud-resource-manager-511975974 | evidence_only | [cloud-resource-manager-511975974.md](cloud-resource-manager-511975974.md) | [cloud-resource-manager-511975974.yaml](cloud-resource-manager-511975974.yaml) |
 | cloudprint-logocert-43470079 | evidence_only | [cloudprint-logocert-43470079.md](cloudprint-logocert-43470079.md) | [cloudprint-logocert-43470079.yaml](cloudprint-logocert-43470079.yaml) |
 | cloudprober-93106035 | evidence_only | [cloudprober-93106035.md](cloudprober-93106035.md) | [cloudprober-93106035.yaml](cloudprober-93106035.yaml) |
+| clover-1460351359 | evidence_only | [clover-1460351359.md](clover-1460351359.md) | [clover-1460351359.yaml](clover-1460351359.yaml) |
+| clspv-97020137 | evidence_only | [clspv-97020137.md](clspv-97020137.md) | [clspv-97020137.yaml](clspv-97020137.yaml) |
+| cluster-data-39907906 | evidence_only | [cluster-data-39907906.md](cluster-data-39907906.md) | [cluster-data-39907906.yaml](cluster-data-39907906.yaml) |
+| cluster-insight-32593890 | evidence_only | [cluster-insight-32593890.md](cluster-insight-32593890.md) | [cluster-insight-32593890.yaml](cluster-insight-32593890.yaml) |
+| cluster-scheduler-simulator-32716696 | evidence_only | [cluster-scheduler-simulator-32716696.md](cluster-scheduler-simulator-32716696.md) | [cluster-scheduler-simulator-32716696.yaml](cluster-scheduler-simulator-32716696.yaml) |
+| cluster-scoped-cicd-305831670 | evidence_only | [cluster-scoped-cicd-305831670.md](cluster-scoped-cicd-305831670.md) | [cluster-scoped-cicd-305831670.yaml](cluster-scoped-cicd-305831670.yaml) |
+| clusterfuzz-168060021 | evidence_only | [clusterfuzz-168060021.md](clusterfuzz-168060021.md) | [clusterfuzz-168060021.yaml](clusterfuzz-168060021.yaml) |
+| clusterfuzzlite-400046858 | evidence_only | [clusterfuzzlite-400046858.md](clusterfuzzlite-400046858.md) | [clusterfuzzlite-400046858.yaml](clusterfuzzlite-400046858.yaml) |
+| cm-user-tool-194650161 | evidence_only | [cm-user-tool-194650161.md](cm-user-tool-194650161.md) | [cm-user-tool-194650161.yaml](cm-user-tool-194650161.yaml) |
+| cmockery-47639371 | evidence_only | [cmockery-47639371.md](cmockery-47639371.md) | [cmockery-47639371.yaml](cmockery-47639371.yaml) |
+| cmrt-784479896 | insufficient_evidence | [cmrt-784479896.md](cmrt-784479896.md) | [cmrt-784479896.yaml](cmrt-784479896.yaml) |
+| cncmicroscope-cad-37495603 | evidence_only | [cncmicroscope-cad-37495603.md](cncmicroscope-cad-37495603.md) | [cncmicroscope-cad-37495603.yaml](cncmicroscope-cad-37495603.yaml) |
+| cncmicroscope-code-37495597 | evidence_only | [cncmicroscope-code-37495597.md](cncmicroscope-code-37495597.md) | [cncmicroscope-code-37495597.yaml](cncmicroscope-code-37495597.yaml) |
+| co-op-4-all-368636314 | evidence_only | [co-op-4-all-368636314.md](co-op-4-all-368636314.md) | [co-op-4-all-368636314.yaml](co-op-4-all-368636314.yaml) |
+| coapblaster-157944783 | evidence_only | [coapblaster-157944783.md](coapblaster-157944783.md) | [coapblaster-157944783.yaml](coapblaster-157944783.yaml) |
+| cobalt-trusted-shuffler-1419845392 | evidence_only | [cobalt-trusted-shuffler-1419845392.md](cobalt-trusted-shuffler-1419845392.md) | [cobalt-trusted-shuffler-1419845392.yaml](cobalt-trusted-shuffler-1419845392.yaml) |
 | codecity-75521723 | evidence_only | [codecity-75521723.md](codecity-75521723.md) | [codecity-75521723.yaml](codecity-75521723.yaml) |
 | comma-997602476 | evidence_only | [comma-997602476.md](comma-997602476.md) | [comma-997602476.yaml](comma-997602476.yaml) |
 | commonlooputils-294654664 | evidence_only | [commonlooputils-294654664.md](commonlooputils-294654664.md) | [commonlooputils-294654664.yaml](commonlooputils-294654664.yaml) |

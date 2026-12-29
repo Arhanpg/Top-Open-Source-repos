@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-26T09:01:48+00:00
+- Generated: 2026-12-29T21:42:41+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, Makefile, docker/Dockerfile, tools/go.mod, tests/e2e/Makefile, vendor/go.uber.org/multierr/Makefile
 - Sampled source files: cmd/cleanup-gpuclusters/main.go, cmd/gpu-config-manager/main.go, cmd/gpu-operator-certification/main.go, cmd/gpu-operator/main.go
 - Git tree state: captured
-- Evidence fingerprint: f3c734439b716afce2f2f74e16cfc78c497f4035485ff657f2a3bf0537592dc9
+- Evidence fingerprint: bb6667cf3ed354c09d227ef619bd9d6bec0aee70fad7133ec6a290df6b30c3ce
 
 ## Unverified / unknown
 

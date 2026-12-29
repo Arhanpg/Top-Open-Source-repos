@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-23T09:21:28+00:00
+- Generated: 2026-12-29T21:40:00+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Makefile, pyproject.toml, setup.py, tests/integration/workflows/python_uv/testdata/pyproject.toml, tests/integration/workflows/custom_make/testdata/makefile-in-different-working-directory/Makefile, tests/integration/workflows/custom_make/testdata/makefile-root/Makefile
 - Sampled source files: aws_lambda_builders/__main__.py, aws_lambda_builders/__init__.py, aws_lambda_builders/actions.py, aws_lambda_builders/architecture.py
 - Git tree state: captured
-- Evidence fingerprint: d28925d3b6e3c9d0bc82a9ef9a9b241008f36a972dd670aa2678468619dd0b77
+- Evidence fingerprint: 472ecf3568c6ab13eda28fae10b18827e2063f6c51836b6d2a97395b2041f747
 
 ## Unverified / unknown
 

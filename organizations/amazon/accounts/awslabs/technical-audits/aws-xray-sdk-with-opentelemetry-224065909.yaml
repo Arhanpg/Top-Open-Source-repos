@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T21:35:18+00:00'
+evidence_fingerprint: e877ed9a5b5e1578d9a4a200be9f100a595e6b985047138b522da0c7507dad5d
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-xray-sdk-with-opentelemetry
+  repository_id: 224065909
+  url: https://github.com/awslabs/aws-xray-sdk-with-opentelemetry
+  description: AWS X-Ray SDK with support for OpenTelemetry
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-03-05T23:33:19Z'
+  stars: 29
+  readme_url: https://github.com/awslabs/aws-xray-sdk-with-opentelemetry/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a625b5ce14e1a0142a279e4eff939f88152ba55f
+  manifest_paths:
+  - build.gradle
+  - sdk/build.gradle
+  source_files_inspected:
+  - sdk/src/main/java/com/amazonaws/xray/opentelemetry/tracing/EntitySpan.java
+  - sdk/src/main/java/com/amazonaws/xray/opentelemetry/tracing/EntitySpanBuilder.java
+  - sdk/src/main/java/com/amazonaws/xray/opentelemetry/tracing/metadata/EntityMetadata.java
+  - sdk/src/main/java/com/amazonaws/xray/opentelemetry/tracing/metadata/EntityMetadataEvent.java
+  repository_tree:
+    status: captured
+    sha: 37f615a8e79da6252d8f54f11fe585d0371b82b2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The purpose of this repository is to serve as the central location for the development of the AWS X-Ray
+    SDK for Java that is compatible with the OpenTelemetry API currently under development. Our goal is to enable
+    usage of both AWS X-Ray APIs and OpenTelemetry APIs within the same trace and enable usage of OpenTelemetry
+    contrib integrations with AWS X-Ray. This enables open experimentation and sharing of ideas between these overlapping
+    customer segments.
+  why_used: AWS X-Ray SDK with support for OpenTelemetry
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: sdk/src/main/java/com/amazonaws/xray/opentelemetry/tracing/EntitySpan.java,
+    sdk/src/main/java/com/amazonaws/xray/opentelemetry/tracing/EntitySpanBuilder.java, sdk/src/main/java/com/amazonaws/xray/opentelemetry/tracing/metadata/EntityMetadata.java,
+    sdk/src/main/java/com/amazonaws/xray/opentelemetry/tracing/metadata/EntityMetadataEvent.java'
+  setup_and_usage:
+  - 'Getting Started: See It In Action - Sample App'
+  - 'Getting Started With Maven: https://aws.oss.sonatype.org/content/repositories/snapshots'
+  - 'Getting Started With Maven: aws-xray-sdk-opentelemetry'
+  - 'Getting Started with Gradle: url ''https://aws.oss.sonatype.org/content/repositories/snapshots'''
+  - 'Getting Started with Gradle: runtimeOnly(''com.amazonaws:aws-xray-sdk-opentelemetry:0.1.0-SNAPSHOT'')'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-xray-sdk-with-opentelemetry/blob/master/README.md
+  path: README.md
+  blob_sha: a625b5ce14e1a0142a279e4eff939f88152ba55f
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 3817bdcba6234609df5817652a73113a35911c3a
+  retrieved: true
+- type: manifest
+  path: sdk/build.gradle
+  blob_sha: f76d66f3d56205c2b992911811c9b609ae40d92d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 37734
+- type: Git tree
+  status: captured
+  sha: 37f615a8e79da6252d8f54f11fe585d0371b82b2
+  truncated: false
+- type: source_file
+  path: sdk/src/main/java/com/amazonaws/xray/opentelemetry/tracing/EntitySpan.java
+  blob_sha: 17598250242a37b5b3e95c69541b5ca416e08cf7
+  retrieved: true
+- type: source_file
+  path: sdk/src/main/java/com/amazonaws/xray/opentelemetry/tracing/EntitySpanBuilder.java
+  blob_sha: 463b9a744bbea9e9f12957a750d39c139827d253
+  retrieved: true
+- type: source_file
+  path: sdk/src/main/java/com/amazonaws/xray/opentelemetry/tracing/metadata/EntityMetadata.java
+  blob_sha: 0f50f9f2cc012fc82544b713c3fceaa0e6192090
+  retrieved: true
+- type: source_file
+  path: sdk/src/main/java/com/amazonaws/xray/opentelemetry/tracing/metadata/EntityMetadataEvent.java
+  blob_sha: 90706042aed9e8dc3a1a4edc4b722ce46905dc78
+  retrieved: true

@@ -6,7 +6,7 @@
 - Default branch: trunk
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-26T09:08:59+00:00
+- Generated: 2026-12-29T21:44:11+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: .github/scripts/update-drivers.py, builder.sh
 - Git tree state: captured
-- Evidence fingerprint: 36fb660cea590177fdc7415fcf816154d63ee1afe49cd5522cced1fd850a62e4
+- Evidence fingerprint: 4bd9966c5a100973bd9c3e4eef43d7f40bde74a5d2f5a4d28ae3655974d6500a
 
 ## Unverified / unknown
 

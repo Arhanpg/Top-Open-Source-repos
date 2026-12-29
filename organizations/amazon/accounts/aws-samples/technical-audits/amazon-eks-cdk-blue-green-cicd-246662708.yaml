@@ -1,0 +1,144 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T21:43:16+00:00'
+evidence_fingerprint: c244eedd1dc0f0550d4eb80e4c92b9b7a663df4137708965d7d2a4766cb899d9
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-eks-cdk-blue-green-cicd
+  repository_id: 246662708
+  url: https://github.com/aws-samples/amazon-eks-cdk-blue-green-cicd
+  description: Repo to build CI/CD pipeline for Blue/Green deployments on EKS using CDK
+  default_branch: master
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-01-11T17:28:58Z'
+  stars: 92
+  readme_url: https://github.com/aws-samples/amazon-eks-cdk-blue-green-cicd/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 61a076ada295710e306d11cdf13ddd3068337250
+  manifest_paths:
+  - cdk/package.json
+  - dockerAssets.d/Dockerfile
+  - flask-docker-app/Dockerfile
+  - flask-docker-app/requirements.txt
+  source_files_inspected:
+  - flask-docker-app/app.py
+  - cdk/lib/cdk-stack.ts
+  - cdk/bin/cdk.ts
+  - dockerAssets.d/entrypoint.sh
+  repository_tree:
+    status: captured
+    sha: a2721338dbefeb5bab9b337c5afc0848d16127d8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: In this workshop you'll learn building a CI/CD pipeline (AWS CodePipeline) to develop a web-based application,
+    containerize it, and deploy it on a Amazon EKS cluster. You'll use the blue/green method to deploy application
+    and review the switchover using Application Load Balancer (ALB) Target-groups. You will spawn this infrastructure
+    using AWS Cloud Development Kit (CDK), enabling you to reproduce the environment when needed, in relatively
+    fewer lines of code.
+  why_used: Repo to build CI/CD pipeline for Blue/Green deployments on EKS using CDK
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - TypeScript
+    - Dockerfile
+    - HTML
+    - Python
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/assert'
+    - '@aws-cdk/aws-codebuild'
+    - '@aws-cdk/aws-codepipeline'
+    - '@aws-cdk/aws-codepipeline-actions'
+    - '@aws-cdk/aws-ec2'
+    - '@aws-cdk/aws-ecr'
+    - '@aws-cdk/aws-ecs'
+    - '@aws-cdk/aws-eks'
+    - '@aws-cdk/aws-events-targets'
+    - '@aws-cdk/core'
+    - '@types/jest'
+    - '@types/node'
+    - Click
+    - Flask
+    - Jinja2
+    - MarkupSafe
+    - Werkzeug
+    - aws-cdk
+    - itsdangerous
+    - jest
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: flask-docker-app/app.py,
+    cdk/lib/cdk-stack.ts, cdk/bin/cdk.ts, dockerAssets.d/entrypoint.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-eks-cdk-blue-green-cicd/blob/master/README.md
+  path: README.md
+  blob_sha: 61a076ada295710e306d11cdf13ddd3068337250
+  retrieved: true
+- type: manifest
+  path: cdk/package.json
+  blob_sha: c14f550405eb73f63b62df84c215e69d98e75b86
+  retrieved: true
+- type: manifest
+  path: dockerAssets.d/Dockerfile
+  blob_sha: 6070831e2e4714a369182933e7d5945a79cbc809
+  retrieved: true
+- type: manifest
+  path: flask-docker-app/Dockerfile
+  blob_sha: 85b6f8ed4e182aad3beec63c173198f4b26b950f
+  retrieved: true
+- type: manifest
+  path: flask-docker-app/requirements.txt
+  blob_sha: 596aa7a0bb83b0ec9ef49c842ab9350a047bbe22
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 9759
+    TypeScript: 8413
+    Dockerfile: 1060
+    HTML: 1028
+    Python: 896
+    JavaScript: 477
+- type: Git tree
+  status: captured
+  sha: a2721338dbefeb5bab9b337c5afc0848d16127d8
+  truncated: false
+- type: source_file
+  path: flask-docker-app/app.py
+  blob_sha: bf5890aca9b02d60c8a220dc7c8e5d6e837fae75
+  retrieved: true
+- type: source_file
+  path: cdk/lib/cdk-stack.ts
+  blob_sha: 9d914a275d7b02c9e6e09757b63749498e6cae9b
+  retrieved: true
+- type: source_file
+  path: cdk/bin/cdk.ts
+  blob_sha: 4aedcc5b7f64dc4731cdf741cf8c12169eb1d2b6
+  retrieved: true
+- type: source_file
+  path: dockerAssets.d/entrypoint.sh
+  blob_sha: 29b5a2e349755e7cd98673912b59f75760e2b186
+  retrieved: true

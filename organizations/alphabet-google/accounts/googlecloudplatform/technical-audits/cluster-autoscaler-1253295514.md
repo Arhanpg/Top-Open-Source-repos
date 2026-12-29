@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-25T00:44:02+00:00
+- Generated: 2026-12-29T21:36:30+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, go.mod, Makefile, apis/go.mod, builder/Dockerfile, hack/log-migration/go.mod
 - Sampled source files: hack/log-migration/e2e/testdata/actual/main.go, hack/log-migration/e2e/testdata/before/main.go, hack/log-migration/e2e/testdata/expected/main.go, hack/log-migration/main.go
 - Git tree state: captured
-- Evidence fingerprint: 7fe49c76c63f5f717d79347cbc37285faae8bfdc7565bb6027b13d66630d3ce5
+- Evidence fingerprint: 70e1b754d985bcff62a353fbc497d93e98422a0ec635f7f17bbdf8e89b6d66da
 
 ## Unverified / unknown
 

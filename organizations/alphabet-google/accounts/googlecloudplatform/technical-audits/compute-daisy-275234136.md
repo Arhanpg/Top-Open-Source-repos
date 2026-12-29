@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-25T20:00:16+00:00
+- Generated: 2026-12-29T21:46:08+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, go.mod
 - Sampled source files: cli/main.go, daisy_test_runner/main.go, cli/main_test.go, common.go
 - Git tree state: captured
-- Evidence fingerprint: c4f76bdb950f8cbea51e799981a7a692e326f4459f9c0378569d026188f24a0b
+- Evidence fingerprint: e77ee8f97d449af1d4a4c178352bb409d2cd0d5346e55a362c393cace51d773d
 
 ## Unverified / unknown
 

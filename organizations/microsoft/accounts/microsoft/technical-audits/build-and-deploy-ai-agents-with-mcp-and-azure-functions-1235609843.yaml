@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T21:35:49+00:00'
+evidence_fingerprint: 8c6ac38ea27fc6b77ca1af2833f4b45d6dcf686b5e17b651a7bd1e7671b0ea21
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Build-and-deploy-AI-Agents-with-MCP-and-Azure-Functions
+  repository_id: 1235609843
+  url: https://github.com/microsoft/Build-and-deploy-AI-Agents-with-MCP-and-Azure-Functions
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-22T18:15:46Z'
+  stars: 0
+  readme_url: https://github.com/microsoft/Build-and-deploy-AI-Agents-with-MCP-and-Azure-Functions/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d9f47618cf077430c863b47157ae311221e3d250
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: ac24ef63b658c5ec9a6bddf75c51f0138fbd4d83
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '--- lab: title: TechLab: Build and deploy AI Agents with MCP and Azure Functions-Ignite 2025 description:
+    level: 300 duration: 90 minutes islab: true primarytopics: ---'
+  why_used: '--- lab: title: TechLab: Build and deploy AI Agents with MCP and Azure Functions-Ignite 2025 description:
+    level: 300 duration: 90 minutes islab: true primarytopics: ---'
+  core_features:
+  - name: '**MCP tool registration**: You implemented the @app.mcp_tool_trigger decorator with ToolPropertyList
+      schema definitions to register Azure Functions as discovera'
+    description: '**MCP tool registration**: You implemented the @app.mcp_tool_trigger decorator with ToolPropertyList
+      schema definitions to register Azure Functions as discoverable MCP tools (save_snippet, get_snippet, deep_wiki,
+      code_style, generate_comprehensive_documentation).'
+    evidence:
+    - README.md#Technical implementation highlights
+  - name: '**Automated vector embedding**: You leveraged the @app.embeddings_input binding with path expressions
+      like {code} and {arguments.snippet} to automatically gener'
+    description: '**Automated vector embedding**: You leveraged the @app.embeddings_input binding with path expressions
+      like {code} and {arguments.snippet} to automatically generate embeddings before your function executes, eliminating
+      manual Azure OpenAI client code.'
+    evidence:
+    - README.md#Technical implementation highlights
+  - name: '**Vector database configuration**: You explored how Cosmos DB is configured with DiskANN vector search
+      using the VectorEmbedding container policy, enabling fast'
+    description: '**Vector database configuration**: You explored how Cosmos DB is configured with DiskANN vector
+      search using the VectorEmbedding container policy, enabling fast semantic retrieval with cosine distance similarity.'
+    evidence:
+    - README.md#Technical implementation highlights
+  - name: '**Microsoft agent framework integration**: You examined how ChatAgent instances are created with AzureOpenAIResponsesClient,
+      configured with system prompts and '
+    description: '**Microsoft agent framework integration**: You examined how ChatAgent instances are created with
+      AzureOpenAIResponsesClient, configured with system prompts and custom tools, and wrapped by AgentFunctionApp
+      for Durable Functions integration with automatic state management.'
+    evidence:
+    - README.md#Technical implementation highlights
+  - name: '**Multi-agent orchestration**: You implemented the documentation_orchestration function that demonstrates
+      how to coordinate multiple agents (DeepWiki and CodeSt'
+    description: '**Multi-agent orchestration**: You implemented the documentation_orchestration function that demonstrates
+      how to coordinate multiple agents (DeepWiki and CodeStyle) in sequence using Durable Functions, sharing context
+      through conversation threads.'
+    evidence:
+    - README.md#Technical implementation highlights
+  - name: '**End-to-end testing**: You tested your implementation through multiple interfaces:'
+    description: '**End-to-end testing**: You tested your implementation through multiple interfaces:'
+    evidence:
+    - README.md#Technical implementation highlights
+  - name: HTTP requests using REST Client extension.
+    description: HTTP requests using REST Client extension.
+    evidence:
+    - README.md#Technical implementation highlights
+  - name: Local MCP endpoint via GitHub Copilot connected to http://localhost:7071.
+    description: Local MCP endpoint via GitHub Copilot connected to http://localhost:7071.
+    evidence:
+    - README.md#Technical implementation highlights
+  - name: Cloud MCP endpoint via GitHub Copilot connected to deployed Azure Function app.
+    description: Cloud MCP endpoint via GitHub Copilot connected to deployed Azure Function app.
+    evidence:
+    - README.md#Technical implementation highlights
+  - name: Durable Task Scheduler dashboard for monitoring orchestrations.
+    description: Durable Task Scheduler dashboard for monitoring orchestrations.
+    evidence:
+    - README.md#Technical implementation highlights
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations:
+  - '1. Azure Functions as an AI Integration Platform:: You''ve built a complete serverless application using Azure
+    Functions that serves both as a traditional API and as an MCP tool provider for AI assistants. This demonstrates
+    how Azure Functions provides an ideal foundation for AI-powered applications, offering serverless scalability
+    with minimal infrastructure overhead.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Build-and-deploy-AI-Agents-with-MCP-and-Azure-Functions/blob/main/README.md
+  path: README.md
+  blob_sha: d9f47618cf077430c863b47157ae311221e3d250
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: ac24ef63b658c5ec9a6bddf75c51f0138fbd4d83
+  truncated: false

@@ -1,0 +1,70 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T21:42:07+00:00'
+evidence_fingerprint: 10e8161e65b348524d35db033ef867662b62da428edd29d4c6e30c82cb1e4188
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Spark-Operationalization-On-Azure
+  repository_id: 78472804
+  url: https://github.com/Azure/Spark-Operationalization-On-Azure
+  description: Deploying Spark machine learning models to Azure
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-03-28T16:46:55Z'
+  stars: 15
+  readme_url: https://github.com/Azure/Spark-Operationalization-On-Azure/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 160dcb95e664b06560dcd9cdf34cb9a190523e5f
+  manifest_paths: []
+  source_files_inspected:
+  - samples/magic/az_ml_magic.py
+  repository_tree:
+    status: captured
+    sha: be2b26273cf94609c901175c75e1deb1b041a78e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo was moved to https://github.com/Azure/Machine-Learning-Operationalization
+  why_used: Deploying Spark machine learning models to Azure
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: samples/magic/__init__.py,
+    samples/magic/az_ml_magic.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Spark-Operationalization-On-Azure/blob/master/README.md
+  path: README.md
+  blob_sha: 160dcb95e664b06560dcd9cdf34cb9a190523e5f
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: be2b26273cf94609c901175c75e1deb1b041a78e
+  truncated: false
+- type: source_file
+  path: samples/magic/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: samples/magic/az_ml_magic.py
+  blob_sha: 3a84a6ccc4117fedd79009dfc9979d153b7b63e8
+  retrieved: true

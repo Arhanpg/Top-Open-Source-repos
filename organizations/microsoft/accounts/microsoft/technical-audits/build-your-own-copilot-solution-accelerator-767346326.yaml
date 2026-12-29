@@ -1,0 +1,206 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T21:42:24+00:00'
+evidence_fingerprint: 16a872d3218780afaf8458473689878627498a15297f69b04c91cb5ec3a5502e
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Build-your-own-copilot-Solution-Accelerator
+  repository_id: 767346326
+  url: https://github.com/microsoft/Build-your-own-copilot-Solution-Accelerator
+  description: Solution Accelerator to show how to build your own copilot
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-28T06:30:19Z'
+  stars: 313
+  readme_url: https://github.com/microsoft/Build-your-own-copilot-Solution-Accelerator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3707457efdf93b8d44270a810bef9d43c4d45f87
+  manifest_paths:
+  - .devcontainer/Dockerfile
+  - infra/vscode_web/requirements.txt
+  - src/App/requirements.txt
+  - tests/e2e-test/requirements.txt
+  - infra/scripts/fabric_scripts/requirements.txt
+  - infra/scripts/index_scripts/requirements.txt
+  source_files_inspected:
+  - src/App/app.py
+  - src/App/frontend/src/api/index.ts
+  - src/App/frontend/src/components/Answer/index.ts
+  - src/App/frontend/src/components/QuestionInput/index.ts
+  repository_tree:
+    status: captured
+    sha: 7df3bf0b2d2246764483d084020c4da7d6d19e28
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This solution accelerator is a powerful tool that helps you create your own copilots. The accelerator
+    can be used by any customer looking for reusable architecture and code snippets to build custom copilots with
+    their own enterprise data.
+  why_used: Solution Accelerator to show how to build your own copilot
+  core_features:
+  - name: '**Data processing**'
+    description: '**Data processing**'
+    evidence:
+    - README.md#Key features
+  - name: '**Semantic search**'
+    description: '**Semantic search**'
+    evidence:
+    - README.md#Key features
+  - name: '**Summarization**'
+    description: '**Summarization**'
+    evidence:
+    - README.md#Key features
+  - name: '**Chat with data**'
+    description: '**Chat with data**'
+    evidence:
+    - README.md#Key features
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    - Bicep
+    - Shell
+    - CSS
+    - Jupyter Notebook
+    - PowerShell
+    - Dockerfile
+    - JavaScript
+    - HTML
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - aiohttp
+    - ansible-core
+    - autoflake
+    - azure-ai-inference
+    - azure-ai-projects
+    - azure-ai-textanalytics
+    - azure-cosmos
+    - azure-identity
+    - azure-keyvault-secrets
+    - azure-monitor-events-extension
+    - azure-monitor-opentelemetry
+    - azure-search-documents
+    - azure-storage-blob
+    - azure-storage-file-datalake
+    - beautifulsoup4
+    - black
+    - datetime
+    - flake8
+    - httpx
+    - isort
+    - msal
+    - openai
+    - opentelemetry-api
+    - opentelemetry-exporter-otlp-proto-grpc
+    - opentelemetry-exporter-otlp-proto-http
+    - opentelemetry-instrumentation
+    - opentelemetry-sdk
+    - opentelemetry-semantic-conventions
+    - packaging
+    - pandas
+    - py
+    - pymssql
+    - pyodbc
+    - pypdf
+    - pytest
+    - pytest-asyncio
+    - pytest-check
+    - pytest-cov
+    - pytest-html
+    - pytest-playwright
+    - pytest-reporter-html1
+    - python-dotenv
+    - quart
+    - quart-session
+    - semantic_kernel
+    - uvicorn
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/App/app.py, src/App/frontend/src/api/index.ts,
+    src/App/frontend/src/components/Answer/index.ts, src/App/frontend/src/components/QuestionInput/index.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security guidelines: This template uses Azure Key Vault to store all connections to communicate between resources.'
+  - 'Security guidelines: This template also uses Managed Identity for local development and deployment.'
+  - 'Security guidelines: To ensure continued best practices in your own repository, we recommend that anyone creating
+    solutions based on our templates ensure that the Github secret scanning setting is enabled.'
+  - 'Security guidelines: You may want to consider additional security measures, such as:'
+  - 'Security guidelines: * Enabling Microsoft Defender for Cloud to secure your Azure resources.'
+  - 'Security guidelines: * Protecting the Azure Container Apps instance with a firewall and/or Virtual Network.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Build-your-own-copilot-Solution-Accelerator/blob/main/README.md
+  path: README.md
+  blob_sha: 3707457efdf93b8d44270a810bef9d43c4d45f87
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 20757f9913fb44597233c9e471dbfeb9b41b0c51
+  retrieved: true
+- type: manifest
+  path: infra/vscode_web/requirements.txt
+  blob_sha: 18d6803e8aafedd5728319f8b93eb220a2a778f1
+  retrieved: true
+- type: manifest
+  path: src/App/requirements.txt
+  blob_sha: d7e42dad8dd61258b074053edcb4aebd7746aaee
+  retrieved: true
+- type: manifest
+  path: tests/e2e-test/requirements.txt
+  blob_sha: 596cdaeeb37671631717a1333d07af73539207c5
+  retrieved: true
+- type: manifest
+  path: infra/scripts/fabric_scripts/requirements.txt
+  blob_sha: 84850b6bd3763fee741d4f10216422b2e974820b
+  retrieved: true
+- type: manifest
+  path: infra/scripts/index_scripts/requirements.txt
+  blob_sha: 1dce43db184ea504dda1c1a2e579e0f3469e4abd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 347898
+    Python: 294290
+    Bicep: 194892
+    Shell: 70931
+    CSS: 23772
+    Jupyter Notebook: 19182
+    PowerShell: 6323
+    Dockerfile: 1483
+    JavaScript: 974
+    HTML: 818
+    Batchfile: 781
+- type: Git tree
+  status: captured
+  sha: 7df3bf0b2d2246764483d084020c4da7d6d19e28
+  truncated: false
+- type: source_file
+  path: src/App/app.py
+  blob_sha: db09862e8022d00e89b32504491e8d13974c5320
+  retrieved: true
+- type: source_file
+  path: src/App/frontend/src/api/index.ts
+  blob_sha: ec10836e2fe5bdec7de4c9232b1c2b2fd3bca854
+  retrieved: true
+- type: source_file
+  path: src/App/frontend/src/components/Answer/index.ts
+  blob_sha: 25cc12b7ab00f46fa846f7ba0f9bcaa52ad6cc91
+  retrieved: true
+- type: source_file
+  path: src/App/frontend/src/components/QuestionInput/index.ts
+  blob_sha: 492897a6d3d0b87944008184bc5ba03433a1c166
+  retrieved: true

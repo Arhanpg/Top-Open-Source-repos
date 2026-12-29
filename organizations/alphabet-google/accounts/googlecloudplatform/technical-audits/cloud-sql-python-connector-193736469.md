@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T09:28:02+00:00
+- Generated: 2026-12-29T21:31:42+00:00
 
 ## Project purpose
 
@@ -61,7 +61,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: sam
 - Manifests: pyproject.toml, requirements.txt, samples/cloudrun/mysql/Dockerfile, samples/cloudrun/mysql/requirements.txt, samples/cloudrun/postgres/Dockerfile, samples/cloudrun/postgres/requirements.txt
 - Sampled source files: samples/cloudrun/mysql/main.py, samples/cloudrun/postgres/main.py, samples/cloudrun/sqlserver/main.py, build.sh
 - Git tree state: captured
-- Evidence fingerprint: e60e80d51c7a08681a962ce116911318308eadbea1840e5ef3271fc53d323d41
+- Evidence fingerprint: 0e7ece99c610dd778e5d781fd667c57cb11b8d55658d6d904a759afd8f99649b
 
 ## Unverified / unknown
 

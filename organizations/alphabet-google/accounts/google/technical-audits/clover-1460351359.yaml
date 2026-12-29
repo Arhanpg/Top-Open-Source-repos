@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T21:26:36+00:00'
+evidence_fingerprint: 784022413ae4c4b1dc24f40e912017be2cd91ef27bf9117c88cdd51169b3b4fb
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/clover
+  repository_id: 1460351359
+  url: https://github.com/google/clover
+  description: 'Clover: Extensible MLIR Op Constraints'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-25T21:37:19Z'
+  stars: 1
+  readme_url: https://github.com/google/clover/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 578d7f6f9ecde5b18821469e1e7f2a39a371eaef
+  manifest_paths: []
+  source_files_inspected:
+  - clover/testing/graph_fuzzer/cli.py
+  - clover/_ods_common.py
+  - clover/_runfiles.py
+  - clover/_runfiles_test.py
+  repository_tree:
+    status: captured
+    sha: ad3ceacf41088a694e397399e394bc1077a7a8d7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Clover** is a Python-based domain-specific language (DSL) and verification engine for expressing,
+    compiling, and formally verifying MLIR operation constraints.'
+  why_used: 'Clover: Extensible MLIR Op Constraints'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - Starlark
+    - MLIR
+    - LLVM TableGen
+    - Shell
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: clover/testing/graph_fuzzer/cli.py,
+    clover/_ods_common.py, clover/_runfiles.py, clover/_runfiles_test.py'
+  setup_and_usage:
+  - 'Quickstart: Requires Linux (x86_64), Python 3.12, a C++17 toolchain, and Bazelisk (first'
+  - 'Quickstart: uncached build compiles LLVM/MLIR from source; see'
+  - 'Quickstart: clover/docs/INTEGRATION.md).'
+  - 'Quickstart: New to Clover? Follow the'
+  - 'Quickstart: 5-minute tutorial to write, compile, fuzz, and'
+  - 'Quickstart: differentially verify your first op.'
+  limitations:
+  - 'Status and Supported Platforms: Early/experimental open-source release of Clover''s core components.'
+  - 'Status and Supported Platforms: * **Linux (x86_64)**: Tested with Python 3.12 and a C++17 toolchain.'
+  - 'Status and Supported Platforms: * **macOS**: Untested.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/clover/blob/main/README.md
+  path: README.md
+  blob_sha: 578d7f6f9ecde5b18821469e1e7f2a39a371eaef
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 3680720
+    C++: 240086
+    Starlark: 185539
+    MLIR: 128040
+    LLVM TableGen: 33832
+    Shell: 11296
+    C: 2622
+- type: Git tree
+  status: captured
+  sha: ad3ceacf41088a694e397399e394bc1077a7a8d7
+  truncated: false
+- type: source_file
+  path: clover/testing/graph_fuzzer/cli.py
+  blob_sha: 888ff95dfe1a52b11b51aedc6acdc1de7bbf66d6
+  retrieved: true
+- type: source_file
+  path: clover/_ods_common.py
+  blob_sha: 0ed2bb482cdf48deb944ff1b01d9378551c0a2af
+  retrieved: true
+- type: source_file
+  path: clover/_runfiles.py
+  blob_sha: eda8466f6ffee20dc4b8f2c584ca3c55793fa44c
+  retrieved: true
+- type: source_file
+  path: clover/_runfiles_test.py
+  blob_sha: a06ae68855b0008c61d5453773120292034799ed
+  retrieved: true

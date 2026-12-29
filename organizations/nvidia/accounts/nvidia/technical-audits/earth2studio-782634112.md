@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-25T09:39:11+00:00
+- Generated: 2026-12-29T21:27:53+00:00
 
 ## Project purpose
 
@@ -66,7 +66,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Makefile, pyproject.toml, requirements.txt, setup.py, docs/Makefile, test/Dockerfile
 - Sampled source files: recipes/eval/src/report/main.py, recipes/eval/main.py, recipes/hens/main.py, recipes/s2s/main.py
 - Git tree state: captured
-- Evidence fingerprint: 862601e4f0fcf7ccdeff0cb358f8062b05a410514ecfd7aac494a47f7478eae4
+- Evidence fingerprint: 8389958a02b1b64590d702decdbb3b2ac3f7ce28bbcf8dd8a552c6e34982b1f0
 
 ## Unverified / unknown
 

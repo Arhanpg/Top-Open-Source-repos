@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T21:33:09+00:00'
+evidence_fingerprint: 24c5d4cdec310384ad7eeb549d4863941f0856cb7bcf330b1a0322551f7c6695
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/cluster-scheduler-simulator
+  repository_id: 32716696
+  url: https://github.com/google/cluster-scheduler-simulator
+  description: Automatically exported from code.google.com/p/cluster-scheduler-simulator
+  default_branch: master
+  license_spdx: BSD-3-Clause
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-06-03T01:05:07Z'
+  stars: 172
+  readme_url: https://github.com/google/cluster-scheduler-simulator/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 92ee5db9c0a21024715d49ba2947c8d26e6049c2
+  manifest_paths: []
+  source_files_inspected:
+  - src/main/protocolbuffers/compile_protobufs.sh
+  - src/main/python/cluster_simulation_protos_pb2.py
+  - src/main/python/generate-txt-from-protobuff.py
+  - src/main/python/generate-txt-from-protobuff.sh
+  repository_tree:
+    status: captured
+    sha: feec475d75b084106dab379492a1b8db154e89aa
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This simulator can be used to prototype and compare different cluster scheduling strategies and policies.
+    It generates synthetic cluster workloads from empirical parameter distributions (thus generating unique workloads
+    even from a small amount of input data), simulates their scheduling and execution using a discrete event simulator,
+    and finally permits analysis of scheduling performance metrics.
+  why_used: Automatically exported from code.google.com/p/cluster-scheduler-simulator
+  core_features: []
+  technology_stack:
+    languages:
+    - Scala
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/protocolbuffers/compile_protobufs.sh,
+    src/main/python/cluster_simulation_protos_pb2.py, src/main/python/generate-txt-from-protobuff.py, src/main/python/generate-txt-from-protobuff.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Known issues: - The schedulePartialJobs option is used in the current implementation of the MesosScheduler
+    class. Partial jobs are always scheduled (even if this flag is set to false). Hence the mesosSimulatorSingleSchedulerZeroResourceJobsTest
+    currently fails to pass.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/cluster-scheduler-simulator/blob/master/README.md
+  path: README.md
+  blob_sha: 92ee5db9c0a21024715d49ba2947c8d26e6049c2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Scala: 250571
+    Python: 80722
+    Shell: 18304
+- type: Git tree
+  status: captured
+  sha: feec475d75b084106dab379492a1b8db154e89aa
+  truncated: false
+- type: source_file
+  path: src/main/protocolbuffers/compile_protobufs.sh
+  blob_sha: 42a8d482905ac9eb806af270d6bfe07e375a95f8
+  retrieved: true
+- type: source_file
+  path: src/main/python/cluster_simulation_protos_pb2.py
+  blob_sha: 1c5bfdc07683b69bdab50e22c9fb14bbf0f7bc1d
+  retrieved: true
+- type: source_file
+  path: src/main/python/generate-txt-from-protobuff.py
+  blob_sha: 7cf60d49aa5d870c57bd295b669f829b46cb9ed2
+  retrieved: true
+- type: source_file
+  path: src/main/python/generate-txt-from-protobuff.sh
+  blob_sha: 38b08e1930fb4bc9b9cc13e48f527e176304ca26
+  retrieved: true

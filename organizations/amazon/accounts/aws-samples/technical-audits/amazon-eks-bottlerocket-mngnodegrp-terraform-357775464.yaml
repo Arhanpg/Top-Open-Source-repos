@@ -1,0 +1,78 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T21:40:07+00:00'
+evidence_fingerprint: 63ee277727f19fdf5a2f541a0530ec65013f2680fde581a9e95ffde88f9f74ed
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-eks-bottlerocket-mngnodegrp-terraform
+  repository_id: 357775464
+  url: https://github.com/aws-samples/amazon-eks-bottlerocket-mngnodegrp-terraform
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-01-26T00:24:26Z'
+  stars: 21
+  readme_url: https://github.com/aws-samples/amazon-eks-bottlerocket-mngnodegrp-terraform/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f309276c3a9462a1f5eff1966ef52e4d6555d0f9
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: fd8dd8998fafd088fe6620580e8265f38511d507
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: By default, instances in a managed node group use the latest version of the Amazon EKS optimized Amazon
+    Linux 2 AMI for its cluster. You can choose between standard and GPU variants of the Amazon EKS optimized Amazon
+    Linux 2 AMI. At this point, *Bottlerocket* is not natively supported as a built-in OS choice for managed node
+    groups though, in the future, it will be. Until then, this repo and terraform scripts should provide a reliable
+    set of steps to build a managed node group with Bottlerocket nodes using launch templates.
+  why_used: By default, instances in a managed node group use the latest version of the Amazon EKS optimized Amazon
+    Linux 2 AMI for its cluster. You can choose between standard and GPU variants of the Amazon EKS optimized Amazon
+    Linux 2 AMI. At this point, *Bottlerocket* is not natively supported as a built-in OS choice for managed node
+    groups though, in the future, it will be. Until then, this repo and terraform scripts should provide a reliable
+    set of steps to build a managed node group with Bottlerocket nodes using launch templates.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Smarty
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Usage Example: * Clone terraform codes in your home directory'
+  - 'Usage Example: git clone https://github.com/aws-samples/amazon-eks-bottlerocket-mngnodegrp-terraform.git'
+  - 'Usage Example: * Change directory to amazon-eks-bottlerocket-mngnodegrp-terraform'
+  - 'Usage Example: cd amazon-eks-bottlerocket-mngnodegrp-terraform'
+  - 'Usage Example: * Then run init, plan and apply commands.'
+  - 'Usage Example: terraform apply --auto-approve'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-eks-bottlerocket-mngnodegrp-terraform/blob/main/README.md
+  path: README.md
+  blob_sha: f309276c3a9462a1f5eff1966ef52e4d6555d0f9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 16904
+    Smarty: 433
+- type: Git tree
+  status: captured
+  sha: fd8dd8998fafd088fe6620580e8265f38511d507
+  truncated: false

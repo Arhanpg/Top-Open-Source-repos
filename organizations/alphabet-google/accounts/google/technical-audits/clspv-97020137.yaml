@@ -1,0 +1,130 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T21:28:09+00:00'
+evidence_fingerprint: b2c231159cc035db879de93989d764deabba8064be3882a40be666726421b520
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/clspv
+  repository_id: 97020137
+  url: https://github.com/google/clspv
+  description: Clspv is a compiler for OpenCL C to Vulkan compute shaders
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-23T13:52:13Z'
+  stars: 742
+  readme_url: https://github.com/google/clspv/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f052b7d4893e3aec02a7176166fd8bd6734d9f6e
+  manifest_paths:
+  - CMakeLists.txt
+  - cmake/CMakeLists.txt
+  - lib/CMakeLists.txt
+  - test/CMakeLists.txt
+  - tools/CMakeLists.txt
+  - tools/clspv-opt/CMakeLists.txt
+  source_files_inspected:
+  - tools/clspv-opt/main.cpp
+  - tools/driver/main.cpp
+  - tools/reflection/main.cpp
+  - lib/AddFunctionAttributesPass.cpp
+  repository_tree:
+    status: captured
+    sha: 59e747bfd8ae41c219b4e23ac1497488d0f67252
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Clspv** is a compiler for OpenCL C targeting Vulkan compute shaders.'
+  why_used: Clspv is a compiler for OpenCL C to Vulkan compute shaders
+  core_features: []
+  technology_stack:
+    languages:
+    - LLVM
+    - C
+    - C++
+    - Python
+    - CMake
+    - Shell
+    - Cool
+    - Perl
+    - Clojure
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: tools/clspv-opt/main.cpp,
+    tools/driver/main.cpp, tools/reflection/main.cpp, lib/AddFunctionAttributesPass.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/clspv/blob/main/README.md
+  path: README.md
+  blob_sha: f052b7d4893e3aec02a7176166fd8bd6734d9f6e
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: c426c0da112992922700d04b6e59fce1e9249459
+  retrieved: true
+- type: manifest
+  path: cmake/CMakeLists.txt
+  blob_sha: dae01aef626652c72b8125a8919a9b8a3fd00bc8
+  retrieved: true
+- type: manifest
+  path: lib/CMakeLists.txt
+  blob_sha: adcf474da40ceabf9f975c8414b6b20dd13df185
+  retrieved: true
+- type: manifest
+  path: test/CMakeLists.txt
+  blob_sha: 2f1d3f1138e97fff56bcb3aae6ca29b525930a5f
+  retrieved: true
+- type: manifest
+  path: tools/CMakeLists.txt
+  blob_sha: 552ca22a9b04305be5568dc49d0e79d657b2b1f2
+  retrieved: true
+- type: manifest
+  path: tools/clspv-opt/CMakeLists.txt
+  blob_sha: 1dd1be3c34108a0f830f03d250c0c0cf36804f2a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    LLVM: 3220385
+    C: 2550042
+    C++: 1827015
+    Python: 73007
+    CMake: 37347
+    Shell: 30017
+    Cool: 4986
+    Perl: 2008
+    Clojure: 301
+- type: Git tree
+  status: captured
+  sha: 59e747bfd8ae41c219b4e23ac1497488d0f67252
+  truncated: false
+- type: source_file
+  path: tools/clspv-opt/main.cpp
+  blob_sha: ab1355495043939c3aae00a453c7941e259f0cb4
+  retrieved: true
+- type: source_file
+  path: tools/driver/main.cpp
+  blob_sha: a002d52d25c55606ab82825d1f16b19c7d60ae0d
+  retrieved: true
+- type: source_file
+  path: tools/reflection/main.cpp
+  blob_sha: de47719cf3a5d17631dadde1f6faeb9e82c85319
+  retrieved: true
+- type: source_file
+  path: lib/AddFunctionAttributesPass.cpp
+  blob_sha: b13b2906b32ebae4d666392c3aa859e3b1300b43
+  retrieved: true

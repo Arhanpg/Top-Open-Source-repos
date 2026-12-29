@@ -1,0 +1,212 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T21:33:34+00:00'
+evidence_fingerprint: 32f0d3cd6120939b13b996d4a233a378f9d233242db20fd19100af001de7ce38
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-eks-ami-rhel
+  repository_id: 635458676
+  url: https://github.com/aws-samples/amazon-eks-ami-rhel
+  description: This is a Red Hat Enterprise Linux specific forked version of the official awslabs amazon-eks-ami
+    repository.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-28T02:45:43Z'
+  stars: 25
+  readme_url: https://github.com/aws-samples/amazon-eks-ami-rhel/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 813a8e36f78d8aaba3ee34eb4eaa983efc49bb3c
+  manifest_paths:
+  - Makefile
+  - nodeadm/go.mod
+  - nodeadm/Makefile
+  - nodeadm/test/e2e/infra/Dockerfile
+  - nodeadm/test/e2e/infra/requirements.txt
+  - nodeadm/vendor/go.uber.org/multierr/Makefile
+  source_files_inspected:
+  - nodeadm/cmd/nodeadm-internal/main.go
+  - nodeadm/cmd/nodeadm-wasm/main.go
+  - nodeadm/cmd/nodeadm/main.go
+  - nodeadm/internal/cli/main.go
+  repository_tree:
+    status: captured
+    sha: 31232b6ca661a20f8f56a4ad9ac7397d49714f85
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!IMPORTANT] > - A new parameter was added to the Makefile to show the RHEL version in the AMI name.
+    Rather than making this dynamic and accounting for all different AMI source naming conventions, this is user
+    defined through a *rhel_version* parameter, defaulting to 8.10. > - To remain in sync with the upstream EKS
+    AMI GitHub repo, the executable files and scripts that were previously in the shared provisioners directory,
+    have been moved to the rhel directory.'
+  why_used: This is a Red Hat Enterprise Linux specific forked version of the official awslabs amazon-eks-ami repository.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Makefile
+    - Python
+    - Dockerfile
+    - Go Template
+    frameworks_and_libraries: []
+    dependencies:
+    - cel.dev/expr
+    - dario.cat/mergo
+    - github.com/antlr4-go/antlr/v4
+    - github.com/avast/retry-go/v5
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/ini
+    - github.com/aws/aws-sdk-go-v2/service/ec2
+    - github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/signin
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/ssooidc
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/smithy-go
+    - github.com/beorn7/perks
+    - github.com/blang/semver/v4
+    - github.com/cespare/xxhash/v2
+    - github.com/coreos/go-systemd/v22
+    - github.com/davecgh/go-spew
+    - github.com/fxamacker/cbor/v2
+    - github.com/go-logr/logr
+    - github.com/godbus/dbus/v5
+    - github.com/google/cel-go
+    - github.com/google/go-cmp
+    - github.com/inconshreveable/mousetrap
+    - github.com/integrii/flaggy
+    - github.com/json-iterator/go
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/munnerz/goautoneg
+    - github.com/pelletier/go-toml/v2
+    - github.com/pmezard/go-difflib
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/stretchr/objx
+    - github.com/stretchr/testify
+    - github.com/x448/float16
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/trace
+    - go.uber.org/multierr
+    - go.uber.org/zap
+    - go.yaml.in/yaml/v2
+    - golang.org/x/exp
+    - golang.org/x/mod
+    - golang.org/x/net
+    - golang.org/x/sys
+    - golang.org/x/text
+    - google.golang.org/genproto/googleapis/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/protobuf
+    - gopkg.in/inf.v0
+    - gopkg.in/yaml.v3
+    - k8s.io/api
+    - k8s.io/apimachinery
+    - k8s.io/component-base
+    - k8s.io/klog/v2
+    - k8s.io/kube-openapi
+    - k8s.io/kubelet
+    - k8s.io/utils
+    - mitmproxy
+    - moto
+    - sigs.k8s.io/controller-runtime
+    - sigs.k8s.io/json
+    - sigs.k8s.io/randfill
+    - sigs.k8s.io/structured-merge-diff/v6
+    - sigs.k8s.io/yaml
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: nodeadm/cmd/nodeadm-internal/main.go,
+    nodeadm/cmd/nodeadm-wasm/main.go, nodeadm/cmd/nodeadm/main.go, nodeadm/internal/cli/main.go'
+  setup_and_usage:
+  - '🚀 Getting started: If you are new to Amazon EKS, we recommend that you follow'
+  - '🚀 Getting started: chapter in the Amazon EKS User Guide. If you already have a cluster, and you'
+  - '🚀 Getting started: want to launch a node group with your new AMI, see [Launching Amazon EKS Worker'
+  - '🚀 Getting started: Nodes](https://docs.aws.amazon.com/eks/latest/userguide/launch-workers.html).'
+  limitations:
+  - '🔒 Security: For security issues or concerns, please do not open an issue or pull request on GitHub. Please
+    report any suspected or confirmed security issues to AWS Security https://aws.amazon.com/security/vulnerability-reporting/'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-eks-ami-rhel/blob/main/README.md
+  path: README.md
+  blob_sha: 813a8e36f78d8aaba3ee34eb4eaa983efc49bb3c
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: de1231876e454aeddb220661eca13a4ffd4852b6
+  retrieved: true
+- type: manifest
+  path: nodeadm/go.mod
+  blob_sha: 1c7c2d687612dd2f82e200ac2ef106536beb49f8
+  retrieved: true
+- type: manifest
+  path: nodeadm/Makefile
+  blob_sha: b0011c2836c4ef9f1cfbacfde8d2bbf3e34d812b
+  retrieved: true
+- type: manifest
+  path: nodeadm/test/e2e/infra/Dockerfile
+  blob_sha: a1ed2c5ccb7eabe121ef3fcd5872c42f6e958fab
+  retrieved: true
+- type: manifest
+  path: nodeadm/test/e2e/infra/requirements.txt
+  blob_sha: fa2a349cc2eb4ff3584b2fc5f46f8fb507a92390
+  retrieved: true
+- type: manifest
+  path: nodeadm/vendor/go.uber.org/multierr/Makefile
+  blob_sha: dcb6fe723c058a3ad1b1fa3c57c839628a546c42
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 235879
+    Shell: 140228
+    Makefile: 11223
+    Python: 3845
+    Dockerfile: 2881
+    Go Template: 1471
+- type: Git tree
+  status: captured
+  sha: 31232b6ca661a20f8f56a4ad9ac7397d49714f85
+  truncated: false
+- type: source_file
+  path: nodeadm/cmd/nodeadm-internal/main.go
+  blob_sha: c975ff79c184eb11dc940b90a8a4ed2c3da3180f
+  retrieved: true
+- type: source_file
+  path: nodeadm/cmd/nodeadm-wasm/main.go
+  blob_sha: b495ec763dfd7c66f21dd58ec4a1249b9f4b70c3
+  retrieved: true
+- type: source_file
+  path: nodeadm/cmd/nodeadm/main.go
+  blob_sha: 6739eaf7c6acfce5817fa366126211880dec53ab
+  retrieved: true
+- type: source_file
+  path: nodeadm/internal/cli/main.go
+  blob_sha: 25f58d18e02fa011e02550931e7d706e36e52ab4
+  retrieved: true

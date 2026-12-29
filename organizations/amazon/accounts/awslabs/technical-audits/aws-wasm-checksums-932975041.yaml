@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T21:28:40+00:00'
+evidence_fingerprint: b5b6026fbd8a84dc365ab1e9986c7b81e3068c5f7f9578cdcf1eb69b05c6475d
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-wasm-checksums
+  repository_id: 932975041
+  url: https://github.com/awslabs/aws-wasm-checksums
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-01T19:19:44Z'
+  stars: 2
+  readme_url: https://github.com/awslabs/aws-wasm-checksums/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 14276bcd0dfae460d24b882e85e48e3963917b71
+  manifest_paths:
+  - Cargo.toml
+  - package.json
+  source_files_inspected:
+  - src/lib.rs
+  - index.ts
+  - src/crc32.rs
+  - src/crc32c.rs
+  repository_tree:
+    status: captured
+    sha: 197c8bcc5acf87b5ca705694f59f004b665cf0b6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: WASM implementations of the checksums supported by the Smithy httpChecksum trait. The WASM implementation
+    are based on the WASM component model.
+  why_used: WASM implementations of the checksums supported by the Smithy httpChecksum trait. The WASM implementation
+    are based on the WASM component model.
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@bytecodealliance/jco'
+    - '@bytecodealliance/preview2-shim'
+    - '@types/node'
+    - '@vitest/browser'
+    - base64
+    - crc32ccrate
+    - crc32fast
+    - crc64fast-nvme
+    - playwright
+    - sha1
+    - sha2
+    - typescript
+    - vitest
+    - wit-bindgen-rt
+    build_and_package_tools:
+    - Cargo manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/lib.rs, index.ts,
+    src/crc32.rs, src/crc32c.rs'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-wasm-checksums/blob/main/README.md
+  path: README.md
+  blob_sha: 14276bcd0dfae460d24b882e85e48e3963917b71
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: 113bbacacca1ef02b60f7dd362878cf3f383f2a4
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 91e51ac392bb9c46c22e2b44db03cdae9c2ac4e7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 114278
+    TypeScript: 8705
+- type: Git tree
+  status: captured
+  sha: 197c8bcc5acf87b5ca705694f59f004b665cf0b6
+  truncated: false
+- type: source_file
+  path: src/lib.rs
+  blob_sha: a8fd10f794e235401c181e623f86da22faaff46a
+  retrieved: true
+- type: source_file
+  path: index.ts
+  blob_sha: 025d7ba3a13717f831b4380875b43f9dc5558b17
+  retrieved: true
+- type: source_file
+  path: src/crc32.rs
+  blob_sha: 202b56cb4f61c1e82ae4bc1d7190fafee1a15a59
+  retrieved: true
+- type: source_file
+  path: src/crc32c.rs
+  blob_sha: 4db1747c750f90458476c81b07b5828434f7e753
+  retrieved: true

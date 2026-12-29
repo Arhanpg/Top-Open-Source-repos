@@ -1,0 +1,74 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T21:48:08+00:00'
+evidence_fingerprint: 230986deef3ceca0658ace373196025076c2f102fc00dce46ac93d4fea6f719b
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/backstage-templates-on-eks
+  repository_id: 645972693
+  url: https://github.com/awslabs/backstage-templates-on-eks
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-04-16T00:57:25Z'
+  stars: 10
+  readme_url: https://github.com/awslabs/backstage-templates-on-eks/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d8c9706b8f12c32e7ae1821a8267d10eea1be9b9
+  manifest_paths:
+  - crossplane/templates/go.mod
+  source_files_inspected:
+  - crossplane/templates/main.go
+  repository_tree:
+    status: captured
+    sha: 8258b0d1ab7d9ee24d78c1ee4e85c2c0f80e45ba
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains example Backstage templates that are meant to be used on a Amazon EKS cluster.
+  why_used: This repository contains example Backstage templates that are meant to be used on a Amazon EKS cluster.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: crossplane/templates/main.go'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/backstage-templates-on-eks/blob/main/README.md
+  path: README.md
+  blob_sha: d8c9706b8f12c32e7ae1821a8267d10eea1be9b9
+  retrieved: true
+- type: manifest
+  path: crossplane/templates/go.mod
+  blob_sha: cc90c209aae219f0cde41b6e02356be57403b223
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 31
+- type: Git tree
+  status: captured
+  sha: 8258b0d1ab7d9ee24d78c1ee4e85c2c0f80e45ba
+  truncated: false
+- type: source_file
+  path: crossplane/templates/main.go
+  blob_sha: d3103f97e195c72e6dcfcd08c289a9877a72a0b9
+  retrieved: true

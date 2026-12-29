@@ -1,11 +1,11 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-29T10:15:39+00:00
+Updated: 2026-12-29T21:52:01+00:00
 
 ## Status counts
 
-- evidence_only: 568
-- insufficient_evidence: 12
+- evidence_only: 582
+- insufficient_evidence: 15
 
 ## Repository dossiers
 
@@ -504,6 +504,18 @@ Updated: 2026-12-29T10:15:39+00:00
 | office-developer-sharepoint-server-2013-ref-dotnet-130756806 | evidence_only | [office-developer-sharepoint-server-2013-ref-dotnet-130756806.md](office-developer-sharepoint-server-2013-ref-dotnet-130756806.md) | [office-developer-sharepoint-server-2013-ref-dotnet-130756806.yaml](office-developer-sharepoint-server-2013-ref-dotnet-130756806.yaml) |
 | office-developer-ucma-api-ref-dotnet-130749682 | evidence_only | [office-developer-ucma-api-ref-dotnet-130749682.md](office-developer-ucma-api-ref-dotnet-130749682.md) | [office-developer-ucma-api-ref-dotnet-130749682.yaml](office-developer-ucma-api-ref-dotnet-130749682.yaml) |
 | office-developer-ucma-voice-ref-dotnet-130750460 | evidence_only | [office-developer-ucma-voice-ref-dotnet-130750460.md](office-developer-ucma-voice-ref-dotnet-130750460.md) | [office-developer-ucma-voice-ref-dotnet-130750460.yaml](office-developer-ucma-voice-ref-dotnet-130750460.yaml) |
+| office-developer-word-pia-ref-dotnet-130754885 | evidence_only | [office-developer-word-pia-ref-dotnet-130754885.md](office-developer-word-pia-ref-dotnet-130754885.md) | [office-developer-word-pia-ref-dotnet-130754885.yaml](office-developer-word-pia-ref-dotnet-130754885.yaml) |
+| office-docs-powershell-95035788 | evidence_only | [office-docs-powershell-95035788.md](office-docs-powershell-95035788.md) | [office-docs-powershell-95035788.yaml](office-docs-powershell-95035788.yaml) |
+| office-shared-outlook-es-es-124445293 | evidence_only | [office-shared-outlook-es-es-124445293.md](office-shared-outlook-es-es-124445293.md) | [office-shared-outlook-es-es-124445293.yaml](office-shared-outlook-es-es-124445293.yaml) |
+| office-shared-outlook-fr-fr-124445612 | evidence_only | [office-shared-outlook-fr-fr-124445612.md](office-shared-outlook-fr-fr-124445612.md) | [office-shared-outlook-fr-fr-124445612.yaml](office-shared-outlook-fr-fr-124445612.yaml) |
+| office-shared-outlook-ja-jp-124445699 | evidence_only | [office-shared-outlook-ja-jp-124445699.md](office-shared-outlook-ja-jp-124445699.md) | [office-shared-outlook-ja-jp-124445699.yaml](office-shared-outlook-ja-jp-124445699.yaml) |
+| office-shared-outlook-ru-ru-124446251 | evidence_only | [office-shared-outlook-ru-ru-124446251.md](office-shared-outlook-ru-ru-124446251.md) | [office-shared-outlook-ru-ru-124446251.yaml](office-shared-outlook-ru-ru-124446251.yaml) |
+| office-shared-outlook-zh-cn-124446320 | evidence_only | [office-shared-outlook-zh-cn-124446320.md](office-shared-outlook-zh-cn-124446320.md) | [office-shared-outlook-zh-cn-124446320.yaml](office-shared-outlook-zh-cn-124446320.yaml) |
+| office-shared-outlook-zh-tw-124446376 | evidence_only | [office-shared-outlook-zh-tw-124446376.md](office-shared-outlook-zh-tw-124446376.md) | [office-shared-outlook-zh-tw-124446376.yaml](office-shared-outlook-zh-tw-124446376.yaml) |
+| office-shared-ref-docs-ja-jp-348507556 | evidence_only | [office-shared-ref-docs-ja-jp-348507556.md](office-shared-ref-docs-ja-jp-348507556.md) | [office-shared-ref-docs-ja-jp-348507556.yaml](office-shared-ref-docs-ja-jp-348507556.yaml) |
+| office-soc-openloc-test-ja-jp-166108139 | insufficient_evidence | [office-soc-openloc-test-ja-jp-166108139.md](office-soc-openloc-test-ja-jp-166108139.md) | [office-soc-openloc-test-ja-jp-166108139.yaml](office-soc-openloc-test-ja-jp-166108139.yaml) |
+| office-soc-openloc-test2-de-de-166120174 | insufficient_evidence | [office-soc-openloc-test2-de-de-166120174.md](office-soc-openloc-test2-de-de-166120174.md) | [office-soc-openloc-test2-de-de-166120174.yaml](office-soc-openloc-test2-de-de-166120174.yaml) |
+| office-soc-openloc-test2-ja-jp-166120190 | insufficient_evidence | [office-soc-openloc-test2-ja-jp-166120190.md](office-soc-openloc-test2-ja-jp-166120190.md) | [office-soc-openloc-test2-ja-jp-166120190.yaml](office-soc-openloc-test2-ja-jp-166120190.yaml) |
 | office365dsc-185458381 | evidence_only | [office365dsc-185458381.md](office365dsc-185458381.md) | [office365dsc-185458381.yaml](office365dsc-185458381.yaml) |
 | officedocs-exchange-test-pr-de-de-131181198 | evidence_only | [officedocs-exchange-test-pr-de-de-131181198.md](officedocs-exchange-test-pr-de-de-131181198.md) | [officedocs-exchange-test-pr-de-de-131181198.yaml](officedocs-exchange-test-pr-de-de-131181198.yaml) |
 | officedocs-exchange-test-pr-es-es-132021117 | evidence_only | [officedocs-exchange-test-pr-es-es-132021117.md](officedocs-exchange-test-pr-es-es-132021117.md) | [officedocs-exchange-test-pr-es-es-132021117.yaml](officedocs-exchange-test-pr-es-es-132021117.yaml) |
@@ -560,6 +572,11 @@ Updated: 2026-12-29T10:15:39+00:00
 | officedocs-skypeforbusiness-test-pr-zh-cn-131066566 | evidence_only | [officedocs-skypeforbusiness-test-pr-zh-cn-131066566.md](officedocs-skypeforbusiness-test-pr-zh-cn-131066566.md) | [officedocs-skypeforbusiness-test-pr-zh-cn-131066566.yaml](officedocs-skypeforbusiness-test-pr-zh-cn-131066566.yaml) |
 | officedocs-skypeforbusiness-test-pr-zh-tw-131065157 | evidence_only | [officedocs-skypeforbusiness-test-pr-zh-tw-131065157.md](officedocs-skypeforbusiness-test-pr-zh-tw-131065157.md) | [officedocs-skypeforbusiness-test-pr-zh-tw-131065157.yaml](officedocs-skypeforbusiness-test-pr-zh-tw-131065157.yaml) |
 | officedocs-support-de-de-283832167 | evidence_only | [officedocs-support-de-de-283832167.md](officedocs-support-de-de-283832167.md) | [officedocs-support-de-de-283832167.yaml](officedocs-support-de-de-283832167.yaml) |
+| op-perf-test-01-164831714 | evidence_only | [op-perf-test-01-164831714.md](op-perf-test-01-164831714.md) | [op-perf-test-01-164831714.yaml](op-perf-test-01-164831714.yaml) |
+| open-specs-blog-152630025 | evidence_only | [open-specs-blog-152630025.md](open-specs-blog-152630025.md) | [open-specs-blog-152630025.yaml](open-specs-blog-152630025.yaml) |
+| openapi-docs-632991277 | evidence_only | [openapi-docs-632991277.md](openapi-docs-632991277.md) | [openapi-docs-632991277.yaml](openapi-docs-632991277.yaml) |
+| oufr-dev-docs-158289660 | evidence_only | [oufr-dev-docs-158289660.md](oufr-dev-docs-158289660.md) | [oufr-dev-docs-158289660.yaml](oufr-dev-docs-158289660.yaml) |
+| partner-rest-187280220 | evidence_only | [partner-rest-187280220.md](partner-rest-187280220.md) | [partner-rest-187280220.yaml](partner-rest-187280220.yaml) |
 | playready-109300869 | evidence_only | [playready-109300869.md](playready-109300869.md) | [playready-109300869.yaml](playready-109300869.yaml) |
 | powershell-docs-44411511 | evidence_only | [powershell-docs-44411511.md](powershell-docs-44411511.md) | [powershell-docs-44411511.yaml](powershell-docs-44411511.yaml) |
 | powershell-docs-dsc-395208070 | evidence_only | [powershell-docs-dsc-395208070.md](powershell-docs-dsc-395208070.md) | [powershell-docs-dsc-395208070.yaml](powershell-docs-dsc-395208070.yaml) |

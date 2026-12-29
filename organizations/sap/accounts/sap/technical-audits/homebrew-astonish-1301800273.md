@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T19:08:03+00:00
+- Generated: 2026-12-29T21:36:13+00:00
 
 ## Project purpose
 
@@ -55,7 +55,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: For
 - Manifests: none
 - Sampled source files: Formula/astonish.rb
 - Git tree state: captured
-- Evidence fingerprint: 7bcaa8683c4be9e4cb0c552d7d6a2a18020e86b92058a9b2fdadb483a9e197d5
+- Evidence fingerprint: 90f4a89e5e36a7625e173d5dadaa1ffb0def41a5e591cad7ab00336b75cab9e4
 
 ## Unverified / unknown
 

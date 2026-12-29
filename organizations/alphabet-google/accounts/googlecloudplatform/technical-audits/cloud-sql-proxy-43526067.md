@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T09:24:50+00:00
+- Generated: 2026-12-29T21:28:17+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, go.mod, examples/multi-container/ruby/Dockerfile, examples/multi-container/ruby/Gemfile
 - Sampled source files: main.go, cmd/config_test.go, cmd/errors.go, cmd/gendocs/gen_cloud-sql-proxy_docs.go
 - Git tree state: captured
-- Evidence fingerprint: 5c0973839069031355ac148e94eb9ccafb72e12eb13f73ea5dfb90da9db58657
+- Evidence fingerprint: 06d7743d101dbe3eb2ad2c032d40b2e8beb8ff61ed04ab9ccd684b72dfbe712a
 
 ## Unverified / unknown
 

@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-29T10:15:06+00:00
+Updated: 2026-12-29T21:51:58+00:00
 
 ## Status counts
 
-- evidence_only: 515
+- evidence_only: 532
 - insufficient_evidence: 1
 - manual_reviewed: 3
 
@@ -522,9 +522,26 @@ Updated: 2026-12-29T10:15:06+00:00
 | broadcast-development-kit-web-ui-377986196 | evidence_only | [broadcast-development-kit-web-ui-377986196.md](broadcast-development-kit-web-ui-377986196.md) | [broadcast-development-kit-web-ui-377986196.yaml](broadcast-development-kit-web-ui-377986196.yaml) |
 | bst-960566787 | evidence_only | [bst-960566787.md](bst-960566787.md) | [bst-960566787.yaml](bst-960566787.yaml) |
 | build-a2a-and-mcp-systems-using-swe-agents-and-agent-framework-1235609730 | evidence_only | [build-a2a-and-mcp-systems-using-swe-agents-and-agent-framework-1235609730.md](build-a2a-and-mcp-systems-using-swe-agents-and-agent-framework-1235609730.md) | [build-a2a-and-mcp-systems-using-swe-agents-and-agent-framework-1235609730.yaml](build-a2a-and-mcp-systems-using-swe-agents-and-agent-framework-1235609730.yaml) |
+| build-and-deploy-ai-agents-with-mcp-and-azure-functions-1235609843 | evidence_only | [build-and-deploy-ai-agents-with-mcp-and-azure-functions-1235609843.md](build-and-deploy-ai-agents-with-mcp-and-azure-functions-1235609843.md) | [build-and-deploy-ai-agents-with-mcp-and-azure-functions-1235609843.yaml](build-and-deploy-ai-agents-with-mcp-and-azure-functions-1235609843.yaml) |
 | build-apache-provider-49690985 | evidence_only | [build-apache-provider-49690985.md](build-apache-provider-49690985.md) | [build-apache-provider-49690985.yaml](build-apache-provider-49690985.yaml) |
 | build-cli-1224025688 | evidence_only | [build-cli-1224025688.md](build-cli-1224025688.md) | [build-cli-1224025688.yaml](build-cli-1224025688.yaml) |
 | build-docker-provider-54077488 | evidence_only | [build-docker-provider-54077488.md](build-docker-provider-54077488.md) | [build-docker-provider-54077488.yaml](build-docker-provider-54077488.yaml) |
+| build-mobile-app-with-chat-67169315 | evidence_only | [build-mobile-app-with-chat-67169315.md](build-mobile-app-with-chat-67169315.md) | [build-mobile-app-with-chat-67169315.yaml](build-mobile-app-with-chat-67169315.yaml) |
+| build-mysql-provider-49691086 | evidence_only | [build-mysql-provider-49691086.md](build-mysql-provider-49691086.md) | [build-mysql-provider-49691086.yaml](build-mysql-provider-49691086.yaml) |
+| build-new-ai-applications-with-azure-sql-databases-1238057484 | evidence_only | [build-new-ai-applications-with-azure-sql-databases-1238057484.md](build-new-ai-applications-with-azure-sql-databases-1238057484.md) | [build-new-ai-applications-with-azure-sql-databases-1238057484.yaml](build-new-ai-applications-with-azure-sql-databases-1238057484.yaml) |
+| build-omi-65942785 | evidence_only | [build-omi-65942785.md](build-omi-65942785.md) | [build-omi-65942785.yaml](build-omi-65942785.yaml) |
+| build-omi-script-provider-93903915 | evidence_only | [build-omi-script-provider-93903915.md](build-omi-script-provider-93903915.md) | [build-omi-script-provider-93903915.yaml](build-omi-script-provider-93903915.yaml) |
+| build-oms-agent-for-linux-46750170 | evidence_only | [build-oms-agent-for-linux-46750170.md](build-oms-agent-for-linux-46750170.md) | [build-oms-agent-for-linux-46750170.yaml](build-oms-agent-for-linux-46750170.yaml) |
+| build-powershell-dsc-for-linux-47652781 | evidence_only | [build-powershell-dsc-for-linux-47652781.md](build-powershell-dsc-for-linux-47652781.md) | [build-powershell-dsc-for-linux-47652781.yaml](build-powershell-dsc-for-linux-47652781.yaml) |
+| build-scxcm-61243840 | evidence_only | [build-scxcm-61243840.md](build-scxcm-61243840.md) | [build-scxcm-61243840.yaml](build-scxcm-61243840.yaml) |
+| build-scxcore-47227514 | evidence_only | [build-scxcore-47227514.md](build-scxcore-47227514.md) | [build-scxcore-47227514.yaml](build-scxcore-47227514.yaml) |
+| build-your-own-copilot-solution-accelerator-767346326 | evidence_only | [build-your-own-copilot-solution-accelerator-767346326.md](build-your-own-copilot-solution-accelerator-767346326.md) | [build-your-own-copilot-solution-accelerator-767346326.yaml](build-your-own-copilot-solution-accelerator-767346326.yaml) |
+| build-your-own-pizza-ordering-agent-1235609897 | evidence_only | [build-your-own-pizza-ordering-agent-1235609897.md](build-your-own-pizza-ordering-agent-1235609897.md) | [build-your-own-pizza-ordering-agent-1235609897.yaml](build-your-own-pizza-ordering-agent-1235609897.yaml) |
+| build2020-digitalswag-265020148 | evidence_only | [build2020-digitalswag-265020148.md](build2020-digitalswag-265020148.md) | [build2020-digitalswag-265020148.yaml](build2020-digitalswag-265020148.yaml) |
+| build2022-ai-examples-490859437 | evidence_only | [build2022-ai-examples-490859437.md](build2022-ai-examples-490859437.md) | [build2022-ai-examples-490859437.yaml](build2022-ai-examples-490859437.yaml) |
+| build25-brk117-984834989 | evidence_only | [build25-brk117-984834989.md](build25-brk117-984834989.md) | [build25-brk117-984834989.yaml](build25-brk117-984834989.yaml) |
+| build25-brk122-986081156 | evidence_only | [build25-brk122-986081156.md](build25-brk122-986081156.md) | [build25-brk122-986081156.yaml](build25-brk122-986081156.yaml) |
+| build25-brk205-988556654 | evidence_only | [build25-brk205-988556654.md](build25-brk205-988556654.md) | [build25-brk205-988556654.yaml](build25-brk205-988556654.yaml) |
 | build25-lab331-972083267 | evidence_only | [build25-lab331-972083267.md](build25-lab331-972083267.md) | [build25-lab331-972083267.yaml](build25-lab331-972083267.yaml) |
 | build25-lab333-964764080 | evidence_only | [build25-lab333-964764080.md](build25-lab333-964764080.md) | [build25-lab333-964764080.yaml](build25-lab333-964764080.yaml) |
 | build25-lab334-964798286 | evidence_only | [build25-lab334-964798286.md](build25-lab334-964798286.md) | [build25-lab334-964798286.yaml](build25-lab334-964798286.yaml) |

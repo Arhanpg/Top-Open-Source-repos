@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-25T20:21:40+00:00
+- Generated: 2026-12-29T21:34:29+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: src/entity_manager/main.cpp, src/gpio-presence/main.cpp, src/cbc_tray_topology_parser.cpp, src/dbus_util.cpp
 - Git tree state: captured
-- Evidence fingerprint: c09d4fb2257b3781448c1b86a74b2fd8bc97b782351cd431ca97ae689cb20ff0
+- Evidence fingerprint: a807868901fd51b9b7796f6e5fb054bb9f7e4a7b42ddbed5bb8fd9ae38f9c3d9
 
 ## Unverified / unknown
 

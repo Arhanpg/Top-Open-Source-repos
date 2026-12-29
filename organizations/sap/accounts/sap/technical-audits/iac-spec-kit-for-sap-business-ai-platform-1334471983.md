@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T20:55:52+00:00
+- Generated: 2026-12-29T21:37:50+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: cmd
 - Manifests: go.mod, Makefile, .claude/skills/golang-project-layout/assets/Makefile
 - Sampled source files: cmd/sap-iac-eval/main.go, cmd/sap-iac/main.go, cmd/sap-iac/cmd_catalogue.go, cmd/sap-iac/cmd_init.go
 - Git tree state: captured
-- Evidence fingerprint: 72768e8af286b33d1461d3378b54e3fa016df6ecd90f13149f12cb71e9f929d3
+- Evidence fingerprint: da90605a6d8c69392c9c0a1e320f97e0cb82a2857a47258deb8d694a7f069486
 
 ## Unverified / unknown
 

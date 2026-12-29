@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-29T10:15:22+00:00
+Updated: 2026-12-29T21:51:54+00:00
 
 ## Status counts
 
-- evidence_only: 598
+- evidence_only: 615
 
 ## Repository dossiers
 
@@ -526,6 +526,23 @@ Updated: 2026-12-29T10:15:22+00:00
 | amazon-ecs-multiple-loadbalancer-target-group-support-221529244 | evidence_only | [amazon-ecs-multiple-loadbalancer-target-group-support-221529244.md](amazon-ecs-multiple-loadbalancer-target-group-support-221529244.md) | [amazon-ecs-multiple-loadbalancer-target-group-support-221529244.yaml](amazon-ecs-multiple-loadbalancer-target-group-support-221529244.yaml) |
 | amazon-ecs-mythicalmysfits-workshop-169288962 | evidence_only | [amazon-ecs-mythicalmysfits-workshop-169288962.md](amazon-ecs-mythicalmysfits-workshop-169288962.md) | [amazon-ecs-mythicalmysfits-workshop-169288962.yaml](amazon-ecs-mythicalmysfits-workshop-169288962.yaml) |
 | amazon-ecs-stopped-tasks-cwlogs-273098830 | evidence_only | [amazon-ecs-stopped-tasks-cwlogs-273098830.md](amazon-ecs-stopped-tasks-cwlogs-273098830.md) | [amazon-ecs-stopped-tasks-cwlogs-273098830.yaml](amazon-ecs-stopped-tasks-cwlogs-273098830.yaml) |
+| amazon-ecs-windows-authentication-blog-331120818 | evidence_only | [amazon-ecs-windows-authentication-blog-331120818.md](amazon-ecs-windows-authentication-blog-331120818.md) | [amazon-ecs-windows-authentication-blog-331120818.yaml](amazon-ecs-windows-authentication-blog-331120818.yaml) |
+| amazon-efs-developer-zone-476865500 | evidence_only | [amazon-efs-developer-zone-476865500.md](amazon-efs-developer-zone-476865500.md) | [amazon-efs-developer-zone-476865500.yaml](amazon-efs-developer-zone-476865500.yaml) |
+| amazon-efs-integrations-255946157 | evidence_only | [amazon-efs-integrations-255946157.md](amazon-efs-integrations-255946157.md) | [amazon-efs-integrations-255946157.yaml](amazon-efs-integrations-255946157.yaml) |
+| amazon-efs-tutorial-110466317 | evidence_only | [amazon-efs-tutorial-110466317.md](amazon-efs-tutorial-110466317.md) | [amazon-efs-tutorial-110466317.yaml](amazon-efs-tutorial-110466317.yaml) |
+| amazon-efs-workshop-108885891 | evidence_only | [amazon-efs-workshop-108885891.md](amazon-efs-workshop-108885891.md) | [amazon-efs-workshop-108885891.yaml](amazon-efs-workshop-108885891.yaml) |
+| amazon-eks-ami-rhel-635458676 | evidence_only | [amazon-eks-ami-rhel-635458676.md](amazon-eks-ami-rhel-635458676.md) | [amazon-eks-ami-rhel-635458676.yaml](amazon-eks-ami-rhel-635458676.yaml) |
+| amazon-eks-apache-spark-etl-sample-204046311 | evidence_only | [amazon-eks-apache-spark-etl-sample-204046311.md](amazon-eks-apache-spark-etl-sample-204046311.md) | [amazon-eks-apache-spark-etl-sample-204046311.yaml](amazon-eks-apache-spark-etl-sample-204046311.yaml) |
+| amazon-eks-argo-rollouts-533712411 | evidence_only | [amazon-eks-argo-rollouts-533712411.md](amazon-eks-argo-rollouts-533712411.md) | [amazon-eks-argo-rollouts-533712411.yaml](amazon-eks-argo-rollouts-533712411.yaml) |
+| amazon-eks-autonomous-driving-data-service-311451396 | evidence_only | [amazon-eks-autonomous-driving-data-service-311451396.md](amazon-eks-autonomous-driving-data-service-311451396.md) | [amazon-eks-autonomous-driving-data-service-311451396.yaml](amazon-eks-autonomous-driving-data-service-311451396.yaml) |
+| amazon-eks-bottlerocket-mngnodegrp-terraform-357775464 | evidence_only | [amazon-eks-bottlerocket-mngnodegrp-terraform-357775464.md](amazon-eks-bottlerocket-mngnodegrp-terraform-357775464.md) | [amazon-eks-bottlerocket-mngnodegrp-terraform-357775464.yaml](amazon-eks-bottlerocket-mngnodegrp-terraform-357775464.yaml) |
+| amazon-eks-bottlerocket-nodes-on-graviton2-367192020 | evidence_only | [amazon-eks-bottlerocket-nodes-on-graviton2-367192020.md](amazon-eks-bottlerocket-nodes-on-graviton2-367192020.md) | [amazon-eks-bottlerocket-nodes-on-graviton2-367192020.yaml](amazon-eks-bottlerocket-nodes-on-graviton2-367192020.yaml) |
+| amazon-eks-cdk-blue-green-cicd-246662708 | evidence_only | [amazon-eks-cdk-blue-green-cicd-246662708.md](amazon-eks-cdk-blue-green-cicd-246662708.md) | [amazon-eks-cdk-blue-green-cicd-246662708.yaml](amazon-eks-cdk-blue-green-cicd-246662708.yaml) |
+| amazon-eks-chaos-926819180 | evidence_only | [amazon-eks-chaos-926819180.md](amazon-eks-chaos-926819180.md) | [amazon-eks-chaos-926819180.yaml](amazon-eks-chaos-926819180.yaml) |
+| amazon-eks-cicd-codebuild-217162515 | evidence_only | [amazon-eks-cicd-codebuild-217162515.md](amazon-eks-cicd-codebuild-217162515.md) | [amazon-eks-cicd-codebuild-217162515.yaml](amazon-eks-cicd-codebuild-217162515.yaml) |
+| amazon-eks-cicd-codepipeline-java-microservices-569081715 | evidence_only | [amazon-eks-cicd-codepipeline-java-microservices-569081715.md](amazon-eks-cicd-codepipeline-java-microservices-569081715.md) | [amazon-eks-cicd-codepipeline-java-microservices-569081715.yaml](amazon-eks-cicd-codepipeline-java-microservices-569081715.yaml) |
+| amazon-eks-cluster-logging-remediation-272776143 | evidence_only | [amazon-eks-cluster-logging-remediation-272776143.md](amazon-eks-cluster-logging-remediation-272776143.md) | [amazon-eks-cluster-logging-remediation-272776143.yaml](amazon-eks-cluster-logging-remediation-272776143.yaml) |
+| amazon-eks-controlplane-config-util-306167096 | evidence_only | [amazon-eks-controlplane-config-util-306167096.md](amazon-eks-controlplane-config-util-306167096.md) | [amazon-eks-controlplane-config-util-306167096.yaml](amazon-eks-controlplane-config-util-306167096.yaml) |
 | amazon-eks-pod-logs-to-cloudtrail-lake-801303781 | evidence_only | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md) | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml) |
 | amazon-prometheus-bedrock-agent-example-842113150 | evidence_only | [amazon-prometheus-bedrock-agent-example-842113150.md](amazon-prometheus-bedrock-agent-example-842113150.md) | [amazon-prometheus-bedrock-agent-example-842113150.yaml](amazon-prometheus-bedrock-agent-example-842113150.yaml) |
 | amazon-s3-cache-with-amazon-elasticache-redis-175710154 | evidence_only | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.md](amazon-s3-cache-with-amazon-elasticache-redis-175710154.md) | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml](amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml) |

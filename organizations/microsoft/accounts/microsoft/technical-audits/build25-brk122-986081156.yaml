@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T21:50:16+00:00'
+evidence_fingerprint: 7115e684514d4f6acb1317c5040fbfe9d338a0e3cbfa8a3ef78fd555be36717e
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Build25-BRK122
+  repository_id: 986081156
+  url: https://github.com/microsoft/Build25-BRK122
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-30T22:46:30Z'
+  stars: 4
+  readme_url: https://github.com/microsoft/Build25-BRK122/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2f7942080ba98a30e31dc9f2b3ff58c0c9238e30
+  manifest_paths:
+  - ModernWebApi/.devcontainer/Dockerfile
+  source_files_inspected:
+  - ModernWebApi/Demo.AppHost/Program.cs
+  - ModernWebApi/Demo.Catalog/Apis/CatalogApi.cs
+  - ModernWebApi/Demo.Catalog/Apis/CatalogServices.cs
+  - ModernWebApi/Demo.Catalog/Data/CatalogContext.cs
+  repository_tree:
+    status: captured
+    sha: 31f936053ef98485253161e356dcb84b6cc37bd8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '*This repository is now read-only. Stay up to date with Microsoft and AI at https://learn.microsoft.com/ai.*'
+  why_used: '*This repository is now read-only. Stay up to date with Microsoft and AI at https://learn.microsoft.com/ai.*'
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ModernWebApi/Demo.AppHost/Program.cs,
+    ModernWebApi/Demo.Catalog/Apis/CatalogApi.cs, ModernWebApi/Demo.Catalog/Apis/CatalogServices.cs, ModernWebApi/Demo.Catalog/Data/CatalogContext.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Build25-BRK122/blob/main/README.md
+  path: README.md
+  blob_sha: 2f7942080ba98a30e31dc9f2b3ff58c0c9238e30
+  retrieved: true
+- type: manifest
+  path: ModernWebApi/.devcontainer/Dockerfile
+  blob_sha: 408cc6407ea4f5b6f82707f60d554dde07b30de0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 26207
+    Dockerfile: 424
+- type: Git tree
+  status: captured
+  sha: 31f936053ef98485253161e356dcb84b6cc37bd8
+  truncated: false
+- type: source_file
+  path: ModernWebApi/Demo.AppHost/Program.cs
+  blob_sha: b396dbc50a4a6aa92566cc6a50262fbf7faa4310
+  retrieved: true
+- type: source_file
+  path: ModernWebApi/Demo.Catalog/Apis/CatalogApi.cs
+  blob_sha: 4a9fdaf5a6462f1aa18b3a8f5a41df37d11a9dc8
+  retrieved: true
+- type: source_file
+  path: ModernWebApi/Demo.Catalog/Apis/CatalogServices.cs
+  blob_sha: 6ab3a490b4b0a0d32ab1d2882734f49ad8d0d70d
+  retrieved: true
+- type: source_file
+  path: ModernWebApi/Demo.Catalog/Data/CatalogContext.cs
+  blob_sha: 82fb41aaec1983cb8e9d187876bfa201d6b560fb
+  retrieved: true

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T09:10:27+00:00
+- Generated: 2026-12-29T21:26:29+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No setup information established.
 - Manifests: Makefile, pyproject.toml, requirements.txt, nutest/testscripts/bas/package.json, nutest/testscripts/bas/cap/my_project/package.json, nutest/testscripts/bas/node_modules/typescript/package.json
 - Sampled source files: nutest/testscripts/bas/src/qa_bot.ts, nutest/testscripts/bas/src/test.ts, src/hana_ai/__init__.py
 - Git tree state: captured
-- Evidence fingerprint: 349a1539d2e78fe451ab94ace1ba312bf45b5abd7ec8d18765d5566996f12f7e
+- Evidence fingerprint: f00813fbd89b66aa6c444966271de11f2c77dbc820d1ea020ac65ede95227588
 
 ## Unverified / unknown
 

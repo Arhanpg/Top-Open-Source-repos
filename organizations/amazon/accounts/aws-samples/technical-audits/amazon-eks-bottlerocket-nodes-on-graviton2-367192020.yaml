@@ -1,0 +1,133 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T21:41:44+00:00'
+evidence_fingerprint: efe2cff402ef89f81767c107a7065c6cdcd8a808ba0aae0728992e7ef2edbf9a
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-eks-bottlerocket-nodes-on-graviton2
+  repository_id: 367192020
+  url: https://github.com/aws-samples/amazon-eks-bottlerocket-nodes-on-graviton2
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-05-14T05:21:22Z'
+  stars: 10
+  readme_url: https://github.com/aws-samples/amazon-eks-bottlerocket-nodes-on-graviton2/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a54ef8677ae17199dce3c63309e9be5244d704a2
+  manifest_paths:
+  - app/Dockerfile
+  - cdk/requirements.txt
+  - cdk/setup.py
+  source_files_inspected:
+  - app/main.go
+  - cdk/app.py
+  - cdk/build_infra/build_infra_stack.py
+  repository_tree:
+    status: captured
+    sha: 633290236d67f2e05f8f4062bb36e77e845a7bb2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: In this AWS sample code, we bring Bottlerocket and Graviton2 technologies together by spinning up a Kubernetes
+    cluster running Bottlerocket OS on Graviton2-based worker nodes. As customers start to adopt Graviton2-based
+    EC2 instances, we expect their Kubernetes clusters to have a mix of both Graviton2 as well as x86-based EC2
+    instances. Hence I’ve chosen to showcase that use case here. We’ll deploy a EKS cluster composed of two Managed
+    Node Groups, one configured with x86-based and the other with Graviton2-based EC2 instance type, both of which
+    utilize Bottlerocket-based AMI.
+  why_used: In this AWS sample code, we bring Bottlerocket and Graviton2 technologies together by spinning up a
+    Kubernetes cluster running Bottlerocket OS on Graviton2-based worker nodes. As customers start to adopt Graviton2-based
+    EC2 instances, we expect their Kubernetes clusters to have a mix of both Graviton2 as well as x86-based EC2
+    instances. Hence I’ve chosen to showcase that use case here. We’ll deploy a EKS cluster composed of two Managed
+    Node Groups, one configured with x86-based and the other with Graviton2-based EC2 instance type, both of which
+    utilize Bottlerocket-based AMI.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Go
+    - Shell
+    - Batchfile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-cdk.aws_codebuild
+    - aws-cdk.aws_codecommit
+    - aws-cdk.aws_codepipeline
+    - aws-cdk.aws_codepipeline_actions
+    - aws-cdk.aws_ec2
+    - aws-cdk.aws_ecr
+    - aws-cdk.aws_eks
+    - aws-cdk.aws_iam
+    - aws-cdk.aws_lambda
+    - aws-cdk.aws_s3
+    - aws-cdk.aws_ssm
+    - aws-cdk.core
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/main.go, cdk/app.py,
+    cdk/build_infra/__init__.py, cdk/build_infra/build_infra_stack.py'
+  setup_and_usage:
+  - 'Getting started with Bottlerocket on AWS Graviton2: In this AWS sample code, we bring Bottlerocket and Graviton2
+    technologies together by spinning up a Kubernetes cluster running Bottlerocket OS on Graviton2-based worker
+    nodes. As customers start to adopt Graviton2-based EC2 instances, we expect their Kubernetes clusters to have
+    a mix of both Graviton2 as well as x86-based EC2 instances. Hence I’ve '
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-eks-bottlerocket-nodes-on-graviton2/blob/main/README.md
+  path: README.md
+  blob_sha: a54ef8677ae17199dce3c63309e9be5244d704a2
+  retrieved: true
+- type: manifest
+  path: app/Dockerfile
+  blob_sha: a3adfcc50f01dcb482224e4c052ed15c02daebbf
+  retrieved: true
+- type: manifest
+  path: cdk/requirements.txt
+  blob_sha: 9f686d9a564be66dc693acfb38e80849de867ea8
+  retrieved: true
+- type: manifest
+  path: cdk/setup.py
+  blob_sha: f5f888cb5b113ff15ace32da39c047f5ea50f1e5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 13668
+    Go: 1561
+    Shell: 1427
+    Batchfile: 434
+    Dockerfile: 84
+- type: Git tree
+  status: captured
+  sha: 633290236d67f2e05f8f4062bb36e77e845a7bb2
+  truncated: false
+- type: source_file
+  path: app/main.go
+  blob_sha: 1b6911a74a6c05eab16fa70e2ac9ceabbaaadc35
+  retrieved: true
+- type: source_file
+  path: cdk/app.py
+  blob_sha: 92c54f1e16b36e7297fb9b7127c53e04e7cc5330
+  retrieved: true
+- type: source_file
+  path: cdk/build_infra/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: cdk/build_infra/build_infra_stack.py
+  blob_sha: be3510e2dbc32abf51ef03f7b125a347188815db
+  retrieved: true

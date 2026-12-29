@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T21:38:56+00:00'
+evidence_fingerprint: 41dd223c6bf4408fb0fe6387cdf9cd64afdffa944b4ec1d222e61f7b7f303afb
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/SmartDetectorsMonitoringAppliance
+  repository_id: 110830177
+  url: https://github.com/Azure/SmartDetectorsMonitoringAppliance
+  description: Have the ability to create custom detectors / on-board existing which works against the Azure Log
+    Analytics
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-06-22T23:35:04Z'
+  stars: 7
+  readme_url: https://github.com/Azure/SmartDetectorsMonitoringAppliance/blob/master/README.md
+  readme_path: README.md
+  readme_sha: aaa3c2c991a1b6dedcaa91637082f618438e612d
+  manifest_paths: []
+  source_files_inspected:
+  - src/analysis/SmartDetectorRunnerChildProcess/SmartDetectorRunnerMain.cs
+  - src/analysis/SmartDetectorsAnalysis/AnalysisDependenciesInjector.cs
+  - src/analysis/SmartDetectorsAnalysis/AnalysisFailedException.cs
+  - src/analysis/SmartDetectorsAnalysis/IncompatibleResourceTypesException.cs
+  repository_tree:
+    status: captured
+    sha: 247903534b91c01910edf93657c4057e1be8aa4e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Azure Smart Alerts - have the ability to create a custom alert over the Azure Log Analytics data
+  why_used: Have the ability to create custom detectors / on-board existing which works against the Azure Log Analytics
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/analysis/SmartDetectorRunnerChildProcess/SmartDetectorRunnerMain.cs,
+    src/analysis/SmartDetectorsAnalysis/AnalysisDependenciesInjector.cs, src/analysis/SmartDetectorsAnalysis/AnalysisFailedException.cs,
+    src/analysis/SmartDetectorsAnalysis/IncompatibleResourceTypesException.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/SmartDetectorsMonitoringAppliance/blob/master/README.md
+  path: README.md
+  blob_sha: aaa3c2c991a1b6dedcaa91637082f618438e612d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 1416446
+    PowerShell: 8883
+- type: Git tree
+  status: captured
+  sha: 247903534b91c01910edf93657c4057e1be8aa4e
+  truncated: false
+- type: source_file
+  path: src/analysis/SmartDetectorRunnerChildProcess/SmartDetectorRunnerMain.cs
+  blob_sha: 9933db6083f16db4dc59f621d75aef13fa6711c8
+  retrieved: true
+- type: source_file
+  path: src/analysis/SmartDetectorsAnalysis/AnalysisDependenciesInjector.cs
+  blob_sha: 88bc51b1edeb29ee7818a61b8585bb10283540fb
+  retrieved: true
+- type: source_file
+  path: src/analysis/SmartDetectorsAnalysis/AnalysisFailedException.cs
+  blob_sha: 5c4921ff2792305e47d8c38facc1642db1a20e68
+  retrieved: true
+- type: source_file
+  path: src/analysis/SmartDetectorsAnalysis/IncompatibleResourceTypesException.cs
+  blob_sha: df9bff032431a29b4ae8b0c9bf6f7eed7e8af127
+  retrieved: true

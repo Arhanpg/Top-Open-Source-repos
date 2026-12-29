@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-29T10:15:36+00:00
+Updated: 2026-12-29T21:52:14+00:00
 
 ## Status counts
 
-- evidence_only: 512
+- evidence_only: 529
 
 ## Repository dossiers
 
@@ -397,6 +397,7 @@ Updated: 2026-12-29T10:15:36+00:00
 | aws-lambda-powershell-runtime-493283892 | evidence_only | [aws-lambda-powershell-runtime-493283892.md](aws-lambda-powershell-runtime-493283892.md) | [aws-lambda-powershell-runtime-493283892.yaml](aws-lambda-powershell-runtime-493283892.yaml) |
 | aws-lambda-python-aurora-version-check-159548636 | evidence_only | [aws-lambda-python-aurora-version-check-159548636.md](aws-lambda-python-aurora-version-check-159548636.md) | [aws-lambda-python-aurora-version-check-159548636.yaml](aws-lambda-python-aurora-version-check-159548636.yaml) |
 | aws-lambda-redshift-loader-31708026 | evidence_only | [aws-lambda-redshift-loader-31708026.md](aws-lambda-redshift-loader-31708026.md) | [aws-lambda-redshift-loader-31708026.yaml](aws-lambda-redshift-loader-31708026.yaml) |
+| aws-lambda-sample-events-python-55317356 | evidence_only | [aws-lambda-sample-events-python-55317356.md](aws-lambda-sample-events-python-55317356.md) | [aws-lambda-sample-events-python-55317356.yaml](aws-lambda-sample-events-python-55317356.yaml) |
 | aws-lambda-security-controls-149330065 | evidence_only | [aws-lambda-security-controls-149330065.md](aws-lambda-security-controls-149330065.md) | [aws-lambda-security-controls-149330065.yaml](aws-lambda-security-controls-149330065.yaml) |
 | aws-last-mile-district-opt-527404444 | evidence_only | [aws-last-mile-district-opt-527404444.md](aws-last-mile-district-opt-527404444.md) | [aws-last-mile-district-opt-527404444.yaml](aws-last-mile-district-opt-527404444.yaml) |
 | aws-lc-verification-268277770 | evidence_only | [aws-lc-verification-268277770.md](aws-lc-verification-268277770.md) | [aws-lc-verification-268277770.yaml](aws-lc-verification-268277770.yaml) |
@@ -418,6 +419,7 @@ Updated: 2026-12-29T10:15:36+00:00
 | aws-opsworkscm-server-mgmt-131758550 | evidence_only | [aws-opsworkscm-server-mgmt-131758550.md](aws-opsworkscm-server-mgmt-131758550.md) | [aws-opsworkscm-server-mgmt-131758550.yaml](aws-opsworkscm-server-mgmt-131758550.yaml) |
 | aws-oracle-to-oracle-object-postmigration-sanity-561255816 | evidence_only | [aws-oracle-to-oracle-object-postmigration-sanity-561255816.md](aws-oracle-to-oracle-object-postmigration-sanity-561255816.md) | [aws-oracle-to-oracle-object-postmigration-sanity-561255816.yaml](aws-oracle-to-oracle-object-postmigration-sanity-561255816.yaml) |
 | aws-orbit-workbench-302433568 | evidence_only | [aws-orbit-workbench-302433568.md](aws-orbit-workbench-302433568.md) | [aws-orbit-workbench-302433568.yaml](aws-orbit-workbench-302433568.yaml) |
+| aws-owpe-policysign-118040592 | evidence_only | [aws-owpe-policysign-118040592.md](aws-owpe-policysign-118040592.md) | [aws-owpe-policysign-118040592.yaml](aws-owpe-policysign-118040592.yaml) |
 | aws-parallelcluster-pipeline-gatk-quick-start-217611704 | evidence_only | [aws-parallelcluster-pipeline-gatk-quick-start-217611704.md](aws-parallelcluster-pipeline-gatk-quick-start-217611704.md) | [aws-parallelcluster-pipeline-gatk-quick-start-217611704.yaml](aws-parallelcluster-pipeline-gatk-quick-start-217611704.yaml) |
 | aws-postgresql-jdbc-344971526 | evidence_only | [aws-postgresql-jdbc-344971526.md](aws-postgresql-jdbc-344971526.md) | [aws-postgresql-jdbc-344971526.yaml](aws-postgresql-jdbc-344971526.yaml) |
 | aws-powershell-extensions-121475787 | evidence_only | [aws-powershell-extensions-121475787.md](aws-powershell-extensions-121475787.md) | [aws-powershell-extensions-121475787.yaml](aws-powershell-extensions-121475787.yaml) |
@@ -490,7 +492,22 @@ Updated: 2026-12-29T10:15:36+00:00
 | aws-virtual-application-management-399564882 | evidence_only | [aws-virtual-application-management-399564882.md](aws-virtual-application-management-399564882.md) | [aws-virtual-application-management-399564882.yaml](aws-virtual-application-management-399564882.yaml) |
 | aws-virtual-gpu-device-plugin-243640618 | evidence_only | [aws-virtual-gpu-device-plugin-243640618.md](aws-virtual-gpu-device-plugin-243640618.md) | [aws-virtual-gpu-device-plugin-243640618.yaml](aws-virtual-gpu-device-plugin-243640618.yaml) |
 | aws-virtual-kubelet-473703715 | evidence_only | [aws-virtual-kubelet-473703715.md](aws-virtual-kubelet-473703715.md) | [aws-virtual-kubelet-473703715.yaml](aws-virtual-kubelet-473703715.yaml) |
+| aws-vpn-controller-175516185 | evidence_only | [aws-vpn-controller-175516185.md](aws-vpn-controller-175516185.md) | [aws-vpn-controller-175516185.yaml](aws-vpn-controller-175516185.yaml) |
+| aws-vpn-migration-scripts-131619751 | evidence_only | [aws-vpn-migration-scripts-131619751.md](aws-vpn-migration-scripts-131619751.md) | [aws-vpn-migration-scripts-131619751.yaml](aws-vpn-migration-scripts-131619751.yaml) |
+| aws-wasm-checksums-932975041 | evidence_only | [aws-wasm-checksums-932975041.md](aws-wasm-checksums-932975041.md) | [aws-wasm-checksums-932975041.yaml](aws-wasm-checksums-932975041.yaml) |
+| aws-web3-http-provider-348431571 | evidence_only | [aws-web3-http-provider-348431571.md](aws-web3-http-provider-348431571.md) | [aws-web3-http-provider-348431571.yaml](aws-web3-http-provider-348431571.yaml) |
+| aws-web3-ws-provider-350829834 | evidence_only | [aws-web3-ws-provider-350829834.md](aws-web3-ws-provider-350829834.md) | [aws-web3-ws-provider-350829834.yaml](aws-web3-ws-provider-350829834.yaml) |
+| aws-well-architected-labs-133082838 | evidence_only | [aws-well-architected-labs-133082838.md](aws-well-architected-labs-133082838.md) | [aws-well-architected-labs-133082838.yaml](aws-well-architected-labs-133082838.yaml) |
+| aws-xray-sdk-with-opentelemetry-224065909 | evidence_only | [aws-xray-sdk-with-opentelemetry-224065909.md](aws-xray-sdk-with-opentelemetry-224065909.md) | [aws-xray-sdk-with-opentelemetry-224065909.yaml](aws-xray-sdk-with-opentelemetry-224065909.yaml) |
+| awscli-aliases-74790896 | evidence_only | [awscli-aliases-74790896.md](awscli-aliases-74790896.md) | [awscli-aliases-74790896.yaml](awscli-aliases-74790896.yaml) |
+| awscli-plugin-tls-504756791 | evidence_only | [awscli-plugin-tls-504756791.md](awscli-plugin-tls-504756791.md) | [awscli-plugin-tls-504756791.yaml](awscli-plugin-tls-504756791.yaml) |
 | awscodepipeline-jenkins-awscodedeploy-windows-38643531 | evidence_only | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.md](awscodepipeline-jenkins-awscodedeploy-windows-38643531.md) | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml](awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml) |
+| awsome-distributed-ai-698678789 | evidence_only | [awsome-distributed-ai-698678789.md](awsome-distributed-ai-698678789.md) | [awsome-distributed-ai-698678789.yaml](awsome-distributed-ai-698678789.yaml) |
+| awsprocesscreds-111476979 | evidence_only | [awsprocesscreds-111476979.md](awsprocesscreds-111476979.md) | [awsprocesscreds-111476979.yaml](awsprocesscreds-111476979.yaml) |
+| backstage-plugins-for-aws-736040580 | evidence_only | [backstage-plugins-for-aws-736040580.md](backstage-plugins-for-aws-736040580.md) | [backstage-plugins-for-aws-736040580.yaml](backstage-plugins-for-aws-736040580.yaml) |
+| backstage-templates-on-eks-645972693 | evidence_only | [backstage-templates-on-eks-645972693.md](backstage-templates-on-eks-645972693.md) | [backstage-templates-on-eks-645972693.yaml](backstage-templates-on-eks-645972693.yaml) |
+| barkml-776159520 | evidence_only | [barkml-776159520.md](barkml-776159520.md) | [barkml-776159520.yaml](barkml-776159520.yaml) |
+| barometer-506201300 | evidence_only | [barometer-506201300.md](barometer-506201300.md) | [barometer-506201300.yaml](barometer-506201300.yaml) |
 | chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204 | evidence_only | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md) | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml) |
 | clear-1200842024 | evidence_only | [clear-1200842024.md](clear-1200842024.md) | [clear-1200842024.yaml](clear-1200842024.yaml) |
 | cli-for-aws-incident-detection-and-response-1081335150 | evidence_only | [cli-for-aws-incident-detection-and-response-1081335150.md](cli-for-aws-incident-detection-and-response-1081335150.md) | [cli-for-aws-incident-detection-and-response-1081335150.yaml](cli-for-aws-incident-detection-and-response-1081335150.yaml) |

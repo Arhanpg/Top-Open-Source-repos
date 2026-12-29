@@ -1,0 +1,71 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T21:37:09+00:00'
+evidence_fingerprint: 7b734bc237d9564148fbe3c3f48cdbf223a4208792b27613136adf7910c6d1f1
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/SimuLand
+  repository_id: 355445496
+  url: https://github.com/Azure/SimuLand
+  description: Understand adversary tradecraft and improve detection strategies
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-03-09T19:10:33Z'
+  stars: 713
+  readme_url: https://github.com/Azure/SimuLand/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a25e723e4038826be0cca56c5a1f7e61f9f92d07
+  manifest_paths:
+  - docs/requirements.txt
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 0195d9b96069f9ce86f4bca3b15aebe4b5c5dd07
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> See the announcement on the Microsoft Security Blog.'
+  why_used: Understand adversary tradecraft and improve detection strategies
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies:
+    - jupyter-book
+    - matplotlib
+    - numpy
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/SimuLand/blob/main/README.md
+  path: README.md
+  blob_sha: a25e723e4038826be0cca56c5a1f7e61f9f92d07
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: 7e821e45db31376729c73f3616fb24db2b655a95
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 6254
+- type: Git tree
+  status: captured
+  sha: 0195d9b96069f9ce86f4bca3b15aebe4b5c5dd07
+  truncated: false

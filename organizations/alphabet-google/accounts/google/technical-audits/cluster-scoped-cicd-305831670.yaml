@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T21:34:45+00:00'
+evidence_fingerprint: d719901b16201b8b2e87daed6f9abbadc4ed65ea373f50e68197a02ba0997d27
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/cluster-scoped-cicd
+  repository_id: 305831670
+  url: https://github.com/google/cluster-scoped-cicd
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-10-21T13:05:23Z'
+  stars: 10
+  readme_url: https://github.com/google/cluster-scoped-cicd/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 22f5d984c853b07358d27b5cff9e44d9c34c4a76
+  manifest_paths:
+  - gcp/Makefile
+  - gcp/container/Dockerfile
+  - gcp/container/core_test/Dockerfile
+  source_files_inspected:
+  - gcp/container/core_test/main/hello-world.cc
+  repository_tree:
+    status: captured
+    sha: 4cba73c7075374f81983a1c104ffe14925a1f15d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This work was done in completion of the requirements for JHU EN 605 731 81 SU20 - Survey of Cloud Computing
+    Security (towards fullfilment of a M.S. in Computer Science).
+  why_used: This work was done in completion of the requirements for JHU EN 605 731 81 SU20 - Survey of Cloud Computing
+    Security (towards fullfilment of a M.S. in Computer Science).
+  core_features: []
+  technology_stack:
+    languages:
+    - Makefile
+    - C++
+    - Dockerfile
+    - Starlark
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: gcp/container/core_test/main/hello-world.cc'
+  setup_and_usage:
+  - 'Getting Started: To start, cd into gcp and then run make all. There''s a bit more too it than that though (but
+    that''s the goal, to allow the creation of this *entire* pipeline with make all).'
+  - 'Getting Started: > This project currently only runs on Google Cloud, hence the "gcp" directory. If / when its
+    extended, expect directories such as "azure" or "aws", etc.'
+  - 'Getting Started: > *Why make*? - I adopted this structure after seeing a presentation on stage, where the author
+    had combined all of their demo code into a single Makefile and created recipe targets for step1, step2, etc.
+    It seemed incredibly easy and intuitive, allowing separation and ease. Its not perfect and has its pitfalls
+    (compared to just shell scripts), but'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/cluster-scoped-cicd/blob/master/README.md
+  path: README.md
+  blob_sha: 22f5d984c853b07358d27b5cff9e44d9c34c4a76
+  retrieved: true
+- type: manifest
+  path: gcp/Makefile
+  blob_sha: fec0b8e2ed5870e75632f177cd909f81ef7053c2
+  retrieved: true
+- type: manifest
+  path: gcp/container/Dockerfile
+  blob_sha: 43e982df6995a8f7b4ed72b238029b50b2a26219
+  retrieved: true
+- type: manifest
+  path: gcp/container/core_test/Dockerfile
+  blob_sha: 59fcba10e77dccb123b4869ef781297e45cffea6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Makefile: 7750
+    C++: 2169
+    Dockerfile: 1729
+    Starlark: 1380
+    HTML: 640
+- type: Git tree
+  status: captured
+  sha: 4cba73c7075374f81983a1c104ffe14925a1f15d
+  truncated: false
+- type: source_file
+  path: gcp/container/core_test/main/hello-world.cc
+  blob_sha: 4e3df11de8f492cd466461a808ee13bbeb30eecc
+  retrieved: true

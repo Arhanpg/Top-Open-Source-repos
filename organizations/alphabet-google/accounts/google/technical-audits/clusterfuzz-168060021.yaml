@@ -1,0 +1,148 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T21:36:22+00:00'
+evidence_fingerprint: 211d9b8623f02520d06720f735fb07bbe1dae1a5d3d22078e98a00bfeb74b256
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/clusterfuzz
+  repository_id: 168060021
+  url: https://github.com/google/clusterfuzz
+  description: Scalable fuzzing infrastructure.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-22T13:31:40Z'
+  stars: 5650
+  readme_url: https://github.com/google/clusterfuzz/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 43a0cd8f064c3167cf726a8179cfa5c94bedf0b7
+  manifest_paths:
+  - docs/Gemfile
+  - src/setup.py
+  - cli/casp/pyproject.toml
+  - docker/base/Dockerfile
+  - docker/ci/Dockerfile
+  - docker/fuchsia/Dockerfile
+  source_files_inspected:
+  - cli/casp/src/casp/main.py
+  - src/appengine/main.py
+  - src/appengine/server.py
+  - src/clusterfuzz/_internal/platforms/android/app.py
+  repository_tree:
+    status: captured
+    sha: 4100b8a25ebf27aa02b0a77da57d58732b8da98f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ClusterFuzz is a scalable fuzzing infrastructure that finds security and stability issues in software.
+  why_used: Scalable fuzzing infrastructure.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    - Shell
+    - Dockerfile
+    - HCL
+    - C++
+    - ANTLR
+    - CSS
+    - PowerShell
+    - Go
+    - JavaScript
+    - Jinja
+    - C
+    - Starlark
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies:
+    - click
+    - docker
+    - google
+    - google-auth
+    build_and_package_tools:
+    - Docker build configuration
+    - Bundler manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cli/casp/src/casp/main.py,
+    src/appengine/main.py, src/appengine/server.py, src/clusterfuzz/_internal/platforms/android/app.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/clusterfuzz/blob/master/README.md
+  path: README.md
+  blob_sha: 43a0cd8f064c3167cf726a8179cfa5c94bedf0b7
+  retrieved: true
+- type: manifest
+  path: docs/Gemfile
+  blob_sha: d4c69e8dde6a6867a17684af6b0beacf87e66e86
+  retrieved: true
+- type: manifest
+  path: src/setup.py
+  blob_sha: e9e7cba325733d261cdb1d904fbb1f61609fb518
+  retrieved: true
+- type: manifest
+  path: cli/casp/pyproject.toml
+  blob_sha: bc4121be6b162058e8a90a4d78faee2476474e31
+  retrieved: true
+- type: manifest
+  path: docker/base/Dockerfile
+  blob_sha: 51d37b4a10126419c3381dfc02b9a82d17e45872
+  retrieved: true
+- type: manifest
+  path: docker/ci/Dockerfile
+  blob_sha: b40840b868b9632aa5558e167df56e2fb41d5edd
+  retrieved: true
+- type: manifest
+  path: docker/fuchsia/Dockerfile
+  blob_sha: 44a16b53060d18041a292498a8b1c8231f82cf69
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 8293865
+    HTML: 543668
+    Shell: 98982
+    Dockerfile: 89089
+    HCL: 57729
+    C++: 22946
+    ANTLR: 21721
+    CSS: 16855
+    PowerShell: 16787
+    Go: 16253
+    JavaScript: 9433
+    Jinja: 3308
+    C: 2365
+    Starlark: 1951
+    Ruby: 93
+- type: Git tree
+  status: captured
+  sha: 4100b8a25ebf27aa02b0a77da57d58732b8da98f
+  truncated: false
+- type: source_file
+  path: cli/casp/src/casp/main.py
+  blob_sha: a64c5c40f671ed7cca233a266fa7f33160aa48f1
+  retrieved: true
+- type: source_file
+  path: src/appengine/main.py
+  blob_sha: 5a8a69f3f478cb9261a03320f7ed0da9b4341274
+  retrieved: true
+- type: source_file
+  path: src/appengine/server.py
+  blob_sha: b2b4f3f132fcff645b133e0a19f2f68dcb320e84
+  retrieved: true
+- type: source_file
+  path: src/clusterfuzz/_internal/platforms/android/app.py
+  blob_sha: c382d748457fc702766d37aff386451a97d0b3f8
+  retrieved: true

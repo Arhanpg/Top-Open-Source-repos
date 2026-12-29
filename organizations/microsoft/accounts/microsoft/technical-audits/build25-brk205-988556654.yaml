@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T21:51:46+00:00'
+evidence_fingerprint: c9f3a527daf1cda8310180a007ff7db0fbff79562a9bc1657a55fbec6f29b27a
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Build25-BRK205
+  repository_id: 988556654
+  url: https://github.com/microsoft/Build25-BRK205
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-05-27T20:05:03Z'
+  stars: 6
+  readme_url: https://github.com/microsoft/Build25-BRK205/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c4d64f53342f52fc66b5214aaebb260f51304494
+  manifest_paths: []
+  source_files_inspected:
+  - cicd_demo/.deploy/deploy_fabric_workspace.py
+  - cicd_demo/.deploy/sync_fabric_workspace.py
+  - cicd_demo/workspace/Notebooks/Load_DIM_Calendar.Notebook/notebook-content.py
+  - cicd_demo/workspace/Util_Shared.Notebook/notebook-content.py
+  repository_tree:
+    status: captured
+    sha: 01a24c3632420281438c1dbc493618b4863b33fa
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: In this session, we’ll explore the latest updates in Fabric APIs, automation tools, and CI/CD features.
+    Discover the power of Infrastructure as Code with Terraform Provider for Microsoft Fabric. Experience the enhanced
+    control and operational efficiency with the new Fabric CLI, enabling seamless management and orchestration of
+    Fabric configurations. Finally, uncover the new automated CI/CD features, including service principal support,
+    Variables, and CI/CD for job schedule.
+  why_used: In this session, we’ll explore the latest updates in Fabric APIs, automation tools, and CI/CD features.
+    Discover the power of Infrastructure as Code with Terraform Provider for Microsoft Fabric. Experience the enhanced
+    control and operational efficiency with the new Fabric CLI, enabling seamless management and orchestration of
+    Fabric configurations. Finally, uncover the new automated CI/CD features, including service principal support,
+    Variables, and CI/CD for job schedule.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cicd_demo/.deploy/deploy_fabric_workspace.py,
+    cicd_demo/.deploy/sync_fabric_workspace.py, cicd_demo/workspace/Notebooks/Load_DIM_Calendar.Notebook/notebook-content.py,
+    cicd_demo/workspace/Util_Shared.Notebook/notebook-content.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Build25-BRK205/blob/main/README.md
+  path: README.md
+  blob_sha: c4d64f53342f52fc66b5214aaebb260f51304494
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 10836
+    PowerShell: 6762
+- type: Git tree
+  status: captured
+  sha: 01a24c3632420281438c1dbc493618b4863b33fa
+  truncated: false
+- type: source_file
+  path: cicd_demo/.deploy/deploy_fabric_workspace.py
+  blob_sha: f62e607a6c3c8d120fb8871697901455de81a78e
+  retrieved: true
+- type: source_file
+  path: cicd_demo/.deploy/sync_fabric_workspace.py
+  blob_sha: fddb6d2377ee2338abffdaf5c39b2ccf6fd64c7f
+  retrieved: true
+- type: source_file
+  path: cicd_demo/workspace/Notebooks/Load_DIM_Calendar.Notebook/notebook-content.py
+  blob_sha: 754fd6ab590cee968f9e6514afacaed4b4f910df
+  retrieved: true
+- type: source_file
+  path: cicd_demo/workspace/Util_Shared.Notebook/notebook-content.py
+  blob_sha: 13ff2666f8c04e8eabce1e6d8bd2e2072e1f22b0
+  retrieved: true

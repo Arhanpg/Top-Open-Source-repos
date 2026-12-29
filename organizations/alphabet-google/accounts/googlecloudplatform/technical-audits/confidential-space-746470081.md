@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-26T00:22:48+00:00
+- Generated: 2026-12-29T21:50:56+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: deprecationchecker/go.mod, server/go.mod, codelabs/mig_cs_codelab/Dockerfile, ovmf_extraction_tool/simulate_mrtd/go.mod, codelabs/bank_data_analysis_codelab/src/Dockerfile, codelabs/digital_asset_transaction_codelab/src/Dockerfile
 - Sampled source files: codelabs/digital_asset_transaction_codelab/src/index.js, codelabs/digital_asset_transaction_codelab/src/credential-config.js, codelabs/digital_asset_transaction_codelab/src/kms-decrypt.js, codelabs/digital_asset_transaction_codelab/src/mpc.js
 - Git tree state: captured
-- Evidence fingerprint: 72a7a8e8091043df269bc5ef19d1f59eee513e8051b969888b8c6c357d1543c1
+- Evidence fingerprint: d10d0da01b49d0b9c9ffe66212b0f43c0253a6c110a3cccde544267ffac5aa88
 
 ## Unverified / unknown
 

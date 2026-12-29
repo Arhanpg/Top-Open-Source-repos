@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-23T20:16:28+00:00
+- Generated: 2026-12-29T21:39:04+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/dotnet/roslynator/blob/main/README.md
-- README SHA: 76ea563312159b7de7b7726e9be79ad408b72336
+- README SHA: ab417f1a4798af697ec51b594a97666196231ad1
 - Manifests: src/VisualStudioCode/package/package.json
 - Sampled source files: src/Analyzers.CodeFixes/CodeFixes/WhitespaceTriviaCodeFixProvider.cs, src/Analyzers.CodeFixes/CSharp/CodeFixes/AddBracesCodeFixProvider.cs, src/Analyzers.CodeFixes/CSharp/CodeFixes/AddBracesToIfElseCodeFixProvider.cs, src/Analyzers.CodeFixes/CSharp/CodeFixes/AddExceptionToDocumentationCommentCodeFixProvider.cs
 - Git tree state: captured
-- Evidence fingerprint: 0a7b77338a109302ea58e9106bb4876e279dcee2725240274d03f3f8e2ad8f52
+- Evidence fingerprint: 00e3ada0d4b648945f8aaf0258e56b9b5669109bd07940ff4777e234c2f03e8f
 
 ## Unverified / unknown
 

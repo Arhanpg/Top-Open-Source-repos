@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T00:41:38+00:00
+- Generated: 2026-12-29T21:51:36+00:00
 
 ## Project purpose
 
@@ -51,7 +51,7 @@ No setup information established.
 - Manifests: none
 - Sampled source files: src/externalPackages/patches/extract-patches.sh, src/packageSourceGenerator/PackageSourceGeneratorTask/AddSbrpAttribute.cs, src/packageSourceGenerator/PackageSourceGeneratorTask/GenerateProject.cs, src/packageSourceGenerator/PackageSourceGeneratorTask/GetPackageItems.cs
 - Git tree state: captured
-- Evidence fingerprint: f1f20475c18b230e4cca0883eb503a9b887cb17c9163e16cef095db6ca943b5f
+- Evidence fingerprint: d51078479d194dbc87e76764a640b2f58e44cedd63e56aecf89c6c9588859a02
 
 ## Unverified / unknown
 

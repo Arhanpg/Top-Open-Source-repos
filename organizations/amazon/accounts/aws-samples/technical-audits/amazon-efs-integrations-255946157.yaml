@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T21:28:32+00:00'
+evidence_fingerprint: 5e7901d4a8b308a8c79c1eca8ea56c70a35704a1219a0b42ef1c944e27de58ed
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-efs-integrations
+  repository_id: 255946157
+  url: https://github.com/aws-samples/amazon-efs-integrations
+  description: Amazon EFS Integrations
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-09-06T16:19:05Z'
+  stars: 24
+  readme_url: https://github.com/aws-samples/amazon-efs-integrations/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e744d495fec9e4f3d15e45daab39b9df5d097c9b
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - lib/amazon-efs-integrations-stack.ts
+  - lib/amazon-efs-integrations/ecs-service.ts
+  - lib/amazon-efs-integrations/efs-access-points.ts
+  - lib/amazon-efs-integrations/efs-filesystem-policy.ts
+  repository_tree:
+    status: captured
+    sha: c8a58eafffba09f9275caa59a50ce41a77c3df5d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository provides examples of some of the various Amazon EFS integrations available, beginning
+    with ECS on EC2 and ECS on AWS Fargate.
+  why_used: Amazon EFS Integrations
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/aws-ec2'
+    - '@aws-cdk/aws-ecs'
+    - '@aws-cdk/aws-ecs-patterns'
+    - '@aws-cdk/aws-efs'
+    - '@aws-cdk/core'
+    - '@aws-cdk/custom-resources'
+    - '@types/node'
+    - aws-cdk
+    - source-map-support
+    - ts-node
+    - tslint
+    - typescript
+    - var_dump
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/amazon-efs-integrations-stack.ts,
+    lib/amazon-efs-integrations/ecs-service.ts, lib/amazon-efs-integrations/efs-access-points.ts, lib/amazon-efs-integrations/efs-filesystem-policy.ts'
+  setup_and_usage:
+  - 'Usage: 1. Install the Amazon Cloud Development Kit (CDK).'
+  - 'Usage: 2. Clone this repository and cd into it.'
+  - 'Usage: 3. Modify the arguments to the AmazonEfsIntegrationsStack constructor in $/bin/cdk.ts according to your
+    environment.'
+  - 'Usage: * The default settings will get you to the environment state at the beginning of the demo video linked
+    below. The demo scenario has two running ECS services, but no EFS file system.'
+  - 'Usage: * Alternatively, if you''d like to deploy the full setup, you can set all of the createXXXXX arguments
+    to true.'
+  - 'Usage: 4. Execute the following:'
+  - 'Usage: * npm run cdk bootstrap'
+  - 'Usage: 5. Visit the load balancer URLs and explore the AWS console within the ECS and EFS services to see how
+    everything works, or follow along in the demo video to build the rest of the solution yourself.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-efs-integrations/blob/master/README.md
+  path: README.md
+  blob_sha: e744d495fec9e4f3d15e45daab39b9df5d097c9b
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 1c75b0d948485d961a7951be6e8cfdd2fe31ce28
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 19622
+    JavaScript: 422
+- type: Git tree
+  status: captured
+  sha: c8a58eafffba09f9275caa59a50ce41a77c3df5d
+  truncated: false
+- type: source_file
+  path: lib/amazon-efs-integrations-stack.ts
+  blob_sha: 94ca5cc09afc8cbc197ca271bee88ea1ec7f1d3e
+  retrieved: true
+- type: source_file
+  path: lib/amazon-efs-integrations/ecs-service.ts
+  blob_sha: ae4c30540f68ebae946434a219b26b8022d965ea
+  retrieved: true
+- type: source_file
+  path: lib/amazon-efs-integrations/efs-access-points.ts
+  blob_sha: f47b14a7d7ab74ce841a0e7820692fff1d61114d
+  retrieved: true
+- type: source_file
+  path: lib/amazon-efs-integrations/efs-filesystem-policy.ts
+  blob_sha: a3018519482b733223e887f4f58a26dd829a28ee
+  retrieved: true

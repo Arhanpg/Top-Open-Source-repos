@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-23T09:06:43+00:00
+- Generated: 2026-12-29T21:45:52+00:00
 
 ## Project purpose
 
@@ -55,7 +55,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml
 - Sampled source files: invoke_plugin_for_sphinx/__init__.py, invoke_plugin_for_sphinx/_plugin.py
 - Git tree state: captured
-- Evidence fingerprint: db70dc00da05cc1c9e5447216a51843ab3c33fd4decd9d008f8da87b2b0cce40
+- Evidence fingerprint: 9ff381995eef4bfc1fc5013df7fd5da52253f3100720f80aa1dcd019bb3219d3
 
 ## Unverified / unknown
 

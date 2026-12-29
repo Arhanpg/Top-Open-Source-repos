@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-23T09:04:43+00:00
+- Generated: 2026-12-29T21:44:19+00:00
 
 ## Project purpose
 
@@ -51,7 +51,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml
 - Sampled source files: invoke_plugin_for_pylint/__init__.py, invoke_plugin_for_pylint/_plugin.py
 - Git tree state: captured
-- Evidence fingerprint: 8fcb0178732a68dd96550578896c142b4d3030482cb5b2a2384e303ca0d1d11f
+- Evidence fingerprint: 4deee12cc4752d8028919a64002239d3c79e0f340c6f52907080018814567037
 
 ## Unverified / unknown
 

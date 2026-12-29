@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T21:48:34+00:00'
+evidence_fingerprint: cefc4ef480d2c73fc2cb3a8f1e9fccdf439557a4fb7f13722d1820a5699380f1
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Strata2018
+  repository_id: 121442242
+  url: https://github.com/Azure/Strata2018
+  description: 'Strata 2018 Tutorial: R and Python for Scalable Data Science'
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-03-17T16:54:58Z'
+  stars: 11
+  readme_url: https://github.com/Azure/Strata2018/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 4d7de69d5b96694c0dea8d59e73b1a5a04cae471
+  manifest_paths: []
+  source_files_inspected:
+  - featurize_images/featurize_images.py
+  - featurize_images/secrets.py
+  - startup.sh
+  repository_tree:
+    status: captured
+    sha: 2132e96c2a85b45e589f3ea21a9c47ebc1fd03b8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Provision a CentOS Linux Data Science Virtual Machine; the size "Standard_DS12_v2" works well: https://azuremarketplace.microsoft.com/en-us/marketplace/apps/microsoft-ads.linux-data-science-vm?tab=Overview'
+  why_used: 'Strata 2018 Tutorial: R and Python for Scalable Data Science'
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - R
+    - Jupyter Notebook
+    - PowerShell
+    - Python
+    - Shell
+    - Rebol
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: featurize_images/featurize_images.py,
+    featurize_images/secrets.py, startup.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Strata2018/blob/master/README.md
+  path: README.md
+  blob_sha: 4d7de69d5b96694c0dea8d59e73b1a5a04cae471
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 2937865
+    R: 40211
+    Jupyter Notebook: 19678
+    PowerShell: 5246
+    Python: 3632
+    Shell: 327
+    Rebol: 104
+- type: Git tree
+  status: captured
+  sha: 2132e96c2a85b45e589f3ea21a9c47ebc1fd03b8
+  truncated: false
+- type: source_file
+  path: featurize_images/featurize_images.py
+  blob_sha: 76570cc76d4fd6409fc7e9d63be775b39a1c1cf1
+  retrieved: true
+- type: source_file
+  path: featurize_images/secrets.py
+  blob_sha: 7ee095c979e28b048c6bcda2310e10e8926c84c7
+  retrieved: true
+- type: source_file
+  path: startup.sh
+  blob_sha: 3f6bb1b1c3f815f9ec45614109834733caeb49ca
+  retrieved: true

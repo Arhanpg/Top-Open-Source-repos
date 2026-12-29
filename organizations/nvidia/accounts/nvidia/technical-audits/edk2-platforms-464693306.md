@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-25T20:06:36+00:00
+- Generated: 2026-12-29T21:31:20+00:00
 
 ## Project purpose
 
@@ -55,7 +55,7 @@ No setup information established.
 - Manifests: Silicon/Intel/Tools/Makefile, Silicon/Intel/Tools/FitGen/Makefile
 - Sampled source files: Platform/AMD/PlatformTools/Server/support/overrides.py, Platform/AMD/PlatformTools/Server/support/postbuild.py, Platform/AMD/PlatformTools/Server/support/prebuild.py, Platform/AMD/PlatformTools/Server/support/prepostbuild_launcher.py
 - Git tree state: captured
-- Evidence fingerprint: 1394035dd8120e69c878e6f7d47e142dda1f13516142f95464dcd915104d7e3d
+- Evidence fingerprint: 7f66bbdc45c3c985123426f9ae5ea7175423a3ceb22825fb8a0ecb55ed38477b
 
 ## Unverified / unknown
 

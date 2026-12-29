@@ -1,0 +1,145 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T21:49:21+00:00'
+evidence_fingerprint: 1fadc5bfe546f399cda34051c088fe69295c5783267a07c3c1ecfc9325aa887c
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/coapblaster
+  repository_id: 157944783
+  url: https://github.com/google/coapblaster
+  description: A Java Library for implementing CoAP clients and servers.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-12-16T00:05:55Z'
+  stars: 43
+  readme_url: https://github.com/google/coapblaster/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 413516dc40106f0f4259208bf8bc6ac1e3dc7fe1
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/google/iot/coap/AbstractLayer.java
+  - src/main/java/com/google/iot/coap/AbstractLocalEndpoint.java
+  - src/main/java/com/google/iot/coap/BadOptionException.java
+  - src/main/java/com/google/iot/coap/BadRequestException.java
+  repository_tree:
+    status: captured
+    sha: 8aa5ca06a0cab4243a9957d4d8fa535f03a12cc6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: CoapBlaster ===========
+  why_used: A Java Library for implementing CoAP clients and servers.
+  core_features:
+  - name: Full RFC7252 support for the Constrained Application Protocol
+    description: Full RFC7252 support for the Constrained Application Protocol
+    evidence:
+    - README.md#Current Features
+  - name: Retransmission/deduplication support
+    description: Retransmission/deduplication support
+    evidence:
+    - README.md#Current Features
+  - name: Tunable transmission parameters
+    description: Tunable transmission parameters
+    evidence:
+    - README.md#Current Features
+  - name: API allows for both asynchronous and synchronous usage
+    description: API allows for both asynchronous and synchronous usage
+    evidence:
+    - README.md#Current Features
+  - name: Supports sending and receiving asynchronous CoAP responses
+    description: Supports sending and receiving asynchronous CoAP responses
+    evidence:
+    - README.md#Current Features
+  - name: Effortless RFC7641 observation support
+    description: Effortless RFC7641 observation support
+    evidence:
+    - README.md#Current Features
+  - name: Support for block2 transfers on both client and server interfaces
+    description: Support for block2 transfers on both client and server interfaces
+    evidence:
+    - README.md#Current Features
+  - name: Support for parsing and composing RFC6690-style link formats
+    description: Support for parsing and composing RFC6690-style link formats
+    evidence:
+    - README.md#Current Features
+  - name: Support for diverting client requests through a CoAP proxy
+    description: Support for diverting client requests through a CoAP proxy
+    evidence:
+    - README.md#Current Features
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - auto-value
+    - auto-value-annotations
+    - cbor
+    - checker-qual
+    - coap
+    - doclava
+    - error_prone_annotations
+    - error_prone_core
+    - guava
+    - joda-time
+    - jsr305
+    - junit-jupiter-api
+    - junit-jupiter-engine
+    - maven-compiler-plugin
+    - maven-javadoc-plugin
+    - maven-surefire-plugin
+    - mockito-core
+    - oss-parent
+    - plexus-compiler-javac-errorprone
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/google/iot/coap/AbstractLayer.java,
+    src/main/java/com/google/iot/coap/AbstractLocalEndpoint.java, src/main/java/com/google/iot/coap/BadOptionException.java,
+    src/main/java/com/google/iot/coap/BadRequestException.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/coapblaster/blob/master/README.md
+  path: README.md
+  blob_sha: 413516dc40106f0f4259208bf8bc6ac1e3dc7fe1
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 7ae6ba9d52513d03b034dd5da7357dbc78fe68a9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 510065
+- type: Git tree
+  status: captured
+  sha: 8aa5ca06a0cab4243a9957d4d8fa535f03a12cc6
+  truncated: false
+- type: source_file
+  path: src/main/java/com/google/iot/coap/AbstractLayer.java
+  blob_sha: 31ae0e714be75d61930d1f94372258c47305efcd
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/iot/coap/AbstractLocalEndpoint.java
+  blob_sha: 9a8f66775434a93413199b595afb5ca512027f60
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/iot/coap/BadOptionException.java
+  blob_sha: 69701bed721f979f5514b7cf1974917b9bf137da
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/iot/coap/BadRequestException.java
+  blob_sha: 5c057aabb764c4bd8bc2e34baaba1217f21f3922
+  retrieved: true

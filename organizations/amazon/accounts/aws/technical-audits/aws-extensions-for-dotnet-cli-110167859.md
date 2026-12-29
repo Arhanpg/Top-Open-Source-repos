@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T19:32:33+00:00
+- Generated: 2026-12-29T21:28:25+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: testapps/HelloWorldWebApp/Dockerfile, src/Amazon.Lambda.Tools/BuildLambdaZip/go.mod, testapps/ImageBasedProjects/TestSimpleImageProject/Dockerfile, testapps/ImageBasedProjects/MultiStageBuildWithClassLibraries/TheFunction/Dockerfile, testapps/ImageBasedProjects/ServerlessTemplateExamples/UseDefaultDocker/Dockerfile
 - Sampled source files: testapps/MPDeployServerless/DirectoryNodeFunction/app.js, testapps/MPDeployServerless/SingleFileNodeFunction/app.js, src/Amazon.Common.DotNetCli.Tools/AbstractCLIWrapper.cs, src/Amazon.Common.DotNetCli.Tools/AssumeRoleMfaTokenCodeCallback.cs
 - Git tree state: captured
-- Evidence fingerprint: 66d6682c19d50f0b7530f93971d31a5af41faacf10d5d7f6fcb7c0683148a438
+- Evidence fingerprint: c4917f759bad9749533bf423499a65cd98a642ecb6aa6f957e6e1dea94992880
 
 ## Unverified / unknown
 

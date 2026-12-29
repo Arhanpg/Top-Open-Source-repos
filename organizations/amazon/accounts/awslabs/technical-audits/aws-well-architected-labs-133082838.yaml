@@ -1,0 +1,186 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T21:33:44+00:00'
+evidence_fingerprint: b7a4b99a1d53104b7ca3ee1060dbcd7b7e12cdd5dee4da7b1d9e61d153a55634
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-well-architected-labs
+  repository_id: 133082838
+  url: https://github.com/awslabs/aws-well-architected-labs
+  description: Hands on labs and code to help you learn, measure, and build using architectural best practices.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-14T16:20:40Z'
+  stars: 2154
+  readme_url: https://github.com/awslabs/aws-well-architected-labs/blob/main/themes/learn/README.md
+  readme_path: themes/learn/README.md
+  readme_sha: 3e0801e9c1d9ad2939ccce33efb86012bd0ebdb1
+  manifest_paths:
+  - static/Common/Code/Serverless-Todo/Makefile
+  - static/Operations/200_Automating_operations_with_playbooks_and_runbooks/Code/src/Dockerfile
+  - static/Operations/200_Automating_operations_with_playbooks_and_runbooks/Code/src/package.json
+  - static/Reliability/300_Testing_for_Resiliency_of_EC2_RDS_and_S3/Code/Python/makefile
+  - static/Reliability/300_Testing_for_Resiliency_of_EC2_RDS_and_S3/Code/Python/DMSLambda/makefile
+  - static/Reliability/300_Testing_for_Resiliency_of_EC2_RDS_and_S3/Code/Python/MultiAZDBLambda/makefile
+  source_files_inspected:
+  - static/Common/Code/Serverless-Todo/src/api/create/app.py
+  - static/Common/Code/Serverless-Todo/src/api/delete/app.py
+  - static/Common/Code/Serverless-Todo/src/api/read/app.py
+  - static/Common/Code/Serverless-Todo/src/api/update/app.py
+  repository_tree:
+    status: captured
+    sha: ba4a7bc8ee3333121bef749f9301953074fcd95f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains a theme for Hugo, based on great Grav Learn Theme.
+  why_used: Hands on labs and code to help you learn, measure, and build using architectural best practices.
+  core_features:
+  - name: Automatic Search
+    description: Automatic Search
+    evidence:
+    - README.md#Main features
+  - name: Multilingual mode
+    description: Multilingual mode
+    evidence:
+    - README.md#Main features
+  - name: Unlimited menu levels
+    description: Unlimited menu levels
+    evidence:
+    - README.md#Main features
+  - name: Automatic next/prev buttons to navigate through menu entries
+    description: Automatic next/prev buttons to navigate through menu entries
+    evidence:
+    - README.md#Main features
+  - name: Image resizing, shadow…
+    description: Image resizing, shadow…
+    evidence:
+    - README.md#Main features
+  - name: Attachments files
+    description: Attachments files
+    evidence:
+    - README.md#Main features
+  - name: List child pages
+    description: List child pages
+    evidence:
+    - README.md#Main features
+  - name: Mermaid diagram (flowchart, sequence, gantt)
+    description: Mermaid diagram (flowchart, sequence, gantt)
+    evidence:
+    - README.md#Main features
+  - name: Customizable look and feel and themes variants
+    description: Customizable look and feel and themes variants
+    evidence:
+    - README.md#Main features
+  - name: Buttons, Tip/Note/Info/Warning boxes, Expand
+    description: Buttons, Tip/Note/Info/Warning boxes, Expand
+    evidence:
+    - README.md#Main features
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    - CSS
+    - JavaScript
+    - Shell
+    - C#
+    - Java
+    - PowerShell
+    - Jupyter Notebook
+    - Makefile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-sdk
+    - aws-xray-sdk
+    - body-parser
+    - express
+    - mysql
+    - zlib
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: static/Common/Code/Serverless-Todo/src/api/create/app.py,
+    static/Common/Code/Serverless-Todo/src/api/delete/app.py, static/Common/Code/Serverless-Todo/src/api/read/app.py,
+    static/Common/Code/Serverless-Todo/src/api/update/app.py'
+  setup_and_usage:
+  - 'Installation: Navigate to your themes folder in your Hugo site and use the following commands:'
+  - 'Installation: git clone https://github.com/matcornic/hugo-theme-learn.git'
+  - 'Installation: Check that your Hugo version is minimum 0.25 with hugo version.'
+  - 'Usage: - Visit the documentation'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-well-architected-labs/blob/main/themes/learn/README.md
+  path: themes/learn/README.md
+  blob_sha: 3e0801e9c1d9ad2939ccce33efb86012bd0ebdb1
+  retrieved: true
+- type: manifest
+  path: static/Common/Code/Serverless-Todo/Makefile
+  blob_sha: 40952fcbe276e6b6b2bbb048c8141f4f6eb0af74
+  retrieved: true
+- type: manifest
+  path: static/Operations/200_Automating_operations_with_playbooks_and_runbooks/Code/src/Dockerfile
+  blob_sha: b9304d61fefea335b22daaefbf76955734c8a6bb
+  retrieved: true
+- type: manifest
+  path: static/Operations/200_Automating_operations_with_playbooks_and_runbooks/Code/src/package.json
+  blob_sha: 8e5e5c523b14d4287c781a2b3b4fd03794a38fe7
+  retrieved: true
+- type: manifest
+  path: static/Reliability/300_Testing_for_Resiliency_of_EC2_RDS_and_S3/Code/Python/makefile
+  blob_sha: ff5ca610af1ed05527fce169deafeb2e31055b97
+  retrieved: true
+- type: manifest
+  path: static/Reliability/300_Testing_for_Resiliency_of_EC2_RDS_and_S3/Code/Python/DMSLambda/makefile
+  blob_sha: b39de44919b0319b9cfdfe3e87c429d0cc88f44f
+  retrieved: true
+- type: manifest
+  path: static/Reliability/300_Testing_for_Resiliency_of_EC2_RDS_and_S3/Code/Python/MultiAZDBLambda/makefile
+  blob_sha: fde8b78e0fc6e3409aca128479d035c46e369d73
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 333585
+    HTML: 173255
+    CSS: 89246
+    JavaScript: 70456
+    Shell: 33632
+    C#: 18883
+    Java: 17769
+    PowerShell: 17191
+    Jupyter Notebook: 17138
+    Makefile: 10970
+    Dockerfile: 450
+- type: Git tree
+  status: captured
+  sha: ba4a7bc8ee3333121bef749f9301953074fcd95f
+  truncated: false
+- type: source_file
+  path: static/Common/Code/Serverless-Todo/src/api/create/app.py
+  blob_sha: 617db9905247819fcd0590e5eb3cc8462498858e
+  retrieved: true
+- type: source_file
+  path: static/Common/Code/Serverless-Todo/src/api/delete/app.py
+  blob_sha: cc79f5133eb9efe20bf73a4b745eccba28e32590
+  retrieved: true
+- type: source_file
+  path: static/Common/Code/Serverless-Todo/src/api/read/app.py
+  blob_sha: 1330aac685ba6930bd94e13d95125274680cb70c
+  retrieved: true
+- type: source_file
+  path: static/Common/Code/Serverless-Todo/src/api/update/app.py
+  blob_sha: 09fff386c065de38c6791a2a89421baa5bc5bd15
+  retrieved: true

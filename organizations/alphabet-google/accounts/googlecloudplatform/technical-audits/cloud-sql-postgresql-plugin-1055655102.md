@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T09:23:05+00:00
+- Generated: 2026-12-29T21:26:44+00:00
 
 ## Project purpose
 
@@ -33,7 +33,7 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: .github/scripts/generate_skills.sh, evals/substitute_env.py
+Architecture is not interpreted in evidence-only mode. Sampled source files: .github/scripts/generate_skills.sh
 
 ## Setup and usage
 
@@ -55,9 +55,9 @@ No explicit limitations extracted; this does not mean none exist.
 - README: https://github.com/GoogleCloudPlatform/cloud-sql-postgresql-plugin/blob/main/README.md
 - README SHA: abd28553d07caa56b57a20a1bbabc4596a436173
 - Manifests: none
-- Sampled source files: .github/scripts/generate_skills.sh, evals/substitute_env.py
+- Sampled source files: .github/scripts/generate_skills.sh
 - Git tree state: captured
-- Evidence fingerprint: 58d5fa6ca84f4cba66007992f9920700b424d90861862f891fe273d0d011150c
+- Evidence fingerprint: ed1cce888a8b2527eb9ff63d0d54fe9558ac4bb743b8872acd77ec7571104612
 
 ## Unverified / unknown
 

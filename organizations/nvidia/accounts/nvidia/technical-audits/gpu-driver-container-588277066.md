@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-26T08:58:12+00:00
+- Generated: 2026-12-29T21:41:04+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Makefile, base/Dockerfile, ci/Dockerfile, rhel10/Dockerfile, rhel8/Dockerfile, rhel9/Dockerfile
 - Sampled source files: vgpu/src/vgpu-util.go, .github/scripts/merge-oci-archives.sh, .github/scripts/test-verify-manifest-match.sh, .github/scripts/verify-manifest-match.sh
 - Git tree state: captured
-- Evidence fingerprint: 86327f6dd2bded0683011eacdb6aa81b696685007eee6fd202e94869031e31f9
+- Evidence fingerprint: 7c3be9cdd542e0d217df5f01ea729362ac2b39ff05ea5321a36c4999a4909689
 
 ## Unverified / unknown
 

@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-12-29T10:15:29+00:00
+Updated: 2026-12-29T21:52:09+00:00
 
 ## Status counts
 
-- evidence_only: 510
+- evidence_only: 526
 - insufficient_evidence: 4
 
 ## Repository dossiers
@@ -519,9 +519,25 @@ Updated: 2026-12-29T10:15:29+00:00
 | servermigration-caf-solutionfactory-285175265 | evidence_only | [servermigration-caf-solutionfactory-285175265.md](servermigration-caf-solutionfactory-285175265.md) | [servermigration-caf-solutionfactory-285175265.yaml](servermigration-caf-solutionfactory-285175265.yaml) |
 | service-fabric-troubleshooting-guides-138772059 | evidence_only | [service-fabric-troubleshooting-guides-138772059.md](service-fabric-troubleshooting-guides-138772059.md) | [service-fabric-troubleshooting-guides-138772059.yaml](service-fabric-troubleshooting-guides-138772059.yaml) |
 | serviceconnector-688745724 | evidence_only | [serviceconnector-688745724.md](serviceconnector-688745724.md) | [serviceconnector-688745724.yaml](serviceconnector-688745724.yaml) |
+| servicehub-gotemplating-1007969253 | evidence_only | [servicehub-gotemplating-1007969253.md](servicehub-gotemplating-1007969253.md) | [servicehub-gotemplating-1007969253.yaml](servicehub-gotemplating-1007969253.yaml) |
 | sfnuget-102531579 | evidence_only | [sfnuget-102531579.md](sfnuget-102531579.md) | [sfnuget-102531579.yaml](sfnuget-102531579.yaml) |
+| shieldguard-563114348 | evidence_only | [shieldguard-563114348.md](shieldguard-563114348.md) | [shieldguard-563114348.yaml](shieldguard-563114348.yaml) |
+| sia-eventui-102803512 | evidence_only | [sia-eventui-102803512.md](sia-eventui-102803512.md) | [sia-eventui-102803512.yaml](sia-eventui-102803512.yaml) |
+| sia-gateway-102134794 | evidence_only | [sia-gateway-102134794.md](sia-gateway-102134794.md) | [sia-gateway-102134794.yaml](sia-gateway-102134794.yaml) |
+| sia-playbook-108015201 | evidence_only | [sia-playbook-108015201.md](sia-playbook-108015201.md) | [sia-playbook-108015201.yaml](sia-playbook-108015201.yaml) |
+| sia-root-102785099 | evidence_only | [sia-root-102785099.md](sia-root-102785099.md) | [sia-root-102785099.yaml](sia-root-102785099.yaml) |
+| simuland-355445496 | evidence_only | [simuland-355445496.md](simuland-355445496.md) | [simuland-355445496.yaml](simuland-355445496.yaml) |
+| smartdetectorsmonitoringappliance-110830177 | evidence_only | [smartdetectorsmonitoringappliance-110830177.md](smartdetectorsmonitoringappliance-110830177.md) | [smartdetectorsmonitoringappliance-110830177.yaml](smartdetectorsmonitoringappliance-110830177.yaml) |
+| solution-architecture-questions-257948469 | evidence_only | [solution-architecture-questions-257948469.md](solution-architecture-questions-257948469.md) | [solution-architecture-questions-257948469.yaml](solution-architecture-questions-257948469.yaml) |
+| spark-operationalization-on-azure-78472804 | evidence_only | [spark-operationalization-on-azure-78472804.md](spark-operationalization-on-azure-78472804.md) | [spark-operationalization-on-azure-78472804.yaml](spark-operationalization-on-azure-78472804.yaml) |
 | sql-caf-solutionfactory-280460561 | evidence_only | [sql-caf-solutionfactory-280460561.md](sql-caf-solutionfactory-280460561.md) | [sql-caf-solutionfactory-280460561.yaml](sql-caf-solutionfactory-280460561.yaml) |
 | sql-connectivity-checker-234126763 | evidence_only | [sql-connectivity-checker-234126763.md](sql-connectivity-checker-234126763.md) | [sql-connectivity-checker-234126763.yaml](sql-connectivity-checker-234126763.yaml) |
 | sql-migration-azuresql-poc-579065525 | evidence_only | [sql-migration-azuresql-poc-579065525.md](sql-migration-azuresql-poc-579065525.md) | [sql-migration-azuresql-poc-579065525.yaml](sql-migration-azuresql-poc-579065525.yaml) |
 | sql-modernisation-hack-753021303 | evidence_only | [sql-modernisation-hack-753021303.md](sql-modernisation-hack-753021303.md) | [sql-modernisation-hack-753021303.yaml](sql-modernisation-hack-753021303.yaml) |
+| startup-toranomaki-987545305 | evidence_only | [startup-toranomaki-987545305.md](startup-toranomaki-987545305.md) | [startup-toranomaki-987545305.yaml](startup-toranomaki-987545305.yaml) |
+| storage-247129061 | evidence_only | [storage-247129061.md](storage-247129061.md) | [storage-247129061.yaml](storage-247129061.yaml) |
+| stormspotter-258034494 | evidence_only | [stormspotter-258034494.md](stormspotter-258034494.md) | [stormspotter-258034494.yaml](stormspotter-258034494.yaml) |
+| strata2018-121442242 | evidence_only | [strata2018-121442242.md](strata2018-121442242.md) | [strata2018-121442242.yaml](strata2018-121442242.yaml) |
+| swiftpm-azurecommunicationcalling-436390939 | evidence_only | [swiftpm-azurecommunicationcalling-436390939.md](swiftpm-azurecommunicationcalling-436390939.md) | [swiftpm-azurecommunicationcalling-436390939.yaml](swiftpm-azurecommunicationcalling-436390939.yaml) |
+| swiftpm-azurecommunicationchat-353810642 | evidence_only | [swiftpm-azurecommunicationchat-353810642.md](swiftpm-azurecommunicationchat-353810642.md) | [swiftpm-azurecommunicationchat-353810642.yaml](swiftpm-azurecommunicationchat-353810642.yaml) |
 | swimdataingestion-469510325 | evidence_only | [swimdataingestion-469510325.md](swimdataingestion-469510325.md) | [swimdataingestion-469510325.yaml](swimdataingestion-469510325.yaml) |

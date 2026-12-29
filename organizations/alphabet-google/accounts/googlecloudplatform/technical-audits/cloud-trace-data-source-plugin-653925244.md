@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T20:12:59+00:00
+- Generated: 2026-12-29T21:34:54+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, package.json, datasource-syncer/Dockerfile, datasource-syncer/go.mod
 - Sampled source files: pkg/main.go, datasource-syncer/main.go, pkg/plugin/cloudtrace/client.go, pkg/plugin/cloudtrace/client_test.go
 - Git tree state: captured
-- Evidence fingerprint: a0b6dc6a4ec01a7aee1dd06bce5c9aa81539e483865a614f7854a65a465abc38
+- Evidence fingerprint: e8e7b2c7a51e49110c2514c267554ad878df07823536b1dd7be8a2c248b6c8e4
 
 ## Unverified / unknown
 

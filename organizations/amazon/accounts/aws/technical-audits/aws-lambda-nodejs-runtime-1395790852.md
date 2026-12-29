@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-23T20:04:58+00:00
+- Generated: 2026-12-29T21:43:08+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No setup information established.
 - Manifests: Dockerfile, test/Dockerfile, test/integration/Dockerfile, test/integration/package.json, runtimes/nodejs26.x/durable/package.json, runtimes/nodejs26.x/ric/package.json
 - Sampled source files: base/lambda-entrypoint.sh, build.sh, runtimes/nodejs26.x/resolve-tls-profile.sh, runtimes/nodejs26.x/sdk/update.sh
 - Git tree state: captured
-- Evidence fingerprint: b56f2443931eb0e2e6b6714f75529a7147cb66c12d1ce62ae71915bffcf49a6e
+- Evidence fingerprint: b35d6ecee31e3c2ddb6154eea5b8db9857d447bba840461318d88998a97b5ade
 
 ## Unverified / unknown
 

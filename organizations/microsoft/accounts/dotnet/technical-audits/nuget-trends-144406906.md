@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T08:33:04+00:00
+- Generated: 2026-12-29T21:32:30+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: src/NuGet.Protocol.Catalog/CatalogClient.cs, src/NuGet.Protocol.Catalog/CatalogProcessor.cs, src/NuGet.Protocol.Catalog/CatalogProcessorSettings.cs, src/NuGet.Protocol.Catalog/ICatalogClient.cs
 - Git tree state: captured
-- Evidence fingerprint: 388a160fd132ef9baede130b62cb8f48e5428aa346e87671d183687efec59a16
+- Evidence fingerprint: 49622cada3d2c7ac5cc1256fea3ba7f269ddcf32b26015effcc1f1eac998962a
 
 ## Unverified / unknown
 

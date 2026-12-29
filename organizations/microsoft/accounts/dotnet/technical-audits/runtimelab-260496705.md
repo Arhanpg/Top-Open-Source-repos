@@ -6,7 +6,7 @@
 - Default branch: docs
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-23T20:21:39+00:00
+- Generated: 2026-12-29T21:42:15+00:00
 
 ## Project purpose
 
@@ -47,11 +47,11 @@ No setup information established.
 ## Evidence and provenance
 
 - README: https://github.com/dotnet/runtimelab/blob/docs/README.md
-- README SHA: 8f017048f634efe1eadf3e6987997ad2bab4ba60
+- README SHA: f930a689cd4a988cf2c233f758cca71dbf729095
 - Manifests: none
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: 20ad7dd9b984def07a7da688f044cd292a7f1e4ba9dd7c343eca83e1ac85d26a
+- Evidence fingerprint: fbea2375dc4866fa4276eec8cd71378cba231213a77916bb3104d047818d5731
 
 ## Unverified / unknown
 

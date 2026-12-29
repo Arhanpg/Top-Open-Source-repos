@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-22T20:53:04+00:00
+- Generated: 2026-12-29T21:27:18+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: package.json
 - Sampled source files: src/api/catalog-search/index.ts, src/api/config/index.ts, src/api/stats/index.ts, src/api/versions/index.ts
 - Git tree state: captured
-- Evidence fingerprint: b2430d472e41e38cf0a25912748dcd801caaa666c7f431862143dd578e957dd5
+- Evidence fingerprint: ca94d9ff79ca4b27dc65aa5210e9b912f841f916b7f3e29bf0009f01c6eb61ff
 
 ## Unverified / unknown
 

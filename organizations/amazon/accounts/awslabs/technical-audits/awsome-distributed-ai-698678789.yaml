@@ -1,0 +1,146 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T21:43:25+00:00'
+evidence_fingerprint: b1ab21d1416e994ddc0d6de6a27dd5c2865a3582535db50aa8504cb96117dc40
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/awsome-distributed-ai
+  repository_id: 698678789
+  url: https://github.com/awslabs/awsome-distributed-ai
+  description: Best practices, reference architectures, and examples for distributed AI training and inference on
+    AWS.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-22T02:18:17Z'
+  stars: 508
+  readme_url: https://github.com/awslabs/awsome-distributed-ai/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 28bfd4a832657e099cd489c6bceaac9782398bb6
+  manifest_paths:
+  - ami/Makefile
+  - micro-benchmarks/nccl-sendrecv/Makefile
+  - observability/efa-node-exporter/Dockerfile
+  - observability/efa-node-exporter/Makefile
+  - examples/training/bionemo/requirements.txt
+  - examples/training/ddp/Dockerfile
+  source_files_inspected:
+  - architectures/sagemaker-hyperpod-eks/nvidia-cloud-functions/nvcf/sample-function/server.py
+  - architectures/sagemaker-hyperpod-eks/slinky-slurm/lib/deploy_helpers.sh
+  - validation/gpu-cluster-healthcheck/lib/aggregate-results.py
+  - validation/gpu-cluster-healthcheck/lib/common.sh
+  repository_tree:
+    status: captured
+    sha: 5f6e62a3c026c15be0491830f6e6a03c3e910f65
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains reference architectures and examples for distributed AI training and inference
+    on Amazon SageMaker HyperPod, AWS ParallelCluster, AWS Parallel Computing Service (AWS PCS), and Amazon Elastic
+    Kubernetes Service (Amazon EKS). The examples cover different model families and sizes, training frameworks
+    and parallel optimizations (PyTorch DDP/FSDP, Megatron-LM, NeMo), and serving engines (vLLM, SGLang, NVIDIA
+    Dynamo).
+  why_used: Best practices, reference architectures, and examples for distributed AI training and inference on AWS.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Python
+    - HCL
+    - Dockerfile
+    - Go
+    - Makefile
+    - Mustache
+    - C
+    frameworks_and_libraries: []
+    dependencies:
+    - dask
+    - huggingface_hub
+    - hydra-core
+    - img2dataset
+    - numba
+    - omegaconf
+    - opencv-python-headless
+    - pynvml
+    - requests
+    - tqdm
+    - zstandard
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: architectures/sagemaker-hyperpod-eks/nvidia-cloud-functions/nvcf/sample-function/server.py,
+    architectures/sagemaker-hyperpod-eks/slinky-slurm/lib/deploy_helpers.sh, validation/gpu-cluster-healthcheck/lib/aggregate-results.py,
+    validation/gpu-cluster-healthcheck/lib/common.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/awsome-distributed-ai/blob/main/README.md
+  path: README.md
+  blob_sha: 28bfd4a832657e099cd489c6bceaac9782398bb6
+  retrieved: true
+- type: manifest
+  path: ami/Makefile
+  blob_sha: 13a942fcabb429ec8d5a2e0fa15eabd635d2f20e
+  retrieved: true
+- type: manifest
+  path: micro-benchmarks/nccl-sendrecv/Makefile
+  blob_sha: d65c8e7c85facc8ceb4c68401922ce695d2a5752
+  retrieved: true
+- type: manifest
+  path: observability/efa-node-exporter/Dockerfile
+  blob_sha: 4df585027da59c4403f61435be35c74e57d10674
+  retrieved: true
+- type: manifest
+  path: observability/efa-node-exporter/Makefile
+  blob_sha: c40432a1600b2cea9e6b1d92dcbfb12225140d2f
+  retrieved: true
+- type: manifest
+  path: examples/training/bionemo/requirements.txt
+  blob_sha: e99f2b19386293413569d51e68c5d944dae15ace
+  retrieved: true
+- type: manifest
+  path: examples/training/ddp/Dockerfile
+  blob_sha: 551413cab43ab0fee5e974754c377209f4af4da0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 1386454
+    Python: 563044
+    HCL: 266616
+    Dockerfile: 56899
+    Go: 19824
+    Makefile: 9047
+    Mustache: 5974
+    C: 5661
+- type: Git tree
+  status: captured
+  sha: 5f6e62a3c026c15be0491830f6e6a03c3e910f65
+  truncated: false
+- type: source_file
+  path: architectures/sagemaker-hyperpod-eks/nvidia-cloud-functions/nvcf/sample-function/server.py
+  blob_sha: 186cafdd564117d64de15bedaa7e5dec1e286b32
+  retrieved: true
+- type: source_file
+  path: architectures/sagemaker-hyperpod-eks/slinky-slurm/lib/deploy_helpers.sh
+  blob_sha: c8a572e68861b90f768c2c5b9c9c54e155f188f5
+  retrieved: true
+- type: source_file
+  path: validation/gpu-cluster-healthcheck/lib/aggregate-results.py
+  blob_sha: 1272cfe523c71ce68027477f8b1a090df1e6f9c2
+  retrieved: true
+- type: source_file
+  path: validation/gpu-cluster-healthcheck/lib/common.sh
+  blob_sha: e525d4ae03f1d4ec737280cdf448dea233f702fa
+  retrieved: true

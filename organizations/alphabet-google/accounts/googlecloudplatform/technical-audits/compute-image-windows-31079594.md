@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-25T20:10:52+00:00
+- Generated: 2026-12-29T21:49:30+00:00
 
 ## Project purpose
 
@@ -52,7 +52,7 @@ No setup information established.
 - Manifests: go.mod
 - Sampled source files: certgen/certgen.go, googet/googet_build.sh, ssh/fetch_msi.sh
 - Git tree state: captured
-- Evidence fingerprint: d142ad80c31539334a4f26b41136e13065cb8a65a19fd610cfb6c13319bbe0e4
+- Evidence fingerprint: 8bb31990e2c2d2e7617e4972fad2470f8ad4337728b11fcd498cd315f6aed7d3
 
 ## Unverified / unknown
 

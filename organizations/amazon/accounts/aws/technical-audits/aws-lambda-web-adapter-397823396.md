@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-23T20:10:36+00:00
+- Generated: 2026-12-29T21:46:16+00:00
 
 ## Project purpose
 
@@ -75,7 +75,7 @@ No setup information established.
 - Manifests: Cargo.toml, Makefile, examples/go-http-zip/go.mod, examples/nextjs-response-streaming/Dockerfile, examples/nextjs-response-streaming/package.json, examples/nginx-zip/Makefile
 - Sampled source files: src/main.rs, benches/common/mod.rs, src/readiness.rs, src/snapstart.rs
 - Git tree state: captured
-- Evidence fingerprint: d3d2d2e9076b06be93b857f8e5838e0a2704a3eacc3cd16319375077cc568bd0
+- Evidence fingerprint: efe81109bc288db6de8ba6ba2ec98380275c4d6de4321f0f24d3bc07a06d9086
 
 ## Unverified / unknown
 

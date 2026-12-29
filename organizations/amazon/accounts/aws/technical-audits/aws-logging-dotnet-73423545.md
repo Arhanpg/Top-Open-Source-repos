@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T19:06:40+00:00
+- Generated: 2026-12-29T21:51:04+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: samples/AspNetCore/WebSample/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js, samples/AspNetCore/WebSample/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js, src/AWS.Logger.AspNetCore/AWSLogger.cs, src/AWS.Logger.AspNetCore/AWSLoggerBuilderExtensions.cs
 - Git tree state: captured
-- Evidence fingerprint: e49cfaaf81ba70ef0b178a26edbff90324a27251afcebc28e3cc9b30c5702f4a
+- Evidence fingerprint: db585d290b8cb74a2811fcdbf5396e8c3d04b9da158078cc6f10cb6b0b4b32cb
 
 ## Unverified / unknown
 

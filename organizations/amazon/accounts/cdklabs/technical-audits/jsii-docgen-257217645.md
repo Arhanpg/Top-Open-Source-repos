@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-23T09:03:55+00:00
+- Generated: 2026-12-29T21:35:26+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, test/__fixtures__/libraries/construct-library/package.json, test/__fixtures__/libraries/lib-with-doc-overrides/package.json, test/__fixtures__/libraries/lib-with-intersections/package.json
 - Sampled source files: src/index.ts, src/cli.ts, src/docgen/render/json.ts, src/docgen/render/markdown-doc.ts
 - Git tree state: captured
-- Evidence fingerprint: d5be60dbd30fc0ab5644fc39243579b035626b669a07122c73de8a2476dcacba
+- Evidence fingerprint: c36bd1febc2a141bc61705025d41aeabcb14f98a15ad202d060c4039401374ac
 
 ## Unverified / unknown
 

@@ -1,0 +1,68 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T21:40:15+00:00'
+evidence_fingerprint: d12c131cba7a085f3e0632b4e1c4155eead1ea5b15c9d05d9dfea857068158bd
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/awscli-aliases
+  repository_id: 74790896
+  url: https://github.com/awslabs/awscli-aliases
+  description: Repository for AWS CLI aliases.
+  default_branch: master
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-03-17T04:18:03Z'
+  stars: 484
+  readme_url: https://github.com/awslabs/awscli-aliases/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a6ddd333940062f81bd0ea472658fd7434d0732a
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 145c089229aaa4de96d23808866838c9b4905e03
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Repository for AWS CLI aliases.
+  why_used: Repository for AWS CLI aliases.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Quickstart: To start using aliases available in this repository, run the following'
+  - 'Quickstart: Note that running the commands below **will** delete any existing alias'
+  - 'Quickstart: file you may have had:'
+  - 'Quickstart: $ git clone https://github.com/awslabs/awscli-aliases.git'
+  - 'Quickstart: $ mkdir -p ~/.aws/cli'
+  - 'Quickstart: $ cp awscli-aliases/alias ~/.aws/cli/alias'
+  - 'Quickstart: To test that the aliases now work, run the following alias:'
+  - 'Quickstart: This will display the same response as the aws sts get-caller-identity'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/awscli-aliases/blob/master/README.md
+  path: README.md
+  blob_sha: a6ddd333940062f81bd0ea472658fd7434d0732a
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 145c089229aaa4de96d23808866838c9b4905e03
+  truncated: false

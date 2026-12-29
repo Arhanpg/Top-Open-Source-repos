@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-25T00:46:58+00:00
+- Generated: 2026-12-29T21:38:06+00:00
 
 ## Project purpose
 
@@ -52,7 +52,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: Dockerfile, pyproject.toml, requirements.txt, setup.py
 - Sampled source files: src/chs/main.py, src/chs/__init__.py, src/chs/boh_generator.py, src/chs/cli/__init__.py
 - Git tree state: captured
-- Evidence fingerprint: 1ae0ff5ab67eef8d63b279911c79c91db099ba29f3dbcca2696ccbf0625ce5a2
+- Evidence fingerprint: fe670cd27a73b7ac4eecc8ea4c2c79cb85108d4d8f360b711f06d712e3fdb3de
 
 ## Unverified / unknown
 

@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T21:37:57+00:00'
+evidence_fingerprint: 36a6fa1d2d213613dcc965634388a45ecf2c88c686c3db3b824eed1363c7381d
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/clusterfuzzlite
+  repository_id: 400046858
+  url: https://github.com/google/clusterfuzzlite
+  description: ClusterFuzzLite - Simple continuous fuzzing that runs in CI.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-12T15:25:29Z'
+  stars: 548
+  readme_url: https://github.com/google/clusterfuzzlite/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 32acb52ada8e5a148604ac42da6f8460450ddc8b
+  manifest_paths:
+  - docs/Gemfile
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 1beecb7003b9cd0fbabda7ca639cde32de02e068
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ClusterFuzzLite is a continuous fuzzing solution that runs as part of Continuous Integration (CI) workflows
+    to find vulnerabilities faster than ever before. With just a few lines of code, GitHub users can integrate ClusterFuzzLite
+    into their workflow and fuzz pull requests to catch bugs before they are committed.
+  why_used: ClusterFuzzLite - Simple continuous fuzzing that runs in CI.
+  core_features:
+  - name: Quick code change (pull request) fuzzing to find bugs before they land
+    description: Quick code change (pull request) fuzzing to find bugs before they land
+    evidence:
+    - README.md#Features
+  - name: Downloads of crashing testcases
+    description: Downloads of crashing testcases
+    evidence:
+    - README.md#Features
+  - name: Continuous longer running fuzzing (batch fuzzing) to asynchronously find
+    description: Continuous longer running fuzzing (batch fuzzing) to asynchronously find
+    evidence:
+    - README.md#Features
+  - name: Coverage reports showing which parts of your code are fuzzed
+    description: Coverage reports showing which parts of your code are fuzzed
+    evidence:
+    - README.md#Features
+  - name: Modular functionality, so you can decide which features you want to use
+    description: Modular functionality, so you can decide which features you want to use
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/clusterfuzzlite/blob/main/README.md
+  path: README.md
+  blob_sha: 32acb52ada8e5a148604ac42da6f8460450ddc8b
+  retrieved: true
+- type: manifest
+  path: docs/Gemfile
+  blob_sha: 7434b39d2af7a1791b044314f68440deba67cae9
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 1beecb7003b9cd0fbabda7ca639cde32de02e068
+  truncated: false

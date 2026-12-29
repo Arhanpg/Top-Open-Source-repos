@@ -1,0 +1,70 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-29T21:26:01+00:00'
+evidence_fingerprint: 5f0cfdba079fc6e070527b87b59592ed0639f4dde7a9b66a362b17a5331616da
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Build-Mobile-App-with-Chat
+  repository_id: 67169315
+  url: https://github.com/microsoft/Build-Mobile-App-with-Chat
+  description: 'The tutorial uses several Azure services to power a real-time chat infrastructure that is readymade
+    for analytics. Event Hubs ingest chat messages received from websites running in Web Apps. Web Jobs are used
+    to pull chat messages from Event Hubs, invoke the Text Analytics API to apply sentiment scores to each message
+    and to forward messages to Service Bus Topics from which chat participants receive their messages. Stream Analytics
+    is used to drive the archival of scored chat messages into Document DB and Azure Search is used to make the
+    stored chat messages full text searchable. '
+  default_branch: master
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-10-17T15:46:20Z'
+  stars: 34
+  readme_url: https://github.com/microsoft/Build-Mobile-App-with-Chat/blob/master/Readme.md
+  readme_path: Readme.md
+  readme_sha: 8b7522c3a3961413fb8b01645dabecb5f1146ccc
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 3d9500b86d2f30bba97284b3176b25e611b82342
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Summary =======
+  why_used: The tutorial uses several Azure services to power a real-time chat infrastructure that is readymade
+    for analytics. Event Hubs ingest chat messages received from websites running in Web Apps. Web Jobs are used
+    to pull chat messages from Event Hubs, invoke the Text Analytics API to apply sentiment scores to each message
+    and to forward messages to Service Bus Topics from which chat participants receive their messages. Stream Analytics
+    is used to drive the archival of scored chat messages into Document DB and Azure Search is used to make the
+    stored chat messages full text searchable.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Build-Mobile-App-with-Chat/blob/master/Readme.md
+  path: Readme.md
+  blob_sha: 8b7522c3a3961413fb8b01645dabecb5f1146ccc
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 3d9500b86d2f30bba97284b3176b25e611b82342
+  truncated: false

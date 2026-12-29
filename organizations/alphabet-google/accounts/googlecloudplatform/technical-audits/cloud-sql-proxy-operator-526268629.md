@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T09:26:26+00:00
+- Generated: 2026-12-29T21:30:06+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, go.mod, Makefile
 - Sampled source files: main.go, build.sh, infra/run.sh, internal/api/v1/authproxyworkload_test.go
 - Git tree state: captured
-- Evidence fingerprint: f4d5ae1ee3f7abd414d5ca9beb475792cb4bbaa31f17fa381819b396c91d433d
+- Evidence fingerprint: 9395aa1d8e9924ea71d05cb7993e0ffd6809f6ed97a44431b4f3098eddc6f5d6
 
 ## Unverified / unknown
 

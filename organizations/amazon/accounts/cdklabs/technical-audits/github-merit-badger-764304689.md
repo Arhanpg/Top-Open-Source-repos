@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-23T08:59:55+00:00
+- Generated: 2026-12-29T21:32:13+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: package.json
 - Sampled source files: src/index.ts, src/achievement-badger.ts, src/badger.ts, src/leaderboard-badger.ts
 - Git tree state: captured
-- Evidence fingerprint: d228b74de3e80013f8d208c92b969d1a322dce81717c10f7ac63d9ee8e57e1d2
+- Evidence fingerprint: b646aa5465481689dd660666515ac62b91a4164f370d6db2620f58f9ac942321
 
 ## Unverified / unknown
 
