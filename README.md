@@ -487,3 +487,8 @@ When adding records, preserve source URLs and evidence, update the relevant cate
 ## Ecosystem architecture alignment
 
 See [the research-backed ecosystem alignment](docs/ECOSYSTEM_ALIGNMENT_2026-12.md) for integration boundaries, data/rights handling and validation gates.
+
+
+## Research-grade architecture
+
+See [the domain-specific architecture and reproducible benchmark plan](docs/OPEN_SOURCE_ADOPTION_RESEARCH_ARCHITECTURE_2026-12-30.md). Planned experiments are explicitly marked pending; no unrun benchmark is represented as a result.
