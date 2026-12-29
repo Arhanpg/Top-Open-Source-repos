@@ -482,3 +482,8 @@ When adding records, preserve source URLs and evidence, update the relevant cate
 ---
 
 *Counts in this README are a committed-tree navigation snapshot, not live GitHub metrics. Rebuild the index when companies, domains or technical-audit records change.*
+
+
+## Ecosystem architecture alignment
+
+See [the research-backed ecosystem alignment](docs/ECOSYSTEM_ALIGNMENT_2026-12.md) for integration boundaries, data/rights handling and validation gates.
