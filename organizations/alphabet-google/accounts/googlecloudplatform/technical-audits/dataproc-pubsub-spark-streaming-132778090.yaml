@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:54:43+00:00'
+evidence_fingerprint: 2fe3da3a164d0a1a9fbd81e2daa200a5d0273095c22f15a6b2fb535928dbdf3f
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/dataproc-pubsub-spark-streaming
+  repository_id: 132778090
+  url: https://github.com/GoogleCloudPlatform/dataproc-pubsub-spark-streaming
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-10-17T07:30:41Z'
+  stars: 31
+  readme_url: https://github.com/GoogleCloudPlatform/dataproc-pubsub-spark-streaming/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 92c13d54465c7843a61e9694a7fb3c70f0384b6f
+  manifest_paths:
+  - http_function/package.json
+  - spark/pom.xml
+  - tweet-generator/requirements.txt
+  source_files_inspected:
+  - http_function/index.js
+  - spark/src/main/scala/demo/DataStoreConverter.scala
+  - spark/src/main/scala/demo/HashTagsStreaming.scala
+  - spark/src/main/scala/demo/TrendingHashtags.scala
+  repository_tree:
+    status: captured
+    sha: b153290339118de27b9324cfd181d332a984753a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: In this tutorial you learn how to deploy an Apache Spark streaming application on Cloud Dataproc and
+    process messages from Cloud Pub/Sub in near real-time. The system you build in this scenario generates thousands
+    of random tweets, identifies trending hashtags over a sliding window, saves results in Cloud Datastore, and
+    displays the results on a web page.
+  why_used: In this tutorial you learn how to deploy an Apache Spark streaming application on Cloud Dataproc and
+    process messages from Cloud Pub/Sub in near real-time. The system you build in this scenario generates thousands
+    of random tweets, identifies trending hashtags over a sliding window, saves results in Cloud Datastore, and
+    displays the results on a web page.
+  core_features: []
+  technology_stack:
+    languages:
+    - Scala
+    - Python
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@google-cloud/datastore'
+    - Faker
+    - google-cloud-datastore
+    - google-cloud-pubsub
+    - maven-shade-plugin
+    - ratelimit
+    - scala-maven-plugin
+    - scalacheck_2.11
+    - scalatest-maven-plugin
+    - scalatest_2.11
+    - spark-streaming-pubsub-demo
+    - spark-streaming-pubsub_2.11
+    - spark-streaming_2.11
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Maven project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: http_function/index.js,
+    spark/src/main/scala/demo/DataStoreConverter.scala, spark/src/main/scala/demo/HashTagsStreaming.scala, spark/src/main/scala/demo/TrendingHashtags.scala'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/dataproc-pubsub-spark-streaming/blob/master/README.md
+  path: README.md
+  blob_sha: 92c13d54465c7843a61e9694a7fb3c70f0384b6f
+  retrieved: true
+- type: manifest
+  path: http_function/package.json
+  blob_sha: cd18ba8ac9b42bba43f22f762844c8c3d993fcc0
+  retrieved: true
+- type: manifest
+  path: spark/pom.xml
+  blob_sha: c859964bbef03384fd7f14750281f6c10f0fbd4a
+  retrieved: true
+- type: manifest
+  path: tweet-generator/requirements.txt
+  blob_sha: 20a028b3ac813ae0e617fea4b112ab0f197c8c17
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Scala: 11025
+    Python: 2337
+    JavaScript: 1804
+- type: Git tree
+  status: captured
+  sha: b153290339118de27b9324cfd181d332a984753a
+  truncated: false
+- type: source_file
+  path: http_function/index.js
+  blob_sha: 7aa70dfe46a609be89056531486c914288767764
+  retrieved: true
+- type: source_file
+  path: spark/src/main/scala/demo/DataStoreConverter.scala
+  blob_sha: bad49c287f549df8581bc28cf6f6bc9a423a3292
+  retrieved: true
+- type: source_file
+  path: spark/src/main/scala/demo/HashTagsStreaming.scala
+  blob_sha: ff0a86fc63d7a18c254bfe4c47c686886b97ffa0
+  retrieved: true
+- type: source_file
+  path: spark/src/main/scala/demo/TrendingHashtags.scala
+  blob_sha: d2d7bc8a9fe7e0ef22cc11638f8fca9ed66bd165
+  retrieved: true

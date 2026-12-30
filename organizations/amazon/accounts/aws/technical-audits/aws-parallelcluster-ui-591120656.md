@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T00:46:19+00:00
+- Generated: 2026-12-30T09:48:59+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: requirements.txt, e2e/package.json, frontend/Dockerfile, frontend/package.json, infrastructure/test/requirements.txt
 - Sampled source files: frontend/src/app-config/index.ts, frontend/src/i18n/index.ts, app.py, frontend/src/__tests__/ActivateCostMonitoring.test.ts
 - Git tree state: captured
-- Evidence fingerprint: f0f4daf4d524937ba8d36cbacaae1b4d95db31af2d32052ffac465d109e220e0
+- Evidence fingerprint: 039e80fbb4dfdc8d422042d174ff21f145d6e5edfd5026949ff2d8fa41e29466
 
 ## Unverified / unknown
 

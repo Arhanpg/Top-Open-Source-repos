@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:54:11+00:00'
+evidence_fingerprint: 4ce0c419ff547b3a3cbda316d50446c99fccad47ae855ae449761025961d4f51
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/pipelines-javascript-docker
+  repository_id: 184279590
+  url: https://github.com/MicrosoftDocs/pipelines-javascript-docker
+  description: Sample Node.js Docker application referred to by Azure Pipelines documentation
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-16T05:05:19Z'
+  stars: 72
+  readme_url: https://github.com/MicrosoftDocs/pipelines-javascript-docker/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9db759de19609b67f26e3ceff9271887c2e2a4b0
+  manifest_paths:
+  - app/Dockerfile
+  - app/package.json
+  source_files_inspected:
+  - app/server.js
+  repository_tree:
+    status: captured
+    sha: d64e5ed69b491fff94e2f271f1232b3b58601f7e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This code sample uses the Node.js web framework Express to create a basic web server that listens for
+    HTTP requests on port 8080.
+  why_used: Sample Node.js Docker application referred to by Azure Pipelines documentation
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - express
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/server.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/pipelines-javascript-docker/blob/main/README.md
+  path: README.md
+  blob_sha: 9db759de19609b67f26e3ceff9271887c2e2a4b0
+  retrieved: true
+- type: manifest
+  path: app/Dockerfile
+  blob_sha: d7c6ea4cdc2c47ffc568c57d0efa8eeb9f3f7ea5
+  retrieved: true
+- type: manifest
+  path: app/package.json
+  blob_sha: 1b18466d55532d6b69e1ad7d7ff7e502628d9bf8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 219
+    Dockerfile: 217
+- type: Git tree
+  status: captured
+  sha: d64e5ed69b491fff94e2f271f1232b3b58601f7e
+  truncated: false
+- type: source_file
+  path: app/server.js
+  blob_sha: 18a94cdba6d71945e76da616f1d77877b5a0a4b7
+  retrieved: true

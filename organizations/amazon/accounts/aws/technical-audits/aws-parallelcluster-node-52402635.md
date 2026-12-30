@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T00:44:34+00:00
+- Generated: 2026-12-30T09:47:31+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: requirements.txt, setup.py, tests/requirements.txt
 - Sampled source files: src/__init__.py, src/aws/__init__.py, src/aws/common.py, src/aws/ec2.py
 - Git tree state: captured
-- Evidence fingerprint: 5bf462c04b69e636c8dfad1d68fa3da0eb44e080695d6350ba60006ed5c667fe
+- Evidence fingerprint: 4ed747ff86c3a5360c810570a238fe5368b5ccc1e024ed69f3430138ca29cde2
 
 ## Unverified / unknown
 

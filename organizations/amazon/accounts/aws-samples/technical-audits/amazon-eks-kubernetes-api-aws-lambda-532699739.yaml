@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T10:00:52+00:00'
+evidence_fingerprint: b103c28dc0977c6e0b6377a6876e83ba725bd334afaddc6dde125624da77e7e4
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-eks-kubernetes-api-aws-lambda
+  repository_id: 532699739
+  url: https://github.com/aws-samples/amazon-eks-kubernetes-api-aws-lambda
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-10-15T02:56:25Z'
+  stars: 26
+  readme_url: https://github.com/aws-samples/amazon-eks-kubernetes-api-aws-lambda/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0e23c91f440825f5d05a6dd41d13dca1ec7ffd88
+  manifest_paths:
+  - function/requirements.txt
+  source_files_inspected:
+  - 1-setup.sh
+  - 2-deploy.sh
+  - 3-kube-setup.sh
+  - 4-invoke.sh
+  repository_tree:
+    status: captured
+    sha: 753c2bc3bf29ec30838dccdafa37efab20c0ea11
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Access the Kubernetes API from a Lambda function entirely in code. This is the source code for the blog
+    article A Container-Free Way to Configure Kubernetes Using AWS Lambda.
+  why_used: Access the Kubernetes API from a Lambda function entirely in code. This is the source code for the blog
+    article A Container-Free Way to Configure Kubernetes Using AWS Lambda.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - kubernetes
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: 1-setup.sh, 2-deploy.sh,
+    3-kube-setup.sh, 4-invoke.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-eks-kubernetes-api-aws-lambda/blob/main/README.md
+  path: README.md
+  blob_sha: 0e23c91f440825f5d05a6dd41d13dca1ec7ffd88
+  retrieved: true
+- type: manifest
+  path: function/requirements.txt
+  blob_sha: 0507800939677a74ab83bd3e0ffde7f67873936c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 4327
+    Python: 2874
+- type: Git tree
+  status: captured
+  sha: 753c2bc3bf29ec30838dccdafa37efab20c0ea11
+  truncated: false
+- type: source_file
+  path: 1-setup.sh
+  blob_sha: 763ca0c1d26e3fda125f0c7b41df2b01838d1a5d
+  retrieved: true
+- type: source_file
+  path: 2-deploy.sh
+  blob_sha: c2e2b0cd34e27b1311e4770b18d76d4973c7f981
+  retrieved: true
+- type: source_file
+  path: 3-kube-setup.sh
+  blob_sha: 53fbaa9489b23f9797bef0ef56146fbbb0bb4593
+  retrieved: true
+- type: source_file
+  path: 4-invoke.sh
+  blob_sha: 54db536290af77e03b925682ba4b8ed04d081057
+  retrieved: true

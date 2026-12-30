@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T20:23:23+00:00
+- Generated: 2026-12-30T09:50:59+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: eng/common/build.sh, eng/common/cibuild.sh, eng/common/cross/build-android-rootfs.sh, eng/common/cross/build-rootfs.sh
 - Git tree state: captured
-- Evidence fingerprint: 4f26f7d1a7fbec98d00dd424b387998fadfdcc6ed347fbb75831a36db5513fc5
+- Evidence fingerprint: 76a1c4917e60f1d961a5a03deea379b6f8ff64fbf8cd15ea1623790e860f10c0
 
 ## Unverified / unknown
 

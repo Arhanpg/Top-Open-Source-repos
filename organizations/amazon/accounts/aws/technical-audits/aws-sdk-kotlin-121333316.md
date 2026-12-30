@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T20:11:40+00:00
+- Generated: 2026-12-30T10:03:27+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: aws
 - Manifests: build.gradle.kts, aws-runtime/build.gradle.kts, bom/build.gradle.kts, build-support/build.gradle.kts, buildSrc/build.gradle.kts, dokka-aws/build.gradle.kts
 - Sampled source files: aws-runtime/aws-config/common/src/aws/sdk/kotlin/runtime/arns/Arn.kt, aws-runtime/aws-config/common/src/aws/sdk/kotlin/runtime/auth/credentials/CredentialsInvalidationInterceptor.kt, aws-runtime/aws-config/common/src/aws/sdk/kotlin/runtime/auth/credentials/DefaultChainBearerTokenProvider.kt, aws-runtime/aws-config/common/src/aws/sdk/kotlin/runtime/auth/credentials/DefaultChainCredentialsProvider.kt
 - Git tree state: captured
-- Evidence fingerprint: ee7602ab9a89788fc53d4ccb084ca4b65629b44b46bc31f14ec99e255a215814
+- Evidence fingerprint: 74fb0e4846a7e621f0c10ccadbd2d1235a65f2e3430e90ed09c15dbe8b27f83c
 
 ## Unverified / unknown
 

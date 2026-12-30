@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T10:03:10+00:00'
+evidence_fingerprint: 16fd4ed7cf3d7d295a1883f71c9686baa718777970561deae813a6192c714e94
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/coding-with-chrome-libraries
+  repository_id: 134470479
+  url: https://github.com/google/coding-with-chrome-libraries
+  description: General-purpose library and robotics framwork used by Coding with Chrome.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-04-09T15:30:04Z'
+  stars: 24
+  readme_url: https://github.com/google/coding-with-chrome-libraries/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 45f50a0ad0a57afd6dcf02c14d02224ecff51978
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/deps.js
+  - src/protocol/low-level/bluetooth-chrome/adapter.js
+  - src/protocol/low-level/bluetooth-chrome/api.js
+  - src/protocol/low-level/bluetooth-chrome/device.js
+  repository_tree:
+    status: captured
+    sha: d833fccecfaef8f47d5e15dc18c589bcb99ec3d6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Coding with Chrome Libraries =============================
+  why_used: General-purpose library and robotics framwork used by Coding with Chrome.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - closure-builder
+    - command-line-usage
+    - eslint
+    - eslint-config-google
+    - jasmine-core
+    - jsdoc
+    - jsdoc-to-markdown
+    - karma
+    - karma-chrome-launcher
+    - karma-coverage
+    - karma-jasmine
+    - karma-mocha-reporter
+    - markdownlint
+    - markdownlint-cli
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/deps.js, src/protocol/low-level/bluetooth-chrome/adapter.js,
+    src/protocol/low-level/bluetooth-chrome/api.js, src/protocol/low-level/bluetooth-chrome/device.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/coding-with-chrome-libraries/blob/master/README.md
+  path: README.md
+  blob_sha: 45f50a0ad0a57afd6dcf02c14d02224ecff51978
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: bfe02ece73fcb59c189c60d31acdcb410b98cf64
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 260810
+- type: Git tree
+  status: captured
+  sha: d833fccecfaef8f47d5e15dc18c589bcb99ec3d6
+  truncated: false
+- type: source_file
+  path: src/deps.js
+  blob_sha: 02cc577c7e7b9c60bc62bd25fab7f303deec1821
+  retrieved: true
+- type: source_file
+  path: src/protocol/low-level/bluetooth-chrome/adapter.js
+  blob_sha: 2f1fbb0d4668d1a1270951b18ea867fe9cc48554
+  retrieved: true
+- type: source_file
+  path: src/protocol/low-level/bluetooth-chrome/api.js
+  blob_sha: bf8fb03e77c72d78a48a1c840da234a691dc68cb
+  retrieved: true
+- type: source_file
+  path: src/protocol/low-level/bluetooth-chrome/device.js
+  blob_sha: 9d672c4b6f7ab1186ec05b046631cce131ab65ba
+  retrieved: true

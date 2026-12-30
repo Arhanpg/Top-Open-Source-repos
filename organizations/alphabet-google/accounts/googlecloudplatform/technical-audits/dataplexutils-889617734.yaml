@@ -1,0 +1,190 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:48:52+00:00'
+evidence_fingerprint: ffc9847da37fd6efa3e6ebf72b6ea66def185f5710dacaefa6ecef3911d05aa0
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/dataplexutils
+  repository_id: 889617734
+  url: https://github.com/GoogleCloudPlatform/dataplexutils
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-18T10:21:02Z'
+  stars: 19
+  readme_url: https://github.com/GoogleCloudPlatform/dataplexutils/blob/main/README.md
+  readme_path: README.md
+  readme_sha: eebfac4fba2d730305baf7bb5fb1678153bce161
+  manifest_paths:
+  - package.json
+  - requirements.txt
+  - src/backend_apis/Dockerfile
+  - src/backend_apis/requirements.txt
+  - src/cli/setup.py
+  - src/package/pyproject.toml
+  source_files_inspected:
+  - src/backend_apis/main.py
+  - src/cli/metadata_wizard_cli/cli.py
+  - src/frontend/metadata-wizard-app/src/App.js
+  - src/frontend/metadata-wizard-app/src/index.js
+  repository_tree:
+    status: captured
+    sha: 83f5b2104d3a2d6e4c0f2a46b4bd0aafef6b45d2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Copyright 2024 Google LLC
+  why_used: Copyright 2024 Google LLC
+  core_features:
+  - name: 'Automated Draft Generation: Reduces manual effort by generating initial descriptions for BigQuery tables
+      and columns.'
+    description: 'Automated Draft Generation: Reduces manual effort by generating initial descriptions for BigQuery
+      tables and columns.'
+    evidence:
+    - 'README.md#Key Features:'
+  - name: 'Human-in-the-Loop Review: Provides a dedicated UI for reviewing, editing, commenting on, and accepting
+      generated descriptions.'
+    description: 'Human-in-the-Loop Review: Provides a dedicated UI for reviewing, editing, commenting on, and accepting
+      generated descriptions.'
+    evidence:
+    - 'README.md#Key Features:'
+  - name: 'Staging and Acceptance Workflow: Generated descriptions are held as ''drafts'' until explicitly accepted
+      by a user.'
+    description: 'Staging and Acceptance Workflow: Generated descriptions are held as ''drafts'' until explicitly
+      accepted by a user.'
+    evidence:
+    - 'README.md#Key Features:'
+  - name: 'Configurable Options: Allows users to specify what information should be used in the description generation
+      process (e.g., lineage, data quality).'
+    description: 'Configurable Options: Allows users to specify what information should be used in the description
+      generation process (e.g., lineage, data quality).'
+    evidence:
+    - 'README.md#Key Features:'
+  - name: 'External Documentation Integration: Can leverage external documentation (like a PDF) to enhance the generated
+      descriptions.'
+    description: 'External Documentation Integration: Can leverage external documentation (like a PDF) to enhance
+      the generated descriptions.'
+    evidence:
+    - 'README.md#Key Features:'
+  - name: 'Comparison View: Allows side-by-side comparison (diff view) of current and draft descriptions.'
+    description: 'Comparison View: Allows side-by-side comparison (diff view) of current and draft descriptions.'
+    evidence:
+    - 'README.md#Key Features:'
+  - name: 'Rich Text Editing: Supports editing descriptions using a rich text editor.'
+    description: 'Rich Text Editing: Supports editing descriptions using a rich text editor.'
+    evidence:
+    - 'README.md#Key Features:'
+  - name: 'Regeneration Option: Users can mark items for regeneration if the draft is unsatisfactory.'
+    description: 'Regeneration Option: Users can mark items for regeneration if the draft is unsatisfactory.'
+    evidence:
+    - 'README.md#Key Features:'
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - Jupyter Notebook
+    - JavaScript
+    - Shell
+    - CSS
+    - HTML
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@mui/icons-material'
+    - '@tinymce/tinymce-react'
+    - dataplexutils_metadata_wizard-0.0.2.tar.gz
+    - db-dtypes
+    - fastapi
+    - fastapi-cors
+    - google-auth
+    - google-cloud-aiplatform
+    - google-cloud-bigquery
+    - google-cloud-datacatalog
+    - google-cloud-datacatalog-lineage
+    - google-cloud-dataplex
+    - google-cloud-storage
+    - pandas
+    - requests
+    - toml
+    - uvicorn
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/backend_apis/main.py,
+    src/cli/metadata_wizard_cli/cli.py, src/frontend/metadata-wizard-app/src/App.js, src/frontend/metadata-wizard-app/src/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/dataplexutils/blob/main/README.md
+  path: README.md
+  blob_sha: eebfac4fba2d730305baf7bb5fb1678153bce161
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 52d227ed533fd06651d9846bf19eea2ceb6907e0
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: e3aef7b347bb115c9e8684bd4aa002b2655f40b3
+  retrieved: true
+- type: manifest
+  path: src/backend_apis/Dockerfile
+  blob_sha: 2b65f41c61d728f36062f5ef8f60fe616acffbb8
+  retrieved: true
+- type: manifest
+  path: src/backend_apis/requirements.txt
+  blob_sha: a76983d4b003c62d298e7fac9e05655a97823407
+  retrieved: true
+- type: manifest
+  path: src/cli/setup.py
+  blob_sha: 66210bfcbeddc93de17c8e9190bb8ac7f33f4fb7
+  retrieved: true
+- type: manifest
+  path: src/package/pyproject.toml
+  blob_sha: 248c2d8fe7da43ee06d2c643c36c78f45023f8d9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 417563
+    TypeScript: 241192
+    Jupyter Notebook: 36448
+    JavaScript: 18804
+    Shell: 6937
+    CSS: 6699
+    HTML: 3362
+    Dockerfile: 237
+- type: Git tree
+  status: captured
+  sha: 83f5b2104d3a2d6e4c0f2a46b4bd0aafef6b45d2
+  truncated: false
+- type: source_file
+  path: src/backend_apis/main.py
+  blob_sha: 2a0be72cd4fce55ea87b7aac102e2d82d35c591a
+  retrieved: true
+- type: source_file
+  path: src/cli/metadata_wizard_cli/cli.py
+  blob_sha: 5b9eefa69e2885ebd05edd3f9a0fd991a30fc55a
+  retrieved: true
+- type: source_file
+  path: src/frontend/metadata-wizard-app/src/App.js
+  blob_sha: a80cf4f41713c30f374c10cd96ec4890eeea4e9a
+  retrieved: true
+- type: source_file
+  path: src/frontend/metadata-wizard-app/src/index.js
+  blob_sha: 5c456dc09130941fb9585f3532e9b55e5188a124
+  retrieved: true

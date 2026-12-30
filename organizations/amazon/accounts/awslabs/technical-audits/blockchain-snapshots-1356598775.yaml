@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:46:19+00:00'
+evidence_fingerprint: a275410cffd9d884beddfdd8d27bb4fb9d891ee9b30d28a8c91d5cb5e01f6cb0
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/blockchain-snapshots
+  repository_id: 1356598775
+  url: https://github.com/awslabs/blockchain-snapshots
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-02T09:53:51Z'
+  stars: 5
+  readme_url: https://github.com/awslabs/blockchain-snapshots/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5682b2dfea4ec7db3f29486b285fa1045845fc1d
+  manifest_paths:
+  - dist/requirements.txt
+  source_files_inspected:
+  - landing/app.js
+  - landing/build-endpoints.sh
+  repository_tree:
+    status: captured
+    sha: 068db6e7905c2c33f0378eb9e53a6fbff143d40d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Bootstrap public-blockchain nodes from current snapshots in Amazon S3 instead of starting from genesis.
+    This repository contains the catalog-driven consumer tooling and the landing page listing active snapshots and
+    Regions.
+  why_used: Bootstrap public-blockchain nodes from current snapshots in Amazon S3 instead of starting from genesis.
+    This repository contains the catalog-driven consumer tooling and the landing page listing active snapshots and
+    Regions.
+  core_features: []
+  technology_stack:
+    languages:
+    - CSS
+    - HTML
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - zstandard
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: landing/app.js, landing/build-endpoints.sh'
+  setup_and_usage:
+  - 'Quick start: On an EC2 instance in an active Region, with a prepared EBS or local-NVMe output'
+  - 'Quick start: volume and an S3 gateway VPC endpoint:'
+  - 'One-time dependency setup. Elevates package installation only.: ./snapshot.sh --setup'
+  limitations:
+  - 'Security: See SECURITY.md for vulnerability reporting. Do not report a'
+  - 'Security: suspected vulnerability through a public GitHub issue.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/blockchain-snapshots/blob/main/README.md
+  path: README.md
+  blob_sha: 5682b2dfea4ec7db3f29486b285fa1045845fc1d
+  retrieved: true
+- type: manifest
+  path: dist/requirements.txt
+  blob_sha: ea7e5346eeef257e71dc486f2b8012fb0073cf16
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    CSS: 30462
+    HTML: 27248
+    JavaScript: 18968
+    Shell: 3396
+- type: Git tree
+  status: captured
+  sha: 068db6e7905c2c33f0378eb9e53a6fbff143d40d
+  truncated: false
+- type: source_file
+  path: landing/app.js
+  blob_sha: e20a179be835cabd1fdc678891c2c9aeb54597ed
+  retrieved: true
+- type: source_file
+  path: landing/build-endpoints.sh
+  blob_sha: 4ef78cb4ce2b58eb662a57d16a573874371fb843
+  retrieved: true

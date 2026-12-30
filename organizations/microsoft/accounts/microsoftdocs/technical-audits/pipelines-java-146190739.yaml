@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:49:47+00:00'
+evidence_fingerprint: 83372f467695aa8ed1a12f1d684d715eadd253632f0f91503e74baf4ed567a3a
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/pipelines-java
+  repository_id: 146190739
+  url: https://github.com/MicrosoftDocs/pipelines-java
+  description: Sample Java application referred to by Azure Pipelines documentation
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-15T13:01:08Z'
+  stars: 151
+  readme_url: https://github.com/MicrosoftDocs/pipelines-java/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f88d52f73515ae9a26d7a03ab73ed6eea076e184
+  manifest_paths:
+  - build.gradle.kts
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/microsoft/demo/Demo.java
+  repository_tree:
+    status: captured
+    sha: cd3a9c87a1b8c926f9da5adcc63ecea11972556e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.microsoft.com.
+  why_used: Sample Java application referred to by Azure Pipelines documentation
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - helloworld
+    - jacoco-maven-plugin
+    - junit
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/microsoft/demo/Demo.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/pipelines-java/blob/main/README.md
+  path: README.md
+  blob_sha: f88d52f73515ae9a26d7a03ab73ed6eea076e184
+  retrieved: true
+- type: manifest
+  path: build.gradle.kts
+  blob_sha: 6b73d26c715d9a10d1c10fa30dceab07e46e6942
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: c681c0458cb706e57b88fdaf78d3257fbcb31fee
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 550
+- type: Git tree
+  status: captured
+  sha: cd3a9c87a1b8c926f9da5adcc63ecea11972556e
+  truncated: false
+- type: source_file
+  path: src/main/java/com/microsoft/demo/Demo.java
+  blob_sha: 3ab319fe3626ec6e121e85815021991f510ef140
+  retrieved: true

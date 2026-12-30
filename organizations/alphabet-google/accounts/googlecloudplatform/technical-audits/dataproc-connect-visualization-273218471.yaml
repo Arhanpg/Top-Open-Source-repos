@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:50:19+00:00'
+evidence_fingerprint: 35bb82d55e55071fd7e0e11d2900fb6c4528b1e938fb8e96534291a12b281d2e
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/dataproc-connect-visualization
+  repository_id: 273218471
+  url: https://github.com/GoogleCloudPlatform/dataproc-connect-visualization
+  description: Connecting your Visualization Software to Hadoop on Google Cloud
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-19T13:02:01Z'
+  stars: 3
+  readme_url: https://github.com/GoogleCloudPlatform/dataproc-connect-visualization/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d63a259bd1cee216e177863fe2793c88d90b5496
+  manifest_paths: []
+  source_files_inspected:
+  - shell/0.usage.sh
+  - shell/1.before-you-begin.sh
+  - shell/2.create-backend-cluster.sh
+  - shell/3.create-proxy-cluster.sh
+  repository_tree:
+    status: captured
+    sha: dcdac935dcf1e1118193483092e3f167d40007c1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Companion configuration and scripts to set up your infrastructure · · ·
+  why_used: Connecting your Visualization Software to Hadoop on Google Cloud
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - HCL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: shell/0.usage.sh,
+    shell/1.before-you-begin.sh, shell/2.create-backend-cluster.sh, shell/3.create-proxy-cluster.sh'
+  setup_and_usage:
+  - 'Usage: * **Hands-on** For a step-by-step tutorial to set up the architecture, follow the instructions in [part
+    two of the series][second-part], and use the [shell scripts][shell-scripts] provided in this repository.'
+  - 'Usage: * **Automated** For an automated way of setting up the architecture, follow the instructions provided
+    along with the [Terraform configuration][terraform-configuration] in this repository.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/dataproc-connect-visualization/blob/master/README.md
+  path: README.md
+  blob_sha: d63a259bd1cee216e177863fe2793c88d90b5496
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 28640
+    HCL: 17418
+- type: Git tree
+  status: captured
+  sha: dcdac935dcf1e1118193483092e3f167d40007c1
+  truncated: false
+- type: source_file
+  path: shell/0.usage.sh
+  blob_sha: 888308481c948e7c1e2af8272ec27fb605b73bc0
+  retrieved: true
+- type: source_file
+  path: shell/1.before-you-begin.sh
+  blob_sha: 44965806317e8cbcc386c8c739c5e38fdc28104e
+  retrieved: true
+- type: source_file
+  path: shell/2.create-backend-cluster.sh
+  blob_sha: fa5d4de15062a638ad51c402d583444398553cc7
+  retrieved: true
+- type: source_file
+  path: shell/3.create-proxy-cluster.sh
+  blob_sha: b7a34fb72e628eea6c27095667619d834aaf3842
+  retrieved: true

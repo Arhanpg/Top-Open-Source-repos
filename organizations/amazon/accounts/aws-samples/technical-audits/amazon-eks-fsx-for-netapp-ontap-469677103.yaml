@@ -1,0 +1,82 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:50:34+00:00'
+evidence_fingerprint: ba88df74fa13f4301128e40480fd23d7221eeaaaaaba9146ab249f75d1e1a7e9
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-eks-fsx-for-netapp-ontap
+  repository_id: 469677103
+  url: https://github.com/aws-samples/amazon-eks-fsx-for-netapp-ontap
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-08-30T10:00:33Z'
+  stars: 6
+  readme_url: https://github.com/aws-samples/amazon-eks-fsx-for-netapp-ontap/blob/main/eks-fsxn-efficient-cloning/README.md
+  readme_path: eks-fsxn-efficient-cloning/README.md
+  readme_sha: 6874eb62e9b7a0e685b600a54641a8e9fdd22466
+  manifest_paths: []
+  source_files_inspected:
+  - eks-fsxn-efficient-cloning/terraform/scripts/iscsi.sh
+  - eks-logs-fsxn/terraform/scripts/iscsi.sh
+  repository_tree:
+    status: captured
+    sha: e7f24bc1ca18313e17d7231b4df6d2fc7e811119
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo comes as an appendix to the the "Manage your containerised stateful applications efficiently
+    using Amazon FSx for NetApp ONTAP and Amazon EKS" blog post. It will help you build the demo enviroment and
+    run the code samples that are mendioned throughout the blog.
+  why_used: This repo comes as an appendix to the the "Manage your containerised stateful applications efficiently
+    using Amazon FSx for NetApp ONTAP and Amazon EKS" blog post. It will help you build the demo enviroment and
+    run the code samples that are mendioned throughout the blog.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Shell
+    - Smarty
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: eks-fsxn-efficient-cloning/terraform/scripts/iscsi.sh,
+    eks-logs-fsxn/terraform/scripts/iscsi.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-eks-fsx-for-netapp-ontap/blob/main/eks-fsxn-efficient-cloning/README.md
+  path: eks-fsxn-efficient-cloning/README.md
+  blob_sha: 6874eb62e9b7a0e685b600a54641a8e9fdd22466
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 20929
+    Shell: 760
+    Smarty: 309
+- type: Git tree
+  status: captured
+  sha: e7f24bc1ca18313e17d7231b4df6d2fc7e811119
+  truncated: false
+- type: source_file
+  path: eks-fsxn-efficient-cloning/terraform/scripts/iscsi.sh
+  blob_sha: d187c2acf4b83e95174998349a8c1ff854ae979c
+  retrieved: true
+- type: source_file
+  path: eks-logs-fsxn/terraform/scripts/iscsi.sh
+  blob_sha: d187c2acf4b83e95174998349a8c1ff854ae979c
+  retrieved: true

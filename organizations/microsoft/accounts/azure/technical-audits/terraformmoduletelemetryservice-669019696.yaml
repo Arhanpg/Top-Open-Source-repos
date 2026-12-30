@@ -1,0 +1,159 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:56:43+00:00'
+evidence_fingerprint: becfa4460cdc8405a6a146230a4b05c75de0b48ccd4753c1d479a6b6386b71cf
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/TerraformModuleTelemetryService
+  repository_id: 669019696
+  url: https://github.com/Azure/TerraformModuleTelemetryService
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-21T02:43:05Z'
+  stars: 3
+  readme_url: https://github.com/Azure/TerraformModuleTelemetryService/blob/main/README.md
+  readme_path: README.md
+  readme_sha: aaa03678a3c21002b43f317c951c147ff4544b30
+  manifest_paths:
+  - docker_image/Dockerfile
+  - docker_image/go.mod
+  source_files_inspected:
+  - docker_image/telemetry/main.go
+  - docker_image/telemetry/main_test.go
+  repository_tree:
+    status: captured
+    sha: 1b99b0b8602ca49cd66e3c3fc27b81cc34d04dfa
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the Terraform Module Telemetry Collection Service. This project is divided into
+    four parts, all written in Terraform.
+  why_used: This repository contains the Terraform Module Telemetry Collection Service. This project is divided
+    into four parts, all written in Terraform.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Go
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - code.cloudfoundry.org/clock
+    - github.com/BurntSushi/toml
+    - github.com/CloudyKit/fastprinter
+    - github.com/CloudyKit/jet/v6
+    - github.com/Joker/jade
+    - github.com/Shopify/goreferrer
+    - github.com/ajg/form
+    - github.com/andybalholm/brotli
+    - github.com/aymerick/douceur
+    - github.com/davecgh/go-spew
+    - github.com/fatih/color
+    - github.com/fatih/structs
+    - github.com/flosch/pongo2/v4
+    - github.com/gobwas/glob
+    - github.com/gofrs/uuid
+    - github.com/golang/snappy
+    - github.com/gomarkdown/markdown
+    - github.com/google/go-querystring
+    - github.com/google/uuid
+    - github.com/gorilla/css
+    - github.com/gorilla/websocket
+    - github.com/imkira/go-interpol
+    - github.com/iris-contrib/httpexpect/v2
+    - github.com/iris-contrib/schema
+    - github.com/josharian/intern
+    - github.com/kataras/blocks
+    - github.com/kataras/golog
+    - github.com/kataras/iris/v12
+    - github.com/kataras/pio
+    - github.com/kataras/sitemap
+    - github.com/kataras/tunnel
+    - github.com/klauspost/compress
+    - github.com/mailgun/raymond/v2
+    - github.com/mailru/easyjson
+    - github.com/mattn/go-colorable
+    - github.com/mattn/go-isatty
+    - github.com/microcosm-cc/bluemonday
+    - github.com/microsoft/ApplicationInsights-Go
+    - github.com/mitchellh/go-wordwrap
+    - github.com/pmezard/go-difflib
+    - github.com/russross/blackfriday/v2
+    - github.com/sanity-io/litter
+    - github.com/schollz/closestmatch
+    - github.com/sergi/go-diff
+    - github.com/sirupsen/logrus
+    - github.com/stretchr/testify
+    - github.com/tdewolff/minify/v2
+    - github.com/tdewolff/parse/v2
+    - github.com/valyala/bytebufferpool
+    - github.com/vmihailenco/msgpack/v5
+    - github.com/vmihailenco/tagparser/v2
+    - github.com/xeipuuv/gojsonpointer
+    - github.com/xeipuuv/gojsonreference
+    - github.com/xeipuuv/gojsonschema
+    - github.com/yalp/jsonpath
+    - github.com/yosssi/ace
+    - github.com/yudai/gojsondiff
+    - github.com/yudai/golcs
+    - golang.org/x/crypto
+    - golang.org/x/exp
+    - golang.org/x/net
+    - golang.org/x/sys
+    - golang.org/x/text
+    - golang.org/x/time
+    - google.golang.org/protobuf
+    - gopkg.in/ini.v1
+    - gopkg.in/yaml.v3
+    - moul.io/http2curl/v2
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: docker_image/telemetry/main.go,
+    docker_image/telemetry/main_test.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/TerraformModuleTelemetryService/blob/main/README.md
+  path: README.md
+  blob_sha: aaa03678a3c21002b43f317c951c147ff4544b30
+  retrieved: true
+- type: manifest
+  path: docker_image/Dockerfile
+  blob_sha: b545333d115a00fe803c31c7f427370e2a7eb472
+  retrieved: true
+- type: manifest
+  path: docker_image/go.mod
+  blob_sha: 7fa8b33bf60861169671945f8ce50c7c38fcbd16
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 17111
+    Go: 5735
+    Dockerfile: 396
+- type: Git tree
+  status: captured
+  sha: 1b99b0b8602ca49cd66e3c3fc27b81cc34d04dfa
+  truncated: false
+- type: source_file
+  path: docker_image/telemetry/main.go
+  blob_sha: 22ff90e8763d9a1e91d40a307f3a85f5f0379f4d
+  retrieved: true
+- type: source_file
+  path: docker_image/telemetry/main_test.go
+  blob_sha: dfd8a695f8b3c68f069aba8a8f5b5d639a7ca86c
+  retrieved: true

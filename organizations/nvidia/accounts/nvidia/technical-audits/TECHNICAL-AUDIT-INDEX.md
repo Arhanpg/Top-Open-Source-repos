@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-29T21:52:11+00:00
+Updated: 2026-12-30T10:05:19+00:00
 
 ## Status counts
 
-- evidence_only: 434
+- evidence_only: 444
 - manual_reviewed: 38
 
 ## Repository dossiers
@@ -381,6 +381,16 @@ Updated: 2026-12-29T21:52:11+00:00
 | libglvnd-12420382 | evidence_only | [libglvnd-12420382.md](libglvnd-12420382.md) | [libglvnd-12420382.yaml](libglvnd-12420382.yaml) |
 | libmctp-796799581 | evidence_only | [libmctp-796799581.md](libmctp-796799581.md) | [libmctp-796799581.yaml](libmctp-796799581.yaml) |
 | libnst-1463421126 | evidence_only | [libnst-1463421126.md](libnst-1463421126.md) | [libnst-1463421126.yaml](libnst-1463421126.yaml) |
+| libnvidia-container-88311197 | evidence_only | [libnvidia-container-88311197.md](libnvidia-container-88311197.md) | [libnvidia-container-88311197.yaml](libnvidia-container-88311197.yaml) |
+| libnvme-788536492 | evidence_only | [libnvme-788536492.md](libnvme-788536492.md) | [libnvme-788536492.yaml](libnvme-788536492.yaml) |
+| libpldm-796799599 | evidence_only | [libpldm-796799599.md](libpldm-796799599.md) | [libpldm-796799599.yaml](libpldm-796799599.yaml) |
+| libuthread-1143908373 | evidence_only | [libuthread-1143908373.md](libuthread-1143908373.md) | [libuthread-1143908373.yaml](libuthread-1143908373.yaml) |
+| libvirt-1049485321 | evidence_only | [libvirt-1049485321.md](libvirt-1049485321.md) | [libvirt-1049485321.yaml](libvirt-1049485321.yaml) |
+| libvirt-hooks-954901767 | evidence_only | [libvirt-hooks-954901767.md](libvirt-hooks-954901767.md) | [libvirt-hooks-954901767.yaml](libvirt-hooks-954901767.yaml) |
+| linux-796799619 | evidence_only | [linux-796799619.md](linux-796799619.md) | [linux-796799619.yaml](linux-796799619.yaml) |
+| linux-firmware-623143642 | evidence_only | [linux-firmware-623143642.md](linux-firmware-623143642.md) | [linux-firmware-623143642.yaml](linux-firmware-623143642.yaml) |
+| local-ai-inference-recipes-1338370542 | evidence_only | [local-ai-inference-recipes-1338370542.md](local-ai-inference-recipes-1338370542.md) | [local-ai-inference-recipes-1338370542.yaml](local-ai-inference-recipes-1338370542.yaml) |
+| logits-processor-zoo-889151777 | evidence_only | [logits-processor-zoo-889151777.md](logits-processor-zoo-889151777.md) | [logits-processor-zoo-889151777.yaml](logits-processor-zoo-889151777.yaml) |
 | logsage-1095945157 | evidence_only | [logsage-1095945157.md](logsage-1095945157.md) | [logsage-1095945157.yaml](logsage-1095945157.yaml) |
 | magnumio-318635390 | evidence_only | [magnumio-318635390.md](magnumio-318635390.md) | [magnumio-318635390.yaml](magnumio-318635390.yaml) |
 | matx-406542788 | manual_reviewed | [matx-406542788.md](matx-406542788.md) | [matx-406542788.yaml](matx-406542788.yaml) |

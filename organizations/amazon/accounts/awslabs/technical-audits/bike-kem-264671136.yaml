@@ -1,0 +1,118 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:44:52+00:00'
+evidence_fingerprint: 89ac228c98bbae415ee204900554759a3d0ed8be2be2ae4391ac19c646fc96e0
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/bike-kem
+  repository_id: 264671136
+  url: https://github.com/awslabs/bike-kem
+  description: Additional implementation of BIKE (Bit Flipping Key Encapsulation)
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-04-11T20:51:24Z'
+  stars: 56
+  readme_url: https://github.com/awslabs/bike-kem/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ffa0c6deec14eed8e20b824427039a1017cc6f01
+  manifest_paths:
+  - CMakeLists.txt
+  - src/CMakeLists.txt
+  - tests/CMakeLists.txt
+  - src/common/CMakeLists.txt
+  - src/decode/CMakeLists.txt
+  - src/gf2x/CMakeLists.txt
+  source_files_inspected:
+  - src/common/cpu_features.c
+  - src/common/error.c
+  - src/common/utilities.c
+  - src/decode/decode.c
+  repository_tree:
+    status: captured
+    sha: ec5ca185c8e2cb0f947c1262a4ec09ea1e06da76
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Additional implementation of BIKE (Bit Flipping Key Encapsulation) ------------------------------------------------------------------
+  why_used: Additional implementation of BIKE (Bit Flipping Key Encapsulation)
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - CMake
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/common/cpu_features.c,
+    src/common/error.c, src/common/utilities.c, src/decode/decode.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/bike-kem/blob/master/README.md
+  path: README.md
+  blob_sha: ffa0c6deec14eed8e20b824427039a1017cc6f01
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: d68c729fc45000a7ea1e4ffefe20a51e5cb88e60
+  retrieved: true
+- type: manifest
+  path: src/CMakeLists.txt
+  blob_sha: c9f68d009f3362d1dcfd2f825b15ccd96df96723
+  retrieved: true
+- type: manifest
+  path: tests/CMakeLists.txt
+  blob_sha: 2b80ccdd30a4b9cceeb074092f504f89eedf111b
+  retrieved: true
+- type: manifest
+  path: src/common/CMakeLists.txt
+  blob_sha: 39423183bf810a49ff34d30a8b50a8ee7238f4d8
+  retrieved: true
+- type: manifest
+  path: src/decode/CMakeLists.txt
+  blob_sha: d252ca659c42d2fb662a487cc27e4b2706265137
+  retrieved: true
+- type: manifest
+  path: src/gf2x/CMakeLists.txt
+  blob_sha: 388626f6cb31fe16d960a4fb4991412d035a8f19
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 198734
+    CMake: 11330
+    Shell: 6614
+- type: Git tree
+  status: captured
+  sha: ec5ca185c8e2cb0f947c1262a4ec09ea1e06da76
+  truncated: false
+- type: source_file
+  path: src/common/cpu_features.c
+  blob_sha: e2c5b0ea4248b0d59cbe4e08bf12dae4af466162
+  retrieved: true
+- type: source_file
+  path: src/common/error.c
+  blob_sha: 9f779b7df9fd3c16f2d9db2f5c14c72c50dfbe3a
+  retrieved: true
+- type: source_file
+  path: src/common/utilities.c
+  blob_sha: c3785116542e5d10c1b5d2c1bf5ba3bd74407322
+  retrieved: true
+- type: source_file
+  path: src/decode/decode.c
+  blob_sha: bff63141ea7bc1432a688bb4486a07eba96ff9d6
+  retrieved: true

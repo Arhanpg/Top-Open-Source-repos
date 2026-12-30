@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:42:27+00:00'
+evidence_fingerprint: 3b0fc70d0bebc137ad63539d3f7f1f4e3455b68c99d951ae264c97a607bfbd00
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/pipelines-cpp
+  repository_id: 494548367
+  url: https://github.com/MicrosoftDocs/pipelines-cpp
+  description: Sample C++ app for Azure Pipelines docs
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-05-20T17:20:35Z'
+  stars: 2
+  readme_url: https://github.com/MicrosoftDocs/pipelines-cpp/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 50ad99183e81faa94727cdccc9ad7b7243ec6614
+  manifest_paths: []
+  source_files_inspected:
+  - cpp-sample/cppsample.cpp
+  - cpp-sample/stdafx.cpp
+  - cpp-sample/stdafx.h
+  - cpp-sample/targetver.h
+  repository_tree:
+    status: captured
+    sha: d2cee0a934b4f802875ef2767c70e526b37bb831
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.opensource.microsoft.com.
+  why_used: Sample C++ app for Azure Pipelines docs
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - C++
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cpp-sample/cppsample.cpp,
+    cpp-sample/stdafx.cpp, cpp-sample/stdafx.h, cpp-sample/targetver.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/pipelines-cpp/blob/main/README.md
+  path: README.md
+  blob_sha: 50ad99183e81faa94727cdccc9ad7b7243ec6614
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 611
+    C++: 424
+- type: Git tree
+  status: captured
+  sha: d2cee0a934b4f802875ef2767c70e526b37bb831
+  truncated: false
+- type: source_file
+  path: cpp-sample/cppsample.cpp
+  blob_sha: a899783a38b7df8efd2a4131d9e384a4447b3658
+  retrieved: true
+- type: source_file
+  path: cpp-sample/stdafx.cpp
+  blob_sha: bd27597c6f9b14fe95addff6cbb9b3fe762f9528
+  retrieved: true
+- type: source_file
+  path: cpp-sample/stdafx.h
+  blob_sha: b005a839def24829d348825ce6303a5538707527
+  retrieved: true
+- type: source_file
+  path: cpp-sample/targetver.h
+  blob_sha: 87c0086de751bac3d47208b77d76b82d78f26702
+  retrieved: true

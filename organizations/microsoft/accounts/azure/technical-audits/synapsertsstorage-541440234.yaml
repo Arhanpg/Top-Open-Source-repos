@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:52:19+00:00'
+evidence_fingerprint: e9e9cacf387675b5707a28b650b4fece11a450fb22bdc58d276afd462190cc91
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/SynapseRTSStorage
+  repository_id: 541440234
+  url: https://github.com/Azure/SynapseRTSStorage
+  description: Synapse Real Time sync based on Storage Trigger
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-03-28T16:41:11Z'
+  stars: 0
+  readme_url: https://github.com/Azure/SynapseRTSStorage/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 62d3b797b1be1179021c3afa4b269e63b74ec1e5
+  manifest_paths: []
+  source_files_inspected:
+  - Logging/IAppLogger.cs
+  - Logging/LogAdapter.cs
+  - MongoDBChangeStream/MongoDBChangeStreamService.cs
+  - Program.cs
+  repository_tree:
+    status: captured
+    sha: 5e73697e95d1b823bb1c6fd433b059fcbd625071
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Synapse Real Time sync based on Storage Trigger
+  why_used: Synapse Real Time sync based on Storage Trigger
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Logging/IAppLogger.cs,
+    Logging/LogAdapter.cs, MongoDBChangeStream/MongoDBChangeStreamService.cs, Program.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/SynapseRTSStorage/blob/main/README.md
+  path: README.md
+  blob_sha: 62d3b797b1be1179021c3afa4b269e63b74ec1e5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 12551
+- type: Git tree
+  status: captured
+  sha: 5e73697e95d1b823bb1c6fd433b059fcbd625071
+  truncated: false
+- type: source_file
+  path: Logging/IAppLogger.cs
+  blob_sha: 2e145241fc3a2f878b950621532c8534597c04cb
+  retrieved: true
+- type: source_file
+  path: Logging/LogAdapter.cs
+  blob_sha: 7ff218d78b8b45b9e5718ad82a794af628c056f9
+  retrieved: true
+- type: source_file
+  path: MongoDBChangeStream/MongoDBChangeStreamService.cs
+  blob_sha: bdf12fc5d8a8da26759b99fcb78db2b222d53d09
+  retrieved: true
+- type: source_file
+  path: Program.cs
+  blob_sha: a962f71d68f0d46a7710a484b85fb013c64a1d15
+  retrieved: true

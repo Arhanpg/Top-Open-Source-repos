@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:47:15+00:00'
+evidence_fingerprint: afe90be1e024d5386eeade2da474275ba8d1ccb716b3ea51290f2caae00bd4bd
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/codesearch
+  repository_id: 33135307
+  url: https://github.com/google/codesearch
+  description: Fast, indexed regexp search over large file trees
+  default_branch: master
+  license_spdx: BSD-3-Clause
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-30T19:49:57Z'
+  stars: 4035
+  readme_url: https://github.com/google/codesearch/blob/master/README
+  readme_path: README
+  readme_sha: 65e41410e014e6081a5ebb35fc74af93164819b3
+  manifest_paths:
+  - go.mod
+  source_files_inspected:
+  - cmd/cgrep/cgrep.go
+  - cmd/cindex/cindex.go
+  - cmd/csearch/csearch.go
+  - cmd/csweb/_static/viewer.js
+  repository_tree:
+    status: captured
+    sha: 0fe8afdb302e25b0488d81a1a518b788ed3baa4e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Code Search is a tool for indexing and then performing regular expression searches over large bodies
+    of source code. It is a set of command-line programs written in Go.
+  why_used: Fast, indexed regexp search over large file trees
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - JavaScript
+    - CSS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/cgrep/cgrep.go,
+    cmd/cindex/cindex.go, cmd/csearch/csearch.go, cmd/csweb/_static/viewer.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/codesearch/blob/master/README
+  path: README
+  blob_sha: 65e41410e014e6081a5ebb35fc74af93164819b3
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: dc2e7d2dcabfc2f8d92bc054d49f9bf204655131
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 148063
+    Shell: 1397
+    JavaScript: 173
+    CSS: 72
+- type: Git tree
+  status: captured
+  sha: 0fe8afdb302e25b0488d81a1a518b788ed3baa4e
+  truncated: false
+- type: source_file
+  path: cmd/cgrep/cgrep.go
+  blob_sha: 5e7404face15ee20f69dc4f4493f376eeaf5a21a
+  retrieved: true
+- type: source_file
+  path: cmd/cindex/cindex.go
+  blob_sha: d82bf6c5b7c5618820b993777528ca4c3c396a36
+  retrieved: true
+- type: source_file
+  path: cmd/csearch/csearch.go
+  blob_sha: 58af5b89fe80467578fc95f43f2d1d018fd90a12
+  retrieved: true
+- type: source_file
+  path: cmd/csweb/_static/viewer.js
+  blob_sha: 4df205001fc8203f74e1c90e2481d015220e4dcb
+  retrieved: true

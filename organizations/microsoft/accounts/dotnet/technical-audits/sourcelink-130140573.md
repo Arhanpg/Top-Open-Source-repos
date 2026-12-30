@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T00:45:06+00:00
+- Generated: 2026-12-30T09:39:15+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: .devcontainer/Dockerfile
 - Sampled source files: src/Common/AzureDevOps/AzureDevOpsUrlParser.cs, src/Common/GitProvider/GetSourceLinkUrlGitTask.cs, src/Common/GitProvider/TranslateRepositoryUrlGitTask.cs, src/Common/Utilities/GitUtilities.cs
 - Git tree state: captured
-- Evidence fingerprint: db56fbcad94594385141c3527a4a3803391ad9b255e47209716593d8cc43d4ba
+- Evidence fingerprint: a887d79f4a483bee13687cd2f3b17ef6c8385c635263afb68b20ef3349a4a3be
 
 ## Unverified / unknown
 

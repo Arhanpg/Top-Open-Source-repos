@@ -1,0 +1,143 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T10:02:23+00:00'
+evidence_fingerprint: 20f1f61a09631329c2a8b8b180e80fbc48b16b50bd6cba1cafbbcb6d8e61fd48
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/chaos-machine
+  repository_id: 946146729
+  url: https://github.com/awslabs/chaos-machine
+  description: Chaos Machine is a complete chaos engineering workflow that enables customers to run controlled chaos
+    experiments with the AWS Fault Injection Service and test hypotheses related to system behavior using metrics
+    and alarms from CloudWatch and Prometheus.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-10-15T23:13:08Z'
+  stars: 11
+  readme_url: https://github.com/awslabs/chaos-machine/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e8ecb301c47822b9c3fd3050b75ad2cee7ce8d08
+  manifest_paths:
+  - Makefile
+  - requirements.txt
+  - examples/tests/requirements.txt
+  - lambda/layer/requirements.txt
+  - examples/experiments/ec2-cpu-stress/requirements.txt
+  source_files_inspected:
+  - lambda/continue_execution.py
+  - lambda/evaluate_hypothesis.py
+  - lambda/start_experiment.py
+  - lambda/steady_state.py
+  repository_tree:
+    status: captured
+    sha: 70031196d84b08b35b93b169a9fba04d84d101d0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Chaos Machine is a complete chaos engineering workflow that enables customers to run controlled chaos
+    experiments and test hypotheses related to system behavior. Chaos Machine uses metric and alarm data from both
+    Amazon CloudWatch and Prometheus as inputs to evaluate system behavior before, during, and after the experiment.
+    The Chaos Machine provides a simple, consistent way to organize and execute chaos experiments, and is appropriate
+    to use for both building and conducting ad-hoc experiments or integrating into more sophisticated automation
+    pipelines. Chaos Machine can use AWS Fault Injection Service (FIS) or AWS Systems Manager (SSM) to run controlled
+    experiments, and AWS Step Functions and AWS Lambda for orchestration and execution.
+  why_used: Chaos Machine is a complete chaos engineering workflow that enables customers to run controlled chaos
+    experiments with the AWS Fault Injection Service and test hypotheses related to system behavior using metrics
+    and alarms from CloudWatch and Prometheus.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HCL
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - flask
+    - jsonschema
+    - pre-commit
+    - psutil
+    - pytest
+    - pytest-xdist
+    - requests
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lambda/continue_execution.py,
+    lambda/evaluate_hypothesis.py, lambda/start_experiment.py, lambda/steady_state.py'
+  setup_and_usage:
+  - 'Usage: * Review the architecture diagram above to understand how the Chaos Machine works, then see the examples
+    directory for working examples to reference. I recommend copying an example to a separate deployment directory
+    outside of the project repo.'
+  - 'Usage: * Create the chaos-machine Lambda layer before deploying the stack. This layer also includes the JSON
+    schema for validation, so the layer must be updated whenever the schema is updated. This must be done from the
+    project directory and requires Python 3.11 is available on the local machine.'
+  - 'Usage: * Deploy the stack from the deployment directory.'
+  - 'Usage: region = local.region'
+  - 'Usage: module "chaos-machine" {'
+  - 'Usage: source = "/home/ec2-user/repos/chaos-machine"'
+  - 'Usage: create_iam_roles = true'
+  - 'Usage: project_env = local.project_env'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/chaos-machine/blob/main/README.md
+  path: README.md
+  blob_sha: e8ecb301c47822b9c3fd3050b75ad2cee7ce8d08
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: d317bdffc1381b046563249076e8e9bd2cfbd453
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 416634f5288f7f60a9b9f68eb63afd0bed3443a2
+  retrieved: true
+- type: manifest
+  path: examples/tests/requirements.txt
+  blob_sha: c501d5ffce667630348d4ae92364c8d9ec0986e0
+  retrieved: true
+- type: manifest
+  path: lambda/layer/requirements.txt
+  blob_sha: d89304b1a89d0f441beaefdc5ae5de22c95f06a2
+  retrieved: true
+- type: manifest
+  path: examples/experiments/ec2-cpu-stress/requirements.txt
+  blob_sha: dbb5635091c757e7806946b368843ac20b4eb2c4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 25338
+    HCL: 17325
+    Makefile: 1607
+- type: Git tree
+  status: captured
+  sha: 70031196d84b08b35b93b169a9fba04d84d101d0
+  truncated: false
+- type: source_file
+  path: lambda/continue_execution.py
+  blob_sha: 81f93451eef4e5e45ac8733b0fc450e399d59e7a
+  retrieved: true
+- type: source_file
+  path: lambda/evaluate_hypothesis.py
+  blob_sha: ec3301de1c42f04a4012cf897c8c776bb1ac66a7
+  retrieved: true
+- type: source_file
+  path: lambda/start_experiment.py
+  blob_sha: 043739fc729a1cdcfb95dae42a66d8d35d3d05ca
+  retrieved: true
+- type: source_file
+  path: lambda/steady_state.py
+  blob_sha: 10b0c6430fc9c85609306f3ab0f55112208dd7bd
+  retrieved: true

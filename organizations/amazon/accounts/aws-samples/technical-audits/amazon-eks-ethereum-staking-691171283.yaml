@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:46:11+00:00'
+evidence_fingerprint: 2fb5c4a1367d28573d11bf3ffcbd64b89550103b9dadc993c53a1f8bc4a7281d
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-eks-ethereum-staking
+  repository_id: 691171283
+  url: https://github.com/aws-samples/amazon-eks-ethereum-staking
+  description: Ethereum staking solution with Amazon EKS and Amazon Managed Prometheus and Grafana
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-09-21T18:35:45Z'
+  stars: 18
+  readme_url: https://github.com/aws-samples/amazon-eks-ethereum-staking/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7e1053b27e1eaa39ee46f5bf3b628926a666f28a
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - bin/app.ts
+  - lib/custom-resources/eksloggingOnEvent.py
+  - lib/eks.ts
+  - lib/k8s-baseline.ts
+  repository_tree:
+    status: captured
+    sha: 74da41c18022de25e479ba15062d87db448c79cd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains a CDK template for deploying an Ethereum execution client, such as Geth or Erigon,
+    and an Ethereum consensus client, such as Lighthouse or Prysm, on an EKS cluster across a configurable set of
+    Availability Zones. This repository also demonstrates how to deploy a Prometheus metrics server and provision
+    a Grafana dashboard with Amazon Managed Service for Grafana.
+  why_used: Ethereum staking solution with Amazon EKS and Amazon Managed Prometheus and Grafana
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/lambda-layer-kubectl-v25'
+    - '@types/js-yaml'
+    - '@types/node'
+    - '@types/prettier'
+    - '@typescript-eslint/eslint-plugin'
+    - aws-cdk-lib
+    - cdk-nag
+    - cdk8s-plus-25
+    - constructs
+    - eslint
+    - eslint-config-prettier
+    - js-yaml
+    - prettier
+    - ts-node
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bin/app.ts, lib/custom-resources/eksloggingOnEvent.py,
+    lib/eks.ts, lib/k8s-baseline.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-eks-ethereum-staking/blob/main/README.md
+  path: README.md
+  blob_sha: 7e1053b27e1eaa39ee46f5bf3b628926a666f28a
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 2fc874a6f5eab2883ec14d8f34b29732a481e4f5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 48648
+    Python: 4919
+    JavaScript: 3070
+- type: Git tree
+  status: captured
+  sha: 74da41c18022de25e479ba15062d87db448c79cd
+  truncated: false
+- type: source_file
+  path: bin/app.ts
+  blob_sha: 8d9e708769879de59cec30bcf7a93b7e0e37a9d0
+  retrieved: true
+- type: source_file
+  path: lib/custom-resources/eksloggingOnEvent.py
+  blob_sha: 4ec50f0784b90c3c29c0dbc956f00e286c27b1ff
+  retrieved: true
+- type: source_file
+  path: lib/eks.ts
+  blob_sha: 0bc2c22ee82add03ca5564b64d08b0a1bf6e15a5
+  retrieved: true
+- type: source_file
+  path: lib/k8s-baseline.ts
+  blob_sha: 9bdbfd28afbb1db01661139edf1afbcebfacaf4d
+  retrieved: true

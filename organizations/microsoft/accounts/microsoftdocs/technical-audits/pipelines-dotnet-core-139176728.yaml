@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:43:55+00:00'
+evidence_fingerprint: 462b0e1a025e0571e71bbe4dc73ccdfafb9d71f058f3b45d88b9f6eb00553305
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/pipelines-dotnet-core
+  repository_id: 139176728
+  url: https://github.com/MicrosoftDocs/pipelines-dotnet-core
+  description: A simple ASP.NET Core MVC app for Azure Pipelines docs
+  default_branch: master
+  license_spdx: CC-BY-4.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-08-16T15:15:22Z'
+  stars: 285
+  readme_url: https://github.com/MicrosoftDocs/pipelines-dotnet-core/blob/master/README.md
+  readme_path: README.md
+  readme_sha: dff610f8cec52da1c867140ed644bfc03e0c428e
+  manifest_paths: []
+  source_files_inspected:
+  - wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+  - wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js
+  - Controllers/HomeController.cs
+  - Models/ErrorViewModel.cs
+  repository_tree:
+    status: captured
+    sha: 4e3bb2dc8babad7f2e63cb1906c12c59e63c83c8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: For information on how to set up a pipeline for this repository, see Create your first pipeline. For
+    more information on building .NET Core applications, see .NET Core.
+  why_used: A simple ASP.NET Core MVC app for Azure Pipelines docs
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - C#
+    - CSS
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js,
+    wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js, Controllers/HomeController.cs,
+    Models/ErrorViewModel.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/pipelines-dotnet-core/blob/master/README.md
+  path: README.md
+  blob_sha: dff610f8cec52da1c867140ed644bfc03e0c428e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 7272
+    C#: 3741
+    CSS: 1107
+    JavaScript: 226
+- type: Git tree
+  status: captured
+  sha: 4e3bb2dc8babad7f2e63cb1906c12c59e63c83c8
+  truncated: false
+- type: source_file
+  path: wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+  blob_sha: 73f5298394483947e1ce966c01630a32de962f4b
+  retrieved: true
+- type: source_file
+  path: wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js
+  blob_sha: 57e8b2e475d66846218245e26c6b7d2744d14c72
+  retrieved: true
+- type: source_file
+  path: Controllers/HomeController.cs
+  blob_sha: 0ef4499431759a2349d82a828444a09e5d4a4af6
+  retrieved: true
+- type: source_file
+  path: Models/ErrorViewModel.cs
+  blob_sha: d62fe00466775c7f76312cfbf0bd9cb29838b3b3
+  retrieved: true

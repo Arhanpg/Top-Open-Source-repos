@@ -1,0 +1,204 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T10:01:02+00:00'
+evidence_fingerprint: e68d9400fa4f9985606d3e27296b56af05844a9ee8cc0e9857d520a461b93286
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/cfn-ecr-aws-soci-index-builder
+  repository_id: 588304437
+  url: https://github.com/awslabs/cfn-ecr-aws-soci-index-builder
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-12T21:36:04Z'
+  stars: 39
+  readme_url: https://github.com/awslabs/cfn-ecr-aws-soci-index-builder/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0601a5f40b1faef240a602865f1e9312549a93f4
+  manifest_paths:
+  - functions/source/soci-index-generator-lambda/Dockerfile
+  - functions/source/soci-index-generator-lambda/go.mod
+  - functions/source/soci-index-generator-lambda/Makefile
+  - functions/source/soci-index-generator-lambda/vendor/go.opencensus.io/Makefile
+  - functions/source/soci-index-generator-lambda/vendor/go.etcd.io/bbolt/Makefile
+  - functions/source/soci-index-generator-lambda/vendor/go.opentelemetry.io/otel/Makefile
+  source_files_inspected:
+  - dependency-licenses.sh
+  - functions/source/ecr-image-action-event-filtering/ecr_image_action_event_filtering_lambda_function.py
+  - functions/source/soci-index-generator-lambda/events/ecr_image_action.go
+  - functions/source/soci-index-generator-lambda/handler.go
+  repository_tree:
+    status: captured
+    sha: ef7ccc2b9ef9fadb85a1ae9eeef718598f305a7a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This AWS solution automates the generation of Seekable OCI (SOCI) index artifacts and stores them in
+    Amazon ECR. It provides an easy way for customers to try SOCI technology to lazily load container images.
+  why_used: This AWS solution automates the generation of Seekable OCI (SOCI) index artifacts and stores them in
+    Amazon ECR. It provides an easy way for customers to try SOCI technology to lazily load container images.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Python
+    - Shell
+    - Makefile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - cyphar.com/go-pathrs
+    - github.com/AdaLogics/go-fuzz-headers
+    - github.com/AdamKorcz/go-118-fuzz-build
+    - github.com/Microsoft/go-winio
+    - github.com/Microsoft/hcsshim
+    - github.com/aws/aws-lambda-go
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/v4a
+    - github.com/aws/aws-sdk-go-v2/service/ecr
+    - github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/signin
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/ssooidc
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/smithy-go
+    - github.com/awslabs/soci-snapshotter
+    - github.com/cespare/xxhash/v2
+    - github.com/containerd/cgroups
+    - github.com/containerd/containerd
+    - github.com/containerd/containerd/api
+    - github.com/containerd/continuity
+    - github.com/containerd/errdefs
+    - github.com/containerd/fifo
+    - github.com/containerd/log
+    - github.com/containerd/platforms
+    - github.com/containerd/ttrpc
+    - github.com/containerd/typeurl/v2
+    - github.com/cyphar/filepath-securejoin
+    - github.com/distribution/reference
+    - github.com/docker/go-events
+    - github.com/felixge/httpsnoop
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/gogo/protobuf
+    - github.com/golang/groupcache
+    - github.com/google/flatbuffers
+    - github.com/google/go-cmp
+    - github.com/google/uuid
+    - github.com/klauspost/compress
+    - github.com/mattn/go-colorable
+    - github.com/mattn/go-isatty
+    - github.com/moby/locker
+    - github.com/moby/sys/mountinfo
+    - github.com/moby/sys/sequential
+    - github.com/moby/sys/signal
+    - github.com/moby/sys/user
+    - github.com/moby/sys/userns
+    - github.com/opencontainers/go-digest
+    - github.com/opencontainers/image-spec
+    - github.com/opencontainers/runtime-spec
+    - github.com/opencontainers/selinux
+    - github.com/pelletier/go-toml/v2
+    - github.com/pkg/errors
+    - github.com/rs/xid
+    - github.com/rs/zerolog
+    - github.com/sirupsen/logrus
+    - go.etcd.io/bbolt
+    - go.opencensus.io
+    - go.opentelemetry.io/auto/sdk
+    - go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/trace
+    - golang.org/x/net
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/text
+    - google.golang.org/genproto
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - oras.land/oras-go/v2
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dependency-licenses.sh,
+    functions/source/ecr-image-action-event-filtering/ecr_image_action_event_filtering_lambda_function.py, functions/source/soci-index-generator-lambda/events/ecr_image_action.go,
+    functions/source/soci-index-generator-lambda/handler.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/cfn-ecr-aws-soci-index-builder/blob/main/README.md
+  path: README.md
+  blob_sha: 0601a5f40b1faef240a602865f1e9312549a93f4
+  retrieved: true
+- type: manifest
+  path: functions/source/soci-index-generator-lambda/Dockerfile
+  blob_sha: 292db540950a6c9051617d14e9b81c3af8d4f801
+  retrieved: true
+- type: manifest
+  path: functions/source/soci-index-generator-lambda/go.mod
+  blob_sha: 14b3422420c28fb962500ef8d7faf0a030f2d2f9
+  retrieved: true
+- type: manifest
+  path: functions/source/soci-index-generator-lambda/Makefile
+  blob_sha: 60c0bed44d56ac168765dabea7514ba93ff3a0c8
+  retrieved: true
+- type: manifest
+  path: functions/source/soci-index-generator-lambda/vendor/go.opencensus.io/Makefile
+  blob_sha: d896edc996813d748604643f271b0bf0291ed2ce
+  retrieved: true
+- type: manifest
+  path: functions/source/soci-index-generator-lambda/vendor/go.etcd.io/bbolt/Makefile
+  blob_sha: f5a6703a0bb32ca2ddbfa71038c7bbb2a1bee64a
+  retrieved: true
+- type: manifest
+  path: functions/source/soci-index-generator-lambda/vendor/go.opentelemetry.io/otel/Makefile
+  blob_sha: fc4befb227ca1992484dd7c8d459128068540913
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 33544
+    Python: 6154
+    Shell: 1981
+    Makefile: 608
+    Dockerfile: 317
+- type: Git tree
+  status: captured
+  sha: ef7ccc2b9ef9fadb85a1ae9eeef718598f305a7a
+  truncated: false
+- type: source_file
+  path: dependency-licenses.sh
+  blob_sha: d134ec0b0b8ecf5c6f19f2eb7c498123ac157392
+  retrieved: true
+- type: source_file
+  path: functions/source/ecr-image-action-event-filtering/ecr_image_action_event_filtering_lambda_function.py
+  blob_sha: 7d955a88948a4e4df8a71882ea6df0c609580487
+  retrieved: true
+- type: source_file
+  path: functions/source/soci-index-generator-lambda/events/ecr_image_action.go
+  blob_sha: 5d3aea144af9fa79c522c218a530e1c5134118ae
+  retrieved: true
+- type: source_file
+  path: functions/source/soci-index-generator-lambda/handler.go
+  blob_sha: 5804a0c327f4312b00e2cd7edcfcf6f673546e46
+  retrieved: true

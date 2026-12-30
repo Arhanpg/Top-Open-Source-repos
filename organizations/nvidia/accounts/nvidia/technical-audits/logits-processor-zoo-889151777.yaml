@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T10:04:14+00:00'
+evidence_fingerprint: 3e578e013b8a4412746e3e96f80062b5a000a8863983af728a77d5b99ca7d0ff
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/logits-processor-zoo
+  repository_id: 889151777
+  url: https://github.com/NVIDIA/logits-processor-zoo
+  description: A collection of LogitsProcessors to customize and enhance LLM behavior for specific tasks.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-16T14:13:40Z'
+  stars: 392
+  readme_url: https://github.com/NVIDIA/logits-processor-zoo/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6e04154f02628e62d81dee827359dd57e84a4ae6
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - logits_processor_zoo/transformers/__init__.py
+  - logits_processor_zoo/transformers/base.py
+  - logits_processor_zoo/transformers/cite_prompt.py
+  - logits_processor_zoo/transformers/generation_length.py
+  repository_tree:
+    status: captured
+    sha: 0d57dc8bc7dd0116d100e95d839dba5ad621a301
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Struggling to get LLMs to follow your instructions? LogitsProcessorZoo offers a zoo of tools to use LLMs
+    for specific tasks, beyond just grammar enforcement!
+  why_used: A collection of LogitsProcessors to customize and enhance LLM behavior for specific tasks.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - torch
+    - transformers
+    - vllm
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: logits_processor_zoo/transformers/__init__.py,
+    logits_processor_zoo/transformers/base.py, logits_processor_zoo/transformers/cite_prompt.py, logits_processor_zoo/transformers/generation_length.py'
+  setup_and_usage:
+  - 'Installation: pip install logits-processor-zoo'
+  - 'Usage: from logits_processor_zoo.vllm import GenLengthLogitsProcessor, CiteFromPromptLogitsProcessor, ForceLastPhraseLogitsProcessor'
+  - 'Usage: trust_remote_code=True,'
+  - 'Usage: tokenizer = model.get_tokenizer()'
+  - 'Usage: logits_processors = ['
+  - 'Usage: CiteFromPromptLogitsProcessor(tokenizer, boost_factor=2.0),'
+  - 'Usage: GenLengthLogitsProcessor(tokenizer, boost_factor=-0.2, p=1),'
+  - 'Usage: ForceLastPhraseLogitsProcessor("\n\nReferences:\n", tokenizer)'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/logits-processor-zoo/blob/main/README.md
+  path: README.md
+  blob_sha: 6e04154f02628e62d81dee827359dd57e84a4ae6
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 41b90029434de80c7269ec15d69ecacb0143d1e3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 108112
+- type: Git tree
+  status: captured
+  sha: 0d57dc8bc7dd0116d100e95d839dba5ad621a301
+  truncated: false
+- type: source_file
+  path: logits_processor_zoo/transformers/__init__.py
+  blob_sha: b6f51a3845dfd011ce4fce5c8db0208307e1c1b8
+  retrieved: true
+- type: source_file
+  path: logits_processor_zoo/transformers/base.py
+  blob_sha: 1bdddde63a1bf6aefb96602d4961b8c1db19936b
+  retrieved: true
+- type: source_file
+  path: logits_processor_zoo/transformers/cite_prompt.py
+  blob_sha: 59d746885651ad87d37b561b1fb6dc5458aad55d
+  retrieved: true
+- type: source_file
+  path: logits_processor_zoo/transformers/generation_length.py
+  blob_sha: b68fb948bf1b05df16e1084cced09dbc1948040e
+  retrieved: true

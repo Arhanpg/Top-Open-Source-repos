@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T00:56:42+00:00
+- Generated: 2026-12-30T09:50:27+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Gemfile
 - Sampled source files: lib/aws-record-rails.rb, lib/generators/aws_record/active_model.rb, lib/generators/aws_record/base.rb, lib/generators/aws_record/erb/erb_generator.rb
 - Git tree state: captured
-- Evidence fingerprint: 8066168c55dc003d086cd3b63827418bdfe3e6ceca0b2b32b512f63e7ef16db6
+- Evidence fingerprint: b0799c0b4be7ddaad017b833bf9e97cc55c0868c02f175fbab1575fffac99c80
 
 ## Unverified / unknown
 

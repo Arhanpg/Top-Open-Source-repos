@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:47:39+00:00'
+evidence_fingerprint: c1fa1b84a252fe2de96ca10c377d9e1cf5d9508593c1d6c3559051d3ab5854db
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-eks-example-for-stateful-java-service
+  repository_id: 329577374
+  url: https://github.com/aws-samples/amazon-eks-example-for-stateful-java-service
+  description: This repository aims to show how a stateful Java Service can be deployed on EKS
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-03-12T10:40:35Z'
+  stars: 15
+  readme_url: https://github.com/aws-samples/amazon-eks-example-for-stateful-java-service/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 956cf456f01e431bbd7237961b3388190bf6ba18
+  manifest_paths:
+  - Dockerfile
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/amazon/aws/ApplicationConfiguration.java
+  - src/main/java/com/amazon/aws/Config.java
+  - src/main/java/com/amazon/aws/controller/SessionController.java
+  - src/main/java/com/amazon/aws/SpringBootSessionApplication.java
+  repository_tree:
+    status: captured
+    sha: 277029b4cfa1502873146fe10fab1067cebd8f2d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository aims to show how a stateful Java Service can be deployed on EKS. To still being able
+    to scale the service Amazon ElastiCache is used to persist the state at a central place.
+  why_used: This repository aims to show how a stateful Java Service can be deployed on EKS
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Java
+    - HTML
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - Spring-Boot-Session-Example
+    - exec-maven-plugin
+    - lettuce-core
+    - spring-boot-configuration-processor
+    - spring-boot-maven-plugin
+    - spring-boot-starter-data-redis
+    - spring-boot-starter-parent
+    - spring-boot-starter-test
+    - spring-boot-starter-thymeleaf
+    - spring-boot-starter-web
+    - spring-session-core
+    - spring-session-data-redis
+    build_and_package_tools:
+    - Docker build configuration
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/amazon/aws/ApplicationConfiguration.java,
+    src/main/java/com/amazon/aws/Config.java, src/main/java/com/amazon/aws/controller/SessionController.java, src/main/java/com/amazon/aws/SpringBootSessionApplication.java'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-eks-example-for-stateful-java-service/blob/main/README.md
+  path: README.md
+  blob_sha: 956cf456f01e431bbd7237961b3388190bf6ba18
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 788134ffdac3d0f5a8653134dcf5f43582f43d86
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: a90845fe614c61b98a03afbb0f3e8dc105bddae6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 8187
+    Java: 4443
+    HTML: 739
+    Dockerfile: 554
+- type: Git tree
+  status: captured
+  sha: 277029b4cfa1502873146fe10fab1067cebd8f2d
+  truncated: false
+- type: source_file
+  path: src/main/java/com/amazon/aws/ApplicationConfiguration.java
+  blob_sha: 832eeebc02f415e962f3d4db80bc847ad1906daa
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazon/aws/Config.java
+  blob_sha: 8fcb7dda9ec47352301e5d1cbcee68c52bba4811
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazon/aws/controller/SessionController.java
+  blob_sha: 8ce100cede3b13e60b5c695af95c4b841136c238
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazon/aws/SpringBootSessionApplication.java
+  blob_sha: 3b67c81dd881f695fec5c7c8596e6f558a45b802
+  retrieved: true

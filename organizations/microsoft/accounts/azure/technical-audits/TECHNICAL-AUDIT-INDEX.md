@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-12-29T21:52:09+00:00
+Updated: 2026-12-30T10:05:24+00:00
 
 ## Status counts
 
-- evidence_only: 526
+- evidence_only: 544
 - insufficient_evidence: 4
 
 ## Repository dossiers
@@ -540,4 +540,22 @@ Updated: 2026-12-29T21:52:09+00:00
 | strata2018-121442242 | evidence_only | [strata2018-121442242.md](strata2018-121442242.md) | [strata2018-121442242.yaml](strata2018-121442242.yaml) |
 | swiftpm-azurecommunicationcalling-436390939 | evidence_only | [swiftpm-azurecommunicationcalling-436390939.md](swiftpm-azurecommunicationcalling-436390939.md) | [swiftpm-azurecommunicationcalling-436390939.yaml](swiftpm-azurecommunicationcalling-436390939.yaml) |
 | swiftpm-azurecommunicationchat-353810642 | evidence_only | [swiftpm-azurecommunicationchat-353810642.md](swiftpm-azurecommunicationchat-353810642.md) | [swiftpm-azurecommunicationchat-353810642.yaml](swiftpm-azurecommunicationchat-353810642.yaml) |
+| swiftpm-azurecommunicationcommon-354988482 | evidence_only | [swiftpm-azurecommunicationcommon-354988482.md](swiftpm-azurecommunicationcommon-354988482.md) | [swiftpm-azurecommunicationcommon-354988482.yaml](swiftpm-azurecommunicationcommon-354988482.yaml) |
+| swiftpm-azurecore-351587026 | evidence_only | [swiftpm-azurecore-351587026.md](swiftpm-azurecore-351587026.md) | [swiftpm-azurecore-351587026.yaml](swiftpm-azurecore-351587026.yaml) |
+| swiftpm-azuretemplate-367423333 | evidence_only | [swiftpm-azuretemplate-367423333.md](swiftpm-azuretemplate-367423333.md) | [swiftpm-azuretemplate-367423333.yaml](swiftpm-azuretemplate-367423333.yaml) |
 | swimdataingestion-469510325 | evidence_only | [swimdataingestion-469510325.md](swimdataingestion-469510325.md) | [swimdataingestion-469510325.yaml](swimdataingestion-469510325.yaml) |
+| synapse-365136862 | evidence_only | [synapse-365136862.md](synapse-365136862.md) | [synapse-365136862.yaml](synapse-365136862.yaml) |
+| synapse-lake-databases-synthetic-data-generator-497100394 | evidence_only | [synapse-lake-databases-synthetic-data-generator-497100394.md](synapse-lake-databases-synthetic-data-generator-497100394.md) | [synapse-lake-databases-synthetic-data-generator-497100394.yaml](synapse-lake-databases-synthetic-data-generator-497100394.yaml) |
+| synapse-workspace-deployment-350961958 | evidence_only | [synapse-workspace-deployment-350961958.md](synapse-workspace-deployment-350961958.md) | [synapse-workspace-deployment-350961958.yaml](synapse-workspace-deployment-350961958.yaml) |
+| synapseanalyticssecured-747879678 | evidence_only | [synapseanalyticssecured-747879678.md](synapseanalyticssecured-747879678.md) | [synapseanalyticssecured-747879678.yaml](synapseanalyticssecured-747879678.yaml) |
+| synapseenterprisecodebase-568650539 | evidence_only | [synapseenterprisecodebase-568650539.md](synapseenterprisecodebase-568650539.md) | [synapseenterprisecodebase-568650539.yaml](synapseenterprisecodebase-568650539.yaml) |
+| synapsertseventgrid-541428383 | evidence_only | [synapsertseventgrid-541428383.md](synapsertseventgrid-541428383.md) | [synapsertseventgrid-541428383.yaml](synapsertseventgrid-541428383.yaml) |
+| synapsertsstorage-541440234 | evidence_only | [synapsertsstorage-541440234.md](synapsertsstorage-541440234.md) | [synapsertsstorage-541440234.yaml](synapsertsstorage-541440234.yaml) |
+| template-runbook-using-managed-identity-to-access-azuread-439067778 | evidence_only | [template-runbook-using-managed-identity-to-access-azuread-439067778.md](template-runbook-using-managed-identity-to-access-azuread-439067778.md) | [template-runbook-using-managed-identity-to-access-azuread-439067778.yaml](template-runbook-using-managed-identity-to-access-azuread-439067778.yaml) |
+| terraformmoduletelemetryservice-669019696 | evidence_only | [terraformmoduletelemetryservice-669019696.md](terraformmoduletelemetryservice-669019696.md) | [terraformmoduletelemetryservice-669019696.yaml](terraformmoduletelemetryservice-669019696.yaml) |
+| test-drive-azure-synapse-with-a-1-click-poc-377914701 | evidence_only | [test-drive-azure-synapse-with-a-1-click-poc-377914701.md](test-drive-azure-synapse-with-a-1-click-poc-377914701.md) | [test-drive-azure-synapse-with-a-1-click-poc-377914701.yaml](test-drive-azure-synapse-with-a-1-click-poc-377914701.yaml) |
+| test-drive-synapse-link-for-cosmosdb-with-1-click-400583417 | evidence_only | [test-drive-synapse-link-for-cosmosdb-with-1-click-400583417.md](test-drive-synapse-link-for-cosmosdb-with-1-click-400583417.md) | [test-drive-synapse-link-for-cosmosdb-with-1-click-400583417.yaml](test-drive-synapse-link-for-cosmosdb-with-1-click-400583417.yaml) |
+| test-drive-synapse-link-for-dataverse-422721066 | evidence_only | [test-drive-synapse-link-for-dataverse-422721066.md](test-drive-synapse-link-for-dataverse-422721066.md) | [test-drive-synapse-link-for-dataverse-422721066.yaml](test-drive-synapse-link-for-dataverse-422721066.yaml) |
+| test-drive-synapse-link-for-sqldb-with-1-click-495576649 | evidence_only | [test-drive-synapse-link-for-sqldb-with-1-click-495576649.md](test-drive-synapse-link-for-sqldb-with-1-click-495576649.md) | [test-drive-synapse-link-for-sqldb-with-1-click-495576649.yaml](test-drive-synapse-link-for-sqldb-with-1-click-495576649.yaml) |
+| tf-automated-pipeline-demo-923853839 | evidence_only | [tf-automated-pipeline-demo-923853839.md](tf-automated-pipeline-demo-923853839.md) | [tf-automated-pipeline-demo-923853839.yaml](tf-automated-pipeline-demo-923853839.yaml) |
+| the-llm-latency-guidebook-optimizing-response-times-for-genai-applications-796537415 | evidence_only | [the-llm-latency-guidebook-optimizing-response-times-for-genai-applications-796537415.md](the-llm-latency-guidebook-optimizing-response-times-for-genai-applications-796537415.md) | [the-llm-latency-guidebook-optimizing-response-times-for-genai-applications-796537415.yaml](the-llm-latency-guidebook-optimizing-response-times-for-genai-applications-796537415.yaml) |

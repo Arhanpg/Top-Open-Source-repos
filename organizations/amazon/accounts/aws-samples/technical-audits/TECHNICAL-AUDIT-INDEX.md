@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-29T21:51:54+00:00
+Updated: 2026-12-30T10:05:15+00:00
 
 ## Status counts
 
-- evidence_only: 615
+- evidence_only: 634
 
 ## Repository dossiers
 
@@ -543,6 +543,25 @@ Updated: 2026-12-29T21:51:54+00:00
 | amazon-eks-cicd-codepipeline-java-microservices-569081715 | evidence_only | [amazon-eks-cicd-codepipeline-java-microservices-569081715.md](amazon-eks-cicd-codepipeline-java-microservices-569081715.md) | [amazon-eks-cicd-codepipeline-java-microservices-569081715.yaml](amazon-eks-cicd-codepipeline-java-microservices-569081715.yaml) |
 | amazon-eks-cluster-logging-remediation-272776143 | evidence_only | [amazon-eks-cluster-logging-remediation-272776143.md](amazon-eks-cluster-logging-remediation-272776143.md) | [amazon-eks-cluster-logging-remediation-272776143.yaml](amazon-eks-cluster-logging-remediation-272776143.yaml) |
 | amazon-eks-controlplane-config-util-306167096 | evidence_only | [amazon-eks-controlplane-config-util-306167096.md](amazon-eks-controlplane-config-util-306167096.md) | [amazon-eks-controlplane-config-util-306167096.yaml](amazon-eks-controlplane-config-util-306167096.yaml) |
+| amazon-eks-crossregion-dr-velero-753736233 | evidence_only | [amazon-eks-crossregion-dr-velero-753736233.md](amazon-eks-crossregion-dr-velero-753736233.md) | [amazon-eks-crossregion-dr-velero-753736233.yaml](amazon-eks-crossregion-dr-velero-753736233.yaml) |
+| amazon-eks-custom-amis-250590811 | evidence_only | [amazon-eks-custom-amis-250590811.md](amazon-eks-custom-amis-250590811.md) | [amazon-eks-custom-amis-250590811.yaml](amazon-eks-custom-amis-250590811.yaml) |
+| amazon-eks-custom-builds-829414045 | evidence_only | [amazon-eks-custom-builds-829414045.md](amazon-eks-custom-builds-829414045.md) | [amazon-eks-custom-builds-829414045.yaml](amazon-eks-custom-builds-829414045.yaml) |
+| amazon-eks-data-example-642918173 | evidence_only | [amazon-eks-data-example-642918173.md](amazon-eks-data-example-642918173.md) | [amazon-eks-data-example-642918173.yaml](amazon-eks-data-example-642918173.yaml) |
+| amazon-eks-drupal-265639786 | evidence_only | [amazon-eks-drupal-265639786.md](amazon-eks-drupal-265639786.md) | [amazon-eks-drupal-265639786.yaml](amazon-eks-drupal-265639786.yaml) |
+| amazon-eks-ethereum-staking-691171283 | evidence_only | [amazon-eks-ethereum-staking-691171283.md](amazon-eks-ethereum-staking-691171283.md) | [amazon-eks-ethereum-staking-691171283.yaml](amazon-eks-ethereum-staking-691171283.yaml) |
+| amazon-eks-example-for-stateful-java-service-329577374 | evidence_only | [amazon-eks-example-for-stateful-java-service-329577374.md](amazon-eks-example-for-stateful-java-service-329577374.md) | [amazon-eks-example-for-stateful-java-service-329577374.yaml](amazon-eks-example-for-stateful-java-service-329577374.yaml) |
+| amazon-eks-fluent-logging-examples-223262737 | evidence_only | [amazon-eks-fluent-logging-examples-223262737.md](amazon-eks-fluent-logging-examples-223262737.md) | [amazon-eks-fluent-logging-examples-223262737.yaml](amazon-eks-fluent-logging-examples-223262737.yaml) |
+| amazon-eks-fsx-for-netapp-ontap-469677103 | evidence_only | [amazon-eks-fsx-for-netapp-ontap-469677103.md](amazon-eks-fsx-for-netapp-ontap-469677103.md) | [amazon-eks-fsx-for-netapp-ontap-469677103.yaml](amazon-eks-fsx-for-netapp-ontap-469677103.yaml) |
+| amazon-eks-gmsa-217624998 | evidence_only | [amazon-eks-gmsa-217624998.md](amazon-eks-gmsa-217624998.md) | [amazon-eks-gmsa-217624998.yaml](amazon-eks-gmsa-217624998.yaml) |
+| amazon-eks-gmsa-admission-webhook-autoinstall-463207392 | evidence_only | [amazon-eks-gmsa-admission-webhook-autoinstall-463207392.md](amazon-eks-gmsa-admission-webhook-autoinstall-463207392.md) | [amazon-eks-gmsa-admission-webhook-autoinstall-463207392.yaml](amazon-eks-gmsa-admission-webhook-autoinstall-463207392.yaml) |
+| amazon-eks-inter-az-traffic-visibility-541097433 | evidence_only | [amazon-eks-inter-az-traffic-visibility-541097433.md](amazon-eks-inter-az-traffic-visibility-541097433.md) | [amazon-eks-inter-az-traffic-visibility-541097433.yaml](amazon-eks-inter-az-traffic-visibility-541097433.yaml) |
+| amazon-eks-istio-karpenter-711376956 | evidence_only | [amazon-eks-istio-karpenter-711376956.md](amazon-eks-istio-karpenter-711376956.md) | [amazon-eks-istio-karpenter-711376956.yaml](amazon-eks-istio-karpenter-711376956.yaml) |
+| amazon-eks-jenkins-terraform-224061909 | evidence_only | [amazon-eks-jenkins-terraform-224061909.md](amazon-eks-jenkins-terraform-224061909.md) | [amazon-eks-jenkins-terraform-224061909.yaml](amazon-eks-jenkins-terraform-224061909.yaml) |
+| amazon-eks-kubeflow-multitenancy-420021898 | evidence_only | [amazon-eks-kubeflow-multitenancy-420021898.md](amazon-eks-kubeflow-multitenancy-420021898.md) | [amazon-eks-kubeflow-multitenancy-420021898.yaml](amazon-eks-kubeflow-multitenancy-420021898.yaml) |
+| amazon-eks-kubernetes-api-aws-lambda-532699739 | evidence_only | [amazon-eks-kubernetes-api-aws-lambda-532699739.md](amazon-eks-kubernetes-api-aws-lambda-532699739.md) | [amazon-eks-kubernetes-api-aws-lambda-532699739.yaml](amazon-eks-kubernetes-api-aws-lambda-532699739.yaml) |
+| amazon-eks-litmus-chaos-630943044 | evidence_only | [amazon-eks-litmus-chaos-630943044.md](amazon-eks-litmus-chaos-630943044.md) | [amazon-eks-litmus-chaos-630943044.yaml](amazon-eks-litmus-chaos-630943044.yaml) |
+| amazon-eks-machine-learning-with-terraform-and-kubeflow-163337511 | evidence_only | [amazon-eks-machine-learning-with-terraform-and-kubeflow-163337511.md](amazon-eks-machine-learning-with-terraform-and-kubeflow-163337511.md) | [amazon-eks-machine-learning-with-terraform-and-kubeflow-163337511.yaml](amazon-eks-machine-learning-with-terraform-and-kubeflow-163337511.yaml) |
+| amazon-eks-multi-cluster-workshop-359883127 | evidence_only | [amazon-eks-multi-cluster-workshop-359883127.md](amazon-eks-multi-cluster-workshop-359883127.md) | [amazon-eks-multi-cluster-workshop-359883127.yaml](amazon-eks-multi-cluster-workshop-359883127.yaml) |
 | amazon-eks-pod-logs-to-cloudtrail-lake-801303781 | evidence_only | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md) | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml) |
 | amazon-prometheus-bedrock-agent-example-842113150 | evidence_only | [amazon-prometheus-bedrock-agent-example-842113150.md](amazon-prometheus-bedrock-agent-example-842113150.md) | [amazon-prometheus-bedrock-agent-example-842113150.yaml](amazon-prometheus-bedrock-agent-example-842113150.yaml) |
 | amazon-s3-cache-with-amazon-elasticache-redis-175710154 | evidence_only | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.md](amazon-s3-cache-with-amazon-elasticache-redis-175710154.md) | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml](amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml) |

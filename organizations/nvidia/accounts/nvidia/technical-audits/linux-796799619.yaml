@@ -1,0 +1,153 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T10:00:15+00:00'
+evidence_fingerprint: 00449bd08fc4ddaf50f7da1326c114104d640f8c36a4a722e1ff9cb01ac22ea5
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/linux
+  repository_id: 796799619
+  url: https://github.com/NVIDIA/linux
+  description: OpenBMC Linux kernel source tree
+  default_branch: develop-6.5
+  license_spdx: NOASSERTION
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-12-22T18:16:38Z'
+  stars: 13
+  readme_url: https://github.com/NVIDIA/linux/blob/develop-6.5/README
+  readme_path: README
+  readme_sha: 669ac7c32292798644b21dbb5a0dc657125f444d
+  manifest_paths:
+  - Makefile
+  - block/Makefile
+  - certs/Makefile
+  - crypto/Makefile
+  - Documentation/Makefile
+  - drivers/Makefile
+  source_files_inspected:
+  - drivers/bus/mhi/core/main.c
+  - drivers/net/ethernet/mellanox/mlx5/core/main.c
+  - arch/alpha/boot/main.c
+  - arch/powerpc/boot/main.c
+  repository_tree:
+    status: captured
+    sha: 565d2a9369aad766b93e59e55a88556fa7593a71
+    truncated: true
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Linux kernel ============
+  why_used: OpenBMC Linux kernel source tree
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Assembly
+    - Shell
+    - Makefile
+    - Python
+    - Perl
+    - Rust
+    - C++
+    - Roff
+    - SmPL
+    - Yacc
+    - Lex
+    - Awk
+    - UnrealScript
+    - Linker Script
+    - Gherkin
+    - M4
+    - MATLAB
+    - Clojure
+    - XS
+    - sed
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: drivers/bus/mhi/core/main.c,
+    drivers/net/ethernet/mellanox/mlx5/core/main.c, arch/alpha/boot/main.c, arch/powerpc/boot/main.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/linux/blob/develop-6.5/README
+  path: README
+  blob_sha: 669ac7c32292798644b21dbb5a0dc657125f444d
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 555cc34f473019f651b62ecf08511266167e710d
+  retrieved: true
+- type: manifest
+  path: block/Makefile
+  blob_sha: 46ada9dc8bbfe2ef6ab63e728635c30bdd25c725
+  retrieved: true
+- type: manifest
+  path: certs/Makefile
+  blob_sha: 799ad7b9e68a0f684794a472c77ffdd706eef292
+  retrieved: true
+- type: manifest
+  path: crypto/Makefile
+  blob_sha: 953a7e105e58c837d927d21a0358581e94f86857
+  retrieved: true
+- type: manifest
+  path: Documentation/Makefile
+  blob_sha: 023fa658a0a878f749be6ddc609c92246ebe6e92
+  retrieved: true
+- type: manifest
+  path: drivers/Makefile
+  blob_sha: 0442d0531951052922f814a8a514165b27b0495b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 1216808603
+    Assembly: 9793886
+    Shell: 4326070
+    Makefile: 2488267
+    Python: 2222730
+    Perl: 1244572
+    Rust: 612280
+    C++: 311504
+    Roff: 193387
+    SmPL: 158347
+    Yacc: 130462
+    Lex: 69669
+    Awk: 53326
+    UnrealScript: 17737
+    Linker Script: 9723
+    Gherkin: 9606
+    M4: 3329
+    MATLAB: 2482
+    Clojure: 2178
+    XS: 1239
+    sed: 379
+- type: Git tree
+  status: captured
+  sha: 565d2a9369aad766b93e59e55a88556fa7593a71
+  truncated: true
+- type: source_file
+  path: drivers/bus/mhi/core/main.c
+  blob_sha: 9a94b8d66f575d71a28e46c8e0bc3d248cc0598d
+  retrieved: true
+- type: source_file
+  path: drivers/net/ethernet/mellanox/mlx5/core/main.c
+  blob_sha: 72ae560a1c68459f91a309e8b2a1d4dbc65a2a5c
+  retrieved: true
+- type: source_file
+  path: arch/alpha/boot/main.c
+  blob_sha: 22a1cb0264afe6397ef2598c107f88280b979d63
+  retrieved: true
+- type: source_file
+  path: arch/powerpc/boot/main.c
+  blob_sha: cae31a6e8f029db10660dd45806036326d5fb47c
+  retrieved: true

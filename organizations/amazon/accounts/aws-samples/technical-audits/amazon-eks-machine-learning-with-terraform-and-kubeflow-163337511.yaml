@@ -1,0 +1,202 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T10:03:35+00:00'
+evidence_fingerprint: 6941d79fbda57a4207406be2720a12d7148e3c8a22ae21aab4e338dc007b2ffa
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-eks-machine-learning-with-terraform-and-kubeflow
+  repository_id: 163337511
+  url: https://github.com/aws-samples/amazon-eks-machine-learning-with-terraform-and-kubeflow
+  description: MLOps on Amazon EKS
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-22T03:59:52Z'
+  stars: 134
+  readme_url: https://github.com/aws-samples/amazon-eks-machine-learning-with-terraform-and-kubeflow/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ebd4a0b36a04f85791370622945d9ee03585c4b4
+  manifest_paths:
+  - containers/aws-samples-maskrcnn/Dockerfile
+  - containers/clm-serve/Dockerfile
+  - containers/megatron-deepspeed/Dockerfile
+  - containers/overture-api/Dockerfile
+  - containers/overture-api/requirements.txt
+  - containers/ray-pytorch-neuronx-vllm/Dockerfile
+  source_files_inspected:
+  - containers/overture-api/app/main.py
+  - tutorials/multi-model-gpu-sharing/src/colocation/kai/__main__.py
+  - containers/tritonserver-ray-vllm/resources/server.py
+  - containers/tritonserver-trtllm/resources/server.py
+  repository_tree:
+    status: captured
+    sha: e56926cc530794eefb3f41ec58c3940ce8698729
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project provides a **prototypical MLOps solution** on Amazon EKS using a modular, Helm-based approach.
+    It supports comprehensive ML workflows including distributed training, and inference serving. Comprehensive
+    support for agentic applications is under development.
+  why_used: MLOps on Amazon EKS
+  core_features:
+  - name: '**Modular Architecture**: Enable/disable MLOps components as needed (Airflow, Kubeflow, KServe, Kueue,
+      MLFlow, Slinky Slurm)'
+    description: '**Modular Architecture**: Enable/disable MLOps components as needed (Airflow, Kubeflow, KServe,
+      Kueue, MLFlow, Slinky Slurm)'
+    evidence:
+    - README.md#Key Features
+  - name: '**Helm-Based Pipelines**: Execute ML pipeline steps using Helm charts with YAML recipes'
+    description: '**Helm-Based Pipelines**: Execute ML pipeline steps using Helm charts with YAML recipes'
+    evidence:
+    - README.md#Key Features
+  - name: '**Multi-Accelerator Support**: Nvidia GPUs, AWS Trainium, AWS Inferentia with EFA'
+    description: '**Multi-Accelerator Support**: Nvidia GPUs, AWS Trainium, AWS Inferentia with EFA'
+    evidence:
+    - README.md#Key Features
+  - name: '**Distributed Training & Inference**: Multi-node training and inference with popular frameworks'
+    description: '**Distributed Training & Inference**: Multi-node training and inference with popular frameworks'
+    evidence:
+    - README.md#Key Features
+  - name: '**Shared Storage**: EFS and FSx for Lustre with automatic S3 backup'
+    description: '**Shared Storage**: EFS and FSx for Lustre with automatic S3 backup'
+    evidence:
+    - README.md#Key Features
+  - name: '**Auto-Scaling**: Karpenter for GPU/AI chips, Cluster Autoscaler for CPU'
+    description: '**Auto-Scaling**: Karpenter for GPU/AI chips, Cluster Autoscaler for CPU'
+    evidence:
+    - README.md#Key Features
+  - name: '**Service Mesh & Security**: Istio ingress gateway, cert-manager, OAuth2 authentication'
+    description: '**Service Mesh & Security**: Istio ingress gateway, cert-manager, OAuth2 authentication'
+    evidence:
+    - README.md#Key Features
+  - name: Once the stack status in CloudFormation console is CREATE_COMPLETE, find the ML Ops desktop instance launched
+      in your stack in the Amazon EC2 console, and conne
+    description: Once the stack status in CloudFormation console is CREATE_COMPLETE, find the ML Ops desktop instance
+      launched in your stack in the Amazon EC2 console, and connect to the instance using SSH as user ubuntu, using
+      your SSH key pair.
+    evidence:
+    - README.md#Via AWS Console or CLI with --capabilities CAPABILITY_NAMED_IAM
+  - name: 'When you connect using SSH, and you see the message "Cloud init in progress! Logs: /var/log/cloud-init-output.log",
+      disconnect and try later after about 15 minu'
+    description: 'When you connect using SSH, and you see the message "Cloud init in progress! Logs: /var/log/cloud-init-output.log",
+      disconnect and try later after about 15 minutes. The desktop installs the Amazon DCV server on first-time
+      startup, and reboots after the install is complete.'
+    evidence:
+    - README.md#Via AWS Console or CLI with --capabilities CAPABILITY_NAMED_IAM
+  - name: If you see the message ML Ops desktop is enabled!, run the command sudo passwd ubuntu to set a new password
+      for user ubuntu. Now you are ready to connect to the
+    description: If you see the message ML Ops desktop is enabled!, run the command sudo passwd ubuntu to set a
+      new password for user ubuntu. Now you are ready to connect to the desktop using the Amazon DCV client
+    evidence:
+    - README.md#Via AWS Console or CLI with --capabilities CAPABILITY_NAMED_IAM
+  - name: The build machine desktop uses EC2 user-data to initialize the desktop. Most *transient* failures in the
+      desktop initialization can be fixed by rebooting the de
+    description: The build machine desktop uses EC2 user-data to initialize the desktop. Most *transient* failures
+      in the desktop initialization can be fixed by rebooting the desktop.
+    evidence:
+    - README.md#Via AWS Console or CLI with --capabilities CAPABILITY_NAMED_IAM
+  technology_stack:
+    languages:
+    - Python
+    - HCL
+    - Shell
+    - Go Template
+    - Dockerfile
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies:
+    - duckdb
+    - fastapi
+    - pydantic
+    - uvicorn
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: containers/overture-api/app/main.py,
+    tutorials/multi-model-gpu-sharing/src/colocation/kai/__main__.py, containers/tritonserver-ray-vllm/resources/server.py,
+    containers/tritonserver-trtllm/resources/server.py'
+  setup_and_usage:
+  - 'Quick Start (Basic): The basic template automatically discovers the default VPC and its public subnets, creates
+    an S3 bucket for Terraform state and FSx data, deploys a complete EKS cluster, and uses AWS Systems Manager
+    (SSM) Session Manager instead of SSH key pairs.'
+  - 'Quick Start Setup: To cleanup quickstart setup, use following command:'
+  - 'Quick Start Setup: cd eks-cluster/terraform/aws-eks-cluster-and-nodegroup'
+  - 'Quick Start Setup: terraform destroy -var-file=basic.tfvars'
+  limitations:
+  - 'Example: ./eks-cluster/utils/s3-backend.sh my-mlops-bucket-12345 eks-ml-platform: ./eks-cluster/utils/s3-backend.sh'
+  - 'Kubeflow Platform (Optional): When enabled, includes:'
+  - 'Kubeflow Platform (Optional): - Kubeflow Tensorboard'
+  - 'Kubeflow Platform (Optional): - Kubeflow Central Dashboard (v1.9.2)'
+  - 'Kubeflow Platform (Optional): Access dashboard via port-forwarding:'
+  - 'Kubeflow Platform (Optional): sudo kubectl port-forward svc/istio-ingressgateway -n ingress 443:443'
+  - 'Kubeflow Platform (Optional): 127.0.0.1 istio-ingressgateway.ingress.svc.cluster.local'
+  - 'Kubeflow Platform (Optional): Login: user@example.com with static password from Terraform output'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-eks-machine-learning-with-terraform-and-kubeflow/blob/master/README.md
+  path: README.md
+  blob_sha: ebd4a0b36a04f85791370622945d9ee03585c4b4
+  retrieved: true
+- type: manifest
+  path: containers/aws-samples-maskrcnn/Dockerfile
+  blob_sha: 560cc89f1715a39e1c03a42fc19f3a86dadcf114
+  retrieved: true
+- type: manifest
+  path: containers/clm-serve/Dockerfile
+  blob_sha: d45fedd912355241c0e2ac2d512f7ca68509b83b
+  retrieved: true
+- type: manifest
+  path: containers/megatron-deepspeed/Dockerfile
+  blob_sha: a7f53059cffc627444c4b0dd6b61a461dd69c003
+  retrieved: true
+- type: manifest
+  path: containers/overture-api/Dockerfile
+  blob_sha: 39248b4c93a9c5d33ac6272d274043584ed24d1f
+  retrieved: true
+- type: manifest
+  path: containers/overture-api/requirements.txt
+  blob_sha: 66e017e00255575bb0cf50e6ad0ae2352b9bc920
+  retrieved: true
+- type: manifest
+  path: containers/ray-pytorch-neuronx-vllm/Dockerfile
+  blob_sha: ec39f3ce712f5760f1f1f967b49961a9a378045b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 2913786
+    HCL: 187343
+    Shell: 57596
+    Go Template: 46549
+    Dockerfile: 26482
+    Jupyter Notebook: 18463
+- type: Git tree
+  status: captured
+  sha: e56926cc530794eefb3f41ec58c3940ce8698729
+  truncated: false
+- type: source_file
+  path: containers/overture-api/app/main.py
+  blob_sha: 2c4646c6a9e17ac904aead6f98b62c26eefe118d
+  retrieved: true
+- type: source_file
+  path: tutorials/multi-model-gpu-sharing/src/colocation/kai/__main__.py
+  blob_sha: 6d33148670977bbad14e5997a68f8dfde1815bd0
+  retrieved: true
+- type: source_file
+  path: containers/tritonserver-ray-vllm/resources/server.py
+  blob_sha: 5ef6268e35f1c53cf67f7b354de030b277854c9e
+  retrieved: true
+- type: source_file
+  path: containers/tritonserver-trtllm/resources/server.py
+  blob_sha: f3ee15622d2564e4902f7cea64fa71a571bff64e
+  retrieved: true

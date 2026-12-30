@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T20:15:23+00:00
+- Generated: 2026-12-30T09:48:03+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: bui
 - Manifests: none
 - Sampled source files: build.sh, eng/common/build.sh, eng/common/cibuild.sh, eng/common/cross/build-android-rootfs.sh
 - Git tree state: captured
-- Evidence fingerprint: 530e5dec8637fe02e061e5b1387a5d0dc468eb19884e68b23b224ed9635b2328
+- Evidence fingerprint: d242752dab62f7661a0f39535b3fee6cb828338e4961d34eb96a8be9d146eb86
 
 ## Unverified / unknown
 

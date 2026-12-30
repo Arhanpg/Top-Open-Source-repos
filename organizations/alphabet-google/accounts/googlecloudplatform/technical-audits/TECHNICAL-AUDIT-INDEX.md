@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-29T21:52:17+00:00
+Updated: 2026-12-30T10:05:27+00:00
 
 ## Status counts
 
-- evidence_only: 531
+- evidence_only: 544
 - insufficient_evidence: 6
 
 ## Repository dossiers
@@ -531,6 +531,19 @@ Updated: 2026-12-29T21:52:17+00:00
 | datalab-samples-56084496 | evidence_only | [datalab-samples-56084496.md](datalab-samples-56084496.md) | [datalab-samples-56084496.yaml](datalab-samples-56084496.yaml) |
 | datalake-modernization-workshops-564641821 | evidence_only | [datalake-modernization-workshops-564641821.md](datalake-modernization-workshops-564641821.md) | [datalake-modernization-workshops-564641821.yaml](datalake-modernization-workshops-564641821.yaml) |
 | datanucleus-appengine-50848325 | evidence_only | [datanucleus-appengine-50848325.md](datanucleus-appengine-50848325.md) | [datanucleus-appengine-50848325.yaml](datanucleus-appengine-50848325.yaml) |
+| dataplex-catalog-transfer-tooling-928414506 | evidence_only | [dataplex-catalog-transfer-tooling-928414506.md](dataplex-catalog-transfer-tooling-928414506.md) | [dataplex-catalog-transfer-tooling-928414506.yaml](dataplex-catalog-transfer-tooling-928414506.yaml) |
+| dataplexutils-889617734 | evidence_only | [dataplexutils-889617734.md](dataplexutils-889617734.md) | [dataplexutils-889617734.yaml](dataplexutils-889617734.yaml) |
+| dataproc-connect-visualization-273218471 | evidence_only | [dataproc-connect-visualization-273218471.md](dataproc-connect-visualization-273218471.md) | [dataproc-connect-visualization-273218471.yaml](dataproc-connect-visualization-273218471.yaml) |
+| dataproc-metastore-toolkit-366916010 | evidence_only | [dataproc-metastore-toolkit-366916010.md](dataproc-metastore-toolkit-366916010.md) | [dataproc-metastore-toolkit-366916010.yaml](dataproc-metastore-toolkit-366916010.yaml) |
+| dataproc-plugin-1205216157 | evidence_only | [dataproc-plugin-1205216157.md](dataproc-plugin-1205216157.md) | [dataproc-plugin-1205216157.yaml](dataproc-plugin-1205216157.yaml) |
+| dataproc-pubsub-spark-streaming-132778090 | evidence_only | [dataproc-pubsub-spark-streaming-132778090.md](dataproc-pubsub-spark-streaming-132778090.md) | [dataproc-pubsub-spark-streaming-132778090.yaml](dataproc-pubsub-spark-streaming-132778090.yaml) |
+| dataproc-scala-examples-557402040 | evidence_only | [dataproc-scala-examples-557402040.md](dataproc-scala-examples-557402040.md) | [dataproc-scala-examples-557402040.yaml](dataproc-scala-examples-557402040.yaml) |
+| dataproc-templates-419112808 | evidence_only | [dataproc-templates-419112808.md](dataproc-templates-419112808.md) | [dataproc-templates-419112808.yaml](dataproc-templates-419112808.yaml) |
+| dataproc-trino-autoscaler-719859552 | evidence_only | [dataproc-trino-autoscaler-719859552.md](dataproc-trino-autoscaler-719859552.md) | [dataproc-trino-autoscaler-719859552.yaml](dataproc-trino-autoscaler-719859552.yaml) |
+| datashare-toolkit-206008476 | evidence_only | [datashare-toolkit-206008476.md](datashare-toolkit-206008476.md) | [datashare-toolkit-206008476.yaml](datashare-toolkit-206008476.yaml) |
+| datastore-ndb-python-37215291 | evidence_only | [datastore-ndb-python-37215291.md](datastore-ndb-python-37215291.md) | [datastore-ndb-python-37215291.yaml](datastore-ndb-python-37215291.yaml) |
+| datastream-bigquery-migration-toolkit-684998392 | evidence_only | [datastream-bigquery-migration-toolkit-684998392.md](datastream-bigquery-migration-toolkit-684998392.md) | [datastream-bigquery-migration-toolkit-684998392.yaml](datastream-bigquery-migration-toolkit-684998392.yaml) |
+| datastream-diagnostic-toolkit-556947153 | evidence_only | [datastream-diagnostic-toolkit-556947153.md](datastream-diagnostic-toolkit-556947153.md) | [datastream-diagnostic-toolkit-556947153.yaml](datastream-diagnostic-toolkit-556947153.yaml) |
 | diy-tools-238751362 | evidence_only | [diy-tools-238751362.md](diy-tools-238751362.md) | [diy-tools-238751362.yaml](diy-tools-238751362.yaml) |
 | ez-wsi-dicomweb-607867551 | evidence_only | [ez-wsi-dicomweb-607867551.md](ez-wsi-dicomweb-607867551.md) | [ez-wsi-dicomweb-607867551.yaml](ez-wsi-dicomweb-607867551.yaml) |
 | filestore-snapshot-scheduler-527922435 | evidence_only | [filestore-snapshot-scheduler-527922435.md](filestore-snapshot-scheduler-527922435.md) | [filestore-snapshot-scheduler-527922435.yaml](filestore-snapshot-scheduler-527922435.yaml) |

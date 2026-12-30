@@ -1,0 +1,149 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:51:24+00:00'
+evidence_fingerprint: 242c71c113b4ebda5a728c8035fb00fc7a5dff7c972f124a71a45ba08276e242
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/libnvidia-container
+  repository_id: 88311197
+  url: https://github.com/NVIDIA/libnvidia-container
+  description: NVIDIA container runtime library
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-14T20:49:18Z'
+  stars: 1142
+  readme_url: https://github.com/NVIDIA/libnvidia-container/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 08435ec7721de74b068ad8c1c6ff9bc0e4385409
+  manifest_paths:
+  - Makefile
+  - deployments/devel/Dockerfile
+  - deployments/devel/go.mod
+  - src/nvcgo/go.mod
+  - src/nvcgo/Makefile
+  - src/nvcgo/vendor/github.com/cilium/ebpf/Makefile
+  source_files_inspected:
+  - src/cli/main.c
+  - src/nvcgo/main.go
+  - src/cgroup.c
+  - src/cgroup.h
+  repository_tree:
+    status: captured
+    sha: 6f3dea1d244d140764edc74a7280d5c19e809e21
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository provides a library and a simple CLI utility to automatically configure GNU/Linux containers
+    leveraging NVIDIA hardware.\ The implementation relies on kernel primitives and is designed to be agnostic of
+    the container runtime.
+  why_used: NVIDIA container runtime library
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Makefile
+    - Shell
+    - Go
+    - RPC
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/cilium/ebpf
+    - github.com/davecgh/go-spew
+    - github.com/go-logr/logr
+    - github.com/golang/groupcache
+    - github.com/google/licenseclassifier/v2
+    - github.com/google/uuid
+    - github.com/inconshreveable/mousetrap
+    - github.com/opencontainers/runtime-spec
+    - github.com/otiai10/copy
+    - github.com/sergi/go-diff
+    - github.com/sirupsen/logrus
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - go.opencensus.io
+    - golang.org/x/mod
+    - golang.org/x/net
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/text
+    - golang.org/x/tools
+    - k8s.io/klog/v2
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/cli/main.c, src/nvcgo/main.go,
+    src/cgroup.c, src/cgroup.h'
+  setup_and_usage:
+  - 'Alternatively in order to customize the installation paths: DESTDIR=/path/to/root make install prefix=/usr'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/libnvidia-container/blob/main/README.md
+  path: README.md
+  blob_sha: 08435ec7721de74b068ad8c1c6ff9bc0e4385409
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 4631e11c4bdc9082b8ac16da46454c87ebdf6e4c
+  retrieved: true
+- type: manifest
+  path: deployments/devel/Dockerfile
+  blob_sha: 59d11069151b842be2402bcfc8d9f1e507c22f24
+  retrieved: true
+- type: manifest
+  path: deployments/devel/go.mod
+  blob_sha: a469e54b517432fc977cbcede9bf1e0b39d54545
+  retrieved: true
+- type: manifest
+  path: src/nvcgo/go.mod
+  blob_sha: ccdf01193c3f84b06704f7b4f5a52b0dff41ea52
+  retrieved: true
+- type: manifest
+  path: src/nvcgo/Makefile
+  blob_sha: d2e36673a8057dcf788d0453cc94d31491e26d6f
+  retrieved: true
+- type: manifest
+  path: src/nvcgo/vendor/github.com/cilium/ebpf/Makefile
+  blob_sha: d697871e699b482530ec26fff08a5e8a9459c8c6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 823837
+    Makefile: 31861
+    Shell: 27259
+    Go: 27199
+    RPC: 6189
+    Dockerfile: 788
+- type: Git tree
+  status: captured
+  sha: 6f3dea1d244d140764edc74a7280d5c19e809e21
+  truncated: false
+- type: source_file
+  path: src/cli/main.c
+  blob_sha: 9695d645c1d7324417548af9d15c52e00467f911
+  retrieved: true
+- type: source_file
+  path: src/nvcgo/main.go
+  blob_sha: ed43be8e2bb3740063cdcdfe609a8f5d7744baae
+  retrieved: true
+- type: source_file
+  path: src/cgroup.c
+  blob_sha: 1b8024d857784c3eb450e889feaecb42678d3ae8
+  retrieved: true
+- type: source_file
+  path: src/cgroup.h
+  blob_sha: 88c036e76b0892a15b4397ad9cc62ecd3e95bb8d
+  retrieved: true

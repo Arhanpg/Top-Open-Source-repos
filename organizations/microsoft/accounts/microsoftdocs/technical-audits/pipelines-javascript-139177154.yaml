@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:52:42+00:00'
+evidence_fingerprint: 56cfda6cf4211f0224d65102547b13fc73529e950c38b4a0308ff6534c4aec33
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/pipelines-javascript
+  repository_id: 139177154
+  url: https://github.com/MicrosoftDocs/pipelines-javascript
+  description: Sample NodeJS app for Azure Pipelines docs
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-01-31T09:36:48Z'
+  stars: 116
+  readme_url: https://github.com/MicrosoftDocs/pipelines-javascript/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c3e21fa949edaa34218a1acb2ec8b61cba033522
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - server.js
+  - gulpfile.js
+  repository_tree:
+    status: captured
+    sha: 2e156cc32bc59e6365968f72458cf800b1879a21
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: For information on how to set up a pipeline for this repository, see Create your first pipeline. For
+    more information on building JavaScript or NodeJS applications, see JavaScript.
+  why_used: Sample NodeJS app for Azure Pipelines docs
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - express
+    - gulp
+    - gulp-istanbul
+    - gulp-mocha
+    - mocha
+    - mocha-junit-reporter
+    - nyc
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: server.js, gulpfile.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/pipelines-javascript/blob/main/README.md
+  path: README.md
+  blob_sha: c3e21fa949edaa34218a1acb2ec8b61cba033522
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 8685003a47bb92d87f0958ff924c663750a3be21
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 1207
+- type: Git tree
+  status: captured
+  sha: 2e156cc32bc59e6365968f72458cf800b1879a21
+  truncated: false
+- type: source_file
+  path: server.js
+  blob_sha: 4f7ca137699e94cf8e2da5af1750ba2e339cb1bf
+  retrieved: true
+- type: source_file
+  path: gulpfile.js
+  blob_sha: 24ba96090e82d6b49825dbc2bb0ec31edecfa5ba
+  retrieved: true

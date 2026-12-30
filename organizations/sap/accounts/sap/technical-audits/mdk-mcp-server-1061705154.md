@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-23T20:11:40+00:00
+- Generated: 2026-12-30T09:50:03+00:00
 
 ## Project purpose
 
@@ -64,7 +64,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: package.json
 - Sampled source files: src/index.ts, src/telemetry/index.ts, src/artifact-management-wrapper.ts, src/cap-utils.ts
 - Git tree state: captured
-- Evidence fingerprint: 2c995b6709cc7050a24754c658a7c6aa9b5762f93d9326bc1ddba4d9f6c0b4e4
+- Evidence fingerprint: 1b7c37ee337c4d8792bbc077252c1b1f99deaf649838d69f3d9d0d630eafb85f
 
 ## Unverified / unknown
 

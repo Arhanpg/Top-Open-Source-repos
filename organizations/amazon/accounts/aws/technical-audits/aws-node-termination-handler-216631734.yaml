@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-23T20:28:04+00:00'
-evidence_fingerprint: bfb51d7a398efbd160f86461d6ed60963e0d88e7cc3b2b5bb9914923379ee47b
+generated_at: '2026-12-30T09:41:39+00:00'
+evidence_fingerprint: 182f69af2f749a1b06b47a474cf0c392c4165c450d35ff6544422605c97573b7
 repository_metadata:
   company: Amazon
   account: aws
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-18T22:30:28Z'
+  pushed_at: '2026-12-24T18:31:28Z'
   stars: 1771
   readme_url: https://github.com/aws/aws-node-termination-handler/blob/main/README.md
   readme_path: README.md
-  readme_sha: 92f7a0f3cd68c340031322deb89e0a9103009a4f
+  readme_sha: 62c8ac75b4cf92e3ec0ac050e1c11e89de7643dc
   manifest_paths:
   - Dockerfile
   - go.mod
@@ -31,7 +31,7 @@ repository_metadata:
   - pkg/config/config_test.go
   repository_tree:
     status: captured
-    sha: 844c7e80ec2d295f0f86f9937773ed384971694f
+    sha: 83c13c818d516faef752b9551c77c8054bbbcae7
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -196,16 +196,17 @@ analysis:
   - 'Installation and Configuration: The enableSqsTerminationDraining must be set to false for these configuration
     values to be considered.'
   limitations:
-  - 'Kubernetes Compatibility: | NTH Release | K8s v1.32 | K8s v1.31 | K8s v1.30 | K8s v1.29 | K8s v1.28 | K8s v1.27
-    | K8s v1.26 | K8s v1.25 |'
+  - 'Kubernetes Compatibility: | NTH Release | K8s v1.37 | K8s v1.36 | K8s v1.35 | K8s v1.34 | K8s v1.33 | K8s v1.32
+    | K8s v1.31 | K8s v1.30 | K8s v1.29 | K8s v1.28 | K8s v1.27 | K8s v1.26 | K8s v1.25 |'
   - 'Kubernetes Compatibility: | :-----------------------------------------------------------------------------------:
-    | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: |'
-  - 'Kubernetes Compatibility: | v1.25.7 | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |'
-  - 'Kubernetes Compatibility: | v1.25.6 | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |'
-  - 'Kubernetes Compatibility: | v1.25.5 | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |'
-  - 'Kubernetes Compatibility: | v1.25.4 | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |'
-  - 'Kubernetes Compatibility: | v1.25.3 | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |'
-  - 'Kubernetes Compatibility: | v1.25.2 | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |'
+    | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------:
+    | :-------: | :-------: | :-------: | :-------: |'
+  - 'Kubernetes Compatibility: | v1.25.8 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |'
+  - 'Kubernetes Compatibility: | v1.25.7 | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |'
+  - 'Kubernetes Compatibility: | v1.25.6 | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |'
+  - 'Kubernetes Compatibility: | v1.25.5 | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |'
+  - 'Kubernetes Compatibility: | v1.25.4 | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |'
+  - 'Kubernetes Compatibility: | v1.25.3 | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |'
   unknowns:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
@@ -214,7 +215,7 @@ evidence_sources:
 - type: README
   url: https://github.com/aws/aws-node-termination-handler/blob/main/README.md
   path: README.md
-  blob_sha: 92f7a0f3cd68c340031322deb89e0a9103009a4f
+  blob_sha: 62c8ac75b4cf92e3ec0ac050e1c11e89de7643dc
   retrieved: true
 - type: manifest
   path: Dockerfile
@@ -234,8 +235,8 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Go: 414928
-    Shell: 262213
+    Go: 414934
+    Shell: 262716
     Mustache: 9224
     Makefile: 7654
     PowerShell: 4239
@@ -243,7 +244,7 @@ evidence_sources:
     Go Template: 118
 - type: Git tree
   status: captured
-  sha: 844c7e80ec2d295f0f86f9937773ed384971694f
+  sha: 83c13c818d516faef752b9551c77c8054bbbcae7
   truncated: false
 - type: source_file
   path: cmd/node-termination-handler.go

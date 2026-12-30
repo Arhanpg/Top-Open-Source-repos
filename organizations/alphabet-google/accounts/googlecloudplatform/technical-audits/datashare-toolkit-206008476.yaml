@@ -1,0 +1,239 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T10:00:37+00:00'
+evidence_fingerprint: 3b296a14b8a48ae0aea03dce4f08b0153a54be0ca62a689c51df1efe571f5848
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/datashare-toolkit
+  repository_id: 206008476
+  url: https://github.com/GoogleCloudPlatform/datashare-toolkit
+  description: DIY commercial datasets on Google Cloud Platform
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-20T15:42:09Z'
+  stars: 94
+  readme_url: https://github.com/GoogleCloudPlatform/datashare-toolkit/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bafd494c837bc4142c93f78873466dd5cce645f7
+  manifest_paths:
+  - client/Dockerfile
+  - client/go.mod
+  - frontend/Dockerfile
+  - frontend/package.json
+  - shared/package.json
+  - api/v1/package.json
+  source_files_inspected:
+  - api/v1/src/accounts/index.js
+  - api/v1/src/admin/index.js
+  - api/v1/src/datasets/index.js
+  - api/v1/src/policies/index.js
+  repository_tree:
+    status: captured
+    sha: c375114300b1ead141f92a458510cc7d621d7e3a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: _This is not an officially supported Google product._
+  why_used: DIY commercial datasets on Google Cloud Platform
+  core_features:
+  - name: Publisher UI for creating data sharing policies, managing user accounts, creating views
+    description: Publisher UI for creating data sharing policies, managing user accounts, creating views
+    evidence:
+    - README.md#Key Features
+  - name: Ingestion performed by a Google Cloud Function
+    description: Ingestion performed by a Google Cloud Function
+    evidence:
+    - README.md#Key Features
+  - name: GCP Marketplace integration for selling your data
+    description: GCP Marketplace integration for selling your data
+    evidence:
+    - README.md#Key Features
+  - name: Multicast client
+    description: Multicast client
+    evidence:
+    - README.md#Key Features
+  technology_stack:
+    languages:
+    - JavaScript
+    - Vue
+    - Python
+    - HCL
+    - Shell
+    - Jinja
+    - Go
+    - Dockerfile
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@google-cloud/bigquery'
+    - '@google-cloud/functions-framework'
+    - '@google-cloud/pubsub'
+    - '@google-cloud/resource-manager'
+    - '@google-cloud/service-usage'
+    - '@google-cloud/storage'
+    - '@hapi/joi'
+    - '@mdi/font'
+    - '@mdi/js'
+    - '@vue/cli-plugin-babel'
+    - '@vue/cli-plugin-eslint'
+    - '@vue/cli-service'
+    - '@vue/eslint-config-prettier'
+    - async-retry
+    - axios
+    - babel-eslint
+    - cds-shared
+    - chai
+    - chai-as-promised
+    - cloud.google.com/go/pubsub
+    - compression
+    - cookie-parser
+    - core-js
+    - cors
+    - eslint
+    - eslint-plugin-prettier
+    - eslint-plugin-promise
+    - eslint-plugin-vue
+    - express
+    - firebase
+    - firebase-admin
+    - gcp-metadata
+    - github.com/mitchellh/go-homedir
+    - github.com/sirupsen/logrus
+    - github.com/spf13/cobra
+    - github.com/spf13/viper
+    - googleapis
+    - jsonschema
+    - jsonwebtoken
+    - jwks-rsa
+    - minimist
+    - mocha
+    - moment
+    - ms
+    - node-cache
+    - node-sass
+    - nodemon
+    - nyc
+    - prettier
+    - sass
+    - sass-loader
+    - strip-json-comments
+    - style-loader
+    - stylus
+    - stylus-loader
+    - supertest
+    - swagger-jsdoc
+    - swagger-ui-express
+    - underscore
+    - uuid
+    - uuid4
+    - vee-validate
+    - vue
+    - vue-cli-plugin-vuetify
+    - vue-form
+    - vue-material-design-icons
+    - vue-notification
+    - vue-router
+    - vue-session
+    - vue-template-compiler
+    - vuetify
+    - vuetify-loader
+    - vuex
+    - yaml
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: api/v1/src/accounts/index.js,
+    api/v1/src/admin/index.js, api/v1/src/datasets/index.js, api/v1/src/policies/index.js'
+  setup_and_usage:
+  - 'Getting started with Datashare: If you plan to use GCP Marketplace integration, the production project that
+    you install and manage Datashare from must follow the required naming convention (punctuation and spaces not
+    allowed): [yourcompanyname]-public.'
+  - 'Getting started with Datashare: Then get started, see the User Guide for usage information.'
+  limitations:
+  - '_DIY commercial datasets on Google Cloud Platform_: _This is not an officially supported Google product._'
+  - '_DIY commercial datasets on Google Cloud Platform_: The Datashare Toolkit is a solution for data publishers
+    to easily manage datasets residing within BigQuery. The toolkit includes functionality to ingest and entitle
+    data, relieving consumers from much of the toil involved in onboarding datasets from a variety of providers.
+    Publishers upload data files to a storage bucket and allocate permissioned d'
+  - '_DIY commercial datasets on Google Cloud Platform_: While these tools are used for data management and entitlement,
+    they follow a bring-your-own-license (BYOL) for entitling publisher data. Hence, publishers should already have
+    licensing arrangements for those consumers withing to access their data within GCP, and the consumers can furnish
+    the GCP account ID''s corresponding to their entitled user pr'
+  - '_DIY commercial datasets on Google Cloud Platform_: The toolkit is open-source. Some supporting infrastructure,
+    such as storage buckets, serverless functions, and BigQuery datasets, must be maintained within GCP by publishers
+    as a prerequisite. As a consumer, when the GCP accounts are added to the publisher entitlements, the published
+    can be queried directly within BigQuery, ready to integrate into '
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/datashare-toolkit/blob/main/README.md
+  path: README.md
+  blob_sha: bafd494c837bc4142c93f78873466dd5cce645f7
+  retrieved: true
+- type: manifest
+  path: client/Dockerfile
+  blob_sha: 1dd22b461efcf003e96dfcd197af73e37b98739c
+  retrieved: true
+- type: manifest
+  path: client/go.mod
+  blob_sha: 401403377e4efc517b9242cc771ad7db8f9cd564
+  retrieved: true
+- type: manifest
+  path: frontend/Dockerfile
+  blob_sha: 5e0dde9ed4720fd4a794c389ac1e27be7ded218d
+  retrieved: true
+- type: manifest
+  path: frontend/package.json
+  blob_sha: 28ecfd1787459f0976010e8a5f2874bbf0572997
+  retrieved: true
+- type: manifest
+  path: shared/package.json
+  blob_sha: dbd309e68492ab8ff724013e1b069a2455f13fec
+  retrieved: true
+- type: manifest
+  path: api/v1/package.json
+  blob_sha: e66e75b958fbdd9c42e3df1ddd0630323ae09818
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 599266
+    Vue: 249252
+    Python: 64617
+    HCL: 62994
+    Shell: 50615
+    Jinja: 36761
+    Go: 31705
+    Dockerfile: 3082
+    HTML: 807
+- type: Git tree
+  status: captured
+  sha: c375114300b1ead141f92a458510cc7d621d7e3a
+  truncated: false
+- type: source_file
+  path: api/v1/src/accounts/index.js
+  blob_sha: 4e1f130757c3eba255fc86c8e9084e7b9646e5b1
+  retrieved: true
+- type: source_file
+  path: api/v1/src/admin/index.js
+  blob_sha: 28aaa19383d9528bdf0f8d948bc202f51eaa974e
+  retrieved: true
+- type: source_file
+  path: api/v1/src/datasets/index.js
+  blob_sha: 328e523c488bf29271b7f83efe003fa3fbef06f3
+  retrieved: true
+- type: source_file
+  path: api/v1/src/policies/index.js
+  blob_sha: 4894c28e59a639912c3f5f8a6ba4e8859ed6a728
+  retrieved: true

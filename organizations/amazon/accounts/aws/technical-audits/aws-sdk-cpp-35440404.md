@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T09:18:19+00:00
+- Generated: 2026-12-30T09:56:21+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, generated/smoke-tests/acm/CMakeLists.txt, generated/smoke-tests/apigateway/CMakeLists.txt, generated/smoke-tests/application-autoscaling/CMakeLists.txt, generated/smoke-tests/appstream/CMakeLists.txt, generated/smoke-tests/athena/CMakeLists.txt
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: 56a8ec4d659d0bce8262fa721047b7502127610327291587d32854712e87554d
+- Evidence fingerprint: 92c9f5c644506cbe19a38a465c35d4aa1bc672220fb0d28887d35e46dd9f59f1
 
 ## Unverified / unknown
 

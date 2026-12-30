@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-23T20:06:02+00:00
+- Generated: 2026-12-30T09:48:35+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json
 - Sampled source files: lib/index.js, lib/thirdparty/less/index.js, lib/Compiler.js, lib/diff.js
 - Git tree state: captured
-- Evidence fingerprint: d71454a49174dfa0fbac3743684f38eeb74496f2851d248983ffcc3725a26463
+- Evidence fingerprint: b8999a01588ea5a1fcab8cf5389aedaa2aad5b6a421542328b9127eea86a58e4
 
 ## Unverified / unknown
 

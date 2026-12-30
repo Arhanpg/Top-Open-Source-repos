@@ -1,0 +1,72 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T10:04:37+00:00'
+evidence_fingerprint: a4fe5145a588904fc52746e52c1bfd223ee0637806b4768d4d3eb37aff310722
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/datastream-diagnostic-toolkit
+  repository_id: 556947153
+  url: https://github.com/GoogleCloudPlatform/datastream-diagnostic-toolkit
+  description: Scripts used to collect diagnostic information for the Google Datastream product
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-01-23T21:38:46Z'
+  stars: 7
+  readme_url: https://github.com/GoogleCloudPlatform/datastream-diagnostic-toolkit/blob/main/README.md
+  readme_path: README.md
+  readme_sha: fb37e2b9db13e117ed2e11ebd8beb3b32739fff0
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: d84d9d34519fa4db934f1c53a34104c5d7a02c86
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: by Shane Borden (datastream-diagnostic-toolkit)
+  why_used: Scripts used to collect diagnostic information for the Google Datastream product
+  core_features: []
+  technology_stack:
+    languages:
+    - PLSQL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations:
+  - 'Compatibility and Fixup Scripts: Located within the zipfile are two files that can be used to report fixups
+    for the user and database should they be missing permisisons parameters etc.'
+  - 'Compatibility and Fixup Scripts: * datastream_diag_user_fixup\_[hostname]\_[instance_name]\_[report_date].sql'
+  - 'Compatibility and Fixup Scripts: * datastream_diag_db_fixup\_[hostname]\_[instance_name]\_[report_date].sql'
+  - 'Compatibility and Fixup Scripts: Also contained within the zip file is a comprehensive report detailing object
+    counts as well as objects that may not be supported by Datastream. Details of that report can be found in the
+    file:'
+  - 'Compatibility and Fixup Scripts: * datastream_diag_comprehensive_db_check\_[hostname]\_[instance_name]\_[report_date].txt'
+  - 'Limitations: 1. The scripts are designed to run via SQLPlus and have not been tested with other tools such
+    as SQLDeveloper.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/datastream-diagnostic-toolkit/blob/main/README.md
+  path: README.md
+  blob_sha: fb37e2b9db13e117ed2e11ebd8beb3b32739fff0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PLSQL: 43579
+- type: Git tree
+  status: captured
+  sha: d84d9d34519fa4db934f1c53a34104c5d7a02c86
+  truncated: false

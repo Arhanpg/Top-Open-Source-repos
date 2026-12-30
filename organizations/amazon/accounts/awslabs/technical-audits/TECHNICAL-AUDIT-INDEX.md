@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-29T21:52:14+00:00
+Updated: 2026-12-30T10:05:06+00:00
 
 ## Status counts
 
-- evidence_only: 529
+- evidence_only: 548
 
 ## Repository dossiers
 
@@ -508,7 +508,26 @@ Updated: 2026-12-29T21:52:14+00:00
 | backstage-templates-on-eks-645972693 | evidence_only | [backstage-templates-on-eks-645972693.md](backstage-templates-on-eks-645972693.md) | [backstage-templates-on-eks-645972693.yaml](backstage-templates-on-eks-645972693.yaml) |
 | barkml-776159520 | evidence_only | [barkml-776159520.md](barkml-776159520.md) | [barkml-776159520.yaml](barkml-776159520.yaml) |
 | barometer-506201300 | evidence_only | [barometer-506201300.md](barometer-506201300.md) | [barometer-506201300.yaml](barometer-506201300.yaml) |
+| bedrock-agentcore-samples-typescript-1129257553 | evidence_only | [bedrock-agentcore-samples-typescript-1129257553.md](bedrock-agentcore-samples-typescript-1129257553.md) | [bedrock-agentcore-samples-typescript-1129257553.yaml](bedrock-agentcore-samples-typescript-1129257553.yaml) |
+| bedrock-usage-analyzer-1103897872 | evidence_only | [bedrock-usage-analyzer-1103897872.md](bedrock-usage-analyzer-1103897872.md) | [bedrock-usage-analyzer-1103897872.yaml](bedrock-usage-analyzer-1103897872.yaml) |
+| bedrock-vscode-playground-753174157 | evidence_only | [bedrock-vscode-playground-753174157.md](bedrock-vscode-playground-753174157.md) | [bedrock-vscode-playground-753174157.yaml](bedrock-vscode-playground-753174157.yaml) |
+| benchmark-ai-139193821 | evidence_only | [benchmark-ai-139193821.md](benchmark-ai-139193821.md) | [benchmark-ai-139193821.yaml](benchmark-ai-139193821.yaml) |
+| bike-kem-264671136 | evidence_only | [bike-kem-264671136.md](bike-kem-264671136.md) | [bike-kem-264671136.yaml](bike-kem-264671136.yaml) |
+| blockchain-snapshots-1356598775 | evidence_only | [blockchain-snapshots-1356598775.md](blockchain-snapshots-1356598775.md) | [blockchain-snapshots-1356598775.yaml](blockchain-snapshots-1356598775.yaml) |
+| boto-formatter-600229100 | evidence_only | [boto-formatter-600229100.md](boto-formatter-600229100.md) | [boto-formatter-600229100.yaml](boto-formatter-600229100.yaml) |
+| bucket-explorer-1447482468 | evidence_only | [bucket-explorer-1447482468.md](bucket-explorer-1447482468.md) | [bucket-explorer-1447482468.yaml](bucket-explorer-1447482468.yaml) |
+| budget-controls-for-aws-859457071 | evidence_only | [budget-controls-for-aws-859457071.md](budget-controls-for-aws-859457071.md) | [budget-controls-for-aws-859457071.yaml](budget-controls-for-aws-859457071.yaml) |
+| calibrated-agent-evaluation-1447403283 | evidence_only | [calibrated-agent-evaluation-1447403283.md](calibrated-agent-evaluation-1447403283.md) | [calibrated-agent-evaluation-1447403283.yaml](calibrated-agent-evaluation-1447403283.yaml) |
+| cargo-check-external-types-545065590 | evidence_only | [cargo-check-external-types-545065590.md](cargo-check-external-types-545065590.md) | [cargo-check-external-types-545065590.yaml](cargo-check-external-types-545065590.yaml) |
+| causalif-1070939697 | evidence_only | [causalif-1070939697.md](causalif-1070939697.md) | [causalif-1070939697.yaml](causalif-1070939697.yaml) |
+| cdk-apigateway-s3-construct-705679416 | evidence_only | [cdk-apigateway-s3-construct-705679416.md](cdk-apigateway-s3-construct-705679416.md) | [cdk-apigateway-s3-construct-705679416.yaml](cdk-apigateway-s3-construct-705679416.yaml) |
+| cdk-eks-blueprints-366182375 | evidence_only | [cdk-eks-blueprints-366182375.md](cdk-eks-blueprints-366182375.md) | [cdk-eks-blueprints-366182375.yaml](cdk-eks-blueprints-366182375.yaml) |
+| cdk-serverless-clamscan-354112282 | evidence_only | [cdk-serverless-clamscan-354112282.md](cdk-serverless-clamscan-354112282.md) | [cdk-serverless-clamscan-354112282.yaml](cdk-serverless-clamscan-354112282.yaml) |
+| cfn-ecr-aws-soci-index-builder-588304437 | evidence_only | [cfn-ecr-aws-soci-index-builder-588304437.md](cfn-ecr-aws-soci-index-builder-588304437.md) | [cfn-ecr-aws-soci-index-builder-588304437.yaml](cfn-ecr-aws-soci-index-builder-588304437.yaml) |
+| chaos-machine-946146729 | evidence_only | [chaos-machine-946146729.md](chaos-machine-946146729.md) | [chaos-machine-946146729.yaml](chaos-machine-946146729.yaml) |
 | chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204 | evidence_only | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md) | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml) |
+| cid-gcp-cost-dashboard-742533048 | evidence_only | [cid-gcp-cost-dashboard-742533048.md](cid-gcp-cost-dashboard-742533048.md) | [cid-gcp-cost-dashboard-742533048.yaml](cid-gcp-cost-dashboard-742533048.yaml) |
+| cid-oci-cost-dashboard-955765756 | evidence_only | [cid-oci-cost-dashboard-955765756.md](cid-oci-cost-dashboard-955765756.md) | [cid-oci-cost-dashboard-955765756.yaml](cid-oci-cost-dashboard-955765756.yaml) |
 | clear-1200842024 | evidence_only | [clear-1200842024.md](clear-1200842024.md) | [clear-1200842024.yaml](clear-1200842024.yaml) |
 | cli-for-aws-incident-detection-and-response-1081335150 | evidence_only | [cli-for-aws-incident-detection-and-response-1081335150.md](cli-for-aws-incident-detection-and-response-1081335150.md) | [cli-for-aws-incident-detection-and-response-1081335150.yaml](cli-for-aws-incident-detection-and-response-1081335150.yaml) |
 | consistenttokenization-745642190 | evidence_only | [consistenttokenization-745642190.md](consistenttokenization-745642190.md) | [consistenttokenization-745642190.yaml](consistenttokenization-745642190.yaml) |

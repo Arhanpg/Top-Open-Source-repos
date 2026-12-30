@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:40:51+00:00'
+evidence_fingerprint: 1fb670d826a1774d436b5711f3c8f2f04c3888b5a9df48adb8b69a43b07117fd
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Build25-BRK231
+  repository_id: 982394044
+  url: https://github.com/microsoft/Build25-BRK231
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-21T23:54:12Z'
+  stars: 14
+  readme_url: https://github.com/microsoft/Build25-BRK231/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b1e96c22f3e7bb4958ee57c6b202cea1d5e295f8
+  manifest_paths: []
+  source_files_inspected:
+  - src/AgentAPI/AssistantController.cs
+  - src/AgentAPI/AssistantHub.cs
+  - src/AgentAPI/AssistantManager.cs
+  - src/AgentAPI/CustomAPIHelper.cs
+  repository_tree:
+    status: captured
+    sha: 73135e570195a8d833b0c51b4633d249ca9a5bcc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Learn how to build AI Agents for external-facing apps using the OpenAI SDK with Assistants and Function
+    Calling for APIs secured by Microsoft Entra External ID ensuring adherence to Zero Trust principles. We will
+    cover the essential steps to use OpenAI SDK in an external-facing app and demonstrate how to leverage Microsoft
+    Entra External ID for secure authentication and authorization.
+  why_used: Learn how to build AI Agents for external-facing apps using the OpenAI SDK with Assistants and Function
+    Calling for APIs secured by Microsoft Entra External ID ensuring adherence to Zero Trust principles. We will
+    cover the essential steps to use OpenAI SDK in an external-facing app and demonstrate how to leverage Microsoft
+    Entra External ID for secure authentication and authorization.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - HTML
+    - JavaScript
+    - CSS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/AgentAPI/AssistantController.cs,
+    src/AgentAPI/AssistantHub.cs, src/AgentAPI/AssistantManager.cs, src/AgentAPI/CustomAPIHelper.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Build25-BRK231/blob/main/README.md
+  path: README.md
+  blob_sha: b1e96c22f3e7bb4958ee57c6b202cea1d5e295f8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 245305
+    HTML: 43772
+    JavaScript: 27349
+    CSS: 13499
+- type: Git tree
+  status: captured
+  sha: 73135e570195a8d833b0c51b4633d249ca9a5bcc
+  truncated: false
+- type: source_file
+  path: src/AgentAPI/AssistantController.cs
+  blob_sha: d0a6a39c200f40cd9d81e901c65a05d2c638b1ab
+  retrieved: true
+- type: source_file
+  path: src/AgentAPI/AssistantHub.cs
+  blob_sha: 7ec5dcfdb93f52634095ee2013211397fc1996e8
+  retrieved: true
+- type: source_file
+  path: src/AgentAPI/AssistantManager.cs
+  blob_sha: 546e35d4895e7f20b39c8f19122bb93d3da273e7
+  retrieved: true
+- type: source_file
+  path: src/AgentAPI/CustomAPIHelper.cs
+  blob_sha: bb5298b1d64016f2f1b4d14e11561230c8bf8f07
+  retrieved: true

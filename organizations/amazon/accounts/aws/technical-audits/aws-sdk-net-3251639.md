@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T20:14:54+00:00
+- Generated: 2026-12-30T10:04:48+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: generator/ProtocolTestsGenerator/build.gradle.kts, generator/ProtocolTestsGenerator/smithy-dotnet-codegen-test/build.gradle.kts, generator/ProtocolTestsGenerator/smithy-dotnet-codegen/build.gradle.kts, generator/ProtocolTestsGenerator/smithy-dotnet-protocol-test/build.gradle.kts
 - Sampled source files: extensions/src/AWSSDK.Extensions.CborProtocol/CborWriterExtensions.cs, extensions/src/AWSSDK.Extensions.CborProtocol/Internal/CborStreamReader.cs, extensions/src/AWSSDK.Extensions.CborProtocol/Internal/CborWriterPool.cs, extensions/src/AWSSDK.Extensions.CborProtocol/Internal/EventStreams/CborEventStreamPublisher.cs
 - Git tree state: captured
-- Evidence fingerprint: e1c37a37dca8412264cc3334dcb34b330e8f6a872a7bb3e9714a6fc68016be9e
+- Evidence fingerprint: 0055c644e6d0924dc415eca2fbce1fa3c345b9f638d543a3de68e27c9b061d76
 
 ## Unverified / unknown
 

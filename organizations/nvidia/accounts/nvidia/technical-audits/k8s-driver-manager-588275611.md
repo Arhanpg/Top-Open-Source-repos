@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-26T19:26:00+00:00
+- Generated: 2026-12-30T09:41:09+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, Makefile, deployments/container/Makefile, deployments/devel/Dockerfile, deployments/devel/go.mod, deployments/devel/Makefile
 - Sampled source files: cmd/driver-manager/main.go, cmd/vfio-manage/main.go, cmd/driver-manager/main_test.go, cmd/driver-manager/messages.go
 - Git tree state: captured
-- Evidence fingerprint: 0b1b1a23b16fd889ebf95bef9eac56403612e0360a209101e22549fca3fe1ea9
+- Evidence fingerprint: 751a046b62c8040427e010397824349b331237b75f64f29e4cd3a023b94567f1
 
 ## Unverified / unknown
 

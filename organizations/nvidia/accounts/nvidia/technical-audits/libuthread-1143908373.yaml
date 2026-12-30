@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:55:47+00:00'
+evidence_fingerprint: e3d4eaff4129e056d5f86e95ca53c6087bacdcf5ade85b1871018dc41fc6512d
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/libuthread
+  repository_id: 1143908373
+  url: https://github.com/NVIDIA/libuthread
+  description: Lightweight user-space threading library for x86_64 and ARM64
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-03T08:29:37Z'
+  stars: 3
+  readme_url: https://github.com/NVIDIA/libuthread/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3549ada8f7ab2edeff3ce6d7b24654f29c724f27
+  manifest_paths:
+  - CMakeLists.txt
+  - test/CMakeLists.txt
+  - third_party/CMakeLists.txt
+  source_files_inspected:
+  - src/uthread.c
+  - include/uthread.h
+  - sbin/run-clang-format.sh
+  repository_tree:
+    status: captured
+    sha: 6ee2a58a12abab631c1549473b66d8e099105c74
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'SPDX-FileCopyrightText: Copyright (c) 2025 NVIDIA CORPORATION & AFFILIATES. All rights reserved. SPDX-License-Identifier:
+    Apache-2.0'
+  why_used: Lightweight user-space threading library for x86_64 and ARM64
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Assembly
+    - CMake
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/uthread.c, include/uthread.h,
+    sbin/run-clang-format.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/libuthread/blob/main/README.md
+  path: README.md
+  blob_sha: 3549ada8f7ab2edeff3ce6d7b24654f29c724f27
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 1992a4885d430220df1c4caf0a5caaa497fa8c25
+  retrieved: true
+- type: manifest
+  path: test/CMakeLists.txt
+  blob_sha: 075b695eb99aa26189652f25d1bda28acea2e652
+  retrieved: true
+- type: manifest
+  path: third_party/CMakeLists.txt
+  blob_sha: 04d62e291bb70806915095c3b05a48f637c77e10
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 11739
+    Assembly: 5682
+    CMake: 2384
+    Shell: 262
+- type: Git tree
+  status: captured
+  sha: 6ee2a58a12abab631c1549473b66d8e099105c74
+  truncated: false
+- type: source_file
+  path: src/uthread.c
+  blob_sha: 7f072c2e5938e67f6bc308c6e62927a66374b61a
+  retrieved: true
+- type: source_file
+  path: include/uthread.h
+  blob_sha: 096b44b0c05f6d75dd77a5e0a6f6963563a5b62d
+  retrieved: true
+- type: source_file
+  path: sbin/run-clang-format.sh
+  blob_sha: f166c7591e849f8eb3794f5c4502b0fa9facaedb
+  retrieved: true

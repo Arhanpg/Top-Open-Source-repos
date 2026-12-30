@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-26T19:03:35+00:00
+- Generated: 2026-12-30T09:41:31+00:00
 
 ## Project purpose
 
@@ -64,7 +64,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: pac
 - Manifests: packages/dbx_dumper/pyproject.toml, packages/gcp_dama_tools/pyproject.toml, packages/gcp_spark_utils/pyproject.toml, packages/gcp_spark_utils/setup.py
 - Sampled source files: packages/dbx_dumper/dbx_dumper/cli.py, packages/gcp_spark_utils/cli.py, hooks/session_start.sh, packages/dbx_dumper/dbx_dumper/__init__.py
 - Git tree state: captured
-- Evidence fingerprint: adf16a8ebbfc7a60a46b6ca9ab2ee74be6bc2606d8d9987e1457cd76c768987f
+- Evidence fingerprint: bdf37d32c1988cafb77d24e91b6fb29820b5a4c514561680dba9fb2f931da137
 
 ## Unverified / unknown
 

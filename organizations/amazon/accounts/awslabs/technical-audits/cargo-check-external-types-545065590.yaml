@@ -1,0 +1,133 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:53:40+00:00'
+evidence_fingerprint: f6f5fb5d5edb91b03472c89c8150b72466ce01556b582de7c19920f36a1b1f72
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/cargo-check-external-types
+  repository_id: 545065590
+  url: https://github.com/awslabs/cargo-check-external-types
+  description: Static analysis tool for Rust library authors to set and verify which types from other libraries
+    are allowed to be exposed in their public API.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-11T18:44:14Z'
+  stars: 74
+  readme_url: https://github.com/awslabs/cargo-check-external-types/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9a2f9d89e2ac18da8f66f88ff75cd2253fb4f5f2
+  manifest_paths:
+  - Cargo.toml
+  - test-workspace-mixed/Cargo.toml
+  - test-workspace/Cargo.toml
+  - test-workspace-mixed/binary-crate/Cargo.toml
+  - test-workspace-mixed/lib-crate/Cargo.toml
+  - test-workspace-mixed/proc-macro-crate/Cargo.toml
+  source_files_inspected:
+  - src/lib.rs
+  - src/main.rs
+  - test-workspace-mixed/binary-crate/src/main.rs
+  - test-workspace-mixed/lib-crate/src/lib.rs
+  repository_tree:
+    status: captured
+    sha: b028181ce77bbfee6624995ff808dcc87509d993
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: cargo-check-external-types ==========================
+  why_used: Static analysis tool for Rust library authors to set and verify which types from other libraries are
+    allowed to be exposed in their public API.
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - anyhow
+    - cargo_metadata
+    - clap
+    - owo-colors
+    - pest
+    - pretty_assertions
+    - rustdoc-types
+    - serde
+    - serde_json
+    - test_bin
+    - toml
+    - tracing
+    - tracing-subscriber
+    - wildmatch
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/lib.rs, src/main.rs,
+    test-workspace-mixed/binary-crate/src/main.rs, test-workspace-mixed/lib-crate/src/lib.rs'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/cargo-check-external-types/blob/main/README.md
+  path: README.md
+  blob_sha: 9a2f9d89e2ac18da8f66f88ff75cd2253fb4f5f2
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: c8fc2c36c14142f8df80f55ce6ef8ca6f1a7bf4c
+  retrieved: true
+- type: manifest
+  path: test-workspace-mixed/Cargo.toml
+  blob_sha: f94627985ca11efa14dc0152d1a9509ef18ee6a5
+  retrieved: true
+- type: manifest
+  path: test-workspace/Cargo.toml
+  blob_sha: 6bfc05c5b5030bb8fe60c029c0e3e88af7989c7b
+  retrieved: true
+- type: manifest
+  path: test-workspace-mixed/binary-crate/Cargo.toml
+  blob_sha: 2131433191f42e68dbcdd24075520922d4e40a70
+  retrieved: true
+- type: manifest
+  path: test-workspace-mixed/lib-crate/Cargo.toml
+  blob_sha: db92a3daa29107d34864f30710cc78d481a883cc
+  retrieved: true
+- type: manifest
+  path: test-workspace-mixed/proc-macro-crate/Cargo.toml
+  blob_sha: 1e6553db07e79f6fd2f672593676e291d8cb3e67
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 110923
+    Shell: 202
+- type: Git tree
+  status: captured
+  sha: b028181ce77bbfee6624995ff808dcc87509d993
+  truncated: false
+- type: source_file
+  path: src/lib.rs
+  blob_sha: c93a5b3523f9f862ddec143223f17624f5d9a5a3
+  retrieved: true
+- type: source_file
+  path: src/main.rs
+  blob_sha: 9f1cdd4d255aa1b3f7dc1c30e00cfe1d4d486a39
+  retrieved: true
+- type: source_file
+  path: test-workspace-mixed/binary-crate/src/main.rs
+  blob_sha: 0127cc63e5a14cef422341ac717a53725d0ff7c9
+  retrieved: true
+- type: source_file
+  path: test-workspace-mixed/lib-crate/src/lib.rs
+  blob_sha: 4f0349d04f5a06b089610608df759e97feb8e8e6
+  retrieved: true

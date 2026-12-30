@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:47:47+00:00'
+evidence_fingerprint: 89749348639ece93e7f29d1f2f14920dc231610db5b06995cf38956ad4a8b262
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/boto-formatter
+  repository_id: 600229100
+  url: https://github.com/awslabs/boto-formatter
+  description: boto3 response formatter
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-08T15:26:08Z'
+  stars: 27
+  readme_url: https://github.com/awslabs/boto-formatter/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a89107ab5959ad2e45732ea72c6f91a9cf8041b2
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - src/boto_formatter/boto_magic_formatter.py
+  - src/boto_formatter/core_formatter.py
+  repository_tree:
+    status: captured
+    sha: 69e39cb516a0b5687fda8e37d43a7590577c7c05
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'The boto_magic_formatter is a tool that handles several common tasks when working with boto3 and listing
+    of AWS resources: 1. It automatically handles pagination of AWS responses, stitching together data from multiple
+    pages into a single output. 2. It flattens out nested JSON structures into a consistent tabular format. 3. It
+    allows you to output the processed data to a file, print it to standard out, send it to another command, or
+    upload it to S3. 4. It can convert the data to either csv or json format. In summary, the boto_magic_formatter
+    takes care of pagination, flattening, consistent output formatting, and output destination for AWS data, returning
+    it as a csv or json file.'
+  why_used: boto3 response formatter
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/boto_formatter/__init__.py,
+    src/boto_formatter/boto_magic_formatter.py, src/boto_formatter/core_formatter.py, src/boto_formatter/json_util/__init__.py'
+  setup_and_usage:
+  - 'Installation: **boto-formatter** is distributed on PyPI. Easiest way to install it is with pip.For building
+    Installation from source code click here'
+  - 'Installation: Create a virtual environment (optional):'
+  - 'Installation: python3 -m venv .venv'
+  - 'Installation: Activate enviornment:'
+  - 'Installation: source .venv/bin/activate'
+  - 'Installation: Install boto-formatter and boto3:'
+  - 'Installation: pip install boto-formatter'
+  - 'Installation: Run boto-formatter code:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/boto-formatter/blob/main/README.md
+  path: README.md
+  blob_sha: a89107ab5959ad2e45732ea72c6f91a9cf8041b2
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 41196ffdd43308ab2295da4b24b835a4e95be363
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 93642
+- type: Git tree
+  status: captured
+  sha: 69e39cb516a0b5687fda8e37d43a7590577c7c05
+  truncated: false
+- type: source_file
+  path: src/boto_formatter/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/boto_formatter/boto_magic_formatter.py
+  blob_sha: 25caccd5edfb53ad693185c74c071698fd8ed73e
+  retrieved: true
+- type: source_file
+  path: src/boto_formatter/core_formatter.py
+  blob_sha: 75e864fb9255992b950b90802114373abb12a439
+  retrieved: true
+- type: source_file
+  path: src/boto_formatter/json_util/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

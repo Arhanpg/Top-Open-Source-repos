@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:46:27+00:00'
+evidence_fingerprint: e2abb3c9dcc47e21d5b75fff9d63b24f42c92195c3ae9e3409a1f1e55d2cf9c0
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Synapse-workspace-deployment
+  repository_id: 350961958
+  url: https://github.com/Azure/Synapse-workspace-deployment
+  description: null
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-25T05:24:17Z'
+  stars: 30
+  readme_url: https://github.com/Azure/Synapse-workspace-deployment/blob/master/README.md
+  readme_path: README.md
+  readme_sha: baa067e677b8e897d5b6976e1259d6478a33397f
+  manifest_paths:
+  - build_and_deploy/package.json
+  source_files_inspected:
+  - build_and_deploy/clients/arm_client.ts
+  - build_and_deploy/clients/artifacts_client.ts
+  - build_and_deploy/main.ts
+  - build_and_deploy/Operations/BundleManager.ts
+  repository_tree:
+    status: captured
+    sha: 29ca04c8cc2c9fa4790c7b252926f7af901846bc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A GitHub Action to deploy Synapse artifacts using templates. With this action you can automate your workflow
+    to deploy artifacts and manage synapse resources.
+  why_used: A GitHub Action to deploy Synapse artifacts using templates. With this action you can automate your
+    workflow to deploy artifacts and manage synapse resources.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@actions/core'
+    - '@actions/github'
+    - '@types/chai'
+    - '@types/chai-as-promised'
+    - '@types/js-yaml'
+    - '@types/mocha'
+    - '@types/mockery'
+    - '@types/node'
+    - '@types/q'
+    - '@types/uuid'
+    - actions-secret-parser
+    - adm-zip
+    - azure-pipelines-task-lib
+    - azure-pipelines-tasks-azure-arm-rest-v2
+    - chai
+    - chai-as-promised
+    - mocha
+    - mockery
+    - node-stream-zip
+    - nyc
+    - sinon
+    - sync-request
+    - ts-mockito
+    - ts-node
+    - tsconfig-paths
+    - typed-rest-client
+    - typescript
+    - uuid
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: build_and_deploy/clients/arm_client.ts,
+    build_and_deploy/clients/artifacts_client.ts, build_and_deploy/main.ts, build_and_deploy/Operations/BundleManager.ts'
+  setup_and_usage:
+  - 'Usage: Synapse Workspace Deployment action supports 3 operations :'
+  - 'Usage: uses: Azure/synapse-workspace-deployment'
+  - 'Usage: TargetWorkspaceName: ''targetworkspace'''
+  - 'Usage: TemplateFile: ''./TemplateForWorkspace.json'''
+  - 'Usage: ParametersFile: ''./TemplateParametersForWorkspace.json'''
+  - 'Usage: environment: ''Azure Public'''
+  - 'Usage: resourceGroup: ''myresourcegroup'''
+  - 'Usage: clientId: ${{ secrets.CLIENTID }}'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Synapse-workspace-deployment/blob/master/README.md
+  path: README.md
+  blob_sha: baa067e677b8e897d5b6976e1259d6478a33397f
+  retrieved: true
+- type: manifest
+  path: build_and_deploy/package.json
+  blob_sha: 7f3a9ffb300dc340bf28ba9ed698565ba15f11e1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 157634
+- type: Git tree
+  status: captured
+  sha: 29ca04c8cc2c9fa4790c7b252926f7af901846bc
+  truncated: false
+- type: source_file
+  path: build_and_deploy/clients/arm_client.ts
+  blob_sha: e15af6a0a7b9b73505e98e7b9f6ce6022df1a407
+  retrieved: true
+- type: source_file
+  path: build_and_deploy/clients/artifacts_client.ts
+  blob_sha: 0521c3664f1ab93ffe03a6054481afa596813605
+  retrieved: true
+- type: source_file
+  path: build_and_deploy/main.ts
+  blob_sha: 35232c605b3c4dc6f24fffe648b4d11bb273a594
+  retrieved: true
+- type: source_file
+  path: build_and_deploy/Operations/BundleManager.ts
+  blob_sha: ee50d3dcb9893ffa53fe332b0f39e166d257eb32
+  retrieved: true

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-23T20:23:56+00:00
+- Generated: 2026-12-30T10:01:41+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, go.mod, Makefile
 - Sampled source files: main.go, .local/getcerts.sh, hack/tools.go, internal/controller/controller.go
 - Git tree state: captured
-- Evidence fingerprint: b458d97318519cde1eee3129b749f3a7e69edf79f5645346c0c8238e7f5b9665
+- Evidence fingerprint: e7920548d12fd3a8f6b46bacac1485d777851dfeeb066b4435f57a9291878e91
 
 ## Unverified / unknown
 

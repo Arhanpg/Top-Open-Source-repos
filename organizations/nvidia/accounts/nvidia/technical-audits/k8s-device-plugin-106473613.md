@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-26T19:24:52+00:00
+- Generated: 2026-12-30T09:39:40+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No setup information established.
 - Manifests: go.mod, Makefile, tests/go.mod, deployments/container/Dockerfile, deployments/container/Makefile, deployments/devel/go.mod
 - Sampled source files: cmd/config-manager/main.go, cmd/gpu-feature-discovery/main.go, cmd/mps-control-daemon/main.go, cmd/nvidia-device-plugin/main.go
 - Git tree state: captured
-- Evidence fingerprint: 62405a5c504d34fc14e06251d8da93eb73503f6cc0ef37c8016262f31f89ce75
+- Evidence fingerprint: 6b4979ef378d154403c79aff08d0cc31d8c331e54a850f3d6e66c6c468287bb0
 
 ## Unverified / unknown
 

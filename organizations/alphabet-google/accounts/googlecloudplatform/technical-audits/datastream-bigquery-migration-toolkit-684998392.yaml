@@ -1,0 +1,134 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T10:03:18+00:00'
+evidence_fingerprint: 71a5105fbb524a43400cae119967b51b1fa318a1a2cf2c24110e9290c7b18e28
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/datastream-bigquery-migration-toolkit
+  repository_id: 684998392
+  url: https://github.com/GoogleCloudPlatform/datastream-bigquery-migration-toolkit
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-20T00:04:52Z'
+  stars: 12
+  readme_url: https://github.com/GoogleCloudPlatform/datastream-bigquery-migration-toolkit/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f853cd29265b02ad243e056851a77311af1bf2de
+  manifest_paths:
+  - Dockerfile
+  - migration_toolkit/requirements.txt
+  source_files_inspected:
+  - migration_toolkit/__init__.py
+  - migration_toolkit/common/__init__.py
+  - migration_toolkit/common/argparse_arguments.py
+  - migration_toolkit/common/bigquery_type.py
+  repository_tree:
+    status: captured
+    sha: e782329e10b2812a7ccbb3c4d24c828ae168128b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Datastream BigQuery Migration Toolkit is an open-source software offered by Google Cloud which makes
+    it easy for customers to migrate from Dataflow's Datastream to BigQuery template to Datastream's native BigQuery
+    replication solution. The toolkit creates a Datastream-compatible BigQuery table in the user's Google Cloud
+    project, and copies the content of a BigQuery table created by Dataflow to the newly created BigQuery table.
+  why_used: Datastream BigQuery Migration Toolkit is an open-source software offered by Google Cloud which makes
+    it easy for customers to migrate from Dataflow's Datastream to BigQuery template to Datastream's native BigQuery
+    replication solution. The toolkit creates a Datastream-compatible BigQuery table in the user's Google Cloud
+    project, and copies the content of a BigQuery table created by Dataflow to the newly created BigQuery table.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - cachetools
+    - certifi
+    - charset-normalizer
+    - google-api-core
+    - google-auth
+    - google-cloud-bigquery
+    - google-cloud-core
+    - google-cloud-datastream
+    - google-crc32c
+    - google-resumable-media
+    - googleapis-common-protos
+    - grpc-google-iam-v1
+    - grpcio
+    - grpcio-status
+    - idna
+    - packaging
+    - proto-plus
+    - protobuf
+    - pyasn1
+    - pyasn1-modules
+    - python-dateutil
+    - requests
+    - rsa
+    - six
+    - urllib3
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: migration_toolkit/__init__.py,
+    migration_toolkit/common/__init__.py, migration_toolkit/common/argparse_arguments.py, migration_toolkit/common/bigquery_type.py'
+  setup_and_usage: []
+  limitations:
+  - 'Limitations: * The toolkit expects column names in the existing and new BigQuery tables to match exactly (ignoring
+    metadata columns). This should already be the case if no user-defined functions (UDFs) were applied on the table
+    in the Dataflow template.'
+  - 'Limitations: * Cross-region and cross-project migrations aren''t supported.'
+  - 'Limitations: * The migration works on a per-table basis.'
+  - 'Limitations: * Supports only Oracle and MySQL sources.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/datastream-bigquery-migration-toolkit/blob/main/README.md
+  path: README.md
+  blob_sha: f853cd29265b02ad243e056851a77311af1bf2de
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 07349cadf6223778d3a228c11eb9172e56e9d35b
+  retrieved: true
+- type: manifest
+  path: migration_toolkit/requirements.txt
+  blob_sha: 4b1d15c26d1f4e40c2eeda95fdf8d53f25d65acb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 76529
+    Dockerfile: 947
+- type: Git tree
+  status: captured
+  sha: e782329e10b2812a7ccbb3c4d24c828ae168128b
+  truncated: false
+- type: source_file
+  path: migration_toolkit/__init__.py
+  blob_sha: 1dc90d184832c769ab1b1036c0896439f4c55ac3
+  retrieved: true
+- type: source_file
+  path: migration_toolkit/common/__init__.py
+  blob_sha: 1dc90d184832c769ab1b1036c0896439f4c55ac3
+  retrieved: true
+- type: source_file
+  path: migration_toolkit/common/argparse_arguments.py
+  blob_sha: 76104a04d47bb649c76c548ce5ba03c2b1ab2b96
+  retrieved: true
+- type: source_file
+  path: migration_toolkit/common/bigquery_type.py
+  blob_sha: c1136cbd0a3d649629e443858712cb8a1f8f0ecc
+  retrieved: true

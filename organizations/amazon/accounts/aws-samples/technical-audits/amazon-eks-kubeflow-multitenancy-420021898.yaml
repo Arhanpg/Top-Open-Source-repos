@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:59:23+00:00'
+evidence_fingerprint: 9066c9dca053c3f096bd679c94bfed902b654c92500d00cd6102ad8c03363688
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-eks-kubeflow-multitenancy
+  repository_id: 420021898
+  url: https://github.com/aws-samples/amazon-eks-kubeflow-multitenancy
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-17T21:16:20Z'
+  stars: 5
+  readme_url: https://github.com/aws-samples/amazon-eks-kubeflow-multitenancy/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1b8a263e370850485e7cad54e172538c50e05c90
+  manifest_paths:
+  - lambdas/kf_profile_manager/requirements.txt
+  source_files_inspected:
+  - lambdas/kf_profile_manager/build.sh
+  - lambdas/kf_profile_manager/index.py
+  repository_tree:
+    status: captured
+    sha: 232d63e748e38eb63ae19690d97f26e1a158f32f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'he Kubeflow project (https://www.kubeflow.org/) is dedicated to making deployments of machine learning
+    (ML) workflows on Kubernetes simple, portable and scalable. The project’s goal is not to recreate other services,
+    but to provide a straightforward way to deploy best-of-breed open-source systems for ML to diverse infrastructures.
+    In this blogpost, we will explore how to deploy Kubeflow on Amazon Elastic Kubernetes Service (https://aws.amazon.com/eks/)
+    and how to achieve multi-user isolation using Amazon Cognito and ADFS. A lot of our enterprise customers have
+    the necessity to integrate Kubeflow with their existing authentication mechanism and we will walk you through
+    the process of achieving this using Amazon Cognito and ADFS to achieve isolation of notebooks, experiments etc.
+    between various users/user groups. To get an overview of Kubeflow multi-tenancy please refer the documentation '
+  why_used: 'he Kubeflow project (https://www.kubeflow.org/) is dedicated to making deployments of machine learning
+    (ML) workflows on Kubernetes simple, portable and scalable. The project’s goal is not to recreate other services,
+    but to provide a straightforward way to deploy best-of-breed open-source systems for ML to diverse infrastructures.
+    In this blogpost, we will explore how to deploy Kubeflow on Amazon Elastic Kubernetes Service (https://aws.amazon.com/eks/)
+    and how to achieve multi-user isolation using Amazon Cognito and ADFS. A lot of our enterprise customers have
+    the necessity to integrate Kubeflow with their existing authentication mechanism and we will walk you through
+    the process of achieving this using Amazon Cognito and ADFS to achieve isolation of notebooks, experiments etc.
+    between various users/user groups. To get an overview of Kubeflow multi-tenancy please refer the documentation '
+  core_features: []
+  technology_stack:
+    languages:
+    - Smarty
+    - HCL
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - eks-token
+    - kubernetes
+    - rsa
+    - urllib3
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lambdas/kf_profile_manager/build.sh,
+    lambdas/kf_profile_manager/index.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-eks-kubeflow-multitenancy/blob/main/README.md
+  path: README.md
+  blob_sha: 1b8a263e370850485e7cad54e172538c50e05c90
+  retrieved: true
+- type: manifest
+  path: lambdas/kf_profile_manager/requirements.txt
+  blob_sha: 7b9d5e27f6ccbc08502b0fb100bd3e80f28775ae
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Smarty: 71080
+    HCL: 36703
+    Python: 12892
+    Shell: 77
+- type: Git tree
+  status: captured
+  sha: 232d63e748e38eb63ae19690d97f26e1a158f32f
+  truncated: false
+- type: source_file
+  path: lambdas/kf_profile_manager/build.sh
+  blob_sha: f8f753b2193a33aee1193bc17e685fdedb7eb3bc
+  retrieved: true
+- type: source_file
+  path: lambdas/kf_profile_manager/index.py
+  blob_sha: 2d91c5451a1dee93ce2195e00694ee2a1eb171ab
+  retrieved: true

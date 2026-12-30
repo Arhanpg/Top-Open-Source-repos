@@ -1,0 +1,66 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:49:06+00:00'
+evidence_fingerprint: ffa40fda7928f0153daff4a7b953c694bb32633e7544bb13c0f9cf5b8ca19bbb
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-eks-fluent-logging-examples
+  repository_id: 223262737
+  url: https://github.com/aws-samples/amazon-eks-fluent-logging-examples
+  description: EKS Logging Examples
+  default_branch: mainline
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-26T20:05:56Z'
+  stars: 38
+  readme_url: https://github.com/aws-samples/amazon-eks-fluent-logging-examples/blob/mainline/README.md
+  readme_path: README.md
+  readme_sha: 8a1d40ba7b4a87841b4111c5b5b10fd4380c0ca0
+  manifest_paths:
+  - examples/aggregator-to-amazon-opensearch/Dockerfile
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 05fdecca8026c7270f53873e68f2b6053b8c23e3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Sample logging architectures for Fluent Bit and FluentD on Amazon EKS
+  why_used: EKS Logging Examples
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-eks-fluent-logging-examples/blob/mainline/README.md
+  path: README.md
+  blob_sha: 8a1d40ba7b4a87841b4111c5b5b10fd4380c0ca0
+  retrieved: true
+- type: manifest
+  path: examples/aggregator-to-amazon-opensearch/Dockerfile
+  blob_sha: 622866038560abb00168866aabcf8646781b946f
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 05fdecca8026c7270f53873e68f2b6053b8c23e3
+  truncated: false

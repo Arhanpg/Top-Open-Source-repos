@@ -1,0 +1,82 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:48:18+00:00'
+evidence_fingerprint: bae1f3a704b3a2e24b8746392b4e981ab37eadcad8d708ecbc0e40d9e2bd45d4
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/pipelines-go-docker
+  repository_id: 183445484
+  url: https://github.com/MicrosoftDocs/pipelines-go-docker
+  description: Sample Go application referred to by Azure Pipelines documentation
+  default_branch: master
+  license_spdx: CC-BY-4.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-08-22T21:13:25Z'
+  stars: 2
+  readme_url: https://github.com/MicrosoftDocs/pipelines-go-docker/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c3be4158eb1bc51400f6cb4446c5a010b494c335
+  manifest_paths:
+  - Dockerfile
+  source_files_inspected:
+  - app.go
+  repository_tree:
+    status: captured
+    sha: 32df0ac5387a67c797175fb5a0b7f352c5c349f7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: For information on how to set up a pipeline for this repository, see Create your first pipeline. For
+    more information on building Docker applications, see Docker.
+  why_used: Sample Go application referred to by Azure Pipelines documentation
+  core_features: []
+  technology_stack:
+    languages:
+    - CSS
+    - HTML
+    - Go
+    - Smarty
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/pipelines-go-docker/blob/master/README.md
+  path: README.md
+  blob_sha: c3be4158eb1bc51400f6cb4446c5a010b494c335
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 54d55973ca2876674edbe46b903253aeb3237bea
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    CSS: 3035
+    HTML: 2877
+    Go: 1506
+    Smarty: 1051
+    Dockerfile: 128
+- type: Git tree
+  status: captured
+  sha: 32df0ac5387a67c797175fb5a0b7f352c5c349f7
+  truncated: false
+- type: source_file
+  path: app.go
+  blob_sha: 9aceebc08a317744b31533f5dd3ad4bc96ea649e
+  retrieved: true

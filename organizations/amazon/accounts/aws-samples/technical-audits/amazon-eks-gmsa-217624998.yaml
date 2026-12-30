@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:52:03+00:00'
+evidence_fingerprint: 9f5052028d9e0bdfbf9d85629dbfadf8c24dad1692a3e171eca36a42f3decb25
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-eks-gmsa
+  repository_id: 217624998
+  url: https://github.com/aws-samples/amazon-eks-gmsa
+  description: Run EKS Windows containers with group Managed Service Account (gMSA)
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-02-26T18:17:53Z'
+  stars: 10
+  readme_url: https://github.com/aws-samples/amazon-eks-gmsa/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 6037c49fe9917bc59ec9dd2e77d747514f89b937
+  manifest_paths:
+  - sample-applications/backend-sql-server/dockerfile
+  - sample-applications/frontend-mvc/dockerfile
+  - sample-applications/IIS-auth-application/Dockerfile
+  source_files_inspected:
+  - sample-applications/frontend-mvc/ContainerMVC/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+  - sample-applications/frontend-mvc/ContainerMVC/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js
+  - sample-applications/frontend-mvc/ContainerMVC/Controllers/HomeController.cs
+  - sample-applications/frontend-mvc/ContainerMVC/DataAccess/BooksContext.cs
+  repository_tree:
+    status: captured
+    sha: 4d568118e8a7459f913ed095ce13eddac77f3573
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains cloudformation templates, powershell scripts, kubernetes deployment configurations
+    and sample applications required to set up AWS managed Active Directory and gMSA account setup to demonstrate
+    gMSA end-to-end workflow with Amazon Elastic Kubernetes Services (EKS) cluster.
+  why_used: Run EKS Windows containers with group Managed Service Account (gMSA)
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    - HTML
+    - C#
+    - Dockerfile
+    - CSS
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: sample-applications/frontend-mvc/ContainerMVC/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js,
+    sample-applications/frontend-mvc/ContainerMVC/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js,
+    sample-applications/frontend-mvc/ContainerMVC/Controllers/HomeController.cs, sample-applications/frontend-mvc/ContainerMVC/DataAccess/BooksContext.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-eks-gmsa/blob/master/README.md
+  path: README.md
+  blob_sha: 6037c49fe9917bc59ec9dd2e77d747514f89b937
+  retrieved: true
+- type: manifest
+  path: sample-applications/backend-sql-server/dockerfile
+  blob_sha: 72570551fded683b1d1c83d78f4745d7c0611636
+  retrieved: true
+- type: manifest
+  path: sample-applications/frontend-mvc/dockerfile
+  blob_sha: ded06139af459939f9520670ffb09339ce079efb
+  retrieved: true
+- type: manifest
+  path: sample-applications/IIS-auth-application/Dockerfile
+  blob_sha: f283a15cfada91827eb4e7c056ffabaf2a777687
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 37042
+    HTML: 24679
+    C#: 13692
+    Dockerfile: 1689
+    CSS: 1417
+    JavaScript: 230
+- type: Git tree
+  status: captured
+  sha: 4d568118e8a7459f913ed095ce13eddac77f3573
+  truncated: false
+- type: source_file
+  path: sample-applications/frontend-mvc/ContainerMVC/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+  blob_sha: e1058ba14c2d7d668dc051abd62c55cf32093c9a
+  retrieved: true
+- type: source_file
+  path: sample-applications/frontend-mvc/ContainerMVC/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js
+  blob_sha: 0cd6e4f7fe7ea64c9e8cf8a17d4a0e132db65a23
+  retrieved: true
+- type: source_file
+  path: sample-applications/frontend-mvc/ContainerMVC/Controllers/HomeController.cs
+  blob_sha: a65e58424806286a66b7a8f290e1e41f0e6717cd
+  retrieved: true
+- type: source_file
+  path: sample-applications/frontend-mvc/ContainerMVC/DataAccess/BooksContext.cs
+  blob_sha: 1c833e1022722a2390364f1d68b5d4d7f85ce568
+  retrieved: true

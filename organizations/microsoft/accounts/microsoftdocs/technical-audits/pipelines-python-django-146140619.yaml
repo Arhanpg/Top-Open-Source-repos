@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:58:35+00:00'
+evidence_fingerprint: 95fa776dbb6f01ab57ede271157c031ca5029ba6b319777b4088b7e0b895fcf6
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/pipelines-python-django
+  repository_id: 146140619
+  url: https://github.com/MicrosoftDocs/pipelines-python-django
+  description: Sample Python Django application for Azure Pipelines docs
+  default_branch: master
+  license_spdx: CC-BY-4.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-30T17:40:29Z'
+  stars: 42
+  readme_url: https://github.com/MicrosoftDocs/pipelines-python-django/blob/master/README.md
+  readme_path: README.md
+  readme_sha: fc42eb8ce0ec697d4f9e3bde9695605d88c9656f
+  manifest_paths:
+  - Dockerfile
+  source_files_inspected:
+  - helloworld/settings.py
+  - helloworld/urls.py
+  - helloworld/wsgi.py
+  repository_tree:
+    status: captured
+    sha: 27c84c7192297802e98b9c96fe963438b2052d0f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: For information on how to use this repository, see Python.
+  why_used: Sample Python Django application for Azure Pipelines docs
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: helloworld/__init__.py,
+    helloworld/settings.py, helloworld/urls.py, helloworld/wsgi.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/pipelines-python-django/blob/master/README.md
+  path: README.md
+  blob_sha: fc42eb8ce0ec697d4f9e3bde9695605d88c9656f
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 7f8bfa3bbada5e416e8db6713ae94b204b2b518d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 4838
+    Dockerfile: 222
+- type: Git tree
+  status: captured
+  sha: 27c84c7192297802e98b9c96fe963438b2052d0f
+  truncated: false
+- type: source_file
+  path: helloworld/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: helloworld/settings.py
+  blob_sha: 8d815cb89b2bce97505713fd2037d3b6526b6ac5
+  retrieved: true
+- type: source_file
+  path: helloworld/urls.py
+  blob_sha: f68684c2a23b2c236df198c992e770c9aea158d4
+  retrieved: true
+- type: source_file
+  path: helloworld/wsgi.py
+  blob_sha: 197a2a608f1a28ab2d05de2edd2f67b7c6ed29d5
+  retrieved: true

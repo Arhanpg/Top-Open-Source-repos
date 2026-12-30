@@ -1,0 +1,70 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:58:42+00:00'
+evidence_fingerprint: c75a5a7fda79e59cbb32beaf614eb9fe248ba90e8846827a15b1abfffe44192f
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/libvirt-hooks
+  repository_id: 954901767
+  url: https://github.com/NVIDIA/libvirt-hooks
+  description: Custom libvirt hook scripts for specific system management
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-21T19:16:55Z'
+  stars: 5
+  readme_url: https://github.com/NVIDIA/libvirt-hooks/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c5bbf894a6415fa49878b85e4d49d355029f3a5b
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 6548a4a9226bb370e2db81e84db5c69187b3408f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Custom libvirt hook scripts for specific system management \ libvirt hooks overview\ https://libvirt.org/hooks.html
+  why_used: Custom libvirt hook scripts for specific system management
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Installation Prerequisite: 1. The custom libvirt hook script is a Python script. \'
+  - 'Installation Prerequisite: Install Python on the system.'
+  - 'Installation Prerequisite: 2. The custom libvirt hook script depends on Fabric Manager Partition Manager. \'
+  - 'Installation Prerequisite: Install its dependencies.'
+  - 'Installation Prerequisite: 1. Install the NVIDIA Fabric Manager Development package. \'
+  - 'Installation Prerequisite: On Ubuntu, this package is named "nvidia-fabricmanager-dev-\ " \'
+  - 'Installation Prerequisite: On RHEL, this package is named "nvidia-fabricmanager-devel-\ "'
+  - 'Installation Prerequisite: 2. Install the JSON CPP development package. \'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/libvirt-hooks/blob/main/README.md
+  path: README.md
+  blob_sha: c5bbf894a6415fa49878b85e4d49d355029f3a5b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 10167
+- type: Git tree
+  status: captured
+  sha: 6548a4a9226bb370e2db81e84db5c69187b3408f
+  truncated: false

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-27T00:00:53+00:00
+- Generated: 2026-12-30T09:46:59+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, go.mod, Makefile
 - Sampled source files: cmd/klient/main.go, cmd/knavigator/main.go, cmd/node-resource-exporter/main.go, cmd/klient/main_test.go
 - Git tree state: captured
-- Evidence fingerprint: 2a643ca601261ace640c91a5130b6c1f0a61738d6c5f6a728c9d7a1003907d35
+- Evidence fingerprint: 11442cfe53ed2df9f44aaaae2884b94f1ef4f0b4e91046adf034cad3a7df3fa9
 
 ## Unverified / unknown
 

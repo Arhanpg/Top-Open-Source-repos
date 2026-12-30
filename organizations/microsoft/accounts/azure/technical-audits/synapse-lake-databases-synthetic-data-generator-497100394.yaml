@@ -1,0 +1,71 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:44:58+00:00'
+evidence_fingerprint: 9efa6ab47c97d831ebcf184c58e2198f8cc097746f284d2a128f4f81ec4abf78
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Synapse-Lake-Databases-Synthetic-Data-Generator
+  repository_id: 497100394
+  url: https://github.com/Azure/Synapse-Lake-Databases-Synthetic-Data-Generator
+  description: Main purpose of this repo is to generate fake data to support demos, tests and sandboxes.  This repo
+    contains open source code in python, designed to work inside a Synapse workspace. It is built inside a Synapse
+    notebook which fills all the tables of any industry database model.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-06-12T19:11:05Z'
+  stars: 8
+  readme_url: https://github.com/Azure/Synapse-Lake-Databases-Synthetic-Data-Generator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 86bcd0c3c8e6fce6e6c151a74df2007639bc208e
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: af117a3ec070ccbe7b7acc78e4178d444842e1e7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains a notebook which creates synthetic data for a Lake Database. It does fill data
+    on all the tables of a lake database often created with a database template. The templates are pure metadata
+    and are created empty. It is designed to populate an empty database. If the lake database data exists, it will
+    be deleted. The created tables size order of magnitude will be 1x, 10x and 100x from the base size. Base size
+    of tables is 1000 rows. We can pass the size parameter to the creation method. Table size is generated with
+    a 10% random variation to avoid having the exact same length.
+  why_used: Main purpose of this repo is to generate fake data to support demos, tests and sandboxes.  This repo
+    contains open source code in python, designed to work inside a Synapse workspace. It is built inside a Synapse
+    notebook which fills all the tables of any industry database model.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Synapse-Lake-Databases-Synthetic-Data-Generator/blob/main/README.md
+  path: README.md
+  blob_sha: 86bcd0c3c8e6fce6e6c151a74df2007639bc208e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 15695
+- type: Git tree
+  status: captured
+  sha: af117a3ec070ccbe7b7acc78e4178d444842e1e7
+  truncated: false

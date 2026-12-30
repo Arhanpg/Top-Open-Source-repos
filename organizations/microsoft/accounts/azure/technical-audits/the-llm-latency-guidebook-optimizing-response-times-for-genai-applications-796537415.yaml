@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T10:03:49+00:00'
+evidence_fingerprint: 4dc6b78c9ebcab9419b15c1448929daba652999659a3187160ad7c901adcb9fb
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/The-LLM-Latency-Guidebook-Optimizing-Response-Times-for-GenAI-Applications
+  repository_id: 796537415
+  url: https://github.com/Azure/The-LLM-Latency-Guidebook-Optimizing-Response-Times-for-GenAI-Applications
+  description: There are many articles that cover the principles of reducing latency optimization for LLMs, however
+    it is often unclear how to actually implement these principles. This repository provides practical techniques
+    for reducing the latency of GenAI applications.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-06T06:36:20Z'
+  stars: 37
+  readme_url: https://github.com/Azure/The-LLM-Latency-Guidebook-Optimizing-Response-Times-for-GenAI-Applications/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 50c989caba175e2326b17f0ad5da6eff1efa950f
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 582316e64fbcbd4d69fa0b39e9beec4bc5eef55f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Generative AI applications are transforming how we do business today, creating new, engaging ways for
+    customers to engage with applications. However, these new LLM models require massive amounts of compute to run,
+    and unoptimized applications can run quite slowly, leading users to become frustrated. Creating a positive user
+    experience is critical to the adoption of these tools, so minimising the response time of your LLM API calls
+    is a must. The techniques shared in this article demonstrate how applications can be sped up by up to 100x their
+    original speed through clever prompt engineering and a small amount of code!
+  why_used: There are many articles that cover the principles of reducing latency optimization for LLMs, however
+    it is often unclear how to actually implement these principles. This repository provides practical techniques
+    for reducing the latency of GenAI applications.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies:
+    - aiohttp
+    - langchain
+    - llmlingua
+    - matplotlib
+    - openai
+    - pandas
+    - python-dotenv
+    - redis
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/The-LLM-Latency-Guidebook-Optimizing-Response-Times-for-GenAI-Applications/blob/main/README.md
+  path: README.md
+  blob_sha: 50c989caba175e2326b17f0ad5da6eff1efa950f
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 5862c8ab5bb55a4dd7a2818c4c1ace8bc39ae3aa
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 230175
+- type: Git tree
+  status: captured
+  sha: 582316e64fbcbd4d69fa0b39e9beec4bc5eef55f
+  truncated: false

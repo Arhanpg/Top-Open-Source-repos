@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-23T20:28:04+00:00
+- Generated: 2026-12-30T09:41:39+00:00
 
 ## Project purpose
 
@@ -53,23 +53,23 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: cmd
 
 ## Limitations and caveats
 
-- Kubernetes Compatibility: | NTH Release | K8s v1.32 | K8s v1.31 | K8s v1.30 | K8s v1.29 | K8s v1.28 | K8s v1.27 | K8s v1.26 | K8s v1.25 |
-- Kubernetes Compatibility: | :-----------------------------------------------------------------------------------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: |
-- Kubernetes Compatibility: | v1.25.7 | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
-- Kubernetes Compatibility: | v1.25.6 | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
-- Kubernetes Compatibility: | v1.25.5 | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
-- Kubernetes Compatibility: | v1.25.4 | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
-- Kubernetes Compatibility: | v1.25.3 | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
-- Kubernetes Compatibility: | v1.25.2 | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
+- Kubernetes Compatibility: | NTH Release | K8s v1.37 | K8s v1.36 | K8s v1.35 | K8s v1.34 | K8s v1.33 | K8s v1.32 | K8s v1.31 | K8s v1.30 | K8s v1.29 | K8s v1.28 | K8s v1.27 | K8s v1.26 | K8s v1.25 |
+- Kubernetes Compatibility: | :-----------------------------------------------------------------------------------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: |
+- Kubernetes Compatibility: | v1.25.8 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+- Kubernetes Compatibility: | v1.25.7 | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
+- Kubernetes Compatibility: | v1.25.6 | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
+- Kubernetes Compatibility: | v1.25.5 | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
+- Kubernetes Compatibility: | v1.25.4 | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
+- Kubernetes Compatibility: | v1.25.3 | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
 
 ## Evidence and provenance
 
 - README: https://github.com/aws/aws-node-termination-handler/blob/main/README.md
-- README SHA: 92f7a0f3cd68c340031322deb89e0a9103009a4f
+- README SHA: 62c8ac75b4cf92e3ec0ac050e1c11e89de7643dc
 - Manifests: Dockerfile, go.mod, Makefile, test/webhook-test-proxy/Dockerfile
 - Sampled source files: cmd/node-termination-handler.go, pkg/config/config.go, pkg/config/config_internal_test.go, pkg/config/config_test.go
 - Git tree state: captured
-- Evidence fingerprint: bfb51d7a398efbd160f86461d6ed60963e0d88e7cc3b2b5bb9914923379ee47b
+- Evidence fingerprint: 182f69af2f749a1b06b47a474cf0c392c4165c450d35ff6544422605c97573b7
 
 ## Unverified / unknown
 

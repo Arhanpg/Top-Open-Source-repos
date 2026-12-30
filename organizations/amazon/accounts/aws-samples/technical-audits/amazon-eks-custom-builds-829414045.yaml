@@ -1,0 +1,71 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:41:46+00:00'
+evidence_fingerprint: 9a65f5e32fc1a6a687676ea7812896f116eba8d28f69ec466662721918dea883
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-eks-custom-builds
+  repository_id: 829414045
+  url: https://github.com/aws-samples/amazon-eks-custom-builds
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-23T21:30:50Z'
+  stars: 6
+  readme_url: https://github.com/aws-samples/amazon-eks-custom-builds/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4cd34c308b67ae0f29fdf488d25c7856def84829
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 35e8b4f4b0545de343ffc478f8e6a5f4df109eb6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains sample scripts and AWS CloudFormation templates for building Amazon EKS worker
+    nodes. Currently all CloudFormation templates make use of Amazon EC2 Image Builder for AMI builds. These templates
+    make use of the awslabs Amazon EKS AMI Build Specification repository and the Red Hat Enterprise Linux (RHEL)
+    specific variant repository.
+  why_used: This repository contains sample scripts and AWS CloudFormation templates for building Amazon EKS worker
+    nodes. Currently all CloudFormation templates make use of Amazon EC2 Image Builder for AMI builds. These templates
+    make use of the awslabs Amazon EKS AMI Build Specification repository and the Red Hat Enterprise Linux (RHEL)
+    specific variant repository.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - '🚀 Getting started: If you are new to Amazon EKS, we recommend that you follow our Getting Started chapter in
+    the Amazon EKS User Guide. If you already have a cluster, and you want to launch a node group with your new
+    AMI, see Launching Amazon EKS Worker Nodes.'
+  limitations:
+  - '🔒 Security: For security issues or concerns, please do not open an issue or pull request on GitHub. Please
+    report any suspected or confirmed security issues to AWS Security https://aws.amazon.com/security/vulnerability-reporting/'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-eks-custom-builds/blob/main/README.md
+  path: README.md
+  blob_sha: 4cd34c308b67ae0f29fdf488d25c7856def84829
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 35e8b4f4b0545de343ffc478f8e6a5f4df109eb6
+  truncated: false

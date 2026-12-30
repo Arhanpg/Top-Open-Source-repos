@@ -1,10 +1,10 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-29T21:52:01+00:00
+Updated: 2026-12-30T10:05:03+00:00
 
 ## Status counts
 
-- evidence_only: 582
+- evidence_only: 600
 - insufficient_evidence: 15
 
 ## Repository dossiers
@@ -577,6 +577,24 @@ Updated: 2026-12-29T21:52:01+00:00
 | openapi-docs-632991277 | evidence_only | [openapi-docs-632991277.md](openapi-docs-632991277.md) | [openapi-docs-632991277.yaml](openapi-docs-632991277.yaml) |
 | oufr-dev-docs-158289660 | evidence_only | [oufr-dev-docs-158289660.md](oufr-dev-docs-158289660.md) | [oufr-dev-docs-158289660.yaml](oufr-dev-docs-158289660.yaml) |
 | partner-rest-187280220 | evidence_only | [partner-rest-187280220.md](partner-rest-187280220.md) | [partner-rest-187280220.yaml](partner-rest-187280220.yaml) |
+| personal-provision-test-microsoftdocs-275971647 | evidence_only | [personal-provision-test-microsoftdocs-275971647.md](personal-provision-test-microsoftdocs-275971647.md) | [personal-provision-test-microsoftdocs-275971647.yaml](personal-provision-test-microsoftdocs-275971647.yaml) |
+| pipelines-anaconda-158604976 | evidence_only | [pipelines-anaconda-158604976.md](pipelines-anaconda-158604976.md) | [pipelines-anaconda-158604976.yaml](pipelines-anaconda-158604976.yaml) |
+| pipelines-cpp-494548367 | evidence_only | [pipelines-cpp-494548367.md](pipelines-cpp-494548367.md) | [pipelines-cpp-494548367.yaml](pipelines-cpp-494548367.yaml) |
+| pipelines-dotnet-core-139176728 | evidence_only | [pipelines-dotnet-core-139176728.md](pipelines-dotnet-core-139176728.md) | [pipelines-dotnet-core-139176728.yaml](pipelines-dotnet-core-139176728.yaml) |
+| pipelines-dotnet-core-docker-177626614 | evidence_only | [pipelines-dotnet-core-docker-177626614.md](pipelines-dotnet-core-docker-177626614.md) | [pipelines-dotnet-core-docker-177626614.yaml](pipelines-dotnet-core-docker-177626614.yaml) |
+| pipelines-go-146125188 | evidence_only | [pipelines-go-146125188.md](pipelines-go-146125188.md) | [pipelines-go-146125188.yaml](pipelines-go-146125188.yaml) |
+| pipelines-go-docker-183445484 | evidence_only | [pipelines-go-docker-183445484.md](pipelines-go-docker-183445484.md) | [pipelines-go-docker-183445484.yaml](pipelines-go-docker-183445484.yaml) |
+| pipelines-java-146190739 | evidence_only | [pipelines-java-146190739.md](pipelines-java-146190739.md) | [pipelines-java-146190739.yaml](pipelines-java-146190739.yaml) |
+| pipelines-java-function-182320661 | evidence_only | [pipelines-java-function-182320661.md](pipelines-java-function-182320661.md) | [pipelines-java-function-182320661.yaml](pipelines-java-function-182320661.yaml) |
+| pipelines-javascript-139177154 | evidence_only | [pipelines-javascript-139177154.md](pipelines-javascript-139177154.md) | [pipelines-javascript-139177154.yaml](pipelines-javascript-139177154.yaml) |
+| pipelines-javascript-docker-184279590 | evidence_only | [pipelines-javascript-docker-184279590.md](pipelines-javascript-docker-184279590.md) | [pipelines-javascript-docker-184279590.yaml](pipelines-javascript-docker-184279590.yaml) |
+| pipelines-multistage-184619852 | evidence_only | [pipelines-multistage-184619852.md](pipelines-multistage-184619852.md) | [pipelines-multistage-184619852.yaml](pipelines-multistage-184619852.yaml) |
+| pipelines-php-147003796 | evidence_only | [pipelines-php-147003796.md](pipelines-php-147003796.md) | [pipelines-php-147003796.yaml](pipelines-php-147003796.yaml) |
+| pipelines-python-django-146140619 | evidence_only | [pipelines-python-django-146140619.md](pipelines-python-django-146140619.md) | [pipelines-python-django-146140619.yaml](pipelines-python-django-146140619.yaml) |
+| pipelines-ruby-147003833 | evidence_only | [pipelines-ruby-147003833.md](pipelines-ruby-147003833.md) | [pipelines-ruby-147003833.yaml](pipelines-ruby-147003833.yaml) |
+| pipelines-vmss-315400877 | evidence_only | [pipelines-vmss-315400877.md](pipelines-vmss-315400877.md) | [pipelines-vmss-315400877.yaml](pipelines-vmss-315400877.yaml) |
+| pipelines-xamarin-147003877 | evidence_only | [pipelines-xamarin-147003877.md](pipelines-xamarin-147003877.md) | [pipelines-xamarin-147003877.yaml](pipelines-xamarin-147003877.yaml) |
+| pipelines-xcode-147003927 | evidence_only | [pipelines-xcode-147003927.md](pipelines-xcode-147003927.md) | [pipelines-xcode-147003927.yaml](pipelines-xcode-147003927.yaml) |
 | playready-109300869 | evidence_only | [playready-109300869.md](playready-109300869.md) | [playready-109300869.yaml](playready-109300869.yaml) |
 | powershell-docs-44411511 | evidence_only | [powershell-docs-44411511.md](powershell-docs-44411511.md) | [powershell-docs-44411511.yaml](powershell-docs-44411511.yaml) |
 | powershell-docs-dsc-395208070 | evidence_only | [powershell-docs-dsc-395208070.md](powershell-docs-dsc-395208070.md) | [powershell-docs-dsc-395208070.yaml](powershell-docs-dsc-395208070.yaml) |

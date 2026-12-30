@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T09:22:10+00:00
+- Generated: 2026-12-30T09:43:39+00:00
 
 ## Project purpose
 
@@ -63,7 +63,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, .devcontainer/Dockerfile
 - Sampled source files: src/activateRoslyn.ts, src/checkCSharpDevKitVersion.ts, src/checkDotNetRuntimeExtensionVersion.ts, src/checkSupportedPlatform.ts
 - Git tree state: captured
-- Evidence fingerprint: 2430c04583a33788af6988691b05a1101a0fff6fab878e258078c7adf08aa9a0
+- Evidence fingerprint: 6317b57275e4d6794262ceb5b112a3ff00456d48254ec2efd5141b1049f95b09
 
 ## Unverified / unknown
 

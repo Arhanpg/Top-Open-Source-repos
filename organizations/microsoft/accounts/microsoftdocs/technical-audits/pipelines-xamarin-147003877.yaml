@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T10:02:46+00:00'
+evidence_fingerprint: 93451f9457270822925463a7e40c0f08bd6fc49d8127b1853de311afcfa403ff
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/pipelines-xamarin
+  repository_id: 147003877
+  url: https://github.com/MicrosoftDocs/pipelines-xamarin
+  description: Sample Xamarin application referred to by Azure Pipelines documentation
+  default_branch: master
+  license_spdx: CC-BY-4.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-12-17T06:24:36Z'
+  stars: 25
+  readme_url: https://github.com/MicrosoftDocs/pipelines-xamarin/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f88d52f73515ae9a26d7a03ab73ed6eea076e184
+  manifest_paths: []
+  source_files_inspected:
+  - AwesomeApp/AwesomeApp.Android/MainActivity.cs
+  - AwesomeApp/AwesomeApp.Android/Properties/AssemblyInfo.cs
+  - AwesomeApp/AwesomeApp.iOS/AppDelegate.cs
+  - AwesomeApp/AwesomeApp.iOS/Main.cs
+  repository_tree:
+    status: captured
+    sha: 28d7654f1076a0be0dbb0ec1a6520c8d42aa2cd3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.microsoft.com.
+  why_used: Sample Xamarin application referred to by Azure Pipelines documentation
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: AwesomeApp/AwesomeApp.Android/MainActivity.cs,
+    AwesomeApp/AwesomeApp.Android/Properties/AssemblyInfo.cs, AwesomeApp/AwesomeApp.iOS/AppDelegate.cs, AwesomeApp/AwesomeApp.iOS/Main.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/pipelines-xamarin/blob/master/README.md
+  path: README.md
+  blob_sha: f88d52f73515ae9a26d7a03ab73ed6eea076e184
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 12005
+- type: Git tree
+  status: captured
+  sha: 28d7654f1076a0be0dbb0ec1a6520c8d42aa2cd3
+  truncated: false
+- type: source_file
+  path: AwesomeApp/AwesomeApp.Android/MainActivity.cs
+  blob_sha: 9feb42b243d3db6d8ca149cce5b60e386503e09c
+  retrieved: true
+- type: source_file
+  path: AwesomeApp/AwesomeApp.Android/Properties/AssemblyInfo.cs
+  blob_sha: 830c83ac2f83cea9d831a5ed595c239bbd5b6aba
+  retrieved: true
+- type: source_file
+  path: AwesomeApp/AwesomeApp.iOS/AppDelegate.cs
+  blob_sha: 165e5b29aeeb7999c2d9dd7e5d6a595ac366e292
+  retrieved: true
+- type: source_file
+  path: AwesomeApp/AwesomeApp.iOS/Main.cs
+  blob_sha: 11d45a1772d821e83138788d691174714648f999
+  retrieved: true

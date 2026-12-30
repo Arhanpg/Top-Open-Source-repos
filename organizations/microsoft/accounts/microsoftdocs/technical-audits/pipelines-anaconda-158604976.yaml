@@ -1,0 +1,73 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:40:58+00:00'
+evidence_fingerprint: 31a01cca90a9e75c50a4cf4e0ab3e366caee5aed4992b966bd91c6697bdf9e07
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/pipelines-anaconda
+  repository_id: 158604976
+  url: https://github.com/MicrosoftDocs/pipelines-anaconda
+  description: Example of creating and activating Anaconda environments on different OSs with Azure Pipelines
+  default_branch: master
+  license_spdx: CC-BY-4.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-04-29T17:33:56Z'
+  stars: 24
+  readme_url: https://github.com/MicrosoftDocs/pipelines-anaconda/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f88d52f73515ae9a26d7a03ab73ed6eea076e184
+  manifest_paths: []
+  source_files_inspected:
+  - src/matrix.py
+  repository_tree:
+    status: captured
+    sha: 1afc3f74523783eba2d8f63bc3ef7b5321322c9d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.microsoft.com.
+  why_used: Example of creating and activating Anaconda environments on different OSs with Azure Pipelines
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/__init__.py, src/matrix.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/pipelines-anaconda/blob/master/README.md
+  path: README.md
+  blob_sha: f88d52f73515ae9a26d7a03ab73ed6eea076e184
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 331
+- type: Git tree
+  status: captured
+  sha: 1afc3f74523783eba2d8f63bc3ef7b5321322c9d
+  truncated: false
+- type: source_file
+  path: src/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/matrix.py
+  blob_sha: 711a4fadff6539d4df6b01847a905ac9e42e9fe9
+  retrieved: true

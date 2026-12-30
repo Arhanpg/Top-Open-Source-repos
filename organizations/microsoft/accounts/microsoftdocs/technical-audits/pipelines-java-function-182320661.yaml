@@ -1,0 +1,82 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:51:14+00:00'
+evidence_fingerprint: 1550afac8c1cd0cdc34466aa64bc122373e5ab8355f637d14a0d89b528876adc
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/pipelines-java-function
+  repository_id: 182320661
+  url: https://github.com/MicrosoftDocs/pipelines-java-function
+  description: Sample Java function application referred to by Azure Pipelines documentation
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-09-27T19:01:28Z'
+  stars: 8
+  readme_url: https://github.com/MicrosoftDocs/pipelines-java-function/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 80ef5ab61935c997493de17ac25222470daa954b
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/functionp/Function.java
+  repository_tree:
+    status: captured
+    sha: dced91061f6cccf7ad39d53a98e82d5faea25c50
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.microsoft.com.
+  why_used: Sample Java function application referred to by Azure Pipelines documentation
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - azure-functions-java-library
+    - azure-functions-maven-plugin
+    - functionp-fabrikam
+    - junit-jupiter
+    - maven-clean-plugin
+    - maven-compiler-plugin
+    - mockito-core
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/functionp/Function.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/pipelines-java-function/blob/main/README.md
+  path: README.md
+  blob_sha: 80ef5ab61935c997493de17ac25222470daa954b
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: c7ad3c4de02168ce6a554b476d1396f1fc00e67c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 5699
+- type: Git tree
+  status: captured
+  sha: dced91061f6cccf7ad39d53a98e82d5faea25c50
+  truncated: false
+- type: source_file
+  path: src/main/java/functionp/Function.java
+  blob_sha: 31e93c7bded3ce72e34023031bbcf6991bd7c3bc
+  retrieved: true

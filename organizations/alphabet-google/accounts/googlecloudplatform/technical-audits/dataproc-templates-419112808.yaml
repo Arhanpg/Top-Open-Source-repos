@@ -1,0 +1,254 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:57:40+00:00'
+evidence_fingerprint: 981f3356b2c89ea99f9c2e98a1fddeca05117c237a309a588d2795daf1b12837
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/dataproc-templates
+  repository_id: 419112808
+  url: https://github.com/GoogleCloudPlatform/dataproc-templates
+  description: Dataproc templates and pipelines for solving in-cloud data tasks
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-04T01:19:23Z'
+  stars: 155
+  readme_url: https://github.com/GoogleCloudPlatform/dataproc-templates/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bab95a9922cd4a09e969357c1003be745ba06fc5
+  manifest_paths:
+  - .kokoro/requirements.txt
+  - java/pom.xml
+  - notebooks/requirements.txt
+  - python/requirements.txt
+  - python/setup.py
+  - gemini-codegen/java/pom.xml
+  source_files_inspected:
+  - python/main.py
+  - gemini-codegen/java/src/main/java/com/customer/app/CassandraToBigQuery.java
+  - gemini-codegen/java/src/main/java/com/customer/app/CsvToKafka.java
+  - gemini-codegen/java/src/main/java/com/customer/app/DeltaLakeToIceberg.java
+  repository_tree:
+    status: captured
+    sha: 46025ca3a95ff41dd9f63e95929b5e964dd15a72
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> NOTE: > This repository has been archived (starting from Apr 30, 2026). Templates are still available
+    to use. > Some of these templates are tested nightly on version 1.2 of Serverless for Apache Spark. If a different
+    version is being used or if the specific template does not suit your needs, the recommended approach is to develop
+    the Spark code with assistance from Google Gemini. This is elaborated further in Develop with Gemini.'
+  why_used: Dataproc templates and pipelines for solving in-cloud data tasks
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Java
+    - Jupyter Notebook
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '*'
+    - aopalliance
+    - argcomplete
+    - attrs
+    - black
+    - bleach
+    - cachetools
+    - caffeine
+    - certifi
+    - cffi
+    - charset-normalizer
+    - click
+    - colorlog
+    - commonmark
+    - commons-cli
+    - commons-codec
+    - commons-compress
+    - commons-csv
+    - commons-io
+    - conscrypt-openjdk-uber
+    - coverage
+    - cryptography
+    - dataproc-templates
+    - delta-spark_${scala.binary.version}
+    - delta-spark_2.13
+    - distlib
+    - docutils
+    - filelock
+    - gax-bom
+    - gcp-docuploader
+    - gcp-releasetool
+    - google-api-client
+    - google-api-core
+    - google-auth
+    - google-auth-library-bom
+    - google-cloud-bigquery
+    - google-cloud-bigtable
+    - google-cloud-core
+    - google-cloud-pubsub
+    - google-cloud-secret-manager
+    - google-cloud-secretmanager
+    - google-cloud-spanner
+    - google-cloud-spanner-bom
+    - google-cloud-spanner-jdbc
+    - google-cloud-storage
+    - google-crc32c
+    - google-oauth-client
+    - google-resumable-media
+    - googleapis-common-protos
+    - grpc-bom
+    - guava
+    - hbase-client
+    - hbase-spark
+    - hibernate-validator
+    - hibernate-validator-cdi
+    - iceberg-spark-runtime-${spark.major.version}_${scala.binary.version}
+    - iceberg-spark-runtime-3.5_2.13
+    - idna
+    - importlib-metadata
+    - jackson-annotations
+    - jackson-bom
+    - jackson-core
+    - jackson-databind
+    - jackson-dataformat-yaml
+    - jacoco-maven-plugin
+    - jakarta.el
+    - jaraco-classes
+    - javax.annotation-api
+    - javax.inject
+    - jeepney
+    - jinja2
+    - jnr-posix
+    - json
+    - json4s-jackson_${scala.binary.version}
+    - jsr305
+    - junit-jupiter
+    - junit-jupiter-engine
+    - kafka-clients
+    - keyring
+    - libraries-bom
+    - log4j
+    - logback-classic
+    - markupsafe
+    - maven-shade-plugin
+    - maven-surefire-plugin
+    - mock
+    - mongo-spark-connector_2.13
+    - more-itertools
+    - mysql-connector-j
+    - netty-bom
+    - nox
+    - numpy
+    - packaging
+    - pandas
+    - papermill
+    - pkginfo
+    - platformdirs
+    - postgresql
+    - protobuf
+    - protobuf-bom
+    - protobuf-java
+    - pyarrow
+    - pyasn1
+    - pyasn1-modules
+    - pycparser
+    - pygments
+    - pyjwt
+    - pyparsing
+    - pyperclip
+    - pyspark
+    - pytest
+    - pytest-cov
+    - python-dateutil
+    - readme-renderer
+    - requests
+    - requests-toolbelt
+    - rfc3986
+    - rich
+    - rsa
+    - secretstorage
+    build_and_package_tools:
+    - Maven project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: python/main.py, gemini-codegen/java/src/main/java/com/customer/app/CassandraToBigQuery.java,
+    gemini-codegen/java/src/main/java/com/customer/app/CsvToKafka.java, gemini-codegen/java/src/main/java/com/customer/app/DeltaLakeToIceberg.java'
+  setup_and_usage:
+  - 'Getting Started: 1) Clone this repository'
+  - 'Getting Started: git clone https://github.com/GoogleCloudPlatform/dataproc-templates.git'
+  - 'Getting Started: 2) Obtain authentication credentials'
+  - 'Getting Started: Create local credentials by running the following command and following the'
+  - 'Getting Started: oauth2 flow (read more about the command here.'
+  - 'Getting Started: gcloud auth application-default login'
+  - 'Getting Started: Or manually set the GOOGLE_APPLICATION_CREDENTIALS environment variable'
+  - 'Getting Started: to point to a service account key JSON file path.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/dataproc-templates/blob/main/README.md
+  path: README.md
+  blob_sha: bab95a9922cd4a09e969357c1003be745ba06fc5
+  retrieved: true
+- type: manifest
+  path: .kokoro/requirements.txt
+  blob_sha: 81179e4b4894f91c3fdcbe01ea797378168d311a
+  retrieved: true
+- type: manifest
+  path: java/pom.xml
+  blob_sha: 329470fdde9c72b6facdf88b619ff52553e61cc0
+  retrieved: true
+- type: manifest
+  path: notebooks/requirements.txt
+  blob_sha: 15034118c48b0fa507cf293c74b1bb1a79e3c784
+  retrieved: true
+- type: manifest
+  path: python/requirements.txt
+  blob_sha: c15696a553b9a22d83cfe454d399397006743af3
+  retrieved: true
+- type: manifest
+  path: python/setup.py
+  blob_sha: 26518f80a3424ea865bcea254ab0afe81c47a987
+  retrieved: true
+- type: manifest
+  path: gemini-codegen/java/pom.xml
+  blob_sha: ad48d52e01f9aa8b10fc277b24288214eddaecc7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 572102
+    Java: 533428
+    Jupyter Notebook: 283773
+    Shell: 38618
+    Dockerfile: 6119
+- type: Git tree
+  status: captured
+  sha: 46025ca3a95ff41dd9f63e95929b5e964dd15a72
+  truncated: false
+- type: source_file
+  path: python/main.py
+  blob_sha: 200d182c7c4468fbb89da36aa5e9645f81b2495b
+  retrieved: true
+- type: source_file
+  path: gemini-codegen/java/src/main/java/com/customer/app/CassandraToBigQuery.java
+  blob_sha: c42afd4de0a29c6b8a8ee8c1a4dfef225e71829c
+  retrieved: true
+- type: source_file
+  path: gemini-codegen/java/src/main/java/com/customer/app/CsvToKafka.java
+  blob_sha: a2a99dbdab01bcb884c3ae4aa07f3784bb2bf57a
+  retrieved: true
+- type: source_file
+  path: gemini-codegen/java/src/main/java/com/customer/app/DeltaLakeToIceberg.java
+  blob_sha: 6faec161dda67f879c3806f3f786457bd846b719
+  retrieved: true

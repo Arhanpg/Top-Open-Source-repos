@@ -1,0 +1,201 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:47:24+00:00'
+evidence_fingerprint: 74d8749150fd966f425aa53bb00efb00489a283273b8c4844fc3198b6df66bc8
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/dataplex-catalog-transfer-tooling
+  repository_id: 928414506
+  url: https://github.com/GoogleCloudPlatform/dataplex-catalog-transfer-tooling
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-17T05:20:19Z'
+  stars: 5
+  readme_url: https://github.com/GoogleCloudPlatform/dataplex-catalog-transfer-tooling/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1f30671e8fa57ebd886a824377d80514709b3aff
+  manifest_paths:
+  - requirements.txt
+  - services/handlers/clean_up/Dockerfile
+  - services/handlers/convert_private_tag_templates/Dockerfile
+  - services/handlers/fetch_policies/Dockerfile
+  - services/handlers/fetch_projects/Dockerfile
+  - services/handlers/fetch_resources/Dockerfile
+  source_files_inspected:
+  - services/handlers/clean_up/main.py
+  - services/handlers/convert_private_tag_templates/main.py
+  - services/handlers/fetch_policies/main.py
+  - services/handlers/fetch_projects/main.py
+  repository_tree:
+    status: captured
+    sha: 96f61addfcec16f5175cb1c33059310d8c835e5c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is not an officially supported Google product. This project is not eligible for the [Google Open
+    Source Software Vulnerability Rewards Program](https://bughunters.google.com/open-source-security).
+  why_used: This is not an officially supported Google product. This project is not eligible for the [Google Open
+    Source Software Vulnerability Rewards Program](https://bughunters.google.com/open-source-security).
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - Deprecated
+    - Flask
+    - Jinja2
+    - MarkupSafe
+    - Werkzeug
+    - annotated-types
+    - anyio
+    - asgiref
+    - astroid
+    - black
+    - blinker
+    - cachetools
+    - certifi
+    - charset-normalizer
+    - click
+    - colorama
+    - dill
+    - fastapi
+    - google-api-core
+    - google-api-python-client
+    - google-auth
+    - google-auth-httplib2
+    - google-cloud-access-context-manager
+    - google-cloud-appengine-logging
+    - google-cloud-asset
+    - google-cloud-audit-log
+    - google-cloud-bigquery
+    - google-cloud-bigquery-storage
+    - google-cloud-core
+    - google-cloud-datacatalog
+    - google-cloud-dataplex
+    - google-cloud-logging
+    - google-cloud-org-policy
+    - google-cloud-os-config
+    - google-cloud-quotas
+    - google-cloud-resource-manager
+    - google-cloud-run
+    - google-cloud-scheduler
+    - google-cloud-tasks
+    - google-crc32c
+    - google-resumable-media
+    - googleapis-common-protos
+    - grpc-google-iam-v1
+    - grpcio
+    - grpcio-status
+    - h11
+    - httplib2
+    - idna
+    - importlib_metadata
+    - iniconfig
+    - isort
+    - itsdangerous
+    - mccabe
+    - mypy-extensions
+    - opentelemetry-api
+    - packaging
+    - pathspec
+    - platformdirs
+    - pluggy
+    - proto-plus
+    - protobuf
+    - pyasn1
+    - pyasn1_modules
+    - pydantic
+    - pydantic_core
+    - pylint
+    - pyparsing
+    - pytest
+    - pytest-env
+    - python-dateutil
+    - requests
+    - rsa
+    - six
+    - sniffio
+    - starlette
+    - tomlkit
+    - typing_extensions
+    - uritemplate
+    - urllib3
+    - uvicorn
+    - wrapt
+    - zipp
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: services/handlers/clean_up/main.py,
+    services/handlers/convert_private_tag_templates/main.py, services/handlers/fetch_policies/main.py, services/handlers/fetch_projects/main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/dataplex-catalog-transfer-tooling/blob/main/README.md
+  path: README.md
+  blob_sha: 1f30671e8fa57ebd886a824377d80514709b3aff
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 966621f4ed244e69a18762b23885e077558378d6
+  retrieved: true
+- type: manifest
+  path: services/handlers/clean_up/Dockerfile
+  blob_sha: e487bfcd53e2d2aca4accfe2bf4952c138b0e05e
+  retrieved: true
+- type: manifest
+  path: services/handlers/convert_private_tag_templates/Dockerfile
+  blob_sha: 861c9f3d8be396eb57b58508ca272472375b8f97
+  retrieved: true
+- type: manifest
+  path: services/handlers/fetch_policies/Dockerfile
+  blob_sha: 71a6a1cdd8d1be02a07f9d72e2a4a0687633de5f
+  retrieved: true
+- type: manifest
+  path: services/handlers/fetch_projects/Dockerfile
+  blob_sha: 0eddc42b55a73eb4a3cdb739f6136467854d38e8
+  retrieved: true
+- type: manifest
+  path: services/handlers/fetch_resources/Dockerfile
+  blob_sha: 5ddaefca6b9d3fbeb5acedecd599d08cf0bd52bf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 462672
+    Dockerfile: 14607
+- type: Git tree
+  status: captured
+  sha: 96f61addfcec16f5175cb1c33059310d8c835e5c
+  truncated: false
+- type: source_file
+  path: services/handlers/clean_up/main.py
+  blob_sha: adbf6f388653fdd5aff74fa3049fcdb656d30dd8
+  retrieved: true
+- type: source_file
+  path: services/handlers/convert_private_tag_templates/main.py
+  blob_sha: 767085e823897944030d2b3169be004ae5b0ec5e
+  retrieved: true
+- type: source_file
+  path: services/handlers/fetch_policies/main.py
+  blob_sha: 004c7bee6b91c55b75c5864f392f615f5e147586
+  retrieved: true
+- type: source_file
+  path: services/handlers/fetch_projects/main.py
+  blob_sha: ca064670681f0a09de5a84599b19a05e64cbf1c0
+  retrieved: true

@@ -1,0 +1,174 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:40:27+00:00'
+evidence_fingerprint: 318e70a9e011be7af4f102c7af8e97199a18864ae2a21f00d01a39af09a8764d
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/bedrock-usage-analyzer
+  repository_id: 1103897872
+  url: https://github.com/awslabs/bedrock-usage-analyzer
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-09T09:59:35Z'
+  stars: 24
+  readme_url: https://github.com/awslabs/bedrock-usage-analyzer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9a632f7fef21e216aaaea638d05938501342fc24
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - src/bedrock_usage_analyzer/__main__.py
+  - src/bedrock_usage_analyzer/__init__.py
+  - src/bedrock_usage_analyzer/aws/__init__.py
+  - src/bedrock_usage_analyzer/aws/bedrock.py
+  repository_tree:
+    status: captured
+    sha: d3fa6c039bb74982dd48df2d490a463ee6fec589
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This CLI tool visualizes foundation model (FM) usage in Amazon Bedrock. It calculates the tokens-per-minute/TPM
+    and requests-per-minute/RPM. It also aggregates the FM usage across Bedrock application inference profiles and
+    provides visibility on current usage gap towards the service quotas.
+  why_used: This CLI tool visualizes foundation model (FM) usage in Amazon Bedrock. It calculates the tokens-per-minute/TPM
+    and requests-per-minute/RPM. It also aggregates the FM usage across Bedrock application inference profiles and
+    provides visibility on current usage gap towards the service quotas.
+  core_features:
+  - name: account:ListRegions - List enabled AWS regions (for bedrock-usage-analyzer refresh regions, and for refresh
+      quota-index when there is no regions.yml for the cre
+    description: account:ListRegions - List enabled AWS regions (for bedrock-usage-analyzer refresh regions, and
+      for refresh quota-index when there is no regions.yml for the credentials' partition)
+    evidence:
+    - 'README.md#Option 2: Full Feature Access (Complete)'
+  - name: ec2:DescribeRegions - Fallback region listing where account:ListRegions is unavailable (for example in
+      GovCloud); used by the same commands
+    description: ec2:DescribeRegions - Fallback region listing where account:ListRegions is unavailable (for example
+      in GovCloud); used by the same commands
+    evidence:
+    - 'README.md#Option 2: Full Feature Access (Complete)'
+  - name: bedrock:ListFoundationModels - List all foundation models (for bedrock-usage-analyzer refresh fm-list)
+    description: bedrock:ListFoundationModels - List all foundation models (for bedrock-usage-analyzer refresh fm-list)
+    evidence:
+    - 'README.md#Option 2: Full Feature Access (Complete)'
+  - name: servicequotas:ListServiceQuotas - List all Bedrock quotas (for bedrock-usage-analyzer refresh fm-quotas)
+    description: servicequotas:ListServiceQuotas - List all Bedrock quotas (for bedrock-usage-analyzer refresh fm-quotas)
+    evidence:
+    - 'README.md#Option 2: Full Feature Access (Complete)'
+  - name: servicequotas:GetServiceQuota, servicequotas:GetAWSDefaultServiceQuota - Check every mapped quota code
+      in each region before a code is removed as missing (for b
+    description: servicequotas:GetServiceQuota, servicequotas:GetAWSDefaultServiceQuota - Check every mapped quota
+      code in each region before a code is removed as missing (for bedrock-usage-analyzer refresh quota-index and
+      refresh fm-quotas)
+    evidence:
+    - 'README.md#Option 2: Full Feature Access (Complete)'
+  - name: bedrock:InvokeModel - Invoke Claude models for intelligent quota mapping (for bedrock-usage-analyzer refresh
+      fm-quotas only, restricted to Claude models)
+    description: bedrock:InvokeModel - Invoke Claude models for intelligent quota mapping (for bedrock-usage-analyzer
+      refresh fm-quotas only, restricted to Claude models)
+    evidence:
+    - 'README.md#Option 2: Full Feature Access (Complete)'
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - defusedcsv
+    - jinja2
+    - numpy
+    - platformdirs
+    - pyyaml
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/bedrock_usage_analyzer/__main__.py,
+    src/bedrock_usage_analyzer/__init__.py, src/bedrock_usage_analyzer/aws/__init__.py, src/bedrock_usage_analyzer/aws/bedrock.py'
+  setup_and_usage:
+  - 'Bedrock Token Usage Statistics Calculator: [](https://pypi.org/project/bedrock-usage-analyzer/)'
+  - 'Bedrock Token Usage Statistics Calculator: This CLI tool visualizes foundation model (FM) usage in Amazon Bedrock.
+    It calculates the tokens-per-minute/TPM and requests-per-minute/RPM. It also aggregates the FM usage across
+    Bedrock application inference profiles and provides visibility on current usage gap towards the service quotas.'
+  - 'Bedrock Token Usage Statistics Calculator: The tool works in commercial AWS regions and in AWS GovCloud (US)
+    (us-gov-east-1, us-gov-west-1); see AWS GovCloud (US) and other partitions. You can analyze a whole foundation
+    model or pick specific application inference profiles.'
+  - 'Bedrock Token Usage Statistics Calculator: While Amazon CloudWatch already provides metrics for the FMs used
+    in Bedrock, it might not be straightforward to calculate TPM & RPM, to aggregate token usage across application
+    inference profiles, and see how each profile contributes to usage. Also, the quota lookup needs to be done separately
+    via AWS service quotas. With this tool, you can specif'
+  - 'Bedrock Token Usage Statistics Calculator: This CLI tool can help answers:'
+  - 'Bedrock Token Usage Statistics Calculator: 1. What is the usage TPM and RPM of this FM?'
+  - 'Bedrock Token Usage Statistics Calculator: 2. What is the total TPM across all of Bedrock application inference
+    profiles for that model?'
+  - 'Bedrock Token Usage Statistics Calculator: 3. What project/application tags contribute the most to my usage
+    of that model? (provided that you tag the application inference profile appropriately)'
+  limitations:
+  - 'Security Best Practices: 1. **Principle of Least Privilege**: Use Option 1 if you don''t need to refresh metadata'
+  - 'Security Best Practices: 2. **Resource Restrictions**: The bedrock:InvokeModel permission is limited to Claude
+    models only that is used in quota mapping'
+  - 'Security Best Practices: 3. **No Write Permissions**: All permissions are read-only except for model invocation'
+  - 'Security Best Practices: 4. **Region Scoping**: Consider adding Condition blocks to restrict to specific regions
+    if needed'
+  - 'Default Locations (via platformdirs): | Linux | ~/.local/share/bedrock-usage-analyzer/ |'
+  - 'Default Locations (via platformdirs): | macOS | ~/Library/Application Support/bedrock-usage-analyzer/ |'
+  - 'Default Locations (via platformdirs): | Windows | %LOCALAPPDATA%\bedrock-usage-analyzer\ |'
+  - 'Security Considerations: - **Credentials**: Never commit AWS credentials to the repository'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/bedrock-usage-analyzer/blob/main/README.md
+  path: README.md
+  blob_sha: 9a632f7fef21e216aaaea638d05938501342fc24
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 7bda2619db98207fcf75245dbfd690de60fe311d
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: daefea4a4358435889d29d42e4f673de0193fec4
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: f5be4303be62dee57f902ffb39edcf6d637a1663
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 781114
+    HTML: 68120
+    Shell: 4421
+- type: Git tree
+  status: captured
+  sha: d3fa6c039bb74982dd48df2d490a463ee6fec589
+  truncated: false
+- type: source_file
+  path: src/bedrock_usage_analyzer/__main__.py
+  blob_sha: dd9252cc56e8ae7cfbb73bb729d7af4379128988
+  retrieved: true
+- type: source_file
+  path: src/bedrock_usage_analyzer/__init__.py
+  blob_sha: a18b0411c6acb1577de75f57de278098f3f270e8
+  retrieved: true
+- type: source_file
+  path: src/bedrock_usage_analyzer/aws/__init__.py
+  blob_sha: 1ce4dc983738bc51061dcd8d00e2ae878bc3ffa6
+  retrieved: true
+- type: source_file
+  path: src/bedrock_usage_analyzer/aws/bedrock.py
+  blob_sha: a21ba5015089a9e0d5fb259738954ff738504f2e
+  retrieved: true

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-23T20:20:29+00:00
+- Generated: 2026-12-30T09:57:24+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, packages/annotation-converter/package.json, packages/edmx-parser/package.json, packages/fe-mockserver-admin/package.json, packages/fe-mockserver-core/package.json, packages/fe-mockserver-plugin-cds/package.json
 - Sampled source files: packages/annotation-converter/src/index.ts, packages/edmx-parser/src/index.ts, packages/fe-mockserver-admin/src/index.ts, packages/fe-mockserver-core/src/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 8679566f075dbe8d36ff56caf6b5547470f5b0a84a7dad5bb9cc01b39c4cefae
+- Evidence fingerprint: da8bc93a5f65de63647c2ad7c5eac0529b01f6626a65fabf55dae50c9e867597
 
 ## Unverified / unknown
 

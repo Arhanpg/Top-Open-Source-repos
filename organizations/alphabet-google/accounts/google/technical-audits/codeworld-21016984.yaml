@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:57:31+00:00'
+evidence_fingerprint: 1deb635838a7923fc25ff371593ace49b6d79f3bc440457926b255dc68636a71
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/codeworld
+  repository_id: 21016984
+  url: https://github.com/google/codeworld
+  description: Educational computer programming environment using Haskell
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-13T13:49:35Z'
+  stars: 1274
+  readme_url: https://github.com/google/codeworld/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c127b74f741de6d898222407caa687abf5e6ee32
+  manifest_paths:
+  - Dockerfile
+  source_files_inspected:
+  - web/js/utils/index.js
+  - base.sh
+  - build.sh
+  - codeworld-api/jsbits/sim_fp.js
+  repository_tree:
+    status: captured
+    sha: dca5a84d8a0b70024fc4349c02f27ac52e7f14f6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: CodeWorld =========
+  why_used: Educational computer programming environment using Haskell
+  core_features: []
+  technology_stack:
+    languages:
+    - Haskell
+    - JavaScript
+    - CSS
+    - HTML
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: web/js/utils/index.js,
+    base.sh, build.sh, codeworld-api/jsbits/sim_fp.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/codeworld/blob/master/README.md
+  path: README.md
+  blob_sha: c127b74f741de6d898222407caa687abf5e6ee32
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 9adc488eb5d0f27a23db3015ed7a5bba6cbcc07f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Haskell: 839237
+    JavaScript: 256873
+    CSS: 50687
+    HTML: 40685
+    Shell: 25412
+    Dockerfile: 299
+- type: Git tree
+  status: captured
+  sha: dca5a84d8a0b70024fc4349c02f27ac52e7f14f6
+  truncated: false
+- type: source_file
+  path: web/js/utils/index.js
+  blob_sha: 637b0cfa168309f652ee18c26602c9aec4dfb97d
+  retrieved: true
+- type: source_file
+  path: base.sh
+  blob_sha: e63cfffb60b4e3181d9a704fc6c7e5b3a72e994d
+  retrieved: true
+- type: source_file
+  path: build.sh
+  blob_sha: 3d3cad78f8b69eb3cb04e5ca95358ed5367519d6
+  retrieved: true
+- type: source_file
+  path: codeworld-api/jsbits/sim_fp.js
+  blob_sha: adaa26fd8dfa1a5c3bd79b36bb841c48f3bfa8b2
+  retrieved: true

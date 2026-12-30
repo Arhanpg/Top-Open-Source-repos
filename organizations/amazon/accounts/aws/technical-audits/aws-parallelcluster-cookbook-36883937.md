@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T00:42:51+00:00
+- Generated: 2026-12-30T09:46:04+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Gemfile, .devcontainer/Dockerfile, cookbooks/iptables/Gemfile, test/unit/requirements.txt, cookbooks/aws-parallelcluster-platform/files/cookbook_virtualenv/requirements.txt, cookbooks/aws-parallelcluster-platform/files/pcluster-diag/pyproject.toml
 - Sampled source files: cookbooks/aws-parallelcluster-platform/files/pcluster-diag/pcluster_diag/cli.py, cookbooks/aws-parallelcluster-platform/files/pcluster-diag/pcluster_diag/core/__init__.py, cookbooks/aws-parallelcluster-platform/files/pcluster-diag/pcluster_diag/core/constants.py, cookbooks/aws-parallelcluster-platform/files/pcluster-diag/pcluster_diag/core/context_builder.py
 - Git tree state: captured
-- Evidence fingerprint: 25174a9575393e11f035103ee2f5f2e13823791d1454c6456dc7b9702f4e52fe
+- Evidence fingerprint: 289e576f65471e9a3c814ccfffaf46f8cbf00eb63ac918fe7d06accb5cf840bf
 
 ## Unverified / unknown
 

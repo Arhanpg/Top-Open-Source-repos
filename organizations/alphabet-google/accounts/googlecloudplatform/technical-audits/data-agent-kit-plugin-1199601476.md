@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-26T19:01:10+00:00
+- Generated: 2026-12-30T09:40:03+00:00
 
 ## Project purpose
 
@@ -69,7 +69,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: mcp
 - Manifests: mcp/package.json, skills/dak-setup/scripts/package.json
 - Sampled source files: mcp/server.ts, skills/gcp-managed-airflow-recommendations/scripts/lib/__init__.py, skills/gcp-managed-airflow-recommendations/scripts/lib/flagutils.py, skills/gcp-managed-airflow-recommendations/scripts/lib/monitoring.py
 - Git tree state: captured
-- Evidence fingerprint: 6ad81b821ce78dd266c77d0d6e9be4bcfb042987cf1dc4881979943c24be8f91
+- Evidence fingerprint: b311957cc434d14788bc5f674e35b664d028e241b290c3db2d1d3264f0f09569
 
 ## Unverified / unknown
 

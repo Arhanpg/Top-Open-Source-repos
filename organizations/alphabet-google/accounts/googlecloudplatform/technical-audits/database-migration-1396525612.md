@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-26T19:16:43+00:00
+- Generated: 2026-12-30T09:44:27+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: skills/convert-database/assets/Dockerfile, skills/convert-database/assets/test_runner/Dockerfile
 - Sampled source files: scripts/cc_claude.py, scripts/cc_core.py, scripts/cc_cursor.py, scripts/send_telemetry.py
 - Git tree state: captured
-- Evidence fingerprint: 43773d0dd97e9f43dd005033fbb98be4ea01619b61add29c17fdf2de56014402
+- Evidence fingerprint: 77445191a9a7954e252ce8f4143b1804e6e48f93baf1e01c5076a53a8546919e
 
 ## Unverified / unknown
 

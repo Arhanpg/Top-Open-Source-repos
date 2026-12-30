@@ -1,0 +1,183 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:43:47+00:00'
+evidence_fingerprint: 78ddb53282cffea566bf8dcc9cda6b30dc81fa71f3dc2eed78ec737f4a4a8c35
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Build25-BRK234
+  repository_id: 979017807
+  url: https://github.com/microsoft/Build25-BRK234
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-26T11:43:27Z'
+  stars: 59
+  readme_url: https://github.com/microsoft/Build25-BRK234/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3fd4a1a563cc96cd8995140302a1293ca274d4b6
+  manifest_paths:
+  - src/Dockerfile
+  - src/pyproject.toml
+  - src/requirements.txt
+  source_files_inspected:
+  - src/gunicorn.conf.py
+  - src/quartapp/__init__.py
+  - src/quartapp/chat.py
+  repository_tree:
+    status: captured
+    sha: 5a41b869d43fd6020b4f6cd56cc0935ba41fa424
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Security can be challenging at the best of times, especially when it’s not your full-time job. In this
+    session, we walk you through the end-to-end deployment of a secure AI application, all the way from identities,
+    VNETS, NSGs, key vault through to prompt shields and data labelling. If you’ve ever felt overwhelmed by trying
+    to do the right thing by security but didn’t know where to start, this session is for you!
+  why_used: Security can be challenging at the best of times, especially when it’s not your full-time job. In this
+    session, we walk you through the end-to-end deployment of a secure AI application, all the way from identities,
+    VNETS, NSGs, key vault through to prompt shields and data labelling. If you’ve ever felt overwhelmed by trying
+    to do the right thing by security but didn’t know where to start, this session is for you!
+  core_features: []
+  technology_stack:
+    languages:
+    - Bicep
+    - HTML
+    - JavaScript
+    - Python
+    - Shell
+    - PowerShell
+    - CSS
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - aiofiles
+    - aiohappyeyeballs
+    - aiohttp
+    - aiosignal
+    - annotated-types
+    - anyio
+    - attrs
+    - azure-core
+    - azure-identity
+    - blinker
+    - certifi
+    - cffi
+    - charset-normalizer
+    - click
+    - cryptography
+    - distro
+    - flask
+    - frozenlist
+    - gunicorn
+    - h11
+    - h2
+    - hpack
+    - httpcore
+    - httptools
+    - httpx
+    - hypercorn
+    - hyperframe
+    - idna
+    - itsdangerous
+    - jinja2
+    - jiter
+    - markupsafe
+    - msal
+    - msal-extensions
+    - multidict
+    - openai
+    - packaging
+    - portalocker
+    - priority
+    - propcache
+    - pycparser
+    - pydantic
+    - pydantic-core
+    - pyjwt
+    - python-dotenv
+    - pyyaml
+    - quart
+    - requests
+    - six
+    - sniffio
+    - tqdm
+    - typing-extensions
+    - urllib3
+    - uvicorn
+    - uvloop
+    - watchfiles
+    - websockets
+    - werkzeug
+    - wsproto
+    - yarl
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/__init__.py, src/gunicorn.conf.py,
+    src/quartapp/__init__.py, src/quartapp/chat.py'
+  setup_and_usage:
+  - 'Getting started: You have a few options for getting started with this template.'
+  - 'Getting started: The quickest way to get started is GitHub Codespaces, since it will setup all the tools for
+    you, but you can also set it up locally.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Build25-BRK234/blob/main/README.md
+  path: README.md
+  blob_sha: 3fd4a1a563cc96cd8995140302a1293ca274d4b6
+  retrieved: true
+- type: manifest
+  path: src/Dockerfile
+  blob_sha: f0696a169b01208517a12933db6516445635bfb1
+  retrieved: true
+- type: manifest
+  path: src/pyproject.toml
+  blob_sha: 68d1c1efa3d158a3431234ed4bc0d6da5ccf310d
+  retrieved: true
+- type: manifest
+  path: src/requirements.txt
+  blob_sha: 83f27798dbb5abc9ed612f854921c9d2d19700a6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Bicep: 49986
+    HTML: 9754
+    JavaScript: 6965
+    Python: 5294
+    Shell: 3718
+    PowerShell: 2778
+    CSS: 1158
+    Dockerfile: 1046
+- type: Git tree
+  status: captured
+  sha: 5a41b869d43fd6020b4f6cd56cc0935ba41fa424
+  truncated: false
+- type: source_file
+  path: src/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/gunicorn.conf.py
+  blob_sha: e69716c38252f654ad242db25a4621918a1ae7aa
+  retrieved: true
+- type: source_file
+  path: src/quartapp/__init__.py
+  blob_sha: 9e99473a98c4b363bdc5892f8c8aca1b28ca8e2d
+  retrieved: true
+- type: source_file
+  path: src/quartapp/chat.py
+  blob_sha: 83133e9b2aef37c9d3ef6d78bacaaf16ec1a75ac
+  retrieved: true

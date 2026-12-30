@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-26T23:53:41+00:00
+- Generated: 2026-12-30T09:44:04+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, Makefile, tools/go.mod, deployments/container/Dockerfile, deployments/container/Makefile, deployments/devel/Dockerfile
 - Sampled source files: cmd/main.go, hack/docs-release/main.go, .agents/skills/nim-operator-install/scripts/validate-nim-operator-install.sh, .agents/skills/nim-operator-uninstall/scripts/validate-nim-operator-uninstall.sh
 - Git tree state: captured
-- Evidence fingerprint: 6afb1717d6b22929521030eca5f4d7fb28078d4eff2ca7942f2263e6a269c42c
+- Evidence fingerprint: fe3e0abb6bc3ec6db6a33fcb5d450b34385cd2c25ab3086fe1746598964c4d32
 
 ## Unverified / unknown
 

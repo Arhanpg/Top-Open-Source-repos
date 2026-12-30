@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:50:51+00:00'
+evidence_fingerprint: 0c7bf0a7bbd30ef3c5fa3276bbdb11f7d3d7162035542343ee805bd23d75e483
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/SynapseRTSEventGrid
+  repository_id: 541428383
+  url: https://github.com/Azure/SynapseRTSEventGrid
+  description: Synapse Real Time sync based on Event grid
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-03-28T16:41:12Z'
+  stars: 0
+  readme_url: https://github.com/Azure/SynapseRTSEventGrid/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c9cad8e85b2196f1f1557760f961f23f46d89900
+  manifest_paths: []
+  source_files_inspected:
+  - EventGridPublisher/EventGridPublisherService.cs
+  - Logging/IAppLogger.cs
+  - Logging/LogAdapter.cs
+  - Models/EventDetails.cs
+  repository_tree:
+    status: captured
+    sha: 375190b2148fe0099b3d85e45db93f0db89efe32
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Synapse Real Time sync based on Event grid
+  why_used: Synapse Real Time sync based on Event grid
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: EventGridPublisher/EventGridPublisherService.cs,
+    Logging/IAppLogger.cs, Logging/LogAdapter.cs, Models/EventDetails.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/SynapseRTSEventGrid/blob/main/README.md
+  path: README.md
+  blob_sha: c9cad8e85b2196f1f1557760f961f23f46d89900
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 17294
+- type: Git tree
+  status: captured
+  sha: 375190b2148fe0099b3d85e45db93f0db89efe32
+  truncated: false
+- type: source_file
+  path: EventGridPublisher/EventGridPublisherService.cs
+  blob_sha: 13957a68334f82570565e97d3b02bb81a02c9ef8
+  retrieved: true
+- type: source_file
+  path: Logging/IAppLogger.cs
+  blob_sha: c73f5a12ea390c45c73016632a5fa32fc914e5cd
+  retrieved: true
+- type: source_file
+  path: Logging/LogAdapter.cs
+  blob_sha: 294bc62c79e4998ed15b3beca0071d1e32797189
+  retrieved: true
+- type: source_file
+  path: Models/EventDetails.cs
+  blob_sha: 7035e57d4f2175de589366f9375bc96b79e7009e
+  retrieved: true

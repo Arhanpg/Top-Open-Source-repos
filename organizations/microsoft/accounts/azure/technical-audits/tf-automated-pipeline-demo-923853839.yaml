@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:53:46+00:00'
+evidence_fingerprint: 9122740dce54c96f6f5b296241534739b42fb2eba9315583dfe014bbda812444
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/TF-Automated-Pipeline-Demo
+  repository_id: 923853839
+  url: https://github.com/Azure/TF-Automated-Pipeline-Demo
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-02-12T20:44:58Z'
+  stars: 2
+  readme_url: https://github.com/Azure/TF-Automated-Pipeline-Demo/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 66caabf441a49555ef5c10e8a9d4b2a2976a7fd4
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 491e8b97533c384c1692c47f27804ef8b413c7c0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project creates an Azure DevOps Project, imports a sample Repository, sets up deployment pipelines
+    for multiple target environments (dev and prod) and creates all the backend Azure components. The point of the
+    demonstration is to show how to use pipelines and Service Principals to target environments and maintain DRY
+    coding principles; removing the need for multiple repos for multiple environments, no need for sharing credentials
+    with developers that can leak/wind up getting misused, etc… There are deployment options that can get the demo
+    closer to “real” production or make it work with potentially limited resources; like only having one Azure Subscription
+    to work with vs. multiple. Once deployed, the demo can be used to do some Terraform dev work just to show/see
+    how it functions in real production.
+  why_used: This project creates an Azure DevOps Project, imports a sample Repository, sets up deployment pipelines
+    for multiple target environments (dev and prod) and creates all the backend Azure components. The point of the
+    demonstration is to show how to use pipelines and Service Principals to target environments and maintain DRY
+    coding principles; removing the need for multiple repos for multiple environments, no need for sharing credentials
+    with developers that can leak/wind up getting misused, etc… There are deployment options that can get the demo
+    closer to “real” production or make it work with potentially limited resources; like only having one Azure Subscription
+    to work with vs. multiple. Once deployed, the demo can be used to do some Terraform dev work just to show/see
+    how it functions in real production.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Getting Started: • At least one, preferably two, Azure Subscription(s) that you have “Owner” access to'
+  - 'Getting Started: • Azure DevOps Organization that you have the ability to create, manage, delete Projects'
+  - 'Getting Started: • Terraform, Azure CLI, and VS Code installed on your local machine and/or an existing VM
+    – instructions follow on how to set this up if you haven’t previously installed and done this part'
+  - 'Getting Started: If you do not have access to multiple Azure Subscriptions, don’t worry. That’s not a deal
+    breaker. All the code and deployments will work with only one Subscription, it is just one step removed from
+    showing the true power of this type of deployment. Ideally, you have two subscriptions to use for maximum “wow”
+    factor.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/TF-Automated-Pipeline-Demo/blob/main/README.md
+  path: README.md
+  blob_sha: 66caabf441a49555ef5c10e8a9d4b2a2976a7fd4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 32188
+- type: Git tree
+  status: captured
+  sha: 491e8b97533c384c1692c47f27804ef8b413c7c0
+  truncated: false

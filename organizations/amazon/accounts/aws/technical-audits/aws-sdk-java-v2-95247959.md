@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T09:26:43+00:00
+- Generated: 2026-12-30T09:59:17+00:00
 
 ## Project purpose
 
@@ -49,11 +49,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/aws/aws-sdk-java-v2/blob/master/README.md
-- README SHA: 7c8d78fe86530c3df9ce0e088eb33cae6d1bebff
+- README SHA: 3008cbc25e47d5063c69cf5634f00cf8c9f6f90e
 - Manifests: pom.xml, archetypes/pom.xml, aws-sdk-java/pom.xml, bom-internal/pom.xml, bom/pom.xml, build-tools/pom.xml
 - Sampled source files: archetypes/archetype-app-quickstart/src/main/resources/archetype-resources/src/main/java/App.java, archetypes/archetype-app-quickstart/src/main/resources/archetype-resources/src/main/java/DependencyFactory.java, archetypes/archetype-app-quickstart/src/main/resources/archetype-resources/src/main/java/Handler.java, archetypes/archetype-lambda/src/main/resources/archetype-resources/src/main/java/__handlerClassName__.java
 - Git tree state: captured
-- Evidence fingerprint: d01d9675cf8dd612976ab003cdd291a1c1ced4d6ef6f50dac1fe362744c6395e
+- Evidence fingerprint: e1f5f30ef163f7abac4f014170d32bcd62438de1b86b6a34f98c94086e8059eb
 
 ## Unverified / unknown
 

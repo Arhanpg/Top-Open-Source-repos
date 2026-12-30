@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T23:39:05+00:00
+- Generated: 2026-12-30T09:40:11+00:00
 
 ## Project purpose
 
@@ -52,7 +52,7 @@ No setup information established.
 - Manifests: Cargo.toml, Makefile, nsm-lib/Cargo.toml, nsm-test/Cargo.toml, nsm-test/Makefile
 - Sampled source files: nsm-lib/src/lib.rs, src/api/mod.rs, src/driver/mod.rs, src/lib.rs
 - Git tree state: captured
-- Evidence fingerprint: 1dff7ecc39ec89828d3a240b0b18016552bd6ad2db3d7d2c1d19e6a8583bb527
+- Evidence fingerprint: e5bf47cf32f5054290e7b3930793b819b2e4a85affacabe556c0feebbfe04a7f
 
 ## Unverified / unknown
 

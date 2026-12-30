@@ -1,0 +1,169 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T10:01:17+00:00'
+evidence_fingerprint: abcd2f5db929e49ef88204068368aa697353f19d080141294e4aa8ae75d8d863
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Build26-BRK205-aspire-for-agents-transform-how-you-build-and-deploy-distributed-apps
+  repository_id: 1207399243
+  url: https://github.com/microsoft/Build26-BRK205-aspire-for-agents-transform-how-you-build-and-deploy-distributed-apps
+  description: Resources for building and deploying distributed AI agent applications using .NET Aspire — orchestration,
+    service discovery, and observability for agentic workloads. From Microsoft Build 2026.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-19T20:48:39Z'
+  stars: 4
+  readme_url: https://github.com/microsoft/Build26-BRK205-aspire-for-agents-transform-how-you-build-and-deploy-distributed-apps/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 101c492e323ddbbb25061058d506ab4b4b841133
+  manifest_paths:
+  - src/package.json
+  - src/apps/web/package.json
+  - src/packages/shared/package.json
+  - src/services/api/package.json
+  - src/services/planner/package.json
+  - src/services/weather-python/pyproject.toml
+  source_files_inspected:
+  - src/packages/shared/src/index.ts
+  - src/services/api/src/server.ts
+  - src/services/weather-python/main.py
+  - src/apps/web/src/App.tsx
+  repository_tree:
+    status: captured
+    sha: f637ddcd2dae7f3de5eb6160e9cb5f15e32f07c9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Aspire is an agent-ready, code-first tool to compose, debug, and deploy any distributed app. It makes
+    it easier to build, run, debug, and deploy services across any language, stack, or cloud. It’s free and open
+    source at github.com/microsoft/aspire.
+  why_used: Resources for building and deploying distributed AI agent applications using .NET Aspire — orchestration,
+    service discovery, and observability for agentic workloads. From Microsoft Build 2026.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    - CSS
+    - HTML
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@azure/identity'
+    - '@github/copilot-sdk'
+    - '@opentelemetry/api'
+    - '@opentelemetry/auto-instrumentations-node'
+    - '@opentelemetry/exporter-metrics-otlp-grpc'
+    - '@opentelemetry/exporter-trace-otlp-grpc'
+    - '@opentelemetry/resources'
+    - '@opentelemetry/sdk-metrics'
+    - '@opentelemetry/sdk-node'
+    - '@opentelemetry/semantic-conventions'
+    - '@radix-ui/react-slot'
+    - '@tailwindcss/vite'
+    - '@types/cors'
+    - '@types/express'
+    - '@types/node'
+    - '@types/pg'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@vitejs/plugin-react'
+    - class-variance-authority
+    - clsx
+    - cors
+    - esbuild
+    - eslint
+    - express
+    - fastapi
+    - lucide-react
+    - nodemon
+    - pg
+    - react
+    - react-dom
+    - tailwind-merge
+    - tailwindcss
+    - tsx
+    - typescript
+    - typescript-eslint
+    - uvicorn
+    - vite
+    - vscode-jsonrpc
+    - zod
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/packages/shared/src/index.ts,
+    src/services/api/src/server.ts, src/services/weather-python/main.py, src/apps/web/src/App.tsx'
+  setup_and_usage:
+  - '🏠 Getting started on your own: Ready to try Aspire? Here''s the quickest path to your first app:'
+  - '🏠 Getting started on your own: 1. **Install the Aspire CLI**'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Build26-BRK205-aspire-for-agents-transform-how-you-build-and-deploy-distributed-apps/blob/main/README.md
+  path: README.md
+  blob_sha: 101c492e323ddbbb25061058d506ab4b4b841133
+  retrieved: true
+- type: manifest
+  path: src/package.json
+  blob_sha: 19885405b3d96225fa304863d3fd8b16706cdb41
+  retrieved: true
+- type: manifest
+  path: src/apps/web/package.json
+  blob_sha: 34c41fccf171e6ec5cce7794e17735f859b8a161
+  retrieved: true
+- type: manifest
+  path: src/packages/shared/package.json
+  blob_sha: 1d2f2ae692b47d4b4db304bdb5bd340626f925a8
+  retrieved: true
+- type: manifest
+  path: src/services/api/package.json
+  blob_sha: f21fe4e60c0e45c3b3e21473f92925e67bfa3d8b
+  retrieved: true
+- type: manifest
+  path: src/services/planner/package.json
+  blob_sha: 1357d1793c8dc5f34f020e89fbf975f6887c94ad
+  retrieved: true
+- type: manifest
+  path: src/services/weather-python/pyproject.toml
+  blob_sha: 99314ee810fdad35002186212c53d2e5b9009057
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 293019
+    Python: 2666
+    CSS: 1863
+    HTML: 641
+    JavaScript: 457
+- type: Git tree
+  status: captured
+  sha: f637ddcd2dae7f3de5eb6160e9cb5f15e32f07c9
+  truncated: false
+- type: source_file
+  path: src/packages/shared/src/index.ts
+  blob_sha: 85ef22c888187f00f40fe357f70913fdf1068c6e
+  retrieved: true
+- type: source_file
+  path: src/services/api/src/server.ts
+  blob_sha: 3dcadd35636375c413eb7d0a105f41fc2911efdd
+  retrieved: true
+- type: source_file
+  path: src/services/weather-python/main.py
+  blob_sha: 655c63ded112ab06135dd7076d20ce54f1efc396
+  retrieved: true
+- type: source_file
+  path: src/apps/web/src/App.tsx
+  blob_sha: f6fc11fae4076a17ba1d637068c6a36c3f3d960a
+  retrieved: true

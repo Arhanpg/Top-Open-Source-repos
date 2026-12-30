@@ -1,0 +1,175 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:58:03+00:00'
+evidence_fingerprint: 753ce280af599fd7ef79c585188aa2cae22b5f1da36f0cbba64027e30ecdb24b
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/cdk-eks-blueprints
+  repository_id: 366182375
+  url: https://github.com/awslabs/cdk-eks-blueprints
+  description: AWS Quick Start Team
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-25T15:56:57Z'
+  stars: 513
+  readme_url: https://github.com/awslabs/cdk-eks-blueprints/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e3101b57c900a8f1ed5ca2c5859870488cb57eef
+  manifest_paths:
+  - Makefile
+  - package.json
+  - lib/addons/ssm-agent/Dockerfile
+  source_files_inspected:
+  - lib/addons/ack/index.ts
+  - lib/addons/adot/index.ts
+  - lib/addons/amp/index.ts
+  - lib/addons/apache-airflow/index.ts
+  repository_tree:
+    status: captured
+    sha: 2c2ea83420c32a4a1031202a4fdf4aa8c991751c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> **⚠️ Important:** EKS Blueprints is an opinionated, developer-oriented **framework** that uses AWS
+    CDK as its provisioning engine. It is not a standard CDK construct library. It provides higher-level abstractions
+    — builder pattern, add-on orchestration, team management, and pipeline integration — that trade fine-grained
+    control for productivity. It is designed for development teams that want a batteries-included EKS experience
+    without deep infrastructure expertise. If your use case requires direct control over every CDK resource, consider
+    using the underlying aws-cdk-lib/aws-eks module directly.'
+  why_used: AWS Quick Start Team
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Shell
+    - JavaScript
+    - Makefile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/lambda-layer-kubectl-v29'
+    - '@aws-cdk/lambda-layer-kubectl-v30'
+    - '@aws-cdk/lambda-layer-kubectl-v31'
+    - '@aws-cdk/lambda-layer-kubectl-v32'
+    - '@aws-cdk/lambda-layer-kubectl-v33'
+    - '@aws-cdk/lambda-layer-kubectl-v34'
+    - '@aws-cdk/lambda-layer-kubectl-v35'
+    - '@aws-cdk/lambda-layer-kubectl-v36'
+    - '@aws-sdk/client-eks'
+    - '@aws-sdk/client-secrets-manager'
+    - '@eslint/js'
+    - '@types/assert'
+    - '@types/bcrypt'
+    - '@types/dot-object'
+    - '@types/jest'
+    - '@types/js-yaml'
+    - '@types/lodash.clonedeep'
+    - '@types/node'
+    - '@types/semver'
+    - '@types/uuid'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk
+    - aws-cdk-lib
+    - bcrypt
+    - constructs
+    - cpy-cli
+    - dot-object
+    - eslint
+    - jest
+    - js-yaml
+    - json-schema-to-typescript
+    - lodash
+    - reflect-metadata
+    - semver
+    - simple-base
+    - sync-request
+    - ts-deepmerge
+    - ts-jest
+    - ts-md5
+    - ts-node
+    - tslog
+    - typedoc
+    - typescript
+    - uuid
+    - yaml
+    - zod
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/addons/ack/index.ts,
+    lib/addons/adot/index.ts, lib/addons/amp/index.ts, lib/addons/apache-airflow/index.ts'
+  setup_and_usage:
+  - 'Getting Started: The easiest way to get started with EKS Blueprints is to follow our Getting Started guide.'
+  - 'What can I do with this QuickStart?: Customers can use this QuickStart to easily architect and deploy a multi-team
+    Blueprints built on EKS. Specifically, customers can leverage the eks-blueprints module to:'
+  - 'What can I do with this QuickStart?: - [x] Deploy Well-Architected EKS clusters across any number of accounts
+    and regions.'
+  - 'What can I do with this QuickStart?: - [x] Manage cluster configuration, including addons that run in each
+    cluster, from a single Git repository.'
+  - 'What can I do with this QuickStart?: - [x] Define teams, namespaces, and their associated access permissions
+    for your clusters.'
+  - 'What can I do with this QuickStart?: - [x] Create Continuous Delivery(CD) pipelines that are responsible for
+    deploying your infrastructure.'
+  - 'What can I do with this QuickStart?: - [x] Leverage GitOps-based workflows for onboarding and managing workloads
+    for your teams.'
+  - 'What can I do with this QuickStart?: You can also find a sample implementation that resides in this repository
+    in bin/main.ts.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/cdk-eks-blueprints/blob/main/README.md
+  path: README.md
+  blob_sha: e3101b57c900a8f1ed5ca2c5859870488cb57eef
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: d2f2575f25751bbf08a69074c132290309e0f7de
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: c1354116c4a597d435fac1b80c1f59adf50c4caa
+  retrieved: true
+- type: manifest
+  path: lib/addons/ssm-agent/Dockerfile
+  blob_sha: 2d9d8292f1f37853e24cf7796e68b53041973684
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 892238
+    Shell: 4661
+    JavaScript: 3326
+    Makefile: 1578
+    Dockerfile: 120
+- type: Git tree
+  status: captured
+  sha: 2c2ea83420c32a4a1031202a4fdf4aa8c991751c
+  truncated: false
+- type: source_file
+  path: lib/addons/ack/index.ts
+  blob_sha: 886539b8e8b4c7eda3c8eafec2f5af711dda84a4
+  retrieved: true
+- type: source_file
+  path: lib/addons/adot/index.ts
+  blob_sha: 2165323a5a8ec2bb72dde858b4d75a1c46d8d627
+  retrieved: true
+- type: source_file
+  path: lib/addons/amp/index.ts
+  blob_sha: 57f39ad18f8f00bfaf82216180910f2efbf12cf0
+  retrieved: true
+- type: source_file
+  path: lib/addons/apache-airflow/index.ts
+  blob_sha: 581e82b8d07ec793640b2085b2c945b6cf6fb427
+  retrieved: true

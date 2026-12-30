@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:50:42+00:00'
+evidence_fingerprint: 6a055ad8e413fd26cdd40083026503c61a70f3f90c9e37eaf3731d563ece74ce
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/budget-controls-for-aws
+  repository_id: 859457071
+  url: https://github.com/awslabs/budget-controls-for-aws
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-16T16:53:43Z'
+  stars: 13
+  readme_url: https://github.com/awslabs/budget-controls-for-aws/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 82532a8524aa76f38744d7fce559425e4f30845c
+  manifest_paths: []
+  source_files_inspected:
+  - training_session_cap/index.py
+  - training_session_cap/test_index.py
+  repository_tree:
+    status: captured
+    sha: 8d0ae30044b3409b02397e08397e6b0adc1cfc62
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This solution is intended to help new AWS customers control their spend as they learn about AWS services.
+    It is deployed into a single AWS account, and runs within the single AWS region where it is deployed. An AWS
+    CloudFormation template configures several services that will create a budget for a user-defined amount. It
+    will send alerts when that budget is nearing exhaustion. Finally, it will take user-defined action against several
+    compute resources when the budget is about to be met. Storage, networking, and other services are not affected.
+    Currently, this solution supports the following compute resources:'
+  why_used: 'This solution is intended to help new AWS customers control their spend as they learn about AWS services.
+    It is deployed into a single AWS account, and runs within the single AWS region where it is deployed. An AWS
+    CloudFormation template configures several services that will create a budget for a user-defined amount. It
+    will send alerts when that budget is nearing exhaustion. Finally, it will take user-defined action against several
+    compute resources when the budget is about to be met. Storage, networking, and other services are not affected.
+    Currently, this solution supports the following compute resources:'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: training_session_cap/index.py,
+    training_session_cap/test_index.py'
+  setup_and_usage:
+  - 'Usage: Budget Controls for AWS uses resource tags to take specified actions on supported resources when the
+    monthly budget is near exhaustion. When a supported resource is missing the required tag, a remediation action
+    is triggered. It adds a tag named "BudgetControlAction" and sets the value to "Inform." When set to this value,
+    nothing will happen to the'
+  limitations:
+  - 'Limitations: The solution runs in a single account, and is deployed into a single region. If resources are
+    created in a second or multiple regions, the Budget Controls for AWS solution must also be deployed into those
+    regions.'
+  - 'Limitations: The AWS Config rule that detects missing BudgetControlAction tags or invalid values for those
+    tags is only triggered on configuration changes. If there are resources already provisioned in the AWS account
+    before the Budget Control solution is deployed, it may not assess these resources until the next time they have
+    a configuration change. It is con'
+  - 'Limitations: OpenSearch Domains can only use the BudgetControlAction tag values "Inform" and "Terminate." The
+    resource cannot be stopped. While the tag value of "Stop" is generally valid, it will not trigger any action
+    on this resource type.'
+  - 'Limitations: It is important to note that the Budget Controls for AWS solution will not prevent resources from
+    being restarted or created after the Budget has been exceeded and the actions triggered. The action Lambda function
+    is only triggered once, and then an e-mail is sent to the administrator notifying them of the actions that were
+    taken.'
+  - 'Other limitations specific to the SageMaker training sessions or RFT jobs: - Spend is read from the usage counters
+    on the session or job, which update about once a minute.'
+  - 'Other limitations specific to the SageMaker training sessions or RFT jobs: - Prices are public list prices.
+    Credits, discounts and private pricing are not applied, so if you pay less, your'
+  - 'Other limitations specific to the SageMaker training sessions or RFT jobs: bill is lower than the spend shown
+    and a dollar cap stops early. To cap regardless of price, add'
+  - 'Other limitations specific to the SageMaker training sessions or RFT jobs: BudgetControlMaxBilledTokens.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/budget-controls-for-aws/blob/main/README.md
+  path: README.md
+  blob_sha: 82532a8524aa76f38744d7fce559425e4f30845c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 21177
+- type: Git tree
+  status: captured
+  sha: 8d0ae30044b3409b02397e08397e6b0adc1cfc62
+  truncated: false
+- type: source_file
+  path: training_session_cap/index.py
+  blob_sha: 2c74f86ee4791e4cdf208dae538ab83e5ab8b00f
+  retrieved: true
+- type: source_file
+  path: training_session_cap/test_index.py
+  blob_sha: a11208b35454eb2f4e04570684ee8a7ad9c63d79
+  retrieved: true

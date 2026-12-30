@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T10:04:54+00:00'
+evidence_fingerprint: 22740b86582fa4fd2be7f96d4062f82d9f55f081eb78a79b75fd097859f058a9
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-eks-multi-cluster-workshop
+  repository_id: 359883127
+  url: https://github.com/aws-samples/amazon-eks-multi-cluster-workshop
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-04-20T16:41:42Z'
+  stars: 2
+  readme_url: https://github.com/aws-samples/amazon-eks-multi-cluster-workshop/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a169bdbe77955eb7ae12c554d666398e1a006513
+  manifest_paths:
+  - eks-multi/requirements.txt
+  - eks-multi/setup.py
+  source_files_inspected:
+  - eks-multi/app.py
+  - eks-multi/infra/eks/eks_cluster1.py
+  - eks-multi/infra/eks/eks_cluster2.py
+  - eks-multi/infra/eks/eks_cluster3.py
+  repository_tree:
+    status: captured
+    sha: d6c345c02eb73c822330f167d5ab371eb5ed1d15
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '// Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved. // SPDX-License-Identifier: CC-BY-SA-4.0'
+  why_used: '// Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved. // SPDX-License-Identifier: CC-BY-SA-4.0'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: eks-multi/app.py,
+    eks-multi/infra/eks/eks_cluster1.py, eks-multi/infra/eks/eks_cluster2.py, eks-multi/infra/eks/eks_cluster3.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-eks-multi-cluster-workshop/blob/main/README.md
+  path: README.md
+  blob_sha: a169bdbe77955eb7ae12c554d666398e1a006513
+  retrieved: true
+- type: manifest
+  path: eks-multi/requirements.txt
+  blob_sha: d6e1198b1ab1f5a7f19c6f1fc2ba7338438cf718
+  retrieved: true
+- type: manifest
+  path: eks-multi/setup.py
+  blob_sha: a69272a3bfcccf3f35606d257d17bc52ee94d407
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 10204
+    Shell: 3770
+- type: Git tree
+  status: captured
+  sha: d6c345c02eb73c822330f167d5ab371eb5ed1d15
+  truncated: false
+- type: source_file
+  path: eks-multi/app.py
+  blob_sha: 54837a55e4c4ef40e92131659268655ac5b4a235
+  retrieved: true
+- type: source_file
+  path: eks-multi/infra/eks/eks_cluster1.py
+  blob_sha: eebd7a927f4da3860e8797a4961d3a6d7a334c69
+  retrieved: true
+- type: source_file
+  path: eks-multi/infra/eks/eks_cluster2.py
+  blob_sha: b5be0ab2b6d6d78ec6800c41e0047d8abb770bb8
+  retrieved: true
+- type: source_file
+  path: eks-multi/infra/eks/eks_cluster3.py
+  blob_sha: c4582d44f3073f323dec35969a4b32309544ff12
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-29T21:51:58+00:00
+Updated: 2026-12-30T10:05:13+00:00
 
 ## Status counts
 
-- evidence_only: 532
+- evidence_only: 550
 - insufficient_evidence: 1
 - manual_reviewed: 3
 
@@ -542,9 +542,27 @@ Updated: 2026-12-29T21:51:58+00:00
 | build25-brk117-984834989 | evidence_only | [build25-brk117-984834989.md](build25-brk117-984834989.md) | [build25-brk117-984834989.yaml](build25-brk117-984834989.yaml) |
 | build25-brk122-986081156 | evidence_only | [build25-brk122-986081156.md](build25-brk122-986081156.md) | [build25-brk122-986081156.yaml](build25-brk122-986081156.yaml) |
 | build25-brk205-988556654 | evidence_only | [build25-brk205-988556654.md](build25-brk205-988556654.md) | [build25-brk205-988556654.yaml](build25-brk205-988556654.yaml) |
+| build25-brk225-983792172 | evidence_only | [build25-brk225-983792172.md](build25-brk225-983792172.md) | [build25-brk225-983792172.yaml](build25-brk225-983792172.yaml) |
+| build25-brk231-982394044 | evidence_only | [build25-brk231-982394044.md](build25-brk231-982394044.md) | [build25-brk231-982394044.yaml](build25-brk231-982394044.yaml) |
+| build25-brk233-978243563 | evidence_only | [build25-brk233-978243563.md](build25-brk233-978243563.md) | [build25-brk233-978243563.yaml](build25-brk233-978243563.yaml) |
+| build25-brk234-979017807 | evidence_only | [build25-brk234-979017807.md](build25-brk234-979017807.md) | [build25-brk234-979017807.yaml](build25-brk234-979017807.yaml) |
+| build25-dem529-984323134 | evidence_only | [build25-dem529-984323134.md](build25-dem529-984323134.md) | [build25-dem529-984323134.yaml](build25-dem529-984323134.yaml) |
+| build25-developer-actions-980261225 | evidence_only | [build25-developer-actions-980261225.md](build25-developer-actions-980261225.md) | [build25-developer-actions-980261225.yaml](build25-developer-actions-980261225.yaml) |
+| build25-lab304-972122443 | evidence_only | [build25-lab304-972122443.md](build25-lab304-972122443.md) | [build25-lab304-972122443.yaml](build25-lab304-972122443.yaml) |
+| build25-lab324-962051393 | evidence_only | [build25-lab324-962051393.md](build25-lab324-962051393.md) | [build25-lab324-962051393.yaml](build25-lab324-962051393.yaml) |
+| build25-lab329-961968497 | evidence_only | [build25-lab329-961968497.md](build25-lab329-961968497.md) | [build25-lab329-961968497.yaml](build25-lab329-961968497.yaml) |
 | build25-lab331-972083267 | evidence_only | [build25-lab331-972083267.md](build25-lab331-972083267.md) | [build25-lab331-972083267.yaml](build25-lab331-972083267.yaml) |
 | build25-lab333-964764080 | evidence_only | [build25-lab333-964764080.md](build25-lab333-964764080.md) | [build25-lab333-964764080.yaml](build25-lab333-964764080.yaml) |
 | build25-lab334-964798286 | evidence_only | [build25-lab334-964798286.md](build25-lab334-964798286.md) | [build25-lab334-964798286.yaml](build25-lab334-964798286.yaml) |
+| build25-lab370-986630712 | evidence_only | [build25-lab370-986630712.md](build25-lab370-986630712.md) | [build25-lab370-986630712.yaml](build25-lab370-986630712.yaml) |
+| build25armperf-984316338 | evidence_only | [build25armperf-984316338.md](build25armperf-984316338.md) | [build25armperf-984316338.yaml](build25armperf-984316338.yaml) |
+| build26-brk201-multi-agent-patterns-in-vs-code-you-wont-learn-from-docs-1207398816 | evidence_only | [build26-brk201-multi-agent-patterns-in-vs-code-you-wont-learn-from-docs-1207398816.md](build26-brk201-multi-agent-patterns-in-vs-code-you-wont-learn-from-docs-1207398816.md) | [build26-brk201-multi-agent-patterns-in-vs-code-you-wont-learn-from-docs-1207398816.yaml](build26-brk201-multi-agent-patterns-in-vs-code-you-wont-learn-from-docs-1207398816.yaml) |
+| build26-brk202-azure-devops-meets-github-the-path-to-ai-powered-sdlc-1207398907 | evidence_only | [build26-brk202-azure-devops-meets-github-the-path-to-ai-powered-sdlc-1207398907.md](build26-brk202-azure-devops-meets-github-the-path-to-ai-powered-sdlc-1207398907.md) | [build26-brk202-azure-devops-meets-github-the-path-to-ai-powered-sdlc-1207398907.yaml](build26-brk202-azure-devops-meets-github-the-path-to-ai-powered-sdlc-1207398907.yaml) |
+| build26-brk203-from-cli-to-pr-automating-the-path-to-merged-code-1207399004 | evidence_only | [build26-brk203-from-cli-to-pr-automating-the-path-to-merged-code-1207399004.md](build26-brk203-from-cli-to-pr-automating-the-path-to-merged-code-1207399004.md) | [build26-brk203-from-cli-to-pr-automating-the-path-to-merged-code-1207399004.yaml](build26-brk203-from-cli-to-pr-automating-the-path-to-merged-code-1207399004.yaml) |
+| build26-brk204-what-we-learned-shipping-vs-code-weekly-without-breaking-everything-1207399133 | evidence_only | [build26-brk204-what-we-learned-shipping-vs-code-weekly-without-breaking-everything-1207399133.md](build26-brk204-what-we-learned-shipping-vs-code-weekly-without-breaking-everything-1207399133.md) | [build26-brk204-what-we-learned-shipping-vs-code-weekly-without-breaking-everything-1207399133.yaml](build26-brk204-what-we-learned-shipping-vs-code-weekly-without-breaking-everything-1207399133.yaml) |
+| build26-brk205-aspire-for-agents-transform-how-you-build-and-deploy-distributed-apps-1207399243 | evidence_only | [build26-brk205-aspire-for-agents-transform-how-you-build-and-deploy-distributed-apps-1207399243.md](build26-brk205-aspire-for-agents-transform-how-you-build-and-deploy-distributed-apps-1207399243.md) | [build26-brk205-aspire-for-agents-transform-how-you-build-and-deploy-distributed-apps-1207399243.yaml](build26-brk205-aspire-for-agents-transform-how-you-build-and-deploy-distributed-apps-1207399243.yaml) |
+| build26-brk206-your-agent-anywhere-multiclient-multidevice-with-github-copilot-sdk-1207399352 | evidence_only | [build26-brk206-your-agent-anywhere-multiclient-multidevice-with-github-copilot-sdk-1207399352.md](build26-brk206-your-agent-anywhere-multiclient-multidevice-with-github-copilot-sdk-1207399352.md) | [build26-brk206-your-agent-anywhere-multiclient-multidevice-with-github-copilot-sdk-1207399352.yaml](build26-brk206-your-agent-anywhere-multiclient-multidevice-with-github-copilot-sdk-1207399352.yaml) |
+| build26-brk207-github-copilot-in-visual-studio-agents-that-debug-profile-and-test-1207399450 | evidence_only | [build26-brk207-github-copilot-in-visual-studio-agents-that-debug-profile-and-test-1207399450.md](build26-brk207-github-copilot-in-visual-studio-agents-that-debug-profile-and-test-1207399450.md) | [build26-brk207-github-copilot-in-visual-studio-agents-that-debug-profile-and-test-1207399450.yaml](build26-brk207-github-copilot-in-visual-studio-agents-that-debug-profile-and-test-1207399450.yaml) |
 | github-194898737 | evidence_only | [github-194898737.md](github-194898737.md) | [github-194898737.yaml](github-194898737.yaml) |
 | net-interactive-kernels-ads-342423762 | evidence_only | [net-interactive-kernels-ads-342423762.md](net-interactive-kernels-ads-342423762.md) | [net-interactive-kernels-ads-342423762.yaml](net-interactive-kernels-ads-342423762.yaml) |
 | net-modernization-in-a-day-255536764 | evidence_only | [net-modernization-in-a-day-255536764.md](net-modernization-in-a-day-255536764.md) | [net-modernization-in-a-day-255536764.yaml](net-modernization-in-a-day-255536764.yaml) |

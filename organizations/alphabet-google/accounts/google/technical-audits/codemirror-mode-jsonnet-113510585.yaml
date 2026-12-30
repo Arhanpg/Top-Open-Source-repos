@@ -1,0 +1,76 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:41:22+00:00'
+evidence_fingerprint: a0ef463aac42e6c1bbb9b3faed6baec9312da92c0ba67d33b2d1111a012edf03
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/codemirror-mode-jsonnet
+  repository_id: 113510585
+  url: https://github.com/google/codemirror-mode-jsonnet
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2019-03-27T22:41:42Z'
+  stars: 19
+  readme_url: https://github.com/google/codemirror-mode-jsonnet/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 370aa4d28c7040d7a57e8bd5bbd8862ef61c6b9f
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - jsonnet.js
+  repository_tree:
+    status: captured
+    sha: a743d8a3c5e4e65ab89d946403fd16c56a88a7ad
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Jsonnet integration for codemirror. Try it out here.
+  why_used: Jsonnet integration for codemirror. Try it out here.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: jsonnet.js'
+  setup_and_usage:
+  - 'Usage instructions: See index.html in this repo. Also available via npm install codemirror-mode-jsonnet.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/codemirror-mode-jsonnet/blob/master/README.md
+  path: README.md
+  blob_sha: 370aa4d28c7040d7a57e8bd5bbd8862ef61c6b9f
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 1c4856105050adf1a0b14434ffcfbfccf0bfc471
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 6521
+    HTML: 3391
+- type: Git tree
+  status: captured
+  sha: a743d8a3c5e4e65ab89d946403fd16c56a88a7ad
+  truncated: false
+- type: source_file
+  path: jsonnet.js
+  blob_sha: 2839393d35b0504853fc19beb97512d263014bec
+  retrieved: true

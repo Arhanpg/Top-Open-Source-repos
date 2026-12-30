@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T00:58:26+00:00
+- Generated: 2026-12-30T09:51:55+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Gemfile
 - Sampled source files: lib/aws-record.rb, lib/aws-record/record.rb, lib/aws-record/record/attribute.rb, lib/aws-record/record/attributes.rb
 - Git tree state: captured
-- Evidence fingerprint: af7ee833bbf7c1341534d4c4996b82df3717368bd150a5ef7093d5e29ed55b44
+- Evidence fingerprint: f0c04c86b7166290ca95d4606e95250af88b7e5aa82bf3a19641acd1bbfa5070
 
 ## Unverified / unknown
 

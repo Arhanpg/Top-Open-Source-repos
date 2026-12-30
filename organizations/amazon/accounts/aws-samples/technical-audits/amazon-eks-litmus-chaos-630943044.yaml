@@ -1,0 +1,195 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T10:02:14+00:00'
+evidence_fingerprint: a111a2a699f395985e41545290cdcef7d5641f3452985558db50cacc35e39faf
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-eks-litmus-chaos
+  repository_id: 630943044
+  url: https://github.com/aws-samples/amazon-eks-litmus-chaos
+  description: Leveraging observability and LitmusChaos to run chaos experiments with sample demo applications on
+    Amazon EKS.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-08-30T06:20:03Z'
+  stars: 5
+  readme_url: https://github.com/aws-samples/amazon-eks-litmus-chaos/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a337b8ea6f19ac0413304b362e77afdf5eff82e6
+  manifest_paths:
+  - src/counter-service/Dockerfile
+  - src/counter-service/go.mod
+  - src/like-service/Dockerfile
+  - src/like-service/go.mod
+  - src/ui-app/Dockerfile
+  - src/ui-app/package.json
+  source_files_inspected:
+  - src/counter-service/main.go
+  - src/like-service/main.go
+  - src/ui-app/src/App.js
+  - src/ui-app/src/config/index.js
+  repository_tree:
+    status: captured
+    sha: 26733e07989cfba2a80d67343ea000e24b055361
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains sample templates and microservices for a session on Chaos Engineering at AWS
+    Summit ASEAN 2023.
+  why_used: Leveraging observability and LitmusChaos to run chaos experiments with sample demo applications on Amazon
+    EKS.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Go
+    - CSS
+    - HTML
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@emotion/react'
+    - '@emotion/styled'
+    - '@fontsource/roboto'
+    - '@mui/icons-material'
+    - '@mui/material'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - axios
+    - github.com/beorn7/perks
+    - github.com/cespare/xxhash/v2
+    - github.com/dgryski/go-rendezvous
+    - github.com/felixge/httpsnoop
+    - github.com/fsnotify/fsnotify
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/go-redsync/redsync/v4
+    - github.com/golang/protobuf
+    - github.com/hashicorp/errwrap
+    - github.com/hashicorp/go-multierror
+    - github.com/hashicorp/hcl
+    - github.com/jackc/pgpassfile
+    - github.com/jackc/pgservicefile
+    - github.com/jackc/pgx/v5
+    - github.com/jinzhu/inflection
+    - github.com/jinzhu/now
+    - github.com/magiconair/properties
+    - github.com/matttproud/golang_protobuf_extensions
+    - github.com/mitchellh/mapstructure
+    - github.com/pelletier/go-toml/v2
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/redis/go-redis/v9
+    - github.com/rs/cors
+    - github.com/spf13/afero
+    - github.com/spf13/cast
+    - github.com/spf13/jwalterweatherman
+    - github.com/spf13/pflag
+    - github.com/spf13/viper
+    - github.com/subosito/gotenv
+    - go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/exporters/prometheus
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/sdk
+    - go.opentelemetry.io/otel/sdk/metric
+    - go.opentelemetry.io/otel/trace
+    - go.uber.org/automaxprocs
+    - golang.org/x/crypto
+    - golang.org/x/sys
+    - golang.org/x/text
+    - google.golang.org/protobuf
+    - gopkg.in/ini.v1
+    - gopkg.in/yaml.v3
+    - gorm.io/driver/postgres
+    - gorm.io/gorm
+    - react
+    - react-dom
+    - react-router-dom
+    - react-scripts
+    - recharts
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/counter-service/main.go,
+    src/like-service/main.go, src/ui-app/src/App.js, src/ui-app/src/config/index.js'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-eks-litmus-chaos/blob/main/README.md
+  path: README.md
+  blob_sha: a337b8ea6f19ac0413304b362e77afdf5eff82e6
+  retrieved: true
+- type: manifest
+  path: src/counter-service/Dockerfile
+  blob_sha: e0da1e652b1fcc49676da3d766fab8f614bbec81
+  retrieved: true
+- type: manifest
+  path: src/counter-service/go.mod
+  blob_sha: 30b02b3d980ec8db6c9d804074d2e76d6acf6310
+  retrieved: true
+- type: manifest
+  path: src/like-service/Dockerfile
+  blob_sha: e0da1e652b1fcc49676da3d766fab8f614bbec81
+  retrieved: true
+- type: manifest
+  path: src/like-service/go.mod
+  blob_sha: cb076b4aa01c5274e0e75c36b1f626cd2d30f31e
+  retrieved: true
+- type: manifest
+  path: src/ui-app/Dockerfile
+  blob_sha: a10e74e9e70f5e2894b71698fdb2f039bc7ae217
+  retrieved: true
+- type: manifest
+  path: src/ui-app/package.json
+  blob_sha: fd0f5b501479e1f1a2f25bee7a33a18d86d40b14
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 15799
+    Go: 15183
+    CSS: 4095
+    HTML: 1107
+    Dockerfile: 1078
+- type: Git tree
+  status: captured
+  sha: 26733e07989cfba2a80d67343ea000e24b055361
+  truncated: false
+- type: source_file
+  path: src/counter-service/main.go
+  blob_sha: 906c8afe8a8b436580c14e95583cb41497cc5723
+  retrieved: true
+- type: source_file
+  path: src/like-service/main.go
+  blob_sha: 13fae44ae99fb3bc45df7e34a0b3467f62394cd0
+  retrieved: true
+- type: source_file
+  path: src/ui-app/src/App.js
+  blob_sha: 21afcd583a6d920e71a1d3148a4459a81fa06ff4
+  retrieved: true
+- type: source_file
+  path: src/ui-app/src/config/index.js
+  blob_sha: 38359ba6d6ecf274ea66576c1453349076d55afe
+  retrieved: true

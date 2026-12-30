@@ -1,0 +1,139 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:55:07+00:00'
+evidence_fingerprint: c2914a39156a7c8c7424ff5924520d2a65614fc6a0e56b6ee24b919d965eef90
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/causalif
+  repository_id: 1070939697
+  url: https://github.com/awslabs/causalif
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-31T19:54:43Z'
+  stars: 18
+  readme_url: https://github.com/awslabs/causalif/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3a61cc968cf867b1140e8689c91273ee1ae3af9c
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - causalif/__init__.py
+  - causalif/benchmarks.py
+  - causalif/core.py
+  - causalif/prompts.py
+  repository_tree:
+    status: captured
+    sha: ca100dec54bbca3b9f7de8bddd96103e0b60d367
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '---'
+  why_used: '---'
+  core_features:
+  - name: '**Node Colors**: Degree of separation from target factor (red = direct, blue = distant)'
+    description: '**Node Colors**: Degree of separation from target factor (red = direct, blue = distant)'
+    evidence:
+    - README.md#Visualization Features
+  - name: '**Edge Colors**: Same color scheme as nodes'
+    description: '**Edge Colors**: Same color scheme as nodes'
+    evidence:
+    - README.md#Visualization Features
+  - name: '**Arrows**: Direction of causality'
+    description: '**Arrows**: Direction of causality'
+    evidence:
+    - README.md#Visualization Features
+  - name: '**Hover Information**: Detailed relationship information'
+    description: '**Hover Information**: Detailed relationship information'
+    evidence:
+    - README.md#Visualization Features
+  - name: '**Interactive**: Zoom, pan, and click for details'
+    description: '**Interactive**: Zoom, pan, and click for details'
+    evidence:
+    - README.md#Visualization Features
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - hypothesis
+    - langchain-core
+    - networkx
+    - numpy
+    - pandas
+    - pgmpy
+    - plotly
+    - scikit-learn
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: causalif/__init__.py,
+    causalif/benchmarks.py, causalif/core.py, causalif/prompts.py'
+  setup_and_usage:
+  - 'Basic Usage: from causalif import set_causalif_engine, causalif_tool, visualize_causalif_results'
+  - 'Basic Usage: from langchain_aws import ChatBedrockConverse'
+  limitations:
+  - 'Limitations: **Not ideal for**: Pure quantitative data or feedback-loop driven inference. Built for hybrid
+    qualitative + quantitative analysis.'
+  - 'Limitations: **Data**: Min 100 samples recommended, 10-20 variables max run at a time, Complexity is O(n² ×
+    k)'
+  - 'Limitations: **LLM**: May hallucinate, reflects training biases, 2-5 calls per variable pair'
+  - 'Limitations: **Assumptions**: DAG structure (no cycles), no unmeasured confounders, conditional independence'
+  - 'Limitations: **Do-operator**: Only works in causal direction (ancestor → descendant), not reverse'
+  - 'Limitations: **Mitigation**: Use max_degrees for filtering, temperature=0 for consistency, validate with domain
+    expertise'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/causalif/blob/main/README.md
+  path: README.md
+  blob_sha: 3a61cc968cf867b1140e8689c91273ee1ae3af9c
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 452a8278b16b575cffc6edf1ef4725d9493a89d7
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 7f63ad8731e7fe22c785ff467597fdc8209ca426
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 1447c22f0be1171012943c7969e5388f03c0545c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 315879
+- type: Git tree
+  status: captured
+  sha: ca100dec54bbca3b9f7de8bddd96103e0b60d367
+  truncated: false
+- type: source_file
+  path: causalif/__init__.py
+  blob_sha: d0979447751dc0563a7a9e8b3a74be03485d7af1
+  retrieved: true
+- type: source_file
+  path: causalif/benchmarks.py
+  blob_sha: acba6456c46857453ae9aa7cc250129c89f2d8ef
+  retrieved: true
+- type: source_file
+  path: causalif/core.py
+  blob_sha: d65cfd4fdafd65786de72a23afff7f1bd1e267a9
+  retrieved: true
+- type: source_file
+  path: causalif/prompts.py
+  blob_sha: 988cf2bf508ac84acab146c543d8e1f2e9062a68
+  retrieved: true

@@ -1,0 +1,200 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:43:24+00:00'
+evidence_fingerprint: 916c4447f45884ea01cc6cad7535e9d85211a6849cffd456df1e61f46fb0feee
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/benchmark-ai
+  repository_id: 139193821
+  url: https://github.com/awslabs/benchmark-ai
+  description: Anubis (formerly known as Benchmark AI), measures the goodness of machine learning workloads
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-11-08T18:02:06Z'
+  stars: 19
+  readme_url: https://github.com/awslabs/benchmark-ai/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 3f6a404c6e30790cc3def97c4584ef33f302ca5f
+  manifest_paths:
+  - Makefile
+  - pyproject.toml
+  - anubis-cron-job/Makefile
+  - anubis-cron-job/requirements.txt
+  - anubis-cron-job/setup.py
+  - bai-bff/Makefile
+  source_files_inspected:
+  - anubis-cron-job/src/anubis_cron_job/__main__.py
+  - cloudwatch-exporter/src/cloudwatch_exporter/__main__.py
+  - executor/src/executor/__main__.py
+  - executor/src/transpiler/__main__.py
+  repository_tree:
+    status: captured
+    sha: 1b9d3a2ad7f0cb24f6a28763af795ffbc25670bf
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Copyright 2019 Amazon.com, Inc. or its affiliates. All Rights Reserved.
+  why_used: Anubis (formerly known as Benchmark AI), measures the goodness of machine learning workloads
+  core_features:
+  - name: Simple single _declarative__ input file that gives user full control of Model / Framework / Hardware dimensions
+    description: Simple single _declarative__ input file that gives user full control of Model / Framework / Hardware
+      dimensions
+    evidence:
+    - README.md#Features
+  - name: Simple command-line interface
+    description: Simple command-line interface
+    evidence:
+    - README.md#Features
+  - name: Strong Reproducibility
+    description: Strong Reproducibility
+    evidence:
+    - README.md#Features
+  - name: Efficient Dataset Caching
+    description: Efficient Dataset Caching
+    evidence:
+    - README.md#Features
+  - name: Ease of use and deployment
+    description: Ease of use and deployment
+    evidence:
+    - README.md#Features
+  - name: Encourages and enables self-service paradigm (anyone can spin up Anubis)
+    description: Encourages and enables self-service paradigm (anyone can spin up Anubis)
+    evidence:
+    - README.md#Features
+  - name: Designed to be future proof
+    description: Designed to be future proof
+    evidence:
+    - README.md#Features
+  - name: Built around open standards
+    description: Built around open standards
+    evidence:
+    - README.md#Features
+  - name: Cloud native, cloud ready and cloud scalable ++
+    description: Cloud native, cloud ready and cloud scalable ++
+    evidence:
+    - README.md#Features
+  - name: benchmarks training and inference work loads
+    description: benchmarks training and inference work loads
+    evidence:
+    - README.md#Features
+  - name: kubeflow support (MPI jobs).
+    description: kubeflow support (MPI jobs).
+    evidence:
+    - README.md#Features
+  - name: horovod support
+    description: horovod support
+    evidence:
+    - README.md#Features
+  - name: provides dashboard of operational metrics for runs
+    description: provides dashboard of operational metrics for runs
+    evidence:
+    - README.md#Features
+  - name: provides capability to dashboard user defined metrics for runs
+    description: provides capability to dashboard user defined metrics for runs
+    evidence:
+    - README.md#Features
+  - name: powerful query and alerting capabilities (leveraging Prometheus PromQL + Alert Manager)
+    description: powerful query and alerting capabilities (leveraging Prometheus PromQL + Alert Manager)
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - HCL
+    - Clojure
+    - Makefile
+    - Dockerfile
+    - HTML
+    - Smarty
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: anubis-cron-job/src/anubis_cron_job/__main__.py,
+    cloudwatch-exporter/src/cloudwatch_exporter/__main__.py, executor/src/executor/__main__.py, executor/src/transpiler/__main__.py'
+  setup_and_usage:
+  - 'Usage: Anubis provides two fundamental scripts.'
+  - 'Usage: One is the installer anubis-setup, that is used to...'
+  - 'Usage: - create, configure, operate and destroy the Anubis infrastructure'
+  - 'Usage: The other is the anubis client tool that allows users to...'
+  - 'Usage: - run a benchmark: anbis --submit resnet50-descriptor.toml'
+  - 'Usage: - monitor the progress of a run''s activities anubis --status'
+  - 'Usage: - obtain information from a benchmark that was run: anubis --results'
+  - 'Usage: The envisioned use-case is that a team or group or org instantiates the service infrastructure to be
+    be used by its constituents. As such only the "admin" needs to run anubis-setup. While all users of Anubis interact
+    with it using the anubis client tool.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/benchmark-ai/blob/master/README.md
+  path: README.md
+  blob_sha: 3f6a404c6e30790cc3def97c4584ef33f302ca5f
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 01423e15b4ee1bfc29652399e24922ce8f632830
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: e34796ec5fa2c37e813322393a39d0802d2ddc99
+  retrieved: true
+- type: manifest
+  path: anubis-cron-job/Makefile
+  blob_sha: c31375f4848db239f786ce07915c23423f28df23
+  retrieved: true
+- type: manifest
+  path: anubis-cron-job/requirements.txt
+  blob_sha: 21f80b9fd2f78ed1626c5e2555c223eb579e55fa
+  retrieved: true
+- type: manifest
+  path: anubis-cron-job/setup.py
+  blob_sha: ee744214dd521ffa1f15a971e231e6da4911d24f
+  retrieved: true
+- type: manifest
+  path: bai-bff/Makefile
+  blob_sha: 59fcf8a2ae53936c8458f4a9c094b6956ff0d9b4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 737932
+    Shell: 122805
+    HCL: 69542
+    Clojure: 66444
+    Makefile: 33092
+    Dockerfile: 10553
+    HTML: 986
+    Smarty: 558
+- type: Git tree
+  status: captured
+  sha: 1b9d3a2ad7f0cb24f6a28763af795ffbc25670bf
+  truncated: false
+- type: source_file
+  path: anubis-cron-job/src/anubis_cron_job/__main__.py
+  blob_sha: 6314008b694c15157ca7b71965020f17c9399fae
+  retrieved: true
+- type: source_file
+  path: cloudwatch-exporter/src/cloudwatch_exporter/__main__.py
+  blob_sha: decb5167a6af422d23a917a41439d43462891a15
+  retrieved: true
+- type: source_file
+  path: executor/src/executor/__main__.py
+  blob_sha: c539cbf02699ba4654a406a8fd327579f50ea861
+  retrieved: true
+- type: source_file
+  path: executor/src/transpiler/__main__.py
+  blob_sha: 03d0859ffdb89453a1313fffae52459828ebfc4f
+  retrieved: true

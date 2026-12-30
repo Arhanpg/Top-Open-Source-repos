@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:38:27+00:00'
+evidence_fingerprint: fd53937675a264b1c8242e116c61b58281e85afa204938029f22217a723a2b40
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/cocoapods-size
+  repository_id: 145721361
+  url: https://github.com/google/cocoapods-size
+  description: Measure the final binary size for the given set of Cocoapods.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-06-03T23:37:49Z'
+  stars: 235
+  readme_url: https://github.com/google/cocoapods-size/blob/master/README.md
+  readme_path: README.md
+  readme_sha: dd639634313b287fcca2dd41487f9b6a1dc67c63
+  manifest_paths: []
+  source_files_inspected:
+  - measure_cocoapod_size.py
+  - sizetestproject/SizeTest/AppDelegate.h
+  - sizetestproject/SizeTest/AppDelegate.m
+  - sizetestproject/SizeTest/main.m
+  repository_tree:
+    status: captured
+    sha: 0625944a2ebe478d93b5d15ba19919cd688f5c17
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: According to this article, the number one reason users uninstall apps is the size. Having a large app
+    can significantly reduce adoption and retention (at the time of writing, apps over 150MB cannot be downloaded
+    over a cellular network). As an SDK developer, it is even more critical to keep your library size in check,
+    as app developers will refuse using your SDK if it adds too much bloat to their app.
+  why_used: Measure the final binary size for the given set of Cocoapods.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Swift
+    - Objective-C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: measure_cocoapod_size.py,
+    sizetestproject/SizeTest/AppDelegate.h, sizetestproject/SizeTest/AppDelegate.m, sizetestproject/SizeTest/main.m'
+  setup_and_usage:
+  - 'Usage examples: Measuring the size of the CocoaPod named AFNetworking using the latest released version:'
+  - 'Usage examples: ./measure_cocoapod_size.py --cocoapods AFNetworking'
+  - 'Usage examples: Size comes out to be 231568 bytes (measured at version 3.2.1)'
+  - 'Usage examples: Measuring the size of the AFNetworking CocoaPod at version 3.2.0:'
+  - 'Usage examples: ./measure_cocoapod_size.py --cocoapods AFNetworking:3.2.0'
+  - 'Usage examples: Size comes out to be 231544 bytes'
+  - 'Usage examples: Measuring the size of the FirebaseMessaging CocoaPod at version 3.0.2 with FirebaseAnalytics
+    at version 5.0.0:'
+  - 'Usage examples: ./measure_cocoapod_size.py --cocoapods FirebaseMessaging:3.0.2 FirebaseAnalytics:5.0.0'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/cocoapods-size/blob/master/README.md
+  path: README.md
+  blob_sha: dd639634313b287fcca2dd41487f9b6a1dc67c63
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 19106
+    Swift: 4901
+    Objective-C: 4345
+- type: Git tree
+  status: captured
+  sha: 0625944a2ebe478d93b5d15ba19919cd688f5c17
+  truncated: false
+- type: source_file
+  path: measure_cocoapod_size.py
+  blob_sha: ec123d61bcc2202c77c140146cd80ec098a21c23
+  retrieved: true
+- type: source_file
+  path: sizetestproject/SizeTest/AppDelegate.h
+  blob_sha: b99ad4eb8ced9c4da66b8ae7951d61d778856e2f
+  retrieved: true
+- type: source_file
+  path: sizetestproject/SizeTest/AppDelegate.m
+  blob_sha: 146be3be5e94015a554474e69b989b35c639f550
+  retrieved: true
+- type: source_file
+  path: sizetestproject/SizeTest/main.m
+  blob_sha: 02c01d1a6ca3e128fbe93485846239e5f5d4db63
+  retrieved: true

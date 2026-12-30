@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:39:23+00:00'
+evidence_fingerprint: 4f7b07908d5a6f8d73ca900d2fd7f5562e232a7f7e2db558f4c624c07cadf91c
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Build25-BRK225
+  repository_id: 983792172
+  url: https://github.com/microsoft/Build25-BRK225
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-09-11T19:00:07Z'
+  stars: 7
+  readme_url: https://github.com/microsoft/Build25-BRK225/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8fe526a4e0f5579a3aca82ae060c99dfdbac6c95
+  manifest_paths:
+  - src/Python/SqueezeNetPython/requirements.txt
+  source_files_inspected:
+  - src/Python/SqueezeNetPython/main.py
+  - src/CPP/CppConsoleDesktop/CppConsoleDesktop/CppConsoleDesktop.cpp
+  - src/CPP/CppResnetBuildDemo/CppResnetBuildDemo/CppResnetBuildDemo.cpp
+  - src/CPP/CppResnetBuildDemo/CppResnetBuildDemo/ResnetModelHelper.cpp
+  repository_tree:
+    status: captured
+    sha: a8b0f0e0d8460905f37a0c019a5f2c29db7ef369
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '*This repository is now read-only. Stay up to date with Microsoft and AI at https://learn.microsoft.com/ai.*'
+  why_used: '*This repository is now read-only. Stay up to date with Microsoft and AI at https://learn.microsoft.com/ai.*'
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C#
+    - Python
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies:
+    - numpy
+    - onnxruntime-winml
+    - pillow
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Python/SqueezeNetPython/main.py,
+    src/CPP/CppConsoleDesktop/CppConsoleDesktop/CppConsoleDesktop.cpp, src/CPP/CppResnetBuildDemo/CppResnetBuildDemo/CppResnetBuildDemo.cpp,
+    src/CPP/CppResnetBuildDemo/CppResnetBuildDemo/ResnetModelHelper.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Build25-BRK225/blob/main/README.md
+  path: README.md
+  blob_sha: 8fe526a4e0f5579a3aca82ae060c99dfdbac6c95
+  retrieved: true
+- type: manifest
+  path: src/Python/SqueezeNetPython/requirements.txt
+  blob_sha: a00431a16005d3f56df6b1df22c987bb823f6a6d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 42235
+    C#: 30621
+    Python: 3210
+    PowerShell: 2267
+- type: Git tree
+  status: captured
+  sha: a8b0f0e0d8460905f37a0c019a5f2c29db7ef369
+  truncated: false
+- type: source_file
+  path: src/Python/SqueezeNetPython/main.py
+  blob_sha: 80c8b6905fdb2a4ffc42a160dbd62107bb78ca9c
+  retrieved: true
+- type: source_file
+  path: src/CPP/CppConsoleDesktop/CppConsoleDesktop/CppConsoleDesktop.cpp
+  blob_sha: e3a4aeb643f24386003c1079fd63bd30e82db8ed
+  retrieved: true
+- type: source_file
+  path: src/CPP/CppResnetBuildDemo/CppResnetBuildDemo/CppResnetBuildDemo.cpp
+  blob_sha: a5cb5a025c4c1a8299c5d3cc37ab86fdbf1f9daf
+  retrieved: true
+- type: source_file
+  path: src/CPP/CppResnetBuildDemo/CppResnetBuildDemo/ResnetModelHelper.cpp
+  blob_sha: 5446ba4aef808537a4d5dd7fb9346306b5332a85
+  retrieved: true

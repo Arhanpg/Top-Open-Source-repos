@@ -1,0 +1,135 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:57:55+00:00'
+evidence_fingerprint: 5e7f02546dbbd7ce5d98a155a6fc67885ec8371d5375adf433430faa6ce68afc
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-eks-jenkins-terraform
+  repository_id: 224061909
+  url: https://github.com/aws-samples/amazon-eks-jenkins-terraform
+  description: These samples focus on Continuous Integration, and contain installation and configuration of Jenkins
+    on Amazon EC2 using Hashicorp Terraform (Open Source)
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-08-01T21:19:30Z'
+  stars: 70
+  readme_url: https://github.com/aws-samples/amazon-eks-jenkins-terraform/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 69d22c2a81317665cc88cd6cc625b1c6a00ddedc
+  manifest_paths:
+  - Dockerfile
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java
+  - src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java
+  - src/main/java/org/springframework/samples/petclinic/model/package-info.java
+  - src/main/java/org/springframework/samples/petclinic/model/Person.java
+  repository_tree:
+    status: captured
+    sha: ab141f1cc4089a5d0340eff5be2c1236490d481f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'To implement the instructions in this post, you will need the following accounts:'
+  why_used: These samples focus on Continuous Integration, and contain installation and configuration of Jenkins
+    on Amazon EC2 using Hashicorp Terraform (Open Source)
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - HTML
+    - CSS
+    - HCL
+    - TSQL
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - bootstrap
+    - cache-api
+    - dockerfile-maven-plugin
+    - ehcache
+    - git-commit-id-plugin
+    - hsqldb
+    - jacoco-maven-plugin
+    - jib-maven-plugin
+    - jquery
+    - jquery-ui
+    - maven-failsafe-plugin
+    - mockito-core
+    - mysql-connector-java
+    - spring-boot-devtools
+    - spring-boot-maven-plugin
+    - spring-boot-starter-actuator
+    - spring-boot-starter-cache
+    - spring-boot-starter-data-jpa
+    - spring-boot-starter-parent
+    - spring-boot-starter-test
+    - spring-boot-starter-thymeleaf
+    - spring-boot-starter-web
+    - spring-petclinic
+    - webjars-locator-core
+    - wro4j-maven-plugin
+    build_and_package_tools:
+    - Docker build configuration
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java,
+    src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java, src/main/java/org/springframework/samples/petclinic/model/package-info.java,
+    src/main/java/org/springframework/samples/petclinic/model/Person.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-eks-jenkins-terraform/blob/master/README.md
+  path: README.md
+  blob_sha: 69d22c2a81317665cc88cd6cc625b1c6a00ddedc
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 9f0baab481548c868261bdbe450e4ad6d7348fe7
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 0997cb84ee4e43fc7009518819ca369ef691c0d6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 83804
+    HTML: 15622
+    CSS: 8583
+    HCL: 6870
+    TSQL: 1930
+    Shell: 1178
+    Dockerfile: 167
+- type: Git tree
+  status: captured
+  sha: ab141f1cc4089a5d0340eff5be2c1236490d481f
+  truncated: false
+- type: source_file
+  path: src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java
+  blob_sha: 86cc210924182a183fc2bad305c4c527cbeee53f
+  retrieved: true
+- type: source_file
+  path: src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java
+  blob_sha: d66c97ae7489e7243fb2f2173b64e346d687c8e0
+  retrieved: true
+- type: source_file
+  path: src/main/java/org/springframework/samples/petclinic/model/package-info.java
+  blob_sha: 78294d130dda43040ae4d9a570225243fe2aedd5
+  retrieved: true
+- type: source_file
+  path: src/main/java/org/springframework/samples/petclinic/model/Person.java
+  blob_sha: 5d23523bda531d2a7b35331161d5209e4d309848
+  retrieved: true

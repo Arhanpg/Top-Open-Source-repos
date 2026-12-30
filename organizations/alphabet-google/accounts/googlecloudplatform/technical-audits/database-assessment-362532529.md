@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-26T19:15:30+00:00
+- Generated: 2026-12-30T09:42:59+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Makefile, pyproject.toml
 - Sampled source files: tools/__init__.py, tools/publish_dma_collectors.py, tools/setup-local-env.sh
 - Git tree state: captured
-- Evidence fingerprint: 9118e4bfc9e3dcd163021efdb55d4b6d21bb205ee08a7748d501d3c30be4b30d
+- Evidence fingerprint: 85b4fd58f3f7c009662a52cdc47c2b9af89961463a5b71e0bf5264e1d02e5fd9
 
 ## Unverified / unknown
 

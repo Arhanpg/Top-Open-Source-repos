@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T09:11:23+00:00
+- Generated: 2026-12-30T09:54:52+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Makefile, pyproject.toml, setup.py, tests/end_to_end/testdata/esbuild-datadog-integration/package.json, tests/integration/testdata/buildcmd/Gemfile, tests/integration/testdata/invoke/Dockerfile
 - Sampled source files: samcli/lib/init/templates/cookiecutter-aws-sam-hello-golang/{{cookiecutter.project_name}}/hello-world/main.go, samcli/lib/init/templates/cookiecutter-aws-sam-hello-nodejs/{{cookiecutter.project_name}}/hello-world/app.js, samcli/lib/init/templates/cookiecutter-aws-sam-hello-python/{{cookiecutter.project_name}}/hello_world/app.py, samcli/__main__.py
 - Git tree state: captured
-- Evidence fingerprint: 27bf512dbab8927eb3efe077a2a988bec309d8ad80e4278d59ff8c7bd3b9ebbf
+- Evidence fingerprint: a7bec6c552bc3ae06522db49b1312e24a8ec7254276115170f42f30f2e8fc7ef
 
 ## Unverified / unknown
 

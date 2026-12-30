@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:56:26+00:00'
+evidence_fingerprint: 8085e80f6a35104f2c604e332a2181502a4bec9a12932373506bf461a473685d
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-eks-istio-karpenter
+  repository_id: 711376956
+  url: https://github.com/aws-samples/amazon-eks-istio-karpenter
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-31T21:19:38Z'
+  stars: 2
+  readme_url: https://github.com/aws-samples/amazon-eks-istio-karpenter/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c29e01691f9650d3383fe91edb5c80e14a5590bd
+  manifest_paths: []
+  source_files_inspected:
+  - loadbalancing-test-script.sh
+  repository_tree:
+    status: captured
+    sha: dab4083f4e6f92c1fdb4301d1bdde43fa2312b02
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Enterprises utilizing Amazon EKS often struggle with certain challenges that hinder their pursuit of
+    operational efficiency and cost-effectiveness. Prominent among these challenges are the costs incurred from
+    cross Availability Zone (AZ) traffic, difficulties in achieving seamless scalability, hurdles in provisioning
+    right-sized instances for nodes, and intricacies in managing service networking via topology-aware load balancing.
+    These hurdles not only elevate operational costs but also pose a threat to achieving high availability and efficient
+    scaling of resources. This aims to present a robust solution using Istio, Karpenter, and Amazon EKS together
+    to directly address the mentioned challenges and pain points. The proposed solution intends to provide a roadmap
+    towards optimizing Cross AZ traffic costs, ensuring high availability in a cost-optimized manner, and promoting
+    efficient scali
+  why_used: Enterprises utilizing Amazon EKS often struggle with certain challenges that hinder their pursuit of
+    operational efficiency and cost-effectiveness. Prominent among these challenges are the costs incurred from
+    cross Availability Zone (AZ) traffic, difficulties in achieving seamless scalability, hurdles in provisioning
+    right-sized instances for nodes, and intricacies in managing service networking via topology-aware load balancing.
+    These hurdles not only elevate operational costs but also pose a threat to achieving high availability and efficient
+    scaling of resources. This aims to present a robust solution using Istio, Karpenter, and Amazon EKS together
+    to directly address the mentioned challenges and pain points. The proposed solution intends to provide a roadmap
+    towards optimizing Cross AZ traffic costs, ensuring high availability in a cost-optimized manner, and promoting
+    efficient scali
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: loadbalancing-test-script.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-eks-istio-karpenter/blob/main/README.md
+  path: README.md
+  blob_sha: c29e01691f9650d3383fe91edb5c80e14a5590bd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 457
+- type: Git tree
+  status: captured
+  sha: dab4083f4e6f92c1fdb4301d1bdde43fa2312b02
+  truncated: false
+- type: source_file
+  path: loadbalancing-test-script.sh
+  blob_sha: d00b69c538a407dbb2c7d7e4a3c97e606e410050
+  retrieved: true

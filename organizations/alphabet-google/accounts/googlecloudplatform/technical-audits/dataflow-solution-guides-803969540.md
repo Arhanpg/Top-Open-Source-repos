@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-27T00:03:33+00:00
+- Generated: 2026-12-30T09:45:56+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pipelines/anomaly_detection/Dockerfile, pipelines/anomaly_detection/requirements.txt, pipelines/anomaly_detection/setup.py, pipelines/cdp/Dockerfile, pipelines/cdp/requirements.txt, pipelines/cdp/setup.py
 - Sampled source files: pipelines/synthetic-llm-dataflow-bigquery/packages/sdfb-beam/src/sdfb_beam/ddl/cli.py, pipelines/synthetic-llm-dataflow-bigquery/packages/sdfb-evaluation/src/sdfb_evaluation/cli/main.py, pipelines/anomaly_detection/main.py, pipelines/cdp/main.py
 - Git tree state: captured
-- Evidence fingerprint: 19ab26871c507f239fcdd526c501be33dc8fa6392d4e05970cbfd779004d72d3
+- Evidence fingerprint: e966b22136dde8be60dd7aa9437d848072ef02089ebdf1e542970c50a3c21073
 
 ## Unverified / unknown
 

@@ -1,0 +1,159 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:39:00+00:00'
+evidence_fingerprint: d48d7862e82fbd603058edb5e3aa8ba2f645fe91139f25b9bf5de23e0805e0b4
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/bedrock-agentcore-samples-typescript
+  repository_id: 1129257553
+  url: https://github.com/awslabs/bedrock-agentcore-samples-typescript
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-07T04:12:39Z'
+  stars: 22
+  readme_url: https://github.com/awslabs/bedrock-agentcore-samples-typescript/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7648c5b5b1212f3c7cb5fe06828aa3366b1b8aff
+  manifest_paths:
+  - package.json
+  - use-cases/browser-live-view-agent/package.json
+  - use-cases/data-analyzer/frontend/package.json
+  - use-cases/customer-support-agent/agentcore/cdk/package.json
+  - use-cases/customer-support-agent/app/agent/package.json
+  - use-cases/data-analyzer/agentcore/cdk/package.json
+  source_files_inspected:
+  - use-cases/browser-live-view-agent/server/index.ts
+  - primitives/identity/outbound-auth/google-cal/web-app/server.ts
+  - primitives/identity/inbound-auth/cognito/agentcore/cdk/lib/cdk-stack.ts
+  - primitives/identity/inbound-auth/cognito/app/agent/main.ts
+  repository_tree:
+    status: captured
+    sha: a3a2c10eb10a5f420ebd8bdea084f88e730babed
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: TypeScript samples for building AI agents with Amazon Bedrock AgentCore.
+  why_used: TypeScript samples for building AI agents with Amazon Bedrock AgentCore.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - HTML
+    - CSS
+    - JavaScript
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws/agentcore-cdk'
+    - '@babel/runtime'
+    - '@cloudscape-design/components'
+    - '@cloudscape-design/design-tokens'
+    - '@cloudscape-design/global-styles'
+    - '@eslint/js'
+    - '@strands-agents/sdk'
+    - '@tailwindcss/typography'
+    - '@tailwindcss/vite'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@vitejs/plugin-react'
+    - aws-cdk
+    - aws-cdk-lib
+    - bedrock-agentcore
+    - concurrently
+    - constructs
+    - eslint
+    - fastify
+    - playwright
+    - prettier
+    - prop-types
+    - react
+    - react-dom
+    - react-markdown
+    - remark-gfm
+    - tailwindcss
+    - tsx
+    - typescript
+    - vite
+    - vite-plugin-static-copy
+    - zod
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: use-cases/browser-live-view-agent/server/index.ts,
+    primitives/identity/outbound-auth/google-cal/web-app/server.ts, primitives/identity/inbound-auth/cognito/agentcore/cdk/lib/cdk-stack.ts,
+    primitives/identity/inbound-auth/cognito/app/agent/main.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See SECURITY.md for reporting vulnerabilities.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/bedrock-agentcore-samples-typescript/blob/main/README.md
+  path: README.md
+  blob_sha: 7648c5b5b1212f3c7cb5fe06828aa3366b1b8aff
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 44d997dea4d74ff09b738786989acd2f37f8dddc
+  retrieved: true
+- type: manifest
+  path: use-cases/browser-live-view-agent/package.json
+  blob_sha: 02d0ff2985897fe47792b95224fd7d105b92d1ce
+  retrieved: true
+- type: manifest
+  path: use-cases/data-analyzer/frontend/package.json
+  blob_sha: 869bb2cf9ad107d1350d93be18359603b8268d56
+  retrieved: true
+- type: manifest
+  path: use-cases/customer-support-agent/agentcore/cdk/package.json
+  blob_sha: 091e71a2e04677a1a14613f6ca766d7f195bd68c
+  retrieved: true
+- type: manifest
+  path: use-cases/customer-support-agent/app/agent/package.json
+  blob_sha: 620d61bf191ce5957ba399a9538e8dd103202b23
+  retrieved: true
+- type: manifest
+  path: use-cases/data-analyzer/agentcore/cdk/package.json
+  blob_sha: 091e71a2e04677a1a14613f6ca766d7f195bd68c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 140311
+    HTML: 6493
+    CSS: 1658
+    JavaScript: 1152
+    Dockerfile: 519
+- type: Git tree
+  status: captured
+  sha: a3a2c10eb10a5f420ebd8bdea084f88e730babed
+  truncated: false
+- type: source_file
+  path: use-cases/browser-live-view-agent/server/index.ts
+  blob_sha: 829363ba57915145a592712b3a5ceed6b53d4934
+  retrieved: true
+- type: source_file
+  path: primitives/identity/outbound-auth/google-cal/web-app/server.ts
+  blob_sha: 2b570a7717750ac906eaf05ad75fb12108c790b1
+  retrieved: true
+- type: source_file
+  path: primitives/identity/inbound-auth/cognito/agentcore/cdk/lib/cdk-stack.ts
+  blob_sha: f42734bade114faf6230f7bca1a5b948c0f79dad
+  retrieved: true
+- type: source_file
+  path: primitives/identity/inbound-auth/cognito/app/agent/main.ts
+  blob_sha: 081fab810b0e4dca271a7fd22aad499c98fa9e0a
+  retrieved: true

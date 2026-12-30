@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T10:04:05+00:00'
+evidence_fingerprint: 4372d94032828a1a48da62b59b7b931cdc4928c36a8de0c7b0a436d40b4a5861
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/pipelines-xcode
+  repository_id: 147003927
+  url: https://github.com/MicrosoftDocs/pipelines-xcode
+  description: Sample Xcode application referred to by Azure Pipelines documentation
+  default_branch: master
+  license_spdx: CC-BY-4.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-05-06T14:48:32Z'
+  stars: 29
+  readme_url: https://github.com/MicrosoftDocs/pipelines-xcode/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f88d52f73515ae9a26d7a03ab73ed6eea076e184
+  manifest_paths: []
+  source_files_inspected:
+  - iOSHelloWorld/AppDelegate.swift
+  - iOSHelloWorld/ViewController.swift
+  - iOSHelloWorldTests/iOSHelloWorldTests.swift
+  - iOSHelloWorldUITests/iOSHelloWorldUITests.swift
+  repository_tree:
+    status: captured
+    sha: be18987293718e78191174d5c8210b2f46df216f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.microsoft.com.
+  why_used: Sample Xcode application referred to by Azure Pipelines documentation
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: iOSHelloWorld/AppDelegate.swift,
+    iOSHelloWorld/ViewController.swift, iOSHelloWorldTests/iOSHelloWorldTests.swift, iOSHelloWorldUITests/iOSHelloWorldUITests.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/pipelines-xcode/blob/master/README.md
+  path: README.md
+  blob_sha: f88d52f73515ae9a26d7a03ab73ed6eea076e184
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 4750
+- type: Git tree
+  status: captured
+  sha: be18987293718e78191174d5c8210b2f46df216f
+  truncated: false
+- type: source_file
+  path: iOSHelloWorld/AppDelegate.swift
+  blob_sha: a568931bbde457f8d91d51f92949c91610008897
+  retrieved: true
+- type: source_file
+  path: iOSHelloWorld/ViewController.swift
+  blob_sha: bec88f8b837ef8cfefd49ad6beba5c0b5fd231bd
+  retrieved: true
+- type: source_file
+  path: iOSHelloWorldTests/iOSHelloWorldTests.swift
+  blob_sha: a722f8d1713739594c5f419a0da517e3be208c3f
+  retrieved: true
+- type: source_file
+  path: iOSHelloWorldUITests/iOSHelloWorldUITests.swift
+  blob_sha: d0536fc80942bb1fe011a1adb47bdec2ed5b2f9a
+  retrieved: true

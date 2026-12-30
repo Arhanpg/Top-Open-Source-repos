@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-26T23:57:17+00:00
+- Generated: 2026-12-30T09:45:32+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, Makefile, deployments/control-plane/Dockerfile, deployments/devel/Dockerfile, deployments/imex-binaries/Dockerfile, deployments/mokka-kwok/Dockerfile
 - Sampled source files: .github/actions/repo-automation/src/index.js, cmd/check-fabric/main.go, cmd/control-plane/main.go, cmd/generate-bridge/main.go
 - Git tree state: captured
-- Evidence fingerprint: e3021a9de3ff1d1cc9122652ba269fc2b295655e383745aab38e3642beaf6f2d
+- Evidence fingerprint: 3ad2372075febfbd18582842c71f395c4c820a9f0fcb5a1af21ed905919d8591
 
 ## Unverified / unknown
 

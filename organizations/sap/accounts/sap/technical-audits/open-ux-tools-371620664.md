@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-23T20:22:13+00:00
+- Generated: 2026-12-30T09:58:52+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, types/package.json, examples/fe-fpm-cli/package.json, examples/odata-cli/package.json, examples/simple-generator/package.json, examples/ui-prompting-examples/package.json
 - Sampled source files: packages/abap-deploy-config-inquirer/src/index.ts, packages/abap-deploy-config-inquirer/src/prompts/index.ts, packages/abap-deploy-config-inquirer/src/prompts/questions/config/app.ts, packages/abap-deploy-config-inquirer/src/prompts/questions/config/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 441d2c1c26148b8a3202e24c48aa16be3ba831d81380bf6f5dd267964584efa1
+- Evidence fingerprint: 20713774e6a8f1d4824c7f148a29304da45cd1e86892aac1f3cb30b4effd016b
 
 ## Unverified / unknown
 

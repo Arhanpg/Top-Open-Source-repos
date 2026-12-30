@@ -1,0 +1,196 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:45:47+00:00'
+evidence_fingerprint: d7abc3a5a6bb6c17ce32f720169c8d55f1d36b3ea8b4f512b7712c4331a1f56b
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/codeql-action
+  repository_id: 1096016515
+  url: https://github.com/google/codeql-action
+  description: Actions for running CodeQL analysis
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2025-11-15T10:33:52Z'
+  stars: 1
+  readme_url: https://github.com/google/codeql-action/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 94c6a6b290fb908bb0cf4168fd1ca9b2b90e7b36
+  manifest_paths:
+  - package.json
+  - tests/java-repo/build.gradle
+  - tests/multi-language-repo/Cargo.toml
+  - tests/multi-language-repo/Gemfile
+  source_files_inspected:
+  - .github/actions/check-codescanning-config/index.ts
+  - .github/actions/check-sarif/index.js
+  - .github/actions/update-bundle/index.ts
+  - src/actions-util.test.ts
+  repository_tree:
+    status: captured
+    sha: b4bafe2da55e1ce5fe9f4eaaa6c919f0d100f730
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This action runs GitHub's industry-leading semantic code analysis engine, CodeQL, against a repository's
+    source code to find security vulnerabilities. It then automatically uploads the results to GitHub so they can
+    be displayed on pull requests and in the repository's security tab. CodeQL runs an extensible set of queries,
+    which have been developed by the community and the GitHub Security Lab to find common vulnerabilities in your
+    code.
+  why_used: Actions for running CodeQL analysis
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    - CodeQL
+    - JavaScript
+    - Shell
+    - Swift
+    - PowerShell
+    - Just
+    - Java
+    - C
+    - C#
+    - Ruby
+    - Go
+    - Kotlin
+    - Rust
+    frameworks_and_libraries: []
+    dependencies:
+    - '@actions/artifact'
+    - '@actions/artifact-legacy'
+    - '@actions/cache'
+    - '@actions/core'
+    - '@actions/exec'
+    - '@actions/github'
+    - '@actions/glob'
+    - '@actions/http-client'
+    - '@actions/io'
+    - '@actions/tool-cache'
+    - '@ava/typescript'
+    - '@eslint/compat'
+    - '@eslint/eslintrc'
+    - '@eslint/js'
+    - '@microsoft/eslint-formatter-sarif'
+    - '@octokit/plugin-retry'
+    - '@octokit/request-error'
+    - '@octokit/types'
+    - '@schemastore/package'
+    - '@types/archiver'
+    - '@types/follow-redirects'
+    - '@types/js-yaml'
+    - '@types/node'
+    - '@types/node-forge'
+    - '@types/semver'
+    - '@types/sinon'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - archiver
+    - ava
+    - esbuild
+    - eslint
+    - eslint-import-resolver-typescript
+    - eslint-plugin-filenames
+    - eslint-plugin-github
+    - eslint-plugin-import
+    - eslint-plugin-jsdoc
+    - eslint-plugin-no-async-foreach
+    - fast-deep-equal
+    - follow-redirects
+    - get-folder-size
+    - glob
+    - js-yaml
+    - jsonschema
+    - long
+    - nock
+    - node-forge
+    - octokit
+    - semver
+    - sinon
+    - typescript
+    - uuid
+    build_and_package_tools:
+    - Gradle build file
+    - Cargo manifest
+    - Bundler manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/actions/check-codescanning-config/index.ts,
+    .github/actions/check-sarif/index.js, .github/actions/update-bundle/index.ts, src/actions-util.test.ts'
+  setup_and_usage:
+  - 'Usage: We recommend using default setup to configure CodeQL analysis for your repository. For more information,
+    see "Configuring default setup for code scanning."'
+  - 'Usage: You can also configure advanced setup for a repository to find security vulnerabilities in your code
+    using a highly customizable code scanning configuration. For more information, see "Configuring advanced setup
+    for code scanning" and "Customizing your advanced setup for code scanning."'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/codeql-action/blob/main/README.md
+  path: README.md
+  blob_sha: 94c6a6b290fb908bb0cf4168fd1ca9b2b90e7b36
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: dcad231e21bc2fa2f4f5653377da1ea16849f0b3
+  retrieved: true
+- type: manifest
+  path: tests/java-repo/build.gradle
+  blob_sha: 591d77bda1d808bd13ddf288edf25b08e6f8db1e
+  retrieved: true
+- type: manifest
+  path: tests/multi-language-repo/Cargo.toml
+  blob_sha: 21db844f3643c35d17bb0b6cb10eae7ea34632c6
+  retrieved: true
+- type: manifest
+  path: tests/multi-language-repo/Gemfile
+  blob_sha: 106e35662814b6b433459621664aa86454d85904
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 967969
+    Python: 27181
+    CodeQL: 16813
+    JavaScript: 6390
+    Shell: 1280
+    Swift: 847
+    PowerShell: 811
+    Just: 649
+    Java: 292
+    C: 222
+    C#: 209
+    Ruby: 187
+    Go: 87
+    Kotlin: 70
+    Rust: 60
+- type: Git tree
+  status: captured
+  sha: b4bafe2da55e1ce5fe9f4eaaa6c919f0d100f730
+  truncated: false
+- type: source_file
+  path: .github/actions/check-codescanning-config/index.ts
+  blob_sha: ea99ca36535c46e52fad5b4ea00ba6eaee8fc0a0
+  retrieved: true
+- type: source_file
+  path: .github/actions/check-sarif/index.js
+  blob_sha: c002b076975ce60d496d8c35315d29e6dd623f18
+  retrieved: true
+- type: source_file
+  path: .github/actions/update-bundle/index.ts
+  blob_sha: a0f32312cda9035801ef91acf3b3d623d37a96b8
+  retrieved: true
+- type: source_file
+  path: src/actions-util.test.ts
+  blob_sha: d8e7aa412ba7af98a6442d21e8939327af757421
+  retrieved: true

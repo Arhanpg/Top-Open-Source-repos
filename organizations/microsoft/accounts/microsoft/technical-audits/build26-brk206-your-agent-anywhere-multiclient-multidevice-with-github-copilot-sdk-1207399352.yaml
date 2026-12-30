@@ -1,0 +1,132 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T10:02:38+00:00'
+evidence_fingerprint: 3709cc204d1ed481f9462480c3751ff9ac1a117c9de32e48bddde5065c7f97e9
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Build26-BRK206-your-agent-anywhere-multiclient-multidevice-with-github-copilot-sdk
+  repository_id: 1207399352
+  url: https://github.com/microsoft/Build26-BRK206-your-agent-anywhere-multiclient-multidevice-with-github-copilot-sdk
+  description: Resources for building cross-device agents using GitHub Copilot SDK — embed an agent in an app and
+    access it across phones, machines, and cloud. From Microsoft Build 2026.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-28T21:54:26Z'
+  stars: 15
+  readme_url: https://github.com/microsoft/Build26-BRK206-your-agent-anywhere-multiclient-multidevice-with-github-copilot-sdk/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 272421a326379b46fb360335ddf7edca867921e2
+  manifest_paths:
+  - src/java-agent-orchestrator/pom.xml
+  - src/python_agent_orchestrator/pyproject.toml
+  source_files_inspected:
+  - src/python_agent_orchestrator/src/python_agent_orchestrator/main.py
+  - src/AgentOrchestrator/Agent.cs
+  - src/AgentOrchestrator/AppState.cs
+  - src/AgentOrchestrator/Components/Layout/ReconnectModal.razor.js
+  repository_tree:
+    status: captured
+    sha: c174c3f9e531cd6da381eec68f3a339852b3bdba
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Agents are powerful on your machine, but what happens when you need them everywhere else? In this session,
+    we'll show how GitHub Copilot SDK lets you build an agent, embed it in an app, and take it with you across devices
+    and into the cloud. You'll see how to go from a local agent to one you can access on your phone, move between
+    machines, and run across multiple clients. If you've been working with agents locally and wondering what the
+    next step looks like, this is it.
+  why_used: Resources for building cross-device agents using GitHub Copilot SDK — embed an agent in an app and access
+    it across phones, machines, and cloud. From Microsoft Build 2026.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    - Java
+    - CSS
+    - C#
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - ${liberty.runtime.artifactId}
+    - copilot-sdk-java
+    - copilot-sdk-java-runtime
+    - fastapi
+    - github-copilot-sdk
+    - h2
+    - jakarta.data-api
+    - jakarta.jakartaee-api
+    - java-agent-orchestrator
+    - jinja2
+    - jna
+    - junit-jupiter
+    - liberty-maven-plugin
+    - maven-compiler-plugin
+    - maven-surefire-plugin
+    - maven-war-plugin
+    - primefaces
+    - pydantic
+    - sqlmodel
+    - uvicorn
+    - websockets
+    build_and_package_tools:
+    - Maven project manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/python_agent_orchestrator/src/python_agent_orchestrator/main.py,
+    src/AgentOrchestrator/Agent.cs, src/AgentOrchestrator/AppState.cs, src/AgentOrchestrator/Components/Layout/ReconnectModal.razor.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Build26-BRK206-your-agent-anywhere-multiclient-multidevice-with-github-copilot-sdk/blob/main/README.md
+  path: README.md
+  blob_sha: 272421a326379b46fb360335ddf7edca867921e2
+  retrieved: true
+- type: manifest
+  path: src/java-agent-orchestrator/pom.xml
+  blob_sha: 78ea9472a83e1d6e9443ba4b4cd9002399a2c706
+  retrieved: true
+- type: manifest
+  path: src/python_agent_orchestrator/pyproject.toml
+  blob_sha: d0291f48f2ca53e0d0446c92981cc46bd572493a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 75780
+    HTML: 68864
+    Java: 55761
+    CSS: 29654
+    C#: 15735
+    JavaScript: 7861
+- type: Git tree
+  status: captured
+  sha: c174c3f9e531cd6da381eec68f3a339852b3bdba
+  truncated: false
+- type: source_file
+  path: src/python_agent_orchestrator/src/python_agent_orchestrator/main.py
+  blob_sha: 19545d7b3a7a4585d89b117dd55a0827341fad05
+  retrieved: true
+- type: source_file
+  path: src/AgentOrchestrator/Agent.cs
+  blob_sha: c36c7e25cf4e5ad02092ab3fa1afc79f9fe6763c
+  retrieved: true
+- type: source_file
+  path: src/AgentOrchestrator/AppState.cs
+  blob_sha: c5ecdd55f1d9242cbc903bed696b88d5260bd0a4
+  retrieved: true
+- type: source_file
+  path: src/AgentOrchestrator/Components/Layout/ReconnectModal.razor.js
+  blob_sha: a44de78d836d2706ad41189e3241f9c32bff264f
+  retrieved: true

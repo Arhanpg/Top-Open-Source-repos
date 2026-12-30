@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T20:06:52+00:00
+- Generated: 2026-12-30T10:00:45+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, packages/crc32/package.json, packages/crc32c/package.json, packages/random-source-browser/package.json, packages/random-source-node/package.json, packages/random-source-universal/package.json
 - Sampled source files: packages/crc32/src/index.ts, packages/crc32c/src/index.ts, packages/random-source-browser/src/index.ts, packages/random-source-node/src/index.ts
 - Git tree state: captured
-- Evidence fingerprint: be86996af4d6eae1e01037a89cc4a68b415aaadfad2a6aa91fb752f447b3fc11
+- Evidence fingerprint: cef1a9bafee0a0f3fe3ee66e6978ceb73d84624bea2bdab86ac608b51b701f2a
 
 ## Unverified / unknown
 

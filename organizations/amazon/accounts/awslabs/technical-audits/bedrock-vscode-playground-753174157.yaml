@@ -1,0 +1,132 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T09:41:55+00:00'
+evidence_fingerprint: b25522cf0d47e2ef412c940766ed4bd00985e08630a8befb0b02747742b763d1
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/bedrock-vscode-playground
+  repository_id: 753174157
+  url: https://github.com/awslabs/bedrock-vscode-playground
+  description: Explore and experiment with large language models (LLMs) available in Amazon Bedrock
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-08-31T02:58:31Z'
+  stars: 22
+  readme_url: https://github.com/awslabs/bedrock-vscode-playground/blob/main/README.md
+  readme_path: README.md
+  readme_sha: fcb054d3065497cde057d1a83d910ffbff6d243f
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/bedrock/generator/index.ts
+  - src/bedrock/index.ts
+  - src/commands/generate/index.ts
+  - src/commands/playground/index.ts
+  repository_tree:
+    status: captured
+    sha: 665dd6dce714d67688fc95f36a042cdc8c449322
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a Visual Studio Code (VS Code) extension which allows developers to easily explore and experiment
+    with large language models (LLMs) available in Amazon Bedrock.
+  why_used: Explore and experiment with large language models (LLMs) available in Amazon Bedrock
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-bedrock'
+    - '@aws-sdk/client-bedrock-runtime'
+    - '@aws-sdk/credential-providers'
+    - '@aws-sdk/types'
+    - '@smithy/util-stream'
+    - '@types/chai'
+    - '@types/mocha'
+    - '@types/node'
+    - '@types/sinon'
+    - '@types/sinon-chai'
+    - '@types/vscode'
+    - '@types/vscode-webview'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@vscode/test-cli'
+    - '@vscode/test-electron'
+    - '@vscode/webview-ui-toolkit'
+    - aws-sdk-client-mock
+    - chai
+    - eslint
+    - glob
+    - mocha
+    - prettier
+    - sinon
+    - sinon-chai
+    - ts-loader
+    - typescript
+    - webpack
+    - webpack-cli
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/bedrock/generator/index.ts,
+    src/bedrock/index.ts, src/commands/generate/index.ts, src/commands/playground/index.ts'
+  setup_and_usage:
+  - 'Getting Started: You can install this extension from the VS Code Extension Marketplace'
+  - 'Getting Started: This extension uses your local AWS credentials to invoke the Amazon Bedrock service. By default,
+    the extension will use the default AWS profile. If you want to change the profile, you can update the bedrockPlayground.profileName
+    setting in your User/Workspace settings.'
+  - 'Getting Started: The extension will also use the us-west-2 region by default. To change the region, you can
+    update the bedrockPlayground.region setting.'
+  - 'Getting Started: > ⚠️ By using this tool, you understand that it uses Amazon Bedrock''s InvokeModel API, which
+    will incur AWS charges. The charges you incur from using Amazon Bedrock will be your responsibility. Please
+    review the latest Amazon Bedrock pricing here before using this tool.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/bedrock-vscode-playground/blob/main/README.md
+  path: README.md
+  blob_sha: fcb054d3065497cde057d1a83d910ffbff6d243f
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 5b8aa4d4445973adf0bc10c192d05acfcfae0a1b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 54875
+    JavaScript: 2368
+    CSS: 1072
+- type: Git tree
+  status: captured
+  sha: 665dd6dce714d67688fc95f36a042cdc8c449322
+  truncated: false
+- type: source_file
+  path: src/bedrock/generator/index.ts
+  blob_sha: 2855a65bc8cf483bc25f028ca4f59685fd8a1e6b
+  retrieved: true
+- type: source_file
+  path: src/bedrock/index.ts
+  blob_sha: 9505089a6d6d9f80b592f4ecf761887c60220d5b
+  retrieved: true
+- type: source_file
+  path: src/commands/generate/index.ts
+  blob_sha: ac0755bef474c4cfe835a2814067dcffb091fd76
+  retrieved: true
+- type: source_file
+  path: src/commands/playground/index.ts
+  blob_sha: 43984e311f4ecc3e1fa3ae76cdf4a5e13784f809
+  retrieved: true

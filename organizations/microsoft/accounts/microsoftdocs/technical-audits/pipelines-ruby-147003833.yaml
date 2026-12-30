@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T10:00:03+00:00'
+evidence_fingerprint: 43ee5c45819ddc0958630af6dcdbe3e4811c932fcec0b9b8b1e831d5c55cbfc9
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/pipelines-ruby
+  repository_id: 147003833
+  url: https://github.com/MicrosoftDocs/pipelines-ruby
+  description: Sample Ruby application referred to by Azure Pipelines documentation
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-05-31T16:13:29Z'
+  stars: 8
+  readme_url: https://github.com/MicrosoftDocs/pipelines-ruby/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f88d52f73515ae9a26d7a03ab73ed6eea076e184
+  manifest_paths:
+  - Gemfile
+  source_files_inspected:
+  - lib/pipelines/ruby.rb
+  - lib/pipelines/ruby/version.rb
+  - spec/pipelines/ruby_spec.rb
+  - spec/spec_helper.rb
+  repository_tree:
+    status: captured
+    sha: 25ef1315b0b99a7dc232339d22bf321d50e3d55b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.microsoft.com.
+  why_used: Sample Ruby application referred to by Azure Pipelines documentation
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/pipelines/ruby.rb,
+    lib/pipelines/ruby/version.rb, spec/pipelines/ruby_spec.rb, spec/spec_helper.rb'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/pipelines-ruby/blob/main/README.md
+  path: README.md
+  blob_sha: f88d52f73515ae9a26d7a03ab73ed6eea076e184
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: 53181d0c70c5523a39a257837ac9ac6ca368b6f6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 10273
+    Shell: 131
+- type: Git tree
+  status: captured
+  sha: 25ef1315b0b99a7dc232339d22bf321d50e3d55b
+  truncated: false
+- type: source_file
+  path: lib/pipelines/ruby.rb
+  blob_sha: 69126edd08d224a09781e14f7818f0469433853c
+  retrieved: true
+- type: source_file
+  path: lib/pipelines/ruby/version.rb
+  blob_sha: 89aad5da0da2907c07d6443cb94e8bcfd81fd391
+  retrieved: true
+- type: source_file
+  path: spec/pipelines/ruby_spec.rb
+  blob_sha: 40a8603395da6bb921809d957f0951a66ca3703c
+  retrieved: true
+- type: source_file
+  path: spec/spec_helper.rb
+  blob_sha: f73c33845c9efe369f1904dcf1133caef41b7a14
+  retrieved: true
