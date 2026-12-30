@@ -1,10 +1,10 @@
 # Technical audits — sap
 
-Updated: 2026-12-30T10:05:10+00:00
+Updated: 2026-12-30T21:18:48+00:00
 
 ## Status counts
 
-- evidence_only: 273
+- evidence_only: 274
 - insufficient_evidence: 1
 - manual_reviewed: 8
 
@@ -231,6 +231,7 @@ Updated: 2026-12-30T10:05:10+00:00
 | registry-credential-injector-helm-652954018 | evidence_only | [registry-credential-injector-helm-652954018.md](registry-credential-injector-helm-652954018.md) | [registry-credential-injector-helm-652954018.yaml](registry-credential-injector-helm-652954018.yaml) |
 | remote-work-processor-601353292 | evidence_only | [remote-work-processor-601353292.md](remote-work-processor-601353292.md) | [remote-work-processor-601353292.yaml](remote-work-processor-601353292.yaml) |
 | replicationpackage-2025-icseseip-llm-generated-flakiness-1140641045 | evidence_only | [replicationpackage-2025-icseseip-llm-generated-flakiness-1140641045.md](replicationpackage-2025-icseseip-llm-generated-flakiness-1140641045.md) | [replicationpackage-2025-icseseip-llm-generated-flakiness-1140641045.yaml](replicationpackage-2025-icseseip-llm-generated-flakiness-1140641045.yaml) |
+| replicationpackage-2026-saner-llm-based-flakiness-classification-1450791820 | evidence_only | [replicationpackage-2026-saner-llm-based-flakiness-classification-1450791820.md](replicationpackage-2026-saner-llm-based-flakiness-classification-1450791820.md) | [replicationpackage-2026-saner-llm-based-flakiness-classification-1450791820.yaml](replicationpackage-2026-saner-llm-based-flakiness-classification-1450791820.yaml) |
 | repository-template-358247590 | evidence_only | [repository-template-358247590.md](repository-template-358247590.md) | [repository-template-358247590.yaml](repository-template-358247590.yaml) |
 | risk-explorer-for-software-supply-chains-470753808 | evidence_only | [risk-explorer-for-software-supply-chains-470753808.md](risk-explorer-for-software-supply-chains-470753808.md) | [risk-explorer-for-software-supply-chains-470753808.yaml](risk-explorer-for-software-supply-chains-470753808.yaml) |
 | sailing-analytics-790295432 | evidence_only | [sailing-analytics-790295432.md](sailing-analytics-790295432.md) | [sailing-analytics-790295432.yaml](sailing-analytics-790295432.yaml) |

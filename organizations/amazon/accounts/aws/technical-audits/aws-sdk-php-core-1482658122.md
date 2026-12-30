@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: low
-- Generated: 2026-12-24T20:21:15+00:00
+- Generated: 2026-12-30T20:55:15+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: PHP
 - Frameworks/libraries: Unknown / not established
 - Dependency names: smithy/auth, smithy/client, smithy/codec, smithy/core, smithy/http, smithy/protocol, smithy/protocol-aws
 - Build/package tools: Composer manifest
@@ -45,12 +45,12 @@ No explicit limitations extracted; this does not mean none exist.
 
 ## Evidence and provenance
 
-- README: https://github.com/aws/aws-sdk-php-core/blob/main/README.md
-- README SHA: 45d5c036e73c905b75fba4f7668130940a8b0b06
+- README: not available
+- README SHA: unknown
 - Manifests: composer.json
 - Sampled source files: Checksum/FlexibleChecksumPlugin.php, Checksum/FlexibleChecksumRequestInterceptor.php, Checksum/FlexibleChecksumResponseInterceptor.php, Checksum/RequestChecksumCalculation.php
 - Git tree state: captured
-- Evidence fingerprint: a89a23ef98948de0c145cb67b54a694516ecc161fd2d9b21511fd66482602415
+- Evidence fingerprint: ed5c9d4b2b3356673e24b0028b5768525c2e39b121ee63491809be2f248ae734
 
 ## Unverified / unknown
 

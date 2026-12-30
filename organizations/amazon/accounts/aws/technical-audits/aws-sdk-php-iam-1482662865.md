@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: low
-- Generated: 2026-12-24T20:26:04+00:00
+- Generated: 2026-12-30T20:59:03+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: PHP
 - Frameworks/libraries: Unknown / not established
 - Dependency names: aws-sdk/core, smithy/auth, smithy/client, smithy/core, smithy/http, smithy/protocol, smithy/protocol-aws
 - Build/package tools: Composer manifest
@@ -45,12 +45,12 @@ No explicit limitations extracted; this does not mean none exist.
 
 ## Evidence and provenance
 
-- README: https://github.com/aws/aws-sdk-php-iam/blob/main/README.md
-- README SHA: f137e5e51b911e3976ff1187d04a7a6ed820d382
+- README: not available
+- README SHA: unknown
 - Manifests: composer.json
 - Sampled source files: Endpoint/IamEndpointBytecode.php, Endpoint/IamEndpointKeyBuilder.php, Exception/AccountNotManagementOrDelegatedAdministratorException.php, Exception/CallerIsNotManagementAccountException.php
 - Git tree state: captured
-- Evidence fingerprint: 2a65348803c6bd8b35c9030835ec3cf7638986138d8054e63618b807c169d0ef
+- Evidence fingerprint: ad8761dbb429df81ad9e3e606f17e3334857b5c33b457961ceb0842519a87b4b
 
 ## Unverified / unknown
 

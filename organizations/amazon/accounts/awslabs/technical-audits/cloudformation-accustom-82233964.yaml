@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T21:01:51+00:00'
+evidence_fingerprint: 6c0c3f5762f60f58538594b673f79051de77afbcdfdbb4d972bb7ce6251df8df
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/cloudformation-accustom
+  repository_id: 82233964
+  url: https://github.com/awslabs/cloudformation-accustom
+  description: Accustom is a library for responding to Custom Resources in AWS CloudFormation using the decorator
+    pattern.
+  default_branch: stable
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-08-05T03:30:15Z'
+  stars: 19
+  readme_url: https://github.com/awslabs/cloudformation-accustom/blob/stable/README.md
+  readme_path: README.md
+  readme_sha: 75df9336720510d4886db519325af5ba6eb40d09
+  manifest_paths:
+  - pyproject.toml
+  - tests/int/Makefile
+  source_files_inspected:
+  - src/accustom/__init__.py
+  - src/accustom/constants.py
+  - src/accustom/decorators.py
+  - src/accustom/Exceptions/__init__.py
+  repository_tree:
+    status: captured
+    sha: 17016e89c0ac11639108bc9e0b11f5f190f8f2d1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: CloudFormation Accustom is a library for responding to Custom Resources in AWS CloudFormation using the
+    decorator pattern.
+  why_used: Accustom is a library for responding to Custom Resources in AWS CloudFormation using the decorator pattern.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - botocore
+    - requests
+    - typing-extensions
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/accustom/__init__.py,
+    src/accustom/constants.py, src/accustom/decorators.py, src/accustom/Exceptions/__init__.py'
+  setup_and_usage:
+  - 'Installation: CloudFormation Accustom can be found under PyPI at'
+  - 'Installation: https://pypi.python.org/pypi/accustom.'
+  - 'Installation: python3 -m pip install accustom'
+  - 'Installation: To create a Lambda Code Bundle in Zip Format with CloudFormation Accustom and dependencies (including
+    requests),'
+  - 'Installation: create a directory with only your code in it and run the following. Alternatively you can create
+    a Lambda Layer with'
+  - 'Installation: CloudFormation Accustom and dependencies installed and use that as your base layer for custom
+    resources.'
+  - 'Installation: python3 -m pip install accustom -t .'
+  - 'Quickstart: The quickest way to use this library is to use the standalone decorator @accustom.sdecorator, in
+    a Lambda function.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/cloudformation-accustom/blob/stable/README.md
+  path: README.md
+  blob_sha: 75df9336720510d4886db519325af5ba6eb40d09
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: c9fb5f2509a708175923025a5333b38bc0a83041
+  retrieved: true
+- type: manifest
+  path: tests/int/Makefile
+  blob_sha: 345430dae77b5412e31f2049c4af05b016c7e82c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 96540
+    Makefile: 1834
+- type: Git tree
+  status: captured
+  sha: 17016e89c0ac11639108bc9e0b11f5f190f8f2d1
+  truncated: false
+- type: source_file
+  path: src/accustom/__init__.py
+  blob_sha: 251f67f9f1c239b155bc94f2eb8cff44c0a647d5
+  retrieved: true
+- type: source_file
+  path: src/accustom/constants.py
+  blob_sha: 6df754b23be0883c6d1f420a32793043a7f52d6c
+  retrieved: true
+- type: source_file
+  path: src/accustom/decorators.py
+  blob_sha: 2195677c8ef5db85cf487f243a85b30dc7310bb1
+  retrieved: true
+- type: source_file
+  path: src/accustom/Exceptions/__init__.py
+  blob_sha: 4e6b1a96f4a957837ca4a2f27dc03ead3c8df41f
+  retrieved: true

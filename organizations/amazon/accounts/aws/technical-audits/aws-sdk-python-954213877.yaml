@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-25T00:41:22+00:00'
-evidence_fingerprint: e13c1ee3b13cb2741b18e4cb96b80ce1cf14fbdbc7914e8efa44eaec6fb694cf
+generated_at: '2026-12-30T21:10:56+00:00'
+evidence_fingerprint: 0759afaa66c2e9055018c862d8b7cf7b731c8b1b5a8e8696f38ce9dacf7596ff
 repository_metadata:
   company: Amazon
   account: aws
@@ -14,26 +14,26 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-18T21:14:11Z'
-  stars: 191
+  pushed_at: '2026-12-24T20:32:07Z'
+  stars: 192
   readme_url: https://github.com/aws/aws-sdk-python/blob/develop/README.md
   readme_path: README.md
   readme_sha: ff999d798b50acd7b421753b6f48671ca5412392
   manifest_paths:
   - Makefile
   - codegen/build.gradle.kts
-  - clients/aws-sdk-account/pyproject.toml
-  - clients/aws-sdk-acm/pyproject.toml
-  - clients/aws-sdk-amplify/pyproject.toml
-  - clients/aws-sdk-api-gateway/pyproject.toml
+  - clients/aws-sdk-abuse-signal/pyproject.toml
+  - clients/aws-sdk-accessanalyzer/pyproject.toml
+  - clients/aws-sdk-account-access-runtime/pyproject.toml
+  - clients/aws-sdk-account-access/pyproject.toml
   source_files_inspected:
-  - clients/aws-sdk-account/src/aws_sdk_account/__init__.py
-  - clients/aws-sdk-account/src/aws_sdk_account/_private/__init__.py
-  - clients/aws-sdk-account/src/aws_sdk_account/_private/endpoints.py
-  - clients/aws-sdk-account/src/aws_sdk_account/_private/schemas.py
+  - clients/aws-sdk-abuse-signal/src/aws_sdk_abuse_signal/__init__.py
+  - clients/aws-sdk-abuse-signal/src/aws_sdk_abuse_signal/_private/__init__.py
+  - clients/aws-sdk-abuse-signal/src/aws_sdk_abuse_signal/_private/endpoints.py
+  - clients/aws-sdk-abuse-signal/src/aws_sdk_abuse_signal/_private/schemas.py
   repository_tree:
     status: captured
-    sha: 209a2926c0c9d8a01ec4468decd9dec059a8ea76
+    sha: b99455a9aecaddb11c5cfea9fa0a45896fc6f2b1
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -88,9 +88,9 @@ analysis:
     databases_and_storage: []
     infrastructure: []
     platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: clients/aws-sdk-account/src/aws_sdk_account/__init__.py,
-    clients/aws-sdk-account/src/aws_sdk_account/_private/__init__.py, clients/aws-sdk-account/src/aws_sdk_account/_private/endpoints.py,
-    clients/aws-sdk-account/src/aws_sdk_account/_private/schemas.py'
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: clients/aws-sdk-abuse-signal/src/aws_sdk_abuse_signal/__init__.py,
+    clients/aws-sdk-abuse-signal/src/aws_sdk_abuse_signal/_private/__init__.py, clients/aws-sdk-abuse-signal/src/aws_sdk_abuse_signal/_private/endpoints.py,
+    clients/aws-sdk-abuse-signal/src/aws_sdk_abuse_signal/_private/schemas.py'
   setup_and_usage:
   - 'Installation: The SDK requires Python 3.12 or later. For example, the following command'
   - 'Installation: installs the Amazon S3 and Amazon Bedrock Runtime clients:'
@@ -114,51 +114,51 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: Makefile
-  blob_sha: 534f3b10c3d2e2efb67fe6065bb51ad84d27a275
+  blob_sha: 6622d7d1072e375e1dbc71afa514d36c8a444417
   retrieved: true
 - type: manifest
   path: codegen/build.gradle.kts
   blob_sha: c71ee1c82fc1359a354dd616a299aa5c0fb1e506
   retrieved: true
 - type: manifest
-  path: clients/aws-sdk-account/pyproject.toml
-  blob_sha: 7e207674d2025c2d9ec471af1a0e812c73d8c9aa
+  path: clients/aws-sdk-abuse-signal/pyproject.toml
+  blob_sha: e841177df54f761b0f3b55c1cf409e36ec64b435
   retrieved: true
 - type: manifest
-  path: clients/aws-sdk-acm/pyproject.toml
-  blob_sha: 2514a269936a1c3926df3b7d46e085b32aff0865
+  path: clients/aws-sdk-accessanalyzer/pyproject.toml
+  blob_sha: 77bc2293cc0ed9e692dc1b2128a35919a3803fdd
   retrieved: true
 - type: manifest
-  path: clients/aws-sdk-amplify/pyproject.toml
-  blob_sha: 1a23cbb03cf5ba5cabfdfaf1a2e78a89f4a76723
+  path: clients/aws-sdk-account-access-runtime/pyproject.toml
+  blob_sha: 09f8ad1aa35a363465f8bac5da10ef98b64423ad
   retrieved: true
 - type: manifest
-  path: clients/aws-sdk-api-gateway/pyproject.toml
-  blob_sha: b2066451253ed41a13562c5ac536b96cef462e0d
+  path: clients/aws-sdk-account-access/pyproject.toml
+  blob_sha: 9882075b583048bfc084db57428555941a73d157
   retrieved: true
 - type: GitHub Languages API
   values:
-    Python: 141511792
+    Python: 144715002
     Java: 38318
-    Makefile: 14365
+    Makefile: 17852
     HTML: 5206
 - type: Git tree
   status: captured
-  sha: 209a2926c0c9d8a01ec4468decd9dec059a8ea76
+  sha: b99455a9aecaddb11c5cfea9fa0a45896fc6f2b1
   truncated: false
 - type: source_file
-  path: clients/aws-sdk-account/src/aws_sdk_account/__init__.py
-  blob_sha: 284578ebaf71360a664408ef13569031141b82b7
+  path: clients/aws-sdk-abuse-signal/src/aws_sdk_abuse_signal/__init__.py
+  blob_sha: 1e74945c0a3d935351b1afbc9db91274d6a6523e
   retrieved: true
 - type: source_file
-  path: clients/aws-sdk-account/src/aws_sdk_account/_private/__init__.py
+  path: clients/aws-sdk-abuse-signal/src/aws_sdk_abuse_signal/_private/__init__.py
   blob_sha: 247be3e3d4d7ec90e7dd0cad38652d3ebffa6c56
   retrieved: true
 - type: source_file
-  path: clients/aws-sdk-account/src/aws_sdk_account/_private/endpoints.py
-  blob_sha: ab4e880b3206877e30be172f60971ec9817b8a42
+  path: clients/aws-sdk-abuse-signal/src/aws_sdk_abuse_signal/_private/endpoints.py
+  blob_sha: f272e061763b3d44f80a7f0341dcfdf6b4f331f2
   retrieved: true
 - type: source_file
-  path: clients/aws-sdk-account/src/aws_sdk_account/_private/schemas.py
-  blob_sha: e37a20eeb0c5c32299ea51380ebf469f21ea31ca
+  path: clients/aws-sdk-abuse-signal/src/aws_sdk_abuse_signal/_private/schemas.py
+  blob_sha: 8f452ec4ef28a7fab2270e97d6fc6abe66e9a747
   retrieved: true

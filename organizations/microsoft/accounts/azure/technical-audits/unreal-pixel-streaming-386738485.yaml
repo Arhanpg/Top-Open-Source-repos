@@ -1,0 +1,126 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T21:00:43+00:00'
+evidence_fingerprint: 7ecc6994131e73074f33714a5731862523a9f6bc80a2af26a4acd51620dc0316
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Unreal-Pixel-Streaming
+  repository_id: 386738485
+  url: https://github.com/Azure/Unreal-Pixel-Streaming
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-06-17T23:47:19Z'
+  stars: 128
+  readme_url: https://github.com/Azure/Unreal-Pixel-Streaming/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c8314380bb8115da5b72d85b7ab71bc99c696123
+  manifest_paths:
+  - Engine/Source/Programs/PixelStreaming/WebServers/Matchmaker/package.json
+  - Engine/Source/Programs/PixelStreaming/WebServers/SignallingWebServer/package.json
+  source_files_inspected:
+  - Engine/Source/Programs/PixelStreaming/WebServers/SignallingWebServer/modules/authentication/db/index.js
+  - Engine/Source/Programs/PixelStreaming/WebServers/SignallingWebServer/modules/authentication/index.js
+  - Engine/Source/Programs/PixelStreaming/WebServers/SignallingWebServer/scripts/app.js
+  - Engine/Source/Programs/PixelStreaming/WebServers/Matchmaker/matchmaker.js
+  repository_tree:
+    status: captured
+    sha: 605b9e617267f8ef223617b47f371577b8656141
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'UPDATE: There was an Azure Marketplace solution for Unreal Engine Pixel Streaming, which simplifies
+    the deployment process and adds things like lifecycle management, a custom metrics dashboard and more: https://azuremarketplace.microsoft.com/marketplace/apps/epicgames.unreal-pixel-streaming?tab=Overview;
+    however, this solution has been taken down from the Marketplace and Epic Games has open sourced it here: https://github.com/ue4plugins/UnrealPixelStreamingOnAzure'
+  why_used: 'UPDATE: There was an Azure Marketplace solution for Unreal Engine Pixel Streaming, which simplifies
+    the deployment process and adds things like lifecycle management, a custom metrics dashboard and more: https://azuremarketplace.microsoft.com/marketplace/apps/epicgames.unreal-pixel-streaming?tab=Overview;
+    however, this solution has been taken down from the Marketplace and Epic Games has open sourced it here: https://github.com/ue4plugins/UnrealPixelStreamingOnAzure'
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - PowerShell
+    - HCL
+    - PLSQL
+    - HTML
+    - CSS
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@azure/arm-compute'
+    - '@azure/logger'
+    - '@azure/ms-rest-nodeauth'
+    - applicationinsights
+    - bcryptjs
+    - cors
+    - express
+    - express-session
+    - helmet
+    - passport
+    - passport-local
+    - socket.io
+    - ws
+    - y18n
+    - yargs
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Engine/Source/Programs/PixelStreaming/WebServers/SignallingWebServer/modules/authentication/db/index.js,
+    Engine/Source/Programs/PixelStreaming/WebServers/SignallingWebServer/modules/authentication/index.js, Engine/Source/Programs/PixelStreaming/WebServers/SignallingWebServer/scripts/app.js,
+    Engine/Source/Programs/PixelStreaming/WebServers/Matchmaker/matchmaker.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Unreal-Pixel-Streaming/blob/main/README.md
+  path: README.md
+  blob_sha: c8314380bb8115da5b72d85b7ab71bc99c696123
+  retrieved: true
+- type: manifest
+  path: Engine/Source/Programs/PixelStreaming/WebServers/Matchmaker/package.json
+  blob_sha: 28dc3cac51b1c77d359e09c1f1bd11afed1df2d6
+  retrieved: true
+- type: manifest
+  path: Engine/Source/Programs/PixelStreaming/WebServers/SignallingWebServer/package.json
+  blob_sha: 59ac4ddd4cbec094774c54999676df7bf18fef2c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 160203
+    PowerShell: 42539
+    HCL: 28870
+    PLSQL: 10280
+    HTML: 7368
+    CSS: 7074
+    Batchfile: 1692
+- type: Git tree
+  status: captured
+  sha: 605b9e617267f8ef223617b47f371577b8656141
+  truncated: false
+- type: source_file
+  path: Engine/Source/Programs/PixelStreaming/WebServers/SignallingWebServer/modules/authentication/db/index.js
+  blob_sha: 5fd0f687f9e5a5dd096da02b1550e177739df0a9
+  retrieved: true
+- type: source_file
+  path: Engine/Source/Programs/PixelStreaming/WebServers/SignallingWebServer/modules/authentication/index.js
+  blob_sha: d19bf66b902e5b9ae2a9727096f18ebf764d8b01
+  retrieved: true
+- type: source_file
+  path: Engine/Source/Programs/PixelStreaming/WebServers/SignallingWebServer/scripts/app.js
+  blob_sha: 13a6212b24dd11e1de956f10ef3ba142ed225d65
+  retrieved: true
+- type: source_file
+  path: Engine/Source/Programs/PixelStreaming/WebServers/Matchmaker/matchmaker.js
+  blob_sha: a3fa97725fad9b67a7108dd571bac7ea162425e6
+  retrieved: true

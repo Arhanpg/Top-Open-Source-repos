@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-25T00:29:29+00:00'
-evidence_fingerprint: ce91f6784df0649ed39720d76182498611aa60c82d22e64df5ea59244634f46d
+generated_at: '2026-12-30T21:04:15+00:00'
+evidence_fingerprint: 2e711c16b104977b3c16ad1905707136fbbc1d9dbf817c95e33f341693cac976
 repository_metadata:
   company: Amazon
   account: aws
@@ -10,15 +10,15 @@ repository_metadata:
   url: https://github.com/aws/aws-sdk-php-sns
   description: 'Read Only sub-split: Amazon SNS client for the AWS SDK for PHP.'
   default_branch: main
-  license_spdx: null
+  license_spdx: Apache-2.0
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-03T20:41:52Z'
+  pushed_at: '2026-12-22T22:57:41Z'
   stars: 0
-  readme_url: https://github.com/aws/aws-sdk-php-sns/blob/main/README.md
-  readme_path: README.md
-  readme_sha: 6ee218ea2b7eea5f5c8e596a7719ca13892ca256
+  readme_url: null
+  readme_path: null
+  readme_sha: null
   manifest_paths:
   - composer.json
   source_files_inspected:
@@ -36,7 +36,8 @@ analysis:
   why_used: 'Read Only sub-split: Amazon SNS client for the AWS SDK for PHP.'
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - PHP
     frameworks_and_libraries: []
     dependencies:
     - aws-sdk/core
@@ -62,16 +63,17 @@ analysis:
   confidence: low
 evidence_sources:
 - type: README
-  url: https://github.com/aws/aws-sdk-php-sns/blob/main/README.md
-  path: README.md
-  blob_sha: 6ee218ea2b7eea5f5c8e596a7719ca13892ca256
+  url: null
+  path: null
+  blob_sha: null
   retrieved: false
 - type: manifest
   path: composer.json
   blob_sha: 69845529c473a0913d9acc3f892cdbd86576e288
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    PHP: 999227
 - type: Git tree
   status: captured
   sha: 547c0fd5e2ec6eade6e83e15033c76182c0bfc20

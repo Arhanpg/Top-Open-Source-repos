@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: low
-- Generated: 2026-12-25T00:34:01+00:00
+- Generated: 2026-12-30T21:08:15+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: PHP
 - Frameworks/libraries: Unknown / not established
 - Dependency names: aws-sdk/core, smithy/auth, smithy/client, smithy/core, smithy/http, smithy/protocol, smithy/protocol-aws
 - Build/package tools: Composer manifest
@@ -45,12 +45,12 @@ No explicit limitations extracted; this does not mean none exist.
 
 ## Evidence and provenance
 
-- README: https://github.com/aws/aws-sdk-php-sso-oidc/blob/main/README.md
-- README SHA: fac69029b5d15936d28bdee9182ee99a3cbf4fa7
+- README: not available
+- README SHA: unknown
 - Manifests: composer.json
 - Sampled source files: Endpoint/SsoOidcEndpointBytecode.php, Endpoint/SsoOidcEndpointKeyBuilder.php, Exception/AccessDeniedException.php, Exception/AuthorizationPendingException.php
 - Git tree state: captured
-- Evidence fingerprint: 348c591ad40ca1ac0afebca6cd80c2a76d3c9d6ab744a2e250d614ca75718b10
+- Evidence fingerprint: b81064727e8b890d226367927050797c7dcfa6d31b0973aac42bc5d7699bb066
 
 ## Unverified / unknown
 

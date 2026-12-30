@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T21:16:23+00:00'
+evidence_fingerprint: d1790c5f4eec6e91322e8e355c953c728af3b173aa9644eae274a1581a89c863
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-eks-saga-orchestration-cluster
+  repository_id: 334562375
+  url: https://github.com/aws-samples/amazon-eks-saga-orchestration-cluster
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-05-21T09:25:56Z'
+  stars: 1
+  readme_url: https://github.com/aws-samples/amazon-eks-saga-orchestration-cluster/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4fb2a43edf8c2e509a0b5e0ef86412df54fa3f81
+  manifest_paths: []
+  source_files_inspected:
+  - scripts/cleanup.sh
+  - scripts/elb.sh
+  - scripts/rds.sh
+  repository_tree:
+    status: captured
+    sha: e470ef1ead9d6e29b663e41d7e8b66edca02924b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '// Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved. // SPDX-License-Identifier: CC-BY-SA-4.0'
+  why_used: '// Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved. // SPDX-License-Identifier: CC-BY-SA-4.0'
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/cleanup.sh,
+    scripts/elb.sh, scripts/rds.sh'
+  setup_and_usage:
+  - 'Usage: To install the cluster for **Orchestration** demo, see here.'
+  - 'Usage: To remove the cluster and related objects, run the following commands.'
+  - 'Usage: export RDS_DB_ID=eks-saga-db'
+  - 'Usage: export EKS_VPC=aws eks describe-cluster --name eks-saga-orchestration --query ''cluster.resourcesVpcConfig.vpcId''
+    --output text'
+  - 'Usage: export RDS_VPC=aws rds describe-db-instances --db-instance-identifier ${RDS_DB_ID} --query ''DBInstances[0].DBSubnetGroup.VpcId''
+    --output text'
+  - 'Usage: git clone ${GIT_URL}/amazon-eks-saga-orchestration-cluster'
+  - 'Usage: cd amazon-eks-saga-orchestration-cluster/scripts'
+  - 'Usage: ./cleanup.sh ${ACCOUNT_ID} eks-saga-db ${EKS_VPC} ${RDS_VPC}'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-eks-saga-orchestration-cluster/blob/main/README.md
+  path: README.md
+  blob_sha: 4fb2a43edf8c2e509a0b5e0ef86412df54fa3f81
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 2973
+- type: Git tree
+  status: captured
+  sha: e470ef1ead9d6e29b663e41d7e8b66edca02924b
+  truncated: false
+- type: source_file
+  path: scripts/cleanup.sh
+  blob_sha: 6eefd36144f65e839a1c33f49c8b0b150ac05bed
+  retrieved: true
+- type: source_file
+  path: scripts/elb.sh
+  blob_sha: 3383ed98d8f75efa5a08f5f24fbbc74c966b9d87
+  retrieved: true
+- type: source_file
+  path: scripts/rds.sh
+  blob_sha: c4309a0b277099dd3a1bcbc7b32ea235dc0f8e49
+  retrieved: true

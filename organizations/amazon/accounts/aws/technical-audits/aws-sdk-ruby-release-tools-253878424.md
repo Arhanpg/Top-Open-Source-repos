@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-25T00:47:13+00:00
+- Generated: 2026-12-30T21:14:55+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Gemfile
 - Sampled source files: release_utils.rb
 - Git tree state: captured
-- Evidence fingerprint: 96491ff20d2490d7d1a9c18320da6222808eba8c0ec68bf99d21f6a0de95494e
+- Evidence fingerprint: b62ca1f8af074dc349aa12386a7accb5c34b3d99fbd3376c523ba35ce8283a11
 
 ## Unverified / unknown
 

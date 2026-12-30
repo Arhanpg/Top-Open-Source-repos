@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T21:02:23+00:00'
+evidence_fingerprint: 40a5da19d0657f1d4d285ff60fa8b0805113ebd17541b19c7c5c12340eb129ec
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/mctp
+  repository_id: 1089703816
+  url: https://github.com/NVIDIA/mctp
+  description: Userspace tools for MCTP stack management
+  default_branch: develop
+  license_spdx: GPL-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-14T19:22:56Z'
+  stars: 5
+  readme_url: https://github.com/NVIDIA/mctp/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: 4364259939cd056f0d6bcde8a63590ff708bffff
+  manifest_paths:
+  - tests/requirements.txt
+  source_files_inspected:
+  - lib/tomlc99/toml.c
+  - lib/tomlc99/toml.h
+  - src/mctp-bench.c
+  - src/mctp-client.c
+  repository_tree:
+    status: captured
+    sha: 37a0eed3dd990658ba988a5449f7d9d0a0821a76
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'mctp: Userspace tools for MCTP stack management ==============================================='
+  why_used: Userspace tools for MCTP stack management
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Python
+    - Meson
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - asyncdbus
+    - pyroute2
+    - pytest
+    - pytest-tap
+    - pytest-trio
+    - ruff
+    - trio
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/tomlc99/toml.c,
+    lib/tomlc99/toml.h, src/mctp-bench.c, src/mctp-client.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/mctp/blob/develop/README.md
+  path: README.md
+  blob_sha: 4364259939cd056f0d6bcde8a63590ff708bffff
+  retrieved: true
+- type: manifest
+  path: tests/requirements.txt
+  blob_sha: 80b07fc59c1778d9ee103df9e920c28830a506a9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 904876
+    Python: 216491
+    Meson: 10833
+    Shell: 5512
+- type: Git tree
+  status: captured
+  sha: 37a0eed3dd990658ba988a5449f7d9d0a0821a76
+  truncated: false
+- type: source_file
+  path: lib/tomlc99/toml.c
+  blob_sha: 8c8f6100ae0420caa5336dac09dd8ff6d0867a36
+  retrieved: true
+- type: source_file
+  path: lib/tomlc99/toml.h
+  blob_sha: 46a8bdc4c8dc30d4c8eb6ce0233c6b62073ab3f5
+  retrieved: true
+- type: source_file
+  path: src/mctp-bench.c
+  blob_sha: 73dcc8e9db31730c8ce68890014194c2ffdfed1f
+  retrieved: true
+- type: source_file
+  path: src/mctp-client.c
+  blob_sha: 1f54299abdb18d429b3b5e73dc7dc0c278871423
+  retrieved: true

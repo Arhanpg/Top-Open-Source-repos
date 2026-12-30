@@ -1,0 +1,217 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T20:55:31+00:00'
+evidence_fingerprint: 8f255087e28f7fa3d585e8d6dc9530dbfbbb973093ecd1bc29e8b6694328b769
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/cli-agent-orchestrator
+  repository_id: 1028432181
+  url: https://github.com/awslabs/cli-agent-orchestrator
+  description: Multi-agent orchestration for AI coding CLIs — Claude Code, Kiro, Codex, and more, coordinated in
+    isolated tmux sessions
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-27T07:10:50Z'
+  stars: 2046
+  readme_url: https://github.com/awslabs/cli-agent-orchestrator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d8aa7cbc1b0232e7b8c3b7398347fd2f5e43eae2
+  manifest_paths:
+  - Makefile
+  - pyproject.toml
+  - cao_mcp_apps/package.json
+  - docusaurus/package.json
+  - tui/Cargo.toml
+  - web/package.json
+  source_files_inspected:
+  - src/cli_agent_orchestrator/cli/main.py
+  - src/cli_agent_orchestrator/ops_mcp_server/server.py
+  - tui/src/main.rs
+  - apps/cao-shelf/kiro-crew/backend/server.py
+  repository_tree:
+    status: captured
+    sha: d0f67667394ea14c449e90f369e16f82a67d0b5d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: long description (see readme in pyproject.toml) and PyPI cannot resolve relative paths.
+  why_used: Multi-agent orchestration for AI coding CLIs — Claude Code, Kiro, Codex, and more, coordinated in isolated
+    tmux sessions
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - Rust
+    - JavaScript
+    - HTML
+    - Shell
+    - CSS
+    - Jinja
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@dieub/braces-depth-guard'
+    - '@docusaurus/core'
+    - '@docusaurus/faster'
+    - '@docusaurus/module-type-aliases'
+    - '@docusaurus/preset-classic'
+    - '@docusaurus/tsconfig'
+    - '@docusaurus/types'
+    - '@mdx-js/react'
+    - '@playwright/test'
+    - '@tailwindcss/postcss'
+    - '@testing-library/dom'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@vitejs/plugin-react'
+    - '@vitest/coverage-v8'
+    - '@xterm/addon-fit'
+    - '@xterm/xterm'
+    - anyhow
+    - anyio
+    - apscheduler
+    - braces
+    - cao-picomatch-guard
+    - click
+    - clsx
+    - crossterm
+    - cryptography
+    - dnspython
+    - domutils
+    - fast-check
+    - fastapi
+    - fastmcp
+    - filedescriptor
+    - graphology
+    - graphology-layout
+    - happy-dom
+    - husky
+    - jinja2
+    - jsdom
+    - jsonschema
+    - libtmux
+    - lint-staged
+    - lucide-react
+    - markdown-it-py
+    - mcp
+    - minreq
+    - nix
+    - patch-package
+    - picomatch
+    - portable-pty
+    - postcss
+    - prettier
+    - prism-react-renderer
+    - psutil
+    - pydantic
+    - pyjwt
+    - pyte
+    - python-dotenv
+    - python-frontmatter
+    - pyyaml
+    - rank-bm25
+    - ratatui
+    - react
+    - react-dom
+    - requests
+    - serde
+    - serde_json
+    - sigma
+    - sqlalchemy
+    - tailwindcss
+    - thiserror
+    - tomlkit
+    - typescript
+    - uvicorn
+    - vite
+    - vite-plugin-singlefile
+    - vitest
+    - vte
+    - wcwidth
+    - websockets
+    - zustand
+    build_and_package_tools:
+    - Cargo manifest
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/cli_agent_orchestrator/cli/main.py,
+    src/cli_agent_orchestrator/ops_mcp_server/server.py, tui/src/main.rs, apps/cao-shelf/kiro-crew/backend/server.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/cli-agent-orchestrator/blob/main/README.md
+  path: README.md
+  blob_sha: d8aa7cbc1b0232e7b8c3b7398347fd2f5e43eae2
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 1824f9358c731ead8c9e8ed979473993bc10883d
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 4e32a18c1d190405b5ec8fe260aec94a00768891
+  retrieved: true
+- type: manifest
+  path: cao_mcp_apps/package.json
+  blob_sha: 32112c7eb0486c70f175638f557b23deec434570
+  retrieved: true
+- type: manifest
+  path: docusaurus/package.json
+  blob_sha: 1156924795862006f4d1d40233185b2cc062a2f4
+  retrieved: true
+- type: manifest
+  path: tui/Cargo.toml
+  blob_sha: 69def35d106c1f445cec515997e02dc5f245cb88
+  retrieved: true
+- type: manifest
+  path: web/package.json
+  blob_sha: f6256396fc21a94675261ee31e190edc40590f5b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 32482072
+    TypeScript: 2686318
+    Rust: 1366833
+    JavaScript: 322648
+    HTML: 103155
+    Shell: 78966
+    CSS: 59309
+    Jinja: 24109
+    Makefile: 12533
+- type: Git tree
+  status: captured
+  sha: d0f67667394ea14c449e90f369e16f82a67d0b5d
+  truncated: false
+- type: source_file
+  path: src/cli_agent_orchestrator/cli/main.py
+  blob_sha: 5b2504a9aca580361ca03f5f6aa226ba03d3b8b1
+  retrieved: true
+- type: source_file
+  path: src/cli_agent_orchestrator/ops_mcp_server/server.py
+  blob_sha: f2c6ac32ef4f8f1fca79489ae4fe9decfb0b29cb
+  retrieved: true
+- type: source_file
+  path: tui/src/main.rs
+  blob_sha: 4f66aea5cfab69e37337d9eb921929b0921b7006
+  retrieved: true
+- type: source_file
+  path: apps/cao-shelf/kiro-crew/backend/server.py
+  blob_sha: e3e8a6406fa14c0bb3dad4a98fd5ba69f7562aa7
+  retrieved: true

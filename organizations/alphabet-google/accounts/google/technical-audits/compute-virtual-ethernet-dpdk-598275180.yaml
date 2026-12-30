@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T21:03:59+00:00'
+evidence_fingerprint: cad2880e8c035bd8ec687e84036428d9173f5fa25733718c53d40908b2ab9f0b
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/compute-virtual-ethernet-dpdk
+  repository_id: 598275180
+  url: https://github.com/google/compute-virtual-ethernet-dpdk
+  description: null
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-10T23:09:39Z'
+  stars: 14
+  readme_url: https://github.com/google/compute-virtual-ethernet-dpdk/blob/main/README.rst
+  readme_path: README.rst
+  readme_sha: cf6a38f97aa69035fa5149d80c00f672f850b0c7
+  manifest_paths: []
+  source_files_inspected:
+  - drivers/net/gve/base/gve.h
+  - drivers/net/gve/base/gve_adminq.c
+  - drivers/net/gve/base/gve_adminq.h
+  - drivers/net/gve/base/gve_desc.h
+  repository_tree:
+    status: captured
+    sha: c005401ee3c98b7152c26bec034484423d6dd167
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '.. SPDX-License-Identifier: BSD-3-Clause Copyright(C) 2022 Intel Corporation.'
+  why_used: '.. SPDX-License-Identifier: BSD-3-Clause Copyright(C) 2022 Intel Corporation.'
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Meson
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: drivers/net/gve/base/gve.h,
+    drivers/net/gve/base/gve_adminq.c, drivers/net/gve/base/gve_adminq.h, drivers/net/gve/base/gve_desc.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/compute-virtual-ethernet-dpdk/blob/main/README.rst
+  path: README.rst
+  blob_sha: cf6a38f97aa69035fa5149d80c00f672f850b0c7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 239765
+    Meson: 474
+- type: Git tree
+  status: captured
+  sha: c005401ee3c98b7152c26bec034484423d6dd167
+  truncated: false
+- type: source_file
+  path: drivers/net/gve/base/gve.h
+  blob_sha: 18363fae36a8c92b58eabb0309e7cf15a9aecc30
+  retrieved: true
+- type: source_file
+  path: drivers/net/gve/base/gve_adminq.c
+  blob_sha: 65e865939fe52bfa8b505bf9e701ce74095d7cb4
+  retrieved: true
+- type: source_file
+  path: drivers/net/gve/base/gve_adminq.h
+  blob_sha: 5002cdf7835487410f40dc6c46d6aa1da1469e8e
+  retrieved: true
+- type: source_file
+  path: drivers/net/gve/base/gve_desc.h
+  blob_sha: 006b36442f3f708481c72c5e1ebea73c2a5ca3a9
+  retrieved: true

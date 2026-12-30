@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: low
-- Generated: 2026-12-25T00:26:17+00:00
+- Generated: 2026-12-30T21:02:55+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: PHP
 - Frameworks/libraries: Unknown / not established
 - Dependency names: aws-sdk/core, smithy/auth, smithy/client, smithy/core, smithy/http, smithy/protocol, smithy/protocol-aws
 - Build/package tools: Composer manifest
@@ -45,12 +45,12 @@ No explicit limitations extracted; this does not mean none exist.
 
 ## Evidence and provenance
 
-- README: https://github.com/aws/aws-sdk-php-sesv2/blob/main/README.md
-- README SHA: 94f5b82269a7696c2b24e39732079e656a49e68d
+- README: not available
+- README SHA: unknown
 - Manifests: composer.json
 - Sampled source files: Endpoint/Sesv2EndpointBytecode.php, Endpoint/Sesv2EndpointKeyBuilder.php, Exception/AccountSuspendedException.php, Exception/AlreadyExistsException.php
 - Git tree state: captured
-- Evidence fingerprint: 829c36299cd725dc7ae90e95c65abc5e333724bd7c56a2dedb6203200bc61141
+- Evidence fingerprint: 6e404966e29667b65e8149b7803e914654642db39d1c6e4ac598b393eef63708
 
 ## Unverified / unknown
 

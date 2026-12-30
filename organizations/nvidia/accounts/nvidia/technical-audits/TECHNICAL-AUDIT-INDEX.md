@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-30T10:05:19+00:00
+Updated: 2026-12-30T21:18:40+00:00
 
 ## Status counts
 
-- evidence_only: 444
+- evidence_only: 464
 - manual_reviewed: 38
 
 ## Repository dossiers
@@ -392,16 +392,36 @@ Updated: 2026-12-30T10:05:19+00:00
 | local-ai-inference-recipes-1338370542 | evidence_only | [local-ai-inference-recipes-1338370542.md](local-ai-inference-recipes-1338370542.md) | [local-ai-inference-recipes-1338370542.yaml](local-ai-inference-recipes-1338370542.yaml) |
 | logits-processor-zoo-889151777 | evidence_only | [logits-processor-zoo-889151777.md](logits-processor-zoo-889151777.md) | [logits-processor-zoo-889151777.yaml](logits-processor-zoo-889151777.yaml) |
 | logsage-1095945157 | evidence_only | [logsage-1095945157.md](logsage-1095945157.md) | [logsage-1095945157.yaml](logsage-1095945157.yaml) |
+| lstp-config-1299862104 | evidence_only | [lstp-config-1299862104.md](lstp-config-1299862104.md) | [lstp-config-1299862104.yaml](lstp-config-1299862104.yaml) |
+| lstp-module-1299707602 | evidence_only | [lstp-module-1299707602.md](lstp-module-1299707602.md) | [lstp-module-1299707602.yaml](lstp-module-1299707602.yaml) |
+| lstp-qa-1299857608 | evidence_only | [lstp-qa-1299857608.md](lstp-qa-1299857608.md) | [lstp-qa-1299857608.yaml](lstp-qa-1299857608.yaml) |
 | magnumio-318635390 | evidence_only | [magnumio-318635390.md](magnumio-318635390.md) | [magnumio-318635390.yaml](magnumio-318635390.yaml) |
+| makani-696782184 | evidence_only | [makani-696782184.md](makani-696782184.md) | [makani-696782184.yaml](makani-696782184.yaml) |
 | matx-406542788 | manual_reviewed | [matx-406542788.md](matx-406542788.md) | [matx-406542788.yaml](matx-406542788.yaml) |
+| maxtext-jaxpp-959410075 | evidence_only | [maxtext-jaxpp-959410075.md](maxtext-jaxpp-959410075.md) | [maxtext-jaxpp-959410075.yaml](maxtext-jaxpp-959410075.yaml) |
+| maxtoki-1196663612 | evidence_only | [maxtoki-1196663612.md](maxtoki-1196663612.md) | [maxtoki-1196663612.yaml](maxtoki-1196663612.yaml) |
 | maya-ace-847983795 | evidence_only | [maya-ace-847983795.md](maya-ace-847983795.md) | [maya-ace-847983795.yaml](maya-ace-847983795.yaml) |
+| mcmc-bnn-example-331064647 | evidence_only | [mcmc-bnn-example-331064647.md](mcmc-bnn-example-331064647.md) | [mcmc-bnn-example-331064647.yaml](mcmc-bnn-example-331064647.yaml) |
+| mctp-1089703816 | evidence_only | [mctp-1089703816.md](mctp-1089703816.md) | [mctp-1089703816.yaml](mctp-1089703816.yaml) |
+| mctp-utils-1251938286 | evidence_only | [mctp-utils-1251938286.md](mctp-utils-1251938286.md) | [mctp-utils-1251938286.yaml](mctp-utils-1251938286.yaml) |
 | mdl-sdk-144076899 | manual_reviewed | [mdl-sdk-144076899.md](mdl-sdk-144076899.md) | [mdl-sdk-144076899.yaml](mdl-sdk-144076899.yaml) |
+| media-function-operator-kit-1257950667 | evidence_only | [media-function-operator-kit-1257950667.md](media-function-operator-kit-1257950667.md) | [media-function-operator-kit-1257950667.yaml](media-function-operator-kit-1257950667.yaml) |
 | megamolbart-526743140 | evidence_only | [megamolbart-526743140.md](megamolbart-526743140.md) | [megamolbart-526743140.yaml](megamolbart-526743140.yaml) |
 | megatron-energon-771082158 | manual_reviewed | [megatron-energon-771082158.md](megatron-energon-771082158.md) | [megatron-energon-771082158.yaml](megatron-energon-771082158.yaml) |
 | megatron-lm-176982014 | manual_reviewed | [megatron-lm-176982014.md](megatron-lm-176982014.md) | [megatron-lm-176982014.yaml](megatron-lm-176982014.yaml) |
+| meld-1505800883 | evidence_only | [meld-1505800883.md](meld-1505800883.md) | [meld-1505800883.yaml](meld-1505800883.yaml) |
+| mellotron-223257409 | evidence_only | [mellotron-223257409.md](mellotron-223257409.md) | [mellotron-223257409.yaml](mellotron-223257409.yaml) |
+| meta-tegra-1333467059 | evidence_only | [meta-tegra-1333467059.md](meta-tegra-1333467059.md) | [meta-tegra-1333467059.yaml](meta-tegra-1333467059.yaml) |
+| meta-tegra-community-1333467414 | evidence_only | [meta-tegra-community-1333467414.md](meta-tegra-community-1333467414.md) | [meta-tegra-community-1333467414.yaml](meta-tegra-community-1333467414.yaml) |
+| metropolis-nim-workflows-820095604 | evidence_only | [metropolis-nim-workflows-820095604.md](metropolis-nim-workflows-820095604.md) | [metropolis-nim-workflows-820095604.yaml](metropolis-nim-workflows-820095604.yaml) |
+| metropolis-sdg-smart-cities-1093899601 | evidence_only | [metropolis-sdg-smart-cities-1093899601.md](metropolis-sdg-smart-cities-1093899601.md) | [metropolis-sdg-smart-cities-1093899601.yaml](metropolis-sdg-smart-cities-1093899601.yaml) |
+| mig-parted-338085978 | evidence_only | [mig-parted-338085978.md](mig-parted-338085978.md) | [mig-parted-338085978.yaml](mig-parted-338085978.yaml) |
 | milano-147424942 | evidence_only | [milano-147424942.md](milano-147424942.md) | [milano-147424942.yaml](milano-147424942.yaml) |
 | minkowskiengine-179401695 | manual_reviewed | [minkowskiengine-179401695.md](minkowskiengine-179401695.md) | [minkowskiengine-179401695.yaml](minkowskiengine-179401695.yaml) |
+| mitten-761408664 | evidence_only | [mitten-761408664.md](mitten-761408664.md) | [mitten-761408664.yaml](mitten-761408664.yaml) |
+| mlperf-common-530740076 | evidence_only | [mlperf-common-530740076.md](mlperf-common-530740076.md) | [mlperf-common-530740076.yaml](mlperf-common-530740076.yaml) |
 | mmlu-pro-max-958702377 | evidence_only | [mmlu-pro-max-958702377.md](mmlu-pro-max-958702377.md) | [mmlu-pro-max-958702377.yaml](mmlu-pro-max-958702377.yaml) |
+| model-distillation-finetuning-recipes-1374755966 | evidence_only | [model-distillation-finetuning-recipes-1374755966.md](model-distillation-finetuning-recipes-1374755966.md) | [model-distillation-finetuning-recipes-1374755966.yaml](model-distillation-finetuning-recipes-1374755966.yaml) |
 | model-optimizer-790916393 | evidence_only | [model-optimizer-790916393.md](model-optimizer-790916393.md) | [model-optimizer-790916393.yaml](model-optimizer-790916393.yaml) |
 | multi-model-workflows-887594680 | evidence_only | [multi-model-workflows-887594680.md](multi-model-workflows-887594680.md) | [multi-model-workflows-887594680.yaml](multi-model-workflows-887594680.yaml) |
 | nemo-agent-toolkit-944039567 | evidence_only | [nemo-agent-toolkit-944039567.md](nemo-agent-toolkit-944039567.md) | [nemo-agent-toolkit-944039567.yaml](nemo-agent-toolkit-944039567.yaml) |

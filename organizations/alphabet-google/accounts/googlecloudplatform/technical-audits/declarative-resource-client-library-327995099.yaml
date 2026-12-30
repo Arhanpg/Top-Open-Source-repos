@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T20:57:39+00:00'
+evidence_fingerprint: 6ef7a8802de80a065b8cb0e85efa752be455b1909a2b3a7016f25635aee86cb2
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/declarative-resource-client-library
+  repository_id: 327995099
+  url: https://github.com/GoogleCloudPlatform/declarative-resource-client-library
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-01T23:47:48Z'
+  stars: 38
+  readme_url: https://github.com/GoogleCloudPlatform/declarative-resource-client-library/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a35f72ab05024b345b2188284172112ff91a58b5
+  manifest_paths:
+  - go.mod
+  - python/go.mod
+  source_files_inspected:
+  - dcl/canonicalize.go
+  - dcl/client.go
+  - dcl/config.go
+  - dcl/context.go
+  repository_tree:
+    status: captured
+    sha: 763b6327a0f5b2ed5b0af3b0212f0abd2943f204
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '*This is not an officially supported Google product.* If you are looking for a way to provision Google
+    Cloud resources programmatically, please use the offical Google Cloud Client Libraries.'
+  why_used: '*This is not an officially supported Google product.* If you are looking for a way to provision Google
+    Cloud resources programmatically, please use the offical Google Cloud Client Libraries.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Python
+    - Starlark
+    - C++
+    - C
+    frameworks_and_libraries: []
+    dependencies:
+    - bitbucket.org/creachadair/stringset
+    - cloud.google.com/go
+    - github.com/GoogleCloudPlatform/declarative-resource-client-library
+    - github.com/cenkalti/backoff
+    - github.com/golang/glog
+    - github.com/golang/groupcache
+    - github.com/golang/protobuf
+    - github.com/google/go-cmp
+    - github.com/google/go-cpy
+    - github.com/kylelemons/godebug
+    - go.opencensus.io
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sys
+    - golang.org/x/text
+    - google.golang.org/api
+    - google.golang.org/appengine
+    - google.golang.org/genproto
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dcl/canonicalize.go,
+    dcl/client.go, dcl/config.go, dcl/context.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/declarative-resource-client-library/blob/main/README.md
+  path: README.md
+  blob_sha: a35f72ab05024b345b2188284172112ff91a58b5
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 2db5aa871c1e9a880fd9daeb383ad9a5ea9d2a7a
+  retrieved: true
+- type: manifest
+  path: python/go.mod
+  blob_sha: d141ef7fe583cbbd80158906f866fa0854bd04dc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 114250656
+    Python: 17963657
+    Starlark: 316525
+    C++: 4128
+    C: 2560
+- type: Git tree
+  status: captured
+  sha: 763b6327a0f5b2ed5b0af3b0212f0abd2943f204
+  truncated: false
+- type: source_file
+  path: dcl/canonicalize.go
+  blob_sha: faa571384a11443b2d19a59bf64402c44ad7f952
+  retrieved: true
+- type: source_file
+  path: dcl/client.go
+  blob_sha: 35a681eaf02f9a08d847de453da873e8dbb1e0e1
+  retrieved: true
+- type: source_file
+  path: dcl/config.go
+  blob_sha: a0f9385d91a16509224f6a20bb92a902a1bf0935
+  retrieved: true
+- type: source_file
+  path: dcl/context.go
+  blob_sha: 434d5cc50670a79486bb5b790c447832b0cd521b
+  retrieved: true

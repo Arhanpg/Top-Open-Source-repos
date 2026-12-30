@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-30T10:05:27+00:00
+Updated: 2026-12-30T21:18:43+00:00
 
 ## Status counts
 
-- evidence_only: 544
+- evidence_only: 564
 - insufficient_evidence: 6
 
 ## Repository dossiers
@@ -544,6 +544,26 @@ Updated: 2026-12-30T10:05:27+00:00
 | datastore-ndb-python-37215291 | evidence_only | [datastore-ndb-python-37215291.md](datastore-ndb-python-37215291.md) | [datastore-ndb-python-37215291.yaml](datastore-ndb-python-37215291.yaml) |
 | datastream-bigquery-migration-toolkit-684998392 | evidence_only | [datastream-bigquery-migration-toolkit-684998392.md](datastream-bigquery-migration-toolkit-684998392.md) | [datastream-bigquery-migration-toolkit-684998392.yaml](datastream-bigquery-migration-toolkit-684998392.yaml) |
 | datastream-diagnostic-toolkit-556947153 | evidence_only | [datastream-diagnostic-toolkit-556947153.md](datastream-diagnostic-toolkit-556947153.md) | [datastream-diagnostic-toolkit-556947153.yaml](datastream-diagnostic-toolkit-556947153.yaml) |
+| db-context-enrichment-930610240 | evidence_only | [db-context-enrichment-930610240.md](db-context-enrichment-930610240.md) | [db-context-enrichment-930610240.yaml](db-context-enrichment-930610240.yaml) |
+| db-ha-validation-737457525 | evidence_only | [db-ha-validation-737457525.md](db-ha-validation-737457525.md) | [db-ha-validation-737457525.yaml](db-ha-validation-737457525.yaml) |
+| dcm2bq-920306017 | evidence_only | [dcm2bq-920306017.md](dcm2bq-920306017.md) | [dcm2bq-920306017.yaml](dcm2bq-920306017.yaml) |
+| deactivate-tunnel-34416319 | evidence_only | [deactivate-tunnel-34416319.md](deactivate-tunnel-34416319.md) | [deactivate-tunnel-34416319.yaml](deactivate-tunnel-34416319.yaml) |
+| declarative-resource-client-library-327995099 | evidence_only | [declarative-resource-client-library-327995099.md](declarative-resource-client-library-327995099.md) | [declarative-resource-client-library-327995099.yaml](declarative-resource-client-library-327995099.yaml) |
+| deepbreath-80451664 | evidence_only | [deepbreath-80451664.md](deepbreath-80451664.md) | [deepbreath-80451664.yaml](deepbreath-80451664.yaml) |
+| deploymentmanager-samples-31558349 | evidence_only | [deploymentmanager-samples-31558349.md](deploymentmanager-samples-31558349.md) | [deploymentmanager-samples-31558349.yaml](deploymentmanager-samples-31558349.yaml) |
+| deploystack-489046851 | evidence_only | [deploystack-489046851.md](deploystack-489046851.md) | [deploystack-489046851.yaml](deploystack-489046851.yaml) |
+| deploystack-auditlogs-to-bq-562493593 | evidence_only | [deploystack-auditlogs-to-bq-562493593.md](deploystack-auditlogs-to-bq-562493593.md) | [deploystack-auditlogs-to-bq-562493593.yaml](deploystack-auditlogs-to-bq-562493593.yaml) |
+| deploystack-cloudsql-multiregion-547526991 | evidence_only | [deploystack-cloudsql-multiregion-547526991.md](deploystack-cloudsql-multiregion-547526991.md) | [deploystack-cloudsql-multiregion-547526991.yaml](deploystack-cloudsql-multiregion-547526991.yaml) |
+| deploystack-cost-sentry-459339305 | evidence_only | [deploystack-cost-sentry-459339305.md](deploystack-cost-sentry-459339305.md) | [deploystack-cost-sentry-459339305.yaml](deploystack-cost-sentry-459339305.yaml) |
+| deploystack-etl-pipeline-534258389 | evidence_only | [deploystack-etl-pipeline-534258389.md](deploystack-etl-pipeline-534258389.md) | [deploystack-etl-pipeline-534258389.yaml](deploystack-etl-pipeline-534258389.yaml) |
+| deploystack-gcs-to-bq-with-least-privileges-541979447 | evidence_only | [deploystack-gcs-to-bq-with-least-privileges-541979447.md](deploystack-gcs-to-bq-with-least-privileges-541979447.md) | [deploystack-gcs-to-bq-with-least-privileges-541979447.yaml](deploystack-gcs-to-bq-with-least-privileges-541979447.yaml) |
+| deploystack-google-lb-and-armor-547526561 | evidence_only | [deploystack-google-lb-and-armor-547526561.md](deploystack-google-lb-and-armor-547526561.md) | [deploystack-google-lb-and-armor-547526561.yaml](deploystack-google-lb-and-armor-547526561.yaml) |
+| deploystack-load-balanced-vms-439161117 | evidence_only | [deploystack-load-balanced-vms-439161117.md](deploystack-load-balanced-vms-439161117.md) | [deploystack-load-balanced-vms-439161117.yaml](deploystack-load-balanced-vms-439161117.yaml) |
+| deploystack-nosql-client-server-513969513 | evidence_only | [deploystack-nosql-client-server-513969513.md](deploystack-nosql-client-server-513969513.md) | [deploystack-nosql-client-server-513969513.yaml](deploystack-nosql-client-server-513969513.yaml) |
+| deploystack-ops-agent-504296960 | evidence_only | [deploystack-ops-agent-504296960.md](deploystack-ops-agent-504296960.md) | [deploystack-ops-agent-504296960.yaml](deploystack-ops-agent-504296960.yaml) |
+| deploystack-serverless-e2e-photo-sharing-app-525910999 | evidence_only | [deploystack-serverless-e2e-photo-sharing-app-525910999.md](deploystack-serverless-e2e-photo-sharing-app-525910999.md) | [deploystack-serverless-e2e-photo-sharing-app-525910999.yaml](deploystack-serverless-e2e-photo-sharing-app-525910999.yaml) |
+| deploystack-single-vm-504296884 | evidence_only | [deploystack-single-vm-504296884.md](deploystack-single-vm-504296884.md) | [deploystack-single-vm-504296884.yaml](deploystack-single-vm-504296884.yaml) |
+| deploystack-static-hosting-with-domain-432621077 | evidence_only | [deploystack-static-hosting-with-domain-432621077.md](deploystack-static-hosting-with-domain-432621077.md) | [deploystack-static-hosting-with-domain-432621077.yaml](deploystack-static-hosting-with-domain-432621077.yaml) |
 | diy-tools-238751362 | evidence_only | [diy-tools-238751362.md](diy-tools-238751362.md) | [diy-tools-238751362.yaml](diy-tools-238751362.yaml) |
 | ez-wsi-dicomweb-607867551 | evidence_only | [ez-wsi-dicomweb-607867551.md](ez-wsi-dicomweb-607867551.md) | [ez-wsi-dicomweb-607867551.yaml](ez-wsi-dicomweb-607867551.yaml) |
 | filestore-snapshot-scheduler-527922435 | evidence_only | [filestore-snapshot-scheduler-527922435.md](filestore-snapshot-scheduler-527922435.md) | [filestore-snapshot-scheduler-527922435.yaml](filestore-snapshot-scheduler-527922435.yaml) |

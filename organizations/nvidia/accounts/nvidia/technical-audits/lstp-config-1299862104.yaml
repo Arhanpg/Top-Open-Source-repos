@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T20:53:30+00:00'
+evidence_fingerprint: 2342e04ad2d21eb086e8116076796ec107ec81cc569870f65f0ed625849f1a5f
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/lstp-config
+  repository_id: 1299862104
+  url: https://github.com/NVIDIA/lstp-config
+  description: LSTP device configuration tool
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-14T18:24:24Z'
+  stars: 2
+  readme_url: https://github.com/NVIDIA/lstp-config/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 56e14f6452abed8c90aafaf96e08620121872a08
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - src/lstp/main.c
+  - src/obmf/main.c
+  - lib/build-deps.sh
+  - src/lstp/lstp_config.h
+  repository_tree:
+    status: captured
+    sha: f815a337a7693803b7c3240db8737b0cacc77b22
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository builds two userspace configuration tools. Each reads and writes device configuration
+    over **libusb** as **YAML**, using libyaml:'
+  why_used: LSTP device configuration tool
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Makefile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/lstp/main.c, src/obmf/main.c,
+    lib/build-deps.sh, src/lstp/lstp_config.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/lstp-config/blob/main/README.md
+  path: README.md
+  blob_sha: 56e14f6452abed8c90aafaf96e08620121872a08
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: f008acfa63c5944b119999d19c14a852e65efba6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 352243
+    Makefile: 13521
+    Shell: 3144
+- type: Git tree
+  status: captured
+  sha: f815a337a7693803b7c3240db8737b0cacc77b22
+  truncated: false
+- type: source_file
+  path: src/lstp/main.c
+  blob_sha: 22e1f8ac3d7ca075af49495c6383e8d0fba00d09
+  retrieved: true
+- type: source_file
+  path: src/obmf/main.c
+  blob_sha: e204b00930f091a5b82751cbd6687ad506164ee2
+  retrieved: true
+- type: source_file
+  path: lib/build-deps.sh
+  blob_sha: 0bf24fe6dc27f6dccf3ecaa9b8f1408aad31d67b
+  retrieved: true
+- type: source_file
+  path: src/lstp/lstp_config.h
+  blob_sha: 19e001ff0aa64b5d67a58e00c02a8678a150a19d
+  retrieved: true

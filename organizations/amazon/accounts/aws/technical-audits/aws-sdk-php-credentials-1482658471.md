@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: low
-- Generated: 2026-12-24T20:22:51+00:00
+- Generated: 2026-12-30T20:56:31+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: PHP
 - Frameworks/libraries: Unknown / not established
 - Dependency names: aws-sdk/core, aws-sdk/sso, aws-sdk/sso-oidc, aws-sdk/sts, smithy/auth, smithy/client
 - Build/package tools: Composer manifest
@@ -45,12 +45,12 @@ No explicit limitations extracted; this does not mean none exist.
 
 ## Evidence and provenance
 
-- README: https://github.com/aws/aws-sdk-php-credentials/blob/main/README.md
-- README SHA: fe5406452b476e9869c30980d743e82df0f9f3e5
+- README: not available
+- README SHA: unknown
 - Manifests: composer.json
 - Sampled source files: Provider/SsoSessionProvider.php, Provider/StsAssumeRoleProvider.php, Provider/StsWebIdentityProvider.php
 - Git tree state: captured
-- Evidence fingerprint: 60652040a2cf606ae77c796f887f5c406610f6b8c2c78f8f5a51e14c5562ca4b
+- Evidence fingerprint: 9731ef54c2473bb182b29f8f41cd6622584ad8090c7628b96f3dc719c28aa0c9
 
 ## Unverified / unknown
 

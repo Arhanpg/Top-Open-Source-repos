@@ -1,0 +1,126 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T21:04:47+00:00'
+evidence_fingerprint: b4e75bb24c7db62f2643ced94159f1e321aede1a70422abf0f308bf4980cd451
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Build26-BRK232-train-and-deploy-custom-oss-reasoning-models-with-foundry
+  repository_id: 1207401010
+  url: https://github.com/microsoft/Build26-BRK232-train-and-deploy-custom-oss-reasoning-models-with-foundry
+  description: Complete source code for SFT and async GRPO reinforcement learning recipes on Qwen3 models using
+    Microsoft Foundry, Ray, and SLIME — with a multi-turn retail environment and Streamlit dashboard. From Microsoft
+    Build 2026.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-19T20:50:10Z'
+  stars: 3
+  readme_url: https://github.com/microsoft/Build26-BRK232-train-and-deploy-custom-oss-reasoning-models-with-foundry/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 53e99deda2703de897b01e5c480f16c8239510d4
+  manifest_paths:
+  - src/requirements.txt
+  - src/post-training-sft-recipe/requirements.txt
+  - src/post-training-recipe/demo-artifacts/code/requirements.txt
+  source_files_inspected:
+  - src/post-training-experimentation/debug_grader.py
+  - src/post-training-experimentation/grader_demo.py
+  - src/post-training-experimentation/grader_eval_helpers.py
+  - src/post-training-experimentation/retail_grader_rft_tools_v3.py
+  repository_tree:
+    status: captured
+    sha: 80dbd555f56774a62f2135b3dd5a37ed960fb08a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Open-source reasoning models are powerful out of the box, but production performance comes from closing
+    the loop. This session shows how to use **Microsoft Foundry** to collect production traces, curate them into
+    datasets, and post-train reasoning models with reinforcement learning using **SLIME** on **Ray** — then redeploy
+    the improved models without managing the underlying GPU infrastructure. We cover when RL post-training drives
+    real gains versus prompting or plain SFT, and walk through the full pipeline live on stage.
+  why_used: Complete source code for SFT and async GRPO reinforcement learning recipes on Qwen3 models using Microsoft
+    Foundry, Ray, and SLIME — with a multi-turn retail environment and Streamlit dashboard. From Microsoft Build
+    2026.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies:
+    - azure-ai-projects
+    - azure-identity
+    - azure-mgmt-cognitiveservices
+    - azureml-core
+    - huggingface-hub
+    - openai
+    - pandas
+    - python-dotenv
+    - requests
+    - streamlit
+    - tqdm
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/post-training-experimentation/debug_grader.py,
+    src/post-training-experimentation/grader_demo.py, src/post-training-experimentation/grader_eval_helpers.py,
+    src/post-training-experimentation/retail_grader_rft_tools_v3.py'
+  setup_and_usage:
+  - '🚀 Getting Started: This session demonstrates a real Foundry training run on multi-node A100 / H100 clusters.
+    To reproduce it end-to-end you will need access to a Foundry project with attached GPU compute. Read through
+    What''s in this repo first to decide which recipe to start with.'
+  - '🚀 Getting Started: > ⚠️ **Cloud costs apply.** Multi-node GPU training on Microsoft Foundry is expensive. Start
+    with a small --num_rollout (RFT) or a short SFT pass to validate end-to-end before scaling out.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Build26-BRK232-train-and-deploy-custom-oss-reasoning-models-with-foundry/blob/main/README.md
+  path: README.md
+  blob_sha: 53e99deda2703de897b01e5c480f16c8239510d4
+  retrieved: true
+- type: manifest
+  path: src/requirements.txt
+  blob_sha: 0ad79b1d7f506e4f9634c934ad290374e82395d7
+  retrieved: true
+- type: manifest
+  path: src/post-training-sft-recipe/requirements.txt
+  blob_sha: 8652d8ddd6ab02154fc658bb4a30ce18755c4059
+  retrieved: true
+- type: manifest
+  path: src/post-training-recipe/demo-artifacts/code/requirements.txt
+  blob_sha: a06ef5f7c6a6f12959b4ac86b15ba2e0e23d6524
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 429044
+    Jupyter Notebook: 93141
+- type: Git tree
+  status: captured
+  sha: 80dbd555f56774a62f2135b3dd5a37ed960fb08a
+  truncated: false
+- type: source_file
+  path: src/post-training-experimentation/debug_grader.py
+  blob_sha: d37ed4dbcfe2e394c3c36d4bf7e54de06a1df108
+  retrieved: true
+- type: source_file
+  path: src/post-training-experimentation/grader_demo.py
+  blob_sha: eb9534770e1da8bb95e3e861c993ad890ccdf29c
+  retrieved: true
+- type: source_file
+  path: src/post-training-experimentation/grader_eval_helpers.py
+  blob_sha: 672fa1a4f55a342766bd4a319eeeaa50c05ad810
+  retrieved: true
+- type: source_file
+  path: src/post-training-experimentation/retail_grader_rft_tools_v3.py
+  blob_sha: 50400a02ceb38fddcc510339eadadc81de946762
+  retrieved: true

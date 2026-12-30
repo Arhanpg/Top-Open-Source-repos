@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T21:07:35+00:00'
+evidence_fingerprint: 2cd59e2db09e5b2b0c6aba1ccbbe5771fa2e2f8ef353649f2461405aefcaabd1
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/quantum-docs
+  repository_id: 269435218
+  url: https://github.com/MicrosoftDocs/quantum-docs
+  description: Public repo for /azure/quantum documentation. For private repo, see quantum-docs-private (MS FTE
+    only)
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-22T23:03:55Z'
+  stars: 56
+  readme_url: https://github.com/MicrosoftDocs/quantum-docs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d3a73914f21c57ac1d47957e7571deaae9fb3fe9
+  manifest_paths:
+  - .devcontainer/Dockerfile
+  - .github/actions/status-checker/package.json
+  source_files_inspected:
+  - .github/actions/status-checker/src/file-heading-extractor.ts
+  - .github/actions/status-checker/src/main.ts
+  - .github/actions/status-checker/src/pull-updater.ts
+  - .github/actions/status-checker/src/status-checker.ts
+  repository_tree:
+    status: captured
+    sha: 82d7387c57fa4bbf1cbb064efaf6a5e0cac65036
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Welcome to Azure Quantum! This is the repository for the Azure Quantum documentation.
+  why_used: Public repo for /azure/quantum documentation. For private repo, see quantum-docs-private (MS FTE only)
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@actions/core'
+    - '@actions/github'
+    - '@types/jest'
+    - '@types/node'
+    - '@vercel/ncc'
+    - jest
+    - jest-circus
+    - js-yaml
+    - prettier
+    - ts-jest
+    - typescript
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/actions/status-checker/src/file-heading-extractor.ts,
+    .github/actions/status-checker/src/main.ts, .github/actions/status-checker/src/pull-updater.ts, .github/actions/status-checker/src/status-checker.ts'
+  setup_and_usage:
+  - 'Getting started: If you are new to the Azure Quantum documentation and want to learn how to contribute, you
+    can follow our Contributors Guide.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/quantum-docs/blob/main/README.md
+  path: README.md
+  blob_sha: d3a73914f21c57ac1d47957e7571deaae9fb3fe9
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 00d8ddfcae2bc07c3d8aebdc785f4e59e8ead92b
+  retrieved: true
+- type: manifest
+  path: .github/actions/status-checker/package.json
+  blob_sha: 3902f7adf5f17bade5ae60db6e9594d719769f35
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1174
+    Dockerfile: 165
+- type: Git tree
+  status: captured
+  sha: 82d7387c57fa4bbf1cbb064efaf6a5e0cac65036
+  truncated: false
+- type: source_file
+  path: .github/actions/status-checker/src/file-heading-extractor.ts
+  blob_sha: 6f07202737cbb0cefbd20fff5f9a3476d1c64a0f
+  retrieved: true
+- type: source_file
+  path: .github/actions/status-checker/src/main.ts
+  blob_sha: 5f45906f8ac133afe1a6361e6391c738b0da31fb
+  retrieved: true
+- type: source_file
+  path: .github/actions/status-checker/src/pull-updater.ts
+  blob_sha: 1327456b1d87784b1c6aa7e19b7cd3b2120bc5cd
+  retrieved: true
+- type: source_file
+  path: .github/actions/status-checker/src/status-checker.ts
+  blob_sha: 015c9b80d53abc0ce58ac3872e06cfdf1b0f3209
+  retrieved: true

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T20:18:04+00:00
+- Generated: 2026-12-30T20:52:43+00:00
 
 ## Project purpose
 
@@ -55,7 +55,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, docs/Makefile, test_infra/pyproject.toml, building/lambda/Dockerfile, docs/source/requirements.txt
 - Sampled source files: test_infra/app.py, awswrangler/__init__.py, awswrangler/__metadata__.py, awswrangler/_arrow.py
 - Git tree state: captured
-- Evidence fingerprint: e4240ff68493cd5ba145948db1e448284334deb3f747455c6e887d21cb839190
+- Evidence fingerprint: 2314d187ee1271f5e39fdac84196c6e6b76234f43cfda87a2668adcf85b90228
 
 ## Unverified / unknown
 

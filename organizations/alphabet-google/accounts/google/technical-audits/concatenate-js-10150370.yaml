@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T21:06:39+00:00'
+evidence_fingerprint: 6291d44c2447e0e3f0e3d6d6a0af74297b74d73010d786e2709569f040dda3e3
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/concatenate.js
+  repository_id: 10150370
+  url: https://github.com/google/concatenate.js
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2013-06-13T07:36:03Z'
+  stars: 92
+  readme_url: https://github.com/google/concatenate.js/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 950d82ee9c1f1bf71a64b6e3290e1ecd933d6f2c
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - concatenate.js
+  - example.js
+  - example_common_js_simulator.js
+  - test.js
+  repository_tree:
+    status: captured
+    sha: 4685af43058f461b55f90fbdf8d87621a6a88e77
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: concatenate.js ==============
+  why_used: concatenate.js ==============
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - tap
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: concatenate.js, example.js,
+    example_common_js_simulator.js, test.js'
+  setup_and_usage:
+  - 'Usage: var js = require(''./concatenate'')(['
+  - 'Usage: content: ''function foo() {alert("foo")}'','
+  - 'Usage: filename: ''js/foo.js'''
+  - 'Usage: content: ''function bar() {alert("bar")}'','
+  - 'Usage: filename: ''js/bar.js'','
+  - 'Usage: Specifying the hostname is optional, the default is ''app''. Chrome Dev Tools groups JS files under
+    the hostname.'
+  - 'Advanced Usage: The exported function supports a second param which is a function that gets to modify the output
+    after the eval was added. You may find this useful for i.e. adding CommonJS module wrappers. For an example
+    see example_common_js_simulator.js.'
+  limitations:
+  - 'Limitations: When you have a syntax error at least V8 based browsers will not show you a line number.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/concatenate.js/blob/master/README.md
+  path: README.md
+  blob_sha: 950d82ee9c1f1bf71a64b6e3290e1ecd933d6f2c
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 91d5590b6ba53b183d733e727627975bd79f4f2e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 6034
+- type: Git tree
+  status: captured
+  sha: 4685af43058f461b55f90fbdf8d87621a6a88e77
+  truncated: false
+- type: source_file
+  path: concatenate.js
+  blob_sha: 8c88794654022253816352a2b23657cf8a28b862
+  retrieved: true
+- type: source_file
+  path: example.js
+  blob_sha: dc80888894c116f18c574a737bede26e65afd9d4
+  retrieved: true
+- type: source_file
+  path: example_common_js_simulator.js
+  blob_sha: 9e32242a4b83f4937589a65b0b3ce909517b1ace
+  retrieved: true
+- type: source_file
+  path: test.js
+  blob_sha: f974e7f21e53b76783cac4ca04b44047b48498a4
+  retrieved: true

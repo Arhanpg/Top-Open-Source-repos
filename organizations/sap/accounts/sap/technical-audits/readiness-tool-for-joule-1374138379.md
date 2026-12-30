@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T00:52:34+00:00
+- Generated: 2026-12-30T21:09:11+00:00
 
 ## Project purpose
 
@@ -63,11 +63,11 @@ No setup information established.
 ## Evidence and provenance
 
 - README: https://github.com/SAP/readiness-tool-for-joule/blob/main/README.md
-- README SHA: e3178f30345540a58943c8a292ebb6beac2a2552
+- README SHA: 1d920b79b42eeb9e628c8e6b93ac40f8670e0af2
 - Manifests: none
 - Sampled source files: src/zdr_ui/zdrjoule.wapa.control_-ratingindicatordrjoule.js, src/zdr_ui/zdrjoule.wapa.controller_-app.controller.js, src/zdr_ui/zdrjoule.wapa.controller_-drjoulemain.controller.js, src/zdr_ui/zdrjoule.wapa.controller_-main.controller.js
 - Git tree state: captured
-- Evidence fingerprint: b9ab168cc2ad409c23d8cb05eb3471d1e568694214bae7dd3e3064c43436ab14
+- Evidence fingerprint: 4b7eed9a81b6ed6d267d0575002fcd5fb1713dac88d9a33161f513eca42bb800
 
 ## Unverified / unknown
 

@@ -1,0 +1,163 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T21:02:40+00:00'
+evidence_fingerprint: dd5a1150c1e1dda40e9a4e4fe20f72e0b20ffabcbd393de529efc43a70a26c1b
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/comprehensive-rust
+  repository_id: 580836813
+  url: https://github.com/google/comprehensive-rust
+  description: This is the Rust course used by the Android team at Google. It provides you the material to quickly
+    teach Rust.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-21T17:20:55Z'
+  stars: 33784
+  readme_url: https://github.com/google/comprehensive-rust/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cc4b760db424d5c5c8bc8ba39fc4a244e571d679
+  manifest_paths:
+  - Cargo.toml
+  - mdbook-course/Cargo.toml
+  - mdbook-exerciser/Cargo.toml
+  - tests/package.json
+  - xtask/Cargo.toml
+  - src/borrowing/Cargo.toml
+  source_files_inspected:
+  - mdbook-course/src/lib.rs
+  - mdbook-exerciser/src/lib.rs
+  - mdbook-exerciser/src/main.rs
+  - src/android/aidl/birthday_service/src/lib.rs
+  repository_tree:
+    status: captured
+    sha: fa341216fd6faadfd9cbdfeaec261943caaa6f85
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository has the source code for Comprehensive Rust 🦀, a multi-day Rust course developed by the
+    Android team. The course covers all aspects of Rust, from basic syntax to generics and error handling. It also
+    includes deep dives on [Android], [Chromium], [bare-metal], and [concurrency].
+  why_used: This is the Rust course used by the Android team at Google. It provides you the material to quickly
+    teach Rust.
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - JavaScript
+    - TypeScript
+    - Handlebars
+    - Starlark
+    - Assembly
+    - Shell
+    - C
+    - Linker Script
+    - Makefile
+    - CSS
+    - AIDL
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/mocha'
+    - '@wdio/cli'
+    - '@wdio/local-runner'
+    - '@wdio/mocha-framework'
+    - '@wdio/static-server-service'
+    - anyhow
+    - clap
+    - lazy_static
+    - log
+    - matter
+    - mdbook-driver
+    - mdbook-preprocessor
+    - mdbook-renderer
+    - pretty_env_logger
+    - pulldown-cmark
+    - regex
+    - serde
+    - serde_json
+    - serde_yaml
+    - walkdir
+    build_and_package_tools:
+    - Cargo manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: mdbook-course/src/lib.rs,
+    mdbook-exerciser/src/lib.rs, mdbook-exerciser/src/main.rs, src/android/aidl/birthday_service/src/lib.rs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/comprehensive-rust/blob/main/README.md
+  path: README.md
+  blob_sha: cc4b760db424d5c5c8bc8ba39fc4a244e571d679
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: 19fd49dde46f61c7a123bceba70f5129c3a4967d
+  retrieved: true
+- type: manifest
+  path: mdbook-course/Cargo.toml
+  blob_sha: 12946bb0bb7f15dfb53e837642a247de90d60423
+  retrieved: true
+- type: manifest
+  path: mdbook-exerciser/Cargo.toml
+  blob_sha: abfcd2c8b957e0c49b7b2529d7c67851cae092b4
+  retrieved: true
+- type: manifest
+  path: tests/package.json
+  blob_sha: e3293677ec1f8a3fad80bd0b7e97dfdd6342e770
+  retrieved: true
+- type: manifest
+  path: xtask/Cargo.toml
+  blob_sha: 72e49e00112574717fa6e32dbb41647ea14a82bf
+  retrieved: true
+- type: manifest
+  path: src/borrowing/Cargo.toml
+  blob_sha: 8eb2b123f38189681a1aa0d666de5be7ce2fba90
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 215007
+    JavaScript: 55174
+    TypeScript: 33794
+    Handlebars: 23612
+    Starlark: 11041
+    Assembly: 10351
+    Shell: 5342
+    C: 3843
+    Linker Script: 2813
+    Makefile: 2754
+    CSS: 2585
+    AIDL: 2526
+    Java: 931
+- type: Git tree
+  status: captured
+  sha: fa341216fd6faadfd9cbdfeaec261943caaa6f85
+  truncated: false
+- type: source_file
+  path: mdbook-course/src/lib.rs
+  blob_sha: 98a205ab964703deb1d8185ae235576e36efcf05
+  retrieved: true
+- type: source_file
+  path: mdbook-exerciser/src/lib.rs
+  blob_sha: c49944a8ca52b2a5b4635a960cdc9858cd8ce7ee
+  retrieved: true
+- type: source_file
+  path: mdbook-exerciser/src/main.rs
+  blob_sha: eaf4eb163918ca8b20c676254f530eb95ab8d5c2
+  retrieved: true
+- type: source_file
+  path: src/android/aidl/birthday_service/src/lib.rs
+  blob_sha: 0638a2d80d8709101c5c37ffb86e566c86b21ad1
+  retrieved: true

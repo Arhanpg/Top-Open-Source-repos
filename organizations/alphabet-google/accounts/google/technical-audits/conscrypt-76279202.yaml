@@ -1,0 +1,146 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T21:13:20+00:00'
+evidence_fingerprint: 2f266a4c230ae0a937af09c2896f09affc66c1c8ef75c0bc3ab0294785250737
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/conscrypt
+  repository_id: 76279202
+  url: https://github.com/google/conscrypt
+  description: Conscrypt is a Java Security Provider that implements parts of the Java Cryptography Extension and
+    Java Secure Socket Extension.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-24T13:55:49Z'
+  stars: 1420
+  readme_url: https://github.com/google/conscrypt/blob/master/README.md
+  readme_path: README.md
+  readme_sha: b7c11577a508fcbd7b3b94fa2e5f8f9b578cc467
+  manifest_paths:
+  - build.gradle
+  - android-stub/build.gradle
+  - android/build.gradle
+  - android/CMakeLists.txt
+  - api-doclet/build.gradle
+  - build-logic/build.gradle.kts
+  source_files_inspected:
+  - android-stub/src/main/java/android/compat/annotation/ChangeId.java
+  - android-stub/src/main/java/android/compat/Compatibility.java
+  - android-stub/src/main/java/android/crypto/hpke/HpkeSpi.java
+  - android-stub/src/main/java/android/pake/PakeClientKeyManagerParameters.java
+  repository_tree:
+    status: captured
+    sha: aafc8721e48f5f78947b9cd1c1917ede244727ce
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Hello Conscrypt Developers,
+  why_used: Conscrypt is a Java Security Provider that implements parts of the Java Cryptography Extension and Java
+    Secure Socket Extension.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - C++
+    - Python
+    - Kotlin
+    - Shell
+    - Awk
+    - CSS
+    - C
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    - Gradle Kotlin build file
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: android-stub/src/main/java/android/compat/annotation/ChangeId.java,
+    android-stub/src/main/java/android/compat/Compatibility.java, android-stub/src/main/java/android/crypto/hpke/HpkeSpi.java,
+    android-stub/src/main/java/android/pake/PakeClientKeyManagerParameters.java'
+  setup_and_usage: []
+  limitations:
+  - 'Using the Platform Version (Recommended):: To use the platform-provided Conscrypt, you generally don''t need
+    to do anything specific. When requesting an algorithm, omit the provider name. The Android system will automatically
+    select the highest-priority provider that offers the requested algorithm, which is typically the built-in Conscrypt.'
+  - 'Using the Platform Version (Recommended):: import javax.net.ssl.SSLContext;'
+  - 'Using the Platform Version (Recommended):: import java.security.Security;'
+  - 'Using the Platform Version (Recommended):: import java.security.Provider;'
+  - 'Using the Platform Version (Recommended):: // Get an SSLContext instance using the default highest-priority
+    provider'
+  - 'Using the Platform Version (Recommended):: SSLContext sslContext = SSLContext.getInstance("TLS");'
+  - 'Using the Platform Version (Recommended):: // Initialize and use sslContext'
+  - 'Using the Platform Version (Recommended):: // Example: Listing providers to see what''s available'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/conscrypt/blob/master/README.md
+  path: README.md
+  blob_sha: b7c11577a508fcbd7b3b94fa2e5f8f9b578cc467
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 705d4a977b6c85c80a309d6474c1533eaecdb3d2
+  retrieved: true
+- type: manifest
+  path: android-stub/build.gradle
+  blob_sha: e9fb808c70fe717e824388b1c0586e70a36866ee
+  retrieved: true
+- type: manifest
+  path: android/build.gradle
+  blob_sha: e27b507c91a0f9a4704879bad26b316e02366477
+  retrieved: true
+- type: manifest
+  path: android/CMakeLists.txt
+  blob_sha: 4bca6fa8ac1fd3abc105f6e714de525c8ae1ff8b
+  retrieved: true
+- type: manifest
+  path: api-doclet/build.gradle
+  blob_sha: d83fffcd6089ca91310206110381a0157a3c86a5
+  retrieved: true
+- type: manifest
+  path: build-logic/build.gradle.kts
+  blob_sha: 666966894b4e963b5c7fb6772b5cb5fef7d82ad5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 5070391
+    C++: 675105
+    Python: 69622
+    Kotlin: 35104
+    Shell: 8800
+    Awk: 4749
+    CSS: 2645
+    C: 2626
+    CMake: 1784
+- type: Git tree
+  status: captured
+  sha: aafc8721e48f5f78947b9cd1c1917ede244727ce
+  truncated: false
+- type: source_file
+  path: android-stub/src/main/java/android/compat/annotation/ChangeId.java
+  blob_sha: 3aadf2e0622958f1a7fcf44cc4b6d3d29067cd10
+  retrieved: true
+- type: source_file
+  path: android-stub/src/main/java/android/compat/Compatibility.java
+  blob_sha: 6aa817f2b9433dcf995f22bacf6d0a1d3d33d0c9
+  retrieved: true
+- type: source_file
+  path: android-stub/src/main/java/android/crypto/hpke/HpkeSpi.java
+  blob_sha: d309998ea60cb2a04bc84533235ff87bafdee014
+  retrieved: true
+- type: source_file
+  path: android-stub/src/main/java/android/pake/PakeClientKeyManagerParameters.java
+  blob_sha: 9694f12f8771f650a255d9f048ed581ebcca3066
+  retrieved: true

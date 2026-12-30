@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T21:12:31+00:00'
+evidence_fingerprint: 2786a4aeeaae3cdbd144562cc3f3892171bacc89837a4a63ef3b9f5bbf3b8aee
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/cloudwatch-xray-apm-demo
+  repository_id: 106754112
+  url: https://github.com/awslabs/cloudwatch-xray-apm-demo
+  description: Demo on how to use Amazon CloudWatch custom metrics with either Collectd or CloudWatch logs, so you
+    don't introduce latency on your apps. This demo also uses the AWS X-Ray daemon to send tracing information to
+    X-Ray.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2020-07-28T20:21:34Z'
+  stars: 17
+  readme_url: https://github.com/awslabs/cloudwatch-xray-apm-demo/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ba2af2d223bad83e9a63200a6ebb577820670b52
+  manifest_paths:
+  - Gemfile
+  source_files_inspected:
+  - lib/my_app.rb
+  - lib/my_services/factorial.rb
+  - lib/my_services/fibonacci.rb
+  - lib/udp/udp_client.rb
+  repository_tree:
+    status: captured
+    sha: 5016960244c3dbe73b7144880a4b297915d803e2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This app was used during the demo for the ARC315 session on re:Invent at 11/29/2017.
+  why_used: Demo on how to use Amazon CloudWatch custom metrics with either Collectd or CloudWatch logs, so you
+    don't introduce latency on your apps. This demo also uses the AWS X-Ray daemon to send tracing information to
+    X-Ray.
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/my_app.rb, lib/my_services/factorial.rb,
+    lib/my_services/fibonacci.rb, lib/udp/udp_client.rb'
+  setup_and_usage:
+  - '2) Installation: Launch the stack from the template at cloudformation/cloudwatch-xray-apm-demo-cfn.yaml.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/cloudwatch-xray-apm-demo/blob/master/README.md
+  path: README.md
+  blob_sha: ba2af2d223bad83e9a63200a6ebb577820670b52
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: a23b24c3e70e310236470476b81e8a40d0ada81c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 10623
+- type: Git tree
+  status: captured
+  sha: 5016960244c3dbe73b7144880a4b297915d803e2
+  truncated: false
+- type: source_file
+  path: lib/my_app.rb
+  blob_sha: 2a0c494f028e3820858cfbcee96376a1334651cf
+  retrieved: true
+- type: source_file
+  path: lib/my_services/factorial.rb
+  blob_sha: 6851f0e0ef6809f9cf72edb03e1c91eea44fd743
+  retrieved: true
+- type: source_file
+  path: lib/my_services/fibonacci.rb
+  blob_sha: 25b4b99c72087498e3788cc40d209410894d7931
+  retrieved: true
+- type: source_file
+  path: lib/udp/udp_client.rb
+  blob_sha: e22e0301c1248f71785d372062ddf7610f865f15
+  retrieved: true

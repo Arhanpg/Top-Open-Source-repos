@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T20:58:46+00:00'
+evidence_fingerprint: 6cb0197891939495c440d41cd26d01565f9ec6692500ba96a52d8ceb7318977e
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/compare-codecs
+  repository_id: 27724471
+  url: https://github.com/google/compare-codecs
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-08-31T21:12:30Z'
+  stars: 50
+  readme_url: https://github.com/google/compare-codecs/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 187f3adebf0efa64a174ecfe9d2e67d472ce7cf3
+  manifest_paths: []
+  source_files_inspected:
+  - lib/encoder.py
+  - lib/encoder_configuration.py
+  - lib/encoder_configuration_unittest.py
+  - lib/encoder_unittest.py
+  repository_tree:
+    status: captured
+    sha: 91cdbfcaa0157034bc32eac1b5d14b84c1111049
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Compare Codecs ==============
+  why_used: Compare Codecs ==============
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - HTML
+    - JavaScript
+    - CSS
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/encoder.py, lib/encoder_configuration.py,
+    lib/encoder_configuration_unittest.py, lib/encoder_unittest.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/compare-codecs/blob/master/README.md
+  path: README.md
+  blob_sha: 187f3adebf0efa64a174ecfe9d2e67d472ce7cf3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 335186
+    Shell: 22365
+    HTML: 17382
+    JavaScript: 10932
+    CSS: 8583
+    C: 3991
+- type: Git tree
+  status: captured
+  sha: 91cdbfcaa0157034bc32eac1b5d14b84c1111049
+  truncated: false
+- type: source_file
+  path: lib/encoder.py
+  blob_sha: 806454cf00b1b06e4f3d922230964c4249b13f5d
+  retrieved: true
+- type: source_file
+  path: lib/encoder_configuration.py
+  blob_sha: 14beb4bc2a841e40137cec97c034867bfc35b9a9
+  retrieved: true
+- type: source_file
+  path: lib/encoder_configuration_unittest.py
+  blob_sha: 414f406b82b5ebbc20de613029ebb8c7c3e351a6
+  retrieved: true
+- type: source_file
+  path: lib/encoder_unittest.py
+  blob_sha: b0be6a05422ab9a7743e6d2efe257c5b6031543d
+  retrieved: true

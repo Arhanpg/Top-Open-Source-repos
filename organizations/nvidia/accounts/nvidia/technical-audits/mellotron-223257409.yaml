@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T21:07:43+00:00'
+evidence_fingerprint: e4e5cb9d807a1abe9337cff964bd5f1287624f09732757d62e33aae5a40b6a47
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/mellotron
+  repository_id: 223257409
+  url: https://github.com/NVIDIA/mellotron
+  description: 'Mellotron: a multispeaker voice synthesis model based on Tacotron 2 GST that can make a voice emote
+    and sing without emotive or singing training data'
+  default_branch: master
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-22T22:18:33Z'
+  stars: 868
+  readme_url: https://github.com/NVIDIA/mellotron/blob/master/README.md
+  readme_path: README.md
+  readme_sha: b5ffef54a934993f21291597de33d0d1c2f44851
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - audio_processing.py
+  - data_utils.py
+  - distributed.py
+  - fp16_optimizer.py
+  repository_tree:
+    status: captured
+    sha: aa4d7adc175967f29ae566c7552795eb60456557
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'In our recent [paper] we propose Mellotron: a multispeaker voice synthesis model based on Tacotron 2
+    GST that can make a voice emote and sing without emotive or singing training data.'
+  why_used: 'Mellotron: a multispeaker voice synthesis model based on Tacotron 2 GST that can make a voice emote
+    and sing without emotive or singing training data'
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - Unidecode
+    - inflect
+    - jamo
+    - librosa
+    - matplotlib
+    - music21
+    - nltk
+    - pillow
+    - scipy
+    - tensorboardX
+    - tensorflow
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: audio_processing.py,
+    data_utils.py, distributed.py, fp16_optimizer.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/mellotron/blob/master/README.md
+  path: README.md
+  blob_sha: b5ffef54a934993f21291597de33d0d1c2f44851
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: a772ac9a3270a07a858c096861054c587c31f8fd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 825202
+    Python: 133460
+- type: Git tree
+  status: captured
+  sha: aa4d7adc175967f29ae566c7552795eb60456557
+  truncated: false
+- type: source_file
+  path: audio_processing.py
+  blob_sha: b5af7f723eb8047bc58db2f85234aea161fbc659
+  retrieved: true
+- type: source_file
+  path: data_utils.py
+  blob_sha: f58b272df475505b8f82f6c974e2349afced7f43
+  retrieved: true
+- type: source_file
+  path: distributed.py
+  blob_sha: e1c122b05137690c9c7536211164dabe47e932de
+  retrieved: true
+- type: source_file
+  path: fp16_optimizer.py
+  blob_sha: 7f1c57a416165d8a237538886192262eabc1842a
+  retrieved: true

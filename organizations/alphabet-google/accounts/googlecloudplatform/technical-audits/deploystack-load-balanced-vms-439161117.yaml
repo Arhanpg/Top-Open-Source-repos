@@ -1,0 +1,75 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T21:10:46+00:00'
+evidence_fingerprint: 064b8e852cca21e7f89db5deffa090e48748bc14d65d53eda88ba01a7120553e
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/deploystack-load-balanced-vms
+  repository_id: 439161117
+  url: https://github.com/GoogleCloudPlatform/deploystack-load-balanced-vms
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-02T23:26:49Z'
+  stars: 8
+  readme_url: https://github.com/GoogleCloudPlatform/deploystack-load-balanced-vms/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0e0435d6d389d8e245bdd3e601ad6d1dee5802f7
+  manifest_paths: []
+  source_files_inspected:
+  - .deploystack/scripts/postinstall.sh
+  repository_tree:
+    status: captured
+    sha: 7181a615f36b542050085ea80fe84fdb5395acfd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a simple VM + Load balancer solution. It spins up a Managed Instance Group of Compute Engine
+    VMs fronted by a Google Cloud Load Balancer. It only does http but could be combined with the solution in AppInABox
+    - YesOrNoSite to make a complete http(s) solution complete with a domain.
+  why_used: This is a simple VM + Load balancer solution. It spins up a Managed Instance Group of Compute Engine
+    VMs fronted by a Google Cloud Load Balancer. It only does http but could be combined with the solution in AppInABox
+    - YesOrNoSite to make a complete http(s) solution complete with a domain.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Shell
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .deploystack/scripts/postinstall.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/deploystack-load-balanced-vms/blob/main/README.md
+  path: README.md
+  blob_sha: 0e0435d6d389d8e245bdd3e601ad6d1dee5802f7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 12884
+    Shell: 12279
+    HTML: 2249
+- type: Git tree
+  status: captured
+  sha: 7181a615f36b542050085ea80fe84fdb5395acfd
+  truncated: false
+- type: source_file
+  path: .deploystack/scripts/postinstall.sh
+  blob_sha: d0a355ca3e45a830262b79deda2d96144ca38eb2
+  retrieved: true

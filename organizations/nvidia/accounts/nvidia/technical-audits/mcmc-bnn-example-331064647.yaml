@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T21:01:03+00:00'
+evidence_fingerprint: f3cd8c0b9efc90ab380868666dee78d47b812666da39d782d89de66adf44d915
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/mcmc-bnn-example
+  repository_id: 331064647
+  url: https://github.com/NVIDIA/mcmc-bnn-example
+  description: Reference CUDA implementation of training a small Bayesian neural network (BNN) using MCMC
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-05-28T14:21:50Z'
+  stars: 18
+  readme_url: https://github.com/NVIDIA/mcmc-bnn-example/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 282c72e353bc80eed9776dcef218c31049728d12
+  manifest_paths: []
+  source_files_inspected:
+  - compile_run.py
+  - include/mcmc/global_params.h
+  - include/mcmc/io.h
+  - include/mcmc/kernel_helpers.h
+  repository_tree:
+    status: captured
+    sha: 2e58f21126d917ef03ec1c4b57cc2ae4a58bb777
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository is a CUDA implementation of training a Bayesian neural network using MCMC, specifically
+    Hamiltonian Monte Carlo (HMC).
+  why_used: Reference CUDA implementation of training a small Bayesian neural network (BNN) using MCMC
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - Cuda
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: compile_run.py, include/mcmc/global_params.h,
+    include/mcmc/io.h, include/mcmc/kernel_helpers.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/mcmc-bnn-example/blob/main/README.md
+  path: README.md
+  blob_sha: 282c72e353bc80eed9776dcef218c31049728d12
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 89563
+    Python: 3051
+    Cuda: 1291
+- type: Git tree
+  status: captured
+  sha: 2e58f21126d917ef03ec1c4b57cc2ae4a58bb777
+  truncated: false
+- type: source_file
+  path: compile_run.py
+  blob_sha: 0665bb5a0b416b9215133cb0159acc2787bb9724
+  retrieved: true
+- type: source_file
+  path: include/mcmc/global_params.h
+  blob_sha: 089f32ef49c218591cdd26d5ec7e76a6ad6b54c5
+  retrieved: true
+- type: source_file
+  path: include/mcmc/io.h
+  blob_sha: d61691a032a2f54a14e8a52a64959e939a5ca738
+  retrieved: true
+- type: source_file
+  path: include/mcmc/kernel_helpers.h
+  blob_sha: d90816c3da83798dd24e8de620a31b7be301835d
+  retrieved: true

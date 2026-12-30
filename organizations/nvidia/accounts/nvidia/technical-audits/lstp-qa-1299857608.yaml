@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T20:54:47+00:00'
+evidence_fingerprint: 9bd60c4888e09b56524dda619157237b6f89a514d8bd8219fa42e2a0fe03c9b4
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/lstp-qa
+  repository_id: 1299857608
+  url: https://github.com/NVIDIA/lstp-qa
+  description: Quality Assurance Testing Suite for the LSTP driver and devices
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T00:03:34Z'
+  stars: 3
+  readme_url: https://github.com/NVIDIA/lstp-qa/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 00e15fd291f9c7e3dfbf4a3ac50209712edb8104
+  manifest_paths:
+  - requirements.txt
+  - obmf-icp/requirements.txt
+  - style/requirements.txt
+  - wire/requirements.txt
+  source_files_inspected:
+  - board_config.py
+  - conftest.py
+  - deviations.py
+  - device_results.py
+  repository_tree:
+    status: captured
+    sha: 791a1f703c86e0d2e30df72039fe51abde236d05
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: For OBMF-ICP 1.0.0 with Errata 1, see the OBMF-ICP README for instructions on running the wire and Linux
+    driver tests with a USB device or the simulator. The rest of this README covers LSTP.
+  why_used: Quality Assurance Testing Suite for the LSTP driver and devices
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - gpiod
+    - pyserial
+    - pytest
+    - pyusb
+    - ruff
+    - smbus2
+    - spidev
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: board_config.py, conftest.py,
+    deviations.py, device_results.py'
+  setup_and_usage:
+  - 'Quick start: python3 -m venv .venv'
+  - 'Quick start: .venv/bin/pip install -r requirements.txt'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/lstp-qa/blob/main/README.md
+  path: README.md
+  blob_sha: 00e15fd291f9c7e3dfbf4a3ac50209712edb8104
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 32e71a1a95ff198c0ef0a8e65d1e7111fde507bc
+  retrieved: true
+- type: manifest
+  path: obmf-icp/requirements.txt
+  blob_sha: b09217e86324a39f18c14fb9f49004af37ceb2e6
+  retrieved: true
+- type: manifest
+  path: style/requirements.txt
+  blob_sha: 30c2a433870d484264ba23a86822d9a579708489
+  retrieved: true
+- type: manifest
+  path: wire/requirements.txt
+  blob_sha: 52a9149fffe172cbee8545299794833b39e01ce8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 3109989
+    Shell: 15654
+- type: Git tree
+  status: captured
+  sha: 791a1f703c86e0d2e30df72039fe51abde236d05
+  truncated: false
+- type: source_file
+  path: board_config.py
+  blob_sha: 6e835d5a7cd1f647f1503f19bc16c4044f1b618b
+  retrieved: true
+- type: source_file
+  path: conftest.py
+  blob_sha: 5f8d32e792d6eeac5bb3612aab4429cefb4c5156
+  retrieved: true
+- type: source_file
+  path: deviations.py
+  blob_sha: 0ac846ad5459f225816a01aa9f8c27363e742862
+  retrieved: true
+- type: source_file
+  path: device_results.py
+  blob_sha: e75253a1badcfe3ade07479c965a4f1f23592362
+  retrieved: true

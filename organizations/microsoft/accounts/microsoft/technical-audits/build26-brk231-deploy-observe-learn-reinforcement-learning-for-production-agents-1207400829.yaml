@@ -1,0 +1,155 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T21:03:28+00:00'
+evidence_fingerprint: a7c0bc83714e18be27e9147326e6f6bc5429d4f54c436c57cf232dd87d0e5c66
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Build26-BRK231-deploy-observe-learn-reinforcement-learning-for-production-agents
+  repository_id: 1207400829
+  url: https://github.com/microsoft/Build26-BRK231-deploy-observe-learn-reinforcement-learning-for-production-agents
+  description: Sample code for improving multi-tool AI agents using SFT distillation and reinforcement fine-tuning
+    — Qwen3-32B RFT achieving 86.9% quality on a retail customer service agent. From Microsoft Build 2026.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-19T20:50:09Z'
+  stars: 13
+  readme_url: https://github.com/microsoft/Build26-BRK231-deploy-observe-learn-reinforcement-learning-for-production-agents/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bf5c89ead5f0e8e17360ffc0f670b9ef0cee9727
+  manifest_paths:
+  - requirements.txt
+  - deploy/src/retail-gpt-4-1-finetuned/Dockerfile
+  - deploy/src/retail-gpt-4-1-finetuned/requirements.txt
+  - deploy/src/retail-gpt-4-1-mini-finetuned/Dockerfile
+  - deploy/src/retail-gpt-4-1-mini-finetuned/requirements.txt
+  - deploy/src/retail-gpt-4-1-mini/Dockerfile
+  source_files_inspected:
+  - deploy/src/retail-gpt-4-1-finetuned/main.py
+  - deploy/src/retail-gpt-4-1-mini-finetuned/main.py
+  - deploy/src/retail-gpt-4-1-mini/main.py
+  - deploy/src/retail-gpt-4-1-nano-finetuned/main.py
+  repository_tree:
+    status: captured
+    sha: be55c51635bfcbf093967ed8ac6b2054668b2008
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Improve a multi-tool AI agent using SFT distillation and reinforcement fine-tuning (RFT). Starting with
+    a 6-tool retail customer service agent that struggles with complex business rules, this session shows how fine-tuned
+    models dramatically outperform base models — with Qwen3-32B RFT achieving 86.9% quality, beating even the GPT-5.4
+    teacher model (64.5%).
+  why_used: Sample code for improving multi-tool AI agents using SFT distillation and reinforcement fine-tuning
+    — Qwen3-32B RFT achieving 86.9% quality on a retail customer service agent. From Microsoft Build 2026.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Bicep
+    - HTML
+    - Jupyter Notebook
+    - PowerShell
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - azure-ai-agents
+    - azure-ai-agentserver-core
+    - azure-ai-agentserver-responses
+    - azure-ai-projects
+    - azure-identity
+    - httpx
+    - ipykernel
+    - jupyter
+    - openai
+    - openai-agents
+    - pandas
+    - python-dotenv
+    - requests
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: deploy/src/retail-gpt-4-1-finetuned/main.py,
+    deploy/src/retail-gpt-4-1-mini-finetuned/main.py, deploy/src/retail-gpt-4-1-mini/main.py, deploy/src/retail-gpt-4-1-nano-finetuned/main.py'
+  setup_and_usage:
+  - '🏫 Getting started in a guided session: To get started in a guided lab session:'
+  - '🏫 Getting started in a guided session: - Open this repo in a Codespace (click the green **Code** button → **Create
+    a Codespace**)'
+  - '🏫 Getting started in a guided session: - Run pip install -r requirements.txt to install dependencies'
+  - '🏫 Getting started in a guided session: - Follow along with the notebooks in src/notebooks/ as the instructor
+    demonstrates each phase'
+  - '🏠 Getting started in your own environment: If you''re following these steps at your own pace:'
+  - '🏠 Getting started in your own environment: - Clone this repository'
+  - '🏠 Getting started in your own environment: - Install Python 3.12+ and run pip install -r requirements.txt'
+  - '🏠 Getting started in your own environment: - Install Azure CLI (az) and Azure Developer CLI (azd) >= 1.25.x'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Build26-BRK231-deploy-observe-learn-reinforcement-learning-for-production-agents/blob/main/README.md
+  path: README.md
+  blob_sha: bf5c89ead5f0e8e17360ffc0f670b9ef0cee9727
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 72876bcc9a3b5bbb38079f316c54b7ed3454158b
+  retrieved: true
+- type: manifest
+  path: deploy/src/retail-gpt-4-1-finetuned/Dockerfile
+  blob_sha: e5492bc969841c440933b090316d0a3e57d102b3
+  retrieved: true
+- type: manifest
+  path: deploy/src/retail-gpt-4-1-finetuned/requirements.txt
+  blob_sha: 35aace403c1a7e788ba8d067b811a3e35998339f
+  retrieved: true
+- type: manifest
+  path: deploy/src/retail-gpt-4-1-mini-finetuned/Dockerfile
+  blob_sha: e5492bc969841c440933b090316d0a3e57d102b3
+  retrieved: true
+- type: manifest
+  path: deploy/src/retail-gpt-4-1-mini-finetuned/requirements.txt
+  blob_sha: 35aace403c1a7e788ba8d067b811a3e35998339f
+  retrieved: true
+- type: manifest
+  path: deploy/src/retail-gpt-4-1-mini/Dockerfile
+  blob_sha: e5492bc969841c440933b090316d0a3e57d102b3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 385857
+    Bicep: 111087
+    HTML: 109048
+    Jupyter Notebook: 70280
+    PowerShell: 16179
+    Shell: 7841
+    Dockerfile: 2268
+- type: Git tree
+  status: captured
+  sha: be55c51635bfcbf093967ed8ac6b2054668b2008
+  truncated: false
+- type: source_file
+  path: deploy/src/retail-gpt-4-1-finetuned/main.py
+  blob_sha: 560bdfa30a390645e9a585d46eff6cae3dffa000
+  retrieved: true
+- type: source_file
+  path: deploy/src/retail-gpt-4-1-mini-finetuned/main.py
+  blob_sha: efbaa1b002b2946bde717c0df4c422bddc2b3e91
+  retrieved: true
+- type: source_file
+  path: deploy/src/retail-gpt-4-1-mini/main.py
+  blob_sha: 4b7a38d26da38ec7c9c11cca9710de0cc42c4738
+  retrieved: true
+- type: source_file
+  path: deploy/src/retail-gpt-4-1-nano-finetuned/main.py
+  blob_sha: 0ab36dc0b34d7a8643483648fd83cf2585fd54e5
+  retrieved: true

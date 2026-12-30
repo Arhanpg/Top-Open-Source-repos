@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T21:14:39+00:00'
+evidence_fingerprint: 94598682e9f0474948c41c7d790f522020ef65c42f790d1bc988a5aef4daeb45
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/consent-based-conversion-adjustments
+  repository_id: 467399293
+  url: https://github.com/google/consent-based-conversion-adjustments
+  description: Code to statistically up-weight conversion values of consenting customers to feed up to 100% of the
+    factual conversion values back into Google Ads.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-12T06:54:50Z'
+  stars: 27
+  readme_url: https://github.com/google/consent-based-conversion-adjustments/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c14177885f56b853d7f1b4147db7547d4648c770
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  - cloud_function/requirements.txt
+  source_files_inspected:
+  - cloud_function/main.py
+  - cloud_function/main_test.py
+  - cocoa/__init__.py
+  - cocoa/nearest_consented_customers.py
+  repository_tree:
+    status: captured
+    sha: ea5952e6acab9640b918de9796ae18076c04fbc2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Given regulatory requirements, customers have the choice to accept or decline third-party cookies. For
+    those who opt-out of third-party cookie tracking (hereafter, non-consenting customers), data on their conversions
+    on an advertiser's website cannot be shared with Smart Bidding. This potential data loss can lead to worse bidding
+    performance, or drifts in the bidding behaviour away from the advertiser's initial goals.
+  why_used: Code to statistically up-weight conversion values of consenting customers to feed up to 100% of the
+    factual conversion values back into Google Ads.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - .
+    - google-api-python-client
+    - google-cloud-bigquery
+    - google-cloud-storage
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cloud_function/main.py,
+    cloud_function/main_test.py, cocoa/__init__.py, cocoa/nearest_consented_customers.py'
+  setup_and_usage:
+  - 'Installation: > Note: This solution requires 3.6 <= Python < 3.9 as Beam does not currently'
+  - 'Installation: > support Python 3.9.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/consent-based-conversion-adjustments/blob/main/README.md
+  path: README.md
+  blob_sha: c14177885f56b853d7f1b4147db7547d4648c770
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: a797424ef9d6ff50b12fbdd26eeeca1e26cc7617
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: ff6b953a9b85a376a15b485d7f3fb6155fd2c27d
+  retrieved: true
+- type: manifest
+  path: cloud_function/requirements.txt
+  blob_sha: 943db0610b6cb6fca9dd11934e7d368f4225019a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 70155
+    Jupyter Notebook: 13561
+    Shell: 1546
+- type: Git tree
+  status: captured
+  sha: ea5952e6acab9640b918de9796ae18076c04fbc2
+  truncated: false
+- type: source_file
+  path: cloud_function/main.py
+  blob_sha: b335b64596da689057ce0ee142ec6f70f2a16491
+  retrieved: true
+- type: source_file
+  path: cloud_function/main_test.py
+  blob_sha: 10ca95381e8d74374468830f8507b22b6b5a09a0
+  retrieved: true
+- type: source_file
+  path: cocoa/__init__.py
+  blob_sha: b632a7fc9501b0f7e5d21df354d97cec9813308b
+  retrieved: true
+- type: source_file
+  path: cocoa/nearest_consented_customers.py
+  blob_sha: 9a88eca46493a6aeefc9823bdb02b19055b70a62
+  retrieved: true

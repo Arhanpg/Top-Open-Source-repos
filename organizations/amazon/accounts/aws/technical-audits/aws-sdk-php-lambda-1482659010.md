@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: low
-- Generated: 2026-12-24T20:27:39+00:00
+- Generated: 2026-12-30T21:00:20+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: PHP
 - Frameworks/libraries: Unknown / not established
 - Dependency names: aws-sdk/core, smithy/auth, smithy/client, smithy/core, smithy/http, smithy/protocol, smithy/protocol-aws
 - Build/package tools: Composer manifest
@@ -45,12 +45,12 @@ No explicit limitations extracted; this does not mean none exist.
 
 ## Evidence and provenance
 
-- README: https://github.com/aws/aws-sdk-php-lambda/blob/main/README.md
-- README SHA: 670214c2ddba5b3e8adedec81335c98cba3f067a
+- README: not available
+- README SHA: unknown
 - Manifests: composer.json
 - Sampled source files: Endpoint/LambdaEndpointBytecode.php, Endpoint/LambdaEndpointKeyBuilder.php, Exception/AliasLimitExceededException.php, Exception/CallbackTimeoutException.php
 - Git tree state: captured
-- Evidence fingerprint: 2267fee1353c1516d9ad4a4e299b2484f6e9ade1c853f8b7556ab2475d33cfca
+- Evidence fingerprint: 881fa114ef4e96eb0007a1ebd4b6c480ebd9394302d169ae8e1144748b415988
 
 ## Unverified / unknown
 

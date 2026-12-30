@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T21:01:19+00:00'
+evidence_fingerprint: 3716ba8e1d7b13fa5560608c4c5441a158e52f87b935fe954283f307545226a2
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/compile-testing
+  repository_id: 12390121
+  url: https://github.com/google/compile-testing
+  description: Testing tools for javac and annotation processors
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-14T18:25:01Z'
+  stars: 721
+  readme_url: https://github.com/google/compile-testing/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 06551f93e7bb756588ae81d3f7c90b2a3012f902
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/google/testing/compile/Breadcrumbs.java
+  - src/main/java/com/google/testing/compile/Compilation.java
+  - src/main/java/com/google/testing/compile/CompilationFailureException.java
+  - src/main/java/com/google/testing/compile/CompilationRule.java
+  repository_tree:
+    status: captured
+    sha: 1e242e54cb4901ca6367f41ffb466a5f712f979d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A library for testing javac compilation with or without annotation processors. See the [javadoc][javadoc-link]
+    for usage examples.
+  why_used: Testing tools for javac and annotation processors
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - artifactregistry-maven-wagon
+    - auto-common
+    - auto-value
+    - auto-value-annotations
+    - central-publishing-maven-plugin
+    - compile-testing
+    - error_prone_annotations
+    - guava
+    - jspecify
+    - junit
+    - maven-compiler-plugin
+    - maven-deploy-plugin
+    - maven-gpg-plugin
+    - maven-jar-plugin
+    - maven-javadoc-plugin
+    - maven-site-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - tools
+    - truth
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/google/testing/compile/Breadcrumbs.java,
+    src/main/java/com/google/testing/compile/Compilation.java, src/main/java/com/google/testing/compile/CompilationFailureException.java,
+    src/main/java/com/google/testing/compile/CompilationRule.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/compile-testing/blob/main/README.md
+  path: README.md
+  blob_sha: 06551f93e7bb756588ae81d3f7c90b2a3012f902
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 1e2ee19e65622d8473e25bd2962f0c70de2efc3a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 365807
+- type: Git tree
+  status: captured
+  sha: 1e242e54cb4901ca6367f41ffb466a5f712f979d
+  truncated: false
+- type: source_file
+  path: src/main/java/com/google/testing/compile/Breadcrumbs.java
+  blob_sha: b5adef93a9f4f46f465dd5459b5e0f7fdd7982d6
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/testing/compile/Compilation.java
+  blob_sha: 57342b41371462081eaf7a301c77cdedb09f5693
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/testing/compile/CompilationFailureException.java
+  blob_sha: 114a67ecac4171972a930c4f506e32133171fff4
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/testing/compile/CompilationRule.java
+  blob_sha: d54e05ba6fde6715ad2e8c5a26cc4df49d9d2dc6
+  retrieved: true

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-25T09:23:41+00:00
+- Generated: 2026-12-30T21:17:35+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Gemfile
 - Sampled source files: lib/aws-sessionstore-dynamodb.rb, lib/aws/session_store/dynamo_db/configuration.rb, lib/aws/session_store/dynamo_db/errors.rb, lib/aws/session_store/dynamo_db/errors/base_handler.rb
 - Git tree state: captured
-- Evidence fingerprint: ef52d7455bc54c2dca10831a8a571a3b55586de43db80617a6c1e08daf31b2c6
+- Evidence fingerprint: 6366641fa4edd5a79af79898c7b95435615b1f25694ed8d6f6fa9b6fc5d5a7ec
 
 ## Unverified / unknown
 

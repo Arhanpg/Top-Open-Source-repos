@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T20:56:46+00:00'
+evidence_fingerprint: 4ae10851731d7d473f659375ba744e9d83a22d836462b76c24790673ab2cd5be
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/clickstream-unity
+  repository_id: 823896790
+  url: https://github.com/awslabs/clickstream-unity
+  description: Unity SDK for Clickstream Analytics on AWS
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-11-19T12:49:52Z'
+  stars: 4
+  readme_url: https://github.com/awslabs/clickstream-unity/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d7fce8c66c886afac7095ba3f2607d0b0fae9c88
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - ClickstreamAnalytics/ClickstreamAnalytics.cs
+  - ClickstreamAnalytics/Network/NetRequest.cs
+  - ClickstreamAnalytics/Provider/ClickstreamContext.cs
+  - ClickstreamAnalytics/Provider/ClickstreamProvider.cs
+  repository_tree:
+    status: captured
+    sha: c065c7508b3e9141df6f3dc3112dab3b9e85e9d8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Clickstream Unity SDK can help you easily collect and report events from Unity Games to AWS. This SDK
+    is part of an AWS solution - Clickstream Analytics on AWS, which provisions data pipeline to ingest and process
+    event data into AWS services such as S3, Redshift.
+  why_used: Unity SDK for Clickstream Analytics on AWS
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ClickstreamAnalytics/ClickstreamAnalytics.cs,
+    ClickstreamAnalytics/Network/NetRequest.cs, ClickstreamAnalytics/Provider/ClickstreamContext.cs, ClickstreamAnalytics/Provider/ClickstreamProvider.cs'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/clickstream-unity/blob/main/README.md
+  path: README.md
+  blob_sha: d7fce8c66c886afac7095ba3f2607d0b0fae9c88
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: da98bec841003cc4b428ab664dcba2cc3fc599e8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 80181
+    Shell: 270
+- type: Git tree
+  status: captured
+  sha: c065c7508b3e9141df6f3dc3112dab3b9e85e9d8
+  truncated: false
+- type: source_file
+  path: ClickstreamAnalytics/ClickstreamAnalytics.cs
+  blob_sha: e725032f1f59fb34d04b9b69b3adbaed105ab76d
+  retrieved: true
+- type: source_file
+  path: ClickstreamAnalytics/Network/NetRequest.cs
+  blob_sha: 729e9a0f4d8ae205aa1ba85b1f653cd558a456dd
+  retrieved: true
+- type: source_file
+  path: ClickstreamAnalytics/Provider/ClickstreamContext.cs
+  blob_sha: 351aa7f41ba6ce44cb497e133274db3d3eb1dda3
+  retrieved: true
+- type: source_file
+  path: ClickstreamAnalytics/Provider/ClickstreamProvider.cs
+  blob_sha: b127244af2dfa8fe32a33cb8824f9007b4aca1de
+  retrieved: true

@@ -1,11 +1,11 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-30T10:05:03+00:00
+Updated: 2026-12-30T21:18:37+00:00
 
 ## Status counts
 
-- evidence_only: 600
-- insufficient_evidence: 15
+- evidence_only: 616
+- insufficient_evidence: 19
 
 ## Repository dossiers
 
@@ -595,7 +595,14 @@ Updated: 2026-12-30T10:05:03+00:00
 | pipelines-vmss-315400877 | evidence_only | [pipelines-vmss-315400877.md](pipelines-vmss-315400877.md) | [pipelines-vmss-315400877.yaml](pipelines-vmss-315400877.yaml) |
 | pipelines-xamarin-147003877 | evidence_only | [pipelines-xamarin-147003877.md](pipelines-xamarin-147003877.md) | [pipelines-xamarin-147003877.yaml](pipelines-xamarin-147003877.yaml) |
 | pipelines-xcode-147003927 | evidence_only | [pipelines-xcode-147003927.md](pipelines-xcode-147003927.md) | [pipelines-xcode-147003927.yaml](pipelines-xcode-147003927.yaml) |
+| playfab-docs-174028106 | evidence_only | [playfab-docs-174028106.md](playfab-docs-174028106.md) | [playfab-docs-174028106.yaml](playfab-docs-174028106.yaml) |
 | playready-109300869 | evidence_only | [playready-109300869.md](playready-109300869.md) | [playready-109300869.yaml](playready-109300869.yaml) |
+| power-automate-docs-118981166 | insufficient_evidence | [power-automate-docs-118981166.md](power-automate-docs-118981166.md) | [power-automate-docs-118981166.yaml](power-automate-docs-118981166.yaml) |
+| power-pages-docs-496354263 | insufficient_evidence | [power-pages-docs-496354263.md](power-pages-docs-496354263.md) | [power-pages-docs-496354263.yaml](power-pages-docs-496354263.yaml) |
+| power-platform-219781945 | evidence_only | [power-platform-219781945.md](power-platform-219781945.md) | [power-platform-219781945.yaml](power-platform-219781945.yaml) |
+| powerapps-docs-110160116 | evidence_only | [powerapps-docs-110160116.md](powerapps-docs-110160116.md) | [powerapps-docs-110160116.yaml](powerapps-docs-110160116.yaml) |
+| powerapps-docs-rest-apis-205206062 | insufficient_evidence | [powerapps-docs-rest-apis-205206062.md](powerapps-docs-rest-apis-205206062.md) | [powerapps-docs-rest-apis-205206062.yaml](powerapps-docs-rest-apis-205206062.yaml) |
+| powerbi-docs-powershell-134474705 | insufficient_evidence | [powerbi-docs-powershell-134474705.md](powerbi-docs-powershell-134474705.md) | [powerbi-docs-powershell-134474705.yaml](powerbi-docs-powershell-134474705.yaml) |
 | powershell-docs-44411511 | evidence_only | [powershell-docs-44411511.md](powershell-docs-44411511.md) | [powershell-docs-44411511.yaml](powershell-docs-44411511.yaml) |
 | powershell-docs-dsc-395208070 | evidence_only | [powershell-docs-dsc-395208070.md](powershell-docs-dsc-395208070.md) | [powershell-docs-dsc-395208070.yaml](powershell-docs-dsc-395208070.yaml) |
 | powershell-docs-modules-345578854 | evidence_only | [powershell-docs-modules-345578854.md](powershell-docs-modules-345578854.md) | [powershell-docs-modules-345578854.yaml](powershell-docs-modules-345578854.yaml) |
@@ -603,8 +610,21 @@ Updated: 2026-12-30T10:05:03+00:00
 | powershell-dsc-for-linux-97057755 | evidence_only | [powershell-dsc-for-linux-97057755.md](powershell-dsc-for-linux-97057755.md) | [powershell-dsc-for-linux-97057755.yaml](powershell-dsc-for-linux-97057755.yaml) |
 | ppe-0323-testpdf-350595973 | evidence_only | [ppe-0323-testpdf-350595973.md](ppe-0323-testpdf-350595973.md) | [ppe-0323-testpdf-350595973.yaml](ppe-0323-testpdf-350595973.yaml) |
 | previewcontentfornetworkwatcher-501641895 | evidence_only | [previewcontentfornetworkwatcher-501641895.md](previewcontentfornetworkwatcher-501641895.md) | [previewcontentfornetworkwatcher-501641895.yaml](previewcontentfornetworkwatcher-501641895.yaml) |
+| projectfreta-docs-rest-apis-223025339 | evidence_only | [projectfreta-docs-rest-apis-223025339.md](projectfreta-docs-rest-apis-223025339.md) | [projectfreta-docs-rest-apis-223025339.yaml](projectfreta-docs-rest-apis-223025339.yaml) |
+| prose-py-api-docs-144681169 | evidence_only | [prose-py-api-docs-144681169.md](prose-py-api-docs-144681169.md) | [prose-py-api-docs-144681169.yaml](prose-py-api-docs-144681169.yaml) |
+| pytorchfundamentals-354973916 | evidence_only | [pytorchfundamentals-354973916.md](pytorchfundamentals-354973916.md) | [pytorchfundamentals-354973916.yaml](pytorchfundamentals-354973916.yaml) |
+| quantum-api-329738766 | evidence_only | [quantum-api-329738766.md](quantum-api-329738766.md) | [quantum-api-329738766.yaml](quantum-api-329738766.yaml) |
+| quantum-docs-269435218 | evidence_only | [quantum-docs-269435218.md](quantum-docs-269435218.md) | [quantum-docs-269435218.yaml](quantum-docs-269435218.yaml) |
+| quantum-docs-pr-106519882 | evidence_only | [quantum-docs-pr-106519882.md](quantum-docs-pr-106519882.md) | [quantum-docs-pr-106519882.yaml](quantum-docs-pr-106519882.yaml) |
+| rd-pr-121544693 | evidence_only | [rd-pr-121544693.md](rd-pr-121544693.md) | [rd-pr-121544693.yaml](rd-pr-121544693.yaml) |
+| renewal-evaluation-pr-el-gr-314174452 | evidence_only | [renewal-evaluation-pr-el-gr-314174452.md](renewal-evaluation-pr-el-gr-314174452.md) | [renewal-evaluation-pr-el-gr-314174452.yaml](renewal-evaluation-pr-el-gr-314174452.yaml) |
 | reporting-services-70344942 | evidence_only | [reporting-services-70344942.md](reporting-services-70344942.md) | [reporting-services-70344942.yaml](reporting-services-70344942.yaml) |
+| rest-ref-template-139537339 | evidence_only | [rest-ref-template-139537339.md](rest-ref-template-139537339.md) | [rest-ref-template-139537339.yaml](rest-ref-template-139537339.yaml) |
 | sampletesttemplates-152160613 | evidence_only | [sampletesttemplates-152160613.md](sampletesttemplates-152160613.md) | [sampletesttemplates-152160613.yaml](sampletesttemplates-152160613.yaml) |
+| sandbox-99690583 | evidence_only | [sandbox-99690583.md](sandbox-99690583.md) | [sandbox-99690583.yaml](sandbox-99690583.yaml) |
+| sccm-docs-powershell-ref-154890599 | evidence_only | [sccm-docs-powershell-ref-154890599.md](sccm-docs-powershell-ref-154890599.md) | [sccm-docs-powershell-ref-154890599.yaml](sccm-docs-powershell-ref-154890599.yaml) |
+| sdk-api-189295801 | evidence_only | [sdk-api-189295801.md](sdk-api-189295801.md) | [sdk-api-189295801.yaml](sdk-api-189295801.yaml) |
+| secmgmt-open-powershell-docs-278427050 | evidence_only | [secmgmt-open-powershell-docs-278427050.md](secmgmt-open-powershell-docs-278427050.md) | [secmgmt-open-powershell-docs-278427050.yaml](secmgmt-open-powershell-docs-278427050.yaml) |
 | securitybenchmarks-232901521 | evidence_only | [securitybenchmarks-232901521.md](securitybenchmarks-232901521.md) | [securitybenchmarks-232901521.yaml](securitybenchmarks-232901521.yaml) |
 | shaya-test-sync-01-158185627 | evidence_only | [shaya-test-sync-01-158185627.md](shaya-test-sync-01-158185627.md) | [shaya-test-sync-01-158185627.yaml](shaya-test-sync-01-158185627.yaml) |
 | shaya-test-sync-02-158186220 | evidence_only | [shaya-test-sync-02-158186220.md](shaya-test-sync-02-158186220.md) | [shaya-test-sync-02-158186220.yaml](shaya-test-sync-02-158186220.yaml) |

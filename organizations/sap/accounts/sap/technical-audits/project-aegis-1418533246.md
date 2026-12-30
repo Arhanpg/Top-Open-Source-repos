@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-23T20:29:08+00:00
+- Generated: 2026-12-30T20:53:38+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: pyproject.toml
 - Sampled source files: src/aegis/__init__.py, src/aegis/_matching/__init__.py, src/aegis/_matching/_fuzzy.py, src/aegis/_matching/_literal.py
 - Git tree state: captured
-- Evidence fingerprint: a74fd7b14240bdfc69665572398931b2148dd5861c05db25996987dcdad862ff
+- Evidence fingerprint: 1fe13bbd6eb547acc45277f30ae771e448685e2d8d6c9756b624838b594711d4
 
 ## Unverified / unknown
 

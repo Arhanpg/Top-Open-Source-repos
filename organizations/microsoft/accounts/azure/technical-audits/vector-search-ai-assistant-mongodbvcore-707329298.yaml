@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T21:07:19+00:00'
+evidence_fingerprint: 154ed76444110ce05dd3b97707a6bce3c7dee96bc925c62ac3a250225947e0c4
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Vector-Search-AI-Assistant-MongoDBvCore
+  repository_id: 707329298
+  url: https://github.com/Azure/Vector-Search-AI-Assistant-MongoDBvCore
+  description: Microsoft Official Build & Modernize AI Apps reference solution and content for implementing RAG
+    Pattern solutions using vector search with Azure Cosmos DB MongoDB vCore with an AI assistant user experience.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-04-21T15:33:00Z'
+  stars: 107
+  readme_url: https://github.com/Azure/Vector-Search-AI-Assistant-MongoDBvCore/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 04febe29483dd4958016eb742ccfd2e7d7a820a7
+  manifest_paths: []
+  source_files_inspected:
+  - Search/Constants/Interface.cs
+  - Search/Constants/Participants.cs
+  - Search/Options/Chat.cs
+  - Search/Pages/Error.cshtml.cs
+  repository_tree:
+    status: captured
+    sha: a790cc717251e708bcfd8cf98e207dacdf22b50b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This solution demonstrates how to design and implement a **RAG Pattern** solution that incorporates
+    Azure Cosmos DB for MongoDB vCore vector database capabilities with Azure OpenAI Service to build a vector search
+    solution with an AI assistant user interface. The solution shows how to generate vectors on data stored in Azure
+    Cosmos DB for MongoDB vCore using Azure OpenAI Service, then shows how to generate vectors from natural language
+    user input which is then used in to perform a vector search using Azure Cosmos DB for MongoDB vCore. The vector
+    query response payload is then passed to Azure OpenAI Service which generates responses back to the user. This
+    solution includes additional key concepts such as managing conversational context and history, managing tokens
+    consumed by Azure OpenAI Service, as well as understanding how to write prompts for large language models so
+    they produce the '
+  why_used: Microsoft Official Build & Modernize AI Apps reference solution and content for implementing RAG Pattern
+    solutions using vector search with Azure Cosmos DB MongoDB vCore with an AI assistant user experience.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - HTML
+    - Bicep
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Search/Constants/Interface.cs,
+    Search/Constants/Participants.cs, Search/Options/Chat.cs, Search/Pages/Error.cshtml.cs'
+  setup_and_usage:
+  - 'Easy Installation: All connection information for Azure Cosmos DB and Azure OpenAI Service is zero-touch and
+    injected as environment variables into Azure App Service and Azure Functions at deployment time.'
+  - 'Easy Installation: **Note:** You must have access to Azure OpenAI Service from your subscription before attempting
+    to deploy this application.'
+  - 'Easy Installation: [](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FAzure%2FVector-Search-Ai-Assistant-MongoDBvCore%2Fmain%2Fazuredeploy.json)'
+  - 'Easy Installation: The provided ARM or Bicep Template will provision the following resources:'
+  - 'Easy Installation: 1. Azure Cosmos DB for MongoDB vCore. This stores retail data with IVF or HNSW vectors and
+    the user prompts and completions from the chat application.'
+  - 'Easy Installation: 1. Azure App service. This will be configured to deploy the Search web application from
+    **this** GitHub repository. This will work fine if no changes are made. If you want it to deploy from your forked
+    repository, modify the Deploy To Azure button below.'
+  - 'Easy Installation: 1. Azure Open AI account with the gpt-35-turbo and text-embedding-ada-002 models deployed.'
+  - 'Easy Installation: 1. Azure Functions. This will run on the same hosting plan as the Azure App Service.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Vector-Search-AI-Assistant-MongoDBvCore/blob/main/README.md
+  path: README.md
+  blob_sha: 04febe29483dd4958016eb742ccfd2e7d7a820a7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 69578
+    HTML: 37978
+    Bicep: 17813
+    JavaScript: 247
+- type: Git tree
+  status: captured
+  sha: a790cc717251e708bcfd8cf98e207dacdf22b50b
+  truncated: false
+- type: source_file
+  path: Search/Constants/Interface.cs
+  blob_sha: 0347e1e11d3e8f207f175a0d337fc8613f6eda1a
+  retrieved: true
+- type: source_file
+  path: Search/Constants/Participants.cs
+  blob_sha: d6d678608e20df305e22cbdb8a327cd24019a05b
+  retrieved: true
+- type: source_file
+  path: Search/Options/Chat.cs
+  blob_sha: 6270c411e4ddb6a7ac9b3f22b08a47e22b7e379d
+  retrieved: true
+- type: source_file
+  path: Search/Pages/Error.cshtml.cs
+  blob_sha: 4c191921e1b004002b230d0fbc689a030537dde5
+  retrieved: true

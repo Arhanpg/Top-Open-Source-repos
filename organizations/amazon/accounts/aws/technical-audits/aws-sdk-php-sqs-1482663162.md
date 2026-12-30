@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: low
-- Generated: 2026-12-25T00:31:05+00:00
+- Generated: 2026-12-30T21:05:35+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: PHP
 - Frameworks/libraries: Unknown / not established
 - Dependency names: aws-sdk/core, smithy/auth, smithy/client, smithy/core, smithy/http, smithy/protocol, smithy/protocol-aws
 - Build/package tools: Composer manifest
@@ -45,12 +45,12 @@ No explicit limitations extracted; this does not mean none exist.
 
 ## Evidence and provenance
 
-- README: https://github.com/aws/aws-sdk-php-sqs/blob/main/README.md
-- README SHA: 0acdff17731d77769a0b41f38ae12f8d25083e29
+- README: not available
+- README SHA: unknown
 - Manifests: composer.json
 - Sampled source files: Endpoint/SqsEndpointBytecode.php, Endpoint/SqsEndpointKeyBuilder.php, Exception/BatchEntryIdsNotDistinctException.php, Exception/BatchRequestTooLongException.php
 - Git tree state: captured
-- Evidence fingerprint: a81efd7ea33693ae0a9a2c2f5f8151ec7c480848f53591a13e0a9b19f4c99067
+- Evidence fingerprint: 0fbf7cbf13268e9779c2a1310e042c965424e7743d5bac017a135a78cb925922
 
 ## Unverified / unknown
 

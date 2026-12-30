@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T20:57:30+00:00'
+evidence_fingerprint: 771a8c56c500198f8ea88926ec40e8aa3933685c3b7106939497ce95ae98a0af
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/compact_enc_det
+  repository_id: 60666872
+  url: https://github.com/google/compact_enc_det
+  description: compact_enc_det - Compact Encoding Detection
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-02-12T21:23:15Z'
+  stars: 250
+  readme_url: https://github.com/google/compact_enc_det/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 4181ee1d25d7e26ba57aafc39fef0efa0f30f3aa
+  manifest_paths:
+  - CMakeLists.txt
+  source_files_inspected:
+  - autogen.sh
+  - compact_enc_det/compact_enc_det.h
+  - compact_enc_det/compact_enc_det_fuzz_test.cc
+  - compact_enc_det/compact_enc_det_generated_tables2.h
+  repository_tree:
+    status: captured
+    sha: 235ccfd44deaee7f998a98133cfa9da58615144d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Compact Encoding Detection(CED for short) is a library written in C++ that scans given raw bytes and
+    detect the most likely text encoding.
+  why_used: compact_enc_det - Compact Encoding Detection
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - C++
+    - CMake
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: autogen.sh, compact_enc_det/compact_enc_det.h,
+    compact_enc_det/compact_enc_det_fuzz_test.cc, compact_enc_det/compact_enc_det_generated_tables2.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/compact_enc_det/blob/master/README.md
+  path: README.md
+  blob_sha: 4181ee1d25d7e26ba57aafc39fef0efa0f30f3aa
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 074df0f12b0140d5f7c2baefb8cb62ef594be4d0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 763987
+    C++: 699608
+    CMake: 3810
+    Shell: 1993
+- type: Git tree
+  status: captured
+  sha: 235ccfd44deaee7f998a98133cfa9da58615144d
+  truncated: false
+- type: source_file
+  path: autogen.sh
+  blob_sha: bc385e5333cf0f58d6069ac781486cdc4f211915
+  retrieved: true
+- type: source_file
+  path: compact_enc_det/compact_enc_det.h
+  blob_sha: 01adf456c5dea334c67178fa7a020db162f3cf57
+  retrieved: true
+- type: source_file
+  path: compact_enc_det/compact_enc_det_fuzz_test.cc
+  blob_sha: a98fe5ab8df26ff083eaf3e316b13a531565818c
+  retrieved: true
+- type: source_file
+  path: compact_enc_det/compact_enc_det_generated_tables2.h
+  blob_sha: 4ecf9665c0e43de033ccceffce98a3f19d0cda36
+  retrieved: true

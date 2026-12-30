@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-30T10:05:06+00:00
+Updated: 2026-12-30T21:18:46+00:00
 
 ## Status counts
 
-- evidence_only: 548
+- evidence_only: 568
 
 ## Repository dossiers
 
@@ -528,8 +528,28 @@ Updated: 2026-12-30T10:05:06+00:00
 | chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204 | evidence_only | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md) | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml) |
 | cid-gcp-cost-dashboard-742533048 | evidence_only | [cid-gcp-cost-dashboard-742533048.md](cid-gcp-cost-dashboard-742533048.md) | [cid-gcp-cost-dashboard-742533048.yaml](cid-gcp-cost-dashboard-742533048.yaml) |
 | cid-oci-cost-dashboard-955765756 | evidence_only | [cid-oci-cost-dashboard-955765756.md](cid-oci-cost-dashboard-955765756.md) | [cid-oci-cost-dashboard-955765756.yaml](cid-oci-cost-dashboard-955765756.yaml) |
+| cis-matching-tasks-648345942 | evidence_only | [cis-matching-tasks-648345942.md](cis-matching-tasks-648345942.md) | [cis-matching-tasks-648345942.yaml](cis-matching-tasks-648345942.yaml) |
 | clear-1200842024 | evidence_only | [clear-1200842024.md](clear-1200842024.md) | [clear-1200842024.yaml](clear-1200842024.yaml) |
+| clencli-295887993 | evidence_only | [clencli-295887993.md](clencli-295887993.md) | [clencli-295887993.yaml](clencli-295887993.yaml) |
+| cli-agent-orchestrator-1028432181 | evidence_only | [cli-agent-orchestrator-1028432181.md](cli-agent-orchestrator-1028432181.md) | [cli-agent-orchestrator-1028432181.yaml](cli-agent-orchestrator-1028432181.yaml) |
 | cli-for-aws-incident-detection-and-response-1081335150 | evidence_only | [cli-for-aws-incident-detection-and-response-1081335150.md](cli-for-aws-incident-detection-and-response-1081335150.md) | [cli-for-aws-incident-detection-and-response-1081335150.yaml](cli-for-aws-incident-detection-and-response-1081335150.yaml) |
+| clickstream-unity-823896790 | evidence_only | [clickstream-unity-823896790.md](clickstream-unity-823896790.md) | [clickstream-unity-823896790.yaml](clickstream-unity-823896790.yaml) |
+| clickstream-wechat-696125784 | evidence_only | [clickstream-wechat-696125784.md](clickstream-wechat-696125784.md) | [clickstream-wechat-696125784.yaml](clickstream-wechat-696125784.yaml) |
+| cloud-templates-ruby-100077042 | evidence_only | [cloud-templates-ruby-100077042.md](cloud-templates-ruby-100077042.md) | [cloud-templates-ruby-100077042.yaml](cloud-templates-ruby-100077042.yaml) |
+| cloud-templates-ruby-graphviz-195855540 | evidence_only | [cloud-templates-ruby-graphviz-195855540.md](cloud-templates-ruby-graphviz-195855540.md) | [cloud-templates-ruby-graphviz-195855540.yaml](cloud-templates-ruby-graphviz-195855540.yaml) |
+| cloudformation-accustom-82233964 | evidence_only | [cloudformation-accustom-82233964.md](cloudformation-accustom-82233964.md) | [cloudformation-accustom-82233964.yaml](cloudformation-accustom-82233964.yaml) |
+| cloudformation-ldaps-haproxy-template-98445229 | evidence_only | [cloudformation-ldaps-haproxy-template-98445229.md](cloudformation-ldaps-haproxy-template-98445229.md) | [cloudformation-ldaps-haproxy-template-98445229.yaml](cloudformation-ldaps-haproxy-template-98445229.yaml) |
+| cloudformation-ldaps-nlb-template-284092992 | evidence_only | [cloudformation-ldaps-nlb-template-284092992.md](cloudformation-ldaps-nlb-template-284092992.md) | [cloudformation-ldaps-nlb-template-284092992.yaml](cloudformation-ldaps-nlb-template-284092992.yaml) |
+| cloudfront-hosting-toolkit-727252770 | evidence_only | [cloudfront-hosting-toolkit-727252770.md](cloudfront-hosting-toolkit-727252770.md) | [cloudfront-hosting-toolkit-727252770.yaml](cloudfront-hosting-toolkit-727252770.yaml) |
+| cloudwatch-api-tracker-69492541 | evidence_only | [cloudwatch-api-tracker-69492541.md](cloudwatch-api-tracker-69492541.md) | [cloudwatch-api-tracker-69492541.yaml](cloudwatch-api-tracker-69492541.yaml) |
+| cloudwatch-fluent-metrics-86863146 | evidence_only | [cloudwatch-fluent-metrics-86863146.md](cloudwatch-fluent-metrics-86863146.md) | [cloudwatch-fluent-metrics-86863146.yaml](cloudwatch-fluent-metrics-86863146.yaml) |
+| cloudwatch-logs-analyze-data-74159230 | evidence_only | [cloudwatch-logs-analyze-data-74159230.md](cloudwatch-logs-analyze-data-74159230.md) | [cloudwatch-logs-analyze-data-74159230.yaml](cloudwatch-logs-analyze-data-74159230.yaml) |
+| cloudwatch-logs-customize-alarms-74159138 | evidence_only | [cloudwatch-logs-customize-alarms-74159138.md](cloudwatch-logs-customize-alarms-74159138.md) | [cloudwatch-logs-customize-alarms-74159138.yaml](cloudwatch-logs-customize-alarms-74159138.yaml) |
+| cloudwatch-xray-apm-demo-106754112 | evidence_only | [cloudwatch-xray-apm-demo-106754112.md](cloudwatch-xray-apm-demo-106754112.md) | [cloudwatch-xray-apm-demo-106754112.yaml](cloudwatch-xray-apm-demo-106754112.yaml) |
+| codecatalyst-blueprints-for-aws-pdk-758248171 | evidence_only | [codecatalyst-blueprints-for-aws-pdk-758248171.md](codecatalyst-blueprints-for-aws-pdk-758248171.md) | [codecatalyst-blueprints-for-aws-pdk-758248171.yaml](codecatalyst-blueprints-for-aws-pdk-758248171.yaml) |
+| codedeploy-blue-green-88088476 | evidence_only | [codedeploy-blue-green-88088476.md](codedeploy-blue-green-88088476.md) | [codedeploy-blue-green-88088476.yaml](codedeploy-blue-green-88088476.yaml) |
+| codekb-1455931439 | evidence_only | [codekb-1455931439.md](codekb-1455931439.md) | [codekb-1455931439.yaml](codekb-1455931439.yaml) |
+| codeknit-1270786555 | evidence_only | [codeknit-1270786555.md](codeknit-1270786555.md) | [codeknit-1270786555.yaml](codeknit-1270786555.yaml) |
 | consistenttokenization-745642190 | evidence_only | [consistenttokenization-745642190.md](consistenttokenization-745642190.md) | [consistenttokenization-745642190.yaml](consistenttokenization-745642190.yaml) |
 | defectdetectionapplication-1025286809 | evidence_only | [defectdetectionapplication-1025286809.md](defectdetectionapplication-1025286809.md) | [defectdetectionapplication-1025286809.yaml](defectdetectionapplication-1025286809.yaml) |
 | drs-settings-tool-905286602 | evidence_only | [drs-settings-tool-905286602.md](drs-settings-tool-905286602.md) | [drs-settings-tool-905286602.yaml](drs-settings-tool-905286602.yaml) |

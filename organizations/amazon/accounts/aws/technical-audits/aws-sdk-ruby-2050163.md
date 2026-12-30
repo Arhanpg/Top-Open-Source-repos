@@ -6,7 +6,7 @@
 - Default branch: version-3
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-25T00:44:18+00:00
+- Generated: 2026-12-30T21:13:36+00:00
 
 ## Project purpose
 
@@ -54,11 +54,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/aws/aws-sdk-ruby/blob/version-3/README.md
-- README SHA: 8de101bdba7a1e8cd097cc4e9de47825597c1ce5
+- README SHA: 90404a5cf50d019e79a853b0a5ef489cebcae70c
 - Manifests: Gemfile, benchmarks/ops_cpu_sec/Gemfile
 - Sampled source files: doc-src/templates/default/fulldoc/html/js/app.js, benchmarks/ops_cpu_sec/lib/cases.rb, benchmarks/ops_cpu_sec/lib/https_loopback.rb, benchmarks/ops_cpu_sec/lib/options.rb
 - Git tree state: captured
-- Evidence fingerprint: c9fafaea69c9aff78d85ea2c0ed5943963f093bbf4b131a0f6a7d48574a58fae
+- Evidence fingerprint: 5e63aaa3865076174e5bebc2565d23ccad8ddaee98d50f0380af303745671da7
 
 ## Unverified / unknown
 

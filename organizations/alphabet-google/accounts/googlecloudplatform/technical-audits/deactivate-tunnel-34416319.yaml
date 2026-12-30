@@ -1,0 +1,75 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T20:56:22+00:00'
+evidence_fingerprint: 49cc22cc24c491a14cf518fef397c67a8decbf4fbb0be42d6fdd26b8dd43cbf3
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/deactivate_tunnel
+  repository_id: 34416319
+  url: https://github.com/GoogleCloudPlatform/deactivate_tunnel
+  description: 'Deactivates a VPN tunnel on the Google Cloud Platform. '
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-01T11:55:44Z'
+  stars: 5
+  readme_url: https://github.com/GoogleCloudPlatform/deactivate_tunnel/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 82c9d1c4fa3aecf61b15c499d8f4f4d682e38222
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - deactivate_tunnel.py
+  repository_tree:
+    status: captured
+    sha: 36d7ddf34f25166d6598d98362eb2e543634df8d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This python command-line application that uses the Google Python API Client Library to deactivate a
+    VPN tunnel. This is done as follows:'
+  why_used: Deactivates a VPN tunnel on the Google Cloud Platform.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - google-api-python-client
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: deactivate_tunnel.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/deactivate_tunnel/blob/master/README.md
+  path: README.md
+  blob_sha: 82c9d1c4fa3aecf61b15c499d8f4f4d682e38222
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: d8055e00cd9a7ef7302e2b9277f81488302550c5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 12235
+- type: Git tree
+  status: captured
+  sha: 36d7ddf34f25166d6598d98362eb2e543634df8d
+  truncated: false
+- type: source_file
+  path: deactivate_tunnel.py
+  blob_sha: 1f3993bf85cd6d42600fc6b8e82db0bd3ecf0425
+  retrieved: true

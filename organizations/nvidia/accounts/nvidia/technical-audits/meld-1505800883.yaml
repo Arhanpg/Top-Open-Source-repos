@@ -1,0 +1,130 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T21:06:24+00:00'
+evidence_fingerprint: 0d6d14fa4c141ff0dad346d0adc2d1bb7519bc4c9bc0f669a00f47677f0e9bf6
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/meld
+  repository_id: 1505800883
+  url: https://github.com/NVIDIA/meld
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-21T16:02:49Z'
+  stars: 0
+  readme_url: https://github.com/NVIDIA/meld/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d6cc5718385c6a9f67dbd3916eccca448aee05c4
+  manifest_paths:
+  - CMakeLists.txt
+  - apps/CMakeLists.txt
+  - lib/CMakeLists.txt
+  - plugins/CMakeLists.txt
+  - test/CMakeLists.txt
+  - tools/CMakeLists.txt
+  source_files_inspected:
+  - apps/meld-colstore/lib/ColumnStore.cpp
+  - apps/meld-group-range/lib/RangeGroupTableDevice.cpp
+  - apps/meld-group-range/lib/RangeGroupTableKind.cpp
+  - apps/meld-group-range/lib/RangeGroupTableStorage.cpp
+  repository_tree:
+    status: captured
+    sha: 638592ad0caf541b48e7f6da8e003c9800c91226
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A modular JIT compiler and execution runtime for data analytics. Meld consumes Substrait plans, represents
+    them in an MLIR dialect, and runs them on NVIDIA GPUs and on x86-64 / ARM64 CPUs.
+  why_used: A modular JIT compiler and execution runtime for data analytics. Meld consumes Substrait plans, represents
+    them in an MLIR dialect, and runs them on NVIDIA GPUs and on x86-64 / ARM64 CPUs.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - MLIR
+    - CMake
+    - LLVM TableGen
+    - Cuda
+    - Python
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: apps/meld-colstore/lib/ColumnStore.cpp,
+    apps/meld-group-range/lib/RangeGroupTableDevice.cpp, apps/meld-group-range/lib/RangeGroupTableKind.cpp, apps/meld-group-range/lib/RangeGroupTableStorage.cpp'
+  setup_and_usage: []
+  limitations:
+  - 'Security: Do not report security vulnerabilities through public GitHub issues. See SECURITY.md'
+  - 'Security: for the reporting path.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/meld/blob/main/README.md
+  path: README.md
+  blob_sha: d6cc5718385c6a9f67dbd3916eccca448aee05c4
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: f310e425eab0c9301478f6e7725ea6d9bcf46d2a
+  retrieved: true
+- type: manifest
+  path: apps/CMakeLists.txt
+  blob_sha: 8153c06b8a4ecab736f98f06d7496d9ca7b1a8a2
+  retrieved: true
+- type: manifest
+  path: lib/CMakeLists.txt
+  blob_sha: 4f23c2918d13d90628bc1f4541969354a068fa7a
+  retrieved: true
+- type: manifest
+  path: plugins/CMakeLists.txt
+  blob_sha: 68d9dab53d99ec5676f54ff2a48efd16135b860c
+  retrieved: true
+- type: manifest
+  path: test/CMakeLists.txt
+  blob_sha: 051a6b8c9e2b678d909567753621b23f17c313c8
+  retrieved: true
+- type: manifest
+  path: tools/CMakeLists.txt
+  blob_sha: a0e863597483eda6f3d3672b7408715a397d4969
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 1263277
+    MLIR: 630538
+    CMake: 62700
+    LLVM TableGen: 60750
+    Cuda: 20657
+    Python: 12835
+    C: 6032
+- type: Git tree
+  status: captured
+  sha: 638592ad0caf541b48e7f6da8e003c9800c91226
+  truncated: false
+- type: source_file
+  path: apps/meld-colstore/lib/ColumnStore.cpp
+  blob_sha: 76e9605535807992c39cec185d110616c1a1bb0e
+  retrieved: true
+- type: source_file
+  path: apps/meld-group-range/lib/RangeGroupTableDevice.cpp
+  blob_sha: 1bb3973d154517dce9c5d5f124626a3065ad3749
+  retrieved: true
+- type: source_file
+  path: apps/meld-group-range/lib/RangeGroupTableKind.cpp
+  blob_sha: 5993c3773e69c80a89e3eb817b635ee5a32501b1
+  retrieved: true
+- type: source_file
+  path: apps/meld-group-range/lib/RangeGroupTableStorage.cpp
+  blob_sha: 4c3aba06fc07230205cf3bbb5d6b63b7c90ad359
+  retrieved: true

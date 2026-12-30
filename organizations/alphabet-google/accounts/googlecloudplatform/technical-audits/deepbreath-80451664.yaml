@@ -1,0 +1,75 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T20:58:54+00:00'
+evidence_fingerprint: c084b13567b82134dae226fe0f87502d3b5c34e5cf6cc7a374379bc5b05ea8af
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/deepbreath
+  repository_id: 80451664
+  url: https://github.com/GoogleCloudPlatform/deepbreath
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-01-25T16:50:38Z'
+  stars: 33
+  readme_url: https://github.com/GoogleCloudPlatform/deepbreath/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 3c6b77e8e206ea2325001a94750a8a00a3229fc0
+  manifest_paths: []
+  source_files_inspected:
+  - content.js
+  - main.js
+  repository_tree:
+    status: captured
+    sha: c92ebfb8f73a1765a7488a62d6e7e430de4ff04e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A Chrome Plugin to warn you before you send an angry email, using the Google Cloud Natural Language API.
+  why_used: A Chrome Plugin to warn you before you send an angry email, using the Google Cloud Natural Language
+    API.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: content.js, main.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/deepbreath/blob/master/README.md
+  path: README.md
+  blob_sha: 3c6b77e8e206ea2325001a94750a8a00a3229fc0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 3027
+    HTML: 1110
+- type: Git tree
+  status: captured
+  sha: c92ebfb8f73a1765a7488a62d6e7e430de4ff04e
+  truncated: false
+- type: source_file
+  path: content.js
+  blob_sha: c3a6a95a6fce5930486b53a622fc5fb0ab3a635b
+  retrieved: true
+- type: source_file
+  path: main.js
+  blob_sha: 64db14f947dcc63c4291ca4b44f03912f705a937
+  retrieved: true

@@ -1,0 +1,188 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T21:14:48+00:00'
+evidence_fingerprint: 0298b25b96867607a2922536f045761fe4517084e5c0d730480dee8b4c2df703
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/deploystack-serverless-e2e-photo-sharing-app
+  repository_id: 525910999
+  url: https://github.com/GoogleCloudPlatform/deploystack-serverless-e2e-photo-sharing-app
+  description: An scalable serverless end-to-end photo-sharing application made from 11 Google Cloud components
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-18T08:13:08Z'
+  stars: 34
+  readme_url: https://github.com/GoogleCloudPlatform/deploystack-serverless-e2e-photo-sharing-app/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 69f9712d5acce3893b4420f22a5cf575c7ae0100
+  manifest_paths:
+  - Dockerfile
+  - requirements.txt
+  - third_party/static/settings/fullcalendar/bootstrap/package.json
+  - third_party/static/settings/fullcalendar/core/package.json
+  - third_party/static/settings/fullcalendar/daygrid/package.json
+  - third_party/static/settings/fullcalendar/google-calendar/package.json
+  source_files_inspected:
+  - core/__init__.py
+  - core/admin.py
+  - core/apps.py
+  - core/migrations/0001_initial.py
+  repository_tree:
+    status: captured
+    sha: 442776f5c00915c50baf7145dc4f4ddaa2463336
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This deploystack will help you create a scalable end-to-end photo-sharing application with 11 Google
+    Cloud, Terraform, and Django.
+  why_used: An scalable serverless end-to-end photo-sharing application made from 11 Google Cloud components
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - Python
+    - HCL
+    - Dockerfile
+    - Smarty
+    frameworks_and_libraries: []
+    dependencies:
+    - '@fullcalendar/core'
+    - CacheControl
+    - Django
+    - Pillow
+    - PyMySQL
+    - asgiref
+    - attrs
+    - autopep8
+    - cachetools
+    - certifi
+    - charset-normalizer
+    - contextlib2
+    - distlib
+    - execnet
+    - filelock
+    - firebase-admin
+    - google-api-core
+    - google-api-python-client
+    - google-auth
+    - google-auth-httplib2
+    - google-cloud-core
+    - google-cloud-firestore
+    - google-cloud-pubsub
+    - google-cloud-secret-manager
+    - google-cloud-storage
+    - google-cloud-translate
+    - google-crc32c
+    - google-resumable-media
+    - googleapis-common-protos
+    - grpc-google-iam-v1
+    - grpcio
+    - grpcio-status
+    - httplib2
+    - idna
+    - iniconfig
+    - mock
+    - msgpack
+    - packaging
+    - path
+    - path.py
+    - platformdirs
+    - pluggy
+    - proto-plus
+    - protobuf
+    - py
+    - pyasn1
+    - pyasn1-modules
+    - pycodestyle
+    - pyparsing
+    - pytest
+    - pytest-shutil
+    - python-dotenv
+    - requests
+    - rsa
+    - six
+    - sqlparse
+    - termcolor
+    - toml
+    - tomli
+    - uritemplate
+    - urllib3
+    - virtualenv
+    - wget
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: core/__init__.py,
+    core/admin.py, core/apps.py, core/migrations/0001_initial.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/deploystack-serverless-e2e-photo-sharing-app/blob/main/README.md
+  path: README.md
+  blob_sha: 69f9712d5acce3893b4420f22a5cf575c7ae0100
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: d868703aed91c6dbf9d4782531bb19f42e7598f9
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 49c6a0679a208d3e01d59a4d6c08c3b5aafed03e
+  retrieved: true
+- type: manifest
+  path: third_party/static/settings/fullcalendar/bootstrap/package.json
+  blob_sha: 3f1845b573b2ed2996cdf2588676f7eb7bc733a7
+  retrieved: true
+- type: manifest
+  path: third_party/static/settings/fullcalendar/core/package.json
+  blob_sha: 67f976df5a7656e4e5a1f4379e710c961066d726
+  retrieved: true
+- type: manifest
+  path: third_party/static/settings/fullcalendar/daygrid/package.json
+  blob_sha: c6e16ce1fce594471df59aa7d4a3477c25082344
+  retrieved: true
+- type: manifest
+  path: third_party/static/settings/fullcalendar/google-calendar/package.json
+  blob_sha: 58b1dc6f3244029ae18376acd027dcbaa3e3dc36
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 59963
+    Python: 50175
+    HCL: 19762
+    Dockerfile: 838
+    Smarty: 211
+- type: Git tree
+  status: captured
+  sha: 442776f5c00915c50baf7145dc4f4ddaa2463336
+  truncated: false
+- type: source_file
+  path: core/__init__.py
+  blob_sha: 6b4b01dae4bc69d67f098ec2ade12a0d58536aaa
+  retrieved: true
+- type: source_file
+  path: core/admin.py
+  blob_sha: bbccf562e67e42f845667dace152afa88e88f588
+  retrieved: true
+- type: source_file
+  path: core/apps.py
+  blob_sha: 81e21d89c3368c6e0f569d1d2ed570e3104b3679
+  retrieved: true
+- type: source_file
+  path: core/migrations/0001_initial.py
+  blob_sha: bbc5b12e83ee1950c31952ea770918eb42efe661
+  retrieved: true

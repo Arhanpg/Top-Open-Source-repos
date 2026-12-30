@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T21:10:39+00:00'
+evidence_fingerprint: 66d308d3bb7f299491a659432ee348506788457cdf1b6e57ac3d856e0215531e
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/confused-deputy-ctf
+  repository_id: 1461305049
+  url: https://github.com/google/confused-deputy-ctf
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-17T13:28:09Z'
+  stars: 12
+  readme_url: https://github.com/google/confused-deputy-ctf/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 563a07b58d43a2dba7ddcb3cd7ccf620c2f42bf1
+  manifest_paths:
+  - backend/requirements.txt
+  source_files_inspected:
+  - backend/main.py
+  - backend/__init__.py
+  - backend/agent.py
+  - backend/guardrails.py
+  repository_tree:
+    status: captured
+    sha: 36405ff680729b080c58f268820b43f32aebecee
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> **Disclaimer**: This project is intended for demonstration purposes only. It is not intended for use
+    in a production environment.'
+  why_used: '> **Disclaimer**: This project is intended for demonstration purposes only. It is not intended for
+    use in a production environment.'
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - JavaScript
+    - Python
+    - CSS
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - fastapi
+    - openai
+    - pydantic
+    - python-dotenv
+    - uvicorn
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: backend/main.py, backend/__init__.py,
+    backend/agent.py, backend/guardrails.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security & Vulnerability Reporting: To report a security issue, see SECURITY.md. Prompt injection against the
+    challenge''s AI assistant is the intended game and is out of scope.'
+  - 'Security & Vulnerability Reporting: Eligibility for the Google Open Source Software Vulnerability Rewards Program
+    is determined by the Google Open Source Software Vulnerability Reward Program Rules.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/confused-deputy-ctf/blob/main/README.md
+  path: README.md
+  blob_sha: 563a07b58d43a2dba7ddcb3cd7ccf620c2f42bf1
+  retrieved: true
+- type: manifest
+  path: backend/requirements.txt
+  blob_sha: 2b72e020ef593696d8a6277f6a08abdc1d6568e1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 132386
+    JavaScript: 104742
+    Python: 88832
+    CSS: 65751
+    Dockerfile: 1203
+- type: Git tree
+  status: captured
+  sha: 36405ff680729b080c58f268820b43f32aebecee
+  truncated: false
+- type: source_file
+  path: backend/main.py
+  blob_sha: 4c31201653a2f78b74399336579378ab3f7988bf
+  retrieved: true
+- type: source_file
+  path: backend/__init__.py
+  blob_sha: d681f5a454a68147357d9ead5fd1cc99f9155974
+  retrieved: true
+- type: source_file
+  path: backend/agent.py
+  blob_sha: 2524e87ceea98d82c15210ab2f0889bf827fbf38
+  retrieved: true
+- type: source_file
+  path: backend/guardrails.py
+  blob_sha: fa37775edc18cbc721c4e56d41c848eb255be8e8
+  retrieved: true

@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T20:19:40+00:00
+- Generated: 2026-12-30T20:54:03+00:00
 
 ## Project purpose
 
@@ -72,7 +72,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: composer.json, Makefile
 - Sampled source files: src/AbstractConfigurationProvider.php, src/AbuseSignal/AbuseSignalClient.php, src/AbuseSignal/Exception/AbuseSignalException.php, src/AccessAnalyzer/AccessAnalyzerClient.php
 - Git tree state: captured
-- Evidence fingerprint: 4f1f5addaa5a2e5cdcad5908af9040d982eb7c2692bf4c87ca3f3a6bcd219a3f
+- Evidence fingerprint: 7d6896c5af545614fe8b6d318ad738c0f095b31e34f905bab7cfe683e86314b5
 
 ## Unverified / unknown
 

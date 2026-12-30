@@ -1,0 +1,133 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T21:12:40+00:00'
+evidence_fingerprint: 90b7f9c55995fef390d4f02395e2fba2fa18c1b5228fefc92f3fa3fd6c74f80d
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Verified-Telemetry-Device-Sample
+  repository_id: 327705106
+  url: https://github.com/Azure/Verified-Telemetry-Device-Sample
+  description: 'This Getting Started guide is a series of tutorials that shows device developers how to start working
+    with Verified Telemetry and Azure RTOS on popular development boards. '
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-05-09T23:11:32Z'
+  stars: 2
+  readme_url: https://github.com/Azure/Verified-Telemetry-Device-Sample/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a14069cef1373639d8a18e4d1f4cc88c7f81549c
+  manifest_paths:
+  - core/src/CMakeLists.txt
+  - MXChip/AZ3166/CMakeLists.txt
+  - STMicroelectronics/STM32L4_L4+/CMakeLists.txt
+  - core/lib/jsmn/CMakeLists.txt
+  - MXChip/AZ3166/app/CMakeLists.txt
+  - MXChip/AZ3166/lib/CMakeLists.txt
+  source_files_inspected:
+  - MXChip/AZ3166/app/main.c
+  - STMicroelectronics/STM32L4_L4+/app/main.c
+  - core/lib/jsmn/jsmn.c
+  - core/src/azure_iot_cert.c
+  repository_tree:
+    status: captured
+    sha: 4ae343689f457ea9b8e5db412c9c6c7b935e2864
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Verified Telemetry (VT) is a state-of-the-art solution to determine the health of the sensor, i.e.,
+    working or faulty, which is consequently used to determine the quality of the sensed data. This is achieved
+    by devising an intelligent “sensor fingerprint”, a set of unique electrical characteristics that differs between
+    working and faulty sensors. The fingerprints can detect faults for a wide variety of off-the-shelf sensors and
+    can be easily implemented with lightweight software code running on the IoT device. VT code is split into three
+    repositories as described below:'
+  why_used: This Getting Started guide is a series of tutorials that shows device developers how to start working
+    with Verified Telemetry and Azure RTOS on popular development boards.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Assembly
+    - HTML
+    - CMake
+    - PowerShell
+    - Shell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: MXChip/AZ3166/app/main.c,
+    STMicroelectronics/STM32L4_L4+/app/main.c, core/lib/jsmn/jsmn.c, core/src/azure_iot_cert.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Verified-Telemetry-Device-Sample/blob/main/README.md
+  path: README.md
+  blob_sha: a14069cef1373639d8a18e4d1f4cc88c7f81549c
+  retrieved: true
+- type: manifest
+  path: core/src/CMakeLists.txt
+  blob_sha: e96345e574b2361bd38aa7e7a48b10944dce507e
+  retrieved: true
+- type: manifest
+  path: MXChip/AZ3166/CMakeLists.txt
+  blob_sha: 9e81737662a3cd675c8512590789afb55c849493
+  retrieved: true
+- type: manifest
+  path: STMicroelectronics/STM32L4_L4+/CMakeLists.txt
+  blob_sha: fe58451eaefba63bb08c96f9b84b339c48c19084
+  retrieved: true
+- type: manifest
+  path: core/lib/jsmn/CMakeLists.txt
+  blob_sha: 2d4bf27099cada765f14bf0b6b59934908c8619c
+  retrieved: true
+- type: manifest
+  path: MXChip/AZ3166/app/CMakeLists.txt
+  blob_sha: 47cd18b55416076b6d44c7235c9586eaae2fdb3e
+  retrieved: true
+- type: manifest
+  path: MXChip/AZ3166/lib/CMakeLists.txt
+  blob_sha: b0848ab66345a89693fc8919ae6687506cca4ddb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 27963591
+    Assembly: 2967724
+    HTML: 976569
+    CMake: 58652
+    PowerShell: 4814
+    Shell: 1765
+    Batchfile: 1064
+- type: Git tree
+  status: captured
+  sha: 4ae343689f457ea9b8e5db412c9c6c7b935e2864
+  truncated: false
+- type: source_file
+  path: MXChip/AZ3166/app/main.c
+  blob_sha: 42475b5affc23b64b1bc21fe0dc0dc4f0dc8fb39
+  retrieved: true
+- type: source_file
+  path: STMicroelectronics/STM32L4_L4+/app/main.c
+  blob_sha: 1bc8b6f5630000645b26efa27360938bc6c1047d
+  retrieved: true
+- type: source_file
+  path: core/lib/jsmn/jsmn.c
+  blob_sha: 0dd523adc81fb04283cbcc47b55fc5fe1f71edeb
+  retrieved: true
+- type: source_file
+  path: core/src/azure_iot_cert.c
+  blob_sha: e5a7b68ed782a91d8b16d6a401dc969b979c0d25
+  retrieved: true

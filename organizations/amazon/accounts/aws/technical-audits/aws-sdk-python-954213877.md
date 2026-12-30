@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-25T00:41:22+00:00
+- Generated: 2026-12-30T21:10:56+00:00
 
 ## Project purpose
 
@@ -42,7 +42,7 @@ AWS SDK for Python v4
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: clients/aws-sdk-account/src/aws_sdk_account/__init__.py, clients/aws-sdk-account/src/aws_sdk_account/_private/__init__.py, clients/aws-sdk-account/src/aws_sdk_account/_private/endpoints.py, clients/aws-sdk-account/src/aws_sdk_account/_private/schemas.py
+Architecture is not interpreted in evidence-only mode. Sampled source files: clients/aws-sdk-abuse-signal/src/aws_sdk_abuse_signal/__init__.py, clients/aws-sdk-abuse-signal/src/aws_sdk_abuse_signal/_private/__init__.py, clients/aws-sdk-abuse-signal/src/aws_sdk_abuse_signal/_private/endpoints.py, clients/aws-sdk-abuse-signal/src/aws_sdk_abuse_signal/_private/schemas.py
 
 ## Setup and usage
 
@@ -63,10 +63,10 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: cli
 
 - README: https://github.com/aws/aws-sdk-python/blob/develop/README.md
 - README SHA: ff999d798b50acd7b421753b6f48671ca5412392
-- Manifests: Makefile, codegen/build.gradle.kts, clients/aws-sdk-account/pyproject.toml, clients/aws-sdk-acm/pyproject.toml, clients/aws-sdk-amplify/pyproject.toml, clients/aws-sdk-api-gateway/pyproject.toml
-- Sampled source files: clients/aws-sdk-account/src/aws_sdk_account/__init__.py, clients/aws-sdk-account/src/aws_sdk_account/_private/__init__.py, clients/aws-sdk-account/src/aws_sdk_account/_private/endpoints.py, clients/aws-sdk-account/src/aws_sdk_account/_private/schemas.py
+- Manifests: Makefile, codegen/build.gradle.kts, clients/aws-sdk-abuse-signal/pyproject.toml, clients/aws-sdk-accessanalyzer/pyproject.toml, clients/aws-sdk-account-access-runtime/pyproject.toml, clients/aws-sdk-account-access/pyproject.toml
+- Sampled source files: clients/aws-sdk-abuse-signal/src/aws_sdk_abuse_signal/__init__.py, clients/aws-sdk-abuse-signal/src/aws_sdk_abuse_signal/_private/__init__.py, clients/aws-sdk-abuse-signal/src/aws_sdk_abuse_signal/_private/endpoints.py, clients/aws-sdk-abuse-signal/src/aws_sdk_abuse_signal/_private/schemas.py
 - Git tree state: captured
-- Evidence fingerprint: e13c1ee3b13cb2741b18e4cb96b80ce1cf14fbdbc7914e8efa44eaec6fb694cf
+- Evidence fingerprint: 0759afaa66c2e9055018c862d8b7cf7b731c8b1b5a8e8696f38ce9dacf7596ff
 
 ## Unverified / unknown
 

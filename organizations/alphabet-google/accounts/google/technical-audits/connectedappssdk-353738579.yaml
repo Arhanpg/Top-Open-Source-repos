@@ -1,0 +1,119 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T21:12:00+00:00'
+evidence_fingerprint: 5c799c0e00e17a6deea61eac2ae75a320ff962246a1536527b7e5ae248b7aa8d
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/connectedappssdk
+  repository_id: 353738579
+  url: https://github.com/google/connectedappssdk
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-08-17T12:04:30Z'
+  stars: 10
+  readme_url: https://github.com/google/connectedappssdk/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2171193b2c247a7e9ec834824610b5ed9db920b8
+  manifest_paths:
+  - build.gradle
+  - annotations/build.gradle
+  - processor/build.gradle
+  - sdk/build.gradle
+  - testing/annotations/build.gradle
+  - testing/sdk/build.gradle
+  source_files_inspected:
+  - annotations/src/main/java/com/google/android/enterprise/connectedapps/annotations/AvailabilityRestrictions.java
+  - annotations/src/main/java/com/google/android/enterprise/connectedapps/annotations/Cacheable.java
+  - annotations/src/main/java/com/google/android/enterprise/connectedapps/annotations/CrossProfile.java
+  - annotations/src/main/java/com/google/android/enterprise/connectedapps/annotations/CrossProfileCallback.java
+  repository_tree:
+    status: captured
+    sha: 2d0e99be3c8ba1e93a503012128ded83fdef7c47
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Connected apps is an Android feature that allows your application to utilize both work and personal data,
+    when given the corresponding permission from the user.
+  why_used: Connected apps is an Android feature that allows your application to utilize both work and personal
+    data, when given the corresponding permission from the user.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - AIDL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: annotations/src/main/java/com/google/android/enterprise/connectedapps/annotations/AvailabilityRestrictions.java,
+    annotations/src/main/java/com/google/android/enterprise/connectedapps/annotations/Cacheable.java, annotations/src/main/java/com/google/android/enterprise/connectedapps/annotations/CrossProfile.java,
+    annotations/src/main/java/com/google/android/enterprise/connectedapps/annotations/CrossProfileCallback.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/connectedappssdk/blob/main/README.md
+  path: README.md
+  blob_sha: 2171193b2c247a7e9ec834824610b5ed9db920b8
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 75cb830fe7c73b7d2a8c97d91618a5e3e46e8ba6
+  retrieved: true
+- type: manifest
+  path: annotations/build.gradle
+  blob_sha: 50b52113e24274f0bf6dc41997ef6d8daa8645f8
+  retrieved: true
+- type: manifest
+  path: processor/build.gradle
+  blob_sha: e911f280f44f971c5454231e1c0fe3712a59f154
+  retrieved: true
+- type: manifest
+  path: sdk/build.gradle
+  blob_sha: e3b7203e5c3c82abafcac3c53ec3dbef5d055ea0
+  retrieved: true
+- type: manifest
+  path: testing/annotations/build.gradle
+  blob_sha: cc3eb365c157768462f2e9935b57a9d4dd0c267a
+  retrieved: true
+- type: manifest
+  path: testing/sdk/build.gradle
+  blob_sha: 89e80cbd65d86708b8285217ec4930bd6dfa902e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 1938490
+    AIDL: 2990
+- type: Git tree
+  status: captured
+  sha: 2d0e99be3c8ba1e93a503012128ded83fdef7c47
+  truncated: false
+- type: source_file
+  path: annotations/src/main/java/com/google/android/enterprise/connectedapps/annotations/AvailabilityRestrictions.java
+  blob_sha: 924a6ff37fa5b890d73d34004439523ba62cf37e
+  retrieved: true
+- type: source_file
+  path: annotations/src/main/java/com/google/android/enterprise/connectedapps/annotations/Cacheable.java
+  blob_sha: 672015b2d3d41fa127120eaea0dc74878f76129b
+  retrieved: true
+- type: source_file
+  path: annotations/src/main/java/com/google/android/enterprise/connectedapps/annotations/CrossProfile.java
+  blob_sha: f6a00ba0c9658e31f70d53b648454f8c520866f7
+  retrieved: true
+- type: source_file
+  path: annotations/src/main/java/com/google/android/enterprise/connectedapps/annotations/CrossProfileCallback.java
+  blob_sha: 38cc9be2e6ae7c43e9ed26f657b503f906aaac78
+  retrieved: true

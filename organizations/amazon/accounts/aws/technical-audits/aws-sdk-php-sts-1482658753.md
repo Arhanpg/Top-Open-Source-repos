@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: low
-- Generated: 2026-12-25T00:35:29+00:00
+- Generated: 2026-12-30T21:09:35+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: PHP
 - Frameworks/libraries: Unknown / not established
 - Dependency names: aws-sdk/core, smithy/auth, smithy/client, smithy/core, smithy/http, smithy/protocol, smithy/protocol-aws
 - Build/package tools: Composer manifest
@@ -45,12 +45,12 @@ No explicit limitations extracted; this does not mean none exist.
 
 ## Evidence and provenance
 
-- README: https://github.com/aws/aws-sdk-php-sts/blob/main/README.md
-- README SHA: 9228a468294f1fefecc6609ba2e572040b2ac509
+- README: not available
+- README SHA: unknown
 - Manifests: composer.json
 - Sampled source files: Endpoint/StsEndpointBytecode.php, Endpoint/StsEndpointKeyBuilder.php, Exception/ExpiredTokenException.php, Exception/ExpiredTradeInTokenException.php
 - Git tree state: captured
-- Evidence fingerprint: 9c6d3c76074310e7a797c04b62abe5f083c461ccc72a075de4ee0ace3b5cace4
+- Evidence fingerprint: a18f21f9cbd26ef3442ef5576e51a88c19c1aab06946428a5e72ad470ad43928
 
 ## Unverified / unknown
 

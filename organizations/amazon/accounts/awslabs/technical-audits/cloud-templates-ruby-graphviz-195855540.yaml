@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T21:00:35+00:00'
+evidence_fingerprint: 5a810a7cbdb474d3ad9d06adeb05ea15a4bd05e3613778ab92e230e3224428b6
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/cloud-templates-ruby-graphviz
+  repository_id: 195855540
+  url: https://github.com/awslabs/cloud-templates-ruby-graphviz
+  description: GraphViz render for cloud-templates-ruby. Generates visual representation for arbitrary model.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-09-04T14:03:42Z'
+  stars: 1
+  readme_url: https://github.com/awslabs/cloud-templates-ruby-graphviz/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 204617375174159b8c17e73a7de6629238572e0d
+  manifest_paths:
+  - Gemfile
+  source_files_inspected:
+  - lib/aws/templates/rendering/utils/svg.rb
+  - lib/aws/templates/rendering/utils/svg/artifact_view.rb
+  - lib/aws/templates/rendering/utils/svg/composite_view.rb
+  - lib/aws/templates/rendering/utils/svg/html.rb
+  repository_tree:
+    status: captured
+    sha: 6f9cc8ecd94932d98f386c1739229708e76434eb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: GraphViz render for cloud-templates-ruby. Generates visual representation for arbitrary model.
+  why_used: GraphViz render for cloud-templates-ruby. Generates visual representation for arbitrary model.
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/aws/templates/rendering/utils/svg.rb,
+    lib/aws/templates/rendering/utils/svg/artifact_view.rb, lib/aws/templates/rendering/utils/svg/composite_view.rb,
+    lib/aws/templates/rendering/utils/svg/html.rb'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/cloud-templates-ruby-graphviz/blob/master/README.md
+  path: README.md
+  blob_sha: 204617375174159b8c17e73a7de6629238572e0d
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: 851fabc21ddb79ce596b796c7ded25b2aa36edc6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 22330
+    HTML: 1957
+- type: Git tree
+  status: captured
+  sha: 6f9cc8ecd94932d98f386c1739229708e76434eb
+  truncated: false
+- type: source_file
+  path: lib/aws/templates/rendering/utils/svg.rb
+  blob_sha: 56a82ce53e12d99ae9c2c4358cb4031e34ad660c
+  retrieved: true
+- type: source_file
+  path: lib/aws/templates/rendering/utils/svg/artifact_view.rb
+  blob_sha: 785db953b348e4c4744f78ad44a4b6f4638e37d2
+  retrieved: true
+- type: source_file
+  path: lib/aws/templates/rendering/utils/svg/composite_view.rb
+  blob_sha: 27052419f7401cb69262f38fc9d00b8042d1a171
+  retrieved: true
+- type: source_file
+  path: lib/aws/templates/rendering/utils/svg/html.rb
+  blob_sha: 74869b584c0d4110d4dfac4d327ebf81a0812743
+  retrieved: true

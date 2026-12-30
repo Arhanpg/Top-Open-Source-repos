@@ -1,0 +1,73 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T21:15:18+00:00'
+evidence_fingerprint: 62f98327437cf575d0695d812aadc37b2c4420f2d93ad2234236ba172aea8cd2
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/VideoEditorialInTheCloud
+  repository_id: 206352313
+  url: https://github.com/Azure/VideoEditorialInTheCloud
+  description: 'These templates stand up Video Editorial in the Cloud on Microsoft Azure.  It is intended to give
+    an insight to the look and feel of a Cloud Video Editorial system running in Azure cloud.  '
+  default_branch: master
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-03-28T16:44:25Z'
+  stars: 7
+  readme_url: https://github.com/Azure/VideoEditorialInTheCloud/blob/master/README.md
+  readme_path: README.md
+  readme_sha: b37fbb9e94c72e44d02b4320725aab7ec8778819
+  manifest_paths: []
+  source_files_inspected:
+  - MediaComposer-BYOL/scripts/installSigniant.sh
+  repository_tree:
+    status: captured
+    sha: 49078b94499c5593242a194119e46324f3218a1e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository covers projects related to installing Avid Editorial software in Azure subscription.
+  why_used: These templates stand up Video Editorial in the Cloud on Microsoft Azure.  It is intended to give an
+    insight to the look and feel of a Cloud Video Editorial system running in Azure cloud.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - PowerShell
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: MediaComposer-BYOL/scripts/installSigniant.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/VideoEditorialInTheCloud/blob/master/README.md
+  path: README.md
+  blob_sha: b37fbb9e94c72e44d02b4320725aab7ec8778819
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 53968
+    PowerShell: 20010
+    Shell: 2376
+- type: Git tree
+  status: captured
+  sha: 49078b94499c5593242a194119e46324f3218a1e
+  truncated: false
+- type: source_file
+  path: MediaComposer-BYOL/scripts/installSigniant.sh
+  blob_sha: 377a499ed5ca177801f5ce219e359cf34e448d1c
+  retrieved: true

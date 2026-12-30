@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T20:59:18+00:00'
+evidence_fingerprint: 4c268f45f23e1ff3373f9cdac08ab6e4737ca2609fa55d574521301b51aed226
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/cloud-templates-ruby
+  repository_id: 100077042
+  url: https://github.com/awslabs/cloud-templates-ruby
+  description: MVC-based templating framework for hierarchical data structures
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-08-29T16:03:37Z'
+  stars: 13
+  readme_url: https://github.com/awslabs/cloud-templates-ruby/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 347646d1bcfe4499658d6aae4d9ba85a20926caf
+  manifest_paths:
+  - Gemfile
+  source_files_inspected:
+  - lib/aws/templates.rb
+  - lib/aws/templates/artifact.rb
+  - lib/aws/templates/basic_artifact.rb
+  - lib/aws/templates/cli.rb
+  repository_tree:
+    status: captured
+    sha: d59655e52f7073be27274032affb4e227fae7bab
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> Template your world because everything is code.'
+  why_used: MVC-based templating framework for hierarchical data structures
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/aws/templates.rb,
+    lib/aws/templates/artifact.rb, lib/aws/templates/basic_artifact.rb, lib/aws/templates/cli.rb'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/cloud-templates-ruby/blob/master/README.md
+  path: README.md
+  blob_sha: 347646d1bcfe4499658d6aae4d9ba85a20926caf
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: 851fabc21ddb79ce596b796c7ded25b2aa36edc6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 530824
+- type: Git tree
+  status: captured
+  sha: d59655e52f7073be27274032affb4e227fae7bab
+  truncated: false
+- type: source_file
+  path: lib/aws/templates.rb
+  blob_sha: 0114f57f5ac3e5245130819f17f243120f031f91
+  retrieved: true
+- type: source_file
+  path: lib/aws/templates/artifact.rb
+  blob_sha: dc2ba5f3393bf003a509fe2e5bcaed6fa80d27a7
+  retrieved: true
+- type: source_file
+  path: lib/aws/templates/basic_artifact.rb
+  blob_sha: 3e10daaf4fd4daba0bd02375e6797968efd5b5dd
+  retrieved: true
+- type: source_file
+  path: lib/aws/templates/cli.rb
+  blob_sha: c6bc4c6257b1023c56da4b2627ffecb03092d9c2
+  retrieved: true

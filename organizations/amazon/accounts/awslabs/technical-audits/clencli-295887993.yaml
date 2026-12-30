@@ -1,0 +1,256 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T20:54:19+00:00'
+evidence_fingerprint: 182556eefc0962a2e37f2faa757b4d589378b866118432921df4c1bc8e01a38b
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/clencli
+  repository_id: 295887993
+  url: https://github.com/awslabs/clencli
+  description: CLENCLI enables you to quickly and predictably create, change, and improve your cloud projects. It
+    is an open source tool that simplifies common tasks that many Cloud engineers have to perform on a daily basis
+    by creating and maintaining the code structure and its documentation always up-to-date.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-02T06:11:41Z'
+  stars: 59
+  readme_url: https://github.com/awslabs/clencli/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0964293357ecc1c8b95c5ba1705c11592b6fe37a
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - lib/make/cobra/Makefile
+  - lib/make/docker/Makefile
+  - lib/make/github/Makefile
+  - lib/make/go/Makefile
+  source_files_inspected:
+  - main.go
+  - cobra/cmd/configure.go
+  - cobra/cmd/gitignore.go
+  - cobra/cmd/init.go
+  repository_tree:
+    status: captured
+    sha: 22fe6e24e4499d6a6da606f20c8d91ea37c04ca7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A command line tool that scaffolds standardized project structures and renders project documentation
+    from YAML.
+  why_used: CLENCLI enables you to quickly and predictably create, change, and improve your cloud projects. It is
+    an open source tool that simplifies common tasks that many Cloud engineers have to perform on a daily basis
+    by creating and maintaining the code structure and its documentation always up-to-date.
+  core_features:
+  - name: Scaffold new projects in basic, cloud, cloudformation, or terraform layouts.
+    description: Scaffold new projects in basic, cloud, cloudformation, or terraform layouts.
+    evidence:
+    - README.md#Features
+  - name: Render Markdown documents from a YAML data file and a Go template.
+    description: Render Markdown documents from a YAML data file and a Go template.
+    evidence:
+    - README.md#Features
+  - name: Download .gitignore files from the gitignore.io API by type.
+    description: Download .gitignore files from the gitignore.io API by type.
+    evidence:
+    - README.md#Features
+  - name: Download photos from Unsplash to use as project artwork.
+    description: Download photos from Unsplash to use as project artwork.
+    evidence:
+    - README.md#Features
+  - name: Manage named profiles of credentials and configurations.
+    description: Manage named profiles of credentials and configurations.
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Go
+    - Go Template
+    - Makefile
+    - HCL
+    frameworks_and_libraries: []
+    dependencies:
+    - cloud.google.com/go
+    - cloud.google.com/go/storage
+    - dario.cat/mergo
+    - github.com/Masterminds/goutils
+    - github.com/Microsoft/go-winio
+    - github.com/ProtonMail/go-crypto
+    - github.com/Shopify/ejson
+    - github.com/armon/go-metrics
+    - github.com/aws/aws-sdk-go
+    - github.com/cloudflare/circl
+    - github.com/cyphar/filepath-securejoin
+    - github.com/davecgh/go-spew
+    - github.com/docker/libkv
+    - github.com/dustin/gojson
+    - github.com/emirpasic/gods
+    - github.com/fatih/color
+    - github.com/fsnotify/fsnotify
+    - github.com/go-git/gcfg
+    - github.com/go-git/go-billy/v5
+    - github.com/go-git/go-git/v5
+    - github.com/golang/groupcache
+    - github.com/golang/protobuf
+    - github.com/golang/snappy
+    - github.com/google/uuid
+    - github.com/google/wire
+    - github.com/googleapis/gax-go/v2
+    - github.com/gosimple/slug
+    - github.com/hairyhenderson/gomplate/v3
+    - github.com/hairyhenderson/toml
+    - github.com/hashicorp/consul/api
+    - github.com/hashicorp/errwrap
+    - github.com/hashicorp/go-cleanhttp
+    - github.com/hashicorp/go-hclog
+    - github.com/hashicorp/go-immutable-radix
+    - github.com/hashicorp/go-multierror
+    - github.com/hashicorp/go-retryablehttp
+    - github.com/hashicorp/go-rootcerts
+    - github.com/hashicorp/go-sockaddr
+    - github.com/hashicorp/golang-lru
+    - github.com/hashicorp/hcl
+    - github.com/hashicorp/serf
+    - github.com/hashicorp/vault/api
+    - github.com/hashicorp/vault/sdk
+    - github.com/inconshreveable/mousetrap
+    - github.com/jbenet/go-context
+    - github.com/jmespath/go-jmespath
+    - github.com/joho/godotenv
+    - github.com/jstemmer/go-junit-report
+    - github.com/kevinburke/ssh_config
+    - github.com/klauspost/cpuid/v2
+    - github.com/magiconair/properties
+    - github.com/mattn/go-colorable
+    - github.com/mattn/go-isatty
+    - github.com/mitchellh/go-homedir
+    - github.com/mitchellh/mapstructure
+    - github.com/pelletier/go-toml
+    - github.com/pierrec/lz4
+    - github.com/pjbgf/sha1cd
+    - github.com/pkg/errors
+    - github.com/pmezard/go-difflib
+    - github.com/rainycape/unidecode
+    - github.com/rs/zerolog
+    - github.com/ryanuber/go-glob
+    - github.com/sergi/go-diff
+    - github.com/sirupsen/logrus
+    - github.com/skeema/knownhosts
+    - github.com/spf13/afero
+    - github.com/spf13/cast
+    - github.com/spf13/cobra
+    - github.com/spf13/jwalterweatherman
+    - github.com/spf13/pflag
+    - github.com/spf13/viper
+    - github.com/stretchr/testify
+    - github.com/subosito/gotenv
+    - github.com/ugorji/go/codec
+    - github.com/xanzy/ssh-agent
+    - github.com/zealic/xignore
+    - go.etcd.io/bbolt
+    - go.opencensus.io
+    - gocloud.dev
+    - golang.org/x/crypto
+    - golang.org/x/lint
+    - golang.org/x/mod
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/telemetry
+    - golang.org/x/text
+    - golang.org/x/time
+    - golang.org/x/tools
+    - golang.org/x/xerrors
+    - google.golang.org/api
+    - google.golang.org/appengine
+    - google.golang.org/genproto
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - gopkg.in/ini.v1
+    - gopkg.in/square/go-jose.v2
+    - gopkg.in/warnings.v0
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.go, cobra/cmd/configure.go,
+    cobra/cmd/gitignore.go, cobra/cmd/init.go'
+  setup_and_usage:
+  - 'Installation: clencli embeds its template resources into the binary at build time using a code generation step.
+    Build it from source with the Go toolchain.'
+  - 'Installation: 1. Clone the repository.'
+  - 'Installation: git clone https://github.com/awslabs/clencli.git'
+  - 'Installation: 2. Generate the embedded resources and build the binary.'
+  - 'Installation: go build -o clencli .'
+  - 'Installation: 3. Move the binary onto your PATH.'
+  - 'Installation: sudo mv clencli /usr/local/bin/'
+  - 'Installation: You can also download a prebuilt binary for your platform from the releases page and place it
+    on your PATH.'
+  limitations:
+  - 'Security: See CONTRIBUTING.md for how to report security issues, or use the AWS vulnerability reporting page.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/clencli/blob/main/README.md
+  path: README.md
+  blob_sha: 0964293357ecc1c8b95c5ba1705c11592b6fe37a
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 656e41cbe4530ae85c4c77743d11f7cd31afa585
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 9bed89d63d0221d4ce0ea7b31cc816731aadb7ab
+  retrieved: true
+- type: manifest
+  path: lib/make/cobra/Makefile
+  blob_sha: fa3892212e6bee4d6da288f5f6f90fef2db62b77
+  retrieved: true
+- type: manifest
+  path: lib/make/docker/Makefile
+  blob_sha: 970f5b412d254c2c8857e38335917f8e62113b8d
+  retrieved: true
+- type: manifest
+  path: lib/make/github/Makefile
+  blob_sha: 1eb6c4f29f6a79d6e287be184206e99024c026b1
+  retrieved: true
+- type: manifest
+  path: lib/make/go/Makefile
+  blob_sha: 7428c4323f3f85d939f3e04bb0349f95dbe0efa1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 129033
+    Go Template: 7317
+    Makefile: 6764
+    HCL: 150
+- type: Git tree
+  status: captured
+  sha: 22fe6e24e4499d6a6da606f20c8d91ea37c04ca7
+  truncated: false
+- type: source_file
+  path: main.go
+  blob_sha: 25e3f26f9bc0407b09922f831e4545b88fb146c5
+  retrieved: true
+- type: source_file
+  path: cobra/cmd/configure.go
+  blob_sha: b55247a83b134e7c8ae244fc568c3778c1f4d9e8
+  retrieved: true
+- type: source_file
+  path: cobra/cmd/gitignore.go
+  blob_sha: 558b03746ad8a9ba95f39d92b353287f5e4cbadc
+  retrieved: true
+- type: source_file
+  path: cobra/cmd/init.go
+  blob_sha: 2537ae39efff80fdb1817f57f3b6f8f0513b7b9d
+  retrieved: true

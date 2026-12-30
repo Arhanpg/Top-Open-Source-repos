@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T20:55:59+00:00'
+evidence_fingerprint: 65a6cc0b8b69b3b9001ad13ba440b6c014a97515224565f90ff8fbb01d9aff0a
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/lstp_module
+  repository_id: 1299707602
+  url: https://github.com/NVIDIA/lstp_module
+  description: Linux driver for the Low Speed Transport protocol.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-14T10:40:32Z'
+  stars: 3
+  readme_url: https://github.com/NVIDIA/lstp_module/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a64e86bfa4534116f04c9e472442b359202727f8
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - lstp-gpio.c
+  - lstp-i2c.c
+  - lstp-ipmi-postcodes.h
+  - lstp-ipmi.c
+  repository_tree:
+    status: captured
+    sha: 148908eeca0aa67244e1e97c407cdbae9b4ccfb9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Out-of-tree Linux USB driver for Low-Speed Transport Protocol (LSTP) device. See LSTP Specification 1.0
+    for more details.
+  why_used: Linux driver for the Low Speed Transport protocol.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lstp-gpio.c, lstp-i2c.c,
+    lstp-ipmi-postcodes.h, lstp-ipmi.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/lstp_module/blob/main/README.md
+  path: README.md
+  blob_sha: a64e86bfa4534116f04c9e472442b359202727f8
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 849c564b77c355f3445f13b6401ae5bda761e3c6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 257308
+    Makefile: 3634
+- type: Git tree
+  status: captured
+  sha: 148908eeca0aa67244e1e97c407cdbae9b4ccfb9
+  truncated: false
+- type: source_file
+  path: lstp-gpio.c
+  blob_sha: 8aa6b5f65f009bd66d38a459c5a3783e5acadf3e
+  retrieved: true
+- type: source_file
+  path: lstp-i2c.c
+  blob_sha: 7951461b736db2621b2dc57337d4857317f8c4bc
+  retrieved: true
+- type: source_file
+  path: lstp-ipmi-postcodes.h
+  blob_sha: 1bb52f0d283c65952faaebb4c638e776e166dcff
+  retrieved: true
+- type: source_file
+  path: lstp-ipmi.c
+  blob_sha: b8fe41644d392892c6802291ab0b99a984804ea3
+  retrieved: true

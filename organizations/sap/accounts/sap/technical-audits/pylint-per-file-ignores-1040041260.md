@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T23:21:41+00:00
+- Generated: 2026-12-30T21:02:32+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: pyl
 - Manifests: pyproject.toml, test/test_config_parsing/test_config_pyproject_toml/pyproject.toml, test/test_config_parsing/test_without_per_file_ignores/pyproject.toml, test/test_plugin/test_multi_job/pyproject.toml, test/test_plugin/test_no_config/pyproject.toml, test/test_plugin/test_with_pyproject_toml/pyproject.toml
 - Sampled source files: pylint_per_file_ignores/__init__.py, pylint_per_file_ignores/_plugin.py
 - Git tree state: captured
-- Evidence fingerprint: 87e66d9ec0934ac4942253fee3fb4c1b7b6997866ff262d1d63c698d5be9c1c6
+- Evidence fingerprint: b01f6769a7c09ccdbb504c30b087cc0eca2c7edcab9a9ca4a66205318849b94c
 
 ## Unverified / unknown
 

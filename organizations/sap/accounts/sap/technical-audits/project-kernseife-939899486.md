@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T00:36:53+00:00
+- Generated: 2026-12-30T20:54:55+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: btp/package.json, btp/db/package.json, btp/app/analyze-overview/package.json, btp/app/analyze-score/package.json, btp/app/configure-setting/package.json, btp/app/manage-classification/package.json
 - Sampled source files: btp/srv/lib/middleware/index.ts, btp/srv/server.ts, btp/app/analyze-overview/webapp/Component.js, btp/app/analyze-score/webapp/Component.js
 - Git tree state: captured
-- Evidence fingerprint: ef6d5363e478e78eac31c169c07c6c82a91c4b7db385f1ecdce250c1e69bd133
+- Evidence fingerprint: 1e6a595e89d3a134533d65125b326abeda1a108928f61f12f1200af55d934259
 
 ## Unverified / unknown
 

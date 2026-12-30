@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-30T10:05:15+00:00
+Updated: 2026-12-30T21:18:34+00:00
 
 ## Status counts
 
-- evidence_only: 634
+- evidence_only: 654
 
 ## Repository dossiers
 
@@ -562,7 +562,27 @@ Updated: 2026-12-30T10:05:15+00:00
 | amazon-eks-litmus-chaos-630943044 | evidence_only | [amazon-eks-litmus-chaos-630943044.md](amazon-eks-litmus-chaos-630943044.md) | [amazon-eks-litmus-chaos-630943044.yaml](amazon-eks-litmus-chaos-630943044.yaml) |
 | amazon-eks-machine-learning-with-terraform-and-kubeflow-163337511 | evidence_only | [amazon-eks-machine-learning-with-terraform-and-kubeflow-163337511.md](amazon-eks-machine-learning-with-terraform-and-kubeflow-163337511.md) | [amazon-eks-machine-learning-with-terraform-and-kubeflow-163337511.yaml](amazon-eks-machine-learning-with-terraform-and-kubeflow-163337511.yaml) |
 | amazon-eks-multi-cluster-workshop-359883127 | evidence_only | [amazon-eks-multi-cluster-workshop-359883127.md](amazon-eks-multi-cluster-workshop-359883127.md) | [amazon-eks-multi-cluster-workshop-359883127.yaml](amazon-eks-multi-cluster-workshop-359883127.yaml) |
+| amazon-eks-multitenancy-with-loft-virtualcluster-787383346 | evidence_only | [amazon-eks-multitenancy-with-loft-virtualcluster-787383346.md](amazon-eks-multitenancy-with-loft-virtualcluster-787383346.md) | [amazon-eks-multitenancy-with-loft-virtualcluster-787383346.yaml](amazon-eks-multitenancy-with-loft-virtualcluster-787383346.yaml) |
+| amazon-eks-node-express-sample-438923954 | evidence_only | [amazon-eks-node-express-sample-438923954.md](amazon-eks-node-express-sample-438923954.md) | [amazon-eks-node-express-sample-438923954.yaml](amazon-eks-node-express-sample-438923954.yaml) |
+| amazon-eks-observability-demo-360066696 | evidence_only | [amazon-eks-observability-demo-360066696.md](amazon-eks-observability-demo-360066696.md) | [amazon-eks-observability-demo-360066696.yaml](amazon-eks-observability-demo-360066696.yaml) |
+| amazon-eks-pod-identity-demo-730300222 | evidence_only | [amazon-eks-pod-identity-demo-730300222.md](amazon-eks-pod-identity-demo-730300222.md) | [amazon-eks-pod-identity-demo-730300222.yaml](amazon-eks-pod-identity-demo-730300222.yaml) |
 | amazon-eks-pod-logs-to-cloudtrail-lake-801303781 | evidence_only | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md) | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml) |
+| amazon-eks-refarch-cloudformation-194744087 | evidence_only | [amazon-eks-refarch-cloudformation-194744087.md](amazon-eks-refarch-cloudformation-194744087.md) | [amazon-eks-refarch-cloudformation-194744087.yaml](amazon-eks-refarch-cloudformation-194744087.yaml) |
+| amazon-eks-running-webassembly-781086150 | evidence_only | [amazon-eks-running-webassembly-781086150.md](amazon-eks-running-webassembly-781086150.md) | [amazon-eks-running-webassembly-781086150.yaml](amazon-eks-running-webassembly-781086150.yaml) |
+| amazon-eks-saga-choreography-348242252 | evidence_only | [amazon-eks-saga-choreography-348242252.md](amazon-eks-saga-choreography-348242252.md) | [amazon-eks-saga-choreography-348242252.yaml](amazon-eks-saga-choreography-348242252.yaml) |
+| amazon-eks-saga-choreography-audit-334587267 | evidence_only | [amazon-eks-saga-choreography-audit-334587267.md](amazon-eks-saga-choreography-audit-334587267.md) | [amazon-eks-saga-choreography-audit-334587267.yaml](amazon-eks-saga-choreography-audit-334587267.yaml) |
+| amazon-eks-saga-choreography-aws-334586753 | evidence_only | [amazon-eks-saga-choreography-aws-334586753.md](amazon-eks-saga-choreography-aws-334586753.md) | [amazon-eks-saga-choreography-aws-334586753.yaml](amazon-eks-saga-choreography-aws-334586753.yaml) |
+| amazon-eks-saga-choreography-cluster-334586456 | evidence_only | [amazon-eks-saga-choreography-cluster-334586456.md](amazon-eks-saga-choreography-cluster-334586456.md) | [amazon-eks-saga-choreography-cluster-334586456.yaml](amazon-eks-saga-choreography-cluster-334586456.yaml) |
+| amazon-eks-saga-choreography-db-334586247 | evidence_only | [amazon-eks-saga-choreography-db-334586247.md](amazon-eks-saga-choreography-db-334586247.md) | [amazon-eks-saga-choreography-db-334586247.yaml](amazon-eks-saga-choreography-db-334586247.yaml) |
+| amazon-eks-saga-choreography-inventory-334585772 | evidence_only | [amazon-eks-saga-choreography-inventory-334585772.md](amazon-eks-saga-choreography-inventory-334585772.md) | [amazon-eks-saga-choreography-inventory-334585772.yaml](amazon-eks-saga-choreography-inventory-334585772.yaml) |
+| amazon-eks-saga-choreography-orders-334584931 | evidence_only | [amazon-eks-saga-choreography-orders-334584931.md](amazon-eks-saga-choreography-orders-334584931.md) | [amazon-eks-saga-choreography-orders-334584931.yaml](amazon-eks-saga-choreography-orders-334584931.yaml) |
+| amazon-eks-saga-choreography-orders-rb-334584616 | evidence_only | [amazon-eks-saga-choreography-orders-rb-334584616.md](amazon-eks-saga-choreography-orders-rb-334584616.md) | [amazon-eks-saga-choreography-orders-rb-334584616.yaml](amazon-eks-saga-choreography-orders-rb-334584616.yaml) |
+| amazon-eks-saga-choreography-trail-334584350 | evidence_only | [amazon-eks-saga-choreography-trail-334584350.md](amazon-eks-saga-choreography-trail-334584350.md) | [amazon-eks-saga-choreography-trail-334584350.yaml](amazon-eks-saga-choreography-trail-334584350.yaml) |
+| amazon-eks-saga-orchestration-348241851 | evidence_only | [amazon-eks-saga-orchestration-348241851.md](amazon-eks-saga-orchestration-348241851.md) | [amazon-eks-saga-orchestration-348241851.yaml](amazon-eks-saga-orchestration-348241851.yaml) |
+| amazon-eks-saga-orchestration-audit-334564825 | evidence_only | [amazon-eks-saga-orchestration-audit-334564825.md](amazon-eks-saga-orchestration-audit-334564825.md) | [amazon-eks-saga-orchestration-audit-334564825.yaml](amazon-eks-saga-orchestration-audit-334564825.yaml) |
+| amazon-eks-saga-orchestration-aws-334562162 | evidence_only | [amazon-eks-saga-orchestration-aws-334562162.md](amazon-eks-saga-orchestration-aws-334562162.md) | [amazon-eks-saga-orchestration-aws-334562162.yaml](amazon-eks-saga-orchestration-aws-334562162.yaml) |
+| amazon-eks-saga-orchestration-cluster-334562375 | evidence_only | [amazon-eks-saga-orchestration-cluster-334562375.md](amazon-eks-saga-orchestration-cluster-334562375.md) | [amazon-eks-saga-orchestration-cluster-334562375.yaml](amazon-eks-saga-orchestration-cluster-334562375.yaml) |
+| amazon-eks-saga-orchestration-db-334563412 | evidence_only | [amazon-eks-saga-orchestration-db-334563412.md](amazon-eks-saga-orchestration-db-334563412.md) | [amazon-eks-saga-orchestration-db-334563412.yaml](amazon-eks-saga-orchestration-db-334563412.yaml) |
 | amazon-prometheus-bedrock-agent-example-842113150 | evidence_only | [amazon-prometheus-bedrock-agent-example-842113150.md](amazon-prometheus-bedrock-agent-example-842113150.md) | [amazon-prometheus-bedrock-agent-example-842113150.yaml](amazon-prometheus-bedrock-agent-example-842113150.yaml) |
 | amazon-s3-cache-with-amazon-elasticache-redis-175710154 | evidence_only | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.md](amazon-s3-cache-with-amazon-elasticache-redis-175710154.md) | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml](amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml) |
 | amlas-sample-ml-engineering-agent-swarm-1372116853 | evidence_only | [amlas-sample-ml-engineering-agent-swarm-1372116853.md](amlas-sample-ml-engineering-agent-swarm-1372116853.md) | [amlas-sample-ml-engineering-agent-swarm-1372116853.yaml](amlas-sample-ml-engineering-agent-swarm-1372116853.yaml) |

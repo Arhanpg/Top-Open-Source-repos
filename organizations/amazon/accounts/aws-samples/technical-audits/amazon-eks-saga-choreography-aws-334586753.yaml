@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T21:03:03+00:00'
+evidence_fingerprint: b86870bcc67b0569f666c06a2516cf134919f8540f4b724bda54489bf4998cae
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-eks-saga-choreography-aws
+  repository_id: 334586753
+  url: https://github.com/aws-samples/amazon-eks-saga-choreography-aws
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-04-14T07:02:49Z'
+  stars: 1
+  readme_url: https://github.com/aws-samples/amazon-eks-saga-choreography-aws/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5adbb267947f057484fb5d2bddad453546cd52f7
+  manifest_paths: []
+  source_files_inspected:
+  - scripts/choreography.sh
+  - scripts/ciam.sh
+  - scripts/cleanup.sh
+  - scripts/ecr.sh
+  repository_tree:
+    status: captured
+    sha: 557c01078e92ad1f0f02c236395a1924d5aa9771
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '// Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved. // SPDX-License-Identifier: CC-BY-SA-4.0'
+  why_used: '// Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved. // SPDX-License-Identifier: CC-BY-SA-4.0'
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/choreography.sh,
+    scripts/ciam.sh, scripts/cleanup.sh, scripts/ecr.sh'
+  setup_and_usage:
+  - 'Usage: > The following links also carry instructions for _both_ installation and clean-up.'
+  - 'Usage: 1. SNS and SQS - to create SNS topic and subscriptions into SQS queues.'
+  - 'Usage: 2. IAM - to set-up IAM policies for SNS and RDS.'
+  - 'Usage: 3. ECR - to set-up Amazon ECR repositories.'
+  - 'Usage: 4. Images - to build and push images to ECR repositories.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-eks-saga-choreography-aws/blob/main/README.md
+  path: README.md
+  blob_sha: 5adbb267947f057484fb5d2bddad453546cd52f7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 11194
+- type: Git tree
+  status: captured
+  sha: 557c01078e92ad1f0f02c236395a1924d5aa9771
+  truncated: false
+- type: source_file
+  path: scripts/choreography.sh
+  blob_sha: f898b6ac66e8de4ab5daa268cec561dee365185b
+  retrieved: true
+- type: source_file
+  path: scripts/ciam.sh
+  blob_sha: adc420ded91eff886fa85bbf7791f8b2d442bfde
+  retrieved: true
+- type: source_file
+  path: scripts/cleanup.sh
+  blob_sha: 9cb20fa0d37abb03956a3b1a92257c4862adeff5
+  retrieved: true
+- type: source_file
+  path: scripts/ecr.sh
+  blob_sha: 9f9a82ca8ead62cf68375afc2d33cbcab4d31c1e
+  retrieved: true

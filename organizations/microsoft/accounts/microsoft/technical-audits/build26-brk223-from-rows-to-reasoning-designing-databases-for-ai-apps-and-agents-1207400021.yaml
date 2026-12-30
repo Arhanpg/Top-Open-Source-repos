@@ -1,0 +1,168 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T20:55:47+00:00'
+evidence_fingerprint: 3c6ea1b35492d2d53f5f9127842f0b5c132aeea1602bb7696fe970855ced5cbf
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Build26-BRK223-from-rows-to-reasoning-designing-databases-for-ai-apps-and-agents
+  repository_id: 1207400021
+  url: https://github.com/microsoft/Build26-BRK223-from-rows-to-reasoning-designing-databases-for-ai-apps-and-agents
+  description: Demo-rich session resources covering SQL Database, Azure Cosmos DB, and Azure HorizonDB innovations
+    for building AI apps that reason over operational data. From Microsoft Build 2026.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-19T20:48:42Z'
+  stars: 15
+  readme_url: https://github.com/microsoft/Build26-BRK223-from-rows-to-reasoning-designing-databases-for-ai-apps-and-agents/blob/main/README.md
+  readme_path: README.md
+  readme_sha: dd5cad9439bd25943676b9fd219596176c68766c
+  manifest_paths:
+  - src/cosmosdb/Customer_Success_Agent/Makefile
+  - src/horizondb/zava-designer-agent-ui-demo/package.json
+  - src/cosmosdb/Customer_Success_Agent/backend/requirements.txt
+  - src/cosmosdb/Customer_Success_Agent/frontend/package.json
+  - src/sql/azure/hosting/dab/Dockerfile
+  source_files_inspected:
+  - src/cosmosdb/Customer_Success_Agent/app.py
+  - src/cosmosdb/Customer_Success_Agent/backend/app.py
+  - src/horizondb/zava-designer-agent-ui-demo/server.js
+  - src/cosmosdb/Customer_Success_Agent/backend/memory_service.py
+  repository_tree:
+    status: captured
+    sha: a826a916c852939d633214a95275022bed8f1af7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AI applications and agents require data platforms designed for reasoning, not just transactions. Traditional
+    architectures force developers to stitch data systems together, adding latency and complexity. In this demo-rich
+    session, we'll show the latest innovations in **SQL Database** and **Azure Cosmos DB**, then build an app on
+    **Azure HorizonDB**, Azure's new cloud-native PostgreSQL service, to show how AI apps built directly in the
+    database simplify design and enable reasoning over operational data.
+  why_used: Demo-rich session resources covering SQL Database, Azure Cosmos DB, and Azure HorizonDB innovations
+    for building AI apps that reason over operational data. From Microsoft Build 2026.
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    - TSQL
+    - JavaScript
+    - CSS
+    - PLpgSQL
+    - Python
+    - HTML
+    - Bicep
+    - Shell
+    - C#
+    - Dockerfile
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@vitejs/plugin-react'
+    - concurrently
+    - cors
+    - dotenv
+    - express
+    - fastapi
+    - lucide-react
+    - pg
+    - python-dotenv
+    - react
+    - react-dom
+    - react-markdown
+    - remark-gfm
+    - uvicorn
+    - vite
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/cosmosdb/Customer_Success_Agent/app.py,
+    src/cosmosdb/Customer_Success_Agent/backend/app.py, src/horizondb/zava-designer-agent-ui-demo/server.js, src/cosmosdb/Customer_Success_Agent/backend/memory_service.py'
+  setup_and_usage:
+  - '🏫 Getting started in a guided session: To follow along in the room:'
+  - '🏫 Getting started in a guided session: - Watch the SQL demo land its data-platform features against the overarching
+    story (operational data → grounding → agent reasoning).'
+  - '🏫 Getting started in a guided session: - Compare how Cosmos DB and HorizonDB pick up the same story with different
+    data platform patterns.'
+  - '🏫 Getting started in a guided session: - Grab the QR code on the closing slide to clone this repo and try the
+    SQL demo at home today.'
+  - '🏠 Getting started in your own environment: If you''re following at your own pace, each demo has its own quick-start:'
+  - '🏠 Getting started in your own environment: - **SQL:** src/sql/README.md — Windows 11 + Docker Desktop + .NET
+    10 + PowerShell 7. Cold build ~12–15 min.'
+  - '🏠 Getting started in your own environment: - **Cosmos DB:** src/cosmosdb/README.md - Azure Cosmos DB for NoSQL
+    + Micrsoft Foundry + Azure Durable Functions (optional).'
+  - '🏠 Getting started in your own environment: - **HorizonDB:** src/horizondb/README.md — Azure HorizonDB + Node.js
+    18+ + product data loaded, then follow Quick Start to run the Zava Designer Agent.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Build26-BRK223-from-rows-to-reasoning-designing-databases-for-ai-apps-and-agents/blob/main/README.md
+  path: README.md
+  blob_sha: dd5cad9439bd25943676b9fd219596176c68766c
+  retrieved: true
+- type: manifest
+  path: src/cosmosdb/Customer_Success_Agent/Makefile
+  blob_sha: 1213bd45641134fa94fd1bc1fbe5f1a648fbdc0a
+  retrieved: true
+- type: manifest
+  path: src/horizondb/zava-designer-agent-ui-demo/package.json
+  blob_sha: 300e898b048f74be17f0b587e1e6f7ee43e5d281
+  retrieved: true
+- type: manifest
+  path: src/cosmosdb/Customer_Success_Agent/backend/requirements.txt
+  blob_sha: 1e96c318467e1930f643208209ee3f17fbd2e369
+  retrieved: true
+- type: manifest
+  path: src/cosmosdb/Customer_Success_Agent/frontend/package.json
+  blob_sha: c189e4c2bfb9d3e21f92c6e60b15a78b62d79c5f
+  retrieved: true
+- type: manifest
+  path: src/sql/azure/hosting/dab/Dockerfile
+  blob_sha: 62d2e0155bc02ccc6790cd7c294fbb96b87803be
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 182656
+    TSQL: 167504
+    JavaScript: 106947
+    CSS: 78177
+    PLpgSQL: 47445
+    Python: 40731
+    HTML: 27764
+    Bicep: 23905
+    Shell: 4593
+    C#: 4342
+    Dockerfile: 719
+    Makefile: 646
+- type: Git tree
+  status: captured
+  sha: a826a916c852939d633214a95275022bed8f1af7
+  truncated: false
+- type: source_file
+  path: src/cosmosdb/Customer_Success_Agent/app.py
+  blob_sha: 5e18c7df8575896ea35743b5b46ea0fadb8a79bd
+  retrieved: true
+- type: source_file
+  path: src/cosmosdb/Customer_Success_Agent/backend/app.py
+  blob_sha: c4a42152747759592ec8429d9352cb7ae646b476
+  retrieved: true
+- type: source_file
+  path: src/horizondb/zava-designer-agent-ui-demo/server.js
+  blob_sha: 80b7cb82250886bff84dbc41b69b8a2dcd102fbd
+  retrieved: true
+- type: source_file
+  path: src/cosmosdb/Customer_Success_Agent/backend/memory_service.py
+  blob_sha: 268ddc6cdfd26ccfe9d03e83e6aca70875324c6d
+  retrieved: true

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-24T20:21:15+00:00'
-evidence_fingerprint: a89a23ef98948de0c145cb67b54a694516ecc161fd2d9b21511fd66482602415
+generated_at: '2026-12-30T20:55:15+00:00'
+evidence_fingerprint: ed5c9d4b2b3356673e24b0028b5768525c2e39b121ee63491809be2f248ae734
 repository_metadata:
   company: Amazon
   account: aws
@@ -10,15 +10,15 @@ repository_metadata:
   url: https://github.com/aws/aws-sdk-php-core
   description: 'Read Only sub-split: AWS SDK for PHP core runtime.'
   default_branch: main
-  license_spdx: null
+  license_spdx: Apache-2.0
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-03T20:38:30Z'
+  pushed_at: '2026-12-22T22:57:28Z'
   stars: 0
-  readme_url: https://github.com/aws/aws-sdk-php-core/blob/main/README.md
-  readme_path: README.md
-  readme_sha: 45d5c036e73c905b75fba4f7668130940a8b0b06
+  readme_url: null
+  readme_path: null
+  readme_sha: null
   manifest_paths:
   - composer.json
   source_files_inspected:
@@ -36,7 +36,8 @@ analysis:
   why_used: 'Read Only sub-split: AWS SDK for PHP core runtime.'
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - PHP
     frameworks_and_libraries: []
     dependencies:
     - smithy/auth
@@ -62,16 +63,17 @@ analysis:
   confidence: low
 evidence_sources:
 - type: README
-  url: https://github.com/aws/aws-sdk-php-core/blob/main/README.md
-  path: README.md
-  blob_sha: 45d5c036e73c905b75fba4f7668130940a8b0b06
+  url: null
+  path: null
+  blob_sha: null
   retrieved: false
 - type: manifest
   path: composer.json
   blob_sha: 4176e58af3e63f324315139836cb5bc25e8295a3
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    PHP: 327396
 - type: Git tree
   status: captured
   sha: d7c324aa94194834aa9c3aa126f8df67f2d8fffe

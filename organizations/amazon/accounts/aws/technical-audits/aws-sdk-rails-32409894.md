@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-25T00:42:49+00:00
+- Generated: 2026-12-30T21:12:15+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Gemfile, sample-app/Dockerfile, sample-app/Gemfile
 - Sampled source files: lib/aws-sdk-rails.rb, lib/aws/rails/middleware/elastic_beanstalk_sqsd.rb, lib/aws/rails/middleware/elastic_beanstalk_sqsd/configuration.rb, lib/aws/rails/notifications.rb
 - Git tree state: captured
-- Evidence fingerprint: 444d5ac9de55c77eda67fc09a2fa79e4d7afd49b74ec3a47c8ddb114b0192da6
+- Evidence fingerprint: 4ecf8ed9ac67b59c7b83ca5df7a9609349716a51bec8c0e051062bda68d305ff
 
 ## Unverified / unknown
 

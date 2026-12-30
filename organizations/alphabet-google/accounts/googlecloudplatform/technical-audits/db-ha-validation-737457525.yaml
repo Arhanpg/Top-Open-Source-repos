@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T20:53:54+00:00'
+evidence_fingerprint: 7308a592e2a72278278418ee62012a7b9d80b02007c57a5bcec067fe5ff90d77
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/db-ha-validation
+  repository_id: 737457525
+  url: https://github.com/GoogleCloudPlatform/db-ha-validation
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-02-09T23:56:30Z'
+  stars: 2
+  readme_url: https://github.com/GoogleCloudPlatform/db-ha-validation/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9b930084514c1985c9a70c22ce176c8de9998b3e
+  manifest_paths: []
+  source_files_inspected:
+  - ha_scenarios/main.py
+  - ha_scenarios/src/common/cm1_json_file_flag.py
+  - ha_scenarios/src/common/cm2_parse_resultsxml.py
+  - ha_scenarios/src/common/cm3_logging.py
+  repository_tree:
+    status: captured
+    sha: 4338cda7693949e26da6b6b01b8bcb9ffa5aaa52
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The utilities presented with this GitHub repository will help to simulate various failure scenarios on
+    a Oracle Real Application Cluster (RAC) configuration and to observe the dip in throughput as seen from an Oracle
+    workload's standpoint before, during and after a failure scenario.
+  why_used: The utilities presented with this GitHub repository will help to simulate various failure scenarios
+    on a Oracle Real Application Cluster (RAC) configuration and to observe the dip in throughput as seen from an
+    Oracle workload's standpoint before, during and after a failure scenario.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ha_scenarios/main.py,
+    ha_scenarios/src/common/cm1_json_file_flag.py, ha_scenarios/src/common/cm2_parse_resultsxml.py, ha_scenarios/src/common/cm3_logging.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/db-ha-validation/blob/main/README.md
+  path: README.md
+  blob_sha: 9b930084514c1985c9a70c22ce176c8de9998b3e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 95002
+- type: Git tree
+  status: captured
+  sha: 4338cda7693949e26da6b6b01b8bcb9ffa5aaa52
+  truncated: false
+- type: source_file
+  path: ha_scenarios/main.py
+  blob_sha: 03c3c5d381d4e601b822d4ba9e8974d3a167d1b6
+  retrieved: true
+- type: source_file
+  path: ha_scenarios/src/common/cm1_json_file_flag.py
+  blob_sha: 688c4e524c9a70eb34dff7af4623cd943050aaeb
+  retrieved: true
+- type: source_file
+  path: ha_scenarios/src/common/cm2_parse_resultsxml.py
+  blob_sha: a862368c553a974ef9a6d35180415cfbac9a8624
+  retrieved: true
+- type: source_file
+  path: ha_scenarios/src/common/cm3_logging.py
+  blob_sha: bd9c4db9d4080cfb1b74b95c7474881e0d3abd84
+  retrieved: true

@@ -1,0 +1,224 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T21:05:03+00:00'
+evidence_fingerprint: 9bea03581a4af76110fb62f18a4e604109e7df297a76ced9914a90818662d499
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/media-function-operator-kit
+  repository_id: 1257950667
+  url: https://github.com/NVIDIA/media-function-operator-kit
+  description: Media Function Operator Kit
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-16T04:49:07Z'
+  stars: 7
+  readme_url: https://github.com/NVIDIA/media-function-operator-kit/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 917afdd17375b48939eaa1ff7e3f08c83bdec0e9
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - examples/reference-operator/Dockerfile
+  - examples/reference-operator/Makefile
+  source_files_inspected:
+  - api/v1alpha1/package.go
+  - api/v1alpha1/types.go
+  - api/v1alpha1/types_test.go
+  - api/v1alpha1/zz_generated.deepcopy.go
+  repository_tree:
+    status: captured
+    sha: 549f7c4f8d22f6ec8ab2340a78c675578f025fb5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved. SPDX-License-Identifier:
+    Apache-2.0 -->'
+  why_used: Media Function Operator Kit
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Python
+    - Shell
+    - Makefile
+    - Go Template
+    frameworks_and_libraries: []
+    dependencies:
+    - cel.dev/expr
+    - github.com/antlr4-go/antlr/v4
+    - github.com/beorn7/perks
+    - github.com/blang/semver/v4
+    - github.com/cenkalti/backoff/v5
+    - github.com/cespare/xxhash/v2
+    - github.com/davecgh/go-spew
+    - github.com/emicklei/go-restful/v3
+    - github.com/evanphx/json-patch/v5
+    - github.com/felixge/httpsnoop
+    - github.com/fsnotify/fsnotify
+    - github.com/fxamacker/cbor/v2
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/go-logr/zapr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/go-openapi/swag/cmdutils
+    - github.com/go-openapi/swag/conv
+    - github.com/go-openapi/swag/fileutils
+    - github.com/go-openapi/swag/jsonutils
+    - github.com/go-openapi/swag/loading
+    - github.com/go-openapi/swag/mangling
+    - github.com/go-openapi/swag/netutils
+    - github.com/go-openapi/swag/pools
+    - github.com/go-openapi/swag/stringutils
+    - github.com/go-openapi/swag/typeutils
+    - github.com/go-openapi/swag/yamlutils
+    - github.com/go-task/slim-sprig/v3
+    - github.com/gogo/protobuf
+    - github.com/google/btree
+    - github.com/google/cel-go
+    - github.com/google/gnostic-models
+    - github.com/google/go-cmp
+    - github.com/google/pprof
+    - github.com/google/uuid
+    - github.com/grpc-ecosystem/grpc-gateway/v2
+    - github.com/inconshreveable/mousetrap
+    - github.com/json-iterator/go
+    - github.com/klauspost/compress
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/munnerz/goautoneg
+    - github.com/onsi/ginkgo/v2
+    - github.com/onsi/gomega
+    - github.com/pion/randutil
+    - github.com/pion/sdp/v3
+    - github.com/pkg/errors
+    - github.com/pmezard/go-difflib
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/stoewer/go-strcase
+    - github.com/x448/float16
+    - go.opentelemetry.io/auto/sdk
+    - go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/exporters/otlp/otlptrace
+    - go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/sdk
+    - go.opentelemetry.io/otel/trace
+    - go.opentelemetry.io/proto/otlp
+    - go.uber.org/multierr
+    - go.uber.org/zap
+    - go.yaml.in/yaml/v2
+    - go.yaml.in/yaml/v3
+    - golang.org/x/exp
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    - golang.org/x/tools
+    - gomodules.xyz/jsonpatch/v2
+    - google.golang.org/genproto/googleapis/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - gopkg.in/evanphx/json-patch.v4
+    - gopkg.in/inf.v0
+    - gopkg.in/yaml.v3
+    - k8s.io/api
+    - k8s.io/apiextensions-apiserver
+    - k8s.io/apimachinery
+    - k8s.io/apiserver
+    - k8s.io/client-go
+    - k8s.io/component-base
+    - k8s.io/klog/v2
+    - k8s.io/kube-openapi
+    - k8s.io/utils
+    - sigs.k8s.io/apiserver-network-proxy/konnectivity-client
+    - sigs.k8s.io/controller-runtime
+    - sigs.k8s.io/json
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: api/v1alpha1/package.go,
+    api/v1alpha1/types.go, api/v1alpha1/types_test.go, api/v1alpha1/zz_generated.deepcopy.go'
+  setup_and_usage:
+  - 'Getting Started: docs/getting-started.md covers the main workflows:'
+  - 'Getting Started: - Create another operator that imports the shared kit API.'
+  - 'Getting Started: - Work on the included example operator.'
+  - 'Getting Started: - Apply the included samples in config/samples.'
+  - 'Getting Started: Implementation review is mostly in api/v1alpha1 for reusable kit API types'
+  - 'Getting Started: and examples/reference-operator for the example operator, manifests, charts,'
+  - 'Getting Started: and samples. The example operator has its own Operator SDK project metadata and'
+  - 'Getting Started: Makefile; the root Makefile delegates to it and adds shared API generation.'
+  limitations:
+  - 'Security: Do not file public issues for security reports. Use NVIDIA''s vulnerability'
+  - 'Security: disclosure process in SECURITY.md for security issues.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/media-function-operator-kit/blob/main/README.md
+  path: README.md
+  blob_sha: 917afdd17375b48939eaa1ff7e3f08c83bdec0e9
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: a9a1f312cfa3ec3aeb3c3bc4aec8e2a30a50237a
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 8bd649f51086297e6fa6f02cea306ec590071607
+  retrieved: true
+- type: manifest
+  path: examples/reference-operator/Dockerfile
+  blob_sha: f9cd336b9c268af677bd78f92dcb25de090b65c6
+  retrieved: true
+- type: manifest
+  path: examples/reference-operator/Makefile
+  blob_sha: 3fb75f54ae93261d281a5b7c40597d0d890d1bd2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 35011
+    Python: 21260
+    Shell: 4361
+    Makefile: 3836
+    Go Template: 459
+- type: Git tree
+  status: captured
+  sha: 549f7c4f8d22f6ec8ab2340a78c675578f025fb5
+  truncated: false
+- type: source_file
+  path: api/v1alpha1/package.go
+  blob_sha: 8e0a0e5eaccdd730d557e1d7ecf1497e1a319e73
+  retrieved: true
+- type: source_file
+  path: api/v1alpha1/types.go
+  blob_sha: b4a5d4c21d12a60a776ae7d546fda4aa256f27e0
+  retrieved: true
+- type: source_file
+  path: api/v1alpha1/types_test.go
+  blob_sha: fe61e96ec77a753d9cd4c8eb5f6da519979bce15
+  retrieved: true
+- type: source_file
+  path: api/v1alpha1/zz_generated.deepcopy.go
+  blob_sha: 8a903550af09945d6d44b3f59106f2cae595f617
+  retrieved: true

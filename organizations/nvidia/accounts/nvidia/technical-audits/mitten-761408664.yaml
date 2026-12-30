@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T21:15:43+00:00'
+evidence_fingerprint: 627798943b173d39ac94e7f094672bb8d11b780167b07f1254bb0e39adc384fb
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/mitten
+  repository_id: 761408664
+  url: https://github.com/NVIDIA/mitten
+  description: Mitten is NVIDIA's framework for our MLPerf Inference code submissions.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-25T21:46:57Z'
+  stars: 10
+  readme_url: https://github.com/NVIDIA/mitten/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 25756a5cff8644808d09098dc03795e603a8f5e2
+  manifest_paths:
+  - Makefile
+  - pyproject.toml
+  - setup.py
+  source_files_inspected:
+  - src/nvmitten/__init__.py
+  - src/nvmitten/aliased_name.py
+  - src/nvmitten/codestrings.py
+  - src/nvmitten/configurator/__init__.py
+  repository_tree:
+    status: captured
+    sha: 6351cdefb582fa5a9d6f2a50c3f45ebbc12e8cee
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**M**LPerf **I**nference **T**es**t** B**en**ch, or Mitten, is a framework by NVIDIA to run the [MLPerf
+    Inference benchmark](https://github.com/mlcommons/inference).'
+  why_used: Mitten is NVIDIA's framework for our MLPerf Inference code submissions.
+  core_features:
+  - name: System Detection
+    description: System Detection
+    evidence:
+    - README.md#Features
+  - name: Benchmark Configuration
+    description: Benchmark Configuration
+    evidence:
+    - README.md#Features
+  - name: SUT Harnesses running as a separate executable
+    description: SUT Harnesses running as a separate executable
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Python
+    - Makefile
+    - C++
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/nvmitten/__init__.py,
+    src/nvmitten/aliased_name.py, src/nvmitten/codestrings.py, src/nvmitten/configurator/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/mitten/blob/main/README.md
+  path: README.md
+  blob_sha: 25756a5cff8644808d09098dc03795e603a8f5e2
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 6c4681bea54b94e343030474f7c3875da0a63fa5
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 9aa5ba97014199169a57f923170b40e2912ef8b4
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: a2a35c74b32fbf43d3cf5ca55a4b23c298244e36
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 311097
+    Makefile: 2535
+    C++: 279
+- type: Git tree
+  status: captured
+  sha: 6351cdefb582fa5a9d6f2a50c3f45ebbc12e8cee
+  truncated: false
+- type: source_file
+  path: src/nvmitten/__init__.py
+  blob_sha: 0640ab807ef99a3173f72491385adfc989fa4182
+  retrieved: true
+- type: source_file
+  path: src/nvmitten/aliased_name.py
+  blob_sha: d46356a3e44c2d07237810ffcf1b83e7589632b5
+  retrieved: true
+- type: source_file
+  path: src/nvmitten/codestrings.py
+  blob_sha: dfc8d6ea868c2d23ed4f03da2c22a7cee2293364
+  retrieved: true
+- type: source_file
+  path: src/nvmitten/configurator/__init__.py
+  blob_sha: c7421f0c8dcc4938608e58e54c0bb785275d8d3b
+  retrieved: true

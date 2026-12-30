@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T21:03:19+00:00'
+evidence_fingerprint: c707858ef6f61dc74489b502982e18ccd0e4a818099b8af1d0966f70ad0d5632
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/VMApplication-Extension
+  repository_id: 237484357
+  url: https://github.com/Azure/VMApplication-Extension
+  description: Code for the VMApplication extension
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-23T06:33:32Z'
+  stars: 2
+  readme_url: https://github.com/Azure/VMApplication-Extension/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e334b5f890d29c0254adae43a73dd2711fae84ba
+  manifest_paths:
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - launcher/main.go
+  - main/main.go
+  - pkg/utils/status.go
+  - pkg/utils/status_test.go
+  repository_tree:
+    status: captured
+    sha: 72a8c0d569d0ca695e442af0fa92ef14b6c5b4a9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: VMApplication extension is responsible for managing the lifecycle of VMApplication packages on Azure
+    VMs and scalesets. This extension in automatically deployed to Azure VMs and scalesets when a VMApp is added
+    to the VM or scaleset configuration. It requires the VM or scaleset to have the VM Agent enabled.
+  why_used: Code for the VMApplication extension
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - PowerShell
+    - Makefile
+    - Python
+    - Shell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/Azure/azure-extension-platform
+    - github.com/ahmetalpbalkan/go-httpbin
+    - github.com/ahmetb/go-httpbin
+    - github.com/andybalholm/brotli
+    - github.com/gorilla/mux
+    - github.com/pkg/errors
+    - github.com/stretchr/testify
+    - go.yaml.in/yaml/v3
+    - golang.org/x/net
+    - golang.org/x/sys
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: launcher/main.go,
+    main/main.go, pkg/utils/status.go, pkg/utils/status_test.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/VMApplication-Extension/blob/master/README.md
+  path: README.md
+  blob_sha: e334b5f890d29c0254adae43a73dd2711fae84ba
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: f01a9fe39bd8186ceebda37ad31ea3f5bff37436
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: c45a40a26da824c6164990034c3d4395066d3cc2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 437619
+    PowerShell: 79588
+    Makefile: 4640
+    Python: 3748
+    Shell: 1193
+    Batchfile: 653
+- type: Git tree
+  status: captured
+  sha: 72a8c0d569d0ca695e442af0fa92ef14b6c5b4a9
+  truncated: false
+- type: source_file
+  path: launcher/main.go
+  blob_sha: ab48a7c678b599def1fd99cab81818773005efd4
+  retrieved: true
+- type: source_file
+  path: main/main.go
+  blob_sha: dba6fe932d2e7027a89bcb7faf1ebccb6eda1445
+  retrieved: true
+- type: source_file
+  path: pkg/utils/status.go
+  blob_sha: b0960da71ac1ea9b83362bfb5fe972dfd28502df
+  retrieved: true
+- type: source_file
+  path: pkg/utils/status_test.go
+  blob_sha: ad1d90f3e7cd7a02b84aeda28bf617fde07b13eb
+  retrieved: true

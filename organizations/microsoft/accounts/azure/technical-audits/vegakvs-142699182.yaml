@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T21:09:59+00:00'
+evidence_fingerprint: efb69edeee5a7e8fb4bef844f47d59e75fc844575de3d320a8e0957007014567
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/VegaKVS
+  repository_id: 142699182
+  url: https://github.com/Azure/VegaKVS
+  description: In-memory key-value store on Service Fabric
+  default_branch: master
+  license_spdx: CC-BY-4.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-01-24T17:49:08Z'
+  stars: 6
+  readme_url: https://github.com/Azure/VegaKVS/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 3c56705e2608bc9c06ccefd7004358d7ff97fa81
+  manifest_paths: []
+  source_files_inspected:
+  - src/VegaKVS/VegaKvsApi/VegaKvs.cs
+  - src/VegaKVS/VegaKvsApi/VegaKvsGrpc.cs
+  - src/VegaKVS/VegaKvsClient/VegaKvsClient.cs
+  - src/VegaKVS/VegaKvsService/KeyValueStoreImpl.cs
+  repository_tree:
+    status: captured
+    sha: e067decfecdd36749629013940f0164e4cc934c6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Originally being a Microsoft hackathon project, this project was created in the week of 7/22 to demonstrate
+    the performance limit of Service Fabric native replication stack on .NET core platform. It implements a simple
+    key-value store with CRUD operations.
+  why_used: In-memory key-value store on Service Fabric
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/VegaKVS/VegaKvsApi/VegaKvs.cs,
+    src/VegaKVS/VegaKvsApi/VegaKvsGrpc.cs, src/VegaKVS/VegaKvsClient/VegaKvsClient.cs, src/VegaKVS/VegaKvsService/KeyValueStoreImpl.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/VegaKVS/blob/master/README.md
+  path: README.md
+  blob_sha: 3c56705e2608bc9c06ccefd7004358d7ff97fa81
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 152570
+    PowerShell: 8880
+    Batchfile: 292
+- type: Git tree
+  status: captured
+  sha: e067decfecdd36749629013940f0164e4cc934c6
+  truncated: false
+- type: source_file
+  path: src/VegaKVS/VegaKvsApi/VegaKvs.cs
+  blob_sha: 97c3ed335cf9ad09c0197de8910e9d4500ca8e5b
+  retrieved: true
+- type: source_file
+  path: src/VegaKVS/VegaKvsApi/VegaKvsGrpc.cs
+  blob_sha: d21706951f446c75200274ab861b89a2a171b4c6
+  retrieved: true
+- type: source_file
+  path: src/VegaKVS/VegaKvsClient/VegaKvsClient.cs
+  blob_sha: e6db0221971df9318152a7cce2b2f81ba9932cdd
+  retrieved: true
+- type: source_file
+  path: src/VegaKVS/VegaKvsService/KeyValueStoreImpl.cs
+  blob_sha: b3c88761b16f44fdf669d72dc3490f4fb157d3df
+  retrieved: true

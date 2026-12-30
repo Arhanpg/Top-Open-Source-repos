@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: low
-- Generated: 2026-12-25T00:29:29+00:00
+- Generated: 2026-12-30T21:04:15+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: PHP
 - Frameworks/libraries: Unknown / not established
 - Dependency names: aws-sdk/core, smithy/auth, smithy/client, smithy/core, smithy/http, smithy/protocol, smithy/protocol-aws
 - Build/package tools: Composer manifest
@@ -45,12 +45,12 @@ No explicit limitations extracted; this does not mean none exist.
 
 ## Evidence and provenance
 
-- README: https://github.com/aws/aws-sdk-php-sns/blob/main/README.md
-- README SHA: 6ee218ea2b7eea5f5c8e596a7719ca13892ca256
+- README: not available
+- README SHA: unknown
 - Manifests: composer.json
 - Sampled source files: Endpoint/SnsEndpointBytecode.php, Endpoint/SnsEndpointKeyBuilder.php, Exception/AuthorizationErrorException.php, Exception/BatchEntryIdsNotDistinctException.php
 - Git tree state: captured
-- Evidence fingerprint: ce91f6784df0649ed39720d76182498611aa60c82d22e64df5ea59244634f46d
+- Evidence fingerprint: 2e711c16b104977b3c16ad1905707136fbbc1d9dbf817c95e33f341693cac976
 
 ## Unverified / unknown
 

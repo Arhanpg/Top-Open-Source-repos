@@ -1,0 +1,179 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T20:55:07+00:00'
+evidence_fingerprint: 55b72d6926baef1e139e30a0ddb8df5f472d94c692ead1579261240f74d0cdf3
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/dcm2bq
+  repository_id: 920306017
+  url: https://github.com/GoogleCloudPlatform/dcm2bq
+  description: A service for creating JSON metadata, rendered image and text files, as well as embeddings from DICOM
+    and storing into Google Cloud Big Query (BQ) for search and agentic use.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-26T23:29:16Z'
+  stars: 16
+  readme_url: https://github.com/GoogleCloudPlatform/dcm2bq/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c063c3b414495f536bd042be8023ce0daf2b883d
+  manifest_paths:
+  - Dockerfile
+  - package.json
+  - admin-console/Dockerfile
+  - admin-console/package.json
+  source_files_inspected:
+  - admin-console/backend/src/index.js
+  - src/index.js
+  - src/server.js
+  - admin-console/backend/src/config.defaults.js
+  repository_tree:
+    status: captured
+    sha: ed6bbf2272ce8c28aac5231c0d9876c293c6e58f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: DCM2BQ (DICOM to BigQuery) is a tool and service for extracting metadata and generating vector embeddings
+    from DICOM files (images, Structured Reports, PDFs) and loading both into Google BigQuery. It can be run as
+    a standalone CLI or as a containerized Cloud Run service.
+  why_used: A service for creating JSON metadata, rendered image and text files, as well as embeddings from DICOM
+    and storing into Google Cloud Big Query (BQ) for search and agentic use.
+  core_features:
+  - name: '**DICOM Parsing**: Parses DICOM Part 10 files using native dcmnorm Node.js bindings (the dcmnorm npm
+      package).'
+    description: '**DICOM Parsing**: Parses DICOM Part 10 files using native dcmnorm Node.js bindings (the dcmnorm
+      npm package).'
+    evidence:
+    - README.md#Features
+  - name: '**Image Rendering**: Renders frames in-process via dcmnorm for uncompressed, RLE, JPEG (baseline/extended/lossless),
+      JPEG-LS, JPEG 2000 (incl. Part 2 and HTJ2K)'
+    description: '**Image Rendering**: Renders frames in-process via dcmnorm for uncompressed, RLE, JPEG (baseline/extended/lossless),
+      JPEG-LS, JPEG 2000 (incl. Part 2 and HTJ2K), JPEG XL, and MPEG-2/H.264/HEVC video transfer syntaxes. Overlay
+      planes are not composited.'
+    evidence:
+    - README.md#Features
+  - name: '**Vector Embeddings**: Generates multimodal embeddings for images (per-frame sampling for multi-frame/WSI),
+      SR text, and encapsulated PDFs via Vertex AI.'
+    description: '**Vector Embeddings**: Generates multimodal embeddings for images (per-frame sampling for multi-frame/WSI),
+      SR text, and encapsulated PDFs via Vertex AI.'
+    evidence:
+    - README.md#Features
+  - name: '**Event-Driven Service**: Containerized service responding to Cloud Storage and Healthcare API Pub/Sub
+      lifecycle events (finalize, delete).'
+    description: '**Event-Driven Service**: Containerized service responding to Cloud Storage and Healthcare API
+      Pub/Sub lifecycle events (finalize, delete).'
+    evidence:
+    - README.md#Features
+  - name: '**Archive Support**: Extracts and processes DICOM files directly from .zip, .tar.gz, and .tgz archives.'
+    description: '**Archive Support**: Extracts and processes DICOM files directly from .zip, .tar.gz, and .tgz
+      archives.'
+    evidence:
+    - README.md#Features
+  - name: '**CLI & Local Mode**: Full command-line interface and offline local testing workflow.'
+    description: '**CLI & Local Mode**: Full command-line interface and offline local testing workflow.'
+    evidence:
+    - README.md#Features
+  - name: '**Admin Console**: Built-in web UI (/ui) and standalone admin web application.'
+    description: '**Admin Console**: Built-in web UI (/ui) and standalone admin web application.'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - JavaScript
+    - HCL
+    - CSS
+    - Shell
+    - HTML
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@google-cloud/bigquery'
+    - '@google-cloud/pubsub'
+    - '@google-cloud/storage'
+    - '@google/genai'
+    - '@playwright/test'
+    - adm-zip
+    - ajv
+    - archiver
+    - axios
+    - commander
+    - dcmnorm
+    - express
+    - glob
+    - google-auth-library
+    - mocha
+    - nodemon
+    - pdf-parse
+    - release-it
+    - sinon
+    - supertest
+    - tar
+    - ws
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: admin-console/backend/src/index.js,
+    src/index.js, src/server.js, admin-console/backend/src/config.defaults.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/dcm2bq/blob/main/README.md
+  path: README.md
+  blob_sha: c063c3b414495f536bd042be8023ce0daf2b883d
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 3ceaf03bbd87ee5bae945320386034f2b4d18ac8
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 861c3a584b905ce22ba5fe7418f680fc9d9c9c18
+  retrieved: true
+- type: manifest
+  path: admin-console/Dockerfile
+  blob_sha: f7480b6d6ac4041706f68f33fe5e291ad1156ae1
+  retrieved: true
+- type: manifest
+  path: admin-console/package.json
+  blob_sha: e47cf1529d52628e79ca0acf2e54939dbabd0998
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 691622
+    HCL: 28972
+    CSS: 18903
+    Shell: 15872
+    HTML: 11701
+    Dockerfile: 1499
+- type: Git tree
+  status: captured
+  sha: ed6bbf2272ce8c28aac5231c0d9876c293c6e58f
+  truncated: false
+- type: source_file
+  path: admin-console/backend/src/index.js
+  blob_sha: ffab31b3d17bd9cbf071152a1bbe22ffc8db53ae
+  retrieved: true
+- type: source_file
+  path: src/index.js
+  blob_sha: 7f3c61e7e437e8d84ae5951d1a2d7b752002a615
+  retrieved: true
+- type: source_file
+  path: src/server.js
+  blob_sha: 2ce9cb191d4aaff0b14d0ac8c0f4d648a3d1c6cc
+  retrieved: true
+- type: source_file
+  path: admin-console/backend/src/config.defaults.js
+  blob_sha: dc5450020a42c33f4de153c0bb0059ca7184f55a
+  retrieved: true

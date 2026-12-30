@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-12-30T10:05:24+00:00
+Updated: 2026-12-30T21:18:53+00:00
 
 ## Status counts
 
-- evidence_only: 544
+- evidence_only: 564
 - insufficient_evidence: 4
 
 ## Repository dossiers
@@ -559,3 +559,23 @@ Updated: 2026-12-30T10:05:24+00:00
 | test-drive-synapse-link-for-sqldb-with-1-click-495576649 | evidence_only | [test-drive-synapse-link-for-sqldb-with-1-click-495576649.md](test-drive-synapse-link-for-sqldb-with-1-click-495576649.md) | [test-drive-synapse-link-for-sqldb-with-1-click-495576649.yaml](test-drive-synapse-link-for-sqldb-with-1-click-495576649.yaml) |
 | tf-automated-pipeline-demo-923853839 | evidence_only | [tf-automated-pipeline-demo-923853839.md](tf-automated-pipeline-demo-923853839.md) | [tf-automated-pipeline-demo-923853839.yaml](tf-automated-pipeline-demo-923853839.yaml) |
 | the-llm-latency-guidebook-optimizing-response-times-for-genai-applications-796537415 | evidence_only | [the-llm-latency-guidebook-optimizing-response-times-for-genai-applications-796537415.md](the-llm-latency-guidebook-optimizing-response-times-for-genai-applications-796537415.md) | [the-llm-latency-guidebook-optimizing-response-times-for-genai-applications-796537415.yaml](the-llm-latency-guidebook-optimizing-response-times-for-genai-applications-796537415.yaml) |
+| time-series-forecasting-using-cntk-70535674 | evidence_only | [time-series-forecasting-using-cntk-70535674.md](time-series-forecasting-using-cntk-70535674.md) | [time-series-forecasting-using-cntk-70535674.yaml](time-series-forecasting-using-cntk-70535674.yaml) |
+| typeedge-131905695 | evidence_only | [typeedge-131905695.md](typeedge-131905695.md) | [typeedge-131905695.yaml](typeedge-131905695.yaml) |
+| uiautomationframework-277458858 | evidence_only | [uiautomationframework-277458858.md](uiautomationframework-277458858.md) | [uiautomationframework-277458858.yaml](uiautomationframework-277458858.yaml) |
+| unreal-pixel-streaming-386738485 | evidence_only | [unreal-pixel-streaming-386738485.md](unreal-pixel-streaming-386738485.md) | [unreal-pixel-streaming-386738485.yaml](unreal-pixel-streaming-386738485.yaml) |
+| us-sled-azurelandingzone-tf-1058246198 | evidence_only | [us-sled-azurelandingzone-tf-1058246198.md](us-sled-azurelandingzone-tf-1058246198.md) | [us-sled-azurelandingzone-tf-1058246198.yaml](us-sled-azurelandingzone-tf-1058246198.yaml) |
+| usfsi-asr-lab-867845350 | evidence_only | [usfsi-asr-lab-867845350.md](usfsi-asr-lab-867845350.md) | [usfsi-asr-lab-867845350.yaml](usfsi-asr-lab-867845350.yaml) |
+| usfsi-ts-just-the-docs-template-694888556 | evidence_only | [usfsi-ts-just-the-docs-template-694888556.md](usfsi-ts-just-the-docs-template-694888556.md) | [usfsi-ts-just-the-docs-template-694888556.yaml](usfsi-ts-just-the-docs-template-694888556.yaml) |
+| vector-search-ai-assistant-684218540 | evidence_only | [vector-search-ai-assistant-684218540.md](vector-search-ai-assistant-684218540.md) | [vector-search-ai-assistant-684218540.yaml](vector-search-ai-assistant-684218540.yaml) |
+| vector-search-ai-assistant-mongodbvcore-707329298 | evidence_only | [vector-search-ai-assistant-mongodbvcore-707329298.md](vector-search-ai-assistant-mongodbvcore-707329298.md) | [vector-search-ai-assistant-mongodbvcore-707329298.yaml](vector-search-ai-assistant-mongodbvcore-707329298.yaml) |
+| vector-search-ai-assistant-mongodbvcore-python-ts-734755732 | evidence_only | [vector-search-ai-assistant-mongodbvcore-python-ts-734755732.md](vector-search-ai-assistant-mongodbvcore-python-ts-734755732.md) | [vector-search-ai-assistant-mongodbvcore-python-ts-734755732.yaml](vector-search-ai-assistant-mongodbvcore-python-ts-734755732.yaml) |
+| vegakvs-142699182 | evidence_only | [vegakvs-142699182.md](vegakvs-142699182.md) | [vegakvs-142699182.yaml](vegakvs-142699182.yaml) |
+| verified-telemetry-327459064 | evidence_only | [verified-telemetry-327459064.md](verified-telemetry-327459064.md) | [verified-telemetry-327459064.yaml](verified-telemetry-327459064.yaml) |
+| verified-telemetry-device-sample-327705106 | evidence_only | [verified-telemetry-device-sample-327705106.md](verified-telemetry-device-sample-327705106.md) | [verified-telemetry-device-sample-327705106.yaml](verified-telemetry-device-sample-327705106.yaml) |
+| verified-telemetry-solution-sample-327706461 | evidence_only | [verified-telemetry-solution-sample-327706461.md](verified-telemetry-solution-sample-327706461.md) | [verified-telemetry-solution-sample-327706461.yaml](verified-telemetry-solution-sample-327706461.yaml) |
+| videoeditorialinthecloud-206352313 | evidence_only | [videoeditorialinthecloud-206352313.md](videoeditorialinthecloud-206352313.md) | [videoeditorialinthecloud-206352313.yaml](videoeditorialinthecloud-206352313.yaml) |
+| virtual-machine-restore-points-332909383 | evidence_only | [virtual-machine-restore-points-332909383.md](virtual-machine-restore-points-332909383.md) | [virtual-machine-restore-points-332909383.yaml](virtual-machine-restore-points-332909383.yaml) |
+| vision-ai-devkit-pages-167082126 | evidence_only | [vision-ai-devkit-pages-167082126.md](vision-ai-devkit-pages-167082126.md) | [vision-ai-devkit-pages-167082126.yaml](vision-ai-devkit-pages-167082126.yaml) |
+| vm-cross-zone-recovery-private-preview-872388437 | evidence_only | [vm-cross-zone-recovery-private-preview-872388437.md](vm-cross-zone-recovery-private-preview-872388437.md) | [vm-cross-zone-recovery-private-preview-872388437.yaml](vm-cross-zone-recovery-private-preview-872388437.yaml) |
+| vmapplication-extension-237484357 | evidence_only | [vmapplication-extension-237484357.md](vmapplication-extension-237484357.md) | [vmapplication-extension-237484357.yaml](vmapplication-extension-237484357.yaml) |
+| vmextensions-870253252 | evidence_only | [vmextensions-870253252.md](vmextensions-870253252.md) | [vmextensions-870253252.yaml](vmextensions-870253252.yaml) |

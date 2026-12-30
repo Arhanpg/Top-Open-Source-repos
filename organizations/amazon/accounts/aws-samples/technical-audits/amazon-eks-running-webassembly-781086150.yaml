@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-30T20:59:10+00:00'
+evidence_fingerprint: aa674b9d4b93a4bc76f681a487a4644dea7ff21dbe0ecee8d0fc137905c2f366
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-eks-running-webassembly
+  repository_id: 781086150
+  url: https://github.com/aws-samples/amazon-eks-running-webassembly
+  description: Run WebAssembly workloads on Amazon EKS
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-09T12:18:11Z'
+  stars: 17
+  readme_url: https://github.com/aws-samples/amazon-eks-running-webassembly/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c7630d134c0f2f4d59606d766a92de2076306cb4
+  manifest_paths:
+  - build/hello-world/Cargo.toml
+  - build/hello-world/Dockerfile
+  - build/microservice-demo/Dockerfile
+  source_files_inspected:
+  - packer/scripts/cleanup.sh
+  - packer/scripts/wasm-runtimes.sh
+  - packer/templates/wasm-init.sh
+  repository_tree:
+    status: captured
+    sha: bcba29bbee6d1a1a5a56c283e5619c95b6e9f98d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains code for building custom Amazon EKS AMIs using HashiCorp Packer. The AMIs include
+    necessary binaries and configurations to enable you to run WebAssembly workloads in an EKS cluster and are based
+    on Amazon Linux 2023. The runtimes used in the AMIs are Spin and WasmEdge. The respective containerd-shims are
+    used for both runtimes. Deploying the cluster is done using Hashicorp Terraform. After the cluster is created,
+    RuntimeClasses and example workloads are deployed to the cluster.
+  why_used: Run WebAssembly workloads on Amazon EKS
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Shell
+    - Dockerfile
+    - Rust
+    - Smarty
+    frameworks_and_libraries: []
+    dependencies:
+    - hyper_wasi
+    - tokio_wasi
+    build_and_package_tools:
+    - Cargo manifest
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packer/scripts/cleanup.sh,
+    packer/scripts/wasm-runtimes.sh, packer/templates/wasm-init.sh'
+  setup_and_usage: []
+  limitations:
+  - '🔒 Security: For security issues or concerns, please do not open an issue or pull request on GitHub. Please
+    report any suspected or confirmed security issues to AWS Security https://aws.amazon.com/security/vulnerability-reporting/'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-eks-running-webassembly/blob/main/README.md
+  path: README.md
+  blob_sha: c7630d134c0f2f4d59606d766a92de2076306cb4
+  retrieved: true
+- type: manifest
+  path: build/hello-world/Cargo.toml
+  blob_sha: a3cb3627ce6722ad72f622c0c5be092a65dc1952
+  retrieved: true
+- type: manifest
+  path: build/hello-world/Dockerfile
+  blob_sha: 9769581a3b1630cc69b883e37e2c56b5d7556859
+  retrieved: true
+- type: manifest
+  path: build/microservice-demo/Dockerfile
+  blob_sha: 1d10eac3f0e257d20ae97bcc7562eb4c8994b7a3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 45199
+    Shell: 2043
+    Dockerfile: 1155
+    Rust: 897
+    Smarty: 353
+- type: Git tree
+  status: captured
+  sha: bcba29bbee6d1a1a5a56c283e5619c95b6e9f98d
+  truncated: false
+- type: source_file
+  path: packer/scripts/cleanup.sh
+  blob_sha: c5b9a3c953b2d69cf26f694ebf0c94c0ddc1534c
+  retrieved: true
+- type: source_file
+  path: packer/scripts/wasm-runtimes.sh
+  blob_sha: 744db677ceeb4ace53942e59ab6c72d4fd506b24
+  retrieved: true
+- type: source_file
+  path: packer/templates/wasm-init.sh
+  blob_sha: 14e6a22829511d4d065ee623feb25a6af785404d
+  retrieved: true
