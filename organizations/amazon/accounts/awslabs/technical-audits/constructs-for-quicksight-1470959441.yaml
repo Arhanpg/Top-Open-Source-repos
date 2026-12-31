@@ -1,0 +1,193 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:57:46+00:00'
+evidence_fingerprint: 7c4588c85effcd5598f46afb982cd5355393f581dc10480f809c82d096d50364
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/constructs-for-quicksight
+  repository_id: 1470959441
+  url: https://github.com/awslabs/constructs-for-quicksight
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-22T19:25:48Z'
+  stars: 1
+  readme_url: https://github.com/awslabs/constructs-for-quicksight/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7a5c287d8ba392910c095777c272b145db05311c
+  manifest_paths:
+  - package.json
+  - smoke/package.json
+  - packages/cdk/package.json
+  - packages/cli/package.json
+  - packages/core/package.json
+  - packages/mcp/package.json
+  source_files_inspected:
+  - adapters/typescript/common/src/index.ts
+  - adapters/typescript/drizzle/src/index.ts
+  - adapters/typescript/prisma/src/index.ts
+  - adapters/typescript/typeorm/src/index.ts
+  repository_tree:
+    status: captured
+    sha: 64a118c5dbeec1a5b9edb2bc75d7c4f03048de2c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Amazon QuickSight dashboards, analyses, datasets, themes and topics are nested JSON documents. This
+    repository is a library for authoring them as code: typed builders over the CloudFormation AWS::QuickSight::*
+    definition model, a calculated-field expression DSL with type inference, DataPrep v2 and v3 step chains with
+    an offline simulator, a rule engine that checks definitions before deploy, and adapters that turn ORM metadata
+    into dataset schemas.'
+  why_used: 'Amazon QuickSight dashboards, analyses, datasets, themes and topics are nested JSON documents. This
+    repository is a library for authoring them as code: typed builders over the CloudFormation AWS::QuickSight::*
+    definition model, a calculated-field expression DSL with type inference, DataPrep v2 and v3 step chains with
+    an offline simulator, a rule engine that checks definitions before deploy, and adapters that turn ORM metadata
+    into dataset schemas.'
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    - Java
+    - Shell
+    - Go
+    - C#
+    - HTML
+    - JavaScript
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-quicksight'
+    - '@aws-sdk/client-sts'
+    - '@aws-sdk/credential-providers'
+    - '@cfq/cli'
+    - '@cfq/core'
+    - '@cfq/widgets'
+    - '@modelcontextprotocol/client'
+    - '@modelcontextprotocol/server'
+    - '@types/jest'
+    - '@types/node'
+    - aws-cdk-lib
+    - aws-sdk-client-mock
+    - canonicalize
+    - cdk-nag
+    - commander
+    - constructs
+    - eslint
+    - eslint-config-prettier
+    - fast-check
+    - jest
+    - jest-junit
+    - jsii
+    - jsii-diff
+    - jsii-docgen
+    - jsii-pacmak
+    - jsii-rosetta
+    - prettier
+    - projen
+    - ts-jest
+    - ts-node
+    - tsx
+    - typescript
+    - typescript-eslint
+    - yaml
+    - zod
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: adapters/typescript/common/src/index.ts,
+    adapters/typescript/drizzle/src/index.ts, adapters/typescript/prisma/src/index.ts, adapters/typescript/typeorm/src/index.ts'
+  setup_and_usage:
+  - 'Quick start: Install from a GitHub Release as Install describes, or build the packages from a'
+  - 'Quick start: checkout as shown here.'
+  - 'Quick start: > You need Node 22.13 or later (.nvmrc pins 22) and yarn 1 (classic), plus constructs ^10.5.0'
+  - 'Quick start: > beside @cfq/core. To run a .ts entry, cfq synth also needs ts-node and typescript'
+  - 'Quick start: > beside @cfq/cli. They are optional peer dependencies, so a plain install does not fetch them;'
+  - 'Quick start: > a .js entry needs neither. cfq plan and cfq apply read AWS credentials from the SDK default'
+  - 'Quick start: > chain. cfq synth and cfq validate never call AWS.'
+  - 'Quick start: From the repository root, install and build:'
+  limitations:
+  - 'Limitations and non-goals: - Validation is offline and schema-level. A definition can pass every rule and still
+    be refused by'
+  - 'Limitations and non-goals: the service, and cfq apply then stops at the first failed step.'
+  - 'Limitations and non-goals: - cfq plan compares nothing with the deployed state, so every existing resource
+    gets an update'
+  - 'Limitations and non-goals: - cfq apply never deletes a resource or revokes a permission. Remove those with
+    the AWS CLI.'
+  - 'Limitations and non-goals: - The generated model is as current as its schema snapshot. A QuickSight property
+    added after the'
+  - 'Limitations and non-goals: snapshot has no member until the model is regenerated.'
+  - 'Limitations and non-goals: - On Windows the 0600 file mode does nothing, so keep the assembly directory private.'
+  - 'Limitations and non-goals: The limitations page lists the rest and how each one shows up.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/constructs-for-quicksight/blob/main/README.md
+  path: README.md
+  blob_sha: 7a5c287d8ba392910c095777c272b145db05311c
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: ddab7286e1b142d4e42bf8f32a5aad4c764e426e
+  retrieved: true
+- type: manifest
+  path: smoke/package.json
+  blob_sha: 250f39002e334b37f40f58024ab941ae0dfd86f9
+  retrieved: true
+- type: manifest
+  path: packages/cdk/package.json
+  blob_sha: ebaf22065d076f3d293554a044e8cab86547d78d
+  retrieved: true
+- type: manifest
+  path: packages/cli/package.json
+  blob_sha: 4c87b5479d480cffbdb08b4568b726a766fc3055
+  retrieved: true
+- type: manifest
+  path: packages/core/package.json
+  blob_sha: 5a27ca271b07e56098d6edabd11557d6add2366e
+  retrieved: true
+- type: manifest
+  path: packages/mcp/package.json
+  blob_sha: 8a41e9c8aed4726d68a88c846d47e78d2c87cf6b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 11104378
+    Python: 551169
+    Java: 272660
+    Shell: 158659
+    Go: 104828
+    C#: 103484
+    HTML: 68760
+    JavaScript: 33163
+    CSS: 30126
+- type: Git tree
+  status: captured
+  sha: 64a118c5dbeec1a5b9edb2bc75d7c4f03048de2c
+  truncated: false
+- type: source_file
+  path: adapters/typescript/common/src/index.ts
+  blob_sha: 9407748f6d9626c8e07aaa3f38f51cf0cffb46b3
+  retrieved: true
+- type: source_file
+  path: adapters/typescript/drizzle/src/index.ts
+  blob_sha: 657cc02e8b21c8b6c140a31c9111abd02b15c319
+  retrieved: true
+- type: source_file
+  path: adapters/typescript/prisma/src/index.ts
+  blob_sha: e091ac38135231f21b46f48d8b6c65a4f5d6b8ca
+  retrieved: true
+- type: source_file
+  path: adapters/typescript/typeorm/src/index.ts
+  blob_sha: 4a49fb2543e93cb035793b46f1e9b736b453892f
+  retrieved: true

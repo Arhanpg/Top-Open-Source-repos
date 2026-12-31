@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-25T00:39:21+00:00
+- Generated: 2026-12-31T09:58:26+00:00
 
 ## Project purpose
 
@@ -53,7 +53,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: mai
 - Manifests: go.mod, Makefile
 - Sampled source files: main.go, .devcontainer/scripts/install-tflint.sh, .devcontainer/scripts/install-xdg.sh, .github/scripts/fixtureDriftDetect.sh
 - Git tree state: captured
-- Evidence fingerprint: ecc46081aa8f73c4c083c161af2eabca3e80ca04fa0e891def4df3ff6364b506
+- Evidence fingerprint: 551da4e8019ae0517db0090805ebd18f49023c89e492987d65e6610a8961ba1c
 
 ## Unverified / unknown
 

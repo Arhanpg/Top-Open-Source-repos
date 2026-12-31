@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-30T21:18:43+00:00
+Updated: 2026-12-31T10:06:45+00:00
 
 ## Status counts
 
-- evidence_only: 564
+- evidence_only: 584
 - insufficient_evidence: 6
 
 ## Repository dossiers
@@ -564,6 +564,26 @@ Updated: 2026-12-30T21:18:43+00:00
 | deploystack-serverless-e2e-photo-sharing-app-525910999 | evidence_only | [deploystack-serverless-e2e-photo-sharing-app-525910999.md](deploystack-serverless-e2e-photo-sharing-app-525910999.md) | [deploystack-serverless-e2e-photo-sharing-app-525910999.yaml](deploystack-serverless-e2e-photo-sharing-app-525910999.yaml) |
 | deploystack-single-vm-504296884 | evidence_only | [deploystack-single-vm-504296884.md](deploystack-single-vm-504296884.md) | [deploystack-single-vm-504296884.yaml](deploystack-single-vm-504296884.yaml) |
 | deploystack-static-hosting-with-domain-432621077 | evidence_only | [deploystack-static-hosting-with-domain-432621077.md](deploystack-static-hosting-with-domain-432621077.md) | [deploystack-static-hosting-with-domain-432621077.yaml](deploystack-static-hosting-with-domain-432621077.yaml) |
+| deploystack-storage-event-function-app-429945959 | evidence_only | [deploystack-storage-event-function-app-429945959.md](deploystack-storage-event-function-app-429945959.md) | [deploystack-storage-event-function-app-429945959.yaml](deploystack-storage-event-function-app-429945959.yaml) |
+| deploystack-three-tier-app-428380672 | evidence_only | [deploystack-three-tier-app-428380672.md](deploystack-three-tier-app-428380672.md) | [deploystack-three-tier-app-428380672.yaml](deploystack-three-tier-app-428380672.yaml) |
+| deploystack-wordpress-on-cloudrun-562494009 | evidence_only | [deploystack-wordpress-on-cloudrun-562494009.md](deploystack-wordpress-on-cloudrun-562494009.md) | [deploystack-wordpress-on-cloudrun-562494009.yaml](deploystack-wordpress-on-cloudrun-562494009.yaml) |
+| deterministic-encryption-bq-with-udf-policytags-917778704 | evidence_only | [deterministic-encryption-bq-with-udf-policytags-917778704.md](deterministic-encryption-bq-with-udf-policytags-917778704.md) | [deterministic-encryption-bq-with-udf-policytags-917778704.yaml](deterministic-encryption-bq-with-udf-policytags-917778704.yaml) |
+| developer-journey-app-611459362 | evidence_only | [developer-journey-app-611459362.md](developer-journey-app-611459362.md) | [developer-journey-app-611459362.yaml](developer-journey-app-611459362.yaml) |
+| deviceconnect-503459925 | evidence_only | [deviceconnect-503459925.md](deviceconnect-503459925.md) | [deviceconnect-503459925.yaml](deviceconnect-503459925.yaml) |
+| devrel-demo-datasets-1036296889 | evidence_only | [devrel-demo-datasets-1036296889.md](devrel-demo-datasets-1036296889.md) | [devrel-demo-datasets-1036296889.yaml](devrel-demo-datasets-1036296889.yaml) |
+| devrel-demos-520673067 | evidence_only | [devrel-demos-520673067.md](devrel-demos-520673067.md) | [devrel-demos-520673067.yaml](devrel-demos-520673067.yaml) |
+| devrel-services-214000518 | evidence_only | [devrel-services-214000518.md](devrel-services-214000518.md) | [devrel-services-214000518.yaml](devrel-services-214000518.yaml) |
+| df-ml-anomaly-detection-243983821 | evidence_only | [df-ml-anomaly-detection-243983821.md](df-ml-anomaly-detection-243983821.md) | [df-ml-anomaly-detection-243983821.yaml](df-ml-anomaly-detection-243983821.yaml) |
+| dfcx-scrapi-397338367 | evidence_only | [dfcx-scrapi-397338367.md](dfcx-scrapi-397338367.md) | [dfcx-scrapi-397338367.yaml](dfcx-scrapi-397338367.yaml) |
+| dgem-1438808565 | evidence_only | [dgem-1438808565.md](dgem-1438808565.md) | [dgem-1438808565.yaml](dgem-1438808565.yaml) |
+| dgs-stackdriver-103165715 | evidence_only | [dgs-stackdriver-103165715.md](dgs-stackdriver-103165715.md) | [dgs-stackdriver-103165715.yaml](dgs-stackdriver-103165715.yaml) |
+| dialogflow-chatbot-167014815 | evidence_only | [dialogflow-chatbot-167014815.md](dialogflow-chatbot-167014815.md) | [dialogflow-chatbot-167014815.yaml](dialogflow-chatbot-167014815.yaml) |
+| dialogflow-cx-bot-language-translation-456402288 | evidence_only | [dialogflow-cx-bot-language-translation-456402288.md](dialogflow-cx-bot-language-translation-456402288.md) | [dialogflow-cx-bot-language-translation-456402288.yaml](dialogflow-cx-bot-language-translation-456402288.yaml) |
+| dialogflow-cx-converter-589332167 | evidence_only | [dialogflow-cx-converter-589332167.md](dialogflow-cx-converter-589332167.md) | [dialogflow-cx-converter-589332167.yaml](dialogflow-cx-converter-589332167.yaml) |
+| dialogflow-demofxagent-nodejs-136995779 | evidence_only | [dialogflow-demofxagent-nodejs-136995779.md](dialogflow-demofxagent-nodejs-136995779.md) | [dialogflow-demofxagent-nodejs-136995779.yaml](dialogflow-demofxagent-nodejs-136995779.yaml) |
+| dialogflow-email-agent-demo-410089688 | evidence_only | [dialogflow-email-agent-demo-410089688.md](dialogflow-email-agent-demo-410089688.md) | [dialogflow-email-agent-demo-410089688.yaml](dialogflow-email-agent-demo-410089688.yaml) |
+| dialogflow-flutter-grpc-362392307 | evidence_only | [dialogflow-flutter-grpc-362392307.md](dialogflow-flutter-grpc-362392307.md) | [dialogflow-flutter-grpc-362392307.yaml](dialogflow-flutter-grpc-362392307.yaml) |
+| dialogflow-integrations-201554482 | evidence_only | [dialogflow-integrations-201554482.md](dialogflow-integrations-201554482.md) | [dialogflow-integrations-201554482.yaml](dialogflow-integrations-201554482.yaml) |
 | diy-tools-238751362 | evidence_only | [diy-tools-238751362.md](diy-tools-238751362.md) | [diy-tools-238751362.yaml](diy-tools-238751362.yaml) |
 | ez-wsi-dicomweb-607867551 | evidence_only | [ez-wsi-dicomweb-607867551.md](ez-wsi-dicomweb-607867551.md) | [ez-wsi-dicomweb-607867551.yaml](ez-wsi-dicomweb-607867551.yaml) |
 | filestore-snapshot-scheduler-527922435 | evidence_only | [filestore-snapshot-scheduler-527922435.md](filestore-snapshot-scheduler-527922435.md) | [filestore-snapshot-scheduler-527922435.yaml](filestore-snapshot-scheduler-527922435.yaml) |

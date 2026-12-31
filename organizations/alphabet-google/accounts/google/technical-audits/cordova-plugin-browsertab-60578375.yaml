@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:58:33+00:00'
+evidence_fingerprint: bcb52e36047494f9b5837cb192f07c7b45cd4ae13a66a60d3031955a305fe0d3
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/cordova-plugin-browsertab
+  repository_id: 60578375
+  url: https://github.com/google/cordova-plugin-browsertab
+  description: A Cordova plugin that provides an interface to in-app browser tabs that exist on some mobile platforms,
+    such as SFSafariViewController on iOS and CustomTabs on Android.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-02-14T03:06:43Z'
+  stars: 117
+  readme_url: https://github.com/google/cordova-plugin-browsertab/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 8d8b3d0b8c2eafb8fe326040f524d9fbafcb7b2f
+  manifest_paths:
+  - plugin/package.json
+  source_files_inspected:
+  - demo/www/js/index.js
+  - plugin/src/android/BrowserTab.java
+  - plugin/src/ios/CBTBrowserTab.h
+  - plugin/src/ios/CBTBrowserTab.m
+  repository_tree:
+    status: captured
+    sha: fd90970da43131f71aab6d8741cccdee6534f5a3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: plugin/README.md
+  why_used: A Cordova plugin that provides an interface to in-app browser tabs that exist on some mobile platforms,
+    such as SFSafariViewController on iOS and CustomTabs on Android.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Objective-C
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: demo/www/js/index.js,
+    plugin/src/android/BrowserTab.java, plugin/src/ios/CBTBrowserTab.h, plugin/src/ios/CBTBrowserTab.m'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/cordova-plugin-browsertab/blob/master/README.md
+  path: README.md
+  blob_sha: 8d8b3d0b8c2eafb8fe326040f524d9fbafcb7b2f
+  retrieved: true
+- type: manifest
+  path: plugin/package.json
+  blob_sha: c4819e569a137f53b3043fd041b402ce3ec8a0db
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 6239
+    Objective-C: 3594
+    JavaScript: 1125
+- type: Git tree
+  status: captured
+  sha: fd90970da43131f71aab6d8741cccdee6534f5a3
+  truncated: false
+- type: source_file
+  path: demo/www/js/index.js
+  blob_sha: 683843cc982e4746d8daef678a858ff339402ef0
+  retrieved: true
+- type: source_file
+  path: plugin/src/android/BrowserTab.java
+  blob_sha: 1d00ab35d4b3ebc8e5fb88ab662b8b39ad74242c
+  retrieved: true
+- type: source_file
+  path: plugin/src/ios/CBTBrowserTab.h
+  blob_sha: f2a5e728e4bee42093bcb9b420d4a59017f5ea77
+  retrieved: true
+- type: source_file
+  path: plugin/src/ios/CBTBrowserTab.m
+  blob_sha: 233ae18b832b3aa2e2ebf53046b58ea7d12e223b
+  retrieved: true

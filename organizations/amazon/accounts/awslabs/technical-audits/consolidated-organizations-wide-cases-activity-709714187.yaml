@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:56:25+00:00'
+evidence_fingerprint: 8c9c7fc726c1df8d06c5d4179cf0511d146d43ad7168f2fffe1fed891adbeb58
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/consolidated-organizations-wide-cases-activity
+  repository_id: 709714187
+  url: https://github.com/awslabs/consolidated-organizations-wide-cases-activity
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-09-23T07:40:55Z'
+  stars: 11
+  readme_url: https://github.com/awslabs/consolidated-organizations-wide-cases-activity/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d70fab65b9d2721990347f08f225de9faafd814c
+  manifest_paths: []
+  source_files_inspected:
+  - scripts/getCasesHistory.py
+  repository_tree:
+    status: captured
+    sha: 7cbe3bd532beadc23b4e81ca745313146442ec46
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Consolidated Organizations-wide Case Activity (COCA) is a solution consisting in a data collection framework
+    and a dashboard that allows customers to centrally monitor and extract insights from their case activity. The
+    dashboard is hosted in QuickSight and the whole solution is made available as a set of CloudFormation templates.
+    The dashboard provides visualisations for customer to quickly view cases by status, severity, AWS account, AWS
+    service and such as top service code and top movers. Users of the solution are able to view the support cases
+    for all accounts in their AWS Organization(s) in a single dashboard.
+  why_used: Consolidated Organizations-wide Case Activity (COCA) is a solution consisting in a data collection framework
+    and a dashboard that allows customers to centrally monitor and extract insights from their case activity. The
+    dashboard is hosted in QuickSight and the whole solution is made available as a set of CloudFormation templates.
+    The dashboard provides visualisations for customer to quickly view cases by status, severity, AWS account, AWS
+    service and such as top service code and top movers. Users of the solution are able to view the support cases
+    for all accounts in their AWS Organization(s) in a single dashboard.
+  core_features:
+  - name: 'Centralized dataset and dashboard: This solution builds a central dataset of all cases activity for all
+      AWS accounts. A dashboard is available to visualize the '
+    description: 'Centralized dataset and dashboard: This solution builds a central dataset of all cases activity
+      for all AWS accounts. A dashboard is available to visualize the content of the dataset.'
+    evidence:
+    - README.md#Key features
+  - name: 'Support for multiple Organizations: This solution can be used for multiple AWS Organizations. The dashboard
+      provide controls to filter based on parent Organizat'
+    description: 'Support for multiple Organizations: This solution can be used for multiple AWS Organizations.
+      The dashboard provide controls to filter based on parent Organization, or Organizational Units.'
+    evidence:
+    - README.md#Key features
+  - name: 'Ease of deployment: The whole solution can be deployed and updated with a CloudFormation stack. No need
+      to run awscli commands or python scripts for deployment.'
+    description: 'Ease of deployment: The whole solution can be deployed and updated with a CloudFormation stack.
+      No need to run awscli commands or python scripts for deployment.'
+    evidence:
+    - README.md#Key features
+  - name: 'Customizable import of historical data: This solution ships with a post deployment script allowing the
+      import of historical data with a customizable lookback pe'
+    description: 'Customizable import of historical data: This solution ships with a post deployment script allowing
+      the import of historical data with a customizable lookback period (defaults to 120 days).'
+    evidence:
+    - README.md#Key features
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/getCasesHistory.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/consolidated-organizations-wide-cases-activity/blob/main/README.md
+  path: README.md
+  blob_sha: d70fab65b9d2721990347f08f225de9faafd814c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 7580
+- type: Git tree
+  status: captured
+  sha: 7cbe3bd532beadc23b4e81ca745313146442ec46
+  truncated: false
+- type: source_file
+  path: scripts/getCasesHistory.py
+  blob_sha: 4f90016b8247b826662ea88835bfe1c1ac39d019
+  retrieved: true

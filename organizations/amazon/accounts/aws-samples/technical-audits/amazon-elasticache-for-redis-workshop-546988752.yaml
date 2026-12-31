@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T10:02:57+00:00'
+evidence_fingerprint: e8d3d343a20877d9251b6604901eef004cc2cd85183490c67f7a5ac799ca2fa2
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-elasticache-for-redis-workshop
+  repository_id: 546988752
+  url: https://github.com/aws-samples/amazon-elasticache-for-redis-workshop
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-10-07T06:58:01Z'
+  stars: 5
+  readme_url: https://github.com/aws-samples/amazon-elasticache-for-redis-workshop/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9da9c0f27dd845f590fec8152d6f944ccfd2aceb
+  manifest_paths: []
+  source_files_inspected:
+  - redis1/chat/index.js
+  - redis1/replica/publish.py
+  - redis2/leaderboard/rds-leaderboard.py
+  - redis2/leaderboard/redis-leaderboard.py
+  repository_tree:
+    status: captured
+    sha: 074d746c17fa552df60b257f5e00fbc6e71c1d4c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository is for the workshop where you can experience how to use Amazon ElastiCache for Redis.
+    In this workshop, you can create Amazon ElastiCache Redis cluster and do the things below.
+  why_used: This repository is for the workshop where you can experience how to use Amazon ElastiCache for Redis.
+    In this workshop, you can create Amazon ElastiCache Redis cluster and do the things below.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: redis1/chat/index.js,
+    redis1/replica/publish.py, redis2/leaderboard/rds-leaderboard.py, redis2/leaderboard/redis-leaderboard.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-elasticache-for-redis-workshop/blob/main/README.md
+  path: README.md
+  blob_sha: 9da9c0f27dd845f590fec8152d6f944ccfd2aceb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 6249
+    HTML: 3158
+    JavaScript: 1107
+- type: Git tree
+  status: captured
+  sha: 074d746c17fa552df60b257f5e00fbc6e71c1d4c
+  truncated: false
+- type: source_file
+  path: redis1/chat/index.js
+  blob_sha: 5fc72690481d6b150ae3873c8500e89afc18b2c7
+  retrieved: true
+- type: source_file
+  path: redis1/replica/publish.py
+  blob_sha: ca8beeb3aa5cc313c0855f3b7303526102ca7dee
+  retrieved: true
+- type: source_file
+  path: redis2/leaderboard/rds-leaderboard.py
+  blob_sha: ea571e6c0c0f6ce168415ffa07281afa8aab95a5
+  retrieved: true
+- type: source_file
+  path: redis2/leaderboard/redis-leaderboard.py
+  blob_sha: c61d8f66e74c065f0bc0a2a002b934d5d5ea17bc
+  retrieved: true

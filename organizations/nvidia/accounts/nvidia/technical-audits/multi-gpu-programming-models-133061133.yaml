@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:46:26+00:00'
+evidence_fingerprint: 80ae2cbc6482002391146368ae893c6004a740cc6e633c888c57914a32a40c93
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/multi-gpu-programming-models
+  repository_id: 133061133
+  url: https://github.com/NVIDIA/multi-gpu-programming-models
+  description: Examples demonstrating available options to program multiple GPUs in a single node or a cluster
+  default_branch: master
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-14T13:17:10Z'
+  stars: 922
+  readme_url: https://github.com/NVIDIA/multi-gpu-programming-models/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 4a1f9ebf22935de77db244a885eac008027e865d
+  manifest_paths:
+  - mpi/Makefile
+  - mpi_overlap/Makefile
+  - multi_node_p2p/Makefile
+  - multi_threaded_copy/Makefile
+  - multi_threaded_copy_overlap/Makefile
+  - multi_threaded_p2p/Makefile
+  source_files_inspected:
+  - bench.sbatch.sh
+  - bench.sh
+  - mpi/jacobi.cpp
+  - mpi_overlap/jacobi.cpp
+  repository_tree:
+    status: captured
+    sha: bae3666d0d91f6b30ff9ace27a722fa3fc92cb16
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This project implements the well known multi GPU Jacobi solver with different multi GPU Programming
+    Models:'
+  why_used: Examples demonstrating available options to program multiple GPUs in a single node or a cluster
+  core_features: []
+  technology_stack:
+    languages:
+    - Cuda
+    - C++
+    - Makefile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bench.sbatch.sh, bench.sh,
+    mpi/jacobi.cpp, mpi_overlap/jacobi.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/multi-gpu-programming-models/blob/master/README.md
+  path: README.md
+  blob_sha: 4a1f9ebf22935de77db244a885eac008027e865d
+  retrieved: true
+- type: manifest
+  path: mpi/Makefile
+  blob_sha: b6f4806c30220dcd006e49d78ccb59bfc3adb604
+  retrieved: true
+- type: manifest
+  path: mpi_overlap/Makefile
+  blob_sha: b6f4806c30220dcd006e49d78ccb59bfc3adb604
+  retrieved: true
+- type: manifest
+  path: multi_node_p2p/Makefile
+  blob_sha: 419d6b8c5f748b3866c1e031394d31362fe9565e
+  retrieved: true
+- type: manifest
+  path: multi_threaded_copy/Makefile
+  blob_sha: bcc3d965fb5169c8266ac625e148f2baa2db40e8
+  retrieved: true
+- type: manifest
+  path: multi_threaded_copy_overlap/Makefile
+  blob_sha: bcc3d965fb5169c8266ac625e148f2baa2db40e8
+  retrieved: true
+- type: manifest
+  path: multi_threaded_p2p/Makefile
+  blob_sha: bcc3d965fb5169c8266ac625e148f2baa2db40e8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Cuda: 241821
+    C++: 179742
+    Makefile: 24004
+    Shell: 16765
+- type: Git tree
+  status: captured
+  sha: bae3666d0d91f6b30ff9ace27a722fa3fc92cb16
+  truncated: false
+- type: source_file
+  path: bench.sbatch.sh
+  blob_sha: 3c06b80c880400e6f70c5057be8e24d202276c20
+  retrieved: true
+- type: source_file
+  path: bench.sh
+  blob_sha: 3db5ac6ba8016d9a37600452bcb4bcb7ec2cee87
+  retrieved: true
+- type: source_file
+  path: mpi/jacobi.cpp
+  blob_sha: da5cd442db0234f8d51091512bf8f32f3dfed0d4
+  retrieved: true
+- type: source_file
+  path: mpi_overlap/jacobi.cpp
+  blob_sha: e9ee02776237bec6d508c50fba1ae43e52c3ca9c
+  retrieved: true

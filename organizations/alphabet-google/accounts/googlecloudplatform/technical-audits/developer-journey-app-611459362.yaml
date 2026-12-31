@@ -1,0 +1,148 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:45:29+00:00'
+evidence_fingerprint: f838b6b31e52e0fdba8df12b3d0282dc700fd4ea0a73d1ce6e07895d1875ac4e
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/developer-journey-app
+  repository_id: 611459362
+  url: https://github.com/GoogleCloudPlatform/developer-journey-app
+  description: Developer Journey App is a gaming sample app, built with Cloud Run, Cloud Storage, Cloud Firestore,
+    and Cloud Build.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-07T22:32:34Z'
+  stars: 35
+  readme_url: https://github.com/GoogleCloudPlatform/developer-journey-app/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c68d43f0279a95aecef22ba231a3a27d7757f484
+  manifest_paths:
+  - Dockerfile
+  - package.json
+  - scripts/package.json
+  source_files_inspected:
+  - src/components/game-controls.tsx
+  - src/components/inventory.tsx
+  - src/components/mission-history.tsx
+  - src/components/navbar.tsx
+  repository_tree:
+    status: captured
+    sha: 4af374eb6050c8cdf11cac93fda7538818a289df
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Developer Journey App** gives developers a fun user interface for exploring a simple maze to find
+    and collect resources that provide technical tips.'
+  why_used: Developer Journey App is a gaming sample app, built with Cloud Run, Cloud Storage, Cloud Firestore,
+    and Cloud Build.
+  core_features:
+  - name: '[Cloud Run] for scalable serverless apps'
+    description: '[Cloud Run] for scalable serverless apps'
+    evidence:
+    - README.md#Features
+  - name: '[Cloud Firestore] for scalable serverless databases'
+    description: '[Cloud Firestore] for scalable serverless databases'
+    evidence:
+    - README.md#Features
+  - name: '[Cloud CDN] for scalable content delivery and caching'
+    description: '[Cloud CDN] for scalable content delivery and caching'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - TypeScript
+    - HCL
+    - JavaScript
+    - Dockerfile
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@google-cloud/firestore'
+    - '@headlessui/react'
+    - '@heroicons/react'
+    - '@jest/globals'
+    - '@playwright/test'
+    - '@reduxjs/toolkit'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - autoprefixer
+    - eslint
+    - eslint-config-next
+    - eslint-config-prettier
+    - eslint-plugin-jest
+    - jest
+    - next
+    - next-auth
+    - postcss
+    - react
+    - react-dom
+    - react-redux
+    - tailwindcss
+    - ts-jest
+    - typescript
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/components/game-controls.tsx,
+    src/components/inventory.tsx, src/components/mission-history.tsx, src/components/navbar.tsx'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/developer-journey-app/blob/main/README.md
+  path: README.md
+  blob_sha: c68d43f0279a95aecef22ba231a3a27d7757f484
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: d68dba939097a738cc76bee2113946245227bed2
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 65cd954fa3bf426b4d2c95f34dabc4791d4ad82e
+  retrieved: true
+- type: manifest
+  path: scripts/package.json
+  blob_sha: 3dbc1ca591c0557e35b6004aeba250e6a70b56e3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 72847
+    HCL: 16255
+    JavaScript: 3182
+    Dockerfile: 1580
+    CSS: 654
+- type: Git tree
+  status: captured
+  sha: 4af374eb6050c8cdf11cac93fda7538818a289df
+  truncated: false
+- type: source_file
+  path: src/components/game-controls.tsx
+  blob_sha: e9affc8d4cd969f282353629d1ba7d8a6f888efc
+  retrieved: true
+- type: source_file
+  path: src/components/inventory.tsx
+  blob_sha: 9c4b6817630cf25b0c5b722989000ba4a183d8cb
+  retrieved: true
+- type: source_file
+  path: src/components/mission-history.tsx
+  blob_sha: f3dc8b63fb1579c5894bda52640f9822bee30292
+  retrieved: true
+- type: source_file
+  path: src/components/navbar.tsx
+  blob_sha: 726921b9988a8ae375616a16354eee0d3394a04f
+  retrieved: true

@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:40:49+00:00'
+evidence_fingerprint: cfe9c0cbaa686279df0051f3bbc711bf51168bb1816e999b022373f717c373e3
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Build26-DEM304-union-types-in-csharp
+  repository_id: 1206443907
+  url: https://github.com/microsoft/Build26-DEM304-union-types-in-csharp
+  description: Demo resources for the new union types feature in C# — type-safe discriminated unions for cleaner
+    pattern matching and domain modeling in .NET. From Microsoft Build 2026.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-19T20:53:01Z'
+  stars: 0
+  readme_url: https://github.com/microsoft/Build26-DEM304-union-types-in-csharp/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 59600e9c86946d98ec3b9d5ee9df4eab203958c1
+  manifest_paths: []
+  source_files_inspected:
+  - src/begin/1 - Demo/Program.cs
+  - src/begin/2 - Playground/Program.cs
+  - src/end/1 - Demo/Program.cs
+  - src/end/2 - Playground/Program.cs
+  repository_tree:
+    status: captured
+    sha: 66162115dc1f5e6cff4ffce15329ec6eede1108c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Union types are coming to C#. In this demo, Mads and Dustin show how unions model closed sets of data
+    shapes, commonly seen in wire protocols, enabling clearer intent and more confident, elegant consuming code.
+  why_used: Demo resources for the new union types feature in C# — type-safe discriminated unions for cleaner pattern
+    matching and domain modeling in .NET. From Microsoft Build 2026.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/begin/1 - Demo/Program.cs,
+    src/begin/2 - Playground/Program.cs, src/end/1 - Demo/Program.cs, src/end/2 - Playground/Program.cs'
+  setup_and_usage:
+  - '🚀 Getting started: If you''re following these steps at your own pace:'
+  - '🚀 Getting started: - Clone this repository'
+  - '🚀 Getting started: - Install the latest .NET SDK'
+  - '🚀 Getting started: - Open the code in Visual Studio'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Build26-DEM304-union-types-in-csharp/blob/main/README.md
+  path: README.md
+  blob_sha: 59600e9c86946d98ec3b9d5ee9df4eab203958c1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 1806
+- type: Git tree
+  status: captured
+  sha: 66162115dc1f5e6cff4ffce15329ec6eede1108c
+  truncated: false
+- type: source_file
+  path: src/begin/1 - Demo/Program.cs
+  blob_sha: 6830ec0903497912fddd25b44da86e376a30d21c
+  retrieved: true
+- type: source_file
+  path: src/begin/2 - Playground/Program.cs
+  blob_sha: 5f282702bb03ef11d7184d19c80927b47f919764
+  retrieved: true
+- type: source_file
+  path: src/end/1 - Demo/Program.cs
+  blob_sha: fa47bacce4c07a436adba7bf6dd0fc1caf275978
+  retrieved: true
+- type: source_file
+  path: src/end/2 - Playground/Program.cs
+  blob_sha: b4a982afa0d04770735e596cf8d5923293670fd0
+  retrieved: true

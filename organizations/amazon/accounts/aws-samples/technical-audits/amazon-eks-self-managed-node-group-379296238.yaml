@@ -1,0 +1,75 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:51:00+00:00'
+evidence_fingerprint: f5df3f417cee182f77c99d04ad3f84fd8228645ccf18f5a796c2870aea81e5f3
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-eks-self-managed-node-group
+  repository_id: 379296238
+  url: https://github.com/aws-samples/amazon-eks-self-managed-node-group
+  description: Terraform module to create Amazon EKS self-managed node groups on AWS
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-06-24T00:20:49Z'
+  stars: 12
+  readme_url: https://github.com/aws-samples/amazon-eks-self-managed-node-group/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 14ed4bb282fe33d304d772b6dc5eb1e4d846a81f
+  manifest_paths: []
+  source_files_inspected:
+  - user_data.sh
+  repository_tree:
+    status: captured
+    sha: 57d42f31fbb4f78016dde071065cd39021e5c99d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '*Create Amazon Elastic Kubernetes Service (Amazon EKS) self-managed node groups on AWS using HashiCorp
+    Terraform.*'
+  why_used: Terraform module to create Amazon EKS self-managed node groups on AWS
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: user_data.sh'
+  setup_and_usage:
+  - 'Usage: This module contains the required resources to deploy an *Amazon EKS self-managed node group* on AWS.'
+  - 'Usage: To allow the nodes to register with your EKS cluster, you will need to configure the AWS IAM Authenticator
+    (aws-auth) ConfigMap with the node group''s IAM role and add the role to the system:bootstrappers and system:nodes
+    Kubernetes RBAC groups. You can use the [kubernetes]() Terraform provider and the [kubernetes_config_map]()
+    resource to manage th'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-eks-self-managed-node-group/blob/main/README.md
+  path: README.md
+  blob_sha: 14ed4bb282fe33d304d772b6dc5eb1e4d846a81f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 10682
+    Shell: 309
+- type: Git tree
+  status: captured
+  sha: 57d42f31fbb4f78016dde071065cd39021e5c99d
+  truncated: false
+- type: source_file
+  path: user_data.sh
+  blob_sha: 9e77a03aa58a101a349d905d4d99f2e165456778
+  retrieved: true

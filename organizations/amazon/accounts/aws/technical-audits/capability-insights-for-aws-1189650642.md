@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-26T00:21:44+00:00
+- Generated: 2026-12-31T09:49:38+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, source/constructs/package.json, source/lambda/package.json, source/shared/package.json, source/website/package.json
 - Sampled source files: source/constructs/lib/index.ts, source/website/app/constants/app.ts, source/constructs/bin/app.ts, source/constructs/lib/stacks/capability-insights-stack.test.ts
 - Git tree state: captured
-- Evidence fingerprint: 5ad2786956b93322c7e531a7138a465e28755c9ed752b43f46e59919e3d47f53
+- Evidence fingerprint: 46f0a6694f7150393fea51c06c9305d6cf7c19b96d9c113c56d356205c15b236
 
 ## Unverified / unknown
 

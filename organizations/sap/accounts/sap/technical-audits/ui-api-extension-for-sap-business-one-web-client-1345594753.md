@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-25T00:48:09+00:00
+- Generated: 2026-12-31T10:03:45+00:00
 
 ## Project purpose
 
@@ -14,7 +14,7 @@ This VS Code extension is built on GitHub Copilot and helps you build UI API ext
 
 ## Why this project is used
 
-A Visual Studio Code extension on GithubGitHub Copilot to support UI API development for SAP Business One, Web cClient UI API development.
+A Visual Studio Code extension on GithubGitHub Copilot to support UI API development for SAP Business One, Web Client UI API development.
 
 ## Core features
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: package.json, references/sbo-webclient-uiapi-sdk/package.json
 - Sampled source files: src/commands/CreateWorkspace.ts, src/commands/InspectUIControl.ts, src/commands/InstallSdkToGlobalNodeModules.ts, src/commands/openWebClientURLSetting.ts
 - Git tree state: captured
-- Evidence fingerprint: f2352d6be6e038637296ff918f6f2b47829ac20dbb8fafa2924178bd4dcb8404
+- Evidence fingerprint: f68218f6fcb558a0a5ae7291da9f100ddfd2ad8a6c29f38af6831bba86ec0391
 
 ## Unverified / unknown
 

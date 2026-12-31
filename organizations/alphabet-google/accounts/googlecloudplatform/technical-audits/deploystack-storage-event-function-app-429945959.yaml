@@ -1,0 +1,155 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:40:10+00:00'
+evidence_fingerprint: 00bbcce9f78af5fc4a28d2518d7889531748f46c80b744248b197dc3ecb73c83
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/deploystack-storage-event-function-app
+  repository_id: 429945959
+  url: https://github.com/GoogleCloudPlatform/deploystack-storage-event-function-app
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-18T08:12:48Z'
+  stars: 6
+  readme_url: https://github.com/GoogleCloudPlatform/deploystack-storage-event-function-app/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 512c1ea021572ccc3e4b7e8555194d13cedda869
+  manifest_paths:
+  - code/Makefile
+  - code/app/Dockerfile
+  - code/app/go.mod
+  - code/app/Makefile
+  - code/function/go.mod
+  - code/function/Makefile
+  source_files_inspected:
+  - code/app/main.go
+  - code/app/main_test.go
+  - code/app/static/main.js
+  - code/app/storage.go
+  repository_tree:
+    status: captured
+    sha: ba14206b81cd7d11d8c7dcb0eb1b48171dc04793
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a simple thumbnail maker that uses a Cloud Storage bucket and a Cloud Functions based watcher
+    to make thumbnails for uploaded images.
+  why_used: This is a simple thumbnail maker that uses a Cloud Storage bucket and a Cloud Functions based watcher
+    to make thumbnails for uploaded images.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - JavaScript
+    - HCL
+    - CSS
+    - Makefile
+    - HTML
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - cloud.google.com/go
+    - cloud.google.com/go/storage
+    - github.com/census-instrumentation/opencensus-proto
+    - github.com/cespare/xxhash
+    - github.com/cncf/udpa/go
+    - github.com/cncf/xds/go
+    - github.com/envoyproxy/go-control-plane
+    - github.com/envoyproxy/protoc-gen-validate
+    - github.com/felixge/httpsnoop
+    - github.com/golang/groupcache
+    - github.com/golang/protobuf
+    - github.com/google/go-cmp
+    - github.com/googleapis/gax-go/v2
+    - github.com/gorilla/handlers
+    - github.com/gorilla/mux
+    - go.opencensus.io
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sys
+    - golang.org/x/text
+    - golang.org/x/xerrors
+    - google.golang.org/api
+    - google.golang.org/appengine
+    - google.golang.org/genproto
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: code/app/main.go,
+    code/app/main_test.go, code/app/static/main.js, code/app/storage.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/deploystack-storage-event-function-app/blob/main/README.md
+  path: README.md
+  blob_sha: 512c1ea021572ccc3e4b7e8555194d13cedda869
+  retrieved: true
+- type: manifest
+  path: code/Makefile
+  blob_sha: 5d563ab9f11ce5892566947bf4909c850c5cc01e
+  retrieved: true
+- type: manifest
+  path: code/app/Dockerfile
+  blob_sha: 4b646565393cd0d6a09dd339948c554578ff9871
+  retrieved: true
+- type: manifest
+  path: code/app/go.mod
+  blob_sha: 8579e0f34aa77c31f070357bf14fcea7032b7e7e
+  retrieved: true
+- type: manifest
+  path: code/app/Makefile
+  blob_sha: bf913af50a2b6136e59cb65d4575ed903bb60f9f
+  retrieved: true
+- type: manifest
+  path: code/function/go.mod
+  blob_sha: 8401733714a7f23e8641cc262c7757c62d2ac75c
+  retrieved: true
+- type: manifest
+  path: code/function/Makefile
+  blob_sha: a917605b0739d1fb3ec2877bd899a6de8c92ceef
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 37103
+    JavaScript: 6420
+    HCL: 5014
+    CSS: 2392
+    Makefile: 2273
+    HTML: 1563
+    Dockerfile: 746
+- type: Git tree
+  status: captured
+  sha: ba14206b81cd7d11d8c7dcb0eb1b48171dc04793
+  truncated: false
+- type: source_file
+  path: code/app/main.go
+  blob_sha: 7dda1673a8fcb667e516180e3f9502dc1eca4a73
+  retrieved: true
+- type: source_file
+  path: code/app/main_test.go
+  blob_sha: 00d6eca3b5860252db6cfe95746e2ce03ad03b45
+  retrieved: true
+- type: source_file
+  path: code/app/static/main.js
+  blob_sha: 683186cc19a711095e2cbfe6d15f7a68f64e2716
+  retrieved: true
+- type: source_file
+  path: code/app/storage.go
+  blob_sha: f557084ac7e65c47e09be93736685bd955b89bdd
+  retrieved: true

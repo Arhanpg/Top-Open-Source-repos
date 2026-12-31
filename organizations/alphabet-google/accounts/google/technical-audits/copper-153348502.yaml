@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:53:17+00:00'
+evidence_fingerprint: 2ecdd7fa9f72e046ff067c67659c6a78d31678a0dacc206a3b2e3df73d2d764f
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/copper
+  repository_id: 153348502
+  url: https://github.com/google/copper
+  description: Copper is a module aimed at providing low-level hardware abstraction layers (HAL) as Python modules.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-08-19T22:11:36Z'
+  stars: 16
+  readme_url: https://github.com/google/copper/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 79cbc3cd5a23599fdbd84b58fe1bcfae02567c62
+  manifest_paths:
+  - setup.py
+  - docs/Makefile
+  source_files_inspected:
+  - copper/__init__.py
+  - copper/delegate.py
+  - copper/i2c/__init__.py
+  - copper/i2c/htu21d.py
+  repository_tree:
+    status: captured
+    sha: 89dbd55a7597cbd5e6973405ac848cd61d2773ad
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Copper is a module aimed at providing low-level hardware abstraction layers (HAL) as Python modules.
+    Copper aims to create a simple and well designed API that will allow engineers with a diversity of skill sets
+    and skill levels to develop complex eletromechanical systems from common off-the-shelf components.
+  why_used: Copper is a module aimed at providing low-level hardware abstraction layers (HAL) as Python modules.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: copper/__init__.py,
+    copper/delegate.py, copper/i2c/__init__.py, copper/i2c/htu21d.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/copper/blob/master/README.md
+  path: README.md
+  blob_sha: 79cbc3cd5a23599fdbd84b58fe1bcfae02567c62
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 2a650624c3a11e6ec6f361eabe48a6970f5d2d89
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: ab0e0cb9a6c7bea5f7200637b03255591ea9fc99
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 47244
+- type: Git tree
+  status: captured
+  sha: 89dbd55a7597cbd5e6973405ac848cd61d2773ad
+  truncated: false
+- type: source_file
+  path: copper/__init__.py
+  blob_sha: 47dd4a835fd5084c09e66784023cf8acaeb1d70e
+  retrieved: true
+- type: source_file
+  path: copper/delegate.py
+  blob_sha: eac7b815d767d375cefded8b9406926436880205
+  retrieved: true
+- type: source_file
+  path: copper/i2c/__init__.py
+  blob_sha: 47dd4a835fd5084c09e66784023cf8acaeb1d70e
+  retrieved: true
+- type: source_file
+  path: copper/i2c/htu21d.py
+  blob_sha: c35d355eba7877a425c737cb6ca0c0f14fba5582
+  retrieved: true

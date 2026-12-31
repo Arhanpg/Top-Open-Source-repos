@@ -1,0 +1,144 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T10:05:45+00:00'
+evidence_fingerprint: 485944b5c9cfc8c6d4519fef00b7a165dfb77bce8f4a214f3af851f7d990e45e
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/cross-app-local-ai
+  repository_id: 1342331554
+  url: https://github.com/awslabs/cross-app-local-ai
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-09T23:28:41Z'
+  stars: 10
+  readme_url: https://github.com/awslabs/cross-app-local-ai/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 809bc5eb63db86cf7d9f2aee5c612fe61d98819e
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - Sources/App/AppPreferences.swift
+  - Sources/App/AppResolver.swift
+  - Sources/App/AppState+Pipelines.swift
+  - Sources/App/AppState+ReadAloud.swift
+  repository_tree:
+    status: captured
+    sha: 2ff045df400d4a318d10b25636456a8ffe09de71
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A native macOS menu bar application that brings AI-powered text generation, speech-to-text (STT), and
+    text-to-speech (TTS) to any application on your Mac. Using global hotkeys and a floating overlay, it captures
+    text from whichever app you're working in, refines or explains it via an LLM, and inserts the result back —
+    all without leaving your current context.
+  why_used: A native macOS menu bar application that brings AI-powered text generation, speech-to-text (STT), and
+    text-to-speech (TTS) to any application on your Mac. Using global hotkeys and a floating overlay, it captures
+    text from whichever app you're working in, refines or explains it via an LLM, and inserts the result back —
+    all without leaving your current context.
+  core_features:
+  - name: '**Text Refinement (LLM)** — select text in any app, press a hotkey, and get a context-aware rewrite.
+      Per-application system prompt templates (Slack, Outlook, Gm'
+    description: '**Text Refinement (LLM)** — select text in any app, press a hotkey, and get a context-aware rewrite.
+      Per-application system prompt templates (Slack, Outlook, Gmail, VS Code, Word, and more), streaming generation,
+      iterative refinement, an explain mode, quick-prompt shortcuts, and per-app adaptive learning of your writing
+      preferences.'
+    evidence:
+    - README.md#Features
+  - name: '**Voice Input (STT)** — push-to-talk dictation powered by WhisperKit, running on the Apple Neural Engine.
+      Multiple model tiers (75 MB to 3.1 GB), 39 supported l'
+    description: '**Voice Input (STT)** — push-to-talk dictation powered by WhisperKit, running on the Apple Neural
+      Engine. Multiple model tiers (75 MB to 3.1 GB), 39 supported languages, configurable input device.'
+    evidence:
+    - README.md#Features
+  - name: '**Read Aloud (TTS)** — on-device neural text-to-speech (Kokoro-82M via CoreML) with word-level highlighting
+      synchronized to playback, adjustable speed, and an o'
+    description: '**Read Aloud (TTS)** — on-device neural text-to-speech (Kokoro-82M via CoreML) with word-level
+      highlighting synchronized to playback, adjustable speed, and an optional LLM-powered summarize action for
+      long selections. Falls back to the system AVSpeechSynthesizer when the neural model isn''t available yet.'
+    evidence:
+    - README.md#Features
+  - name: '**Flexible model execution** — the same interface works whether inference happens locally via llama.cpp
+      with Metal acceleration, or in the cloud via Amazon Bedr'
+    description: '**Flexible model execution** — the same interface works whether inference happens locally via
+      llama.cpp with Metal acceleration, or in the cloud via Amazon Bedrock (Claude, Amazon Nova), using your existing
+      AWS credential chain.'
+    evidence:
+    - README.md#Features
+  - name: '**Model integrity verification** — all model downloads are verified with streaming SHA-256 hashing and
+      automatically re-downloaded on mismatch.'
+    description: '**Model integrity verification** — all model downloads are verified with streaming SHA-256 hashing
+      and automatically re-downloaded on mismatch.'
+    evidence:
+    - README.md#Features
+  - name: '**Privacy-respecting telemetry** — anonymous, opt-out, daily-aggregate-only usage counts. The telemetry
+      system is a no-op in builds without configured credentia'
+    description: '**Privacy-respecting telemetry** — anonymous, opt-out, daily-aggregate-only usage counts. The
+      telemetry system is a no-op in builds without configured credentials, which is the default for anyone building
+      from this source.'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Swift
+    - Shell
+    - Makefile
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Sources/App/AppPreferences.swift,
+    Sources/App/AppResolver.swift, Sources/App/AppState+Pipelines.swift, Sources/App/AppState+ReadAloud.swift'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See SECURITY.md for documented security considerations and accepted risks, including the XPC credential
+    helper design, SPM supply chain posture, and Accessibility permission scope. If you discover a potential security
+    issue, please follow the instructions there rather than opening a public issue.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/cross-app-local-ai/blob/main/README.md
+  path: README.md
+  blob_sha: 809bc5eb63db86cf7d9f2aee5c612fe61d98819e
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: b975a6acd1e303444c051760bc57514eb81b7f28
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 1209758
+    Shell: 30109
+    Makefile: 3863
+    HTML: 2475
+- type: Git tree
+  status: captured
+  sha: 2ff045df400d4a318d10b25636456a8ffe09de71
+  truncated: false
+- type: source_file
+  path: Sources/App/AppPreferences.swift
+  blob_sha: e38a822c8ca4a74c19b4f3623e63d0008fabbdbb
+  retrieved: true
+- type: source_file
+  path: Sources/App/AppResolver.swift
+  blob_sha: ca848cb9e1d9887d49cd2ad77bf48a3c6737164d
+  retrieved: true
+- type: source_file
+  path: Sources/App/AppState+Pipelines.swift
+  blob_sha: b9241d75f4ce9062aac08627c091d5ba29f24d69
+  retrieved: true
+- type: source_file
+  path: Sources/App/AppState+ReadAloud.swift
+  blob_sha: 2ab0483e1f6fce786107dfd1a65215a08e8a00ed
+  retrieved: true

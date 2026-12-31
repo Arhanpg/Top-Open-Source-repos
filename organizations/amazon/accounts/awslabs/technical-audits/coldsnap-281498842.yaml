@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:44:33+00:00'
+evidence_fingerprint: 6615e5184e6db4b614feb85ed7014ab57c31cc1afd84bebd303d1e62486598a5
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/coldsnap
+  repository_id: 281498842
+  url: https://github.com/awslabs/coldsnap
+  description: A command line interface for Amazon EBS snapshots
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-10T22:13:43Z'
+  stars: 282
+  readme_url: https://github.com/awslabs/coldsnap/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: 588dd6e7151802ea231317d9d6c7497ff9734562
+  manifest_paths:
+  - Cargo.toml
+  source_files_inspected:
+  - src/bin/coldsnap/main.rs
+  - src/lib.rs
+  - src/block_device.rs
+  - src/download.rs
+  repository_tree:
+    status: captured
+    sha: 017ec9e39b1094f4bce2af28ec29c5ab70cb4f47
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: coldsnap --------
+  why_used: A command line interface for Amazon EBS snapshots
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    frameworks_and_libraries: []
+    dependencies:
+    - argh
+    - async-trait
+    - aws-config
+    - aws-sdk-ebs
+    - aws-sdk-ec2
+    - aws-types
+    - base64
+    - bytes
+    - env_logger
+    - futures
+    - indicatif
+    - log
+    - nix
+    - serde
+    - serde_json
+    - sha2
+    - snafu
+    - tempfile
+    - tokio
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/bin/coldsnap/main.rs,
+    src/lib.rs, src/block_device.rs, src/download.rs'
+  setup_and_usage:
+  - 'Installation: coldsnap can be installed using cargo.'
+  - 'Installation: $ cargo install --locked coldsnap'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/coldsnap/blob/develop/README.md
+  path: README.md
+  blob_sha: 588dd6e7151802ea231317d9d6c7497ff9734562
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: b9fcd78200cc81df23bc24247fe843c9d29a991d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 88152
+- type: Git tree
+  status: captured
+  sha: 017ec9e39b1094f4bce2af28ec29c5ab70cb4f47
+  truncated: false
+- type: source_file
+  path: src/bin/coldsnap/main.rs
+  blob_sha: 8f86a48d58622f4aa2cf2e6a4ec3e8e4c6bedbee
+  retrieved: true
+- type: source_file
+  path: src/lib.rs
+  blob_sha: 9b209a624dc606f9020388cb8442188f1bd63c59
+  retrieved: true
+- type: source_file
+  path: src/block_device.rs
+  blob_sha: c309bf363f95d76c86d328921335e032cf4671f7
+  retrieved: true
+- type: source_file
+  path: src/download.rs
+  blob_sha: 4d8561c2f533e04abea2b7bd713d28ce749da195
+  retrieved: true

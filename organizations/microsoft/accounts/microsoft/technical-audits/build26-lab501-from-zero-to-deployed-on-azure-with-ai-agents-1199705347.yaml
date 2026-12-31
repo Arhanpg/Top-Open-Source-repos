@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T10:03:21+00:00'
+evidence_fingerprint: 00e758547087287d52fd0c1ea8150357017a142d8b01e96870e9fcba99a9a54c
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Build26-LAB501-from-zero-to-deployed-on-azure-with-ai-agents
+  repository_id: 1199705347
+  url: https://github.com/microsoft/Build26-LAB501-from-zero-to-deployed-on-azure-with-ai-agents
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-03T14:44:37Z'
+  stars: 56
+  readme_url: https://github.com/microsoft/Build26-LAB501-from-zero-to-deployed-on-azure-with-ai-agents/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1b9884e2807f3fa875a7f56b68563bd71abc74f7
+  manifest_paths:
+  - src/Dockerfile
+  - src/requirements.txt
+  source_files_inspected:
+  - src/app.py
+  repository_tree:
+    status: captured
+    sha: ff12c7a7f0606700b2c0fcefb6869218f64d3132
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: English | 한국어
+  why_used: English | 한국어
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - Python
+    - CSS
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - azure-cosmos
+    - azure-identity
+    - flask
+    - gunicorn
+    - python-dotenv
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/app.py'
+  setup_and_usage:
+  - '🏫 Getting started in a guided session: To get started in a guided lab session:'
+  - '🏫 Getting started in a guided session: - Sign in to your Skillable lab VM and start **Docker Desktop**'
+  - '🏫 Getting started in a guided session: - Open PowerShell and run az login, azd auth login, then copilot — follow
+    Login & Launch to install the **Azure Skills** plugin (/plugin install azure@azure-skills)'
+  - '🏫 Getting started in a guided session: - Follow the Lab Overview and work through the four scenarios in order'
+  - '🏠 Getting started in your own environment: If you''re following these steps at your own pace:'
+  - '🏠 Getting started in your own environment: - Clone this repository: git clone https://github.com/microsoft/Build26-LAB501.git'
+  - '🏠 Getting started in your own environment: - Install the prerequisites: Python 3.13+, Docker Desktop, Git,
+    Azure CLI (with Bicep), Azure Developer CLI (azd), GitHub Copilot CLI, and an Azure subscription with Contributor
+    access'
+  - '🏠 Getting started in your own environment: - Provision your own Azure Cosmos DB with the LEGO dataset (database
+    LegoDatabase, container legoSets), then start at Set Up the Starter App and work through the four scenarios'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Build26-LAB501-from-zero-to-deployed-on-azure-with-ai-agents/blob/main/README.md
+  path: README.md
+  blob_sha: 1b9884e2807f3fa875a7f56b68563bd71abc74f7
+  retrieved: true
+- type: manifest
+  path: src/Dockerfile
+  blob_sha: bbc22fc927dbd520e1dd2dbaf60b3e6f29e412a1
+  retrieved: true
+- type: manifest
+  path: src/requirements.txt
+  blob_sha: 6bd5442a3813bcf432d56e9787911541f5b81d12
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 36577
+    Python: 6132
+    CSS: 3914
+    Dockerfile: 223
+- type: Git tree
+  status: captured
+  sha: ff12c7a7f0606700b2c0fcefb6869218f64d3132
+  truncated: false
+- type: source_file
+  path: src/app.py
+  blob_sha: 26184f4de4f05137d645690adf3e15b4d174ed7f
+  retrieved: true

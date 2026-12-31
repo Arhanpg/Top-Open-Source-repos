@@ -1,0 +1,78 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:44:08+00:00'
+evidence_fingerprint: 990f7fba0bc85e35ef780d4b7a012e6867380dbc664518fcc012f8f37bbe0f08
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/deterministic_encryption_bq_with_udf_policytags
+  repository_id: 917778704
+  url: https://github.com/GoogleCloudPlatform/deterministic_encryption_bq_with_udf_policytags
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-01-25T15:06:27Z'
+  stars: 2
+  readme_url: https://github.com/GoogleCloudPlatform/deterministic_encryption_bq_with_udf_policytags/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 948ed53f88e3095a56a833b37bff1601089b8d55
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 92a339b6b9b1bea69ec42114c6d16683dd196b85
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This demo covers two use cases of User Defined Functions (UDF): 1. It shows how to use UDFs directly
+    in a BigQuery query to encrypt/decrypt data deterministically at query time. 1. It shows how Policy Tags and
+    Data Policies use UDF as custom Data Masking Policy routines in BigQuery, to automatically **encrypt data deterministically
+    at query time**, while the data is stored in clear text in the BigQuery Table.'
+  why_used: 'This demo covers two use cases of User Defined Functions (UDF): 1. It shows how to use UDFs directly
+    in a BigQuery query to encrypt/decrypt data deterministically at query time. 1. It shows how Policy Tags and
+    Data Policies use UDF as custom Data Masking Policy routines in BigQuery, to automatically **encrypt data deterministically
+    at query time**, while the data is stored in clear text in the BigQuery Table.'
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Usage: 1. **Configure Variables:** Edit the var-sample.auto.tfvars file to set values for project ID, region,
+    key ring name, key name, user emails for Clare and Bob, and dataset/table details.'
+  - 'Usage: 2. **Initialize Terraform:** Run terraform init to initialize the working directory.'
+  - 'Usage: 3. **Plan and Apply:** Use terraform plan to preview the changes and terraform apply to create the resources.'
+  - 'Usage: 4. **Create a wrapped DEK Tink key:** After creating all resources via terraform, run this query as
+    the Admin (or Data Owner) in the BQ UI to obtain a wrapped key using the KMS KEK:'
+  - 'Usage: FORMAT(''%T'', FROM_BASE64(TO_BASE64('
+  - 'Usage: KEYS.NEW_WRAPPED_KEYSET('
+  - 'Usage: ''gcp-kms://projects/PROJECT_ID/locations/GCP_REGION/keyRings/KMS_KEY_RING_ID/cryptoKeys/KMS_KEY_ID'','
+  - 'Usage: ''DETERMINISTIC_AEAD_AES_SIV_CMAC_256'''
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/deterministic_encryption_bq_with_udf_policytags/blob/main/README.md
+  path: README.md
+  blob_sha: 948ed53f88e3095a56a833b37bff1601089b8d55
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 43058
+- type: Git tree
+  status: captured
+  sha: 92a339b6b9b1bea69ec42114c6d16683dd196b85
+  truncated: false

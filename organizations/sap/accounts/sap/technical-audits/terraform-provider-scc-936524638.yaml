@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-25T00:43:45+00:00'
-evidence_fingerprint: 8697ce3e53b393ce53b17ba4dceb6c627c4cc3d5af41aa933eb08bb81a1c894d
+generated_at: '2026-12-31T10:02:25+00:00'
+evidence_fingerprint: e7f4a451c2463b98103af5b6d56748f74ebc7ef533baaa864fc06e2f1c9cd073
 repository_metadata:
   company: SAP
   account: SAP
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-18T16:12:48Z'
+  pushed_at: '2026-12-24T06:19:19Z'
   stars: 14
   readme_url: https://github.com/SAP/terraform-provider-scc/blob/main/README.md
   readme_path: README.md
@@ -25,11 +25,11 @@ repository_metadata:
   source_files_inspected:
   - main.go
   - .devcontainer/scripts/install-tflint.sh
+  - .github/scripts/fetch_scc_authentication_data.sh
   - .github/scripts/fixtureDriftDetect.sh
-  - internal/api/apiObjects/types_backend_trust_store.go
   repository_tree:
     status: captured
-    sha: 18f8b249f539ce8160dfa8149a4c65a70040c2bf
+    sha: b8ee7e48ba82b95a280afff8c210d99cafac65b7
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -111,7 +111,7 @@ analysis:
     infrastructure: []
     platforms: []
   architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.go, .devcontainer/scripts/install-tflint.sh,
-    .github/scripts/fixtureDriftDetect.sh, internal/api/apiObjects/types_backend_trust_store.go'
+    .github/scripts/fetch_scc_authentication_data.sh, .github/scripts/fixtureDriftDetect.sh'
   setup_and_usage:
   - 'Usage of the Provider: Refer to the Quick Start Guide for instructions to efficiently begin utilizing the Terraform
     Provider for SAP Cloud Identity Services. For the best experience using the Terraform Provider for SAP Cloud
@@ -152,7 +152,7 @@ evidence_sources:
     Makefile: 522
 - type: Git tree
   status: captured
-  sha: 18f8b249f539ce8160dfa8149a4c65a70040c2bf
+  sha: b8ee7e48ba82b95a280afff8c210d99cafac65b7
   truncated: false
 - type: source_file
   path: main.go
@@ -163,10 +163,10 @@ evidence_sources:
   blob_sha: 8a09022dc2ab9f333712a9966343a7f5c759a37f
   retrieved: true
 - type: source_file
-  path: .github/scripts/fixtureDriftDetect.sh
-  blob_sha: dbe3ed77d5792c3eb642b637f23b29b6016b7945
+  path: .github/scripts/fetch_scc_authentication_data.sh
+  blob_sha: c312b8438c7b8bb07c250ba80bb08f4d6a348a94
   retrieved: true
 - type: source_file
-  path: internal/api/apiObjects/types_backend_trust_store.go
-  blob_sha: 9dde430f531fd293dd94621a9d6346cef898f477
+  path: .github/scripts/fixtureDriftDetect.sh
+  blob_sha: dbe3ed77d5792c3eb642b637f23b29b6016b7945
   retrieved: true

@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:56:33+00:00'
+evidence_fingerprint: 4de6b726b79b4b6a4d8ee7073b2e9e30b80c1be0161e0c67e20a508dc7b281cf
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/WorkloadBuilder
+  repository_id: 418370924
+  url: https://github.com/Azure/WorkloadBuilder
+  description: Repository for ARM templates used by WorkloadBuilder Service
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-01-14T02:58:48Z'
+  stars: 0
+  readme_url: https://github.com/Azure/WorkloadBuilder/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5cd7cecfc87a7a3d4fe78421b6e04ba7d501b1b0
+  manifest_paths: []
+  source_files_inspected:
+  - src/main/arm/nestedtemplates/configured-cluster/scripts/adminMigration.sh
+  - src/main/arm/nestedtemplates/configured-cluster/scripts/managedMigration.sh
+  - src/main/arm/nestedtemplates/configured-cluster/scripts/managedStart.sh
+  - src/main/arm/nestedtemplates/configured-cluster/scripts/migration.sh
+  repository_tree:
+    status: captured
+    sha: 54a9cccf665dd254695636313f41ef3c7c09576f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> This repo has been populated by an initial template to help get you started. Please > make sure to
+    update the content to build a great experience for community-building.'
+  why_used: Repository for ARM templates used by WorkloadBuilder Service
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/arm/nestedtemplates/configured-cluster/scripts/adminMigration.sh,
+    src/main/arm/nestedtemplates/configured-cluster/scripts/managedMigration.sh, src/main/arm/nestedtemplates/configured-cluster/scripts/managedStart.sh,
+    src/main/arm/nestedtemplates/configured-cluster/scripts/migration.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/WorkloadBuilder/blob/main/README.md
+  path: README.md
+  blob_sha: 5cd7cecfc87a7a3d4fe78421b6e04ba7d501b1b0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 51436
+- type: Git tree
+  status: captured
+  sha: 54a9cccf665dd254695636313f41ef3c7c09576f
+  truncated: false
+- type: source_file
+  path: src/main/arm/nestedtemplates/configured-cluster/scripts/adminMigration.sh
+  blob_sha: 19c3039e205ce895986baf953b7b0cdf482f24ef
+  retrieved: true
+- type: source_file
+  path: src/main/arm/nestedtemplates/configured-cluster/scripts/managedMigration.sh
+  blob_sha: acdc141733789807efe4991d6f5c07a76abafdee
+  retrieved: true
+- type: source_file
+  path: src/main/arm/nestedtemplates/configured-cluster/scripts/managedStart.sh
+  blob_sha: aff416ac4afe2343c56fa240e3dbbc73e46d4586
+  retrieved: true
+- type: source_file
+  path: src/main/arm/nestedtemplates/configured-cluster/scripts/migration.sh
+  blob_sha: 50b9c1f6027e7064f82bdddfc7400403167af762
+  retrieved: true

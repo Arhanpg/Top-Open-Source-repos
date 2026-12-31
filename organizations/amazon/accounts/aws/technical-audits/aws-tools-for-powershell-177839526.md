@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-25T20:04:29+00:00
+- Generated: 2026-12-31T09:41:39+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: buildtools/benchmarks/test.sh, generator/AWSPSGenerator/CommandLineParser.cs, generator/AWSPSGenerator/Program.cs, generator/AWSPSGenerator/Properties/AssemblyInfo.cs
 - Git tree state: captured
-- Evidence fingerprint: bdf868f776d4c48389aabb3bea4fd1dc32b75d2fff17ff023b6e472d77df9bef
+- Evidence fingerprint: 5f58396d5e060d99aaa884473fccc6bcded05613235529fe746aeb9fd3634ddd
 
 ## Unverified / unknown
 

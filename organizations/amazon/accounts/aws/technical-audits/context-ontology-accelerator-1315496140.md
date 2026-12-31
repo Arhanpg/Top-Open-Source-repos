@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-26T08:55:00+00:00
+- Generated: 2026-12-31T09:56:10+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Makefile, package.json, pyproject.toml, connectors/package.json, connectors/pom.xml, external-docs/package.json
 - Sampled source files: coa-ai/workflow-agents/src/coa_workflow_agents/__main__.py, coa-ai/workflow-agents/src/coa_workflow_agents/server.py, connectors/cdk-toolkit/src/index.ts, external-docs/src/pages/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 09d2c0a919b03727af614a9d247c48baa95744b1d1666d731a5a5c0eef5cb5de
+- Evidence fingerprint: 05123585256b72a6b5e387dca2d9aa8a23087a18ee393a1c741b6b7fd04997dd
 
 ## Unverified / unknown
 

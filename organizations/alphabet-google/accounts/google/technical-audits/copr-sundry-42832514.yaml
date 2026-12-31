@@ -1,0 +1,119 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:54:38+00:00'
+evidence_fingerprint: b70a05648201d00cdb1a8faa2cbde8e9452509c01d503cb635fc52ece706a3bc
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/copr-sundry
+  repository_id: 42832514
+  url: https://github.com/google/copr-sundry
+  description: Collection of rpm spec files for various packages.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-02-05T17:39:03Z'
+  stars: 14
+  readme_url: https://github.com/google/copr-sundry/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e5231f77a367409d8494a56589ba46b9b521b2a4
+  manifest_paths:
+  - docker/base-build/Dockerfile
+  - docker/base/Dockerfile
+  - docker/django-build/Dockerfile
+  - docker/django/Dockerfile
+  - docker/golang-build/Dockerfile
+  - docker/golang/Dockerfile
+  source_files_inspected:
+  - docker/base-build/build.sh
+  - docker/base/build.sh
+  - docker/base/clean.sh
+  - docker/django-build/build.sh
+  repository_tree:
+    status: captured
+    sha: 0d12d67b6712a314917f01f274bdb19471300024
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Collection of rpm spec files and docker images for various packages.
+  why_used: Collection of rpm spec files for various packages.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Dockerfile
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: docker/base-build/build.sh,
+    docker/base/build.sh, docker/base/clean.sh, docker/django-build/build.sh'
+  setup_and_usage:
+  - 'Installation: Please see instructions at COPR'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/copr-sundry/blob/master/README.md
+  path: README.md
+  blob_sha: e5231f77a367409d8494a56589ba46b9b521b2a4
+  retrieved: true
+- type: manifest
+  path: docker/base-build/Dockerfile
+  blob_sha: 6402684164717d6987e0f3fb5d59342b67cb3f1a
+  retrieved: true
+- type: manifest
+  path: docker/base/Dockerfile
+  blob_sha: fc94e70c94f544fb61898d4a8e13e549db282a1a
+  retrieved: true
+- type: manifest
+  path: docker/django-build/Dockerfile
+  blob_sha: 464865ece79807bf79b1798c81ef39d8f1c50b5d
+  retrieved: true
+- type: manifest
+  path: docker/django/Dockerfile
+  blob_sha: 1aa1ba7fea6ce6fbfe4d92ec27dea77e32cd865b
+  retrieved: true
+- type: manifest
+  path: docker/golang-build/Dockerfile
+  blob_sha: 1b1e9a079f7e19e66305b74d7addb5a1f5f761a5
+  retrieved: true
+- type: manifest
+  path: docker/golang/Dockerfile
+  blob_sha: 5575d67ef8ea3af7a165920915f1d773befe4ebe
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 30754
+    Dockerfile: 12906
+    Python: 6360
+- type: Git tree
+  status: captured
+  sha: 0d12d67b6712a314917f01f274bdb19471300024
+  truncated: false
+- type: source_file
+  path: docker/base-build/build.sh
+  blob_sha: 68e83c4d27696ddfe550bf330dbd0aab241eb2ca
+  retrieved: true
+- type: source_file
+  path: docker/base/build.sh
+  blob_sha: 5589b3f7c4ecc2a4ae31a5e840c320b209a97521
+  retrieved: true
+- type: source_file
+  path: docker/base/clean.sh
+  blob_sha: f9971b3949ef97431dc64bdef62ff81bbbd35c35
+  retrieved: true
+- type: source_file
+  path: docker/django-build/build.sh
+  blob_sha: e93f45375d73f0389f06fe2bbfe02296b0a063fc
+  retrieved: true

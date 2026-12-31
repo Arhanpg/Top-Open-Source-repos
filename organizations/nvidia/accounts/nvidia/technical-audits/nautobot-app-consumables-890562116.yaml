@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:50:21+00:00'
+evidence_fingerprint: e19d7b411ac044ddb3ef486e7919784c0d77bfba0a349a7f21984c7913fddc51
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nautobot-app-consumables
+  repository_id: 890562116
+  url: https://github.com/NVIDIA/nautobot-app-consumables
+  description: 'Consumables Tracking for Nautobot. '
+  default_branch: dev
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-03T21:40:19Z'
+  stars: 4
+  readme_url: https://github.com/NVIDIA/nautobot-app-consumables/blob/dev/README.md
+  readme_path: README.md
+  readme_sha: 69f0d49cb3b192e5882d637fab2faa8c9a4d7223
+  manifest_paths:
+  - pyproject.toml
+  - development/Dockerfile
+  - docs/requirements.txt
+  source_files_inspected:
+  - development/nautobot_config.py
+  - nautobot_consumables/__init__.py
+  - nautobot_consumables/api/serializers.py
+  repository_tree:
+    status: captured
+    sha: 6eeed4073017bc632d84f75bed859b2db9ddc478
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'An app for Nautobot. This Nautobot app enables you to define arbitrary types of consumables used in
+    your environment, create pools of available consumables, and check them out as in use on a device. It provides:'
+  why_used: Consumables Tracking for Nautobot.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    - JavaScript
+    - Dockerfile
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - mkdocs
+    - mkdocs-include-markdown-plugin
+    - mkdocs-material
+    - mkdocs-version-annotations
+    - mkdocstrings
+    - mkdocstrings-python
+    - nautobot
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: development/nautobot_config.py,
+    nautobot_consumables/__init__.py, nautobot_consumables/api/__init__.py, nautobot_consumables/api/serializers.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nautobot-app-consumables/blob/dev/README.md
+  path: README.md
+  blob_sha: 69f0d49cb3b192e5882d637fab2faa8c9a4d7223
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: f133394b2d00462d9e23cf5fd8fba13c66d6e558
+  retrieved: true
+- type: manifest
+  path: development/Dockerfile
+  blob_sha: 33c2f82ee6ec2a3a1a77176b8ec6f4d616ac56a5
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: d11e6134e059b0e02c4d34805d419111c65fdbb2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 191466
+    HTML: 21638
+    JavaScript: 4246
+    Dockerfile: 2907
+    CSS: 2733
+- type: Git tree
+  status: captured
+  sha: 6eeed4073017bc632d84f75bed859b2db9ddc478
+  truncated: false
+- type: source_file
+  path: development/nautobot_config.py
+  blob_sha: dbb380a7ad54258a26e09087f6a07cf1b3925b92
+  retrieved: true
+- type: source_file
+  path: nautobot_consumables/__init__.py
+  blob_sha: a77b69312ce6db3f2a9e68fac8f469f9443850f2
+  retrieved: true
+- type: source_file
+  path: nautobot_consumables/api/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: nautobot_consumables/api/serializers.py
+  blob_sha: 6f7c4cdfe773e24584624d7755b9acddcafc45ed
+  retrieved: true

@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:48:25+00:00'
+evidence_fingerprint: 08f698367f873da1db78bdc7119d15f100081eb656bc73b0078ddee3f0896fd9
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-eks-scaling-with-keda-and-karpenter
+  repository_id: 640756504
+  url: https://github.com/aws-samples/amazon-eks-scaling-with-keda-and-karpenter
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-11-02T09:29:44Z'
+  stars: 72
+  readme_url: https://github.com/aws-samples/amazon-eks-scaling-with-keda-and-karpenter/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 14e89e47beb08cb5c6fb37f899377dd7b5958783
+  manifest_paths:
+  - app/karpenter/Dockerfile
+  - app/keda/Dockerfile
+  source_files_inspected:
+  - app/docker-command.sh
+  - app/karpenter/karpenter-mock-sqs-post.py
+  - app/karpenter/karpenter-sqs-reader.py
+  - app/keda/keda-mock-sqs-post.py
+  repository_tree:
+    status: captured
+    sha: 27f505362ff3247f6db459aded122d672475100d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the necessary files and instructions to deploy and configure KEDA (Kubernetes-based
+    Event Driven Autoscaling) and Karpenter (Kubernetes Node Autoscaler) on an Amazon Elastic Kubernetes Service
+    (EKS) cluster.
+  why_used: This repository contains the necessary files and instructions to deploy and configure KEDA (Kubernetes-based
+    Event Driven Autoscaling) and Karpenter (Kubernetes Node Autoscaler) on an Amazon Elastic Kubernetes Service
+    (EKS) cluster.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/docker-command.sh,
+    app/karpenter/karpenter-mock-sqs-post.py, app/karpenter/karpenter-sqs-reader.py, app/keda/keda-mock-sqs-post.py'
+  setup_and_usage:
+  - 'Installation: To install KEDA and Karpenter on your AWS EKS cluster, follow these steps:'
+  - 'Installation: 1. Clone this repository to your local machine or download it as a ZIP file.'
+  - 'Installation: git clone https://github.com/aws-samples/amazon-eks-scaling-with-keda-and-karpenter.git'
+  - 'Installation: 2. Navigate to the repository''s directory.'
+  - 'Installation: cd amazon-eks-scaling-with-keda-and-karpenter'
+  - 'Installation: 3. Update environmentVariables.sh file in /deployment'
+  - 'Installation: | Variable Name | Description |'
+  - 'Installation: |-----------------------------|-----------------------------------------------------------------------------------------------------|'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-eks-scaling-with-keda-and-karpenter/blob/main/README.md
+  path: README.md
+  blob_sha: 14e89e47beb08cb5c6fb37f899377dd7b5958783
+  retrieved: true
+- type: manifest
+  path: app/karpenter/Dockerfile
+  blob_sha: e9337398fc3c0bda54b14f6fc527a51cfe522ba9
+  retrieved: true
+- type: manifest
+  path: app/keda/Dockerfile
+  blob_sha: e5476d8761168250831d8005df2ba2487fcd5b6f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 37161
+    Python: 10588
+    Dockerfile: 523
+- type: Git tree
+  status: captured
+  sha: 27f505362ff3247f6db459aded122d672475100d
+  truncated: false
+- type: source_file
+  path: app/docker-command.sh
+  blob_sha: 3285668c52971b98b3de3388807948280cb3fb8e
+  retrieved: true
+- type: source_file
+  path: app/karpenter/karpenter-mock-sqs-post.py
+  blob_sha: 3042ecbdefdc9939ac56077a39dfb28caf464698
+  retrieved: true
+- type: source_file
+  path: app/karpenter/karpenter-sqs-reader.py
+  blob_sha: 4a2dc790e3d02a94d610dd744db81db6b4c10604
+  retrieved: true
+- type: source_file
+  path: app/keda/keda-mock-sqs-post.py
+  blob_sha: 93c6d0182d1d9d72c8bf6e88f567c33d5d6ff1c0
+  retrieved: true

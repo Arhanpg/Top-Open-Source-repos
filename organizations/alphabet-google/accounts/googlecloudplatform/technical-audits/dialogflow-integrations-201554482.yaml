@@ -1,0 +1,168 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T10:05:22+00:00'
+evidence_fingerprint: e32c200ce2d40dc296e329e8428bf21a7b14d0f84aa5a1dfc22a393016b915fe
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/dialogflow-integrations
+  repository_id: 201554482
+  url: https://github.com/GoogleCloudPlatform/dialogflow-integrations
+  description: Dialogflow integrations with multiple platforms including KIK, Skype, Spark, Twlio, Twitter and Viber
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T18:18:28Z'
+  stars: 286
+  readme_url: https://github.com/GoogleCloudPlatform/dialogflow-integrations/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 458482fd2ff019dce65da9066e0e3a55978ad080
+  manifest_paths:
+  - Dockerfile
+  - botlib/package.json
+  - cm/package.json
+  - dialogflow-messenger/package.json
+  - kik/package.json
+  - salesforce/package.json
+  source_files_inspected:
+  - dialogflow-messenger/src/index.js
+  - salesforce/lib/index.js
+  - ts/src/slack/index.ts
+  - ts/src/twilio/index.ts
+  repository_tree:
+    status: captured
+    sha: 0f5855b10a12bc566893669c51d31d3893c8be1c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The purpose of this documentation is to set up an integration deployment to connect your existing Dialogflow
+    agent to various third party chat service platforms.
+  why_used: Dialogflow integrations with multiple platforms including KIK, Skype, Spark, Twlio, Twitter and Viber
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - TypeScript
+    - Jupyter Notebook
+    - Go
+    - Python
+    - CSS
+    - Shell
+    - Dockerfile
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@cmdotcom/text-sdk'
+    - '@kikinteractive/kik'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@types/react'
+    - '@types/styled-components'
+    - axios
+    - chai
+    - dialogflow
+    - documentation
+    - eslint
+    - express
+    - lodash
+    - mocha
+    - nyc
+    - parcel-bundler
+    - pluralize
+    - prettier
+    - react
+    - react-dom
+    - react-scripts
+    - request
+    - request-promise
+    - require
+    - styled-components
+    - typescript
+    - web-vitals
+    - xml2js
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dialogflow-messenger/src/index.js,
+    salesforce/lib/index.js, ts/src/slack/index.ts, ts/src/twilio/index.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Platform-specific Instructions: The integration requires platform credentials from the intended platform to
+    function properly.'
+  - 'Platform-specific Instructions: Follow the steps in the README file in the relevant platform subdirectory to
+    obtain the credentials and setup the server.js file to deploy and start the integration:'
+  - 'Platform-specific Instructions: - CM.com (SMS and WhatsApp Business)'
+  - 'Platform-specific Instructions: - Twilio IP Messaging'
+  - 'Platform-specific Instructions: - Twilio (Text Messaging)'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/dialogflow-integrations/blob/master/README.md
+  path: README.md
+  blob_sha: 458482fd2ff019dce65da9066e0e3a55978ad080
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 286c82de131680f3b33aa0591c199f2b928f8b8f
+  retrieved: true
+- type: manifest
+  path: botlib/package.json
+  blob_sha: bef44d0870a27e5f0da422f055d3841ce6abc24f
+  retrieved: true
+- type: manifest
+  path: cm/package.json
+  blob_sha: d103cabed9c3a146edbc807e0bd227c5ea0e7b09
+  retrieved: true
+- type: manifest
+  path: dialogflow-messenger/package.json
+  blob_sha: c830897066509dbf17ac9a9ccd163003266d770a
+  retrieved: true
+- type: manifest
+  path: kik/package.json
+  blob_sha: b815b93acd766d9564da6f823654bb338ee0f756
+  retrieved: true
+- type: manifest
+  path: salesforce/package.json
+  blob_sha: 686f02f36c2641a3e1d22846b3830cb069d16da2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 368114
+    TypeScript: 59881
+    Jupyter Notebook: 54831
+    Go: 35345
+    Python: 19001
+    CSS: 3459
+    Shell: 3351
+    Dockerfile: 2855
+    HTML: 1787
+- type: Git tree
+  status: captured
+  sha: 0f5855b10a12bc566893669c51d31d3893c8be1c
+  truncated: false
+- type: source_file
+  path: dialogflow-messenger/src/index.js
+  blob_sha: fd4762c0e1353f13a07cd45315a50e4169e49610
+  retrieved: true
+- type: source_file
+  path: salesforce/lib/index.js
+  blob_sha: 156039e7642aac6e4a8faba22fb52cbabf7408bd
+  retrieved: true
+- type: source_file
+  path: ts/src/slack/index.ts
+  blob_sha: b158df13a2d5927081ff569a5776835517ecc6aa
+  retrieved: true
+- type: source_file
+  path: ts/src/twilio/index.ts
+  blob_sha: f201e4c2837a78c65ce2e489fc50a396e5c2cb34
+  retrieved: true

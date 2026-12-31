@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-25T20:16:04+00:00
+- Generated: 2026-12-31T09:44:17+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: setup.py, docs/Makefile, sample-apps/flask/Dockerfile, sample-apps/flask/requirements.txt
 - Sampled source files: aws_xray_sdk/core/__init__.py, aws_xray_sdk/core/async_context.py, aws_xray_sdk/core/async_recorder.py, aws_xray_sdk/core/context.py
 - Git tree state: captured
-- Evidence fingerprint: febc58d138e96baf9ef4edc154299100f80b61f32802c754191266c3d3a90f3c
+- Evidence fingerprint: 255ce201e398f73f405c1842c1ff351e7f2641b049b05123ec9fdb89605a59e7
 
 ## Unverified / unknown
 

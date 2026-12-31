@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T10:00:33+00:00'
+evidence_fingerprint: 2a1d365f879d16f6f15cb51f06e728797de51fa078a2a918551c0ddbc3cf1837
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/ZED-Agent
+  repository_id: 1430602010
+  url: https://github.com/Azure/ZED-Agent
+  description: 'ZED (Zero Effort Deployment) — a Copilot agent that runs Azure Backup (MAB) services'' monthly production
+    releases end to end: branch cut, build, canary + BVT validation, rollback/roll-forward, SafeFly R2D, EV2 production
+    rollout and merge-back, with owner sign-offs at each gate.'
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-05T10:40:02Z'
+  stars: 0
+  readme_url: https://github.com/Azure/ZED-Agent/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e7c81fc62f1d827ec25800f59dec92187ad7ce08
+  manifest_paths:
+  - .github/skills/zed-agent/scripts/EV2/package.json
+  source_files_inspected:
+  - .github/skills/zed-agent/scripts/EV2/Invoke-Ev2PortalScrape.js
+  repository_tree:
+    status: captured
+    sha: ab610cf10c509e5d7669fe68515d99cf8832880c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'ZED drives your service''s **monthly production release** end-to-end: branch cut, build wait, commit
+    collection, canary deployment, BVT validation, production rollout, SafeFly acknowledgements (ack, gate on/off)
+    — ZED does the orchestration, the file plumbing, the notifications, and the audit trail.'
+  why_used: 'ZED (Zero Effort Deployment) — a Copilot agent that runs Azure Backup (MAB) services'' monthly production
+    releases end to end: branch cut, build, canary + BVT validation, rollback/roll-forward, SafeFly R2D, EV2 production
+    rollout and merge-back, with owner sign-offs at each gate.'
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - playwright-core
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/skills/zed-agent/scripts/EV2/Invoke-Ev2PortalScrape.js'
+  setup_and_usage: []
+  limitations:
+  - 'Compatibility: - **Repos**: any service repo with a monthly Azure DevOps release pipeline that uses EV2'
+  - 'Compatibility: for production rollout.'
+  - 'Compatibility: - **OS**: Windows only (Outlook COM, Teams CDP, Edge CDP).'
+  - 'Compatibility: - **Shell**: PowerShell 7+ (pwsh).'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/ZED-Agent/blob/main/README.md
+  path: README.md
+  blob_sha: e7c81fc62f1d827ec25800f59dec92187ad7ce08
+  retrieved: true
+- type: manifest
+  path: .github/skills/zed-agent/scripts/EV2/package.json
+  blob_sha: 963aa3192d5e00debbc3d6f9745ebd78e2f603bb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 37737
+- type: Git tree
+  status: captured
+  sha: ab610cf10c509e5d7669fe68515d99cf8832880c
+  truncated: false
+- type: source_file
+  path: .github/skills/zed-agent/scripts/EV2/Invoke-Ev2PortalScrape.js
+  blob_sha: 00349664c2d88240d178b1b3686ddf0840280b0a
+  retrieved: true

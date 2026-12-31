@@ -1,0 +1,143 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:46:02+00:00'
+evidence_fingerprint: efbef5e7b81b4715c01269745b6892e51233dc6cec048921e24f202948be58b0
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Webjobs.Extensions.Kusto
+  repository_id: 553329161
+  url: https://github.com/Azure/Webjobs.Extensions.Kusto
+  description: 'Azure functions Input and output bindings for Kusto (ADX) '
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-23T07:43:54Z'
+  stars: 5
+  readme_url: https://github.com/Azure/Webjobs.Extensions.Kusto/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c2103ca435aa7aafe039829f86dde6b4f79be0a8
+  manifest_paths:
+  - functions-int-tests/pom.xml
+  - java-library/pom.xml
+  - samples/docker/DockerFile
+  - samples/samples-java/pom.xml
+  - samples/samples-node/package.json
+  - samples/samples-python/requirements.txt
+  source_files_inspected:
+  - samples/samples-node/AddProductParams/index.js
+  - samples/samples-node/AddProducts/index.js
+  - samples/samples-node/AddProductsMapping/index.js
+  - samples/samples-node/AddProductsMulti/index.js
+  repository_tree:
+    status: captured
+    sha: dc9c1ecf274cb9edb0105ef50e31e03a0295132b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: "\uFEFF# **Kusto bindings for Azure Functions - Preview**"
+  why_used: Azure functions Input and output bindings for Kusto (ADX)
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Java
+    - PowerShell
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - azure-functions
+    - azure-functions-core-tools
+    - azure-functions-java-library
+    - azure-functions-java-library-kusto
+    - azure-functions-java-library-rabbitmq
+    - azure-functions-maven-plugin
+    - formatter-maven-plugin
+    - functions-int-tests
+    - gatling-amqp-plugin_2.13
+    - gatling-charts-highcharts
+    - gatling-maven-plugin
+    - jackson-databind
+    - junit-jupiter
+    - maven-clean-plugin
+    - maven-compiler-plugin
+    - maven-dependency-plugin
+    - maven-jar-plugin
+    - maven-resources-plugin
+    - samples-java
+    - testcontainers
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - Maven project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: samples/samples-node/AddProductParams/index.js,
+    samples/samples-node/AddProducts/index.js, samples/samples-node/AddProductsMapping/index.js, samples/samples-node/AddProductsMulti/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Webjobs.Extensions.Kusto/blob/main/README.md
+  path: README.md
+  blob_sha: c2103ca435aa7aafe039829f86dde6b4f79be0a8
+  retrieved: true
+- type: manifest
+  path: functions-int-tests/pom.xml
+  blob_sha: e2eb1c1d69b217d1d286342529708363f7c454e0
+  retrieved: true
+- type: manifest
+  path: java-library/pom.xml
+  blob_sha: b42053eaf4a3212e8d44cd63f68ad165ec00aadc
+  retrieved: true
+- type: manifest
+  path: samples/docker/DockerFile
+  blob_sha: 62e8189ef6758aa884263a74d612eee503c85403
+  retrieved: true
+- type: manifest
+  path: samples/samples-java/pom.xml
+  blob_sha: e72ffc182f8c1f4ba276b279f2f042f926d719c2
+  retrieved: true
+- type: manifest
+  path: samples/samples-node/package.json
+  blob_sha: ba1a82b1c288f7969574abaad153ec6596a28a27
+  retrieved: true
+- type: manifest
+  path: samples/samples-python/requirements.txt
+  blob_sha: 08d821d8394a476e475707226a6ddc7b69cbb1f8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 163113
+    Java: 20735
+    PowerShell: 5091
+    Shell: 1301
+- type: Git tree
+  status: captured
+  sha: dc9c1ecf274cb9edb0105ef50e31e03a0295132b
+  truncated: false
+- type: source_file
+  path: samples/samples-node/AddProductParams/index.js
+  blob_sha: 7e523ecbd903afe84ad6fb4b059d224265b210be
+  retrieved: true
+- type: source_file
+  path: samples/samples-node/AddProducts/index.js
+  blob_sha: a441e6029a15c99d7a298174b1e71efb24b856b3
+  retrieved: true
+- type: source_file
+  path: samples/samples-node/AddProductsMapping/index.js
+  blob_sha: a80d354cc7d0cb897017feb7da0b7b4e1661fda6
+  retrieved: true
+- type: source_file
+  path: samples/samples-node/AddProductsMulti/index.js
+  blob_sha: 7f2d33745858d4975417a2a15b88e4c6269f5897
+  retrieved: true

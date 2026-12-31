@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-26T00:33:39+00:00
+- Generated: 2026-12-31T09:53:33+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: build-tools/oss-attribution/oss-attribution-generator/package.json
 - Sampled source files: sagemaker-tests/base-path-compatibility.test.ts, sagemaker-tests/custom-extensions-marketplace.test.ts, sagemaker-tests/disable-online-services.test.ts, sagemaker-tests/disable-telemetry.test.ts
 - Git tree state: captured
-- Evidence fingerprint: 58d26b4dc21c0a227637fbef657563ba9e74c780b0f48f075fd225087610d077
+- Evidence fingerprint: 8881125550edd3f6972c7d97bbd90c848825fe468707b967f2221085d14265fe
 
 ## Unverified / unknown
 

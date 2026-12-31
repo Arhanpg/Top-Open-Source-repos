@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-26T09:00:59+00:00
+- Generated: 2026-12-31T10:00:10+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: Dockerfile, Makefile
 - Sampled source files: hack/build-binary.sh, hack/build-image.sh, hack/bump-versions.sh, hack/e2e.sh
 - Git tree state: captured
-- Evidence fingerprint: 01a73a365c11c7b0aab188b70a1db4d715e4f734423a34504ac2b1159467b85f
+- Evidence fingerprint: b619fb9a17e12a94b29b421bad7d9d8a0fef5e7c120e6765ca19debcda9b8d46
 
 ## Unverified / unknown
 

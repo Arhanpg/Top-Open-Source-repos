@@ -1,0 +1,76 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T10:06:00+00:00'
+evidence_fingerprint: 787ef85c4ed55fc9c51440c71e9ec6510b376a3160e30c9a0b0310ce57e554f6
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Build26-LAB510-take-llms-from-prototype-to-production-on-aks
+  repository_id: 1199705782
+  url: https://github.com/microsoft/Build26-LAB510-take-llms-from-prototype-to-production-on-aks
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-04T23:23:02Z'
+  stars: 6
+  readme_url: https://github.com/microsoft/Build26-LAB510-take-llms-from-prototype-to-production-on-aks/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3718aa5bf4d051976e0fde852296a34c9a75edb4
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 9c908c49d0599e000b8e44d6384b2a42c8fd00a6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Moving an AI model from experiment to production is hard. Learn about AI Runway, an open-source accelerator
+    that simplifies deploying LLMs on Azure Kubernetes Service (AKS). By treating models as native Kubernetes resources,
+    AI Runway offers a single interface that adapts to multiple inference backends. You’ll deploy a production LLM
+    on AKS, implement custom resources for scaling and networking, configure GPU and latency monitoring, and integrate
+    it into CI/CD pipelines.
+  why_used: Moving an AI model from experiment to production is hard. Learn about AI Runway, an open-source accelerator
+    that simplifies deploying LLMs on Azure Kubernetes Service (AKS). By treating models as native Kubernetes resources,
+    AI Runway offers a single interface that adapts to multiple inference backends. You’ll deploy a production LLM
+    on AKS, implement custom resources for scaling and networking, configure GPU and latency monitoring, and integrate
+    it into CI/CD pipelines.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - '🏠 Getting started: To get started with this lab:'
+  - '🏠 Getting started: - Clone this repository'
+  - '🏠 Getting started: - Install the required tools (Azure CLI, kubectl, Bun, Helm, jq, yq)'
+  - '🏠 Getting started: - Provision infrastructure using the Terraform configuration in src/infra/ (requires an
+    Azure subscription with GPU quota)'
+  - '🏠 Getting started: - Connect to your AKS cluster and start with Module 1: First Deployment & Core Concepts'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Build26-LAB510-take-llms-from-prototype-to-production-on-aks/blob/main/README.md
+  path: README.md
+  blob_sha: 3718aa5bf4d051976e0fde852296a34c9a75edb4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 10178
+- type: Git tree
+  status: captured
+  sha: 9c908c49d0599e000b8e44d6384b2a42c8fd00a6
+  truncated: false

@@ -1,0 +1,129 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T10:03:05+00:00'
+evidence_fingerprint: 5af7e5c683f1233a90bd81c96387d33418804667ad50b62f811afe68f82efaa9
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/create-aws-sdk-repro
+  repository_id: 960132499
+  url: https://github.com/awslabs/create-aws-sdk-repro
+  description: A tool that generates ready-to-run project environments for AWS SDK for JavaScript v3
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-16T20:36:55Z'
+  stars: 2
+  readme_url: https://github.com/awslabs/create-aws-sdk-repro/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0da85a0ced221ff5eb603664ad05bd952e4cbb88
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/sdks/javascript/environments/browser/templates/index.js
+  - src/sdks/javascript/environments/react-native/templates/App.js
+  - src/cli.js
+  - src/operations.js
+  repository_tree:
+    status: captured
+    sha: 80a74ba0987c1438cba07d8323aedc0edba504a3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '[apache-badge]: https://img.shields.io/badge/license-APACHE2-blue.svg [apache-url]: https://github.com/awslabs/create-aws-sdk-repro/blob/main/LICENSE'
+  why_used: A tool that generates ready-to-run project environments for AWS SDK for JavaScript v3
+  core_features:
+  - name: '**Service autocomplete**: Search across @aws-sdk/client-* packages with fuzzy matching (flexible search
+      that finds close matches)'
+    description: '**Service autocomplete**: Search across @aws-sdk/client-* packages with fuzzy matching (flexible
+      search that finds close matches)'
+    evidence:
+    - README.md#Features
+  - name: '**Typo detection**: Uses Levenshtein distance, a measure of character differences (max 2 edits), to suggest
+      corrections for mistyped services and regions'
+    description: '**Typo detection**: Uses Levenshtein distance, a measure of character differences (max 2 edits),
+      to suggest corrections for mistyped services and regions'
+    evidence:
+    - README.md#Features
+  - name: '**Dynamic operation discovery**: Temporarily installs the selected SDK package to discover available
+      operations and extract the correct client name (such as Dyn'
+    description: '**Dynamic operation discovery**: Temporarily installs the selected SDK package to discover available
+      operations and extract the correct client name (such as DynamoDBClient not DynamodbClient)'
+    evidence:
+    - README.md#Features
+  - name: '**Region validation**: AWS regions with display names, format validation, and underscore-to-hyphen correction'
+    description: '**Region validation**: AWS regions with display names, format validation, and underscore-to-hyphen
+      correction'
+    evidence:
+    - README.md#Features
+  - name: '**Kebab-case input**: Operations entered in kebab-case format (lowercase with hyphens, such as list-buckets)
+      are automatically converted to ListBucketsCommand'
+    description: '**Kebab-case input**: Operations entered in kebab-case format (lowercase with hyphens, such as
+      list-buckets) are automatically converted to ListBucketsCommand'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@changesets/cli'
+    - prompts
+    - vitest
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/sdks/javascript/environments/browser/templates/index.js,
+    src/sdks/javascript/environments/react-native/templates/App.js, src/cli.js, src/operations.js'
+  setup_and_usage:
+  - 'Usage: npm create @aws-sdk/repro'
+  - 'Usage: After running npm start in the generated project, you should see the API response printed to the console.
+    If you see a credentials error, verify your AWS credentials are configured correctly by running aws sts get-caller-identity.'
+  - 'Usage: > **Note:** Running the generated projects makes API calls to AWS services, which may incur charges
+    based on standard AWS pricing. Review pricing for the services you use and clean up resources when finished.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/create-aws-sdk-repro/blob/main/README.md
+  path: README.md
+  blob_sha: 0da85a0ced221ff5eb603664ad05bd952e4cbb88
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: b2bcbbfa0743a210ae4c1b4bd92a692424099a41
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 59123
+    HTML: 584
+- type: Git tree
+  status: captured
+  sha: 80a74ba0987c1438cba07d8323aedc0edba504a3
+  truncated: false
+- type: source_file
+  path: src/sdks/javascript/environments/browser/templates/index.js
+  blob_sha: ef1576b4bb17605c10d104dae26c38b753e90280
+  retrieved: true
+- type: source_file
+  path: src/sdks/javascript/environments/react-native/templates/App.js
+  blob_sha: 8ad4ce39ef882575a1fc81d205f6b4d68e94d7b4
+  retrieved: true
+- type: source_file
+  path: src/cli.js
+  blob_sha: 7cea0264b34729c6ebae12afe85302e065a79054
+  retrieved: true
+- type: source_file
+  path: src/operations.js
+  blob_sha: 686271c58775adf61229a28ff3e2b477232320cb
+  retrieved: true

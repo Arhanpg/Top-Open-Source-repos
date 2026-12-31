@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:42:25+00:00'
+evidence_fingerprint: 6ceaeeb4bf459628b8793668e19d63a94b3e80283d92fabb8198be1388b82885
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/mods-kernel-driver
+  repository_id: 644490024
+  url: https://github.com/NVIDIA/mods-kernel-driver
+  description: Linux driver for diagnostic software
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-10T13:04:14Z'
+  stars: 47
+  readme_url: https://github.com/NVIDIA/mods-kernel-driver/blob/main/README
+  readme_path: README
+  readme_sha: 4ee9d0847e13ed61c82887e876dcd777359855fd
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - mods.h
+  - mods_acpi.c
+  - mods_arm_ffa.c
+  - mods_arm_smccc.c
+  repository_tree:
+    status: captured
+    sha: 7967a44bcd0796b22621f5ad6e148b904c31462b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NVIDIA MODS kernel driver is a simple kernel module which provides access to devices on the PCI bus for
+    user mode programs.
+  why_used: Linux driver for diagnostic software
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: mods.h, mods_acpi.c,
+    mods_arm_ffa.c, mods_arm_smccc.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/mods-kernel-driver/blob/main/README
+  path: README
+  blob_sha: 4ee9d0847e13ed61c82887e876dcd777359855fd
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: dba4faa0104cb0832c247980b039fde40b6cc7a0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 402220
+    Makefile: 1520
+- type: Git tree
+  status: captured
+  sha: 7967a44bcd0796b22621f5ad6e148b904c31462b
+  truncated: false
+- type: source_file
+  path: mods.h
+  blob_sha: c069395ad2cebcdc7a0b7ab5061913663094ce89
+  retrieved: true
+- type: source_file
+  path: mods_acpi.c
+  blob_sha: 8306d5c723bfb8dd1b9b8c8a86ae9b0c6f991227
+  retrieved: true
+- type: source_file
+  path: mods_arm_ffa.c
+  blob_sha: 23d59a4743c8e8e90e6ee0180b0ae5daca6202bd
+  retrieved: true
+- type: source_file
+  path: mods_arm_smccc.c
+  blob_sha: d51559db3b78d42df50f7b3c4097c9759b92a697
+  retrieved: true

@@ -1,0 +1,69 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:56:00+00:00'
+evidence_fingerprint: 170e67dce2b3dfeeba29678ad821a2043423d8fc1d9410d21ee4848c78916e9a
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/dgs-stackdriver
+  repository_id: 103165715
+  url: https://github.com/GoogleCloudPlatform/dgs-stackdriver
+  description: Code for solution Using Stackdriver as a logging server for Dedicated Game Servers
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-09-15T15:33:44Z'
+  stars: 2
+  readme_url: https://github.com/GoogleCloudPlatform/dgs-stackdriver/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e70886f6d6c3eef67864f6fbfbd0bd4022f53ec5
+  manifest_paths: []
+  source_files_inspected:
+  - logToStackdriver.py
+  repository_tree:
+    status: captured
+    sha: 0a51639dfabcf118f079434bf943e25e3b0f5b86
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Use Google Stackdriver Logging instead of a logging server for application-specific logging.
+  why_used: Code for solution Using Stackdriver as a logging server for Dedicated Game Servers
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: logToStackdriver.py'
+  setup_and_usage:
+  - 'Usage: Refer to solution _Using Stackdriver as a logging server for Dedicated Game'
+  - 'Usage: Servers_ for installation and usage.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/dgs-stackdriver/blob/master/README.md
+  path: README.md
+  blob_sha: e70886f6d6c3eef67864f6fbfbd0bd4022f53ec5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 2007
+- type: Git tree
+  status: captured
+  sha: 0a51639dfabcf118f079434bf943e25e3b0f5b86
+  truncated: false
+- type: source_file
+  path: logToStackdriver.py
+  blob_sha: 635678111dce29ed81ab24489aa0692159654ad6
+  retrieved: true

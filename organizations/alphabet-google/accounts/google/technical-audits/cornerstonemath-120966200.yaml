@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T10:02:33+00:00'
+evidence_fingerprint: c390f71b1777e1c212e68f526c8e04d7f54bc61bfcc8e4c4e19f222437beed7e
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/cornerstoneMath
+  repository_id: 120966200
+  url: https://github.com/google/cornerstoneMath
+  description: Math and computation geometry functionality for cornerstone
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2018-01-26T17:48:48Z'
+  stars: 7
+  readme_url: https://github.com/google/cornerstoneMath/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 76b75f6b5ae22ce1705a3c95ffb7db9d950a6112
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/index.js
+  - config/webpack/index.js
+  - src/Line3.js
+  - src/lineSegment.js
+  repository_tree:
+    status: captured
+    sha: 5f44ad8698ec43ada3b5693bcbb3b3345f6749e2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: cornerstoneMath ===============
+  why_used: Math and computation geometry functionality for cornerstone
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - babel-core
+    - babel-loader
+    - babel-preset-env
+    - chai
+    - coveralls
+    - docdash
+    - eslint
+    - eslint-loader
+    - istanbul
+    - istanbul-instrumenter-loader
+    - jsdoc
+    - karma
+    - karma-chrome-launcher
+    - karma-coverage
+    - karma-firefox-launcher
+    - karma-mocha
+    - karma-phantomjs-launcher
+    - karma-webpack
+    - mocha
+    - opn-cli
+    - shx
+    - webpack
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.js, config/webpack/index.js,
+    src/Line3.js, src/lineSegment.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/cornerstoneMath/blob/master/README.md
+  path: README.md
+  blob_sha: 76b75f6b5ae22ce1705a3c95ffb7db9d950a6112
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 9e3b691b026c0ab85618d9b4176f39f9eaf4e6dd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 53615
+- type: Git tree
+  status: captured
+  sha: 5f44ad8698ec43ada3b5693bcbb3b3345f6749e2
+  truncated: false
+- type: source_file
+  path: src/index.js
+  blob_sha: 51bcf6824509630ccc6e45b73f6b3ad4d988eefd
+  retrieved: true
+- type: source_file
+  path: config/webpack/index.js
+  blob_sha: f69591e0e38a6e6ba96d64adc7262f53a6655a6d
+  retrieved: true
+- type: source_file
+  path: src/Line3.js
+  blob_sha: 0dbe0a85219fc3dbb957e98973d5b486acba7b36
+  retrieved: true
+- type: source_file
+  path: src/lineSegment.js
+  blob_sha: fcc8aa967eddd6499fd60e58cee5f6bf644cafbe
+  retrieved: true

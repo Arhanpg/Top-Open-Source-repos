@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-25T20:03:09+00:00
+- Generated: 2026-12-31T09:40:18+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, package.json, packages/core/package.json, packages/sagemaker-ssh-kiro/package.json, packages/toolkit/package.json, plugins/eslint-plugin-aws-toolkits/package.json
 - Sampled source files: packages/core/src/amazonq/index.ts, packages/core/src/amazonqGumby/app.ts, packages/core/src/amazonqGumby/index.ts, packages/core/src/amazonqScan/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 40d314695b0e6c709f80a03f8f5cc287306ec94d91499df14f508a8fcd9e3fb9
+- Evidence fingerprint: ab847d2f44cce3d94c2d0ffb3a1e7b213145db419a884809f48358e9600b1b46
 
 ## Unverified / unknown
 

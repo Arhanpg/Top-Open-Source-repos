@@ -1,0 +1,148 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:55:26+00:00'
+evidence_fingerprint: 4ecf2702b442d16c0fcf5165568e05dad9557575888565fe4197c909010de781
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Build26-DEM346-whats-new-in-windows-subsystem-for-linux
+  repository_id: 1206445622
+  url: https://github.com/microsoft/Build26-DEM346-whats-new-in-windows-subsystem-for-linux
+  description: Demo resources covering the latest WSL features including WSL Containers — packaging Linux apps as
+    Windows executables, GPU-accelerated ML workloads, and containerized web apps. From Microsoft Build 2026.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-19T20:52:58Z'
+  stars: 27
+  readme_url: https://github.com/microsoft/Build26-DEM346-whats-new-in-windows-subsystem-for-linux/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f815a07a43b2bd496d986495efe1115313512aba
+  manifest_paths:
+  - build-session-slides/package.json
+  - build-session-slides/demo/requirements.txt
+  - src/demos/galaxycollision/Dockerfile
+  - src/demos/wsl-file-inspector/requirements.txt
+  source_files_inspected:
+  - src/demos/galaxycollision/server.py
+  - src/demos/wsl-file-inspector/app.py
+  - build-session-slides/demo/app.py
+  - build-session-slides/src/main.js
+  repository_tree:
+    status: captured
+    sha: 451c8a2345beddf73b2b6a2099ba6ff8fc2417c8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Discover the latest features in Windows Subsystem for Linux, including WSL Containers — a new way to
+    run containerized Linux workloads directly on Windows. See how to package Linux apps as native Windows executables,
+    run GPU-accelerated machine learning workloads, and build containerized web apps, all powered by WSL.
+  why_used: Demo resources covering the latest WSL features including WSL Containers — packaging Linux apps as Windows
+    executables, GPU-accelerated ML workloads, and containerized web apps. From Microsoft Build 2026.
+  core_features: []
+  technology_stack:
+    languages:
+    - Vue
+    - Python
+    - C#
+    - Jupyter Notebook
+    - JavaScript
+    - C++
+    - CSS
+    - HTML
+    - Dockerfile
+    - Shell
+    - C
+    frameworks_and_libraries: []
+    dependencies:
+    - '@vitejs/plugin-vue'
+    - ascii-magic
+    - flask
+    - gunicorn
+    - pillow
+    - vite
+    - vue
+    - werkzeug
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/demos/galaxycollision/server.py,
+    src/demos/wsl-file-inspector/app.py, build-session-slides/demo/app.py, build-session-slides/src/main.js'
+  setup_and_usage:
+  - '🚀 Getting started: If you''d like to explore the demos from this presentation on your own:'
+  - '🚀 Getting started: - Clone this repository'
+  - '🚀 Getting started: - Install Windows Subsystem for Linux (WSL 2.8+) with WSL Container support (wslc)'
+  - '🚀 Getting started: - Browse the demos in src/demos/ — each has its own README with build and run instructions:'
+  - '🚀 Getting started: - **WSLC-Moonray** — Package a Linux renderer as a native Windows executable using the WSL
+    Container SDK'
+  - '🚀 Getting started: - **Herbert Stock Trader** — A WinUI 3 app streaming a containerized Linux desktop to Windows'
+  - '🚀 Getting started: - **Kernel Vision (Triton Build Demo)** — Visualize neural network optimization inside a
+    WSL Container with GPU support'
+  - '🚀 Getting started: - **WSL File Inspector** — A Flask web app running Linux file analysis tools in a container'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Build26-DEM346-whats-new-in-windows-subsystem-for-linux/blob/main/README.md
+  path: README.md
+  blob_sha: f815a07a43b2bd496d986495efe1115313512aba
+  retrieved: true
+- type: manifest
+  path: build-session-slides/package.json
+  blob_sha: 46290c517a9161b9737ca9289d1adaefa647530f
+  retrieved: true
+- type: manifest
+  path: build-session-slides/demo/requirements.txt
+  blob_sha: 3a98a7de2dd39aa258507297ef02b24badfcb8de
+  retrieved: true
+- type: manifest
+  path: src/demos/galaxycollision/Dockerfile
+  blob_sha: 6627300be21e8cf953946d6ac8aeef20c18d55a5
+  retrieved: true
+- type: manifest
+  path: src/demos/wsl-file-inspector/requirements.txt
+  blob_sha: e6365da06a26a01d40f1af8d71f9d84977a6deb4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Vue: 68410
+    Python: 60320
+    C#: 31279
+    Jupyter Notebook: 23459
+    JavaScript: 15251
+    C++: 12947
+    CSS: 10691
+    HTML: 9277
+    Dockerfile: 8316
+    Shell: 3076
+    C: 878
+- type: Git tree
+  status: captured
+  sha: 451c8a2345beddf73b2b6a2099ba6ff8fc2417c8
+  truncated: false
+- type: source_file
+  path: src/demos/galaxycollision/server.py
+  blob_sha: 0922a31f31799b90d7bcdc32d39fa9a6080f07bc
+  retrieved: true
+- type: source_file
+  path: src/demos/wsl-file-inspector/app.py
+  blob_sha: a8dbc5221dc523015fefb0301fe571552f879938
+  retrieved: true
+- type: source_file
+  path: build-session-slides/demo/app.py
+  blob_sha: cda82ff2a1634f866ae22edc7040cd3e1bea28c1
+  retrieved: true
+- type: source_file
+  path: build-session-slides/src/main.js
+  blob_sha: 8894ec2e9b29a170f6478b35f9598f974f6934a1
+  retrieved: true

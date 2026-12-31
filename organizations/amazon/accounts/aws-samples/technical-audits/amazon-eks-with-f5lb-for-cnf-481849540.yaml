@@ -1,0 +1,76 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:57:36+00:00'
+evidence_fingerprint: a29295be7302e16d881befd34d5feee5903d393b57e9e9576698d4357f4c6075
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-eks-with-f5lb-for-cnf
+  repository_id: 481849540
+  url: https://github.com/aws-samples/amazon-eks-with-f5lb-for-cnf
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-08-22T17:02:23Z'
+  stars: 0
+  readme_url: https://github.com/aws-samples/amazon-eks-with-f5lb-for-cnf/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 26a42d1cdfe08abac0779c6f35ce0d835ac15c55
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 7927f6dd1b56c86a7c648effd655ddff1b17ade9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'When a specific EKS application such as telecom network function (container-based network function:
+    CNF) requires Layer4 load balancer in the Outposts environment or requires to support SCTP like protocols (which
+    are not supported by AWS NLB), then F5 BIGIP load balacner can be an option to be used in EKS environment along
+    with F5 CIS (Container Ingress Service) and FIC (F5 IP address management) modules. This repository is to provide
+    some examples of deployment for F5 BIGIP VE LB on AWS environment, especially with being integrated to Amazon
+    EKS to expose a service through Load Balacner to the outside of EKS clsuter.'
+  why_used: 'When a specific EKS application such as telecom network function (container-based network function:
+    CNF) requires Layer4 load balancer in the Outposts environment or requires to support SCTP like protocols (which
+    are not supported by AWS NLB), then F5 BIGIP load balacner can be an option to be used in EKS environment along
+    with F5 CIS (Container Ingress Service) and FIC (F5 IP address management) modules. This repository is to provide
+    some examples of deployment for F5 BIGIP VE LB on AWS environment, especially with being integrated to Amazon
+    EKS to expose a service through Load Balacner to the outside of EKS clsuter.'
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Installation Steps: * Please refer to AWS blog (link TBD) for detail.'
+  - 'Installation Steps: * Rune the CloudFormation for BIGIP instantiation.'
+  - 'Installation Steps: * Configuring CFE for high-availability according to the environment.'
+  - 'Installation Steps: * Deploy CIS and FIC (kubectl).'
+  - 'Installation Steps: * Service type=loadbalancer or TransportServer creation for EKS cluster.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-eks-with-f5lb-for-cnf/blob/main/README.md
+  path: README.md
+  blob_sha: 26a42d1cdfe08abac0779c6f35ce0d835ac15c55
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 7927f6dd1b56c86a7c648effd655ddff1b17ade9
+  truncated: false

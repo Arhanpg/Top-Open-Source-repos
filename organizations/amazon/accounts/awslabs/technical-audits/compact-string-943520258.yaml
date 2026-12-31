@@ -1,0 +1,77 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:48:33+00:00'
+evidence_fingerprint: fd0524e007cbabd793f2aa07862880cade6d6b824f1b40e328a88a3de1c1ec55
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/compact_string
+  repository_id: 943520258
+  url: https://github.com/awslabs/compact_string
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-13T00:10:57Z'
+  stars: 6
+  readme_url: https://github.com/awslabs/compact_string/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d0df9616cd9dad11d099ae72794f59ac407ce84b
+  manifest_paths:
+  - Cargo.toml
+  source_files_inspected:
+  - src/lib.rs
+  repository_tree:
+    status: captured
+    sha: ea896fe7b2023ce5425750618d5617b0f7aecbec
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Compact representation of UTF-8 Strings that are immutable and less than 256 bytes in length.
+  why_used: Compact representation of UTF-8 Strings that are immutable and less than 256 bytes in length.
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    frameworks_and_libraries: []
+    dependencies:
+    - rand
+    - serde
+    - serde_json
+    - thiserror
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/lib.rs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/compact_string/blob/main/README.md
+  path: README.md
+  blob_sha: d0df9616cd9dad11d099ae72794f59ac407ce84b
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: a3b3214cb9d7206ac8f9c83700cb943662c5541a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 16603
+- type: Git tree
+  status: captured
+  sha: ea896fe7b2023ce5425750618d5617b0f7aecbec
+  truncated: false
+- type: source_file
+  path: src/lib.rs
+  blob_sha: e1211bf36454f6dc24617a9ab8e0870ae7950c67
+  retrieved: true

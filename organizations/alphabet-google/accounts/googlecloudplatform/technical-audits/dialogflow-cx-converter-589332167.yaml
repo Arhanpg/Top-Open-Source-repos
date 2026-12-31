@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T10:00:01+00:00'
+evidence_fingerprint: 40831b3c3ec58de792cc66723cc3edb28b6f1da11659b8aad55a94085b4c256f
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/dialogflow-cx-converter
+  repository_id: 589332167
+  url: https://github.com/GoogleCloudPlatform/dialogflow-cx-converter
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-02-03T16:45:45Z'
+  stars: 5
+  readme_url: https://github.com/GoogleCloudPlatform/dialogflow-cx-converter/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b682cb895c7fea5634d2b0e3fa50c197fc943b0e
+  manifest_paths:
+  - pyproject.toml
+  - docs/Makefile
+  - docs/requirements.txt
+  source_files_inspected:
+  - src/convert/__main__.py
+  - src/convert/__init__.py
+  - src/convert/creation_functions.py
+  - src/convert/custom_types.py
+  repository_tree:
+    status: captured
+    sha: a448acfe559b1c2b688a3fa54b422ae844fe9a2f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A tool to convert a Watson export to Dialogflow CX
+  why_used: A tool to convert a Watson export to Dialogflow CX
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - google-cloud-dialogflow-cx
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/convert/__main__.py,
+    src/convert/__init__.py, src/convert/creation_functions.py, src/convert/custom_types.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/dialogflow-cx-converter/blob/main/README.md
+  path: README.md
+  blob_sha: b682cb895c7fea5634d2b0e3fa50c197fc943b0e
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 7c1da36a463780ca98f6eaf873f53ddb197eead8
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 4f779a488be65e5ef52cbe05f5083acb1288073f
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: b069121134c8e69840c48cf36de65c32074de7e9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 71134
+- type: Git tree
+  status: captured
+  sha: a448acfe559b1c2b688a3fa54b422ae844fe9a2f
+  truncated: false
+- type: source_file
+  path: src/convert/__main__.py
+  blob_sha: d50d778e746e98999c11de9696702432723a34ef
+  retrieved: true
+- type: source_file
+  path: src/convert/__init__.py
+  blob_sha: aaa2d352b5047b7e58f915bce647a1dde79c7fc0
+  retrieved: true
+- type: source_file
+  path: src/convert/creation_functions.py
+  blob_sha: 51194ce1210dc48a279a3964e7fa6ad82b588d43
+  retrieved: true
+- type: source_file
+  path: src/convert/custom_types.py
+  blob_sha: 42d585d84a68aa0a3837dc15003fd89f4a9b98c5
+  retrieved: true

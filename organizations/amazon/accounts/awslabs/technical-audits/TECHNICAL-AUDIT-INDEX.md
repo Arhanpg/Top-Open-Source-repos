@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-30T21:18:46+00:00
+Updated: 2026-12-31T10:06:39+00:00
 
 ## Status counts
 
-- evidence_only: 568
+- evidence_only: 588
 
 ## Repository dossiers
 
@@ -550,7 +550,27 @@ Updated: 2026-12-30T21:18:46+00:00
 | codedeploy-blue-green-88088476 | evidence_only | [codedeploy-blue-green-88088476.md](codedeploy-blue-green-88088476.md) | [codedeploy-blue-green-88088476.yaml](codedeploy-blue-green-88088476.yaml) |
 | codekb-1455931439 | evidence_only | [codekb-1455931439.md](codekb-1455931439.md) | [codekb-1455931439.yaml](codekb-1455931439.yaml) |
 | codeknit-1270786555 | evidence_only | [codeknit-1270786555.md](codeknit-1270786555.md) | [codeknit-1270786555.yaml](codeknit-1270786555.yaml) |
+| codetask-cl-pptf-665304575 | evidence_only | [codetask-cl-pptf-665304575.md](codetask-cl-pptf-665304575.md) | [codetask-cl-pptf-665304575.yaml](codetask-cl-pptf-665304575.yaml) |
+| cognito-at-edge-220572706 | evidence_only | [cognito-at-edge-220572706.md](cognito-at-edge-220572706.md) | [cognito-at-edge-220572706.yaml](cognito-at-edge-220572706.yaml) |
+| cognito-proxy-rest-service-102894163 | evidence_only | [cognito-proxy-rest-service-102894163.md](cognito-proxy-rest-service-102894163.md) | [cognito-proxy-rest-service-102894163.yaml](cognito-proxy-rest-service-102894163.yaml) |
+| coldsnap-281498842 | evidence_only | [coldsnap-281498842.md](coldsnap-281498842.md) | [coldsnap-281498842.yaml](coldsnap-281498842.yaml) |
+| collaboration-chambers-on-aws-490829915 | evidence_only | [collaboration-chambers-on-aws-490829915.md](collaboration-chambers-on-aws-490829915.md) | [collaboration-chambers-on-aws-490829915.yaml](collaboration-chambers-on-aws-490829915.yaml) |
+| collectd-cloudwatch-41077020 | evidence_only | [collectd-cloudwatch-41077020.md](collectd-cloudwatch-41077020.md) | [collectd-cloudwatch-41077020.yaml](collectd-cloudwatch-41077020.yaml) |
+| compact-string-943520258 | evidence_only | [compact-string-943520258.md](compact-string-943520258.md) | [compact-string-943520258.yaml](compact-string-943520258.yaml) |
+| compat-collation-for-glibc-614465383 | evidence_only | [compat-collation-for-glibc-614465383.md](compat-collation-for-glibc-614465383.md) | [compat-collation-for-glibc-614465383.yaml](compat-collation-for-glibc-614465383.yaml) |
+| compliant-framework-for-federal-and-dod-workloads-in-aws-govcloud-us-322107561 | evidence_only | [compliant-framework-for-federal-and-dod-workloads-in-aws-govcloud-us-322107561.md](compliant-framework-for-federal-and-dod-workloads-in-aws-govcloud-us-322107561.md) | [compliant-framework-for-federal-and-dod-workloads-in-aws-govcloud-us-322107561.yaml](compliant-framework-for-federal-and-dod-workloads-in-aws-govcloud-us-322107561.yaml) |
+| concise-constructs-322397167 | evidence_only | [concise-constructs-322397167.md](concise-constructs-322397167.md) | [concise-constructs-322397167.yaml](concise-constructs-322397167.yaml) |
+| config-for-kubernetes-1068702201 | evidence_only | [config-for-kubernetes-1068702201.md](config-for-kubernetes-1068702201.md) | [config-for-kubernetes-1068702201.yaml](config-for-kubernetes-1068702201.yaml) |
+| conformance-tests-apache-iceberg-1119071152 | evidence_only | [conformance-tests-apache-iceberg-1119071152.md](conformance-tests-apache-iceberg-1119071152.md) | [conformance-tests-apache-iceberg-1119071152.yaml](conformance-tests-apache-iceberg-1119071152.yaml) |
 | consistenttokenization-745642190 | evidence_only | [consistenttokenization-745642190.md](consistenttokenization-745642190.md) | [consistenttokenization-745642190.yaml](consistenttokenization-745642190.yaml) |
+| consolidated-organizations-wide-cases-activity-709714187 | evidence_only | [consolidated-organizations-wide-cases-activity-709714187.md](consolidated-organizations-wide-cases-activity-709714187.md) | [consolidated-organizations-wide-cases-activity-709714187.yaml](consolidated-organizations-wide-cases-activity-709714187.yaml) |
+| constructs-for-quicksight-1470959441 | evidence_only | [constructs-for-quicksight-1470959441.md](constructs-for-quicksight-1470959441.md) | [constructs-for-quicksight-1470959441.yaml](constructs-for-quicksight-1470959441.yaml) |
+| container-content-ideas-for-aws-169811805 | evidence_only | [container-content-ideas-for-aws-169811805.md](container-content-ideas-for-aws-169811805.md) | [container-content-ideas-for-aws-169811805.yaml](container-content-ideas-for-aws-169811805.yaml) |
+| containers-cost-allocation-dashboard-738055749 | evidence_only | [containers-cost-allocation-dashboard-738055749.md](containers-cost-allocation-dashboard-738055749.md) | [containers-cost-allocation-dashboard-738055749.yaml](containers-cost-allocation-dashboard-738055749.yaml) |
+| content-accessibility-utility-on-aws-970977554 | evidence_only | [content-accessibility-utility-on-aws-970977554.md](content-accessibility-utility-on-aws-970977554.md) | [content-accessibility-utility-on-aws-970977554.yaml](content-accessibility-utility-on-aws-970977554.yaml) |
+| create-aws-sdk-repro-960132499 | evidence_only | [create-aws-sdk-repro-960132499.md](create-aws-sdk-repro-960132499.md) | [create-aws-sdk-repro-960132499.yaml](create-aws-sdk-repro-960132499.yaml) |
+| critter-449476584 | evidence_only | [critter-449476584.md](critter-449476584.md) | [critter-449476584.yaml](critter-449476584.yaml) |
+| cross-app-local-ai-1342331554 | evidence_only | [cross-app-local-ai-1342331554.md](cross-app-local-ai-1342331554.md) | [cross-app-local-ai-1342331554.yaml](cross-app-local-ai-1342331554.yaml) |
 | defectdetectionapplication-1025286809 | evidence_only | [defectdetectionapplication-1025286809.md](defectdetectionapplication-1025286809.md) | [defectdetectionapplication-1025286809.yaml](defectdetectionapplication-1025286809.yaml) |
 | drs-settings-tool-905286602 | evidence_only | [drs-settings-tool-905286602.md](drs-settings-tool-905286602.md) | [drs-settings-tool-905286602.yaml](drs-settings-tool-905286602.yaml) |
 | eventwinnower-1199870788 | evidence_only | [eventwinnower-1199870788.md](eventwinnower-1199870788.md) | [eventwinnower-1199870788.yaml](eventwinnower-1199870788.yaml) |

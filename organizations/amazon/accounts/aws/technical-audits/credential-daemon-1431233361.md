@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-26T08:57:23+00:00
+- Generated: 2026-12-31T09:58:50+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No setup information established.
 - Manifests: Cargo.toml, crates/credsd-client/Cargo.toml, crates/credsd-core/Cargo.toml, crates/credsd-daemon/Cargo.toml, crates/credsd/Cargo.toml, vendor/rolesanywhere/crates/core/Cargo.toml
 - Sampled source files: crates/credsd-client/src/lib.rs, crates/credsd-core/src/lib.rs, crates/credsd-core/src/providers/mod.rs, crates/credsd-core/src/providers/oauth/mod.rs
 - Git tree state: captured
-- Evidence fingerprint: cf29c645c9acbefa688e319f428f2ed091b09827b57353024232cba27663d6bc
+- Evidence fingerprint: 586dc7531116f428fe45af27464eeb285e2b4171a057d47f0a6386f882079762
 
 ## Unverified / unknown
 

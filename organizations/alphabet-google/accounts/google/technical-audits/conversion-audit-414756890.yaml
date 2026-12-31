@@ -1,0 +1,140 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:50:37+00:00'
+evidence_fingerprint: 76e4a94db43c7b35a3f8a7bd367cba60ef2058a5f08db3af2492b32a3b61fb90
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/conversion-audit
+  repository_id: 414756890
+  url: https://github.com/google/conversion-audit
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-06-19T03:52:17Z'
+  stars: 5
+  readme_url: https://github.com/google/conversion-audit/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1336ec61f791fb13f55f671a23e01aad01a61fa7
+  manifest_paths:
+  - app/package.json
+  source_files_inspected:
+  - app/build.sh
+  - app/karma.conf.js
+  - app/src/app/app-routing.module.ts
+  - app/src/app/app.component.spec.ts
+  repository_tree:
+    status: captured
+    sha: c890273bab5b429f84e53233035639feb0905664
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Conversion Tag Audit Tool is a Chrome extension that crawls a website and generates a gTag (Google
+    Analytics, Google Ads and Floodlight event tags) report by monitoring network traffic from the page.
+  why_used: The Conversion Tag Audit Tool is a Chrome extension that crawls a website and generates a gTag (Google
+    Analytics, Google Ads and Floodlight event tags) report by monitoring network traffic from the page.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - HTML
+    - CSS
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@angular-devkit/build-angular'
+    - '@angular/animations'
+    - '@angular/cdk'
+    - '@angular/cli'
+    - '@angular/common'
+    - '@angular/compiler'
+    - '@angular/compiler-cli'
+    - '@angular/core'
+    - '@angular/forms'
+    - '@angular/material'
+    - '@angular/platform-browser'
+    - '@angular/platform-browser-dynamic'
+    - '@angular/router'
+    - '@types/chrome'
+    - '@types/jasmine'
+    - '@types/node'
+    - '@types/uuid'
+    - jasmine-core
+    - karma
+    - karma-chrome-launcher
+    - karma-coverage
+    - karma-jasmine
+    - karma-jasmine-html-reporter
+    - rxjs
+    - tslib
+    - typescript
+    - uuid
+    - zone.js
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/build.sh, app/karma.conf.js,
+    app/src/app/app-routing.module.ts, app/src/app/app.component.spec.ts'
+  setup_and_usage:
+  - '1. Installation: 1. Clone this repository using git clone https://github.com/google/conversion-audit.git or
+    git clone git@github.com:google/conversion-audit.git if SSH has been setup. More details on how'
+  - '1. Installation: to set it up here -> Setup SSH. The code can also be downloaded as ZIP using the green **Code**
+    button at the top.'
+  - '1. Installation: 2. In order to load the Chrome extension correctly, all the Angular files need to be built
+    into bundles in a single folder with the required HTML, JS, CSS and manifest files that will used by the extension.
+    In case the tool is used out of the box,'
+  - '1. Installation: a **dist** folder has already been generated under the **app** folder. This is the folder
+    that will be loaded in the Chrome Extensions page.'
+  - '1. Installation: 3. Open a Chrome browser window, navigate the extensions management page by browsing to: chrome://extensions/'
+  - '1. Installation: 4. On the top right of the page flip the "Developer Mode" switch to on.'
+  - '1. Installation: 5. At the top of the page, on the left, click the “Load Unpacked Extension ...” button.'
+  - '1. Installation: 6. Go to the **app** folder and then select the **dist** folder.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/conversion-audit/blob/main/README.md
+  path: README.md
+  blob_sha: 1336ec61f791fb13f55f671a23e01aad01a61fa7
+  retrieved: true
+- type: manifest
+  path: app/package.json
+  blob_sha: d3db2dbed1917e06cf0391778fd8438193c48221
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 120411
+    HTML: 12661
+    CSS: 10971
+    JavaScript: 4863
+    Shell: 940
+- type: Git tree
+  status: captured
+  sha: c890273bab5b429f84e53233035639feb0905664
+  truncated: false
+- type: source_file
+  path: app/build.sh
+  blob_sha: 6dfb9fb9bffa4ec8c4a8ac3fdb4cd363ea08106c
+  retrieved: true
+- type: source_file
+  path: app/karma.conf.js
+  blob_sha: 81b45491996375ca2fc1f23544680e2f3d2be66a
+  retrieved: true
+- type: source_file
+  path: app/src/app/app-routing.module.ts
+  blob_sha: 8c8a85497cc3c35b1f29a89a814b2f119ce1ed30
+  retrieved: true
+- type: source_file
+  path: app/src/app/app.component.spec.ts
+  blob_sha: 85da1b9ecde7eb6a47609e26a8d25ab7b516a753
+  retrieved: true

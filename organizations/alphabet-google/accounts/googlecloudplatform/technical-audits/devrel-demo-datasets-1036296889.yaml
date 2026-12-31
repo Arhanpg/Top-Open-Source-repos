@@ -1,0 +1,118 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:48:10+00:00'
+evidence_fingerprint: b77cc99fbdaac3b65397f8d4f11520dc1e3a88af24f7d6e02569d495bd925d87
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/devrel-demo-datasets
+  repository_id: 1036296889
+  url: https://github.com/GoogleCloudPlatform/devrel-demo-datasets
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-03T19:43:33Z'
+  stars: 8
+  readme_url: https://github.com/GoogleCloudPlatform/devrel-demo-datasets/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9e572e1a01bf1b71ba4bd44cf8bde2902df3cfd0
+  manifest_paths:
+  - petverse/petverse-profiles/Dockerfile
+  - petverse/petverse-profiles/requirements.txt
+  - sfdc-kittycorn/util/downloader/requirements.txt
+  source_files_inspected:
+  - petverse/petverse-profiles/app.py
+  - petverse/petverse-profiles/deploy.sh
+  - sfdc-kittycorn/deploy_to_my_project.py
+  - sfdc-kittycorn/util/downloader/download.py
+  repository_tree:
+    status: captured
+    sha: dd387e25f87af46f3eb222088412440c64e39163
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains sample datasets (and their loading scripts) related to demos and codelabs created
+    by the Google Cloud Developer Relations team.
+  why_used: This repository contains sample datasets (and their loading scripts) related to demos and codelabs created
+    by the Google Cloud Developer Relations team.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    - CSS
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - google-cloud-aiplatform
+    - google-cloud-bigquery
+    - google-cloud-bigquery-storage
+    - gunicorn
+    - pandas
+    - pyarrow
+    - shapely
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: petverse/petverse-profiles/app.py,
+    petverse/petverse-profiles/deploy.sh, sfdc-kittycorn/deploy_to_my_project.py, sfdc-kittycorn/util/downloader/download.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/devrel-demo-datasets/blob/main/README.md
+  path: README.md
+  blob_sha: 9e572e1a01bf1b71ba4bd44cf8bde2902df3cfd0
+  retrieved: true
+- type: manifest
+  path: petverse/petverse-profiles/Dockerfile
+  blob_sha: 69a5e7431ee5925b218ac37b2224eaf132312ad0
+  retrieved: true
+- type: manifest
+  path: petverse/petverse-profiles/requirements.txt
+  blob_sha: 7528b64994e62de492abb8d83b51e797f17fb63b
+  retrieved: true
+- type: manifest
+  path: sfdc-kittycorn/util/downloader/requirements.txt
+  blob_sha: f09c5ff669306e8417b2b0aa89646539fb96cfd8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 11233
+    HTML: 7761
+    CSS: 3514
+    Shell: 1995
+    Dockerfile: 1071
+- type: Git tree
+  status: captured
+  sha: dd387e25f87af46f3eb222088412440c64e39163
+  truncated: false
+- type: source_file
+  path: petverse/petverse-profiles/app.py
+  blob_sha: 04020cc293eb51b36812e3e615ca68656754a4ff
+  retrieved: true
+- type: source_file
+  path: petverse/petverse-profiles/deploy.sh
+  blob_sha: 6224830b3c363a8d2977fc79cb7868d5ecea02d5
+  retrieved: true
+- type: source_file
+  path: sfdc-kittycorn/deploy_to_my_project.py
+  blob_sha: 981a961d2100607b558a180c2d984cb91adb2684
+  retrieved: true
+- type: source_file
+  path: sfdc-kittycorn/util/downloader/download.py
+  blob_sha: f07784d130678ca09828a28f9d3391b3935d095e
+  retrieved: true

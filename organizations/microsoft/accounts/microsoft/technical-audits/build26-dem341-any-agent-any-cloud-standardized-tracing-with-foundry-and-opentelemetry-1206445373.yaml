@@ -1,0 +1,151 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:52:46+00:00'
+evidence_fingerprint: e541d12de62eb3016800a0d8f0a0872430bc0586d26ac16839fd9c19edd8474f
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Build26-DEM341-any-agent-any-cloud-standardized-tracing-with-foundry-and-opentelemetry
+  repository_id: 1206445373
+  url: https://github.com/microsoft/Build26-DEM341-any-agent-any-cloud-standardized-tracing-with-foundry-and-opentelemetry
+  description: Demo walkthrough and sample code for standardized multi-agent observability across clouds using Azure
+    AI Foundry and OpenTelemetry GenAI semantic conventions. From Microsoft Build 2026.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-19T20:52:34Z'
+  stars: 11
+  readme_url: https://github.com/microsoft/Build26-DEM341-any-agent-any-cloud-standardized-tracing-with-foundry-and-opentelemetry/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 69d9daf8c833c9b1aa76deac497b171a2a19870e
+  manifest_paths:
+  - src/orchestrator-deepagents/Dockerfile
+  - src/orchestrator-deepagents/requirements.txt
+  - src/agents/bengaluru-adk/Dockerfile
+  - src/agents/bengaluru-adk/requirements.txt
+  - src/agents/seattle-langgraph/Dockerfile
+  - src/agents/seattle-langgraph/requirements.txt
+  source_files_inspected:
+  - src/agents/bengaluru-adk/main.py
+  - src/agents/seattle-langgraph/main.py
+  - src/agents/xian-a2a/main.py
+  - src/orchestrator-deepagents/main.py
+  repository_tree:
+    status: captured
+    sha: b6fc8151c3100620a1a79daf58189225991951f7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Teams are shipping agents across clouds and frameworks, but telemetry is fragmented. In this demo, see
+    how Microsoft Foundry and OpenTelemetry GenAI semantic conventions bring consistent observability to agents
+    built with different frameworks and hosted on different clouds. We will walk through a multi-agent travel concierge,
+    diagnose routing and latency with unified traces, and close the loop with trace-based evaluation in Microsoft
+    Foundry.
+  why_used: Demo walkthrough and sample code for standardized multi-agent observability across clouds using Azure
+    AI Foundry and OpenTelemetry GenAI semantic conventions. From Microsoft Build 2026.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Bicep
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - a2a-sdk
+    - azure-ai-agentserver-responses
+    - azure-ai-projects
+    - azure-identity
+    - boto3
+    - deepagents
+    - fastapi
+    - google-adk
+    - google-cloud-aiplatform
+    - langchain
+    - langchain-azure-ai
+    - langchain-core
+    - langgraph
+    - microsoft-opentelemetry
+    - openai
+    - opentelemetry-instrumentation-httpx
+    - opentelemetry-sdk
+    - pydantic
+    - uvicorn
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/agents/bengaluru-adk/main.py,
+    src/agents/seattle-langgraph/main.py, src/agents/xian-a2a/main.py, src/orchestrator-deepagents/main.py'
+  setup_and_usage:
+  - 'Getting started: If you are following the demo at your own pace:'
+  - 'Getting started: 1. Clone this repository.'
+  - 'Getting started: 2. Review the session map below to find the docs, samples, slides, and community links.'
+  - 'Getting started: 3. Open the demo walkthrough and sample code when they are published in this repo.'
+  - 'Getting started: 4. Use GitHub Issues for questions, bugs, or follow-up requests.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Build26-DEM341-any-agent-any-cloud-standardized-tracing-with-foundry-and-opentelemetry/blob/main/README.md
+  path: README.md
+  blob_sha: 69d9daf8c833c9b1aa76deac497b171a2a19870e
+  retrieved: true
+- type: manifest
+  path: src/orchestrator-deepagents/Dockerfile
+  blob_sha: d9d78b87a878301f077e2809752e156bf369e15f
+  retrieved: true
+- type: manifest
+  path: src/orchestrator-deepagents/requirements.txt
+  blob_sha: fc518cee4ad669636a16454bbd6566d743e797dd
+  retrieved: true
+- type: manifest
+  path: src/agents/bengaluru-adk/Dockerfile
+  blob_sha: 40ddf95919d67fec0a14d34db9e2e3a4b81ef203
+  retrieved: true
+- type: manifest
+  path: src/agents/bengaluru-adk/requirements.txt
+  blob_sha: 1f84828dec68ff25bf3674613f8bb845afba20ac
+  retrieved: true
+- type: manifest
+  path: src/agents/seattle-langgraph/Dockerfile
+  blob_sha: 40ddf95919d67fec0a14d34db9e2e3a4b81ef203
+  retrieved: true
+- type: manifest
+  path: src/agents/seattle-langgraph/requirements.txt
+  blob_sha: 573b52227e80ac785ea28d341986228871caa205
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 107622
+    Bicep: 105254
+    Shell: 14796
+    Dockerfile: 2638
+- type: Git tree
+  status: captured
+  sha: b6fc8151c3100620a1a79daf58189225991951f7
+  truncated: false
+- type: source_file
+  path: src/agents/bengaluru-adk/main.py
+  blob_sha: f993dc604305a0e6805672ec79e1569e8ac6a4a4
+  retrieved: true
+- type: source_file
+  path: src/agents/seattle-langgraph/main.py
+  blob_sha: dbf4bfec059c3c845cf2cf43f4fc455449befc0d
+  retrieved: true
+- type: source_file
+  path: src/agents/xian-a2a/main.py
+  blob_sha: 0dca3be0647a8ad1d9b1ae92a65ed64d99e6ffe0
+  retrieved: true
+- type: source_file
+  path: src/orchestrator-deepagents/main.py
+  blob_sha: c527e1362439db4a6a2280c797f363263e215730
+  retrieved: true

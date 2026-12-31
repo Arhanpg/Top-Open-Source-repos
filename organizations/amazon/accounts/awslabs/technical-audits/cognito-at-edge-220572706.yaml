@@ -1,0 +1,133 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:41:53+00:00'
+evidence_fingerprint: 1c536c379f067dc10d4c2fa85521e0d28f0f08e8ce3bdf10739df760073479f9
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/cognito-at-edge
+  repository_id: 220572706
+  url: https://github.com/awslabs/cognito-at-edge
+  description: Serverless authentication solution to protect your website or Amplify application
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-21T16:59:29Z'
+  stars: 244
+  readme_url: https://github.com/awslabs/cognito-at-edge/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cd29c8f9441a95a71eacb478b8ddcb8acdaa5fa0
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/index.ts
+  - integration-tests/playwright/fixtures/index.ts
+  - integration-tests/cdk/lib/CiRoleStack.ts
+  - integration-tests/cdk/lib/environment.ts
+  repository_tree:
+    status: captured
+    sha: 42f71a9dcb2454ce94a90ba859b9bfc454229ec5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: _Cognito authentication made easy to protect your website with CloudFront and Lambda@Edge._
+  why_used: Serverless authentication solution to protect your website or Amplify application
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-cloudformation'
+    - '@aws-sdk/client-cloudfront'
+    - '@aws-sdk/client-cognito-identity-provider'
+    - '@aws-sdk/client-lambda'
+    - '@aws-sdk/client-ssm'
+    - '@eslint/js'
+    - '@playwright/test'
+    - '@types/aws-lambda'
+    - '@types/jest'
+    - '@types/node'
+    - aws-cdk
+    - aws-cdk-lib
+    - aws-jwt-verify
+    - axios
+    - constructs
+    - esbuild
+    - eslint
+    - eslint-config-prettier
+    - eslint-import-resolver-typescript
+    - eslint-plugin-jest
+    - globals
+    - husky
+    - jest
+    - jiti
+    - lint-staged
+    - pino
+    - prettier
+    - ts-jest
+    - ts-node
+    - typescript
+    - typescript-eslint
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, integration-tests/playwright/fixtures/index.ts,
+    integration-tests/cdk/lib/CiRoleStack.ts, integration-tests/cdk/lib/environment.ts'
+  setup_and_usage:
+  - 'Usage: To use the package, you must create a Lambda@Edge function and associate it with the CloudFront distribution''s
+    _viewer request_ events.'
+  - 'Usage: Within your Lambda@Edge function, you can import and use the Authenticator class as shown here:'
+  - 'Usage: const { Authenticator } = require(''cognito-at-edge'');'
+  - 'Usage: const authenticator = new Authenticator({'
+  - 'Usage: // Replace these parameter values with those of your own environment'
+  - 'Usage: region: ''us-east-1'', // user pool region'
+  - 'Usage: userPoolId: ''us-east-1_tyo1a1FHH'', // user pool ID'
+  - 'Usage: userPoolAppId: ''63gcbm2jmskokurt5ku9fhejc6'', // user pool app client ID'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/cognito-at-edge/blob/main/README.md
+  path: README.md
+  blob_sha: cd29c8f9441a95a71eacb478b8ddcb8acdaa5fa0
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: f93b54728681f95fb63b4e369596544af4d2ccc3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 289373
+    JavaScript: 306
+    HTML: 38
+- type: Git tree
+  status: captured
+  sha: 42f71a9dcb2454ce94a90ba859b9bfc454229ec5
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: 2758be5fb1a8692f3b76431f6ca6ce475e988e23
+  retrieved: true
+- type: source_file
+  path: integration-tests/playwright/fixtures/index.ts
+  blob_sha: a67f9c2259029aa64c54dc4bf6df0693c5be1633
+  retrieved: true
+- type: source_file
+  path: integration-tests/cdk/lib/CiRoleStack.ts
+  blob_sha: 4a7000859bd9799a7ff3f947c4ee42ee3e5a3862
+  retrieved: true
+- type: source_file
+  path: integration-tests/cdk/lib/environment.ts
+  blob_sha: 2ab24c498c309d4aa814750c82f9c2d70edbde6f
+  retrieved: true

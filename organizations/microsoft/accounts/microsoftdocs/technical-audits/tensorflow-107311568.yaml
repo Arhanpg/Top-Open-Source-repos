@@ -1,0 +1,158 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T10:00:52+00:00'
+evidence_fingerprint: ce1528b417cde24d1e84c6392ca4cf7a2c6edab6ada9ad014a6c1d1923f86ac6
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/tensorflow
+  repository_id: 107311568
+  url: https://github.com/MicrosoftDocs/tensorflow
+  description: Computation using data flow graphs for scalable machine learning
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2018-10-26T20:01:24Z'
+  stars: 5
+  readme_url: https://github.com/MicrosoftDocs/tensorflow/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 24bbb6cec10e16c7b6ae37b7cf8b6f90ebe5e5dd
+  manifest_paths:
+  - tensorflow/contrib/cmake/CMakeLists.txt
+  - tensorflow/contrib/makefile/Dockerfile
+  - tensorflow/contrib/makefile/Makefile
+  - tensorflow/examples/android/build.gradle
+  - tensorflow/examples/udacity/Dockerfile
+  - tensorflow/java/maven/pom.xml
+  source_files_inspected:
+  - tensorflow/contrib/tpu/profiler/pip_package/cloud_tpu_profiler/main.py
+  - tensorflow/go/genop/main.go
+  - tensorflow/python/platform/app.py
+  - tensorflow/compiler/xla/client/lib/arithmetic.cc
+  repository_tree:
+    status: captured
+    sha: 9ea4c584a078cb7c8a0dbbadbc10ebf6d7acc516
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '-----------------'
+  why_used: Computation using data flow graphs for scalable machine learning
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - Jupyter Notebook
+    - Go
+    - CMake
+    - Java
+    - Shell
+    - C
+    - Objective-C++
+    - Makefile
+    - PureBasic
+    - Batchfile
+    - Perl
+    - Objective-C
+    - LLVM
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies:
+    - maven-gpg-plugin
+    - parentpom
+    build_and_package_tools:
+    - Gradle build file
+    - CMake configuration
+    - Docker build configuration
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: tensorflow/contrib/tpu/profiler/pip_package/cloud_tpu_profiler/main.py,
+    tensorflow/go/genop/main.go, tensorflow/python/platform/app.py, tensorflow/compiler/xla/client/lib/arithmetic.cc'
+  setup_and_usage:
+  - 'Installation: *See Installing TensorFlow for instructions on how to install our release binaries or how to
+    build from source.*'
+  - 'Installation: People who are a little more adventurous can also try our nightly binaries:'
+  - 'Installation: **Nightly pip packages**'
+  - 'Installation: * We are pleased to announce that TensorFlow now offers nightly pip packages'
+  - 'Installation: under the tf-nightly and'
+  - 'Installation: tf-nightly-gpu project on pypi.'
+  - 'Installation: Simply run pip install tf-nightly or pip install tf-nightly-gpu in a clean'
+  - 'Installation: environment to install the nightly TensorFlow build. We support CPU and GPU'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/tensorflow/blob/master/README.md
+  path: README.md
+  blob_sha: 24bbb6cec10e16c7b6ae37b7cf8b6f90ebe5e5dd
+  retrieved: true
+- type: manifest
+  path: tensorflow/contrib/cmake/CMakeLists.txt
+  blob_sha: 8744fc492ff67064bff2097c99be5af8a739b60d
+  retrieved: true
+- type: manifest
+  path: tensorflow/contrib/makefile/Dockerfile
+  blob_sha: 341f22e692687fe24f4f4be596180ce0f8b16368
+  retrieved: true
+- type: manifest
+  path: tensorflow/contrib/makefile/Makefile
+  blob_sha: be7c790ee9e11ca90c0756011003a919f7d930f8
+  retrieved: true
+- type: manifest
+  path: tensorflow/examples/android/build.gradle
+  blob_sha: 48f566f825d2714fe5970531e3d9c9f0f7ca940e
+  retrieved: true
+- type: manifest
+  path: tensorflow/examples/udacity/Dockerfile
+  blob_sha: 3d48ced41b2fc284ddb9454412fdaa3bb2807e6c
+  retrieved: true
+- type: manifest
+  path: tensorflow/java/maven/pom.xml
+  blob_sha: 1f5b0569615fac4d30e8f31eb550b2042c687512
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 30611439
+    Python: 28161335
+    Jupyter Notebook: 1833675
+    Go: 993002
+    CMake: 647767
+    Java: 439699
+    Shell: 378962
+    C: 199316
+    Objective-C++: 63210
+    Makefile: 38167
+    PureBasic: 24932
+    Batchfile: 8458
+    Perl: 7546
+    Objective-C: 7056
+    LLVM: 6536
+    Ruby: 327
+- type: Git tree
+  status: captured
+  sha: 9ea4c584a078cb7c8a0dbbadbc10ebf6d7acc516
+  truncated: false
+- type: source_file
+  path: tensorflow/contrib/tpu/profiler/pip_package/cloud_tpu_profiler/main.py
+  blob_sha: 3bdd475fade39baeea67333a55fdd548fb235672
+  retrieved: true
+- type: source_file
+  path: tensorflow/go/genop/main.go
+  blob_sha: b6f8e2d5a8e30c4721b5c49f64b15f72cc70a794
+  retrieved: true
+- type: source_file
+  path: tensorflow/python/platform/app.py
+  blob_sha: 5ecaa1baafb3dc6bb6d5f234f261837f64612c4e
+  retrieved: true
+- type: source_file
+  path: tensorflow/compiler/xla/client/lib/arithmetic.cc
+  blob_sha: 24048a1e5a782661ba577ba50e3b5b2914f17c0a
+  retrieved: true

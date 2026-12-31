@@ -1,0 +1,132 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:41:30+00:00'
+evidence_fingerprint: f113361528eb035a5e286a1095632f61c4ef715321260b7d269fa65ad3c23f16
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/deploystack-three-tier-app
+  repository_id: 428380672
+  url: https://github.com/GoogleCloudPlatform/deploystack-three-tier-app
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-18T08:12:16Z'
+  stars: 39
+  readme_url: https://github.com/GoogleCloudPlatform/deploystack-three-tier-app/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3b518de7bd36d15404f6de4b5f8b0d83d5db2578
+  manifest_paths:
+  - code/Makefile
+  - code/database/Dockerfile
+  - code/frontend/Dockerfile
+  - code/middleware/Dockerfile
+  - code/middleware/go.mod
+  source_files_inspected:
+  - code/middleware/main.go
+  - .deploystack/scripts/postinstall.sh
+  - code/database/load_schema.sh
+  - code/frontend/massage.sh
+  repository_tree:
+    status: captured
+    sha: 050a36f99ead792d41e6a52671d4dbb230550596
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a simple todo application written in containers that uses a MySQL backend along with Redis Caching
+    to drive a API and a frontend that powers a simple little Todo application. It also spins up Google Cloud infrastructure
+    to power the application.
+  why_used: This is a simple todo application written in containers that uses a MySQL backend along with Redis Caching
+    to drive a API and a frontend that powers a simple little Todo application. It also spins up Google Cloud infrastructure
+    to power the application.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - HCL
+    - JavaScript
+    - Shell
+    - Dockerfile
+    - HTML
+    - CSS
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/go-sql-driver/mysql
+    - github.com/gomodule/redigo
+    - github.com/gorilla/handlers
+    - github.com/gorilla/mux
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: code/middleware/main.go,
+    .deploystack/scripts/postinstall.sh, code/database/load_schema.sh, code/frontend/massage.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/deploystack-three-tier-app/blob/main/README.md
+  path: README.md
+  blob_sha: 3b518de7bd36d15404f6de4b5f8b0d83d5db2578
+  retrieved: true
+- type: manifest
+  path: code/Makefile
+  blob_sha: c4e923bc7cdb09c4cdbd24abb3f33aa2d06412b2
+  retrieved: true
+- type: manifest
+  path: code/database/Dockerfile
+  blob_sha: 5c7742a2526ec220c53994c70224d03e33e2b324
+  retrieved: true
+- type: manifest
+  path: code/frontend/Dockerfile
+  blob_sha: 1a8297d0a59846400179348bae24643bb220c600
+  retrieved: true
+- type: manifest
+  path: code/middleware/Dockerfile
+  blob_sha: 8e765ae73c88c1c05d1103f9e049d76981720524
+  retrieved: true
+- type: manifest
+  path: code/middleware/go.mod
+  blob_sha: 3c85da070b2a37f24f3158ba7bff0a924195ac63
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 24857
+    HCL: 15001
+    JavaScript: 7596
+    Shell: 2122
+    Dockerfile: 2074
+    HTML: 1815
+    CSS: 1686
+    Makefile: 1642
+- type: Git tree
+  status: captured
+  sha: 050a36f99ead792d41e6a52671d4dbb230550596
+  truncated: false
+- type: source_file
+  path: code/middleware/main.go
+  blob_sha: 80857ef875cd422cd69b02f539e1abc79ac7e80c
+  retrieved: true
+- type: source_file
+  path: .deploystack/scripts/postinstall.sh
+  blob_sha: 12f6b9a89bebda628e02fec94bafb5bef355bb43
+  retrieved: true
+- type: source_file
+  path: code/database/load_schema.sh
+  blob_sha: 876e73bc6072014531d35711906b91f51908618e
+  retrieved: true
+- type: source_file
+  path: code/frontend/massage.sh
+  blob_sha: ed7f390dbcfbd163d2186aa92c377d5e5c11c670
+  retrieved: true

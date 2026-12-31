@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-26T09:08:12+00:00
+- Generated: 2026-12-31T10:02:50+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: java/pom.xml, node/package.json, python/pyproject.toml, java/examples/pom.xml, java/integration-tests/pom.xml
 - Sampled source files: node/src/index.ts, python/src/developer_toolkit_elasticache/cli.py, java/src/main/java/software/amazon/elasticache/auth/ConfigurationException.java, java/src/main/java/software/amazon/elasticache/auth/ElastiCacheIamAuthTokenManager.java
 - Git tree state: captured
-- Evidence fingerprint: 3e7d97e6fc66c5ea288dde6f66e01c87f20f7f113113ca2a2016947ad1d6211b
+- Evidence fingerprint: 7bb2dd01da31b6de39f74930f19c7f98a5fe3d2dbea621863cc371a9ec037fb7
 
 ## Unverified / unknown
 

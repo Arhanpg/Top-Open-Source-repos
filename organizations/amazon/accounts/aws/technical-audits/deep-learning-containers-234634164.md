@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-26T09:07:00+00:00
+- Generated: 2026-12-31T10:01:30+00:00
 
 ## Project purpose
 
@@ -59,11 +59,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: scr
 ## Evidence and provenance
 
 - README: https://github.com/aws/deep-learning-containers/blob/main/README.md
-- README SHA: 9d4402e6210edfc2eb012fd523141e224e32426d
+- README SHA: e889055a30c2f7a48a09fc984ad12556d8740bb6
 - Manifests: pyproject.toml, requirements.txt, docs/requirements.txt, test/requirements.txt, docker/autogluon/Dockerfile, docker/lambda/Dockerfile
 - Sampled source files: scripts/docker/autogluon/server.py, scripts/docker/whisperx/server.py, .github/actions/build-image/buildkitd.sh, .github/actions/build-image/compute_ci_tag.sh
 - Git tree state: captured
-- Evidence fingerprint: 9fdb88809c88a8ad944ec393d2343a0ba1e9afdd629952d3f57effcc73a05ea8
+- Evidence fingerprint: 2522a0c4407ea87f5adb8f8d9097438d866ecf30adb5705d951e132ca03e8c17
 
 ## Unverified / unknown
 

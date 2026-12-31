@@ -1,0 +1,77 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:42:49+00:00'
+evidence_fingerprint: e389ee9e8bfbc3c87d165076b6a8c26a2cb2469109f643cb1ea06a9325bf8d2f
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/deploystack-wordpress-on-cloudrun
+  repository_id: 562494009
+  url: https://github.com/GoogleCloudPlatform/deploystack-wordpress-on-cloudrun
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-09T13:43:53Z'
+  stars: 37
+  readme_url: https://github.com/GoogleCloudPlatform/deploystack-wordpress-on-cloudrun/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7626f91937af26fea01571650fd61b244bc5bdbe
+  manifest_paths: []
+  source_files_inspected:
+  - .deploystack/scripts/predestroy.sh
+  - .deploystack/scripts/preinit.sh
+  repository_tree:
+    status: captured
+    sha: a1ee8a474b12ab6a14d9f38f4263c59ae47e8587
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: _This architecture uses click-to-deploy so you can spin up infrastructure in minutes using terraform!_
+  why_used: _This architecture uses click-to-deploy so you can spin up infrastructure in minutes using terraform!_
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .deploystack/scripts/predestroy.sh,
+    .deploystack/scripts/preinit.sh'
+  setup_and_usage:
+  - 'Using the Wordpress Installation: Upon completion, you will see the output with the values for the Cloud Run
+    service and the user and password to access the /admin part of the website. You can also view it later with:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/deploystack-wordpress-on-cloudrun/blob/main/README.md
+  path: README.md
+  blob_sha: 7626f91937af26fea01571650fd61b244bc5bdbe
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 11195
+    Shell: 3211
+- type: Git tree
+  status: captured
+  sha: a1ee8a474b12ab6a14d9f38f4263c59ae47e8587
+  truncated: false
+- type: source_file
+  path: .deploystack/scripts/predestroy.sh
+  blob_sha: 00e35f7255478ed249d387ac8c8ebcbf60e3b21f
+  retrieved: true
+- type: source_file
+  path: .deploystack/scripts/preinit.sh
+  blob_sha: cbdb4d4c9e2f4cb517025c3818a35c6e9c4ccc01
+  retrieved: true

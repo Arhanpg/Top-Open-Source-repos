@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:43:05+00:00'
+evidence_fingerprint: a12c5d05ba5b4606c0925064dab377f4cb38eef540d57a12ad0a9cb66d32cc6c
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-eks-saga-orchestration-orders
+  repository_id: 334563999
+  url: https://github.com/aws-samples/amazon-eks-saga-orchestration-orders
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-22T08:24:15Z'
+  stars: 1
+  readme_url: https://github.com/aws-samples/amazon-eks-saga-orchestration-orders/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ff0aa0475440a25e2b52b8b4ed9f9759a4a70fa3
+  manifest_paths:
+  - src/Dockerfile
+  - src/package.json
+  source_files_inspected:
+  - src/index.js
+  - src/rds/create.js
+  - src/service/orders.js
+  - src/sns/pub.js
+  repository_tree:
+    status: captured
+    sha: 1a1d281d50998d5787773abf9d5e829ce334f4e1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project implements the Orders microservice that participates in the saga pattern with Amazon Elastic
+    Kubernetes Service (EKS).
+  why_used: This project implements the Orders microservice that participates in the saga pattern with Amazon Elastic
+    Kubernetes Service (EKS).
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-sdk
+    - body-parser
+    - express
+    - moment-timezone
+    - morgan
+    - mysql2
+    - winston
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.js, src/rds/create.js,
+    src/service/orders.js, src/sns/pub.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-eks-saga-orchestration-orders/blob/main/README.md
+  path: README.md
+  blob_sha: ff0aa0475440a25e2b52b8b4ed9f9759a4a70fa3
+  retrieved: true
+- type: manifest
+  path: src/Dockerfile
+  blob_sha: 3a8fa628485291e714720a8500fbc3a21b7a3c21
+  retrieved: true
+- type: manifest
+  path: src/package.json
+  blob_sha: 24efc8a2038f2a8b74265caaafae0764228377bd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 14071
+    Dockerfile: 168
+- type: Git tree
+  status: captured
+  sha: 1a1d281d50998d5787773abf9d5e829ce334f4e1
+  truncated: false
+- type: source_file
+  path: src/index.js
+  blob_sha: 68efd7080d97471aa19ee474022688d5efb8fb98
+  retrieved: true
+- type: source_file
+  path: src/rds/create.js
+  blob_sha: c3a6a8955af7a33e4b92e9d3a1f798f15b74f08a
+  retrieved: true
+- type: source_file
+  path: src/service/orders.js
+  blob_sha: a5b991bc528dbf2723959fdc9a8ae1e323c81e6a
+  retrieved: true
+- type: source_file
+  path: src/sns/pub.js
+  blob_sha: 4519287ce6e2b07e5529486d91b3d192e16d7e95
+  retrieved: true

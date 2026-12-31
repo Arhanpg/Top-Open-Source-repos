@@ -1,0 +1,72 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:55:16+00:00'
+evidence_fingerprint: aff69e8dc856cd32c9101f8cd6a1ffb4f4d03483c35eadd92e436f2076ef47dc
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/WordPress-Azure-VirtualMachine
+  repository_id: 794336521
+  url: https://github.com/Azure/WordPress-Azure-VirtualMachine
+  description: null
+  default_branch: main
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-21T15:50:33Z'
+  stars: 3
+  readme_url: https://github.com/Azure/WordPress-Azure-VirtualMachine/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a1364557f8cdf9406b2eb4e972a4efa8a47f0ac5
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 7e16b1ae8fe271066060b0892659b8883fda6477
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This GitHub Action automates the deployment of an Azure Virtual Machine (VM), then installs and initializes
+    WordPress. The action provisions the VM and deploys the necessary components using an ARM template and parameter
+    file.
+  why_used: This GitHub Action automates the deployment of an Azure Virtual Machine (VM), then installs and initializes
+    WordPress. The action provisions the VM and deploys the necessary components using an ARM template and parameter
+    file.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Usage: Create this workflow in your repo on this path: .github/workflows/workflow_file.yml'
+  - 'Usage: name: Workflow to deploy WordPress Virtual Machine on Azure'
+  - 'Usage: deploy-resources-to-azure:'
+  - 'Usage: runs-on: ubuntu-latest'
+  - 'Usage: - name: Checkout main'
+  - 'Usage: uses: actions/checkout@v3'
+  - 'Usage: - name: Deploy WordPress on an Azure Virtual Machine'
+  - 'Usage: uses: Azure/WordPress-Azure-VirtualMachine@v3'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/WordPress-Azure-VirtualMachine/blob/main/README.md
+  path: README.md
+  blob_sha: a1364557f8cdf9406b2eb4e972a4efa8a47f0ac5
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 7e16b1ae8fe271066060b0892659b8883fda6477
+  truncated: false

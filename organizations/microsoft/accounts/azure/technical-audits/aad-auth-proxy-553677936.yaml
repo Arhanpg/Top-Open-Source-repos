@@ -1,0 +1,146 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T10:03:13+00:00'
+evidence_fingerprint: 6880086d3e261bae0b3144ac275a1e48ed98e21f8d9dd772c10e1c0330ef1f7c
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/aad-auth-proxy
+  repository_id: 553677936
+  url: https://github.com/Azure/aad-auth-proxy
+  description: Azure Active Directory authentication proxy is an http proxy that is design to add authentication
+    information required to talk to Microsoft Azure services.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-17T22:41:17Z'
+  stars: 19
+  readme_url: https://github.com/Azure/aad-auth-proxy/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a53ad17f679d98c099dfa716779056d71342b06c
+  manifest_paths:
+  - src/Dockerfile
+  - src/go.mod
+  source_files_inspected:
+  - src/main.go
+  - src/certificate/certificate_manager.go
+  - src/constants/constants.go
+  - src/contracts/encoder_decoder_contract.go
+  repository_tree:
+    status: captured
+    sha: f421f2908d93b104234bcbd0d1e65eeae8b1184a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Azure Active Directory authentication proxy is an http proxy that is design to add authentication information
+    required to talk to Microsoft Azure services. The proxy adds Authorization header to http requests based on
+    its configuration. It can be used to add authentication information to the requests made by scripts, tools,
+    applications not designed to work directly with Azure Active Directory.
+  why_used: Azure Active Directory authentication proxy is an http proxy that is design to add authentication information
+    required to talk to Microsoft Azure services.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Bicep
+    - Go Template
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/Azure/azure-sdk-for-go/sdk/azcore
+    - github.com/Azure/azure-sdk-for-go/sdk/azidentity
+    - github.com/Azure/azure-sdk-for-go/sdk/internal
+    - github.com/AzureAD/microsoft-authentication-library-for-go
+    - github.com/cenkalti/backoff/v5
+    - github.com/cespare/xxhash/v2
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/golang-jwt/jwt/v5
+    - github.com/google/uuid
+    - github.com/grpc-ecosystem/grpc-gateway/v2
+    - github.com/kylelemons/godebug
+    - github.com/pkg/browser
+    - github.com/sirupsen/logrus
+    - github.com/t-tomalak/logrus-easy-formatter
+    - go.opentelemetry.io/auto/sdk
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetricgrpc
+    - go.opentelemetry.io/otel/exporters/otlp/otlptrace
+    - go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/sdk
+    - go.opentelemetry.io/otel/sdk/metric
+    - go.opentelemetry.io/otel/trace
+    - go.opentelemetry.io/proto/otlp
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/sys
+    - golang.org/x/text
+    - google.golang.org/genproto/googleapis/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - software.sslmate.com/src/go-pkcs12
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main.go, src/certificate/certificate_manager.go,
+    src/constants/constants.go, src/contracts/encoder_decoder_contract.go'
+  setup_and_usage:
+  - 'Getting Started: This can be deployed in custom templates using release image as a side car or a service. This
+    can be deployed using helm chart as well, which will be deployed as a service. Detailed instructions on how
+    to deploy can be found here.'
+  limitations:
+  - 'Limitations: Only helm v3 is supported.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/aad-auth-proxy/blob/main/README.md
+  path: README.md
+  blob_sha: a53ad17f679d98c099dfa716779056d71342b06c
+  retrieved: true
+- type: manifest
+  path: src/Dockerfile
+  blob_sha: 95bfd3bd5a2276eca516bb9edecadc7a83794b7c
+  retrieved: true
+- type: manifest
+  path: src/go.mod
+  blob_sha: cca614330b7aeb86c313701a9bc946a721055d72
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 46720
+    Shell: 5707
+    Bicep: 2534
+    Go Template: 1852
+    Dockerfile: 500
+- type: Git tree
+  status: captured
+  sha: f421f2908d93b104234bcbd0d1e65eeae8b1184a
+  truncated: false
+- type: source_file
+  path: src/main.go
+  blob_sha: 6b5015d57e272dd25c6319c7d9613847e9e7bfd4
+  retrieved: true
+- type: source_file
+  path: src/certificate/certificate_manager.go
+  blob_sha: 5da50542ad04734c10ca0debb87f6eb339b7c371
+  retrieved: true
+- type: source_file
+  path: src/constants/constants.go
+  blob_sha: 843b6aec4bc6fcba7bbe7fe06f0931ebc914ecf3
+  retrieved: true
+- type: source_file
+  path: src/contracts/encoder_decoder_contract.go
+  blob_sha: a5068f7899f5ba9536af405004dc53a2ed40d322
+  retrieved: true

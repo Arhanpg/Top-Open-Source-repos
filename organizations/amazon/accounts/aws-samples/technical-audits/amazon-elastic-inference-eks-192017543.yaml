@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:58:57+00:00'
+evidence_fingerprint: a50182aafcd93fe4ec1cafcdbe10dcfbc1810292c195e0ba9d1b80c73635ff56
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-elastic-inference-eks
+  repository_id: 192017543
+  url: https://github.com/aws-samples/amazon-elastic-inference-eks
+  description: Optimizing scalable ML inference workloads with Amazon Elastic Inference and Amazon EKS
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-20T22:00:04Z'
+  stars: 15
+  readme_url: https://github.com/aws-samples/amazon-elastic-inference-eks/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 0d70d8d729de8acd09c8770eb8df8716dc0f8766
+  manifest_paths:
+  - Dockerfile
+  - Makefile
+  - requirements.txt
+  source_files_inspected:
+  - coco_label_map.py
+  - deploy.sh
+  - test.py
+  repository_tree:
+    status: captured
+    sha: dbe2efcb82dfa59d3e1609f50b239372ddb14ff7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains resources demonstrating how to use Amazon Elastic Inference (EI) and Amazon
+    EKS together to deliver a cost optimized, scalable solution for performing inference on video frames. More specifically,
+    the solution herein runs containers in Amazon EKS that read a video from Amazon S3, preprocess its frames, then
+    send the frames for object detection to a TensorFlow Serving container modified to work with Amazon EI. This
+    computationally intensive use case showcases the advantages of using Amazon EI and Amazon EKS together to achieve
+    accelerated inference at low cost within a scalable, containerized architecture.
+  why_used: Optimizing scalable ML inference workloads with Amazon Elastic Inference and Amazon EKS
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Makefile
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - numpy
+    - opencv-python-headless
+    - requests
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: coco_label_map.py,
+    deploy.sh, test.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-elastic-inference-eks/blob/master/README.md
+  path: README.md
+  blob_sha: 0d70d8d729de8acd09c8770eb8df8716dc0f8766
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 8f489a61673f5cd2eb5534b65a48301dffc3a635
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 47404670588ed335fa8ce8331d70fe7a27e188ac
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: bf7cf37167f90278c29c393f9b547ccf559134be
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 7281
+    Makefile: 4825
+    Shell: 544
+    Dockerfile: 164
+- type: Git tree
+  status: captured
+  sha: dbe2efcb82dfa59d3e1609f50b239372ddb14ff7
+  truncated: false
+- type: source_file
+  path: coco_label_map.py
+  blob_sha: 491e749b1939f95cec705dc34689006ec1d99399
+  retrieved: true
+- type: source_file
+  path: deploy.sh
+  blob_sha: eb0351f8ffc0daab117a06f0e92d92d705f5444e
+  retrieved: true
+- type: source_file
+  path: test.py
+  blob_sha: c91a5660bfe04989af6dc50ddf1727f7e6a7744e
+  retrieved: true

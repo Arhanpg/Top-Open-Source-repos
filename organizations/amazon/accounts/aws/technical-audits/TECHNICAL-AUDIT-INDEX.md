@@ -1,10 +1,10 @@
 # Technical audits — aws
 
-Updated: 2026-12-30T21:18:51+00:00
+Updated: 2026-12-31T10:06:37+00:00
 
 ## Status counts
 
-- evidence_only: 450
+- evidence_only: 452
 - insufficient_evidence: 1
 - manual_reviewed: 12
 
@@ -404,6 +404,7 @@ Updated: 2026-12-30T21:18:51+00:00
 | containers-roadmap-159005377 | evidence_only | [containers-roadmap-159005377.md](containers-roadmap-159005377.md) | [containers-roadmap-159005377.yaml](containers-roadmap-159005377.yaml) |
 | context-ontology-accelerator-1315496140 | evidence_only | [context-ontology-accelerator-1315496140.md](context-ontology-accelerator-1315496140.md) | [context-ontology-accelerator-1315496140.yaml](context-ontology-accelerator-1315496140.yaml) |
 | copilot-cli-202018792 | evidence_only | [copilot-cli-202018792.md](copilot-cli-202018792.md) | [copilot-cli-202018792.yaml](copilot-cli-202018792.yaml) |
+| cpuidle-graviton-1497001359 | evidence_only | [cpuidle-graviton-1497001359.md](cpuidle-graviton-1497001359.md) | [cpuidle-graviton-1497001359.yaml](cpuidle-graviton-1497001359.yaml) |
 | credential-daemon-1431233361 | evidence_only | [credential-daemon-1431233361.md](credential-daemon-1431233361.md) | [credential-daemon-1431233361.yaml](credential-daemon-1431233361.yaml) |
 | credentials-fetcher-530317838 | evidence_only | [credentials-fetcher-530317838.md](credentials-fetcher-530317838.md) | [credentials-fetcher-530317838.yaml](credentials-fetcher-530317838.yaml) |
 | crypto-tools-203635724 | evidence_only | [crypto-tools-203635724.md](crypto-tools-203635724.md) | [crypto-tools-203635724.yaml](crypto-tools-203635724.yaml) |
@@ -425,6 +426,7 @@ Updated: 2026-12-30T21:18:51+00:00
 | ec2-hibernate-linux-agent-111071339 | evidence_only | [ec2-hibernate-linux-agent-111071339.md](ec2-hibernate-linux-agent-111071339.md) | [ec2-hibernate-linux-agent-111071339.yaml](ec2-hibernate-linux-agent-111071339.yaml) |
 | ec2-hibernate-windows-agent-111071280 | evidence_only | [ec2-hibernate-windows-agent-111071280.md](ec2-hibernate-windows-agent-111071280.md) | [ec2-hibernate-windows-agent-111071280.yaml](ec2-hibernate-windows-agent-111071280.yaml) |
 | ec2-image-builder-roadmap-295844961 | evidence_only | [ec2-image-builder-roadmap-295844961.md](ec2-image-builder-roadmap-295844961.md) | [ec2-image-builder-roadmap-295844961.yaml](ec2-image-builder-roadmap-295844961.yaml) |
+| ec2-instance-connect-config-rust-1497008396 | evidence_only | [ec2-instance-connect-config-rust-1497008396.md](ec2-instance-connect-config-rust-1497008396.md) | [ec2-instance-connect-config-rust-1497008396.yaml](ec2-instance-connect-config-rust-1497008396.yaml) |
 | ec2-macos-init-288842558 | evidence_only | [ec2-macos-init-288842558.md](ec2-macos-init-288842558.md) | [ec2-macos-init-288842558.yaml](ec2-macos-init-288842558.yaml) |
 | ec2-macos-system-monitor-335117397 | evidence_only | [ec2-macos-system-monitor-335117397.md](ec2-macos-system-monitor-335117397.md) | [ec2-macos-system-monitor-335117397.yaml](ec2-macos-system-monitor-335117397.yaml) |
 | ec2-macos-utils-436406629 | evidence_only | [ec2-macos-utils-436406629.md](ec2-macos-utils-436406629.md) | [ec2-macos-utils-436406629.yaml](ec2-macos-utils-436406629.yaml) |

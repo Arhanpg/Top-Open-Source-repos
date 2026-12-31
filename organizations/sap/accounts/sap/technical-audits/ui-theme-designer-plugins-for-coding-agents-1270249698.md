@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-25T00:49:37+00:00
+- Generated: 2026-12-31T10:05:05+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: plugins/ui-theme-designer/skills/ui-theme-designer-design-tokens/package.json
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: 14e487e26c8c955281e03912b9629b2851fab4eb2b25877334427b7f7487b40d
+- Evidence fingerprint: 39b7b7a06baca3f153f65af85db2855055315116247b871995e6a143dde02b4b
 
 ## Unverified / unknown
 

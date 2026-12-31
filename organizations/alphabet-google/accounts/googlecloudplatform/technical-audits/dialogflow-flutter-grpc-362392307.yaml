@@ -1,0 +1,138 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T10:04:02+00:00'
+evidence_fingerprint: f4210131830e4e54b6637ce180d871ec20ed6e7beef206bb56d39edc5a574a65
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/dialogflow-flutter-grpc
+  repository_id: 362392307
+  url: https://github.com/GoogleCloudPlatform/dialogflow-flutter-grpc
+  description: Auto-generated Flutter Dialogflow library for detecting intents using gRPC. A faster integration
+    with the Dialogflow API and also the possibility to do audio streaming.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-07-19T18:47:08Z'
+  stars: 11
+  readme_url: https://github.com/GoogleCloudPlatform/dialogflow-flutter-grpc/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a22c5c90e2fdc60e93929f5261b90b780cc4c569
+  manifest_paths:
+  - android/build.gradle
+  - linux/CMakeLists.txt
+  - windows/CMakeLists.txt
+  - example/android/build.gradle
+  - example/linux/CMakeLists.txt
+  - example/windows/CMakeLists.txt
+  source_files_inspected:
+  - example/windows/runner/main.cpp
+  - android/src/main/kotlin/com/leeboonstra/dialogflow_grpc/DialogflowGrpcPlugin.kt
+  - example/android/app/src/main/kotlin/com/leeboonstra/dialogflow_grpc_example/MainActivity.kt
+  - example/android/app/src/main/kotlin/com/savelee/flutter_app/MainActivity.kt
+  repository_tree:
+    status: captured
+    sha: 0bee1dd7437376b1f43c9023f30b3bfd52719a5f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Auto-generated Flutter Dialogflow library for detecting intents using gRPC. A faster integration with
+    the Dialogflow API and also the possibility to do audio streaming. Built by Google Developer Advocate for Dialogflow,
+    Lee Boonstra
+  why_used: Auto-generated Flutter Dialogflow library for detecting intents using gRPC. A faster integration with
+    the Dialogflow API and also the possibility to do audio streaming.
+  core_features: []
+  technology_stack:
+    languages:
+    - Dart
+    - C++
+    - CMake
+    - Swift
+    - C
+    - Ruby
+    - Kotlin
+    - Objective-C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: example/windows/runner/main.cpp,
+    android/src/main/kotlin/com/leeboonstra/dialogflow_grpc/DialogflowGrpcPlugin.kt, example/android/app/src/main/kotlin/com/leeboonstra/dialogflow_grpc_example/MainActivity.kt,
+    example/android/app/src/main/kotlin/com/savelee/flutter_app/MainActivity.kt'
+  setup_and_usage:
+  - 'Usage: Before making use of this package, **enable the Dialogflow API** in the Google Cloud console.'
+  - 'Usage: gcloud services enable dialogflow.googleapis.com'
+  - 'Usage: Afterwards, download a service account JSON file which has Dialogflow Integration access rights,'
+  - 'Usage: and store this in your project. (e.g. assets/credentials.json)'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/dialogflow-flutter-grpc/blob/main/README.md
+  path: README.md
+  blob_sha: a22c5c90e2fdc60e93929f5261b90b780cc4c569
+  retrieved: true
+- type: manifest
+  path: android/build.gradle
+  blob_sha: bacf16c7f87e1b3a43be5cb5a30fcd7022c96986
+  retrieved: true
+- type: manifest
+  path: linux/CMakeLists.txt
+  blob_sha: 0f21b2da0a849555edd4ea3f0e2988671ecd933c
+  retrieved: true
+- type: manifest
+  path: windows/CMakeLists.txt
+  blob_sha: db0fe46f2d3c8b1375ef0621217a4c086d67e5c8
+  retrieved: true
+- type: manifest
+  path: example/android/build.gradle
+  blob_sha: c505a8635265e70591a0ef5546d84e1ce44b91ad
+  retrieved: true
+- type: manifest
+  path: example/linux/CMakeLists.txt
+  blob_sha: 84bcdec077b583b569629791da31a2fe9e5701bc
+  retrieved: true
+- type: manifest
+  path: example/windows/CMakeLists.txt
+  blob_sha: 80af6c806de0a712d2b9bbbe761d94ae0bbf872b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Dart: 10606202
+    C++: 36117
+    CMake: 10550
+    Swift: 4444
+    C: 4306
+    Ruby: 3016
+    Kotlin: 2269
+    Objective-C: 1854
+- type: Git tree
+  status: captured
+  sha: 0bee1dd7437376b1f43c9023f30b3bfd52719a5f
+  truncated: false
+- type: source_file
+  path: example/windows/runner/main.cpp
+  blob_sha: 2bf2db3c23402795052eed2f598436073b37aa9a
+  retrieved: true
+- type: source_file
+  path: android/src/main/kotlin/com/leeboonstra/dialogflow_grpc/DialogflowGrpcPlugin.kt
+  blob_sha: 3ed1c032151a28e0d2e7f7898e479d5bec93b819
+  retrieved: true
+- type: source_file
+  path: example/android/app/src/main/kotlin/com/leeboonstra/dialogflow_grpc_example/MainActivity.kt
+  blob_sha: fa5f4ca0ad5fe8516f5bef805c005dafbe224434
+  retrieved: true
+- type: source_file
+  path: example/android/app/src/main/kotlin/com/savelee/flutter_app/MainActivity.kt
+  blob_sha: e40f154e3f5773dae552056663c1fac297ac67fb
+  retrieved: true

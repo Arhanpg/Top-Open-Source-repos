@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T20:30:19+00:00
+- Generated: 2026-12-31T09:53:09+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml
 - Sampled source files: sqlalchemy_hana/__init__.py, sqlalchemy_hana/_uuid.py, sqlalchemy_hana/alembic.py, sqlalchemy_hana/dialect.py
 - Git tree state: captured
-- Evidence fingerprint: 12418bbc02df9105f801befe621441d28d189e06bc311b9963b347418ad74557
+- Evidence fingerprint: 20bbeb1e74e2e0c0ce00cea5ce1e673db5e3368e632eb3ba021c95c91d14b09f
 
 ## Unverified / unknown
 

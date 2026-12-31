@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-25T00:37:53+00:00
+- Generated: 2026-12-31T09:57:06+00:00
 
 ## Project purpose
 
@@ -24,7 +24,7 @@ No separately supported feature list extracted.
 
 - Languages: Go, HCL, Shell, Ruby, Tcl, Makefile, PowerShell
 - Frameworks/libraries: Unknown / not established
-- Dependency names: github.com/AlecAivazis/survey/v2, github.com/agext/levenshtein, github.com/apparentlymart/go-textseg/v15, github.com/apparentlymart/go-textseg/v17, github.com/clipperhouse/uax29/v2, github.com/cloudfoundry/go-cfclient/v3, github.com/codegangsta/inject, github.com/danieljoos/wincred, github.com/davecgh/go-spew, github.com/fatih/color, github.com/fsnotify/fsnotify, github.com/go-martini/martini, github.com/go-viper/mapstructure/v2, github.com/godbus/dbus/v5, github.com/google/go-cmp, github.com/google/uuid, github.com/hashicorp/go-uuid, github.com/hashicorp/hcl/v2, github.com/inconshreveable/mousetrap, github.com/jedib0t/go-pretty/v6, github.com/kballard/go-shellquote, github.com/martini-contrib/render, github.com/mattn/go-colorable, github.com/mattn/go-isatty, github.com/mattn/go-runewidth, github.com/mgutz/ansi, github.com/mitchellh/go-wordwrap, github.com/oxtoacart/bpool, github.com/pelletier/go-toml/v2, github.com/rivo/uniseg, github.com/rogpeppe/go-internal, github.com/sagikazarmark/locafero, github.com/spf13/afero, github.com/spf13/cast, github.com/spf13/cobra, github.com/spf13/pflag, github.com/spf13/viper, github.com/stretchr/testify, github.com/subosito/gotenv, github.com/theckman/yacspin, github.com/zalando/go-keyring, github.com/zclconf/go-cty, go.yaml.in/yaml/v3, golang.org/x/mod, golang.org/x/oauth2, golang.org/x/sync, golang.org/x/sys, golang.org/x/term, golang.org/x/text, golang.org/x/tools
+- Dependency names: github.com/AlecAivazis/survey/v2, github.com/agext/levenshtein, github.com/apparentlymart/go-textseg/v15, github.com/apparentlymart/go-textseg/v17, github.com/clipperhouse/uax29/v2, github.com/cloudfoundry/go-cfclient/v3, github.com/danieljoos/wincred, github.com/davecgh/go-spew, github.com/fatih/color, github.com/fsnotify/fsnotify, github.com/go-viper/mapstructure/v2, github.com/godbus/dbus/v5, github.com/google/go-cmp, github.com/google/uuid, github.com/hashicorp/go-uuid, github.com/hashicorp/hcl/v2, github.com/inconshreveable/mousetrap, github.com/jedib0t/go-pretty/v6, github.com/kballard/go-shellquote, github.com/mattn/go-colorable, github.com/mattn/go-isatty, github.com/mattn/go-runewidth, github.com/mgutz/ansi, github.com/mitchellh/go-wordwrap, github.com/pelletier/go-toml/v2, github.com/rivo/uniseg, github.com/rogpeppe/go-internal, github.com/sagikazarmark/locafero, github.com/spf13/afero, github.com/spf13/cast, github.com/spf13/cobra, github.com/spf13/pflag, github.com/spf13/viper, github.com/stretchr/testify, github.com/subosito/gotenv, github.com/theckman/yacspin, github.com/zalando/go-keyring, github.com/zclconf/go-cty, go.yaml.in/yaml/v3, golang.org/x/mod, golang.org/x/oauth2, golang.org/x/sync, golang.org/x/sys, golang.org/x/term, golang.org/x/text, golang.org/x/tools
 - Build/package tools: Go module manifest, npm-compatible manifest
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: go.mod, Makefile, .github/scripts/package.json
 - Sampled source files: main.go, cmd/cmdDocsHelper.go, cmd/cmdMarkdownHelper.go, cmd/createJson.go
 - Git tree state: captured
-- Evidence fingerprint: fe53de72862cf1a47cf9e17015c01b5bf1b5c38cb092a9722efcb5180e51d0ca
+- Evidence fingerprint: 9cbc2e2415f7c001433c310cf1924a70306806b8ffba7a05f2eaac475372c3a3
 
 ## Unverified / unknown
 

@@ -1,0 +1,63 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:57:12+00:00'
+evidence_fingerprint: 70e2b41ad17e303f750556a063b5b11ef19165790108f124863c3f357e5164df
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/coq-bpf
+  repository_id: 118022363
+  url: https://github.com/google/coq-bpf
+  description: Coq BPF interpreter
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-01-18T18:37:00Z'
+  stars: 18
+  readme_url: https://github.com/google/coq-bpf/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 456e8652617d647053f99fd07283a86a01134aa1
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 84c37bded39ed201dad0f5ac0550c0a5067e815e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a BPF interpreter written in the Coq proof assistant. It also has tactic machinery to construct
+    proven-equivalent Gallina programs for BPF programs.
+  why_used: Coq BPF interpreter
+  core_features: []
+  technology_stack:
+    languages:
+    - Coq
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/coq-bpf/blob/master/README.md
+  path: README.md
+  blob_sha: 456e8652617d647053f99fd07283a86a01134aa1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Coq: 16167
+- type: Git tree
+  status: captured
+  sha: 84c37bded39ed201dad0f5ac0550c0a5067e815e
+  truncated: false

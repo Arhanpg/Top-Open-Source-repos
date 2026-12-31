@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:50:09+00:00'
+evidence_fingerprint: f52c6da7cca21c39465dab59dd193d51d8007e5255861e514c2471cbed7de3ff
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Build26-DEM333-how-foundry-integrates-with-open-source-frameworks-and-tools
+  repository_id: 1206445093
+  url: https://github.com/microsoft/Build26-DEM333-how-foundry-integrates-with-open-source-frameworks-and-tools
+  description: Demo building a practical agent using open-source tools then operationalizing in Microsoft Foundry
+    — MCP, Playwright, OpenTelemetry, Responses API, and A2A agent communication. From Microsoft Build 2026.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-19T20:52:55Z'
+  stars: 7
+  readme_url: https://github.com/microsoft/Build26-DEM333-how-foundry-integrates-with-open-source-frameworks-and-tools/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8d3d01b1ce468fa80d9fb5532b16bad0976856e4
+  manifest_paths:
+  - src/a2a-directory/pyproject.toml
+  - src/myclaw/Dockerfile
+  - src/myclaw/pyproject.toml
+  source_files_inspected:
+  - src/a2a-directory/a2a-directory/__main__.py
+  - src/a2a-directory/a2a-directory/server.py
+  - src/myclaw/main.py
+  - src/myclaw/server.py
+  repository_tree:
+    status: captured
+    sha: 855f5dbd1a650b4f7252539dbc21b5bbc696d074
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This demo walks through building a practical OpenClaw like agent using open-source technologies and then
+    operationalizing the same solution in Microsoft Foundry. You will see how to connect enterprise tools with the
+    Model Context Protocol, codify repeatable behavior with skills, add browser automation with Playwright CLI,
+    observe with OpenTelemetry, and move from local development to cloud-hosted agents using open protocols like
+    Responses API and A2A agent-to-agent communication.
+  why_used: Demo building a practical agent using open-source tools then operationalizing in Microsoft Foundry —
+    MCP, Playwright, OpenTelemetry, Responses API, and A2A agent communication. From Microsoft Build 2026.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - a2a-sdk
+    - deepagents
+    - httpx
+    - langchain
+    - langchain-azure-ai
+    - langchain-mcp-adapters
+    - langchain-openai
+    - mcp
+    - msal
+    - opentelemetry-sdk
+    - rich
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/a2a-directory/a2a-directory/__main__.py,
+    src/a2a-directory/a2a-directory/server.py, src/myclaw/main.py, src/myclaw/server.py'
+  setup_and_usage:
+  - '🚀 Getting started: If you''re following this demo at your own pace:'
+  - '🚀 Getting started: - Clone this repository'
+  - '🚀 Getting started: - Follow the setup instructions in docs/PREREQ.md'
+  - '🚀 Getting started: - Configure environment variables in .env file.'
+  - '🚀 Getting started: - Run the local agent with cd src && uv run python main.py --agent demo'
+  - '🚀 Getting started: - Deploy the same agent as a Foundry hosted agent with docs/HOSTED_AGENT_DEPLOYMENT.md'
+  - '🚀 Getting started: - Invoke hosted agents from Copilot CLI through the generic A2A directory bridge in docs/HOSTED_AGENT_DEPLOYMENT.md'
+  - '🚀 Getting started: - Review the walkthrough in docs/SCRIPT.md'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Build26-DEM333-how-foundry-integrates-with-open-source-frameworks-and-tools/blob/main/README.md
+  path: README.md
+  blob_sha: 8d3d01b1ce468fa80d9fb5532b16bad0976856e4
+  retrieved: true
+- type: manifest
+  path: src/a2a-directory/pyproject.toml
+  blob_sha: eb2a6be1ff93076386f57d46df300ae32690291a
+  retrieved: true
+- type: manifest
+  path: src/myclaw/Dockerfile
+  blob_sha: 582611cbbece4d0a01302e1f3cee2ee73762b524
+  retrieved: true
+- type: manifest
+  path: src/myclaw/pyproject.toml
+  blob_sha: f55d62a54c10315a122fd2279be799f14324cc5e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 63101
+    Dockerfile: 839
+- type: Git tree
+  status: captured
+  sha: 855f5dbd1a650b4f7252539dbc21b5bbc696d074
+  truncated: false
+- type: source_file
+  path: src/a2a-directory/a2a-directory/__main__.py
+  blob_sha: 3d7a7ba2292b068e6b2e75e3885d42d9a44e52b9
+  retrieved: true
+- type: source_file
+  path: src/a2a-directory/a2a-directory/server.py
+  blob_sha: 77b01213fda175251c7be36fa16be79b9766895c
+  retrieved: true
+- type: source_file
+  path: src/myclaw/main.py
+  blob_sha: 24b99fc5ff7310eed739e3bc01617becd965e0d8
+  retrieved: true
+- type: source_file
+  path: src/myclaw/server.py
+  blob_sha: bbd39e93e015453e8ef347109edb90a51048e8c9
+  retrieved: true

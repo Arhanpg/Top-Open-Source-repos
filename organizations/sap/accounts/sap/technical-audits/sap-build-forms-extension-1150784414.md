@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T09:21:03+00:00
+- Generated: 2026-12-31T09:45:15+00:00
 
 ## Project purpose
 
@@ -52,7 +52,7 @@ No setup information established.
 - Manifests: Makefile, pom.xml, cockpit/pom.xml, core/pom.xml, frontends/package.json, p13n/pom.xml
 - Sampled source files: frontends/apps/framework/src/features/localstore/index.ts, frontends/apps/framework/src/features/valuehelps/index.ts, frontends/packages/commons/lib/index.ts, cockpit/framework/src/main/java/com/sap/bfx/cockpit/api/FrontendController.java
 - Git tree state: captured
-- Evidence fingerprint: e24c56d5d63aaa186250a567b7f2bf7d1b679c171556b508b932ed629388314d
+- Evidence fingerprint: 8dabff939df32d6797be2e3d06e14c27aac27efebf230517c55a8ccc736cd48d
 
 ## Unverified / unknown
 

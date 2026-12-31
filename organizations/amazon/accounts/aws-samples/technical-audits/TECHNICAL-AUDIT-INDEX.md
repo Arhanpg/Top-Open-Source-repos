@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-30T21:18:34+00:00
+Updated: 2026-12-31T10:06:33+00:00
 
 ## Status counts
 
-- evidence_only: 654
+- evidence_only: 674
 
 ## Repository dossiers
 
@@ -583,6 +583,26 @@ Updated: 2026-12-30T21:18:34+00:00
 | amazon-eks-saga-orchestration-aws-334562162 | evidence_only | [amazon-eks-saga-orchestration-aws-334562162.md](amazon-eks-saga-orchestration-aws-334562162.md) | [amazon-eks-saga-orchestration-aws-334562162.yaml](amazon-eks-saga-orchestration-aws-334562162.yaml) |
 | amazon-eks-saga-orchestration-cluster-334562375 | evidence_only | [amazon-eks-saga-orchestration-cluster-334562375.md](amazon-eks-saga-orchestration-cluster-334562375.md) | [amazon-eks-saga-orchestration-cluster-334562375.yaml](amazon-eks-saga-orchestration-cluster-334562375.yaml) |
 | amazon-eks-saga-orchestration-db-334563412 | evidence_only | [amazon-eks-saga-orchestration-db-334563412.md](amazon-eks-saga-orchestration-db-334563412.md) | [amazon-eks-saga-orchestration-db-334563412.yaml](amazon-eks-saga-orchestration-db-334563412.yaml) |
+| amazon-eks-saga-orchestration-inventory-334563699 | evidence_only | [amazon-eks-saga-orchestration-inventory-334563699.md](amazon-eks-saga-orchestration-inventory-334563699.md) | [amazon-eks-saga-orchestration-inventory-334563699.yaml](amazon-eks-saga-orchestration-inventory-334563699.yaml) |
+| amazon-eks-saga-orchestration-orchestrator-334560395 | evidence_only | [amazon-eks-saga-orchestration-orchestrator-334560395.md](amazon-eks-saga-orchestration-orchestrator-334560395.md) | [amazon-eks-saga-orchestration-orchestrator-334560395.yaml](amazon-eks-saga-orchestration-orchestrator-334560395.yaml) |
+| amazon-eks-saga-orchestration-orders-334563999 | evidence_only | [amazon-eks-saga-orchestration-orders-334563999.md](amazon-eks-saga-orchestration-orders-334563999.md) | [amazon-eks-saga-orchestration-orders-334563999.yaml](amazon-eks-saga-orchestration-orders-334563999.yaml) |
+| amazon-eks-saga-orchestration-orders-rb-334564378 | evidence_only | [amazon-eks-saga-orchestration-orders-rb-334564378.md](amazon-eks-saga-orchestration-orders-rb-334564378.md) | [amazon-eks-saga-orchestration-orders-rb-334564378.yaml](amazon-eks-saga-orchestration-orders-rb-334564378.yaml) |
+| amazon-eks-saga-orchestration-trail-334565042 | evidence_only | [amazon-eks-saga-orchestration-trail-334565042.md](amazon-eks-saga-orchestration-trail-334565042.md) | [amazon-eks-saga-orchestration-trail-334565042.yaml](amazon-eks-saga-orchestration-trail-334565042.yaml) |
+| amazon-eks-sample-http-service-315161036 | evidence_only | [amazon-eks-sample-http-service-315161036.md](amazon-eks-sample-http-service-315161036.md) | [amazon-eks-sample-http-service-315161036.yaml](amazon-eks-sample-http-service-315161036.yaml) |
+| amazon-eks-scaling-with-keda-and-karpenter-640756504 | evidence_only | [amazon-eks-scaling-with-keda-and-karpenter-640756504.md](amazon-eks-scaling-with-keda-and-karpenter-640756504.md) | [amazon-eks-scaling-with-keda-and-karpenter-640756504.yaml](amazon-eks-scaling-with-keda-and-karpenter-640756504.yaml) |
+| amazon-eks-security-immersion-day-744548487 | evidence_only | [amazon-eks-security-immersion-day-744548487.md](amazon-eks-security-immersion-day-744548487.md) | [amazon-eks-security-immersion-day-744548487.yaml](amazon-eks-security-immersion-day-744548487.yaml) |
+| amazon-eks-self-managed-node-group-379296238 | evidence_only | [amazon-eks-self-managed-node-group-379296238.md](amazon-eks-self-managed-node-group-379296238.md) | [amazon-eks-self-managed-node-group-379296238.yaml](amazon-eks-self-managed-node-group-379296238.yaml) |
+| amazon-eks-tenant-manager-948427157 | evidence_only | [amazon-eks-tenant-manager-948427157.md](amazon-eks-tenant-manager-948427157.md) | [amazon-eks-tenant-manager-948427157.yaml](amazon-eks-tenant-manager-948427157.yaml) |
+| amazon-eks-use-sbom-to-find-container-image-with-vulnerable-software-670555100 | evidence_only | [amazon-eks-use-sbom-to-find-container-image-with-vulnerable-software-670555100.md](amazon-eks-use-sbom-to-find-container-image-with-vulnerable-software-670555100.md) | [amazon-eks-use-sbom-to-find-container-image-with-vulnerable-software-670555100.yaml](amazon-eks-use-sbom-to-find-container-image-with-vulnerable-software-670555100.yaml) |
+| amazon-eks-using-cdk-typescript-397331243 | evidence_only | [amazon-eks-using-cdk-typescript-397331243.md](amazon-eks-using-cdk-typescript-397331243.md) | [amazon-eks-using-cdk-typescript-397331243.yaml](amazon-eks-using-cdk-typescript-397331243.yaml) |
+| amazon-eks-video-encoding-density-769268678 | evidence_only | [amazon-eks-video-encoding-density-769268678.md](amazon-eks-video-encoding-density-769268678.md) | [amazon-eks-video-encoding-density-769268678.yaml](amazon-eks-video-encoding-density-769268678.yaml) |
+| amazon-eks-with-f5lb-for-cnf-481849540 | evidence_only | [amazon-eks-with-f5lb-for-cnf-481849540.md](amazon-eks-with-f5lb-for-cnf-481849540.md) | [amazon-eks-with-f5lb-for-cnf-481849540.yaml](amazon-eks-with-f5lb-for-cnf-481849540.yaml) |
+| amazon-elastic-inference-eks-192017543 | evidence_only | [amazon-elastic-inference-eks-192017543.md](amazon-elastic-inference-eks-192017543.md) | [amazon-elastic-inference-eks-192017543.yaml](amazon-elastic-inference-eks-192017543.yaml) |
+| amazon-elasticache-auth-rbac-rotation-360668517 | evidence_only | [amazon-elasticache-auth-rbac-rotation-360668517.md](amazon-elasticache-auth-rbac-rotation-360668517.md) | [amazon-elasticache-auth-rbac-rotation-360668517.yaml](amazon-elasticache-auth-rbac-rotation-360668517.yaml) |
+| amazon-elasticache-demo-using-aws-cdk-481478247 | evidence_only | [amazon-elasticache-demo-using-aws-cdk-481478247.md](amazon-elasticache-demo-using-aws-cdk-481478247.md) | [amazon-elasticache-demo-using-aws-cdk-481478247.yaml](amazon-elasticache-demo-using-aws-cdk-481478247.yaml) |
+| amazon-elasticache-for-redis-workshop-546988752 | evidence_only | [amazon-elasticache-for-redis-workshop-546988752.md](amazon-elasticache-for-redis-workshop-546988752.md) | [amazon-elasticache-for-redis-workshop-546988752.yaml](amazon-elasticache-for-redis-workshop-546988752.yaml) |
+| amazon-elasticache-redis-and-memcached-java-client-examples-361086229 | evidence_only | [amazon-elasticache-redis-and-memcached-java-client-examples-361086229.md](amazon-elasticache-redis-and-memcached-java-client-examples-361086229.md) | [amazon-elasticache-redis-and-memcached-java-client-examples-361086229.yaml](amazon-elasticache-redis-and-memcached-java-client-examples-361086229.yaml) |
+| amazon-elasticache-redis-auto-scaling-438247208 | evidence_only | [amazon-elasticache-redis-auto-scaling-438247208.md](amazon-elasticache-redis-auto-scaling-438247208.md) | [amazon-elasticache-redis-auto-scaling-438247208.yaml](amazon-elasticache-redis-auto-scaling-438247208.yaml) |
 | amazon-prometheus-bedrock-agent-example-842113150 | evidence_only | [amazon-prometheus-bedrock-agent-example-842113150.md](amazon-prometheus-bedrock-agent-example-842113150.md) | [amazon-prometheus-bedrock-agent-example-842113150.yaml](amazon-prometheus-bedrock-agent-example-842113150.yaml) |
 | amazon-s3-cache-with-amazon-elasticache-redis-175710154 | evidence_only | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.md](amazon-s3-cache-with-amazon-elasticache-redis-175710154.md) | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml](amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml) |
 | amlas-sample-ml-engineering-agent-swarm-1372116853 | evidence_only | [amlas-sample-ml-engineering-agent-swarm-1372116853.md](amlas-sample-ml-engineering-agent-swarm-1372116853.md) | [amlas-sample-ml-engineering-agent-swarm-1372116853.yaml](amlas-sample-ml-engineering-agent-swarm-1372116853.yaml) |

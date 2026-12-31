@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T20:19:08+00:00
+- Generated: 2026-12-31T09:50:30+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No setup information established.
 - Manifests: build.gradle, smart-test-picker-cli/build.gradle, smart-test-picker-common/build.gradle, smart-test-picker-core/build.gradle, smart-test-picker-maven/build.gradle, smart-test-picker/build.gradle
 - Sampled source files: smart-test-picker-cli/src/main/java/com/sap/oss/smarttestpicker/cli/ConsoleLogger.java, smart-test-picker-cli/src/main/java/com/sap/oss/smarttestpicker/cli/ExecToXmlCommand.java, smart-test-picker-cli/src/main/java/com/sap/oss/smarttestpicker/cli/GenerateMapCommand.java, smart-test-picker-cli/src/main/java/com/sap/oss/smarttestpicker/cli/GenerateReportCommand.java
 - Git tree state: captured
-- Evidence fingerprint: a86a8daba7250db828d9a5512f1308720e665224e4e1dc73fe44109cc37cc995
+- Evidence fingerprint: d86827c3e7e006e2499d50ffcd98796536bf2a7e8e7c69b55ea163ac71f25777
 
 ## Unverified / unknown
 

@@ -1,0 +1,123 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:49:46+00:00'
+evidence_fingerprint: abefc2254947051137b9e05b29e73008fc33bea2b3e8a181feaf112f906a58c2
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-eks-security-immersion-day
+  repository_id: 744548487
+  url: https://github.com/aws-samples/amazon-eks-security-immersion-day
+  description: null
+  default_branch: mainline
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-19T11:34:40Z'
+  stars: 10
+  readme_url: https://github.com/aws-samples/amazon-eks-security-immersion-day/blob/mainline/README.md
+  readme_path: README.md
+  readme_sha: 794ca5c466c67500a336eadc8bbc9fd1ae054e50
+  manifest_paths:
+  - package.json
+  - docker/envoy/Dockerfile
+  - docker/http-server/Dockerfile
+  - docker/iptables/Dockerfile
+  source_files_inspected:
+  - docker/envoy/launch_envoy.sh
+  - docker/http-server/launch_app.sh
+  - docker/http-server/launch_app_back.sh
+  - hack/scripts/destroy-applications.sh
+  repository_tree:
+    status: captured
+    sha: 12625ee63eb0a11172f9813f90057200a9705e38
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Welcome to the repository for the Amazon Elastic Kubernetes Services Security Immersion Workshop. This
+    contains the source for the website content as well as the accompanying infrastructure-as-code to set up a workshop
+    lab environment in your AWS account. Please review the Introduction chapter of the workshop for more details.
+  why_used: Welcome to the repository for the Amazon Elastic Kubernetes Services Security Immersion Workshop. This
+    contains the source for the website content as well as the accompanying infrastructure-as-code to set up a workshop
+    lab environment in your AWS account. Please review the Introduction chapter of the workshop for more details.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - HCL
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-cdk
+    - cspell
+    - lint-staged
+    - markdown-link-check
+    - prettier
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: docker/envoy/launch_envoy.sh,
+    docker/http-server/launch_app.sh, docker/http-server/launch_app_back.sh, hack/scripts/destroy-applications.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Amazon EKS Security Immersion Workshop: Welcome to the repository for the Amazon Elastic Kubernetes Services
+    Security Immersion Workshop. This contains the source for the website content as well as the accompanying infrastructure-as-code
+    to set up a workshop lab environment in your AWS account. Please review the Introduction chapter of the workshop
+    for more details.'
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-eks-security-immersion-day/blob/mainline/README.md
+  path: README.md
+  blob_sha: 794ca5c466c67500a336eadc8bbc9fd1ae054e50
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: fdabb6570cd480106edc7e5ad80dc95cf1490546
+  retrieved: true
+- type: manifest
+  path: docker/envoy/Dockerfile
+  blob_sha: 9a48d36fda4a9c6de8bc2f136daabfb95be21e91
+  retrieved: true
+- type: manifest
+  path: docker/http-server/Dockerfile
+  blob_sha: 3b32c359d50cb4b4ee54570d1b9554c633e1999d
+  retrieved: true
+- type: manifest
+  path: docker/iptables/Dockerfile
+  blob_sha: 3d9c4ba3d9d445583e3b810c983d256b6c7e8f0b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 132696
+    HCL: 8081
+    Dockerfile: 1511
+- type: Git tree
+  status: captured
+  sha: 12625ee63eb0a11172f9813f90057200a9705e38
+  truncated: false
+- type: source_file
+  path: docker/envoy/launch_envoy.sh
+  blob_sha: 943a3e6dcf4fb6cfa47f6c107e9fc6d8ab77b618
+  retrieved: true
+- type: source_file
+  path: docker/http-server/launch_app.sh
+  blob_sha: cbd1c038ceb5bd193de2aaa7dce4ac36a5edf46f
+  retrieved: true
+- type: source_file
+  path: docker/http-server/launch_app_back.sh
+  blob_sha: 20e3294429f56fe037a6944a451e9c34eb0ca1ce
+  retrieved: true
+- type: source_file
+  path: hack/scripts/destroy-applications.sh
+  blob_sha: 8d564ac30c9960be72e1d51c29edab4d5280b22c
+  retrieved: true

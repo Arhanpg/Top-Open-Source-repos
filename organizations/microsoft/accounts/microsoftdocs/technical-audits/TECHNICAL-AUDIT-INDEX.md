@@ -1,11 +1,11 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-30T21:18:37+00:00
+Updated: 2026-12-31T10:06:28+00:00
 
 ## Status counts
 
-- evidence_only: 616
-- insufficient_evidence: 19
+- evidence_only: 634
+- insufficient_evidence: 21
 
 ## Repository dossiers
 
@@ -625,19 +625,39 @@ Updated: 2026-12-30T21:18:37+00:00
 | sccm-docs-powershell-ref-154890599 | evidence_only | [sccm-docs-powershell-ref-154890599.md](sccm-docs-powershell-ref-154890599.md) | [sccm-docs-powershell-ref-154890599.yaml](sccm-docs-powershell-ref-154890599.yaml) |
 | sdk-api-189295801 | evidence_only | [sdk-api-189295801.md](sdk-api-189295801.md) | [sdk-api-189295801.yaml](sdk-api-189295801.yaml) |
 | secmgmt-open-powershell-docs-278427050 | evidence_only | [secmgmt-open-powershell-docs-278427050.md](secmgmt-open-powershell-docs-278427050.md) | [secmgmt-open-powershell-docs-278427050.yaml](secmgmt-open-powershell-docs-278427050.yaml) |
+| secured-core-pc-287393820 | evidence_only | [secured-core-pc-287393820.md](secured-core-pc-287393820.md) | [secured-core-pc-287393820.yaml](secured-core-pc-287393820.yaml) |
 | securitybenchmarks-232901521 | evidence_only | [securitybenchmarks-232901521.md](securitybenchmarks-232901521.md) | [securitybenchmarks-232901521.yaml](securitybenchmarks-232901521.yaml) |
+| semantic-kernel-docs-645963959 | evidence_only | [semantic-kernel-docs-645963959.md](semantic-kernel-docs-645963959.md) | [semantic-kernel-docs-645963959.yaml](semantic-kernel-docs-645963959.yaml) |
+| serviceaccount0426-89441186 | evidence_only | [serviceaccount0426-89441186.md](serviceaccount0426-89441186.md) | [serviceaccount0426-89441186.yaml](serviceaccount0426-89441186.yaml) |
+| serviceaccount0627-95515866 | evidence_only | [serviceaccount0627-95515866.md](serviceaccount0627-95515866.md) | [serviceaccount0627-95515866.yaml](serviceaccount0627-95515866.yaml) |
 | shaya-test-sync-01-158185627 | evidence_only | [shaya-test-sync-01-158185627.md](shaya-test-sync-01-158185627.md) | [shaya-test-sync-01-158185627.yaml](shaya-test-sync-01-158185627.yaml) |
 | shaya-test-sync-02-158186220 | evidence_only | [shaya-test-sync-02-158186220.md](shaya-test-sync-02-158186220.md) | [shaya-test-sync-02-158186220.yaml](shaya-test-sync-02-158186220.yaml) |
 | shayaintrepo91953-02-191689636 | evidence_only | [shayaintrepo91953-02-191689636.md](shayaintrepo91953-02-191689636.md) | [shayaintrepo91953-02-191689636.yaml](shayaintrepo91953-02-191689636.yaml) |
 | shayaintrepo91953-04-192260751 | evidence_only | [shayaintrepo91953-04-192260751.md](shayaintrepo91953-04-192260751.md) | [shayaintrepo91953-04-192260751.yaml](shayaintrepo91953-04-192260751.yaml) |
 | shayaintrepo91953-07-192288789 | evidence_only | [shayaintrepo91953-07-192288789.md](shayaintrepo91953-07-192288789.md) | [shayaintrepo91953-07-192288789.yaml](shayaintrepo91953-07-192288789.yaml) |
 | shayaintrepo91953-191680999 | evidence_only | [shayaintrepo91953-191680999.md](shayaintrepo91953-191680999.md) | [shayaintrepo91953-191680999.yaml](shayaintrepo91953-191680999.yaml) |
+| shayatest19061803-192707428 | evidence_only | [shayatest19061803-192707428.md](shayatest19061803-192707428.md) | [shayatest19061803-192707428.yaml](shayatest19061803-192707428.yaml) |
 | simplerecorder-292131829 | evidence_only | [simplerecorder-292131829.md](simplerecorder-292131829.md) | [simplerecorder-292131829.yaml](simplerecorder-292131829.yaml) |
 | speech-181849255 | evidence_only | [speech-181849255.md](speech-181849255.md) | [speech-181849255.yaml](speech-181849255.yaml) |
 | speechserviceprivatepreview-182180748 | evidence_only | [speechserviceprivatepreview-182180748.md](speechserviceprivatepreview-182180748.md) | [speechserviceprivatepreview-182180748.yaml](speechserviceprivatepreview-182180748.yaml) |
+| sphinx-docfx-yaml-docs-142819077 | evidence_only | [sphinx-docfx-yaml-docs-142819077.md](sphinx-docfx-yaml-docs-142819077.md) | [sphinx-docfx-yaml-docs-142819077.yaml](sphinx-docfx-yaml-docs-142819077.yaml) |
+| sql-docs-96915986 | evidence_only | [sql-docs-96915986.md](sql-docs-96915986.md) | [sql-docs-96915986.yaml](sql-docs-96915986.yaml) |
+| supply-chain-center-591008723 | insufficient_evidence | [supply-chain-center-591008723.md](supply-chain-center-591008723.md) | [supply-chain-center-591008723.yaml](supply-chain-center-591008723.yaml) |
 | supportarticles-docs-333969870 | evidence_only | [supportarticles-docs-333969870.md](supportarticles-docs-333969870.md) | [supportarticles-docs-333969870.yaml](supportarticles-docs-333969870.yaml) |
+| swa-template-539654332 | evidence_only | [swa-template-539654332.md](swa-template-539654332.md) | [swa-template-539654332.yaml](swa-template-539654332.yaml) |
+| sysinternals-92425061 | evidence_only | [sysinternals-92425061.md](sysinternals-92425061.md) | [sysinternals-92425061.yaml](sysinternals-92425061.yaml) |
+| system-provision-test-microsoftdocs-275987732 | evidence_only | [system-provision-test-microsoftdocs-275987732.md](system-provision-test-microsoftdocs-275987732.md) | [system-provision-test-microsoftdocs-275987732.yaml](system-provision-test-microsoftdocs-275987732.yaml) |
+| tcp-workflows-1215697438 | insufficient_evidence | [tcp-workflows-1215697438.md](tcp-workflows-1215697438.md) | [tcp-workflows-1215697438.yaml](tcp-workflows-1215697438.yaml) |
 | teamblogfeedback-123196629 | evidence_only | [teamblogfeedback-123196629.md](teamblogfeedback-123196629.md) | [teamblogfeedback-123196629.yaml](teamblogfeedback-123196629.yaml) |
+| teams-ai-library-959389255 | evidence_only | [teams-ai-library-959389255.md](teams-ai-library-959389255.md) | [teams-ai-library-959389255.yaml](teams-ai-library-959389255.yaml) |
 | teams-auto-attendant-and-call-queue-backup-and-bulk-provisioning-tools-907645271 | evidence_only | [teams-auto-attendant-and-call-queue-backup-and-bulk-provisioning-tools-907645271.md](teams-auto-attendant-and-call-queue-backup-and-bulk-provisioning-tools-907645271.md) | [teams-auto-attendant-and-call-queue-backup-and-bulk-provisioning-tools-907645271.yaml](teams-auto-attendant-and-call-queue-backup-and-bulk-provisioning-tools-907645271.yaml) |
+| teams-sdk-python-1058892212 | evidence_only | [teams-sdk-python-1058892212.md](teams-sdk-python-1058892212.md) | [teams-sdk-python-1058892212.yaml](teams-sdk-python-1058892212.yaml) |
+| teams-sdk-typescript-967828699 | evidence_only | [teams-sdk-typescript-967828699.md](teams-sdk-typescript-967828699.md) | [teams-sdk-typescript-967828699.yaml](teams-sdk-typescript-967828699.yaml) |
+| tensorflow-107311568 | evidence_only | [tensorflow-107311568.md](tensorflow-107311568.md) | [tensorflow-107311568.yaml](tensorflow-107311568.yaml) |
+| tensorflow-fundamentals-560822338 | evidence_only | [tensorflow-fundamentals-560822338.md](tensorflow-fundamentals-560822338.md) | [tensorflow-fundamentals-560822338.yaml](tensorflow-fundamentals-560822338.yaml) |
+| tensorflowfundamentals-390106527 | evidence_only | [tensorflowfundamentals-390106527.md](tensorflowfundamentals-390106527.md) | [tensorflowfundamentals-390106527.yaml](tensorflowfundamentals-390106527.yaml) |
+| terminal-242250002 | evidence_only | [terminal-242250002.md](terminal-242250002.md) | [terminal-242250002.yaml](terminal-242250002.yaml) |
+| test-int-180620-273143087 | evidence_only | [test-int-180620-273143087.md](test-int-180620-273143087.md) | [test-int-180620-273143087.yaml](test-int-180620-273143087.yaml) |
 | train-package-azure-ml-module-for-iot-edge-295705698 | evidence_only | [train-package-azure-ml-module-for-iot-edge-295705698.md](train-package-azure-ml-module-for-iot-edge-295705698.md) | [train-package-azure-ml-module-for-iot-edge-295705698.yaml](train-package-azure-ml-module-for-iot-edge-295705698.yaml) |
 | vba-docs-130898701 | evidence_only | [vba-docs-130898701.md](vba-docs-130898701.md) | [vba-docs-130898701.yaml](vba-docs-130898701.yaml) |
 | virtualization-documentation-39787532 | evidence_only | [virtualization-documentation-39787532.md](virtualization-documentation-39787532.md) | [virtualization-documentation-39787532.yaml](virtualization-documentation-39787532.yaml) |

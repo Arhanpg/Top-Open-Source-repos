@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:54:21+00:00'
+evidence_fingerprint: cb5ce227f070d42a5c9a158646ecec06066ce4914a9f43d1dde033b385c45f33
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nautobot-broker-nats
+  repository_id: 1119197627
+  url: https://github.com/NVIDIA/nautobot-broker-nats
+  description: This is an event broker for nautobot that publishes events to NATS.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T21:05:26Z'
+  stars: 4
+  readme_url: https://github.com/NVIDIA/nautobot-broker-nats/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 127ef5d07d1965b17a976aa4d5df1c995f0f945f
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - .github/scripts/publish-github-release-assets.sh
+  - .github/scripts/validate-release-tag.sh
+  - nautobot_broker_nats/__init__.py
+  - nautobot_broker_nats/broker.py
+  repository_tree:
+    status: captured
+    sha: e02a46d02fae93e7e21dc67fa53d942e7fb8268a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is an event broker for Nautobot that publishes events to NATS.
+  why_used: This is an event broker for nautobot that publishes events to NATS.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - dictdiffer
+    - djlint
+    - meteorjson
+    - nats-py
+    - nkeys
+    - shell
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/scripts/publish-github-release-assets.sh,
+    .github/scripts/validate-release-tag.sh, nautobot_broker_nats/__init__.py, nautobot_broker_nats/broker.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nautobot-broker-nats/blob/main/README.md
+  path: README.md
+  blob_sha: 127ef5d07d1965b17a976aa4d5df1c995f0f945f
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 3d7d8c8d4bd74f9103bd3775404ec8173dad55f3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 33259
+- type: Git tree
+  status: captured
+  sha: e02a46d02fae93e7e21dc67fa53d942e7fb8268a
+  truncated: false
+- type: source_file
+  path: .github/scripts/publish-github-release-assets.sh
+  blob_sha: b8b6478db94d187bacc1b7d9213fadf68a2f8c50
+  retrieved: true
+- type: source_file
+  path: .github/scripts/validate-release-tag.sh
+  blob_sha: c9bf986d4853ee238ba3bf892e83b6c8c0e444c0
+  retrieved: true
+- type: source_file
+  path: nautobot_broker_nats/__init__.py
+  blob_sha: 923b140e2c1e7f74c4c98447e98a960b45aba521
+  retrieved: true
+- type: source_file
+  path: nautobot_broker_nats/broker.py
+  blob_sha: 2f747e4c6067a67aa6205648fdee11a2f72943e2
+  retrieved: true

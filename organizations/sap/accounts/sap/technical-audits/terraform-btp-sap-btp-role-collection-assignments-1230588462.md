@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-25T00:36:25+00:00
+- Generated: 2026-12-31T09:55:45+00:00
 
 ## Project purpose
 
@@ -56,7 +56,7 @@ No setup information established.
 - Manifests: none
 - Sampled source files: .devcontainer/scripts/install-tflint.sh
 - Git tree state: captured
-- Evidence fingerprint: c7bdb013804e41a0203fe587d7752bc0605d44bb6114fca42d7ee359f98d3448
+- Evidence fingerprint: 86a763345b34b7306bb3bfd9396fd1f82f87c2700694fec1440bc99e24ffffa8
 
 ## Unverified / unknown
 

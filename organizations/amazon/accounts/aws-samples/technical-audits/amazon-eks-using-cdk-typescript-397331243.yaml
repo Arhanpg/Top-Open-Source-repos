@@ -1,0 +1,126 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:55:01+00:00'
+evidence_fingerprint: c09b2c0cb3db9334bf56784f3be78365537e506485c036984bf2c3ae7ab991dc
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-eks-using-cdk-typescript
+  repository_id: 397331243
+  url: https://github.com/aws-samples/amazon-eks-using-cdk-typescript
+  description: A sample project that deploys an EKS Cluster following a set of best practices with options to install
+    additional addons.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-06-17T18:48:55Z'
+  stars: 62
+  readme_url: https://github.com/aws-samples/amazon-eks-using-cdk-typescript/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1cfa6e8f1e7ac412f58d792a57461572093e6916
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - lib/custom-resources/eksloggingOnEvent.py
+  - lib/eks-cdk-js-stack.ts
+  - lib/k8s-baseline.ts
+  - lib/k8s-nodegroup.ts
+  repository_tree:
+    status: captured
+    sha: c1c361557d309a2ca858e72ca809d9a28afb9534
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!NOTE] > Recommend to use the newer released EKS Blueprints for https://aws-quickstart.github.io/cdk-eks-blueprints/getting-started/'
+  why_used: A sample project that deploys an EKS Cluster following a set of best practices with options to install
+    additional addons.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Shell
+    - Python
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/js-yaml'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk-lib
+    - constructs
+    - eslint
+    - eslint-config-standard
+    - eslint-plugin-import
+    - eslint-plugin-node
+    - eslint-plugin-prettier
+    - eslint-plugin-promise
+    - js-yaml
+    - prettier
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/custom-resources/eksloggingOnEvent.py,
+    lib/eks-cdk-js-stack.ts, lib/k8s-baseline.ts, lib/k8s-nodegroup.ts'
+  setup_and_usage:
+  - 'Quick Start: git clone https://github.com/aws-samples/amazon-eks-using-cdk-typescript.git'
+  limitations:
+  - 'Deploy the stack, you will be prompted for confirmation for creation of IAM and Security Group resources: cdk
+    -c cluster_name=myfirstcluster deploy --all'
+  - 'Secrets CSI Driver - Security: Deploys the Secrets CSI Driver chart version 0.1.0 with app version 0.1.0 using
+    Helm.A full list of chart versions with app versions can be found here'
+  - 'Secrets CSI Driver - Security: Requires pods to have ServiceAccount with proper permissions to get values from
+    AWS Secrets Manager or AWS Parameter Store. Example steps in AWS Blog post, continue from step 4.'
+  - 'Secrets CSI Driver - Security: Automated rotation for the driver using the rotation reconciler is turned off
+    by default. Uncomment the below lines in secretsCsiHelmChart k8s-baseline.ts'
+  - 'Secrets CSI Driver - Security: grpcSupportedProviders: ''aws'','
+  - 'Secrets CSI Driver - Security: // alpha feature reconciler feature'
+  - 'Secrets CSI Driver - Security: rotationPollInterval: 3600'
+  - 'Secrets CSI Driver - Security: enableSecretRotation: true'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-eks-using-cdk-typescript/blob/main/README.md
+  path: README.md
+  blob_sha: 1cfa6e8f1e7ac412f58d792a57461572093e6916
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 8be19a7c9a56449b3916c677401ac5de56cf5110
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 60863
+    Shell: 28713
+    Python: 4919
+    JavaScript: 3054
+- type: Git tree
+  status: captured
+  sha: c1c361557d309a2ca858e72ca809d9a28afb9534
+  truncated: false
+- type: source_file
+  path: lib/custom-resources/eksloggingOnEvent.py
+  blob_sha: 4ec50f0784b90c3c29c0dbc956f00e286c27b1ff
+  retrieved: true
+- type: source_file
+  path: lib/eks-cdk-js-stack.ts
+  blob_sha: f11bfd7540037c004a2f225c52c2dbdd623158d6
+  retrieved: true
+- type: source_file
+  path: lib/k8s-baseline.ts
+  blob_sha: 8a1a9dbd729c0ecfa5a959a4fab84234a0a90084
+  retrieved: true
+- type: source_file
+  path: lib/k8s-nodegroup.ts
+  blob_sha: da06920c7ee64cd8f44ed85f664e635e628b57ae
+  retrieved: true

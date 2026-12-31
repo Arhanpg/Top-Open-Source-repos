@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-25T20:05:48+00:00
+- Generated: 2026-12-31T09:42:58+00:00
 
 ## Project purpose
 
@@ -82,7 +82,7 @@ No setup information established.
 - Manifests: Cargo.toml, Dockerfile, aws_certificatemanager_discovery/Cargo.toml, aws_certificatemanager_provider/Cargo.toml, aws_secretsmanager_caching/Cargo.toml, aws_secretsmanager_provider/Cargo.toml
 - Sampled source files: aws_certificatemanager_discovery/src/lib.rs, aws_certificatemanager_discovery/src/resolvers/mod.rs, aws_certificatemanager_provider/src/certificate_file_store/mod.rs, aws_certificatemanager_provider/src/discovery/mod.rs
 - Git tree state: captured
-- Evidence fingerprint: 04e5b6096de5f5b38a30b968c3dabf5df8480941f36bbd22d8caf6514f1cef12
+- Evidence fingerprint: d662ce8cb51bfc28f86779751fd91639511b317f693b08394ef3971dfd7f310d
 
 ## Unverified / unknown
 

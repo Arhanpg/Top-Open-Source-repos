@@ -1,0 +1,129 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T10:00:58+00:00'
+evidence_fingerprint: 2c6c1a92cf276acedf2c78cb3443c8a9a1b844d46e90fbb73f74f39cb654434a
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nebula-nsight
+  repository_id: 9550130
+  url: https://github.com/NVIDIA/nebula-nsight
+  description: Supplemental Widgets for SWT (Nebula) project repository (nebula)
+  default_branch: master
+  license_spdx: null
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2021-05-11T15:55:27Z'
+  stars: 2
+  readme_url: https://github.com/NVIDIA/nebula-nsight/blob/master/widgets/geomap/org.eclipse.nebula.widgets.geomap/README.txt
+  readme_path: widgets/geomap/org.eclipse.nebula.widgets.geomap/README.txt
+  readme_sha: ebd38d330d1c55be71ae1056a8e15ab311e09cd1
+  manifest_paths:
+  - examples/org.eclipse.nebula.examples.feature/pom.xml
+  - examples/org.eclipse.nebula.examples/pom.xml
+  - releng/org.eclipse.nebula.examples.incubation.feature/pom.xml
+  - releng/org.eclipse.nebula.examples.release.feature/pom.xml
+  - releng/org.eclipse.nebula.feature/pom.xml
+  - releng/org.eclipse.nebula.incubation.feature/pom.xml
+  source_files_inspected:
+  - org.eclipse.nebula.nebface/src/org/eclipse/swt/nebula/nebface/ctabletreeviewer/ccontainerviewer/CContainerViewer.java
+  - org.eclipse.nebula.nebface/src/org/eclipse/swt/nebula/nebface/ctabletreeviewer/ccontainerviewer/ICContainerCellProvider.java
+  - org.eclipse.nebula.nebface/src/org/eclipse/swt/nebula/nebface/ctabletreeviewer/ccontainerviewer/ICContainerLabelProvider.java
+  - org.eclipse.nebula.nebface/src/org/eclipse/swt/nebula/nebface/ctabletreeviewer/CTableTreeViewer.java
+  repository_tree:
+    status: captured
+    sha: dd090a7e4141ccce0bbd57edf841ca9cc080888e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: SWT MapWidget =============
+  why_used: Supplemental Widgets for SWT (Nebula) project repository (nebula)
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies:
+    - nebula-incubation
+    - nebula-parent
+    - nebula-release
+    - org.eclipse.nebula.examples
+    - org.eclipse.nebula.examples.feature
+    - org.eclipse.nebula.examples.incubation.feature
+    - org.eclipse.nebula.examples.release.feature
+    - org.eclipse.nebula.feature
+    - org.eclipse.nebula.incubation.feature
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: org.eclipse.nebula.nebface/src/org/eclipse/swt/nebula/nebface/ctabletreeviewer/ccontainerviewer/CContainerViewer.java,
+    org.eclipse.nebula.nebface/src/org/eclipse/swt/nebula/nebface/ctabletreeviewer/ccontainerviewer/ICContainerCellProvider.java,
+    org.eclipse.nebula.nebface/src/org/eclipse/swt/nebula/nebface/ctabletreeviewer/ccontainerviewer/ICContainerLabelProvider.java,
+    org.eclipse.nebula.nebface/src/org/eclipse/swt/nebula/nebface/ctabletreeviewer/CTableTreeViewer.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nebula-nsight/blob/master/widgets/geomap/org.eclipse.nebula.widgets.geomap/README.txt
+  path: widgets/geomap/org.eclipse.nebula.widgets.geomap/README.txt
+  blob_sha: ebd38d330d1c55be71ae1056a8e15ab311e09cd1
+  retrieved: true
+- type: manifest
+  path: examples/org.eclipse.nebula.examples.feature/pom.xml
+  blob_sha: 1fa3302bbb7126508945b9be9567ceeb1eb70b9d
+  retrieved: true
+- type: manifest
+  path: examples/org.eclipse.nebula.examples/pom.xml
+  blob_sha: c2c9b792f7784e69ace653bbbacb07067a76a634
+  retrieved: true
+- type: manifest
+  path: releng/org.eclipse.nebula.examples.incubation.feature/pom.xml
+  blob_sha: 280e1bc0a027bd1565160bca1c7c674a15ec5810
+  retrieved: true
+- type: manifest
+  path: releng/org.eclipse.nebula.examples.release.feature/pom.xml
+  blob_sha: 728ceb0ae9985926207d3655e602ae5873ee4b20
+  retrieved: true
+- type: manifest
+  path: releng/org.eclipse.nebula.feature/pom.xml
+  blob_sha: d39e5102d1dd81837b5748ab7c35527f95e331a0
+  retrieved: true
+- type: manifest
+  path: releng/org.eclipse.nebula.incubation.feature/pom.xml
+  blob_sha: fe31b6a2ae532cd0d7a87542345e5edb533a35fc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 6619462
+    Shell: 143693
+    Ruby: 4286
+- type: Git tree
+  status: captured
+  sha: dd090a7e4141ccce0bbd57edf841ca9cc080888e
+  truncated: false
+- type: source_file
+  path: org.eclipse.nebula.nebface/src/org/eclipse/swt/nebula/nebface/ctabletreeviewer/ccontainerviewer/CContainerViewer.java
+  blob_sha: 9f1d466f62f30963cf31750b0e609d4fbed36fb7
+  retrieved: true
+- type: source_file
+  path: org.eclipse.nebula.nebface/src/org/eclipse/swt/nebula/nebface/ctabletreeviewer/ccontainerviewer/ICContainerCellProvider.java
+  blob_sha: dd7c2dcbf44627a208d053cedfdb75432e26c07a
+  retrieved: true
+- type: source_file
+  path: org.eclipse.nebula.nebface/src/org/eclipse/swt/nebula/nebface/ctabletreeviewer/ccontainerviewer/ICContainerLabelProvider.java
+  blob_sha: a2aa83b5cbf00f28f92156855ecf5c61d1744e0b
+  retrieved: true
+- type: source_file
+  path: org.eclipse.nebula.nebface/src/org/eclipse/swt/nebula/nebface/ctabletreeviewer/CTableTreeViewer.java
+  blob_sha: 722295f54724bb1d0e52ea460a4c469b3bbc2a37
+  retrieved: true

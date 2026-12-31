@@ -1,0 +1,132 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:55:38+00:00'
+evidence_fingerprint: 483c7c67b9aa8466fbd27587aa257031e2beb1b8d027b96cf3ef3462274303e8
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nccl
+  repository_id: 46153892
+  url: https://github.com/NVIDIA/nccl
+  description: Optimized primitives for collective multi-GPU communication
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-23T22:56:28Z'
+  stars: 5325
+  readme_url: https://github.com/NVIDIA/nccl/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d94549b8adacde4bdc6b46fdd8be0850a7d68bd0
+  manifest_paths:
+  - CMakeLists.txt
+  - Makefile
+  - pkg/Makefile
+  - src/CMakeLists.txt
+  - src/Makefile
+  - bindings/ir/CMakeLists.txt
+  source_files_inspected:
+  - contrib/nccl4rust/crates/nccl-device-sys/src/lib.rs
+  - contrib/nccl4rust/crates/nccl-device/src/lib.rs
+  - contrib/nccl4rust/crates/nccl-sys/src/lib.rs
+  - contrib/nccl4rust/crates/nccl/src/lib.rs
+  repository_tree:
+    status: captured
+    sha: 13f199bd92a48e2e0d62e392c9da0bd54ac27239
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Optimized primitives for inter-GPU communication.
+  why_used: Optimized primitives for collective multi-GPU communication
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - Python
+    - Cuda
+    - Cython
+    - Rust
+    - CMake
+    - Makefile
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: contrib/nccl4rust/crates/nccl-device-sys/src/lib.rs,
+    contrib/nccl4rust/crates/nccl-device/src/lib.rs, contrib/nccl4rust/crates/nccl-sys/src/lib.rs, contrib/nccl4rust/crates/nccl/src/lib.rs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nccl/blob/master/README.md
+  path: README.md
+  blob_sha: d94549b8adacde4bdc6b46fdd8be0850a7d68bd0
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: e162aab7e6eb7b1890a3b0bd9ea3f96570d88cb4
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 9f5b60124bf67d64afba334c9d66bdacf290b34a
+  retrieved: true
+- type: manifest
+  path: pkg/Makefile
+  blob_sha: 4adf0dc41df33e865a187acf2375d29a97551aaf
+  retrieved: true
+- type: manifest
+  path: src/CMakeLists.txt
+  blob_sha: 76ac2fdf9e2e1e168fc074f53d9926080a580c11
+  retrieved: true
+- type: manifest
+  path: src/Makefile
+  blob_sha: d010e2447f906abcbf6e8c47896c5bbbbc919626
+  retrieved: true
+- type: manifest
+  path: bindings/ir/CMakeLists.txt
+  blob_sha: 31c15750feded485a2102fd577c11c02ec8ab493
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 7866348
+    C: 1825213
+    Python: 1557455
+    Cuda: 1341636
+    Cython: 378391
+    Rust: 202496
+    CMake: 91330
+    Makefile: 82670
+    Shell: 76635
+    Dockerfile: 8434
+- type: Git tree
+  status: captured
+  sha: 13f199bd92a48e2e0d62e392c9da0bd54ac27239
+  truncated: false
+- type: source_file
+  path: contrib/nccl4rust/crates/nccl-device-sys/src/lib.rs
+  blob_sha: 3c324f6223685742a3d133a91f9e24d543e28bdb
+  retrieved: true
+- type: source_file
+  path: contrib/nccl4rust/crates/nccl-device/src/lib.rs
+  blob_sha: 5c62fef4577b4823e1c00dd1c2996abf449f1ca2
+  retrieved: true
+- type: source_file
+  path: contrib/nccl4rust/crates/nccl-sys/src/lib.rs
+  blob_sha: a087cb926a6cfe4598c94215d21b9b04148f0360
+  retrieved: true
+- type: source_file
+  path: contrib/nccl4rust/crates/nccl/src/lib.rs
+  blob_sha: ce637e552796f8ddcf0996cf6047e1a7d96200df
+  retrieved: true

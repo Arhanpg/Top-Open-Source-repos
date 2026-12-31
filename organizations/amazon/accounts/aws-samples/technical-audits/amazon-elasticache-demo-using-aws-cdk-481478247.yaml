@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T10:01:37+00:00'
+evidence_fingerprint: 646e1b7f5decb282c5438ee3a69a9b0d61c31381f7a2dd9d4997648a4eb392e2
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-elasticache-demo-using-aws-cdk
+  repository_id: 481478247
+  url: https://github.com/aws-samples/amazon-elasticache-demo-using-aws-cdk
+  description: Deploy Amazon ElastiCache for Redis using AWS CDK
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-08-30T10:41:06Z'
+  stars: 15
+  readme_url: https://github.com/aws-samples/amazon-elasticache-demo-using-aws-cdk/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e5eb02ce397a698a30cef95a3cd5f8a14dfb8646
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - app.py
+  - elasticache_demo_cdk_app/elasticache_demo_cdk_app_stack.py
+  - elasticache_demo_cdk_app/user_data.sh
+  repository_tree:
+    status: captured
+    sha: ea314620d3fe6577c4237165a2f94cd892e490ae
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '***Need for Speed*** - No, it''s not the video game, but rather a critical requirement for the success
+    of your website in this competitive world.'
+  why_used: Deploy Amazon ElastiCache for Redis using AWS CDK
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    - CSS
+    - Shell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-cdk-lib
+    - constructs
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app.py, elasticache_demo_cdk_app/__init__.py,
+    elasticache_demo_cdk_app/elasticache_demo_cdk_app_stack.py, elasticache_demo_cdk_app/user_data.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-elasticache-demo-using-aws-cdk/blob/main/README.md
+  path: README.md
+  blob_sha: e5eb02ce397a698a30cef95a3cd5f8a14dfb8646
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 9fc8ca88f8e6a623c8367b7b6186de0ca99f4af0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 17326
+    HTML: 10428
+    CSS: 642
+    Shell: 562
+    Batchfile: 437
+- type: Git tree
+  status: captured
+  sha: ea314620d3fe6577c4237165a2f94cd892e490ae
+  truncated: false
+- type: source_file
+  path: app.py
+  blob_sha: f7d01deab5d3473da38867e3a20d2bf179f71b08
+  retrieved: true
+- type: source_file
+  path: elasticache_demo_cdk_app/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: elasticache_demo_cdk_app/elasticache_demo_cdk_app_stack.py
+  blob_sha: c748ba45a1053b1cfd88f376a799f02461f805c9
+  retrieved: true
+- type: source_file
+  path: elasticache_demo_cdk_app/user_data.sh
+  blob_sha: d4dce9261018f81bb1d5e64eea8e60a3997e602e
+  retrieved: true

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T09:14:12+00:00
+- Generated: 2026-12-31T09:41:15+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: build.gradle, Gemfile, pom.xml, db/package.json, docker/Dockerfile, install-android-sdk/pom.xml
 - Sampled source files: java/com.tractrac.clientmodule/src/com/tractrac/subscription/app/tracapi/Main.java, configuration/aws-automation/lib/build-config.sh, configuration/aws-automation/lib/functions_app.sh, configuration/aws-automation/lib/functions_ec2.sh
 - Git tree state: captured
-- Evidence fingerprint: 82d163c5e4e4fee5afb64924fa3493c34841458f5671f81feab57dee682e3dab
+- Evidence fingerprint: 4bf6dadf1199ff0297622e9f051ed1e3812fbc92cf7e09913a3741d48095f954
 
 ## Unverified / unknown
 

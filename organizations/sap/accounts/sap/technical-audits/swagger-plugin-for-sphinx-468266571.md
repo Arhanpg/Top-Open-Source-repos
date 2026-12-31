@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-25T00:30:33+00:00
+- Generated: 2026-12-31T09:54:29+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml
 - Sampled source files: swagger_plugin_for_sphinx/__init__.py, swagger_plugin_for_sphinx/_openapi_index.py, swagger_plugin_for_sphinx/_plugin.py
 - Git tree state: captured
-- Evidence fingerprint: 51950b9f4051946fd843134dd9bb1a1a3f199173cd33b73b6170acf54a72284c
+- Evidence fingerprint: 24b848243b95cb3981825bbe01ab18940f9122b96f4f03e5032c0b1490eb0694
 
 ## Unverified / unknown
 

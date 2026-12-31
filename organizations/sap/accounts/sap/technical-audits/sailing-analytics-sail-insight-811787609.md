@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-24T09:15:55+00:00
+- Generated: 2026-12-31T09:42:34+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: TypeScript, Ruby, Java, JavaScript, Objective-C++, Objective-C, Kotlin
+- Languages: TypeScript, Java, Ruby, JavaScript, Objective-C++, Objective-C, Kotlin
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @babel/core, @babel/plugin-proposal-class-properties, @babel/plugin-proposal-decorators, @babel/preset-env, @babel/runtime, @expo/react-native-action-sheet, @react-native-async-storage/async-storage, @react-native-clipboard/clipboard, @react-native-community/cli, @react-native-community/cli-platform-android, @react-native-community/cli-platform-ios, @react-native-community/datetimepicker, @react-native-community/netinfo, @react-native-community/slider, @react-native-firebase/analytics, @react-native-firebase/app, @react-native-firebase/crashlytics, @react-native-masked-view/masked-view, @react-native-picker/picker, @react-native/babel-preset, @react-native/eslint-config, @react-native/metro-config, @react-native/typescript-config, @react-navigation/bottom-tabs, @react-navigation/material-top-tabs, @react-navigation/native, @react-navigation/native-stack, @react-navigation/stack, @sayem314/react-native-keep-awake, @types/jest, @types/lodash, @types/ramda, @types/react, @types/react-test-renderer, @types/redux-actions, @types/redux-form, @types/uuid, babel-jest, babel-plugin-module-resolver, babel-plugin-transform-inline-environment-variables, buffer, country-data, deprecated-react-native-listview, eslint, eslint-plugin-react-hooks, eslint-plugin-react-native, i18n-js, jest, js-sha256, lodash, moment, moment-duration-format, normalizr, patch-package, prettier, prop-types, query-string, ramda, react, react-native, react-native-autocomplete-input, react-native-background-fetch, react-native-background-geolocation, react-native-branch, react-native-check-box, react-native-dashed-line, react-native-device-info, react-native-extended-stylesheet, react-native-fast-image, react-native-flags, react-native-fs, react-native-gesture-handler, react-native-get-random-values, react-native-image-crop-picker, react-native-keyboard-aware-scroll-view, react-native-linear-gradient, react-native-loading-spinner-overlay, react-native-localize, react-native-maps, react-native-masked-text, react-native-modal-datetime-picker, react-native-modal-selector, react-native-offline, react-native-orientation-locker, react-native-pager-view, react-native-permissions, react-native-picker-select, react-native-progress, react-native-qrcode-svg, react-native-reanimated, react-native-root-toast, react-native-safe-area-context, react-native-screens, react-native-shapes, react-native-snackbar, react-native-status-bar-height, react-native-svg, react-native-switch-selector, react-native-text, react-native-typography
 - Build/package tools: Gradle build file, Bundler manifest, npm-compatible manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Gemfile, package.json, android/build.gradle, assets/package.json, android/app/build.gradle
 - Sampled source files: src/api/index.ts, src/components/base/TextInputForm/index.ts, src/environment/index.ts, src/environment/init/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 90fa36aacbb66050002667672ef6555d71702b27a9da43f20ef14a67b0099b24
+- Evidence fingerprint: d46e9acd82f0f10a3c6ec3ffc1443a27f7f5723fb28b21267261e1b9e15829f6
 
 ## Unverified / unknown
 

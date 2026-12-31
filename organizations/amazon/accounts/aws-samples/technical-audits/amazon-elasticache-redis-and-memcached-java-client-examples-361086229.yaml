@@ -1,0 +1,82 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T10:04:17+00:00'
+evidence_fingerprint: 1d303b941a6c028ecc227fe01cc092a57a566c6bd4f614914b3bd9281d603927
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-elasticache-redis-and-memcached-java-client-examples
+  repository_id: 361086229
+  url: https://github.com/aws-samples/amazon-elasticache-redis-and-memcached-java-client-examples
+  description: Examples for using Java clients to interact with Amazon ElastiCache for Redis using the open-source
+    Redis client Jedis and Amazon ElastiCache for Memcached using the ElastiCache Cluster Client.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-04-24T07:47:46Z'
+  stars: 11
+  readme_url: https://github.com/aws-samples/amazon-elasticache-redis-and-memcached-java-client-examples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 645a0e4cb22a79016bfa8739481775cc46691efa
+  manifest_paths: []
+  source_files_inspected:
+  - src/com/amazonaws/elasticachedemo/MemcachedElastiCacheDemo.java
+  - src/com/amazonaws/elasticachedemo/RedisElastiCacheClusterModeDemo.java
+  - src/com/amazonaws/elasticachedemo/RedisElastiCacheDemo.java
+  repository_tree:
+    status: captured
+    sha: 040ce95ff572681a2fbe06fd6e3d56c0a9c41914
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains examples for using Java clients to interact with Amazon ElastiCache for Redis
+    and Memcached. These examples demonstrate the following,
+  why_used: Examples for using Java clients to interact with Amazon ElastiCache for Redis using the open-source
+    Redis client Jedis and Amazon ElastiCache for Memcached using the ElastiCache Cluster Client.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/com/amazonaws/elasticachedemo/MemcachedElastiCacheDemo.java,
+    src/com/amazonaws/elasticachedemo/RedisElastiCacheClusterModeDemo.java, src/com/amazonaws/elasticachedemo/RedisElastiCacheDemo.java'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-elasticache-redis-and-memcached-java-client-examples/blob/main/README.md
+  path: README.md
+  blob_sha: 645a0e4cb22a79016bfa8739481775cc46691efa
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 29332
+- type: Git tree
+  status: captured
+  sha: 040ce95ff572681a2fbe06fd6e3d56c0a9c41914
+  truncated: false
+- type: source_file
+  path: src/com/amazonaws/elasticachedemo/MemcachedElastiCacheDemo.java
+  blob_sha: 8c8259ba7d724239530ddce9d162c61a315428e2
+  retrieved: true
+- type: source_file
+  path: src/com/amazonaws/elasticachedemo/RedisElastiCacheClusterModeDemo.java
+  blob_sha: aad948e669d0c5d7b37b38c10dc2de6e3873c42b
+  retrieved: true
+- type: source_file
+  path: src/com/amazonaws/elasticachedemo/RedisElastiCacheDemo.java
+  blob_sha: b433a954e580dbbb5b7fcf6d4d9fd24a7aede266
+  retrieved: true

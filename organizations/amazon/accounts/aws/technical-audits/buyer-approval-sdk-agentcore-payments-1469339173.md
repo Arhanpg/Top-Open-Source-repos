@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-26T00:19:19+00:00
+- Generated: 2026-12-31T09:46:57+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json
 - Sampled source files: src/index.ts, src/__tests__/capture-failures.spec.ts, src/__tests__/capture.spec.ts, src/__tests__/errors.spec.ts
 - Git tree state: captured
-- Evidence fingerprint: beb6dc3279594953ca3f95c2b25e43760f5b22f481f221ad8f2301cd2b99c375
+- Evidence fingerprint: ca4d0961504725da410ba1cdd6fb25ab53e6895011d0d67b89d3e1c5ae9d86c2
 
 ## Unverified / unknown
 

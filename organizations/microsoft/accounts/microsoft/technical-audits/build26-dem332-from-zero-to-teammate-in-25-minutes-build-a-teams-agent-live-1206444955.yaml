@@ -1,0 +1,125 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:48:49+00:00'
+evidence_fingerprint: 80ab18505809af968475486167123a1b55333600162cc97282949cd406ab0f48
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Build26-DEM332-from-zero-to-teammate-in-25-minutes-build-a-teams-agent-live
+  repository_id: 1206444955
+  url: https://github.com/microsoft/Build26-DEM332-from-zero-to-teammate-in-25-minutes-build-a-teams-agent-live
+  description: Demo showing how to turn a web app into a Microsoft Teams agent using the Teams Developer CLI, coding
+    agents, and Teams agent skills — from server inspection to onboarding link. From Microsoft Build 2026.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-19T20:53:02Z'
+  stars: 6
+  readme_url: https://github.com/microsoft/Build26-DEM332-from-zero-to-teammate-in-25-minutes-build-a-teams-agent-live/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bfebd1900f8abb31b1d3415ee9323ce3becbc64d
+  manifest_paths:
+  - src/completed/package.json
+  - src/webapp/package.json
+  source_files_inspected:
+  - src/completed/server/index.ts
+  - src/webapp/server/index.ts
+  - src/completed/server/mockPmAgent.ts
+  - src/completed/server/pmPrompt.ts
+  repository_tree:
+    status: captured
+    sha: f3d56481bcb5e88cab3da91133c7a3a0687eb47f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Learn how to turn a working web application into a Microsoft Teams agent in minutes. This demo shows
+    how a coding agent, the Teams Developer CLI, and Teams agent skills can inspect an existing server, add Teams
+    bot support, register the /api/messages endpoint, update the Teams app registration, and return an onboarding
+    link with very little manual glue.
+  why_used: Demo showing how to turn a web app into a Microsoft Teams agent using the Teams Developer CLI, coding
+    agents, and Teams agent skills — from server inspection to onboarding link. From Microsoft Build 2026.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@ai-sdk/azure'
+    - '@ai-sdk/openai'
+    - '@ai-sdk/react'
+    - '@microsoft/teams.api'
+    - '@microsoft/teams.apps'
+    - '@types/express'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@vitejs/plugin-react'
+    - ai
+    - dotenv
+    - express
+    - react
+    - react-dom
+    - tsx
+    - typescript
+    - vite
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/completed/server/index.ts,
+    src/webapp/server/index.ts, src/completed/server/mockPmAgent.ts, src/completed/server/pmPrompt.ts'
+  setup_and_usage:
+  - '🚀 Getting started: If you''re following this demo at your own pace:'
+  - '🚀 Getting started: - Clone this repository'
+  - '🚀 Getting started: - Set up your development environment'
+  - '🚀 Getting started: - Follow the demo instructions in docs/01-convert-webapp-to-teams-agent.md'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Build26-DEM332-from-zero-to-teammate-in-25-minutes-build-a-teams-agent-live/blob/main/README.md
+  path: README.md
+  blob_sha: bfebd1900f8abb31b1d3415ee9323ce3becbc64d
+  retrieved: true
+- type: manifest
+  path: src/completed/package.json
+  blob_sha: 23154447c16854a4519347844987e10e0a22289d
+  retrieved: true
+- type: manifest
+  path: src/webapp/package.json
+  blob_sha: 1708c75e2e12e927982ceef4479f2ca6c8d2a7fc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 61737
+    CSS: 17336
+    HTML: 624
+- type: Git tree
+  status: captured
+  sha: f3d56481bcb5e88cab3da91133c7a3a0687eb47f
+  truncated: false
+- type: source_file
+  path: src/completed/server/index.ts
+  blob_sha: 36d07608501c41d8cfcb384f14f666b857d29aee
+  retrieved: true
+- type: source_file
+  path: src/webapp/server/index.ts
+  blob_sha: fa5123aff7df34b31e910473e838fb671c2bf1d8
+  retrieved: true
+- type: source_file
+  path: src/completed/server/mockPmAgent.ts
+  blob_sha: 14cc74f4b8f30aefa1099dca18dca41b93eda10b
+  retrieved: true
+- type: source_file
+  path: src/completed/server/pmPrompt.ts
+  blob_sha: f05a8b78d8353701c0a2d3cb38230ef7a5550ec2
+  retrieved: true

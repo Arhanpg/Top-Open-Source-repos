@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:53:49+00:00'
+evidence_fingerprint: 11c25617634099968132120ca7c7d16cae0916661aee7667edeb813485f78d45
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/config-for-kubernetes
+  repository_id: 1068702201
+  url: https://github.com/awslabs/config-for-kubernetes
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-27T21:25:40Z'
+  stars: 2
+  readme_url: https://github.com/awslabs/config-for-kubernetes/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 18486653088b241640f8968666ca3344a773d376
+  manifest_paths:
+  - custom-resource-package/requirements.txt
+  - source/functions/discover_resources/requirements.txt
+  source_files_inspected:
+  - custom-resource-package/src/awscustom_eks_kubernetesresource/models.py
+  - build.sh
+  repository_tree:
+    status: captured
+    sha: cf1439f2a4040fe70a4841d7c9b0e13af98fccbd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> 📝 **Blog Post:** For a detailed walkthrough and use cases, see the AWS blog post: Extending AWS Config
+    to Kubernetes resources in Amazon EKS'
+  why_used: '> 📝 **Blog Post:** For a detailed walkthrough and use cases, see the AWS blog post: Extending AWS Config
+    to Kubernetes resources in Amazon EKS'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - cloudformation-cli-python-lib
+    - kubernetes
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: custom-resource-package/src/awscustom_eks_kubernetesresource/__init__.py,
+    custom-resource-package/src/awscustom_eks_kubernetesresource/handlers.py, custom-resource-package/src/awscustom_eks_kubernetesresource/models.py,
+    build.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Limitations: - The solution only works with EKS clusters that have API authentication mode enabled'
+  - 'Limitations: - There are limits to the resources that can be recorded in AWS Config:'
+  - 'Limitations: - Maximum size of each configuration item is 64KB as per the PutResourceConfig API.'
+  - 'Limitations: - Maximum number of configuration items supported is 100,000. Meaning that you can record up to
+    100,000 resources per account per region (regardless of how many EKS clusters you have deployed.).'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/config-for-kubernetes/blob/main/README.md
+  path: README.md
+  blob_sha: 18486653088b241640f8968666ca3344a773d376
+  retrieved: true
+- type: manifest
+  path: custom-resource-package/requirements.txt
+  blob_sha: 7ac9999f800f2d301c4baf1d98eb01c03a93a96a
+  retrieved: true
+- type: manifest
+  path: source/functions/discover_resources/requirements.txt
+  blob_sha: c9fc6a16e032042466dcb0f414c0836bdc0c4a95
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 52310
+    Shell: 4260
+- type: Git tree
+  status: captured
+  sha: cf1439f2a4040fe70a4841d7c9b0e13af98fccbd
+  truncated: false
+- type: source_file
+  path: custom-resource-package/src/awscustom_eks_kubernetesresource/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: custom-resource-package/src/awscustom_eks_kubernetesresource/handlers.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: custom-resource-package/src/awscustom_eks_kubernetesresource/models.py
+  blob_sha: 8cdb30cf4de6d6f2f16dfe33b068e090ab43dbb6
+  retrieved: true
+- type: source_file
+  path: build.sh
+  blob_sha: f96af5f7b51a508aeb1c878123fdb1699c85dc9c
+  retrieved: true

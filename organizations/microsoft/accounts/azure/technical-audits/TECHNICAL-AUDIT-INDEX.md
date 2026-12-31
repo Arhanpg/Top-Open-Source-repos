@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-12-30T21:18:53+00:00
+Updated: 2026-12-31T10:06:35+00:00
 
 ## Status counts
 
-- evidence_only: 564
+- evidence_only: 584
 - insufficient_evidence: 4
 
 ## Repository dossiers
@@ -14,7 +14,11 @@ Updated: 2026-12-30T21:18:53+00:00
 | 2020-machine-learning-security-evasion-competition-264048012 | evidence_only | [2020-machine-learning-security-evasion-competition-264048012.md](2020-machine-learning-security-evasion-competition-264048012.md) | [2020-machine-learning-security-evasion-competition-264048012.yaml](2020-machine-learning-security-evasion-competition-264048012.yaml) |
 | 2021-machine-learning-security-evasion-competition-366783185 | evidence_only | [2021-machine-learning-security-evasion-competition-366783185.md](2021-machine-learning-security-evasion-competition-366783185.md) | [2021-machine-learning-security-evasion-competition-366783185.yaml](2021-machine-learning-security-evasion-competition-366783185.yaml) |
 | 3dpinballai-271687501 | evidence_only | [3dpinballai-271687501.md](3dpinballai-271687501.md) | [3dpinballai-271687501.yaml](3dpinballai-271687501.yaml) |
+| aace-198295679 | evidence_only | [aace-198295679.md](aace-198295679.md) | [aace-198295679.yaml](aace-198295679.yaml) |
+| aad-auth-proxy-553677936 | evidence_only | [aad-auth-proxy-553677936.md](aad-auth-proxy-553677936.md) | [aad-auth-proxy-553677936.yaml](aad-auth-proxy-553677936.yaml) |
+| aad-extension-510886573 | evidence_only | [aad-extension-510886573.md](aad-extension-510886573.md) | [aad-extension-510886573.yaml](aad-extension-510886573.yaml) |
 | aad-fs-267681032 | evidence_only | [aad-fs-267681032.md](aad-fs-267681032.md) | [aad-fs-267681032.yaml](aad-fs-267681032.yaml) |
+| aad-pod-identity-128431578 | evidence_only | [aad-pod-identity-128431578.md](aad-pod-identity-128431578.md) | [aad-pod-identity-128431578.yaml](aad-pod-identity-128431578.yaml) |
 | abap-cloud-sdk-for-azure-1317068670 | evidence_only | [abap-cloud-sdk-for-azure-1317068670.md](abap-cloud-sdk-for-azure-1317068670.md) | [abap-cloud-sdk-for-azure-1317068670.yaml](abap-cloud-sdk-for-azure-1317068670.yaml) |
 | accelerator-gaming-545711559 | evidence_only | [accelerator-gaming-545711559.md](accelerator-gaming-545711559.md) | [accelerator-gaming-545711559.yaml](accelerator-gaming-545711559.yaml) |
 | accelerator-power-apps-511950821 | evidence_only | [accelerator-power-apps-511950821.md](accelerator-power-apps-511950821.md) | [accelerator-power-apps-511950821.yaml](accelerator-power-apps-511950821.yaml) |
@@ -579,3 +583,19 @@ Updated: 2026-12-30T21:18:53+00:00
 | vm-cross-zone-recovery-private-preview-872388437 | evidence_only | [vm-cross-zone-recovery-private-preview-872388437.md](vm-cross-zone-recovery-private-preview-872388437.md) | [vm-cross-zone-recovery-private-preview-872388437.yaml](vm-cross-zone-recovery-private-preview-872388437.yaml) |
 | vmapplication-extension-237484357 | evidence_only | [vmapplication-extension-237484357.md](vmapplication-extension-237484357.md) | [vmapplication-extension-237484357.yaml](vmapplication-extension-237484357.yaml) |
 | vmextensions-870253252 | evidence_only | [vmextensions-870253252.md](vmextensions-870253252.md) | [vmextensions-870253252.yaml](vmextensions-870253252.yaml) |
+| walinuxagent-4576639 | evidence_only | [walinuxagent-4576639.md](walinuxagent-4576639.md) | [walinuxagent-4576639.yaml](walinuxagent-4576639.yaml) |
+| webandrazorwithvisualstudioformac-148533655 | evidence_only | [webandrazorwithvisualstudioformac-148533655.md](webandrazorwithvisualstudioformac-148533655.md) | [webandrazorwithvisualstudioformac-148533655.yaml](webandrazorwithvisualstudioformac-148533655.yaml) |
+| webjobs-extensions-kusto-553329161 | evidence_only | [webjobs-extensions-kusto-553329161.md](webjobs-extensions-kusto-553329161.md) | [webjobs-extensions-kusto-553329161.yaml](webjobs-extensions-kusto-553329161.yaml) |
+| well-architected-reliability-assessment-823349175 | evidence_only | [well-architected-reliability-assessment-823349175.md](well-architected-reliability-assessment-823349175.md) | [well-architected-reliability-assessment-823349175.yaml](well-architected-reliability-assessment-823349175.yaml) |
+| wellarchitected-tools-341243932 | evidence_only | [wellarchitected-tools-341243932.md](wellarchitected-tools-341243932.md) | [wellarchitected-tools-341243932.yaml](wellarchitected-tools-341243932.yaml) |
+| windowsappkiosk-890560428 | evidence_only | [windowsappkiosk-890560428.md](windowsappkiosk-890560428.md) | [windowsappkiosk-890560428.yaml](windowsappkiosk-890560428.yaml) |
+| windowsvmagent-287104933 | evidence_only | [windowsvmagent-287104933.md](windowsvmagent-287104933.md) | [windowsvmagent-287104933.yaml](windowsvmagent-287104933.yaml) |
+| winguestanalyzer-175907966 | evidence_only | [winguestanalyzer-175907966.md](winguestanalyzer-175907966.md) | [winguestanalyzer-175907966.yaml](winguestanalyzer-175907966.yaml) |
+| wordpress-285397187 | evidence_only | [wordpress-285397187.md](wordpress-285397187.md) | [wordpress-285397187.yaml](wordpress-285397187.yaml) |
+| wordpress-azure-virtualmachine-794336521 | evidence_only | [wordpress-azure-virtualmachine-794336521.md](wordpress-azure-virtualmachine-794336521.md) | [wordpress-azure-virtualmachine-794336521.yaml](wordpress-azure-virtualmachine-794336521.yaml) |
+| workloadbuilder-418370924 | evidence_only | [workloadbuilder-418370924.md](workloadbuilder-418370924.md) | [workloadbuilder-418370924.yaml](workloadbuilder-418370924.yaml) |
+| wplus-azure-ai-platform-and-services-1007052750 | evidence_only | [wplus-azure-ai-platform-and-services-1007052750.md](wplus-azure-ai-platform-and-services-1007052750.md) | [wplus-azure-ai-platform-and-services-1007052750.yaml](wplus-azure-ai-platform-and-services-1007052750.yaml) |
+| wvd-caf-solutionfactory-285546666 | evidence_only | [wvd-caf-solutionfactory-285546666.md](wvd-caf-solutionfactory-285546666.md) | [wvd-caf-solutionfactory-285546666.yaml](wvd-caf-solutionfactory-285546666.yaml) |
+| xstore-dais2024-817903131 | evidence_only | [xstore-dais2024-817903131.md](xstore-dais2024-817903131.md) | [xstore-dais2024-817903131.yaml](xstore-dais2024-817903131.yaml) |
+| ycsb-517205751 | evidence_only | [ycsb-517205751.md](ycsb-517205751.md) | [ycsb-517205751.yaml](ycsb-517205751.yaml) |
+| zed-agent-1430602010 | evidence_only | [zed-agent-1430602010.md](zed-agent-1430602010.md) | [zed-agent-1430602010.yaml](zed-agent-1430602010.yaml) |

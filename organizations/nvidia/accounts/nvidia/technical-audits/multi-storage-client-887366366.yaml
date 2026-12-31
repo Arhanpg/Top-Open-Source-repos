@@ -1,0 +1,217 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:47:46+00:00'
+evidence_fingerprint: dd2048dbd22d56de1463ba8d4be06495990a4c4566cb81274d86b56d2ec14b43
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/multi-storage-client
+  repository_id: 887366366
+  url: https://github.com/NVIDIA/multi-storage-client
+  description: Unified high-performance Python client for object and file stores.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-26T16:51:40Z'
+  stars: 100
+  readme_url: https://github.com/NVIDIA/multi-storage-client/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7739eebd11317dd6b7327f43cf221f28054e970a
+  manifest_paths:
+  - pyproject.toml
+  - multi-storage-client-docs/pyproject.toml
+  - multi-storage-client-rust/Cargo.toml
+  - multi-storage-client-scripts/pyproject.toml
+  - multi-storage-client/pyproject.toml
+  - multi-storage-explorer/package.json
+  source_files_inspected:
+  - multi-storage-client-rust/src/bin/msc-benchmark/main.rs
+  - multi-storage-client-rust/src/client/mod.rs
+  - multi-storage-client-rust/src/config/mod.rs
+  - multi-storage-client-rust/src/lib.rs
+  repository_tree:
+    status: captured
+    sha: d4d4ab8eecf1ae7c4fbf8e61f02e2f696abeeccb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Multi-Storage Client (MSC) is a unified high-performance Python client for object and file stores
+    such as AWS S3, Azure Blob Storage, Google Cloud Storage (GCS), NVIDIA AIStore, Oracle Cloud Infrastructure
+    (OCI) Object Storage, POSIX file systems, and more.
+  why_used: Unified high-performance Python client for object and file stores.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Rust
+    - JavaScript
+    - Just
+    - Shell
+    - Nix
+    - C++
+    - C
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@ant-design/icons'
+    - '@eslint/js'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@vitejs/plugin-react'
+    - '@vitest/coverage-v8'
+    - antd
+    - async-stream
+    - async-trait
+    - aws-config
+    - aws-credential-types
+    - aws-smithy-http-client
+    - aws-types
+    - axios
+    - base64
+    - bytes
+    - chrono
+    - clap
+    - dulwich
+    - eslint
+    - eslint-plugin-react
+    - eslint-plugin-react-hooks
+    - eslint-plugin-react-refresh
+    - filelock
+    - furo
+    - futures
+    - getrandom
+    - githubkit
+    - globals
+    - globset
+    - http
+    - http-body-util
+    - httpx-retries
+    - jmespath
+    - jsdom
+    - jsonschema
+    - lark
+    - log
+    - md-5
+    - mime_guess
+    - msw
+    - multi-storage-client
+    - object_store
+    - opentelemetry-api
+    - packaging
+    - prettytable
+    - psutil
+    - pyroute2
+    - python-dateutil
+    - pyyaml
+    - quick-xml
+    - rcgen
+    - react
+    - react-dom
+    - reqwest
+    - same-file
+    - serde
+    - serde_json
+    - serde_yaml
+    - sphinx
+    - sphinx-copybutton
+    - tempfile
+    - thiserror
+    - tokio
+    - tokio-rustls
+    - tokio-util
+    - tqdm
+    - tzdata
+    - url
+    - uuid
+    - vite
+    - vitest
+    - wcmatch
+    - webpki-root-certs
+    - xattr
+    build_and_package_tools:
+    - Cargo manifest
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: multi-storage-client-rust/src/bin/msc-benchmark/main.rs,
+    multi-storage-client-rust/src/client/mod.rs, multi-storage-client-rust/src/config/mod.rs, multi-storage-client-rust/src/lib.rs'
+  setup_and_usage:
+  - 'Getting Started: See the documentation to get started.'
+  limitations:
+  - 'Security: - Vulnerability disclosure: SECURITY.md'
+  - 'Security: - Do not file public issues for security reports.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/multi-storage-client/blob/main/README.md
+  path: README.md
+  blob_sha: 7739eebd11317dd6b7327f43cf221f28054e970a
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: c52f7f7799bb05907bb51f5bb0ab63add2352c18
+  retrieved: true
+- type: manifest
+  path: multi-storage-client-docs/pyproject.toml
+  blob_sha: b5cf1c88066cc0d0516bc465a7068792e6dad359
+  retrieved: true
+- type: manifest
+  path: multi-storage-client-rust/Cargo.toml
+  blob_sha: 366337357fb276ff940fee3c8866850aee517ef0
+  retrieved: true
+- type: manifest
+  path: multi-storage-client-scripts/pyproject.toml
+  blob_sha: 397884538dcc8ffb500df57db0e762b750afcb32
+  retrieved: true
+- type: manifest
+  path: multi-storage-client/pyproject.toml
+  blob_sha: fb7eea847937d740ab38f93f5906f3ce079134ff
+  retrieved: true
+- type: manifest
+  path: multi-storage-explorer/package.json
+  blob_sha: bc794b02b2ace1292847804c94d2a7887c68d743
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 3463481
+    Rust: 1228137
+    JavaScript: 106764
+    Just: 32574
+    Shell: 13485
+    Nix: 9121
+    C++: 4316
+    C: 2155
+    HTML: 360
+    CSS: 142
+- type: Git tree
+  status: captured
+  sha: d4d4ab8eecf1ae7c4fbf8e61f02e2f696abeeccb
+  truncated: false
+- type: source_file
+  path: multi-storage-client-rust/src/bin/msc-benchmark/main.rs
+  blob_sha: a2b8adbb856b2d4ede3418f4687f93883782ad97
+  retrieved: true
+- type: source_file
+  path: multi-storage-client-rust/src/client/mod.rs
+  blob_sha: d2934f4ea5cd9cbc769c343736683a315125e06b
+  retrieved: true
+- type: source_file
+  path: multi-storage-client-rust/src/config/mod.rs
+  blob_sha: 09780358be019f70ac9187f9b0a9b13a788cf977
+  retrieved: true
+- type: source_file
+  path: multi-storage-client-rust/src/lib.rs
+  blob_sha: d1c4eda7a3bc4fadfdb00e46f15e942094f1e3d6
+  retrieved: true

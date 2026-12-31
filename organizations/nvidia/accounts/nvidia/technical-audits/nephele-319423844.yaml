@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T10:03:37+00:00'
+evidence_fingerprint: 486caf7eac4c28be643beca0a10e1bcacc826ca5dd4064239f0ff496d4242e95
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nephele
+  repository_id: 319423844
+  url: https://github.com/NVIDIA/nephele
+  description: Tools to deploy GPU clusters in the Cloud
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-04T20:41:52Z'
+  stars: 34
+  readme_url: https://github.com/NVIDIA/nephele/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 69f7981c9e3fb134f4a265d62204bb3762ae6a22
+  manifest_paths: []
+  source_files_inspected:
+  - ansible/roles/slurm/templates/usr/lib/slurm/epilog.sh
+  - ansible/roles/slurm/templates/usr/lib/slurm/healthcheck.sh
+  - ansible/roles/slurm/templates/usr/lib/slurm/prolog.sh
+  - ansible/roles/slurm/templates/usr/lib/slurm/unkillable.sh
+  repository_tree:
+    status: captured
+    sha: 9b7b1db2a808234e6ced9b7688c8a9cb4870c812
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: bash sudo apt update -y arch=$(dpkg --print-architecture) echo $arch
+  why_used: Tools to deploy GPU clusters in the Cloud
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Shell
+    - Jinja
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ansible/roles/slurm/templates/usr/lib/slurm/epilog.sh,
+    ansible/roles/slurm/templates/usr/lib/slurm/healthcheck.sh, ansible/roles/slurm/templates/usr/lib/slurm/prolog.sh,
+    ansible/roles/slurm/templates/usr/lib/slurm/unkillable.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nephele/blob/master/README.md
+  path: README.md
+  blob_sha: 69f7981c9e3fb134f4a265d62204bb3762ae6a22
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 37430
+    Shell: 19682
+    Jinja: 525
+- type: Git tree
+  status: captured
+  sha: 9b7b1db2a808234e6ced9b7688c8a9cb4870c812
+  truncated: false
+- type: source_file
+  path: ansible/roles/slurm/templates/usr/lib/slurm/epilog.sh
+  blob_sha: e3e31bf83c8d044f0aa7b7202794ad2d803ee47e
+  retrieved: true
+- type: source_file
+  path: ansible/roles/slurm/templates/usr/lib/slurm/healthcheck.sh
+  blob_sha: 3101469ed86d58643ebabbbf74e935c9993f986e
+  retrieved: true
+- type: source_file
+  path: ansible/roles/slurm/templates/usr/lib/slurm/prolog.sh
+  blob_sha: 36c14e3ae4dd879e2313524c3a7dd845aab8c2e8
+  retrieved: true
+- type: source_file
+  path: ansible/roles/slurm/templates/usr/lib/slurm/unkillable.sh
+  blob_sha: 15f083c14fc7573637304d43cda23944704567da
+  retrieved: true

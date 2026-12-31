@@ -1,0 +1,122 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T10:01:14+00:00'
+evidence_fingerprint: 1f44121cc5d6a707037dcfb10f72cbb0e52a1b63d49b82030f8a56e33faadd05
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/cornerstone
+  repository_id: 119077864
+  url: https://github.com/google/cornerstone
+  description: JavaScript library to display interactive medical images including but not limited to DICOM
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2018-12-05T20:38:18Z'
+  stars: 7
+  readme_url: https://github.com/google/cornerstone/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c8ae3923d85187ea0053e827b6ee6c9896c7eeeb
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/colors/index.js
+  - src/index.js
+  - src/internal/index.js
+  - src/rendering/index.js
+  repository_tree:
+    status: captured
+    sha: 4a6cc47311b426e925de0c878efc7608c166a4cc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Cornerstone Core ================
+  why_used: JavaScript library to display interactive medical images including but not limited to DICOM
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - babel-core
+    - babel-loader
+    - babel-preset-env
+    - chai
+    - coveralls
+    - docdash
+    - eslint
+    - eslint-loader
+    - eslint-plugin-import
+    - istanbul
+    - istanbul-instrumenter-loader
+    - jsdoc
+    - karma
+    - karma-chrome-launcher
+    - karma-coverage
+    - karma-firefox-launcher
+    - karma-mocha
+    - karma-phantomjs-launcher
+    - karma-webpack
+    - lodash
+    - mocha
+    - opn-cli
+    - phantomjs-polyfill-find
+    - phantomjs-polyfill-find-index
+    - phantomjs-polyfill-object-assign
+    - phantomjs-prebuilt
+    - promise-polyfill
+    - shx
+    - webpack
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/colors/index.js,
+    src/index.js, src/internal/index.js, src/rendering/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/cornerstone/blob/master/README.md
+  path: README.md
+  blob_sha: c8ae3923d85187ea0053e827b6ee6c9896c7eeeb
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: acba34da94c9230cd4b13607c1f0f7f52e0d809f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 294431
+    HTML: 105838
+    CSS: 613
+- type: Git tree
+  status: captured
+  sha: 4a6cc47311b426e925de0c878efc7608c166a4cc
+  truncated: false
+- type: source_file
+  path: src/colors/index.js
+  blob_sha: a08f73b07b9b7e9a0ca2754bcbd321b4868be5fc
+  retrieved: true
+- type: source_file
+  path: src/index.js
+  blob_sha: ab51b6f8e9a0d38e7fe499d86643e8b4e5f3b29d
+  retrieved: true
+- type: source_file
+  path: src/internal/index.js
+  blob_sha: 214f9ca7cfa26928d78f5c8c021d370ee2bd472a
+  retrieved: true
+- type: source_file
+  path: src/rendering/index.js
+  blob_sha: c5d75410fe06110931774b54408c2d6607975cce
+  retrieved: true

@@ -1,0 +1,130 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:58:18+00:00'
+evidence_fingerprint: 3e5147235d73522394dc9efacb9dbac58af1f9b212f283250134bef78d9382bb
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nccl-tests
+  repository_id: 99744494
+  url: https://github.com/NVIDIA/nccl-tests
+  description: NCCL Tests
+  default_branch: master
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-16T22:17:39Z'
+  stars: 1727
+  readme_url: https://github.com/NVIDIA/nccl-tests/blob/master/README.md
+  readme_path: README.md
+  readme_sha: dc77f6165cfcac13092588aca5427fa7e2a59397
+  manifest_paths:
+  - CMakeLists.txt
+  - Makefile
+  - os/CMakeLists.txt
+  - os/Makefile
+  - src/CMakeLists.txt
+  - src/Makefile
+  source_files_inspected:
+  - src/common.h
+  - src/control.h
+  - src/control_env.h
+  - src/control_mpi.h
+  repository_tree:
+    status: captured
+    sha: d04b3f5d7fa331ba50521b3996cfd89d960f3cc5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: These tests check both the performance and the correctness of NCCL operations.
+  why_used: NCCL Tests
+  core_features: []
+  technology_stack:
+    languages:
+    - Cuda
+    - C++
+    - Python
+    - C
+    - Makefile
+    - CMake
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/common.h, src/control.h,
+    src/control_env.h, src/control_mpi.h'
+  setup_and_usage:
+  - 'Usage: NCCL tests can run on multiple processes, multiple threads, and multiple CUDA devices per thread. With
+    MPI, the number of processes is managed by MPI and is therefore not passed to the tests as an argument. NCCL_COMM_ID
+    is required for non-MPI multi-process launches; supply process count and rank through NCCL_TESTS_COMM_NRANKS
+    and NCCL_TESTS_COMM_R'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nccl-tests/blob/master/README.md
+  path: README.md
+  blob_sha: dc77f6165cfcac13092588aca5427fa7e2a59397
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: bd24198384010d5aecf24472d4bb86a9488e7375
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: f652b78a9972ca1f6717d7c0743b3b01b351f851
+  retrieved: true
+- type: manifest
+  path: os/CMakeLists.txt
+  blob_sha: f39d9ba393cb98cc93591a19da48443c3c4ea5ac
+  retrieved: true
+- type: manifest
+  path: os/Makefile
+  blob_sha: 380087b9305a6f0d61f91f28a878a7b10aa29736
+  retrieved: true
+- type: manifest
+  path: src/CMakeLists.txt
+  blob_sha: 251519da7853763c0c7058567d07d280d48319b0
+  retrieved: true
+- type: manifest
+  path: src/Makefile
+  blob_sha: f0b77d4c18e7471ccced879ca830dd918da988ff
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Cuda: 370285
+    C++: 71645
+    Python: 58563
+    C: 34053
+    Makefile: 17189
+    CMake: 12966
+    Shell: 4403
+- type: Git tree
+  status: captured
+  sha: d04b3f5d7fa331ba50521b3996cfd89d960f3cc5
+  truncated: false
+- type: source_file
+  path: src/common.h
+  blob_sha: f33ec43494e495ea432e3e045f69428dd155f9e7
+  retrieved: true
+- type: source_file
+  path: src/control.h
+  blob_sha: 793be26ed3cf2360e6312c5d3f984c067c5dacad
+  retrieved: true
+- type: source_file
+  path: src/control_env.h
+  blob_sha: 3c4baf4cf8bdefb57992aac2c4a4270019914ca0
+  retrieved: true
+- type: source_file
+  path: src/control_mpi.h
+  blob_sha: 77b8085a869b0b62470717a4a30c2d2655dc66ad
+  retrieved: true

@@ -1,0 +1,170 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:59:14+00:00'
+evidence_fingerprint: d3a0086fa995a0ee7816203c871591438cca1c4f28d54678d5d1c171e0c27a9d
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/YCSB
+  repository_id: 517205751
+  url: https://github.com/Azure/YCSB
+  description: Yahoo! Cloud Serving Benchmark
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-10-30T22:36:21Z'
+  stars: 3
+  readme_url: https://github.com/Azure/YCSB/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 912e83f20f9a24a949566ea2140fbf4084bcc165
+  manifest_paths:
+  - pom.xml
+  - accumulo1.9/pom.xml
+  - aerospike/pom.xml
+  - arangodb/pom.xml
+  - asynchbase/pom.xml
+  - azurecosmos/pom.xml
+  source_files_inspected:
+  - accumulo1.9/src/main/java/site/ycsb/db/accumulo/AccumuloClient.java
+  - accumulo1.9/src/main/java/site/ycsb/db/accumulo/package-info.java
+  - aerospike/src/main/java/site/ycsb/db/AerospikeClient.java
+  - aerospike/src/main/java/site/ycsb/db/package-info.java
+  repository_tree:
+    status: captured
+    sha: 33701aae0102e231f29de0e99bd742d1a85305f4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository is a fork of the original YCSB repository. We had to create this fork as there was no
+    response to our pull requests from the YCSB maintainers.
+  why_used: Yahoo! Cloud Serving Benchmark
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Python
+    - Shell
+    - Batchfile
+    - Lua
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - accumulo-core
+    - accumulo-minicluster
+    - accumulo1.9-binding
+    - aerospike-binding
+    - aerospike-client
+    - arangodb-binding
+    - arangodb-java-driver
+    - asynchbase
+    - asynchbase-binding
+    - azure-cosmos
+    - azurecosmos-binding
+    - binding-parent
+    - checkstyle
+    - core
+    - google-collections
+    - hadoop-common
+    - hbase-shaded-client
+    - hbase-shaded-testing-util
+    - httpclient
+    - jdk.tools
+    - jdom
+    - jline
+    - junit
+    - log4j
+    - log4j-api
+    - log4j-core
+    - log4j-over-slf4j
+    - log4j-slf4j-impl
+    - logback-classic
+    - logback-core
+    - maven-checkstyle-plugin
+    - maven-compiler-plugin
+    - maven-deploy-plugin
+    - maven-enforcer-plugin
+    - maven-gpg-plugin
+    - maven-javadoc-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - micrometer-registry-azure-monitor
+    - netty
+    - root
+    - slf4j-api
+    - slf4j-log4j12
+    - zookeeper
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: accumulo1.9/src/main/java/site/ycsb/db/accumulo/AccumuloClient.java,
+    accumulo1.9/src/main/java/site/ycsb/db/accumulo/package-info.java, aerospike/src/main/java/site/ycsb/db/AerospikeClient.java,
+    aerospike/src/main/java/site/ycsb/db/package-info.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/YCSB/blob/main/README.md
+  path: README.md
+  blob_sha: 912e83f20f9a24a949566ea2140fbf4084bcc165
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 66d8414939830951b3179e0ce6fb9e03317bf4dc
+  retrieved: true
+- type: manifest
+  path: accumulo1.9/pom.xml
+  blob_sha: 4ae31f39eea8e3d7c7186f892f1e97989d41cf0e
+  retrieved: true
+- type: manifest
+  path: aerospike/pom.xml
+  blob_sha: ac2a8dd41a843cac8c529f696f3907ad80231299
+  retrieved: true
+- type: manifest
+  path: arangodb/pom.xml
+  blob_sha: a990fc0a7ac7a6de443a513d04db383ec7fb76ba
+  retrieved: true
+- type: manifest
+  path: asynchbase/pom.xml
+  blob_sha: d777d6d161d6a2ce46ea67541f84be4967b95ccc
+  retrieved: true
+- type: manifest
+  path: azurecosmos/pom.xml
+  blob_sha: 5da05181b3cf1b5313d0410e78a030eb367f702d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 1445584
+    Python: 13942
+    Shell: 8110
+    Batchfile: 7315
+    Lua: 1964
+    HTML: 803
+- type: Git tree
+  status: captured
+  sha: 33701aae0102e231f29de0e99bd742d1a85305f4
+  truncated: false
+- type: source_file
+  path: accumulo1.9/src/main/java/site/ycsb/db/accumulo/AccumuloClient.java
+  blob_sha: 1f100719239821b83d920aa9e80ff75e9026c5b4
+  retrieved: true
+- type: source_file
+  path: accumulo1.9/src/main/java/site/ycsb/db/accumulo/package-info.java
+  blob_sha: 9b33decf2c0e2dffcd2630b01aee42d3fddd81be
+  retrieved: true
+- type: source_file
+  path: aerospike/src/main/java/site/ycsb/db/AerospikeClient.java
+  blob_sha: a19902111416f4e8a92d2743e73e385c99d48bae
+  retrieved: true
+- type: source_file
+  path: aerospike/src/main/java/site/ycsb/db/package-info.java
+  blob_sha: 31cb3d6f42c32fce43bd76d7b314f3ee95f7fce1
+  retrieved: true

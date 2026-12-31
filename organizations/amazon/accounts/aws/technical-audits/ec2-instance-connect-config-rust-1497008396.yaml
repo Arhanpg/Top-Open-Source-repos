@@ -1,0 +1,155 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T10:04:10+00:00'
+evidence_fingerprint: c627ce183bf0d38d44a4e2a6706c7d85f07513f20c7661e69a443af498df51ed
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/ec2-instance-connect-config-rust
+  repository_id: 1497008396
+  url: https://github.com/aws/ec2-instance-connect-config-rust
+  description: 'EC2 Instance Connect on-instance agent: the sshd AuthorizedKeysCommand that fetches and verifies
+    temporary SSH public keys from the instance metadata service.'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-24T08:46:25Z'
+  stars: 1
+  readme_url: https://github.com/aws/ec2-instance-connect-config-rust/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8f7e13544f3ff99348a015b86565ea83ca0a62b7
+  manifest_paths:
+  - Cargo.toml
+  - fuzz/Cargo.toml
+  - selinux/Makefile
+  - docker/amazonlinux/Dockerfile
+  - docker/rhel/Dockerfile
+  - docker/selinux/Dockerfile
+  source_files_inspected:
+  - src/lib.rs
+  - src/main.rs
+  - src/certificate.rs
+  - src/constants.rs
+  repository_tree:
+    status: captured
+    sha: bf52ad2064b7e742170d2f24fe33cbce34093698
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This package contains the on-instance agent that enables Amazon EC2 Instance Connect.
+  why_used: 'EC2 Instance Connect on-instance agent: the sshd AuthorizedKeysCommand that fetches and verifies temporary
+    SSH public keys from the instance metadata service.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - Shell
+    - Dockerfile
+    - Handlebars
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - base64
+    - const-oid
+    - ec2-instance-connect
+    - libfuzzer-sys
+    - p256
+    - p384
+    - proptest
+    - regex-lite
+    - rsa
+    - rustls-native-certs
+    - rustls-pki-types
+    - rustls-webpki
+    - sha1
+    - sha2
+    - ssh-key
+    - subtle
+    - tempfile
+    - thiserror
+    - ureq
+    - x509-cert
+    - x509-ocsp
+    - zeroize
+    build_and_package_tools:
+    - Cargo manifest
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/lib.rs, src/main.rs,
+    src/certificate.rs, src/constants.rs'
+  setup_and_usage: []
+  limitations:
+  - 'Supported platforms: | Operating system | Releases | Architectures | Package |'
+  - 'Supported platforms: | Amazon Linux | 2023, 2027 | x86_64, aarch64 | RPM |'
+  - 'Supported platforms: | Red Hat Enterprise Linux | 8, 9, 10 | x86_64, aarch64 | RPM |'
+  - 'Supported platforms: | CentOS Stream | 9, 10 | x86_64, aarch64 | RPM |'
+  - 'Supported platforms: | Ubuntu | 22.04, 24.04, 26.04 | amd64, arm64 | DEB |'
+  - 'Supported platforms: | macOS, on the EC2 macOS AMIs | 15 | arm64, x86_64 | PKG, universal binary |'
+  - 'Supported platforms: | macOS, on the EC2 macOS AMIs | 26, 27 | arm64 | PKG, universal binary |'
+  - 'Supported platforms: Other platforms, Windows included, are not supported.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/ec2-instance-connect-config-rust/blob/main/README.md
+  path: README.md
+  blob_sha: 8f7e13544f3ff99348a015b86565ea83ca0a62b7
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: db4769f704b2d9562277c5170b72791c2fb97e87
+  retrieved: true
+- type: manifest
+  path: fuzz/Cargo.toml
+  blob_sha: 3b0e28b8b3c7f3ab1fea6f4a0afbc6d332ef2b95
+  retrieved: true
+- type: manifest
+  path: selinux/Makefile
+  blob_sha: 4b3011ed5fa825f17e999f4950fa52c2b042c753
+  retrieved: true
+- type: manifest
+  path: docker/amazonlinux/Dockerfile
+  blob_sha: 12bbd12b81ea48c7ba41d73a43a65174d306dca2
+  retrieved: true
+- type: manifest
+  path: docker/rhel/Dockerfile
+  blob_sha: 770cde8517c6503d2be9e365b77d7686c8e9943b
+  retrieved: true
+- type: manifest
+  path: docker/selinux/Dockerfile
+  blob_sha: 90b2ca1447749fbd97d8ce96053a43dae88cbb04
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 383068
+    Shell: 38736
+    Dockerfile: 1790
+    Handlebars: 753
+    Makefile: 471
+- type: Git tree
+  status: captured
+  sha: bf52ad2064b7e742170d2f24fe33cbce34093698
+  truncated: false
+- type: source_file
+  path: src/lib.rs
+  blob_sha: 62219d3168b0bc80ae6e708b65045a363e74370f
+  retrieved: true
+- type: source_file
+  path: src/main.rs
+  blob_sha: d03b48d81312f211017d6c56bd36dbb0605a1666
+  retrieved: true
+- type: source_file
+  path: src/certificate.rs
+  blob_sha: 03da1908e06f83419e92cf9a1b9eead0d13728db
+  retrieved: true
+- type: source_file
+  path: src/constants.rs
+  blob_sha: eea4e19f4d4e504b452ace7311b3cb63698fd6bf
+  retrieved: true

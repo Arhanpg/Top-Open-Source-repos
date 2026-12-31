@@ -1,0 +1,179 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T10:01:46+00:00'
+evidence_fingerprint: 648f24cf15483ffb5aed83d1690911c807c6e5dba85393d6dd823a50517652ee
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/content-accessibility-utility-on-aws
+  repository_id: 970977554
+  url: https://github.com/awslabs/content-accessibility-utility-on-aws
+  description: A comprehensive solution for converting PDF documents to accessible HTML and remediating accessibility
+    issues in web content
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-23T17:23:54Z'
+  stars: 10
+  readme_url: https://github.com/awslabs/content-accessibility-utility-on-aws/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f8be505510c65703b11e8c9c27d2b5c9b9758e29
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  - deployment/requirements.txt
+  - docs/Gemfile
+  - content_accessibility_utility_on_aws/deployment_assets/requirements.txt
+  source_files_inspected:
+  - content_accessibility_utility_on_aws/cli.py
+  - webapp/app.py
+  - .github/scripts/extract-release-notes.sh
+  - .github/scripts/test-extract-release-notes.sh
+  repository_tree:
+    status: captured
+    sha: 484c71fc5b1bcb7c40aa33c4bffea62dfe84684b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Copyright 2025 Amazon.com, Inc. or its affiliates. SPDX-License-Identifier: Apache-2.0 -->'
+  why_used: A comprehensive solution for converting PDF documents to accessible HTML and remediating accessibility
+    issues in web content
+  core_features:
+  - name: Convert PDF documents to accessible HTML, preserving layout and visual appearance
+    description: Convert PDF documents to accessible HTML, preserving layout and visual appearance
+    evidence:
+    - README.md#Features
+  - name: Extract and embed images
+    description: Extract and embed images
+    evidence:
+    - README.md#Features
+  - name: Audit HTML for WCAG 2.1 and 2.2 accessibility compliance
+    description: Audit HTML for WCAG 2.1 and 2.2 accessibility compliance
+    evidence:
+    - README.md#Features
+  - name: Remediate common accessibility issues using Amazon Bedrock models, including
+    description: Remediate common accessibility issues using Amazon Bedrock models, including
+    evidence:
+    - README.md#Features
+  - name: Optional **browser-backed (rendered) audit** that detects computed-style and
+    description: Optional **browser-backed (rendered) audit** that detects computed-style and
+    evidence:
+    - README.md#Features
+  - name: Optional **accessibility agent** (Strands) that
+    description: Optional **accessibility agent** (Strands) that
+    evidence:
+    - README.md#Features
+  - name: Optional **internationalization ([i18n])** that translates worked-on content
+    description: Optional **internationalization ([i18n])** that translates worked-on content
+    evidence:
+    - README.md#Features
+  - name: Single-page and multi-page output formats
+    description: Single-page and multi-page output formats
+    evidence:
+    - README.md#Features
+  - name: Batch processing for large-scale document processing
+    description: Batch processing for large-scale document processing
+    evidence:
+    - README.md#Features
+  - name: Detailed usage tracking for BDA pages and Bedrock tokens, plus cost analysis
+    description: Detailed usage tracking for BDA pages and Bedrock tokens, plus cost analysis
+    evidence:
+    - README.md#Features
+  - name: Streamlit sample web interface with usage visualization
+    description: Streamlit sample web interface with usage visualization
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - Pillow
+    - PyYaml
+    - beautifulsoup4
+    - bedrock-agentcore
+    - boto3
+    - botocore
+    - bs4
+    - content-accessibility-utility-on-aws
+    - defusedcsv
+    - nh3
+    - pydantic
+    - pypdf
+    build_and_package_tools:
+    - Bundler manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: content_accessibility_utility_on_aws/cli.py,
+    webapp/app.py, .github/scripts/extract-release-notes.sh, .github/scripts/test-extract-release-notes.sh'
+  setup_and_usage:
+  - 'Quickstart: The audit path needs only a pip install and an HTML file — no AWS account'
+  - 'Quickstart: pip install content-accessibility-utility-on-aws'
+  - 'Quickstart: content-accessibility-utility-on-aws audit -i page.html -o report.html -f html'
+  - 'Quickstart: Open report.html for a human-readable accessibility report. For the full'
+  - 'Quickstart: convert → audit → remediate workflow on a PDF (which uses Amazon Bedrock), see'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/content-accessibility-utility-on-aws/blob/main/README.md
+  path: README.md
+  blob_sha: f8be505510c65703b11e8c9c27d2b5c9b9758e29
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 624e2074f13b4c36023c8e69bb56cf20f93af784
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 6dd9d5d6df4b7a547f9ad0d933ff5dc3bea41f84
+  retrieved: true
+- type: manifest
+  path: deployment/requirements.txt
+  blob_sha: 60005c3809173fdf6d825aea3337ca39709e9a1a
+  retrieved: true
+- type: manifest
+  path: docs/Gemfile
+  blob_sha: e22e5bf40c79a5c4d214d080540631f2f9b9b993
+  retrieved: true
+- type: manifest
+  path: content_accessibility_utility_on_aws/deployment_assets/requirements.txt
+  blob_sha: 4fcccd3644e47866132bda9cb013fa75ce9e4fe8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1496756
+    HTML: 16042
+    Shell: 1037
+- type: Git tree
+  status: captured
+  sha: 484c71fc5b1bcb7c40aa33c4bffea62dfe84684b
+  truncated: false
+- type: source_file
+  path: content_accessibility_utility_on_aws/cli.py
+  blob_sha: cb455ec1435f8bc24a18deb6f83e216ab4bfcec1
+  retrieved: true
+- type: source_file
+  path: webapp/app.py
+  blob_sha: 0f2eb0772c92064eafa8d3d7d36e8e500afb7f5b
+  retrieved: true
+- type: source_file
+  path: .github/scripts/extract-release-notes.sh
+  blob_sha: 551b9b83eed361fcec7be5efa9abaca06237e8a6
+  retrieved: true
+- type: source_file
+  path: .github/scripts/test-extract-release-notes.sh
+  blob_sha: d4310f611dd8134f9a00631e0c336fa80b043056
+  retrieved: true

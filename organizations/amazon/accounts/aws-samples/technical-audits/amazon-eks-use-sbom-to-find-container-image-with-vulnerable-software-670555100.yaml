@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:53:41+00:00'
+evidence_fingerprint: 02f11bb379053a95c2ebe8595a26b1c2226063791db4f9ed01215ac3a8b39d63
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-eks-use-sbom-to-find-container-image-with-vulnerable-software
+  repository_id: 670555100
+  url: https://github.com/aws-samples/amazon-eks-use-sbom-to-find-container-image-with-vulnerable-software
+  description: This repo hosts Terraform code for generating and analyzing Software Bill of Materials (SBOM) for
+    Amazon ECR images. It helps identify Amazon EKS images with vulnerable software components using Amazon Athena.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-18T00:08:24Z'
+  stars: 18
+  readme_url: https://github.com/aws-samples/amazon-eks-use-sbom-to-find-container-image-with-vulnerable-software/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5b1ae051adebc58c216a1baa56122d27a5266ffe
+  manifest_paths:
+  - eks-image-discovery/Dockerfile
+  - eks-image-discovery/requirements.txt
+  source_files_inspected:
+  - eks-image-discovery/main.py
+  repository_tree:
+    status: captured
+    sha: 0aadd7c3f0839181bf5ebb0b1b79e091cd689e92
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains Terraform code and artifacts for a solution to generate Software Bill of Materials
+    (SBOM) for container images in Amazon Elastic Container Registry (Amazon ECR) and analyze SBOM data using Amazon
+    Athena to identify container images running on Amazon Elastic Kubernetes Service (Amazon EKS) clusters that
+    contain vulnerable software components.
+  why_used: This repo hosts Terraform code for generating and analyzing Software Bill of Materials (SBOM) for Amazon
+    ECR images. It helps identify Amazon EKS images with vulnerable software components using Amazon Athena.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - boto3
+    - botocore
+    - cachetools
+    - certifi
+    - charset-normalizer
+    - google-auth
+    - idna
+    - jmespath
+    - kubernetes
+    - oauthlib
+    - pyasn1
+    - pyasn1-modules
+    - python-dateutil
+    - requests
+    - requests-oauthlib
+    - rsa
+    - s3transfer
+    - six
+    - urllib3
+    - websocket-client
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: eks-image-discovery/main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-eks-use-sbom-to-find-container-image-with-vulnerable-software/blob/main/README.md
+  path: README.md
+  blob_sha: 5b1ae051adebc58c216a1baa56122d27a5266ffe
+  retrieved: true
+- type: manifest
+  path: eks-image-discovery/Dockerfile
+  blob_sha: 824d557c13afca538f0ecbefbf1a5dc20379e77d
+  retrieved: true
+- type: manifest
+  path: eks-image-discovery/requirements.txt
+  blob_sha: 96f25897daefdbd16365c6d2b851bcd238964fa9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 16335
+    Python: 1437
+    Dockerfile: 220
+- type: Git tree
+  status: captured
+  sha: 0aadd7c3f0839181bf5ebb0b1b79e091cd689e92
+  truncated: false
+- type: source_file
+  path: eks-image-discovery/main.py
+  blob_sha: e3f065f2e030b82a1c2337f0e628ef693a087f10
+  retrieved: true

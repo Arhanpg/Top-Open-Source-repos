@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:55:09+00:00'
+evidence_fingerprint: ee175e6303a24afdb5822d7a7a1384a585cc52959c63d0e248070e8456554abf
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/conformance-tests-apache-iceberg
+  repository_id: 1119071152
+  url: https://github.com/awslabs/conformance-tests-apache-iceberg
+  description: Generate Apache Iceberg tables and run orchestrated test workflows against them using various query
+    engines.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-22T14:53:06Z'
+  stars: 5
+  readme_url: https://github.com/awslabs/conformance-tests-apache-iceberg/blob/main/README.md
+  readme_path: README.md
+  readme_sha: df1cf6616fab34232c6f97baeeb442a712efaa9c
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - iceberg_conformance/cli.py
+  - iceberg_conformance/__init__.py
+  - iceberg_conformance/backend/__init__.py
+  - iceberg_conformance/backend/canonical.py
+  repository_tree:
+    status: captured
+    sha: 8a647fb7e7a3798afbac7daead181ef0f17d7dd7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Generate a comprehensive variety of Apache Iceberg tables for testing compaction, compression, encoding,
+    and cross-engine compatibility scenarios.
+  why_used: Generate Apache Iceberg tables and run orchestrated test workflows against them using various query
+    engines.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - duckdb
+    - polars
+    - pyarrow
+    - pyiceberg
+    - pyspark
+    - pytz
+    - pyyaml
+    - sqlalchemy
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: iceberg_conformance/cli.py,
+    iceberg_conformance/__init__.py, iceberg_conformance/backend/__init__.py, iceberg_conformance/backend/canonical.py'
+  setup_and_usage:
+  - 'Installation: See INSTALL.md for setup instructions, including the Java version PySpark requires.'
+  limitations:
+  - 'Known Limitations: **Types Spark cannot express**:'
+  - 'Known Limitations: Spark SQL has no TIME, UUID or fixed-length binary type, so the PySpark backend'
+  - 'Known Limitations: cannot declare those columns in the DDL it generates. It rejects time, uuid'
+  - 'Known Limitations: and fixed(L) rather than substituting another type, so a run covering them'
+  - 'Known Limitations: reports those tables as failures and generates the rest.'
+  - 'Known Limitations: --minimal restricts a run to the types every backend can write, so it covers'
+  - 'Known Limitations: none of the three. For coverage of them, use build-shapes for fixed(L), and a'
+  - 'Known Limitations: non-Spark backend (PyIceberg or Polars) for time and uuid.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/conformance-tests-apache-iceberg/blob/main/README.md
+  path: README.md
+  blob_sha: df1cf6616fab34232c6f97baeeb442a712efaa9c
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: affe707152ceccac3ceacfd2b0f1342815752e5a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 695789
+    Shell: 3171
+- type: Git tree
+  status: captured
+  sha: 8a647fb7e7a3798afbac7daead181ef0f17d7dd7
+  truncated: false
+- type: source_file
+  path: iceberg_conformance/cli.py
+  blob_sha: a1606330b8818dfd4f06b7c8902e5dbde445ae2e
+  retrieved: true
+- type: source_file
+  path: iceberg_conformance/__init__.py
+  blob_sha: ed4ca4bf4fad6d256c1d0521b9bd876bde320499
+  retrieved: true
+- type: source_file
+  path: iceberg_conformance/backend/__init__.py
+  blob_sha: b6e75442d1bb7807e5e7d5076709e4ae2794cc7b
+  retrieved: true
+- type: source_file
+  path: iceberg_conformance/backend/canonical.py
+  blob_sha: e4ad3d9900a1831953010336fede7e39a02d8fd7
+  retrieved: true

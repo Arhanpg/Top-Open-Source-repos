@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:47:29+00:00'
+evidence_fingerprint: 1744c98a212c2ab094b51906a197d7035f76c4ce63d75f391f5458099e85b80e
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Build26-DEM331-turn-apis-tools-and-data-into-real-agent-velocity
+  repository_id: 1206444840
+  url: https://github.com/microsoft/Build26-DEM331-turn-apis-tools-and-data-into-real-agent-velocity
+  description: Demo of a Fiber Cut Response Agent using Azure Content Understanding to process multi-modal field
+    documents (PDFs, photos, diagrams, audio) and reason with Foundry models for incident triage. From Microsoft
+    Build 2026.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-19T20:53:01Z'
+  stars: 9
+  readme_url: https://github.com/microsoft/Build26-DEM331-turn-apis-tools-and-data-into-real-agent-velocity/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5a7a941dcde9e9a7983dc2c6f35d2968614e682f
+  manifest_paths:
+  - demo-app/pyproject.toml
+  source_files_inspected:
+  - demo-app/app.py
+  - demo-app/assets/keyboard.js
+  - demo-app/components/__init__.py
+  - demo-app/components/code_panel.py
+  repository_tree:
+    status: captured
+    sha: 702428545fad4e76febbb3ad83e3f76ba36a554c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Building high-quality agentic applications requires well-structured data — but real-world data is often
+    multi-modal, unorganized, and error-prone. In this demo, a **Fiber Cut Response Agent** triages a critical network
+    incident end-to-end: complex field documents (PDFs with tables, photos, engineering diagrams, splice sheets,
+    and audio transcripts) are processed by **Azure Content Understanding** using prebuilt and custom analyzers,
+    then reasoned over by an LLM (Foundry model) to produce a root cause diagnosis, materials plan, and crew dispatch
+    email. The demo also shows how the **Microsoft Agent Framework** wraps Content Understanding into a reusable
+    context provider for multi-turn agent conversations with automatic analysis and caching.'
+  why_used: Demo of a Fiber Cut Response Agent using Azure Content Understanding to process multi-modal field documents
+    (PDFs, photos, diagrams, audio) and reason with Foundry models for incident triage. From Microsoft Build 2026.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - HTML
+    - Python
+    - CSS
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - agent-framework-azure-contentunderstanding
+    - agent-framework-foundry
+    - azure-ai-contentunderstanding
+    - azure-identity
+    - dash
+    - dash-iconify
+    - dash-mantine-components
+    - openai
+    - pillow
+    - pymupdf
+    - python-dotenv
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: demo-app/app.py, demo-app/assets/keyboard.js,
+    demo-app/components/__init__.py, demo-app/components/code_panel.py'
+  setup_and_usage:
+  - '🚀 Getting started: If you''re following these steps at your own pace:'
+  - '🚀 Getting started: **Option A — Run the source notebook** (recommended for learning)'
+  - '🚀 Getting started: 1. Clone this repository'
+  - '🚀 Getting started: 2. Install Python dependencies:'
+  - '🚀 Getting started: pip install azure-ai-contentunderstanding --pre pymupdf python-dotenv openai agent-framework-azure-contentunderstanding
+    agent-framework-foundry --pre'
+  - '🚀 Getting started: 3. Create a .env file in the src/ folder with your Azure Content Understanding endpoint
+    and key:'
+  - '🚀 Getting started: CONTENTUNDERSTANDING_ENDPOINT=https:// .services.ai.azure.com/'
+  - '🚀 Getting started: CONTENTUNDERSTANDING_KEY= # or omit to use DefaultAzureCredential'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Build26-DEM331-turn-apis-tools-and-data-into-real-agent-velocity/blob/main/README.md
+  path: README.md
+  blob_sha: 5a7a941dcde9e9a7983dc2c6f35d2968614e682f
+  retrieved: true
+- type: manifest
+  path: demo-app/pyproject.toml
+  blob_sha: 5e7c314b5268f8374b7acbc248b80c2d381021b3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 2643808
+    HTML: 2560052
+    Python: 166181
+    CSS: 3304
+    JavaScript: 224
+- type: Git tree
+  status: captured
+  sha: 702428545fad4e76febbb3ad83e3f76ba36a554c
+  truncated: false
+- type: source_file
+  path: demo-app/app.py
+  blob_sha: 8848b1caf987104a59177cfcfd17ae3ac1c58c03
+  retrieved: true
+- type: source_file
+  path: demo-app/assets/keyboard.js
+  blob_sha: 53d5353fe5ccca2968f16275d2817bf09e92e41d
+  retrieved: true
+- type: source_file
+  path: demo-app/components/__init__.py
+  blob_sha: a351f5e1fc1535c47a307a3002e36f6af8771751
+  retrieved: true
+- type: source_file
+  path: demo-app/components/code_panel.py
+  blob_sha: 41a0abb8b4fec8e699452e5ca80e9f3b0aa16a24
+  retrieved: true

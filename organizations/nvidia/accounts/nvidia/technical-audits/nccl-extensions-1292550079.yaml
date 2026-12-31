@@ -1,0 +1,134 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:56:58+00:00'
+evidence_fingerprint: 013d9fcc580711f182156b1651f80d6675a2b7f4e50c8504fbf9cced7ec3b109
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nccl-extensions
+  repository_id: 1292550079
+  url: https://github.com/NVIDIA/nccl-extensions
+  description: Communication patterns for AI, built on top of NCCL device and host APIs
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-23T00:24:26Z'
+  stars: 94
+  readme_url: https://github.com/NVIDIA/nccl-extensions/blob/main/README.md
+  readme_path: README.md
+  readme_sha: eaa60ea0c40774ffd6f616d1832ad53f4a16049d
+  manifest_paths:
+  - Makefile
+  - nccl_ep/CMakeLists.txt
+  - nccl_ep/Makefile
+  - nccl_ft/Makefile
+  - nccl_m2n/CMakeLists.txt
+  - nccl_m2n/Makefile
+  source_files_inspected:
+  - nccl_m2n/src/m2n_checked_math.h
+  - nccl_m2n/src/m2n_checks.h
+  - nccl_m2n/src/m2n_config.cc
+  - nccl_m2n/src/m2n_connector.cc
+  repository_tree:
+    status: captured
+    sha: 95c68d415549810da042e70017e61abcab169d65
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NCCL Extensions is a repository of communication patterns for AI use cases, built on top of NCCL device
+    and host APIs. It speeds up tensor communication for workloads like MoE token shuffle and reinforcement learning
+    weight rollout.
+  why_used: Communication patterns for AI, built on top of NCCL device and host APIs
+  core_features: []
+  technology_stack:
+    languages:
+    - Cuda
+    - C++
+    - Python
+    - Cython
+    - C
+    - Makefile
+    - Shell
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: nccl_m2n/src/m2n_checked_math.h,
+    nccl_m2n/src/m2n_checks.h, nccl_m2n/src/m2n_config.cc, nccl_m2n/src/m2n_connector.cc'
+  setup_and_usage:
+  - 'Installation: Prebuilt Python wheels are available from'
+  - 'Installation: PyPI for Linux on x86-64 and'
+  - 'Installation: aarch64, with CPython 3.10 through 3.14.'
+  - 'Installation: Choose the extra matching your CUDA major version:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nccl-extensions/blob/main/README.md
+  path: README.md
+  blob_sha: eaa60ea0c40774ffd6f616d1832ad53f4a16049d
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: cd77707492d167881313be70d2fe269fe722bbcb
+  retrieved: true
+- type: manifest
+  path: nccl_ep/CMakeLists.txt
+  blob_sha: a96dac35a1a4797c1b9c407ed9fb4d12c56e97e0
+  retrieved: true
+- type: manifest
+  path: nccl_ep/Makefile
+  blob_sha: 2b1109fba270de0c948e80d433eb57c1878504e8
+  retrieved: true
+- type: manifest
+  path: nccl_ft/Makefile
+  blob_sha: fb1092485d391b53fbba2f1eb42e2fef28e05caa
+  retrieved: true
+- type: manifest
+  path: nccl_m2n/CMakeLists.txt
+  blob_sha: 24b659dfe8af77863b1852d9e42c80195aafa19f
+  retrieved: true
+- type: manifest
+  path: nccl_m2n/Makefile
+  blob_sha: e484f118b911f237be56796adeee0aa9769bdadb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Cuda: 5945503
+    C++: 2099402
+    Python: 878097
+    Cython: 444606
+    C: 263744
+    Makefile: 81344
+    Shell: 59082
+    CMake: 50419
+- type: Git tree
+  status: captured
+  sha: 95c68d415549810da042e70017e61abcab169d65
+  truncated: false
+- type: source_file
+  path: nccl_m2n/src/m2n_checked_math.h
+  blob_sha: dc34cbfc91624742c713f6e12725ef9f9f230dba
+  retrieved: true
+- type: source_file
+  path: nccl_m2n/src/m2n_checks.h
+  blob_sha: d0e27b676c379f3f9e8f99e18f86ce7962cc236a
+  retrieved: true
+- type: source_file
+  path: nccl_m2n/src/m2n_config.cc
+  blob_sha: 08c90c9cb8db6e37624a4e3424b178fb7a70b925
+  retrieved: true
+- type: source_file
+  path: nccl_m2n/src/m2n_connector.cc
+  blob_sha: 2ddcae528e92219331295d3480203a8500d46c22
+  retrieved: true

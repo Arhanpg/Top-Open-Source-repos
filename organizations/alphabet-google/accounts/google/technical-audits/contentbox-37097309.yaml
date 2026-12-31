@@ -1,0 +1,168 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:44:01+00:00'
+evidence_fingerprint: b67fb463bac496316f8a7d603c0659d149bd32c6c3e9805a6553f9a4806067d4
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/contentbox
+  repository_id: 37097309
+  url: https://github.com/google/contentbox
+  description: Distribution of social and virtual content with an open and collaborative educational environment,
+    available to communities around the world in one place, with a standard format and quality
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-06-24T18:57:14Z'
+  stars: 35
+  readme_url: https://github.com/google/contentbox/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 6eadfd32eb63e4aac8fc0deb41bc5d6a4f990b46
+  manifest_paths:
+  - requirements.txt
+  - third_party/social/tests/requirements.txt
+  source_files_inspected:
+  - adminoauthlogin/admin.py
+  - adminoauthlogin/urls.py
+  repository_tree:
+    status: captured
+    sha: ca4eaacb7c65a3e81befcbc09e0c880eb1f12e57
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ContentBox ==========
+  why_used: Distribution of social and virtual content with an open and collaborative educational environment, available
+    to communities around the world in one place, with a standard format and quality
+  core_features:
+  - name: Google Sign-in
+    description: Google Sign-in
+    evidence:
+    - README.md#General Structure Features
+  - name: Boxes subscription
+    description: Boxes subscription
+    evidence:
+    - README.md#General Structure Features
+  - name: Friendly Boxes urls
+    description: Friendly Boxes urls
+    evidence:
+    - README.md#General Structure Features
+  - name: Admin site for managing
+    description: Admin site for managing
+    evidence:
+    - README.md#General Structure Features
+  - name: Term/conditions
+    description: Term/conditions
+    evidence:
+    - README.md#General Structure Features
+  - name: Roles in admin site. Content creator and super-admin
+    description: Roles in admin site. Content creator and super-admin
+    evidence:
+    - README.md#General Structure Features
+  - name: Responsive admin site
+    description: Responsive admin site
+    evidence:
+    - README.md#General Structure Features
+  - name: Whitelist login with csv import (invitations model)
+    description: Whitelist login with csv import (invitations model)
+    evidence:
+    - README.md#General Structure Features
+  - name: Global configurations
+    description: Global configurations
+    evidence:
+    - README.md#General Structure Features
+  - name: Translation ready
+    description: Translation ready
+    evidence:
+    - README.md#General Structure Features
+  technology_stack:
+    languages:
+    - CSS
+    - HTML
+    - Python
+    - JavaScript
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies:
+    - Django
+    - Unidecode
+    - coverage
+    - django-dbindexer
+    - django-modeltranslation
+    - django-social-auth
+    - django-solo
+    - django-uuslug
+    - djangoajax
+    - djangotoolbox
+    - google-api-python-client
+    - httplib2
+    - httpretty
+    - mock
+    - nose
+    - oauth2client
+    - oauthlib
+    - permission-backend-nonrel
+    - python-openid
+    - python-slugify
+    - requests
+    - requests-oauthlib
+    - six
+    - sure
+    - uritemplate
+    - yawd-admin
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: __init__.py, adminoauthlogin/__init__.py,
+    adminoauthlogin/admin.py, adminoauthlogin/urls.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/contentbox/blob/master/README.md
+  path: README.md
+  blob_sha: 6eadfd32eb63e4aac8fc0deb41bc5d6a4f990b46
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 6be0b78cd77193f5f58241c6427f94099dcdfa36
+  retrieved: true
+- type: manifest
+  path: third_party/social/tests/requirements.txt
+  blob_sha: 0fd266386ab985d87f348ca901cff72c001adf2e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    CSS: 420520
+    HTML: 54100
+    Python: 49359
+    JavaScript: 1778
+    Ruby: 413
+- type: Git tree
+  status: captured
+  sha: ca4eaacb7c65a3e81befcbc09e0c880eb1f12e57
+  truncated: false
+- type: source_file
+  path: __init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: adminoauthlogin/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: adminoauthlogin/admin.py
+  blob_sha: 2d12467ee99ca7afd30fc53f29d98984bac78d50
+  retrieved: true
+- type: source_file
+  path: adminoauthlogin/urls.py
+  blob_sha: cb14446a175cf02cf7b3c24f5093c16450727f70
+  retrieved: true

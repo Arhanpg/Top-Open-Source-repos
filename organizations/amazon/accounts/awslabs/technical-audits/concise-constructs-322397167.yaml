@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:52:29+00:00'
+evidence_fingerprint: d8d846ce81fd60c9b6fed8f0d323ef12bd30bf50a39df1c7c302682cdecbc5eb
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/concise-constructs
+  repository_id: 322397167
+  url: https://github.com/awslabs/concise-constructs
+  description: A functional-feeling DX for the AWS CDK and other construct libraries
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-02-01T03:47:06Z'
+  stars: 38
+  readme_url: https://github.com/awslabs/concise-constructs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3e5c7ec9d3ec3eabee9e9a5da2a733e4a5c8e1df
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/index.ts
+  - src/util/index.ts
+  - src/ctor.test.ts
+  - src/ctor.ts
+  repository_tree:
+    status: captured
+    sha: a71841c78729b7dcf64833276c3a66681b47101b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**A utility for defining constructs without ever needing to think about scope.** "Concise" constructs
+    are interoperable with classical constructs. The difference is cosmetic; if concise constructs better-jive with
+    your API-design sensibilities, great! Otherwise, classical constructs are still state of the art.'
+  why_used: A functional-feeling DX for the AWS CDK and other construct libraries
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/aws-apigateway'
+    - '@aws-cdk/aws-appsync'
+    - '@aws-cdk/aws-lambda'
+    - '@aws-cdk/aws-s3'
+    - '@aws-cdk/core'
+    - '@graphql-codegen/cli'
+    - '@graphql-codegen/typescript'
+    - '@types/aws-lambda'
+    - '@types/jest'
+    - '@types/node'
+    - aws-cdk
+    - aws-sdk
+    - cdk8s
+    - conditional-type-checks
+    - constructs
+    - del
+    - esbuild
+    - graphql
+    - husky
+    - javascript-stringify
+    - jest
+    - prettier
+    - standard-version
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, src/util/index.ts,
+    src/ctor.test.ts, src/ctor.ts'
+  setup_and_usage:
+  - 'Installation: **Node** users can install with npm.'
+  - 'Installation: npm install concise-constructs'
+  - 'Installation: > Packaged as CommonJS, alongside corresponding type definitions.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/concise-constructs/blob/main/README.md
+  path: README.md
+  blob_sha: 3e5c7ec9d3ec3eabee9e9a5da2a733e4a5c8e1df
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 491ff8545f59542b1286bbe52cd327f50780ae39
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 32209
+- type: Git tree
+  status: captured
+  sha: a71841c78729b7dcf64833276c3a66681b47101b
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: 7f51b28571137b55976d76a69cd0feb72a6adf56
+  retrieved: true
+- type: source_file
+  path: src/util/index.ts
+  blob_sha: 4fd39f13ce0520d448cd186ad41d3234f6130552
+  retrieved: true
+- type: source_file
+  path: src/ctor.test.ts
+  blob_sha: f585083f399cacda4229f5129266ff15340ee59d
+  retrieved: true
+- type: source_file
+  path: src/ctor.ts
+  blob_sha: c64b0f1d9f85970bcaf4a3310aa6377a5a9893b5
+  retrieved: true

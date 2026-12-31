@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T10:04:33+00:00'
+evidence_fingerprint: 4ee6c3d9ad938ec71507dac407ad0db45689c407ae1b8a8e083e52c7a6ee6985
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/aad-extension
+  repository_id: 510886573
+  url: https://github.com/Azure/aad-extension
+  description: HiveMQ extension for demonstrating the HiveMQ extension system
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2023-03-28T16:41:35Z'
+  stars: 1
+  readme_url: https://github.com/Azure/aad-extension/blob/master/README.adoc
+  readme_path: README.adoc
+  readme_sha: bd970ecf9f26b07547dc09e631855d70908ea6d9
+  manifest_paths:
+  - build.gradle.kts
+  source_files_inspected:
+  - src/integrationTest/java/com/hivemq/extensions/helloworld/HelloWorldInterceptorIT.java
+  - src/main/java/com/hivemq/extensions/helloworld/AADAuthenticationProvider.kt
+  - src/main/java/com/hivemq/extensions/helloworld/AADAuthenticator.kt
+  - src/main/java/com/hivemq/extensions/helloworld/HelloWorldInterceptor.kt
+  repository_tree:
+    status: captured
+    sha: fbb4c1a89d4c81d104f4ec84f09154359d012c7e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ':hivemq-link: https://www.hivemq.com :hivemq-extension-docs: {hivemq-link}/docs/extensions/latest/ :hivemq-mqtt-toolbox:
+    {hivemq-link}/mqtt-toolbox :hivemq-support: {hivemq-link}/support/ :hivemq-testcontainer: https://github.com/hivemq/hivemq-testcontainer
+    :hivemq-mqtt-client: https://github.com/hivemq/hivemq-mqtt-client'
+  why_used: HiveMQ extension for demonstrating the HiveMQ extension system
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - Shell
+    - Kotlin
+    - TSQL
+    - PLpgSQL
+    - Batchfile
+    - Java
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/integrationTest/java/com/hivemq/extensions/helloworld/HelloWorldInterceptorIT.java,
+    src/main/java/com/hivemq/extensions/helloworld/AADAuthenticationProvider.kt, src/main/java/com/hivemq/extensions/helloworld/AADAuthenticator.kt,
+    src/main/java/com/hivemq/extensions/helloworld/HelloWorldInterceptor.kt'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/aad-extension/blob/master/README.adoc
+  path: README.adoc
+  blob_sha: bd970ecf9f26b07547dc09e631855d70908ea6d9
+  retrieved: true
+- type: manifest
+  path: build.gradle.kts
+  blob_sha: 336d3316354125e7275d0dc1575aff8a5b3cdcdf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 161235
+    Shell: 34212
+    Kotlin: 29664
+    TSQL: 27544
+    PLpgSQL: 24994
+    Batchfile: 16481
+    Java: 6012
+- type: Git tree
+  status: captured
+  sha: fbb4c1a89d4c81d104f4ec84f09154359d012c7e
+  truncated: false
+- type: source_file
+  path: src/integrationTest/java/com/hivemq/extensions/helloworld/HelloWorldInterceptorIT.java
+  blob_sha: e58745fb2e1bff0fbc683e2fe406b3ea4889d709
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/hivemq/extensions/helloworld/AADAuthenticationProvider.kt
+  blob_sha: 9d8d8ab8cdbcd473b06f56f19889a0d6b891a006
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/hivemq/extensions/helloworld/AADAuthenticator.kt
+  blob_sha: 0fcaf97c29bf64684832b10b5fcfa4e4f562e4da
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/hivemq/extensions/helloworld/HelloWorldInterceptor.kt
+  blob_sha: 340adca5439501f062626db476a21c471bb18684
+  retrieved: true

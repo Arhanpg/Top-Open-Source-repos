@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:59:37+00:00'
+evidence_fingerprint: 82b20ff55f1c50107ef6daedde0a3ef9d6d6f6644c33be27fa4896fc1a51839c
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/ncore
+  repository_id: 1154488897
+  url: https://github.com/NVIDIA/ncore
+  description: Data representations, APIs, and tools for high quality AV and robotics applications
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-26T12:17:34Z'
+  stars: 205
+  readme_url: https://github.com/NVIDIA/ncore/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a128ccaca08e415b3b17b8eca0110fabd4852c4b
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - tools/cli.py
+  - tools/data_converter/argoverse2/main.py
+  - tools/data_converter/cli.py
+  - tools/data_converter/kitti/main.py
+  repository_tree:
+    status: captured
+    sha: d6a81a4b7fc99774301b4880291332acfcb0973a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved. SPDX-License-Identifier:
+    Apache-2.0 -->'
+  why_used: Data representations, APIs, and tools for high quality AV and robotics applications
+  core_features:
+  - name: '**Neural Reconstruction** - Designed for data-driven neural 3D reconstruction and simulation applications'
+    description: '**Neural Reconstruction** - Designed for data-driven neural 3D reconstruction and simulation applications'
+    evidence:
+    - README.md#Key Features
+  - name: '**Data Format** - Canonical and extensible component-based data format optimized for efficient training'
+    description: '**Data Format** - Canonical and extensible component-based data format optimized for efficient
+      training'
+    evidence:
+    - README.md#Key Features
+  - name: '**Sensor Models** - GPU-accelerated Camera and LiDAR intrinsic models'
+    description: '**Sensor Models** - GPU-accelerated Camera and LiDAR intrinsic models'
+    evidence:
+    - README.md#Key Features
+  - name: '**Converters** - Transform external datasets into a common representation'
+    description: '**Converters** - Transform external datasets into a common representation'
+    evidence:
+    - README.md#Key Features
+  technology_stack:
+    languages:
+    - Python
+    - Starlark
+    - Shell
+    - Standard ML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: tools/cli.py, tools/data_converter/argoverse2/main.py,
+    tools/data_converter/cli.py, tools/data_converter/kitti/main.py'
+  setup_and_usage:
+  - 'Installation: pip install "nvidia-ncore[pillow]"'
+  - 'Installation: The pillow extra installs the built-in image decoder; add the torch extra for the sensor models'
+  - 'Installation: (ncore.sensors), see the installation docs for the other extras (video decoders).'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/ncore/blob/main/README.md
+  path: README.md
+  blob_sha: a128ccaca08e415b3b17b8eca0110fabd4852c4b
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 026ecc55a7bb6921f655b73d3d8934c102f8ebe8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 3524479
+    Starlark: 96772
+    Shell: 7516
+    Standard ML: 5085
+- type: Git tree
+  status: captured
+  sha: d6a81a4b7fc99774301b4880291332acfcb0973a
+  truncated: false
+- type: source_file
+  path: tools/cli.py
+  blob_sha: 5ef1b6b74b0ad3ef70af8a21b81ff17a2d844b15
+  retrieved: true
+- type: source_file
+  path: tools/data_converter/argoverse2/main.py
+  blob_sha: aa60f7c4fc83a1d3b45ed5797efd5698d0e2aab3
+  retrieved: true
+- type: source_file
+  path: tools/data_converter/cli.py
+  blob_sha: 89eb38e3fbeb23707dd040bc586545829c96c970
+  retrieved: true
+- type: source_file
+  path: tools/data_converter/kitti/main.py
+  blob_sha: 3f60d2396fb9c4b93ab864af6b25c4b21b49b260
+  retrieved: true

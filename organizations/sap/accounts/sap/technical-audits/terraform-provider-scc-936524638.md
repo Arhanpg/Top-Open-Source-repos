@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-25T00:43:45+00:00
+- Generated: 2026-12-31T10:02:25+00:00
 
 ## Project purpose
 
@@ -33,7 +33,7 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: main.go, .devcontainer/scripts/install-tflint.sh, .github/scripts/fixtureDriftDetect.sh, internal/api/apiObjects/types_backend_trust_store.go
+Architecture is not interpreted in evidence-only mode. Sampled source files: main.go, .devcontainer/scripts/install-tflint.sh, .github/scripts/fetch_scc_authentication_data.sh, .github/scripts/fixtureDriftDetect.sh
 
 ## Setup and usage
 
@@ -51,9 +51,9 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: mai
 - README: https://github.com/SAP/terraform-provider-scc/blob/main/README.md
 - README SHA: 3a613f3fd19c1e4a5c80933adb97dc7dda5be34c
 - Manifests: go.mod, Makefile
-- Sampled source files: main.go, .devcontainer/scripts/install-tflint.sh, .github/scripts/fixtureDriftDetect.sh, internal/api/apiObjects/types_backend_trust_store.go
+- Sampled source files: main.go, .devcontainer/scripts/install-tflint.sh, .github/scripts/fetch_scc_authentication_data.sh, .github/scripts/fixtureDriftDetect.sh
 - Git tree state: captured
-- Evidence fingerprint: 8697ce3e53b393ce53b17ba4dceb6c627c4cc3d5af41aa933eb08bb81a1c894d
+- Evidence fingerprint: e7f4a451c2463b98103af5b6d56748f74ebc7ef533baaa864fc06e2f1c9cd073
 
 ## Unverified / unknown
 

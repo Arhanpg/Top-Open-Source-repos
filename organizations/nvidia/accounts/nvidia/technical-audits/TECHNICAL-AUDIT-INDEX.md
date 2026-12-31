@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-30T21:18:40+00:00
+Updated: 2026-12-31T10:06:30+00:00
 
 ## Status counts
 
-- evidence_only: 464
+- evidence_only: 484
 - manual_reviewed: 38
 
 ## Repository dossiers
@@ -423,7 +423,23 @@ Updated: 2026-12-30T21:18:40+00:00
 | mmlu-pro-max-958702377 | evidence_only | [mmlu-pro-max-958702377.md](mmlu-pro-max-958702377.md) | [mmlu-pro-max-958702377.yaml](mmlu-pro-max-958702377.yaml) |
 | model-distillation-finetuning-recipes-1374755966 | evidence_only | [model-distillation-finetuning-recipes-1374755966.md](model-distillation-finetuning-recipes-1374755966.md) | [model-distillation-finetuning-recipes-1374755966.yaml](model-distillation-finetuning-recipes-1374755966.yaml) |
 | model-optimizer-790916393 | evidence_only | [model-optimizer-790916393.md](model-optimizer-790916393.md) | [model-optimizer-790916393.yaml](model-optimizer-790916393.yaml) |
+| model-risk-bench-1476839206 | evidence_only | [model-risk-bench-1476839206.md](model-risk-bench-1476839206.md) | [model-risk-bench-1476839206.yaml](model-risk-bench-1476839206.yaml) |
+| mods-kernel-driver-644490024 | evidence_only | [mods-kernel-driver-644490024.md](mods-kernel-driver-644490024.md) | [mods-kernel-driver-644490024.yaml](mods-kernel-driver-644490024.yaml) |
+| monai-cloud-api-709315883 | evidence_only | [monai-cloud-api-709315883.md](monai-cloud-api-709315883.md) | [monai-cloud-api-709315883.yaml](monai-cloud-api-709315883.yaml) |
+| mpi-acx-500990369 | evidence_only | [mpi-acx-500990369.md](mpi-acx-500990369.md) | [mpi-acx-500990369.yaml](mpi-acx-500990369.yaml) |
+| multi-gpu-programming-models-133061133 | evidence_only | [multi-gpu-programming-models-133061133.md](multi-gpu-programming-models-133061133.md) | [multi-gpu-programming-models-133061133.yaml](multi-gpu-programming-models-133061133.yaml) |
 | multi-model-workflows-887594680 | evidence_only | [multi-model-workflows-887594680.md](multi-model-workflows-887594680.md) | [multi-model-workflows-887594680.yaml](multi-model-workflows-887594680.yaml) |
+| multi-storage-client-887366366 | evidence_only | [multi-storage-client-887366366.md](multi-storage-client-887366366.md) | [multi-storage-client-887366366.yaml](multi-storage-client-887366366.yaml) |
+| mxnet-to-onnx-117151971 | evidence_only | [mxnet-to-onnx-117151971.md](mxnet-to-onnx-117151971.md) | [mxnet-to-onnx-117151971.yaml](mxnet-to-onnx-117151971.yaml) |
+| nautobot-app-consumables-890562116 | evidence_only | [nautobot-app-consumables-890562116.md](nautobot-app-consumables-890562116.md) | [nautobot-app-consumables-890562116.yaml](nautobot-app-consumables-890562116.yaml) |
+| nautobot-app-fsus-860567937 | evidence_only | [nautobot-app-fsus-860567937.md](nautobot-app-fsus-860567937.md) | [nautobot-app-fsus-860567937.yaml](nautobot-app-fsus-860567937.yaml) |
+| nautobot-app-nvdatamodels-1107969396 | evidence_only | [nautobot-app-nvdatamodels-1107969396.md](nautobot-app-nvdatamodels-1107969396.md) | [nautobot-app-nvdatamodels-1107969396.yaml](nautobot-app-nvdatamodels-1107969396.yaml) |
+| nautobot-broker-nats-1119197627 | evidence_only | [nautobot-broker-nats-1119197627.md](nautobot-broker-nats-1119197627.md) | [nautobot-broker-nats-1119197627.yaml](nautobot-broker-nats-1119197627.yaml) |
+| nccl-46153892 | evidence_only | [nccl-46153892.md](nccl-46153892.md) | [nccl-46153892.yaml](nccl-46153892.yaml) |
+| nccl-extensions-1292550079 | evidence_only | [nccl-extensions-1292550079.md](nccl-extensions-1292550079.md) | [nccl-extensions-1292550079.yaml](nccl-extensions-1292550079.yaml) |
+| nccl-tests-99744494 | evidence_only | [nccl-tests-99744494.md](nccl-tests-99744494.md) | [nccl-tests-99744494.yaml](nccl-tests-99744494.yaml) |
+| ncore-1154488897 | evidence_only | [ncore-1154488897.md](ncore-1154488897.md) | [ncore-1154488897.yaml](ncore-1154488897.yaml) |
+| nebula-nsight-9550130 | evidence_only | [nebula-nsight-9550130.md](nebula-nsight-9550130.md) | [nebula-nsight-9550130.yaml](nebula-nsight-9550130.yaml) |
 | nemo-agent-toolkit-944039567 | evidence_only | [nemo-agent-toolkit-944039567.md](nemo-agent-toolkit-944039567.md) | [nemo-agent-toolkit-944039567.yaml](nemo-agent-toolkit-944039567.yaml) |
 | nemo-agent-toolkit-examples-1028696219 | evidence_only | [nemo-agent-toolkit-examples-1028696219.md](nemo-agent-toolkit-examples-1028696219.md) | [nemo-agent-toolkit-examples-1028696219.yaml](nemo-agent-toolkit-examples-1028696219.yaml) |
 | nemo-agent-toolkit-ui-944725149 | evidence_only | [nemo-agent-toolkit-ui-944725149.md](nemo-agent-toolkit-ui-944725149.md) | [nemo-agent-toolkit-ui-944725149.yaml](nemo-agent-toolkit-ui-944725149.yaml) |
@@ -438,7 +454,11 @@ Updated: 2026-12-30T21:18:40+00:00
 | nemo-speech-data-processor-561873538 | evidence_only | [nemo-speech-data-processor-561873538.md](nemo-speech-data-processor-561873538.md) | [nemo-speech-data-processor-561873538.yaml](nemo-speech-data-processor-561873538.yaml) |
 | nemo-text-processing-561932404 | manual_reviewed | [nemo-text-processing-561932404.md](nemo-text-processing-561932404.md) | [nemo-text-processing-561932404.yaml](nemo-text-processing-561932404.yaml) |
 | nemoclaw-1182547092 | evidence_only | [nemoclaw-1182547092.md](nemoclaw-1182547092.md) | [nemoclaw-1182547092.yaml](nemoclaw-1182547092.yaml) |
+| nemoclaw-community-1231240326 | evidence_only | [nemoclaw-community-1231240326.md](nemoclaw-community-1231240326.md) | [nemoclaw-community-1231240326.yaml](nemoclaw-community-1231240326.yaml) |
 | nemotron-cortexa-1025051196 | evidence_only | [nemotron-cortexa-1025051196.md](nemotron-cortexa-1025051196.md) | [nemotron-cortexa-1025051196.yaml](nemotron-cortexa-1025051196.yaml) |
+| nephele-319423844 | evidence_only | [nephele-319423844.md](nephele-319423844.md) | [nephele-319423844.yaml](nephele-319423844.yaml) |
+| nephele-packages-319424076 | evidence_only | [nephele-packages-319424076.md](nephele-packages-319424076.md) | [nephele-packages-319424076.yaml](nephele-packages-319424076.yaml) |
+| networking-yang-1154559127 | evidence_only | [networking-yang-1154559127.md](networking-yang-1154559127.md) | [networking-yang-1154559127.yaml](networking-yang-1154559127.yaml) |
 | noca-1308157901 | evidence_only | [noca-1308157901.md](noca-1308157901.md) | [noca-1308157901.yaml](noca-1308157901.yaml) |
 | nomos-1246889904 | evidence_only | [nomos-1246889904.md](nomos-1246889904.md) | [nomos-1246889904.yaml](nomos-1246889904.yaml) |
 | nppdx-1279262943 | evidence_only | [nppdx-1279262943.md](nppdx-1279262943.md) | [nppdx-1279262943.yaml](nppdx-1279262943.yaml) |

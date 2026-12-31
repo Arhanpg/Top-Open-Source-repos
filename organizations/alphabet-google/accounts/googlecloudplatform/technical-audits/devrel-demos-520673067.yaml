@@ -1,0 +1,203 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:49:30+00:00'
+evidence_fingerprint: 03f5a5496f8cbd2cbc85db30d3caa450348bba467f8219c872d192a99d6a7bab
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/devrel-demos
+  repository_id: 520673067
+  url: https://github.com/GoogleCloudPlatform/devrel-demos
+  description: This repo is for code that supports talks, blogs, and other activities the Google Cloud Developer
+    Relations team engages in.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-26T11:40:09Z'
+  stars: 506
+  readme_url: https://github.com/GoogleCloudPlatform/devrel-demos/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b573aff83f09cfdbd6c4c23f8f081c145613631b
+  manifest_paths:
+  - agents/aida/pyproject.toml
+  - agents/bridge-deck/Dockerfile
+  - agents/bridge-deck/requirements.txt
+  - agents/builder-connect-2026-adk-go-a2a-workshop/go.mod
+  - agents/charm-persona-quiz-for-agents/Dockerfile
+  - agents/charm-persona-quiz-for-agents/pyproject.toml
+  source_files_inspected:
+  - agents/adk-client/src/app.js
+  - agents/adk-client/src/server.js
+  - agents/build-with-ai/production-ready-ai/prai-roadshow-lab-1-complete/app/frontend/app.js
+  - agents/build-with-ai/production-ready-ai/prai-roadshow-lab-1-complete/app/main.py
+  repository_tree:
+    status: captured
+    sha: 98985658231bad606de45b2db5a5af7f469f57fe
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains code that supports talks, blogs, workshops, and other activities the Google
+    Cloud Developer Relations team engages in. It serves as a central hub for practical examples and proof-of-concepts
+    across various Google Cloud products and services.
+  why_used: This repo is for code that supports talks, blogs, and other activities the Google Cloud Developer Relations
+    team engages in.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - JavaScript
+    - TypeScript
+    - Go
+    - Shell
+    - HTML
+    - Java
+    - Dart
+    - CSS
+    - HCL
+    - Kotlin
+    - Dockerfile
+    - Go Template
+    - Makefile
+    - PLpgSQL
+    - Vue
+    - C++
+    - CMake
+    - Ruby
+    - Jinja
+    - COBOL
+    - Swift
+    - Visual Basic 6.0
+    - Objective-C
+    - Procfile
+    - C
+    - Mermaid
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies:
+    - anthropic
+    - arize-phoenix
+    - coverage
+    - fastapi
+    - github.com/google/jsonschema-go
+    - github.com/segmentio/asm
+    - github.com/segmentio/encoding
+    - github.com/yosida95/uritemplate/v3
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/time
+    - golang.org/x/tools
+    - google-adk
+    - google-auth
+    - google-cloud-aiplatform
+    - google-cloud-secret-manager
+    - google-cloud-storage
+    - google-genai
+    - huggingface_hub
+    - litellm
+    - python-dotenv
+    - requests
+    - sqlite-rag
+    - uvicorn
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: agents/adk-client/src/app.js,
+    agents/adk-client/src/server.js, agents/build-with-ai/production-ready-ai/prai-roadshow-lab-1-complete/app/frontend/app.js,
+    agents/build-with-ai/production-ready-ai/prai-roadshow-lab-1-complete/app/main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/devrel-demos/blob/main/README.md
+  path: README.md
+  blob_sha: b573aff83f09cfdbd6c4c23f8f081c145613631b
+  retrieved: true
+- type: manifest
+  path: agents/aida/pyproject.toml
+  blob_sha: 2ab458930d37d1ce0af70b84907896fc464cb469
+  retrieved: true
+- type: manifest
+  path: agents/bridge-deck/Dockerfile
+  blob_sha: acfec72e13f8af7142d0ee10e564655577c5f74b
+  retrieved: true
+- type: manifest
+  path: agents/bridge-deck/requirements.txt
+  blob_sha: cac547aa3ad1abb95f427b284191560e651e16f4
+  retrieved: true
+- type: manifest
+  path: agents/builder-connect-2026-adk-go-a2a-workshop/go.mod
+  blob_sha: ae65d09b25988c5f8da063574a0efc7833f1628e
+  retrieved: true
+- type: manifest
+  path: agents/charm-persona-quiz-for-agents/Dockerfile
+  blob_sha: 9d564b73d8f15b16eea7d62374e49f781be1dc2a
+  retrieved: true
+- type: manifest
+  path: agents/charm-persona-quiz-for-agents/pyproject.toml
+  blob_sha: 49997dfff54d6cddd4b7ef5032741114a628e007
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 49531132
+    Python: 13006337
+    JavaScript: 1973866
+    TypeScript: 1954158
+    Go: 1521482
+    Shell: 1109099
+    HTML: 970289
+    Java: 494960
+    Dart: 428415
+    CSS: 359073
+    HCL: 207810
+    Kotlin: 137640
+    Dockerfile: 119090
+    Go Template: 98918
+    Makefile: 50041
+    PLpgSQL: 35904
+    Vue: 29736
+    C++: 25582
+    CMake: 19806
+    Ruby: 8632
+    Jinja: 6936
+    COBOL: 6257
+    Swift: 3735
+    Visual Basic 6.0: 3099
+    Objective-C: 1973
+    Procfile: 1658
+    C: 1488
+    Mermaid: 377
+    PowerShell: 293
+- type: Git tree
+  status: captured
+  sha: 98985658231bad606de45b2db5a5af7f469f57fe
+  truncated: false
+- type: source_file
+  path: agents/adk-client/src/app.js
+  blob_sha: 92204cfd370a49ef56d49bd76fbeac89f6c99dfd
+  retrieved: true
+- type: source_file
+  path: agents/adk-client/src/server.js
+  blob_sha: a673bb23ae3b3e4a322b37e9cf6c40ff33e78b9e
+  retrieved: true
+- type: source_file
+  path: agents/build-with-ai/production-ready-ai/prai-roadshow-lab-1-complete/app/frontend/app.js
+  blob_sha: 5f0d16656c2f426d500a7fae4e609c634f815aa5
+  retrieved: true
+- type: source_file
+  path: agents/build-with-ai/production-ready-ai/prai-roadshow-lab-1-complete/app/main.py
+  blob_sha: 679bc5431da9652bfafd6f9594c13d2a76df757f
+  retrieved: true

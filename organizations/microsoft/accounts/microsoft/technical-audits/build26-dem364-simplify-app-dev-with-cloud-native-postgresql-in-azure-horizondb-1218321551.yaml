@@ -1,0 +1,136 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T10:00:41+00:00'
+evidence_fingerprint: e586d01c46948096e00396d9844fec4546001f57804aedb94fa32f4a53c4b491
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Build26-DEM364-simplify-app-dev-with-cloud-native-postgresql-in-azure-horizondb
+  repository_id: 1218321551
+  url: https://github.com/microsoft/Build26-DEM364-simplify-app-dev-with-cloud-native-postgresql-in-azure-horizondb
+  description: Demo of the Zava Designer Agent — an AI room designer using Azure HorizonDB for vector search, graph
+    traversal, multimodal embeddings, and reranking all inside one Postgres database. From Microsoft Build 2026.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-19T20:53:36Z'
+  stars: 5
+  readme_url: https://github.com/microsoft/Build26-DEM364-simplify-app-dev-with-cloud-native-postgresql-in-azure-horizondb/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 93ca39038f74c3b620a3c3f0b8a75959a8c24e07
+  manifest_paths:
+  - src/zava-designer-agent-ui-demo/package.json
+  source_files_inspected:
+  - src/zava-designer-agent-ui-demo/server.js
+  - src/zava-designer-agent-ui-demo/src/App.jsx
+  - src/zava-designer-agent-ui-demo/src/components/AgentTrace.jsx
+  - src/zava-designer-agent-ui-demo/src/components/ChatBubble.jsx
+  repository_tree:
+    status: captured
+    sha: 04f494b04e3392608f4a494fd4b71d3fb4a6d214
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Build the **Zava Designer Agent** — an AI-powered room designer that analyzes a photo of your living
+    room and recommends furniture from a 100K-product catalog — using nothing but **Azure HorizonDB** (Azure's cloud-native
+    PostgreSQL service).
+  why_used: Demo of the Zava Designer Agent — an AI room designer using Azure HorizonDB for vector search, graph
+    traversal, multimodal embeddings, and reranking all inside one Postgres database. From Microsoft Build 2026.
+  core_features:
+  - name: Chunk and embed 100K products with two lines of SQL. The on_change trigger auto-processes new inserts.
+    description: Chunk and embed 100K products with two lines of SQL. The on_change trigger auto-processes new inserts.
+    evidence:
+    - README.md#✨ Key HorizonDB Features Demonstrated
+  - name: BM25 full-text + DiskANN vector + RRF fusion + semantic reranking — all in a single function call, filtered
+      by category.
+    description: BM25 full-text + DiskANN vector + RRF fusion + semantic reranking — all in a single function call,
+      filtered by category.
+    evidence:
+    - README.md#✨ Key HorizonDB Features Demonstrated
+  - name: '**Upcoming feature (Summer 2026):** the native ai.search() function is on the HorizonDB roadmap and ships
+      in **Summer 2026**. Until then, this demo provides the'
+    description: '**Upcoming feature (Summer 2026):** the native ai.search() function is on the HorizonDB roadmap
+      and ships in **Summer 2026**. Until then, this demo provides the same capability through equivalent helper
+      functions (public.search / public.search_orig) defined in ai-search.sql.'
+    evidence:
+    - README.md#✨ Key HorizonDB Features Demonstrated
+  - name: 'AI-extracted style tags (ai.extract) build a property graph: (:Product)-[:HAS_STYLE]->(:Style)-[:SIMILAR_TO]->(:Style).
+      Cypher queries discover cross-category, '
+    description: 'AI-extracted style tags (ai.extract) build a property graph: (:Product)-[:HAS_STYLE]->(:Style)-[:SIMILAR_TO]->(:Style).
+      Cypher queries discover cross-category, cross-style recommendations.'
+    evidence:
+    - README.md#✨ Key HorizonDB Features Demonstrated
+  - name: Call LLMs and rerankers directly from SQL — no external service orchestration needed.
+    description: Call LLMs and rerankers directly from SQL — no external service orchestration needed.
+    evidence:
+    - README.md#✨ Key HorizonDB Features Demonstrated
+  technology_stack:
+    languages:
+    - JavaScript
+    - CSS
+    - PLpgSQL
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@vitejs/plugin-react'
+    - concurrently
+    - cors
+    - dotenv
+    - express
+    - pg
+    - react
+    - react-dom
+    - vite
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/zava-designer-agent-ui-demo/server.js,
+    src/zava-designer-agent-ui-demo/src/App.jsx, src/zava-designer-agent-ui-demo/src/components/AgentTrace.jsx,
+    src/zava-designer-agent-ui-demo/src/components/ChatBubble.jsx'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Build26-DEM364-simplify-app-dev-with-cloud-native-postgresql-in-azure-horizondb/blob/main/README.md
+  path: README.md
+  blob_sha: 93ca39038f74c3b620a3c3f0b8a75959a8c24e07
+  retrieved: true
+- type: manifest
+  path: src/zava-designer-agent-ui-demo/package.json
+  blob_sha: fb26fb039f4a4d3df72bad9dead160050ea0eedd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 87887
+    CSS: 45448
+    PLpgSQL: 36127
+    HTML: 584
+- type: Git tree
+  status: captured
+  sha: 04f494b04e3392608f4a494fd4b71d3fb4a6d214
+  truncated: false
+- type: source_file
+  path: src/zava-designer-agent-ui-demo/server.js
+  blob_sha: 9fca9718cc612c1b306fa712abffec3a98e7f584
+  retrieved: true
+- type: source_file
+  path: src/zava-designer-agent-ui-demo/src/App.jsx
+  blob_sha: 8fbb42bba58dcc7e9adef9b0352243508a627445
+  retrieved: true
+- type: source_file
+  path: src/zava-designer-agent-ui-demo/src/components/AgentTrace.jsx
+  blob_sha: 4f697c5b349fbbcf805e064beb1ff4007661fb02
+  retrieved: true
+- type: source_file
+  path: src/zava-designer-agent-ui-demo/src/components/ChatBubble.jsx
+  blob_sha: cdcac353c1ac9f425b596f7c59ae28f21f0f09c9
+  retrieved: true

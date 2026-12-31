@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T09:49:05+00:00'
+evidence_fingerprint: b66e27bc0d5771af9a0c74aeeff17e589b7153113be33cb6bdd1b81c32c8c24d
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/mxnet_to_onnx
+  repository_id: 117151971
+  url: https://github.com/NVIDIA/mxnet_to_onnx
+  description: MxNet to ONNX Exporter
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-07-31T19:57:13Z'
+  stars: 55
+  readme_url: https://github.com/NVIDIA/mxnet_to_onnx/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 030b546e23132ffbed788e9c8d10630db3e5fffc
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - mx2onnx_converter/__init__.py
+  - mx2onnx_converter/conversion_helpers.py
+  - mx2onnx_converter/mx2onnx_converter.py
+  - mx2onnx_converter/mx2onnx_converter_functions.py
+  repository_tree:
+    status: captured
+    sha: 91fc9cf2ee93f8c6a9854977f8f31bcff1ff22fc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: MxNet-to-ONNX exporter ==========================
+  why_used: MxNet to ONNX Exporter
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - mxnet
+    - nose
+    - numpy
+    - onnx
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: mx2onnx_converter/__init__.py,
+    mx2onnx_converter/conversion_helpers.py, mx2onnx_converter/mx2onnx_converter.py, mx2onnx_converter/mx2onnx_converter_functions.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/mxnet_to_onnx/blob/master/README.md
+  path: README.md
+  blob_sha: 030b546e23132ffbed788e9c8d10630db3e5fffc
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: d34b2bf288cdd2863bc53ba901b8936a5c127090
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: d9f9bc8283c30bb1507c3eb3adb921a7c9efdfe4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 38605
+- type: Git tree
+  status: captured
+  sha: 91fc9cf2ee93f8c6a9854977f8f31bcff1ff22fc
+  truncated: false
+- type: source_file
+  path: mx2onnx_converter/__init__.py
+  blob_sha: 9a3b0c2c7dffc1cd15dfd0e2beec9aa0187688a7
+  retrieved: true
+- type: source_file
+  path: mx2onnx_converter/conversion_helpers.py
+  blob_sha: 3815c4a75c043dd181a03c928066cbd579f9fbe0
+  retrieved: true
+- type: source_file
+  path: mx2onnx_converter/mx2onnx_converter.py
+  blob_sha: 90f4a7b28d9e95b06fcc79d2b4478da116e2ca74
+  retrieved: true
+- type: source_file
+  path: mx2onnx_converter/mx2onnx_converter_functions.py
+  blob_sha: 6a8806c0d8ef4c6af28101eb2a3ca54c3d6f3833
+  retrieved: true
