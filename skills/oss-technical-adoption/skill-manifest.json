@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0.0",
+  "skill_id": "oss-technical-adoption",
+  "skill_version": "0.1.0",
+  "display_name": "OSS Technical Adoption",
+  "description": "First-party instruction skill owned by Top-Open-Source-repos.",
+  "owner_repository": "Arhanpg/Top-Open-Source-repos",
+  "kind": "INSTRUCTION_ONLY",
+  "lifecycle_status": "DRAFT",
+  "implementation_status": "DOCUMENTED",
+  "evaluation_status": "PLANNED",
+  "entrypoint": {
+    "format": "AGENT_SKILL_MD",
+    "path": "skills/oss-technical-adoption/SKILL.md",
+    "uri": null
+  },
+  "activation": {
+    "triggers": [
+      "Evaluate external repository for adoption"
+    ],
+    "non_triggers": [
+      "Run untrusted source code on host or copy code without approval"
+    ]
+  },
+  "dependencies": [
+    {
+      "skill_id": "general.repository-onboarding",
+      "version_range": "*",
+      "required": true
+    },
+    {
+      "skill_id": "security.skill-supply-chain-review",
+      "version_range": "*",
+      "required": true
+    },
+    {
+      "skill_id": "security.dependency-review",
+      "version_range": "*",
+      "required": true
+    }
+  ],
+  "capability_refs": [],
+  "input_schema_uris": [],
+  "output_schema_uris": [],
+  "effect_policy": {
+    "risk_class": "HIGH",
+    "side_effects": [
+      "READ_ONLY",
+      "LOCAL_MUTATION"
+    ],
+    "auth_scopes": [],
+    "approval_required": true
+  },
+  "data_policy": {
+    "data_classes": [
+      "PUBLIC",
+      "INTERNAL",
+      "CONFIDENTIAL"
+    ],
+    "rights_requirements": [
+      "Pin source commit and confirm license for code, data, models and assets"
+    ],
+    "retention_class": null,
+    "untrusted_inputs": true
+  },
+  "resource_requirements": {
+    "classes": [
+      "CPU",
+      "NETWORK",
+      "HUMAN_REVIEW"
+    ],
+    "max_concurrency": 1,
+    "estimated_memory_mb": null,
+    "estimated_vram_mb": null
+  },
+  "execution": {
+    "timeout_seconds": 1800,
+    "max_attempts": 1,
+    "idempotent": false,
+    "cancellation": "COOPERATIVE",
+    "budget_ref": null
+  },
+  "compatibility": {
+    "agent_runtimes": [
+      "Codex",
+      "Antigravity"
+    ],
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "toolchain_constraints": []
+  },
+  "validation": {
+    "suite_path": null,
+    "evaluation_run_refs": [],
+    "release_thresholds": {},
+    "last_evaluated_at": null
+  },
+  "provenance": {
+    "source_kind": "FIRST_PARTY",
+    "source_repository": "Arhanpg/Top-Open-Source-repos",
+    "source_commit": "e7e60fcd370c9b7ff772e27d7e6f3a23f5ab5375",
+    "upstream_uri": null,
+    "upstream_revision": null,
+    "license_spdx": null,
+    "license_status": "UNKNOWN",
+    "content_sha256": null
+  }
+}
