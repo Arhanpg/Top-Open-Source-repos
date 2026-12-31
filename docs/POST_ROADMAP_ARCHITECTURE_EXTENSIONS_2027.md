@@ -69,3 +69,19 @@ A phase remains `PLANNED` until the owner approves it. It can become `PASS` only
 ## 5. Relationship to ecosystem architecture
 
 Use the shared SkillManifest and SkillPack definitions in [New-Architecture-](https://github.com/Arhanpg/New-Architecture-/tree/main/schemas/skills/v1), the shared domain contracts in [schemas/ecosystem/v1](https://github.com/Arhanpg/New-Architecture-/tree/main/schemas/ecosystem/v1), and the ecosystem adoption guide in [Skills.md-](https://github.com/Arhanpg/Skills.md-/blob/main/docs/SKILL_ADOPTION_AND_PHASE_EXTENSION_2026-12-31.md). Keep this repository's domain algorithms and data authoritative here; Boss only orchestrates the verified interface.
+
+
+
+## 6. MoneyPrinterTurbo and Monid repository-evaluation extension (proposed)
+
+Evaluate MoneyPrinterTurbo: provider registries, typed request schemas, async run/task managers, TTS/stock/video integrations, media renderer, artifact handling, security and tests. Evaluate Monid's public integration model: gateway/CLI/MCP, Discover/Inspect/Run, endpoint schemas, pricing, run lifecycle and provider-specific behavior. Exact extraction implementation is not assumed.
+
+### Top-Open-Source phases 13–18 (append-only)
+- **Phase 13:** Maintain architecture maps for media automation and social-data gateway repositories, including modules and dependency paths.
+- **Phase 14:** Compare provider abstraction quality, runtime discovery, schema contracts, pricing metadata, async execution and normalization.
+- **Phase 15:** Assess license, platform terms, privacy, security posture, credential handling, proxy/browser behavior only where documented, and dependency risk.
+- **Phase 16:** Benchmark reproducible coverage and quality for Reddit/TikTok/YouTube public endpoint workflows and video render jobs without uncontrolled live spend.
+- **Phase 17:** Publish adopt/adapt/do-not-adopt decisions with required attribution, compatibility and migration plan.
+- **Phase 18:** Keep a versioned source catalogue with upstream commit, inspection date, endpoint/version changes and regression review.
+
+Distinguish observed source facts from marketing claims and inference. No code transplant without license and dependency review.
