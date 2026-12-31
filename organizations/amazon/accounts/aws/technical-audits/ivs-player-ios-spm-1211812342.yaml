@@ -1,0 +1,70 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:22:57+00:00'
+evidence_fingerprint: 092efb8712256a7713441efcd9625aeac921c0045916f4fae73b230de1d0c61f
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/ivs-player-ios-spm
+  repository_id: 1211812342
+  url: https://github.com/aws/ivs-player-ios-spm
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-10T11:02:43Z'
+  stars: 0
+  readme_url: https://github.com/aws/ivs-player-ios-spm/blob/main/README.md
+  readme_path: README.md
+  readme_sha: aabcbd3b77b61f118778086f01342833a906b64d
+  manifest_paths: []
+  source_files_inspected:
+  - Package.swift
+  repository_tree:
+    status: captured
+    sha: 5895875e50a772fb28aebc42e152a82181c67017
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the Swift Package Manager distribution for the Amazon Interactive Video Service
+    (IVS) Player SDK for iOS.
+  why_used: This repository contains the Swift Package Manager distribution for the Amazon Interactive Video Service
+    (IVS) Player SDK for iOS.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/ivs-player-ios-spm/blob/main/README.md
+  path: README.md
+  blob_sha: aabcbd3b77b61f118778086f01342833a906b64d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 554
+- type: Git tree
+  status: captured
+  sha: 5895875e50a772fb28aebc42e152a82181c67017
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: 232bcea0ce878883e66365519a47e34941acd6c7
+  retrieved: true

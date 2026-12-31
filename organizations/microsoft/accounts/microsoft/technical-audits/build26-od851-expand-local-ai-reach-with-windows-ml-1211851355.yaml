@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:21:06+00:00'
+evidence_fingerprint: 8cbfc946e5ab50df4549cbd030b8388a728ad5fda8d4000fec26656035721da4
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Build26-OD851-expand-local-ai-reach-with-windows-ml
+  repository_id: 1211851355
+  url: https://github.com/microsoft/Build26-OD851-expand-local-ai-reach-with-windows-ml
+  description: Demo covering local AI model inference on Windows using Windows ML — converting Hugging Face models
+    with Windows ML CLI, running via ONNX Runtime Web and WebNN, accelerated on CPU, GPU, and NPU. From Microsoft
+    Build 2026.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-19T20:54:51Z'
+  stars: 3
+  readme_url: https://github.com/microsoft/Build26-OD851-expand-local-ai-reach-with-windows-ml/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 97bf0fdb15b45815f64e56afc14a64f55ed9b0d3
+  manifest_paths:
+  - src/Sentiment-Analysis-WinML-WebNN-WebApp/package.json
+  source_files_inspected:
+  - src/Sentiment-Analysis-WinML-WebNN-WebApp/js/app.js
+  - src/Sentiment-Analysis-WinML-WebNN-WebApp/server.py
+  - src/Sentiment-Analysis-WinML-WebNN-WebApp/js/messageGenerator.js
+  - src/Sentiment-Analysis-WinML-WebNN-WebApp/js/sentimentAnalyzer.js
+  repository_tree:
+    status: captured
+    sha: 690ee156bbe4507398e28e17614293318fe61e18
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Learn how to run custom and open-source AI models locally on Windows using Windows ML. This demo covers
+    converting and optimizing models from Hugging Face using the Windows ML CLI, running inference in a web app
+    via ONNX Runtime Web and WebNN — powered by Windows ML on Windows, and building a native Windows app that uses
+    the same model for deeper Windows integration — all accelerated on CPU, GPU, and NPU without cloud costs.
+  why_used: Demo covering local AI model inference on Windows using Windows ML — converting Hugging Face models
+    with Windows ML CLI, running via ONNX Runtime Web and WebNN, accelerated on CPU, GPU, and NPU. From Microsoft
+    Build 2026.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - JavaScript
+    - CSS
+    - HTML
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - onnxruntime-web
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Sentiment-Analysis-WinML-WebNN-WebApp/js/app.js,
+    src/Sentiment-Analysis-WinML-WebNN-WebApp/server.py, src/Sentiment-Analysis-WinML-WebNN-WebApp/js/messageGenerator.js,
+    src/Sentiment-Analysis-WinML-WebNN-WebApp/js/sentimentAnalyzer.js'
+  setup_and_usage:
+  - '🚀 Getting started: If you''re following along at your own pace:'
+  - '🚀 Getting started: - Clone this repository'
+  - '🚀 Getting started: - Then see instructions in the code samples for next steps'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Build26-OD851-expand-local-ai-reach-with-windows-ml/blob/main/README.md
+  path: README.md
+  blob_sha: 97bf0fdb15b45815f64e56afc14a64f55ed9b0d3
+  retrieved: true
+- type: manifest
+  path: src/Sentiment-Analysis-WinML-WebNN-WebApp/package.json
+  blob_sha: 2e81a185588c09bc0c485a64c8ff426dd9a0612f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 38688
+    JavaScript: 25073
+    CSS: 6001
+    HTML: 2827
+    Python: 1089
+- type: Git tree
+  status: captured
+  sha: 690ee156bbe4507398e28e17614293318fe61e18
+  truncated: false
+- type: source_file
+  path: src/Sentiment-Analysis-WinML-WebNN-WebApp/js/app.js
+  blob_sha: c1be9c8ca8b86b323d41c4bb10eb8e9929a37be6
+  retrieved: true
+- type: source_file
+  path: src/Sentiment-Analysis-WinML-WebNN-WebApp/server.py
+  blob_sha: f7b8d2fc595884d7912a649f57aef930df6c1103
+  retrieved: true
+- type: source_file
+  path: src/Sentiment-Analysis-WinML-WebNN-WebApp/js/messageGenerator.js
+  blob_sha: 57967e757c99243db9f49b4f644dc9bad404686f
+  retrieved: true
+- type: source_file
+  path: src/Sentiment-Analysis-WinML-WebNN-WebApp/js/sentimentAnalyzer.js
+  blob_sha: 77e86ce200db08c188af03ce7358b5c962aa6f71
+  retrieved: true

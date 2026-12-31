@@ -1,0 +1,118 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:11:00+00:00'
+evidence_fingerprint: 17c97c137f199501b78b7c480772082a5e14bf597d7b4cc98f9a8ae02366f675
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Build26-LAB532-from-data-to-context-agent-ready-knowledge-with-foundry-iq
+  repository_id: 1199707280
+  url: https://github.com/microsoft/Build26-LAB532-from-data-to-context-agent-ready-knowledge-with-foundry-iq
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-03T13:17:27Z'
+  stars: 42
+  readme_url: https://github.com/microsoft/Build26-LAB532-from-data-to-context-agent-ready-knowledge-with-foundry-iq/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 86773b1a1d6c3b8d27b1b0ca70a98facffd2212e
+  manifest_paths:
+  - notebooks/requirements.txt
+  source_files_inspected:
+  - infra/create-knowledge.py
+  - infra/create-lakehouse.py
+  - infra/hooks/postprovision.sh
+  - infra/setup-env.py
+  repository_tree:
+    status: captured
+    sha: e941f97d83d0664b2ae8ebe5d2a2be2907cb3552
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: In this hands-on lab, you'll build Azure AI Search knowledge bases using agentic retrieval and extend
+    them with multiple source types. Through 5 progressive notebook exercises, you'll build a multi-source document-backed
+    knowledge base, extend it with web search through MCP, add Fabric IQ and Work IQ, and finish by combining Work
+    IQ and Fabric IQ in one KB. By the end, you'll have flexible agentic knowledge bases that blend multiple source
+    types.
+  why_used: In this hands-on lab, you'll build Azure AI Search knowledge bases using agentic retrieval and extend
+    them with multiple source types. Through 5 progressive notebook exercises, you'll build a multi-source document-backed
+    knowledge base, extend it with web search through MCP, add Fabric IQ and Work IQ, and finish by combining Work
+    IQ and Fabric IQ in one KB. By the end, you'll have flexible agentic knowledge bases that blend multiple source
+    types.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - PowerShell
+    - Bicep
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - aiohttp
+    - azure-identity
+    - azure-search-documents
+    - azure-storage-file-datalake
+    - ipykernel
+    - python-dotenv
+    - requests
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: infra/create-knowledge.py,
+    infra/create-lakehouse.py, infra/hooks/postprovision.sh, infra/setup-env.py'
+  setup_and_usage:
+  - '🏫 Getting started in a guided session: To get started in a guided lab session:'
+  - '🏫 Getting started in a guided session: - Open the lab environment and sign in with the provided credentials'
+  - '🏫 Getting started in a guided session: - Open the **notebooks/** folder in Visual Studio Code'
+  - '🏫 Getting started in a guided session: - Start with **part1-standard-foundry-iq-kb.ipynb** and work through
+    all 5 notebooks sequentially'
+  - '🏠 Getting started in your own environment: Follow the steps in the self-deployment guide.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Build26-LAB532-from-data-to-context-agent-ready-knowledge-with-foundry-iq/blob/main/README.md
+  path: README.md
+  blob_sha: 86773b1a1d6c3b8d27b1b0ca70a98facffd2212e
+  retrieved: true
+- type: manifest
+  path: notebooks/requirements.txt
+  blob_sha: 4dda3a06aca361c1d74bc07f17fbd1986d27149c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 98289
+    Python: 44855
+    PowerShell: 33061
+    Bicep: 13767
+    Shell: 896
+- type: Git tree
+  status: captured
+  sha: e941f97d83d0664b2ae8ebe5d2a2be2907cb3552
+  truncated: false
+- type: source_file
+  path: infra/create-knowledge.py
+  blob_sha: 86574f658bb2566dbc9c908b9ca9d47135ea9f5b
+  retrieved: true
+- type: source_file
+  path: infra/create-lakehouse.py
+  blob_sha: b3026fd750cace3b37ad7b1f41f8272b896d4e35
+  retrieved: true
+- type: source_file
+  path: infra/hooks/postprovision.sh
+  blob_sha: 65c33b195394396f5d1e08b75d634e8556527d32
+  retrieved: true
+- type: source_file
+  path: infra/setup-env.py
+  blob_sha: b4171148292ca720a961a424137c2a3898fc378f
+  retrieved: true

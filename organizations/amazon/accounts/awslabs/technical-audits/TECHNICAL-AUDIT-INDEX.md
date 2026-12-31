@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-31T10:06:39+00:00
+Updated: 2026-12-31T21:27:38+00:00
 
 ## Status counts
 
-- evidence_only: 588
+- evidence_only: 609
 
 ## Repository dossiers
 
@@ -571,6 +571,27 @@ Updated: 2026-12-31T10:06:39+00:00
 | create-aws-sdk-repro-960132499 | evidence_only | [create-aws-sdk-repro-960132499.md](create-aws-sdk-repro-960132499.md) | [create-aws-sdk-repro-960132499.yaml](create-aws-sdk-repro-960132499.yaml) |
 | critter-449476584 | evidence_only | [critter-449476584.md](critter-449476584.md) | [critter-449476584.yaml](critter-449476584.yaml) |
 | cross-app-local-ai-1342331554 | evidence_only | [cross-app-local-ai-1342331554.md](cross-app-local-ai-1342331554.md) | [cross-app-local-ai-1342331554.yaml](cross-app-local-ai-1342331554.yaml) |
+| crossplane-on-eks-466407821 | evidence_only | [crossplane-on-eks-466407821.md](crossplane-on-eks-466407821.md) | [crossplane-on-eks-466407821.yaml](crossplane-on-eks-466407821.yaml) |
+| crowd-coachable-recommendations-529385459 | evidence_only | [crowd-coachable-recommendations-529385459.md](crowd-coachable-recommendations-529385459.md) | [crowd-coachable-recommendations-529385459.yaml](crowd-coachable-recommendations-529385459.yaml) |
+| custom-lookup-lambda-86102175 | evidence_only | [custom-lookup-lambda-86102175.md](custom-lookup-lambda-86102175.md) | [custom-lookup-lambda-86102175.yaml](custom-lookup-lambda-86102175.yaml) |
+| customer-experience-design-agent-1462103120 | evidence_only | [customer-experience-design-agent-1462103120.md](customer-experience-design-agent-1462103120.md) | [customer-experience-design-agent-1462103120.yaml](customer-experience-design-agent-1462103120.yaml) |
+| cwe-monitor-secgrp-70830961 | evidence_only | [cwe-monitor-secgrp-70830961.md](cwe-monitor-secgrp-70830961.md) | [cwe-monitor-secgrp-70830961.yaml](cwe-monitor-secgrp-70830961.yaml) |
+| damo-353358925 | evidence_only | [damo-353358925.md](damo-353358925.md) | [damo-353358925.yaml](damo-353358925.yaml) |
+| damon-tests-297704818 | evidence_only | [damon-tests-297704818.md](damon-tests-297704818.md) | [damon-tests-297704818.yaml](damon-tests-297704818.yaml) |
+| damoos-317798882 | evidence_only | [damoos-317798882.md](damoos-317798882.md) | [damoos-317798882.yaml](damoos-317798882.yaml) |
+| data-classification-checker-169450670 | evidence_only | [data-classification-checker-169450670.md](data-classification-checker-169450670.md) | [data-classification-checker-169450670.yaml](data-classification-checker-169450670.yaml) |
+| data-compare-tool-442316143 | evidence_only | [data-compare-tool-442316143.md](data-compare-tool-442316143.md) | [data-compare-tool-442316143.yaml](data-compare-tool-442316143.yaml) |
+| data-on-eks-541169728 | evidence_only | [data-on-eks-541169728.md](data-on-eks-541169728.md) | [data-on-eks-541169728.yaml](data-on-eks-541169728.yaml) |
+| data-solutions-framework-on-aws-674134205 | evidence_only | [data-solutions-framework-on-aws-674134205.md](data-solutions-framework-on-aws-674134205.md) | [data-solutions-framework-on-aws-674134205.yaml](data-solutions-framework-on-aws-674134205.yaml) |
+| data-transformation-pipeline-cdk-constructs-863187128 | evidence_only | [data-transformation-pipeline-cdk-constructs-863187128.md](data-transformation-pipeline-cdk-constructs-863187128.md) | [data-transformation-pipeline-cdk-constructs-863187128.yaml](data-transformation-pipeline-cdk-constructs-863187128.yaml) |
+| database-migration-assessment-framework-v2-440916675 | evidence_only | [database-migration-assessment-framework-v2-440916675.md](database-migration-assessment-framework-v2-440916675.md) | [database-migration-assessment-framework-v2-440916675.yaml](database-migration-assessment-framework-v2-440916675.yaml) |
+| dataspace-connector-on-aws-1146063300 | evidence_only | [dataspace-connector-on-aws-1146063300.md](dataspace-connector-on-aws-1146063300.md) | [dataspace-connector-on-aws-1146063300.yaml](dataspace-connector-on-aws-1146063300.yaml) |
+| datawig-143926972 | evidence_only | [datawig-143926972.md](datawig-143926972.md) | [datawig-143926972.yaml](datawig-143926972.yaml) |
+| datawig-sagemaker-169290914 | evidence_only | [datawig-sagemaker-169290914.md](datawig-sagemaker-169290914.md) | [datawig-sagemaker-169290914.yaml](datawig-sagemaker-169290914.yaml) |
+| decode-answer-logical-form-628015418 | evidence_only | [decode-answer-logical-form-628015418.md](decode-answer-logical-form-628015418.md) | [decode-answer-logical-form-628015418.yaml](decode-answer-logical-form-628015418.yaml) |
+| deeplearning-benchmark-74739201 | evidence_only | [deeplearning-benchmark-74739201.md](deeplearning-benchmark-74739201.md) | [deeplearning-benchmark-74739201.yaml](deeplearning-benchmark-74739201.yaml) |
+| deeplearning-cfn-82850296 | evidence_only | [deeplearning-cfn-82850296.md](deeplearning-cfn-82850296.md) | [deeplearning-cfn-82850296.yaml](deeplearning-cfn-82850296.yaml) |
+| deeplearning-emr-103973856 | evidence_only | [deeplearning-emr-103973856.md](deeplearning-emr-103973856.md) | [deeplearning-emr-103973856.yaml](deeplearning-emr-103973856.yaml) |
 | defectdetectionapplication-1025286809 | evidence_only | [defectdetectionapplication-1025286809.md](defectdetectionapplication-1025286809.md) | [defectdetectionapplication-1025286809.yaml](defectdetectionapplication-1025286809.yaml) |
 | drs-settings-tool-905286602 | evidence_only | [drs-settings-tool-905286602.md](drs-settings-tool-905286602.md) | [drs-settings-tool-905286602.yaml](drs-settings-tool-905286602.yaml) |
 | eventwinnower-1199870788 | evidence_only | [eventwinnower-1199870788.md](eventwinnower-1199870788.md) | [eventwinnower-1199870788.yaml](eventwinnower-1199870788.yaml) |

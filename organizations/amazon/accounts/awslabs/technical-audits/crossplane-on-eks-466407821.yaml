@@ -1,0 +1,142 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:01:32+00:00'
+evidence_fingerprint: 7e3be22360e22dd677a4b6e81ce26130821cec5a6843f97e2ed3c63e27b6d4e0
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/crossplane-on-eks
+  repository_id: 466407821
+  url: https://github.com/awslabs/crossplane-on-eks
+  description: Crossplane bespoke composition blueprints for AWS resources
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-17T23:10:09Z'
+  stars: 370
+  readme_url: https://github.com/awslabs/crossplane-on-eks/blob/main/README.md
+  readme_path: README.md
+  readme_sha: da056a922680777cd1297d51464304cb393dda6e
+  manifest_paths:
+  - examples/upbound-aws-provider/composite-resources/serverless-examples/object-processor-app/Dockerfile
+  - examples/upbound-aws-provider/composite-resources/serverless-examples/object-processor-app/go.mod
+  - examples/upbound-aws-provider/composite-resources/serverless-examples/microservice/src/requirements.txt
+  source_files_inspected:
+  - .github/scripts/e2e-delete-lbs.py
+  - .github/scripts/e2e-delete-log-groups.py
+  - .github/scripts/e2e-delete-sgs.py
+  - bootstrap/terraform-fully-private/scripts/cleanup.sh
+  repository_tree:
+    status: captured
+    sha: 31d612afd1d8dece37e45c7afb20939228e42192
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> **Note**: AWS Blueprints for Crossplane on Amazon Elastic Kubernetes Service is under active development
+    and should be considered a pre-production framework.'
+  why_used: Crossplane bespoke composition blueprints for AWS resources
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - datetime
+    - github.com/aws/aws-lambda-go
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/ini
+    - github.com/aws/aws-sdk-go-v2/internal/v4a
+    - github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding
+    - github.com/aws/aws-sdk-go-v2/service/internal/checksum
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/internal/s3shared
+    - github.com/aws/aws-sdk-go-v2/service/s3
+    - github.com/aws/aws-sdk-go-v2/service/sqs
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/smithy-go
+    - github.com/knadh/koanf
+    - github.com/mitchellh/copystructure
+    - github.com/mitchellh/mapstructure
+    - github.com/mitchellh/reflectwalk
+    - github.com/pkg/errors
+    - golang.org/x/sys
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/scripts/e2e-delete-lbs.py,
+    .github/scripts/e2e-delete-log-groups.py, .github/scripts/e2e-delete-sgs.py, bootstrap/terraform-fully-private/scripts/cleanup.sh'
+  setup_and_usage:
+  - 'Getting Started: ✅ Bootstrap EKS Cluster'
+  - 'Getting Started: This repo provides multiple options to bootstrap Amazon EKS Clusters with Crossplane and AWS
+    Providers.'
+  - 'Getting Started: Checkout the following README for full deployment configuration'
+  - 'Getting Started: - Bootstrap EKS Cluster with eksctl'
+  - 'Getting Started: - Bootstrap EKS Cluster with Terraform'
+  - 'Getting Started: ✅ Configure the EKS cluster'
+  - 'Getting Started: Enable IRSA support for your EKS cluster for the necessary permissions to spin up other AWS
+    services.'
+  - 'Getting Started: Depending on the provider, refer to the bootstrap README for this configuration.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/crossplane-on-eks/blob/main/README.md
+  path: README.md
+  blob_sha: da056a922680777cd1297d51464304cb393dda6e
+  retrieved: true
+- type: manifest
+  path: examples/upbound-aws-provider/composite-resources/serverless-examples/object-processor-app/Dockerfile
+  blob_sha: 3aad374a0083e4c637a74c07bfb62ecd8f6a5e40
+  retrieved: true
+- type: manifest
+  path: examples/upbound-aws-provider/composite-resources/serverless-examples/object-processor-app/go.mod
+  blob_sha: 077fbf3b0dfbbc752ad61fadb569e68268f2b4ec
+  retrieved: true
+- type: manifest
+  path: examples/upbound-aws-provider/composite-resources/serverless-examples/microservice/src/requirements.txt
+  blob_sha: e7ae53b6507a2a0343a621ba729d6a564efb5b6e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 49159
+    Shell: 3256
+- type: Git tree
+  status: captured
+  sha: 31d612afd1d8dece37e45c7afb20939228e42192
+  truncated: false
+- type: source_file
+  path: .github/scripts/e2e-delete-lbs.py
+  blob_sha: eb3eed8aeede68dba42b008b21bc43a1aaf0e64a
+  retrieved: true
+- type: source_file
+  path: .github/scripts/e2e-delete-log-groups.py
+  blob_sha: ff408b5951d75ddaec086972b0c81c69eead043a
+  retrieved: true
+- type: source_file
+  path: .github/scripts/e2e-delete-sgs.py
+  blob_sha: e8b2bf01eedacc2f3bc22f368849152315559d9d
+  retrieved: true
+- type: source_file
+  path: bootstrap/terraform-fully-private/scripts/cleanup.sh
+  blob_sha: 9cb7009cdf61d0e0e7f6298e8e8aedfdba6f6d39
+  retrieved: true

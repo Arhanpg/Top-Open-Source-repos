@@ -1,0 +1,130 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:12:20+00:00'
+evidence_fingerprint: 9e0828158fc0bac6dacd4ad8756ceae0b60562f44cfccfe88dd19b7f575618c3
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Build26-LAB540-observe-optimize-and-protect-your-hosted-agents-in-microsoft-foundry
+  repository_id: 1199707443
+  url: https://github.com/microsoft/Build26-LAB540-observe-optimize-and-protect-your-hosted-agents-in-microsoft-foundry
+  description: 'Workshop : Observe, optimize and protect your hosted agents in Microsoft Foundry '
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-30T22:58:03Z'
+  stars: 25
+  readme_url: https://github.com/microsoft/Build26-LAB540-observe-optimize-and-protect-your-hosted-agents-in-microsoft-foundry/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 80aaf7d97474bc10d532058e910063c9b424aaf5
+  manifest_paths:
+  - requirements.txt
+  - zava/src/zava-travel-concierge/Dockerfile
+  - zava/src/zava-travel-concierge/requirements.txt
+  source_files_inspected:
+  - zava/src/zava-travel-concierge/main.py
+  - zava/src/zava-travel-concierge/scripts/download_eval_results.py
+  - zava/src/zava-travel-concierge/scripts/reset-instructions.sh
+  - zava/src/zava-travel-concierge/scripts/snapshot-instructions.sh
+  repository_tree:
+    status: captured
+    sha: 7d2dbc720194efb0e8f4a4934adfdd4b005bce0e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Modern agents can fail in ways that traditional monitoring can't catch. In this hands-on lab, learn more
+    about how Microsoft Foundry Observability helps you move from prototype to production - with context-specific
+    evaluation suites (auto-generated evaluators + test datasets) wired into developer workflows via skills and
+    MCP tooling for hosted agents. Scale quality with continuous evaluations, trace-linked analysis and adaptive
+    red teaming - and walk away with a sandbox you can use to explore additional features at your own pace.
+  why_used: 'Workshop : Observe, optimize and protect your hosted agents in Microsoft Foundry'
+  core_features: []
+  technology_stack:
+    languages:
+    - Bicep
+    - Shell
+    - Python
+    - PowerShell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - agent-framework
+    - agent-framework-foundry-hosting
+    - azure-ai-projects
+    - ipykernel
+    - ipywidgets
+    - jupyter
+    - pandas
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: zava/src/zava-travel-concierge/main.py,
+    zava/src/zava-travel-concierge/scripts/download_eval_results.py, zava/src/zava-travel-concierge/scripts/reset-instructions.sh,
+    zava/src/zava-travel-concierge/scripts/snapshot-instructions.sh'
+  setup_and_usage:
+  - '🏫 Getting started: To complete this lab you must have:'
+  - '🏫 Getting started: 1. An Azure subscription'
+  - '🏫 Getting started: 1. A GitHub account (with a GitHub Copilot subscription)'
+  - '🏫 Getting started: 1. Familiarity with Python, VS Code & Agentic AI lifecycles'
+  - '🏫 Getting started: _An Azure subscription and GitHub Copilot subscription are provided to'
+  - '🏫 Getting started: in-venue attendees. Self-guided learners should bring their own._'
+  - '🏫 Getting started: There are **three paths** through this lab — pick the one that matches how you''re taking
+    it. The first two are **manual, step-by-step** walkthroughs you follow on your own; the third is a **guided,
+    Copilot-driven** experience.'
+  - '🏫 Getting started: | Path | For | Start Here |'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Build26-LAB540-observe-optimize-and-protect-your-hosted-agents-in-microsoft-foundry/blob/main/README.md
+  path: README.md
+  blob_sha: 80aaf7d97474bc10d532058e910063c9b424aaf5
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 627713686db746ca7029ed0632aa08d0d0c34850
+  retrieved: true
+- type: manifest
+  path: zava/src/zava-travel-concierge/Dockerfile
+  blob_sha: eaffb94f198aa77573d32abc5a6c5113bdf2ea1a
+  retrieved: true
+- type: manifest
+  path: zava/src/zava-travel-concierge/requirements.txt
+  blob_sha: a50487247122723177a6240b57ae35f82295c840
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Bicep: 114205
+    Shell: 28136
+    Python: 20903
+    PowerShell: 17132
+    Dockerfile: 264
+- type: Git tree
+  status: captured
+  sha: 7d2dbc720194efb0e8f4a4934adfdd4b005bce0e
+  truncated: false
+- type: source_file
+  path: zava/src/zava-travel-concierge/main.py
+  blob_sha: 32245b7bbcb3b550a80ce541ede1c80c6be737a4
+  retrieved: true
+- type: source_file
+  path: zava/src/zava-travel-concierge/scripts/download_eval_results.py
+  blob_sha: 695562c94522ea5b3ec1e4bfd9a7da5cfc51f25a
+  retrieved: true
+- type: source_file
+  path: zava/src/zava-travel-concierge/scripts/reset-instructions.sh
+  blob_sha: 51111322bfa592e9e0a1b270ac3c731dd58f8986
+  retrieved: true
+- type: source_file
+  path: zava/src/zava-travel-concierge/scripts/snapshot-instructions.sh
+  blob_sha: c20e6e0022db9213e294a7aaddb14bad4535aa45
+  retrieved: true

@@ -1,0 +1,73 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:22:49+00:00'
+evidence_fingerprint: cf00120e9efadab7720a08a5109081c64e9432854327723aef1e80d107d60789
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/docker-wait
+  repository_id: 53076232
+  url: https://github.com/GoogleCloudPlatform/docker-wait
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2016-03-03T19:18:57Z'
+  stars: 4
+  readme_url: https://github.com/GoogleCloudPlatform/docker-wait/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 38d7b3511ad905943a6cb512246781a071a70abe
+  manifest_paths: []
+  source_files_inspected:
+  - docker-wait.c
+  repository_tree:
+    status: captured
+    sha: 48f4000daff1285b3680f2475300b4500918e667
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: docker-wait is a C program that waits for a docker container to exit. The docker built-in command docker
+    wait takes at least 20MB memory, while this tiny program only consumes 7K memory if compiled statically. It
+    will consumes about 700K memory if compiled dynamically, but the binary size is smaller. This will save the
+    baseline memory for services running on container-optimized operating system.
+  why_used: docker-wait is a C program that waits for a docker container to exit. The docker built-in command docker
+    wait takes at least 20MB memory, while this tiny program only consumes 7K memory if compiled statically. It
+    will consumes about 700K memory if compiled dynamically, but the binary size is smaller. This will save the
+    baseline memory for services running on container-optimized operating system.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: docker-wait.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/docker-wait/blob/master/README.md
+  path: README.md
+  blob_sha: 38d7b3511ad905943a6cb512246781a071a70abe
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 2774
+- type: Git tree
+  status: captured
+  sha: 48f4000daff1285b3680f2475300b4500918e667
+  truncated: false
+- type: source_file
+  path: docker-wait.c
+  blob_sha: 341f6ba345713e42ad927b2fe014107e684ee82e
+  retrieved: true

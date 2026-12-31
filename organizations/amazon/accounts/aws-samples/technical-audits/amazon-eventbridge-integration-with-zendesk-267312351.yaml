@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:26:38+00:00'
+evidence_fingerprint: 9c055cf2b9295dab20b3e9f901e079953a920ee46a6b82a75a979b77a3cfcf29
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-eventbridge-integration-with-zendesk
+  repository_id: 267312351
+  url: https://github.com/aws-samples/amazon-eventbridge-integration-with-zendesk
+  description: null
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-03-10T18:25:41Z'
+  stars: 1
+  readme_url: https://github.com/aws-samples/amazon-eventbridge-integration-with-zendesk/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 8c924e20761d06f54c53239bdeafa15ba86fc088
+  manifest_paths:
+  - src/package.json
+  source_files_inspected:
+  - src/CreateZendeskArticle.js
+  - src/GetFullZendeskTicket.js
+  - src/GetFullZendeskUser.js
+  repository_tree:
+    status: captured
+    sha: b651b8460c3c7dee9d21cf64f23d2faa3168b469
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project contains source code and supporting files for a serverless application that you can deploy
+    with the SAM CLI. It includes the following files and folders.
+  why_used: This project contains source code and supporting files for a serverless application that you can deploy
+    with the SAM CLI. It includes the following files and folders.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - axios
+    - chai
+    - mocha
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/CreateZendeskArticle.js,
+    src/GetFullZendeskTicket.js, src/GetFullZendeskUser.js'
+  setup_and_usage:
+  - 'Installation Instructions: 1. Create an AWS account if you do not already have one and login.'
+  - 'Installation Instructions: 1. Clone the repo onto your local development machine using git clone.'
+  - 'Installation Instructions: 1. From the command line, change directory into the root, then run:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-eventbridge-integration-with-zendesk/blob/master/README.md
+  path: README.md
+  blob_sha: 8c924e20761d06f54c53239bdeafa15ba86fc088
+  retrieved: true
+- type: manifest
+  path: src/package.json
+  blob_sha: 9094fd9bdc5573eb58dbbb1feb13df7de9d65301
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 7299
+- type: Git tree
+  status: captured
+  sha: b651b8460c3c7dee9d21cf64f23d2faa3168b469
+  truncated: false
+- type: source_file
+  path: src/CreateZendeskArticle.js
+  blob_sha: 5e161d55a00263c73adf58a2ad73379e4ad03c42
+  retrieved: true
+- type: source_file
+  path: src/GetFullZendeskTicket.js
+  blob_sha: 1f8988bf56fd8cd586cf333540adf232521b6642
+  retrieved: true
+- type: source_file
+  path: src/GetFullZendeskUser.js
+  blob_sha: b42120e8060cfec796ffa7760c91bb82c8eafc76
+  retrieved: true

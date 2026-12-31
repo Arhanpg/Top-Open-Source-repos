@@ -1,0 +1,63 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:04:39+00:00'
+evidence_fingerprint: 81fc20ed7e61f8be634607a7dad849f68967e3694a71ff426d0c8c1151bbf96b
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/ngc-container-environment-modules
+  repository_id: 264042658
+  url: https://github.com/NVIDIA/ngc-container-environment-modules
+  description: Environment modules for NGC containers
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-11-19T22:40:31Z'
+  stars: 30
+  readme_url: https://github.com/NVIDIA/ngc-container-environment-modules/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 581a9b29ff054f8c3d62234dcc7aa2e328baa188
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: eb2303fa563737b8c0ed933cd3421ae00988e2b5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NGC container environment modules are lightweight wrappers that make it possible to transparently use
+    [NGC containers](https://ngc.nvidia.com) as environment modules.
+  why_used: Environment modules for NGC containers
+  core_features: []
+  technology_stack:
+    languages:
+    - Lua
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/ngc-container-environment-modules/blob/master/README.md
+  path: README.md
+  blob_sha: 581a9b29ff054f8c3d62234dcc7aa2e328baa188
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Lua: 207541
+- type: Git tree
+  status: captured
+  sha: eb2303fa563737b8c0ed933cd3421ae00988e2b5
+  truncated: false

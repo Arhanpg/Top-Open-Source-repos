@@ -1,0 +1,77 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:18:17+00:00'
+evidence_fingerprint: 01d216d7c93a4cbb021116511ad7b2a9366864bafed5241c3ae29a81a8f91628
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-emr-yarn-capacity-scheduler
+  repository_id: 519868076
+  url: https://github.com/aws-samples/amazon-emr-yarn-capacity-scheduler
+  description: Configure Hadoop YARN CapacityScheduler on Amazon EMR on Amazon EC2 for multi-tenant heterogeneous
+    workloads
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-08-11T23:28:39Z'
+  stars: 2
+  readme_url: https://github.com/aws-samples/amazon-emr-yarn-capacity-scheduler/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 842704af9a60c4105f37ab552eb3bdeda914f553
+  manifest_paths: []
+  source_files_inspected:
+  - scripts/create_hdfs_directory.sh
+  - scripts/create_users_ba.sh
+  repository_tree:
+    status: captured
+    sha: 8402944d757fadc20c5c6f74b549eb0e4291d837
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The repository creates Amazon EMR cluster and configures Apache Hadoop YARN CapacityScheduler. Please
+    refer to the AWS big data blog post Configure Hadoop YARN CapacityScheduler on Amazon EMR on Amazon EC2 for
+    multi-tenant heterogeneous workloads for details.
+  why_used: Configure Hadoop YARN CapacityScheduler on Amazon EMR on Amazon EC2 for multi-tenant heterogeneous workloads
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/create_hdfs_directory.sh,
+    scripts/create_users_ba.sh'
+  setup_and_usage:
+  - 'Getting started: Please follow the below instructions to deploy the solution in your AWS account.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-emr-yarn-capacity-scheduler/blob/main/README.md
+  path: README.md
+  blob_sha: 842704af9a60c4105f37ab552eb3bdeda914f553
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 2095
+- type: Git tree
+  status: captured
+  sha: 8402944d757fadc20c5c6f74b549eb0e4291d837
+  truncated: false
+- type: source_file
+  path: scripts/create_hdfs_directory.sh
+  blob_sha: 9d425b64c4839c7bc1744506b8fcec9fd88afd5f
+  retrieved: true
+- type: source_file
+  path: scripts/create_users_ba.sh
+  blob_sha: 2a0b4400839d650cf632b0eb5df095ffe0eeb027
+  retrieved: true

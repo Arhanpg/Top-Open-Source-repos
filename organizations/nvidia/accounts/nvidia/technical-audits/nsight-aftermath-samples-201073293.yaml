@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:18:58+00:00'
+evidence_fingerprint: 3b13f4b6e3b790efc5677866f511ac27b4675e027ebcbe6c62a35270ae00a958
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nsight-aftermath-samples
+  repository_id: 201073293
+  url: https://github.com/NVIDIA/nsight-aftermath-samples
+  description: Samples for the Nsight Aftermath SDK.
+  default_branch: master
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-14T11:13:03Z'
+  stars: 69
+  readme_url: https://github.com/NVIDIA/nsight-aftermath-samples/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ae6b75b901878a755bcef26ed819fd37459a32b6
+  manifest_paths:
+  - VkHelloNsightAftermath/CMakeLists.txt
+  source_files_inspected:
+  - D3D12HelloNsightAftermath/Main.cpp
+  - D3D12HelloNsightAftermath/D3D12HelloNsightAftermath.cpp
+  - D3D12HelloNsightAftermath/D3D12HelloNsightAftermath.h
+  - D3D12HelloNsightAftermath/DXSample.cpp
+  repository_tree:
+    status: captured
+    sha: a02957b7c67155c5740a04185c3ca455b891e8c7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains samples for the Nsight Aftermath SDK.
+  why_used: Samples for the Nsight Aftermath SDK.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - C++
+    - CMake
+    - HLSL
+    - GLSL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: D3D12HelloNsightAftermath/Main.cpp,
+    D3D12HelloNsightAftermath/D3D12HelloNsightAftermath.cpp, D3D12HelloNsightAftermath/D3D12HelloNsightAftermath.h,
+    D3D12HelloNsightAftermath/DXSample.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nsight-aftermath-samples/blob/master/README.md
+  path: README.md
+  blob_sha: ae6b75b901878a755bcef26ed819fd37459a32b6
+  retrieved: true
+- type: manifest
+  path: VkHelloNsightAftermath/CMakeLists.txt
+  blob_sha: a93459dd8dc087eec83cc24ff4cb1a74c65b1ea5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 415732
+    C++: 260451
+    CMake: 32462
+    HLSL: 4090
+    GLSL: 2873
+- type: Git tree
+  status: captured
+  sha: a02957b7c67155c5740a04185c3ca455b891e8c7
+  truncated: false
+- type: source_file
+  path: D3D12HelloNsightAftermath/Main.cpp
+  blob_sha: 74ea27872616c5f371600c98f1e17b847ec82ace
+  retrieved: true
+- type: source_file
+  path: D3D12HelloNsightAftermath/D3D12HelloNsightAftermath.cpp
+  blob_sha: d376fc4c23d73f3e4af25b7054ffa1a80774e11b
+  retrieved: true
+- type: source_file
+  path: D3D12HelloNsightAftermath/D3D12HelloNsightAftermath.h
+  blob_sha: 337db306a2e72625efa1fce6032c333c2b3f13a7
+  retrieved: true
+- type: source_file
+  path: D3D12HelloNsightAftermath/DXSample.cpp
+  blob_sha: 7cd5572ae7895d93881b0647e038a3302d7393d8
+  retrieved: true

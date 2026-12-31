@@ -1,0 +1,150 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:24:55+00:00'
+evidence_fingerprint: 6a8a95f25faf8eebe6ce4a67c39c19321f151fee7df26d1645afbad963a42f0e
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nsight-vscode-edition
+  repository_id: 368908762
+  url: https://github.com/NVIDIA/nsight-vscode-edition
+  description: A Visual Studio Code extension for building and debugging CUDA applications.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-12T17:29:50Z'
+  stars: 105
+  readme_url: https://github.com/NVIDIA/nsight-vscode-edition/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 5215b2cff94a5245c2a552eac662e06f25df424a
+  manifest_paths:
+  - package.json
+  - test/projects/CMakeLists.txt
+  - src/test/testPrograms/Makefile
+  - test/projects/default/CMakeLists.txt
+  - test/projects/driverApis/CMakeLists.txt
+  - src/test/testPrograms/concurrent/Makefile
+  source_files_inspected:
+  - src/autoStartTaskProvider.ts
+  - src/debugAdapterTracker.ts
+  - src/debugController.ts
+  - src/debugger/cudaBuiltins.ts
+  repository_tree:
+    status: captured
+    sha: 62e702f6a097fb98fe8a25f4c208d78f0bd02bb4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Nsight Visual Studio Code edition is an extension for Visual Studio Code that provides support for CUDA
+    development, including features such as Intellisense, debugging, debugger views, and productivity enhancements.
+  why_used: A Visual Studio Code extension for building and debugging CUDA applications.
+  core_features:
+  - name: '**CUDA C++ Language Support**'
+    description: '**CUDA C++ Language Support**'
+    evidence:
+    - README.md#Key Features
+  - name: '**CUDA Kernel Breakpoint Support and Kernel Execution Control**'
+    description: '**CUDA Kernel Breakpoint Support and Kernel Execution Control**'
+    evidence:
+    - README.md#Key Features
+  - name: '**GPU and Kernel State Inspection**'
+    description: '**GPU and Kernel State Inspection**'
+    evidence:
+    - README.md#Key Features
+  technology_stack:
+    languages:
+    - TypeScript
+    - Cuda
+    - C++
+    - CSS
+    - JavaScript
+    - Makefile
+    - CMake
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/autoStartTaskProvider.ts,
+    src/debugAdapterTracker.ts, src/debugController.ts, src/debugger/cudaBuiltins.ts'
+  setup_and_usage:
+  - 'Quick Start: **Open or create a new CUDA application.**'
+  - 'Quick Start: **Configure CUDA C++ editing support**'
+  - 'Quick Start: Open a workspace that contains .cu or .cuh files. Nsight can automatically'
+  - 'Quick Start: prompt to configure CUDA C++ language support, or you can run **CUDA: Configure'
+  - 'Quick Start: CUDA C++ Language Support** from the Command Palette.'
+  - 'Quick Start: For clangd, Nsight can generate a project-owned .clangd file and will not'
+  - 'Quick Start: overwrite an existing one. If a .clangd file already exists, run **CUDA:'
+  - 'Quick Start: Generate .clangd** and confirm the prompt to create a .clangd.nsight.example'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nsight-vscode-edition/blob/master/README.md
+  path: README.md
+  blob_sha: 5215b2cff94a5245c2a552eac662e06f25df424a
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: b340482dbe09aec4ad0b5024a9219e12ecc81aed
+  retrieved: true
+- type: manifest
+  path: test/projects/CMakeLists.txt
+  blob_sha: 63e85ca73fabb2bd04d4d9d0606ebe60354dc70a
+  retrieved: true
+- type: manifest
+  path: src/test/testPrograms/Makefile
+  blob_sha: 491203cf7a2f45c9116772ee70f5483f5c4b4015
+  retrieved: true
+- type: manifest
+  path: test/projects/default/CMakeLists.txt
+  blob_sha: 8e78b2d093e772eb89d7390fe062aa3b56d6f5a0
+  retrieved: true
+- type: manifest
+  path: test/projects/driverApis/CMakeLists.txt
+  blob_sha: 813e5f2c4844defefca0632892d9819865fbe06c
+  retrieved: true
+- type: manifest
+  path: src/test/testPrograms/concurrent/Makefile
+  blob_sha: 3d697e0f97ae649599f27dfbd693fa59126c1af4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 922499
+    Cuda: 29410
+    C++: 14199
+    CSS: 12979
+    JavaScript: 8346
+    Makefile: 4306
+    CMake: 2765
+    C: 1697
+- type: Git tree
+  status: captured
+  sha: 62e702f6a097fb98fe8a25f4c208d78f0bd02bb4
+  truncated: false
+- type: source_file
+  path: src/autoStartTaskProvider.ts
+  blob_sha: 4ef19e801f71a35e88261695a40be0b28171774f
+  retrieved: true
+- type: source_file
+  path: src/debugAdapterTracker.ts
+  blob_sha: ae3de2458f7f34865296e77a75b0ee5706c43417
+  retrieved: true
+- type: source_file
+  path: src/debugController.ts
+  blob_sha: 16a7fa774e09c9ca7388d77cda78ca317f0ea1b6
+  retrieved: true
+- type: source_file
+  path: src/debugger/cudaBuiltins.ts
+  blob_sha: 568292246766deed9935f3b923d4800b49e0c42d
+  retrieved: true

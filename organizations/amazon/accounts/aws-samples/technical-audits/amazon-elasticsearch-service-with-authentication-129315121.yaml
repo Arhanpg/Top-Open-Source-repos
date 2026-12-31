@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:06:40+00:00'
+evidence_fingerprint: 7880264d0a26c8dec8e3492e0f76f6d0ab5979f67c36b87ad9d88a7fc2af5692
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-elasticsearch-service-with-authentication
+  repository_id: 129315121
+  url: https://github.com/aws-samples/amazon-elasticsearch-service-with-authentication
+  description: Secure Amazon ElasticSearch with AD/LDAP based Authentication & Authorization
+  default_branch: master
+  license_spdx: BSD-2-Clause
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-08-22T21:22:42Z'
+  stars: 19
+  readme_url: https://github.com/aws-samples/amazon-elasticsearch-service-with-authentication/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a9ec93f0997c8a5bf7ab4e510bb18d152cb5bb19
+  manifest_paths: []
+  source_files_inspected:
+  - elasticsearch-nginx-proxy.sh
+  - nginx-ldap-auth-daemon.py
+  - nginx-ldap-auth-daemon.sh
+  - nginx.sh
+  repository_tree:
+    status: captured
+    sha: 656f3cc9c3ca038887fd450674834a9727cc1175
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the AWS CloudFormation template, associated code and configuration files to
+    support the AWS Database Blog - Secure your Amazon Elasticsearch Service Domain with Active Directory based
+    Authentication & Authorization .
+  why_used: Secure Amazon ElasticSearch with AD/LDAP based Authentication & Authorization
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: elasticsearch-nginx-proxy.sh,
+    nginx-ldap-auth-daemon.py, nginx-ldap-auth-daemon.sh, nginx.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-elasticsearch-service-with-authentication/blob/master/README.md
+  path: README.md
+  blob_sha: a9ec93f0997c8a5bf7ab4e510bb18d152cb5bb19
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 15237
+    Shell: 5177
+- type: Git tree
+  status: captured
+  sha: 656f3cc9c3ca038887fd450674834a9727cc1175
+  truncated: false
+- type: source_file
+  path: elasticsearch-nginx-proxy.sh
+  blob_sha: 76b8942ca4ff1f76331e842782b5ff1c237d0739
+  retrieved: true
+- type: source_file
+  path: nginx-ldap-auth-daemon.py
+  blob_sha: 021c6d0747087da9de6983c2a4cffa1aa2047f46
+  retrieved: true
+- type: source_file
+  path: nginx-ldap-auth-daemon.sh
+  blob_sha: fc4e1bcadf2c210b95481c370ffa7106fe11e5ec
+  retrieved: true
+- type: source_file
+  path: nginx.sh
+  blob_sha: bcdde922fefcaa812497aa4a563fccc6ca5f63fc
+  retrieved: true

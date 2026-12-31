@@ -1,10 +1,10 @@
 # Technical audits — aws
 
-Updated: 2026-12-31T10:06:37+00:00
+Updated: 2026-12-31T21:28:08+00:00
 
 ## Status counts
 
-- evidence_only: 452
+- evidence_only: 458
 - insufficient_evidence: 1
 - manual_reviewed: 12
 
@@ -472,7 +472,13 @@ Updated: 2026-12-31T10:06:37+00:00
 | interconnect-1021739901 | evidence_only | [interconnect-1021739901.md](interconnect-1021739901.md) | [interconnect-1021739901.yaml](interconnect-1021739901.yaml) |
 | iot-atlas-149206827 | evidence_only | [iot-atlas-149206827.md](iot-atlas-149206827.md) | [iot-atlas-149206827.yaml](iot-atlas-149206827.yaml) |
 | iot-expresslink-429275444 | evidence_only | [iot-expresslink-429275444.md](iot-expresslink-429275444.md) | [iot-expresslink-429275444.yaml](iot-expresslink-429275444.yaml) |
+| iot-expresslink-plant-reference-712149092 | evidence_only | [iot-expresslink-plant-reference-712149092.md](iot-expresslink-plant-reference-712149092.md) | [iot-expresslink-plant-reference-712149092.yaml](iot-expresslink-plant-reference-712149092.yaml) |
+| ivs-broadcast-ios-spm-1211811300 | evidence_only | [ivs-broadcast-ios-spm-1211811300.md](ivs-broadcast-ios-spm-1211811300.md) | [ivs-broadcast-ios-spm-1211811300.yaml](ivs-broadcast-ios-spm-1211811300.yaml) |
+| ivs-player-ios-spm-1211812342 | evidence_only | [ivs-player-ios-spm-1211812342.md](ivs-player-ios-spm-1211812342.md) | [ivs-player-ios-spm-1211812342.yaml](ivs-player-ios-spm-1211812342.yaml) |
 | jobs-for-aws-iot-embedded-sdk-295881493 | evidence_only | [jobs-for-aws-iot-embedded-sdk-295881493.md](jobs-for-aws-iot-embedded-sdk-295881493.md) | [jobs-for-aws-iot-embedded-sdk-295881493.yaml](jobs-for-aws-iot-embedded-sdk-295881493.yaml) |
+| jsii-105802846 | evidence_only | [jsii-105802846.md](jsii-105802846.md) | [jsii-105802846.yaml](jsii-105802846.yaml) |
+| jsii-assembly-tools-1478595046 | evidence_only | [jsii-assembly-tools-1478595046.md](jsii-assembly-tools-1478595046.md) | [jsii-assembly-tools-1478595046.yaml](jsii-assembly-tools-1478595046.yaml) |
+| jsii-compiler-598507649 | evidence_only | [jsii-compiler-598507649.md](jsii-compiler-598507649.md) | [jsii-compiler-598507649.yaml](jsii-compiler-598507649.yaml) |
 | nitrotpm-tools-1046414684 | evidence_only | [nitrotpm-tools-1046414684.md](nitrotpm-tools-1046414684.md) | [nitrotpm-tools-1046414684.yaml](nitrotpm-tools-1046414684.yaml) |
 | sigv4-for-aws-iot-embedded-sdk-335474684 | evidence_only | [sigv4-for-aws-iot-embedded-sdk-335474684.md](sigv4-for-aws-iot-embedded-sdk-335474684.md) | [sigv4-for-aws-iot-embedded-sdk-335474684.yaml](sigv4-for-aws-iot-embedded-sdk-335474684.yaml) |
 | trusted-advisor-tools-74612383 | evidence_only | [trusted-advisor-tools-74612383.md](trusted-advisor-tools-74612383.md) | [trusted-advisor-tools-74612383.yaml](trusted-advisor-tools-74612383.yaml) |

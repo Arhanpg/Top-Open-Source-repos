@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:08:08+00:00'
+evidence_fingerprint: 4c08a6c54a299a689227e19ee936e7710e9ff440381f400e3bc1fb9ef28ce1fe
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/damo
+  repository_id: 353358925
+  url: https://github.com/awslabs/damo
+  description: DAMON user-space tool
+  default_branch: next
+  license_spdx: GPL-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-09-05T01:41:03Z'
+  stars: 163
+  readme_url: https://github.com/awslabs/damo/blob/next/README.md
+  readme_path: README.md
+  readme_sha: 60db43a20a87ca41c43a4458f8cc41eea3bb416f
+  manifest_paths:
+  - pyproject.toml
+  - packaging/pyproject.toml
+  - packaging/setup.py
+  source_files_inspected:
+  - src/_damo_ascii_color.py
+  - src/_damo_deprecated.py
+  - src/_damo_deprecation_notice.py
+  - src/_damo_dist.py
+  repository_tree:
+    status: captured
+    sha: 1b388d1b3f5b542f8845df7019d3069a2413199b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: THIS REPO IS DEPRECATED =======================
+  why_used: DAMON user-space tool
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/_damo_ascii_color.py,
+    src/_damo_deprecated.py, src/_damo_deprecation_notice.py, src/_damo_dist.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/damo/blob/next/README.md
+  path: README.md
+  blob_sha: 60db43a20a87ca41c43a4458f8cc41eea3bb416f
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: f1634acc3320da29c6a5d0d2bfb744deebe92e1b
+  retrieved: true
+- type: manifest
+  path: packaging/pyproject.toml
+  blob_sha: 374b58cbf4636f1e28bacf987ac2fe89ed27ccba
+  retrieved: true
+- type: manifest
+  path: packaging/setup.py
+  blob_sha: fefb4473211392e4266e052ed8b2ec43cc8d835f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 424379
+    Shell: 20933
+    C: 229
+- type: Git tree
+  status: captured
+  sha: 1b388d1b3f5b542f8845df7019d3069a2413199b
+  truncated: false
+- type: source_file
+  path: src/_damo_ascii_color.py
+  blob_sha: 8ee893777c5d1278231b71e69db563da74c79585
+  retrieved: true
+- type: source_file
+  path: src/_damo_deprecated.py
+  blob_sha: 915301059172c5288411d87a063f0a6e9cc91e6b
+  retrieved: true
+- type: source_file
+  path: src/_damo_deprecation_notice.py
+  blob_sha: bf1058c11c390dc4e2d7ca6c0befca1a38827a15
+  retrieved: true
+- type: source_file
+  path: src/_damo_dist.py
+  blob_sha: da4a8ec285fc884410de6478c9fa8c24393cc143
+  retrieved: true

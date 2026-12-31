@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:20:09+00:00'
+evidence_fingerprint: a5a9d208ad04d1f6197ceafe52b28ecec46f233dac48676188a7bc3c6976fa37
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nsight-perf-daemon
+  repository_id: 1444552602
+  url: https://github.com/NVIDIA/nsight-perf-daemon
+  description: The NVIDIA Nsight Perf SDK for AI Daemon binaries, configuration, installation assets, and documentation.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T17:20:57Z'
+  stars: 4
+  readme_url: https://github.com/NVIDIA/nsight-perf-daemon/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b5b0aa302c761ecb088235607ac863c121a788da
+  manifest_paths: []
+  source_files_inspected:
+  - scripts/install_nvidia_nsight_perf.sh
+  repository_tree:
+    status: captured
+    sha: 9816bd3ec092dcb2b5678f5a38b3727cd39a4586
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The NVIDIA Nsight Perf daemon hosts the out-of-process service used by NvTrace clients and tools to collect
+    performance data.
+  why_used: The NVIDIA Nsight Perf SDK for AI Daemon binaries, configuration, installation assets, and documentation.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/install_nvidia_nsight_perf.sh'
+  setup_and_usage:
+  - 'Linux installation: For a multi-user systemd deployment, follow the'
+  - 'Linux installation: Linux installation guide and use the'
+  - 'Linux installation: installation script. Run the script'
+  - 'Linux installation: from this repository root with the path to the separately supplied daemon binary.'
+  limitations:
+  - 'MetricConfig compatibility: NVIDIA Nsight Perf reads NV::MetricConfig version 7 and rejects other versions.
+    Nsight Systems version-5 files must be converted. The PerfWorks MetricConfigurations v1.0.0 authoring format
+    is a different format and is not accepted as MetricConfig.'
+  - 'MetricConfig compatibility: Each selected metric set must identify its hardware through architecture. A chips
+    field alone is not consumed by the shared reader.'
+  - 'MetricConfig compatibility: A document can be supplied by absolute file path or inline content, but not both.
+    Relative file paths resolve against the service working directory. Prefix a colocated file with {ServiceBinaryDirectory}
+    and place that token in a single-quoted YAML scalar.'
+  - 'MetricConfig compatibility: For multiple GPU families:'
+  - 'MetricConfig compatibility: file: /etc/nvidia-nsight-perf/metric_configs/gb20x.yaml'
+  - 'MetricConfig compatibility: setSpecifier: Default'
+  - 'MetricConfig compatibility: file: /etc/nvidia-nsight-perf/metric_configs/gb10x.yaml'
+  - 'MetricConfig compatibility: file: /etc/nvidia-nsight-perf/metric_configs/generic.yaml'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nsight-perf-daemon/blob/main/README.md
+  path: README.md
+  blob_sha: b5b0aa302c761ecb088235607ac863c121a788da
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 18202
+- type: Git tree
+  status: captured
+  sha: 9816bd3ec092dcb2b5678f5a38b3727cd39a4586
+  truncated: false
+- type: source_file
+  path: scripts/install_nvidia_nsight_perf.sh
+  blob_sha: 2ab0cf834e13f5a2edbfec79e2177389ca588415
+  retrieved: true

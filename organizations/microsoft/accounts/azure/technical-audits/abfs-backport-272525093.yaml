@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:05:35+00:00'
+evidence_fingerprint: d07eb672ef7a76f7c7727864e69653a89bfc21def22f4e67e43921cf69611ee4
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/abfs-backport
+  repository_id: 272525093
+  url: https://github.com/Azure/abfs-backport
+  description: This project will provide a bash script and the backported jar. The bash script will patch the cluster
+    with the backported hadoop-azure jar.
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-04-29T19:24:41Z'
+  stars: 3
+  readme_url: https://github.com/Azure/abfs-backport/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d63ba29b67363d7d8672e72f8ec9eb13e8198d3b
+  manifest_paths: []
+  source_files_inspected:
+  - patch-cluster-node.sh
+  repository_tree:
+    status: captured
+    sha: 83fef27703c41f62348dd7a7b41a6d4acfe32737
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The ABFS driver allows **Hadoop** clusters and those frameworks that utilize the **Hadoop FileSystem**
+    to connect to their data that is stored in Azure Data Lake Storage Gen2 (ADLS). This driver has been committed
+    into the Apache code repository since version 3.1.
+  why_used: This project will provide a bash script and the backported jar. The bash script will patch the cluster
+    with the backported hadoop-azure jar.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: patch-cluster-node.sh'
+  setup_and_usage:
+  - 'Usage: patch-cluster-node.sh [-a] [-u HDFS_USER] [-t TARGET_VERSION] [-p DIRECTORY_PREFIX] [-P HDFS_DIRECTORY_PREFIX]
+    [-R ROLLBACK_VERSION] [-?]'
+  - 'Usage: -a Update HDFS contents. This switch should only be specified for ONE node in a cluster patch.'
+  - 'Usage: -u HDFS_USER Specifies the user name with superuser privileges on HDFS. Applicable only if the -a switch
+    is specified. The default value is hdfs.'
+  - 'Usage: -p DIRECTORY_PREFIX Specifies a prefix that is specific to the Hadoop distro & version to search for
+    files to patch. The default value is /'
+  - 'Usage: -P HDFS_DIRECTORY_PREFIX Specifies a prefix that is specific to the Hadoop distro & version to search
+    on HDFS for files to patch. The default value is /'
+  - 'Usage: -R ROLLBACK_VERSION Rollback installation. Restores previously backed up versions of hadoop-azure jar
+    file. Rollback for HDFS should follow same model as deployment. Specify the backup version for the rollback.
+    Ex: Specify 2020-06-07-10-10-10 for the backup file named hadoop-azure.*.jar.original_2020-06-07-10-10-10'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/abfs-backport/blob/master/README.md
+  path: README.md
+  blob_sha: d63ba29b67363d7d8672e72f8ec9eb13e8198d3b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 14877
+- type: Git tree
+  status: captured
+  sha: 83fef27703c41f62348dd7a7b41a6d4acfe32737
+  truncated: false
+- type: source_file
+  path: patch-cluster-node.sh
+  blob_sha: cdeaf2442e5c16fad51bc5444456987cbd613e97
+  retrieved: true

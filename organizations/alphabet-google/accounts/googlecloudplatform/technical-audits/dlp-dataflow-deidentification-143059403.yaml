@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:13:00+00:00'
+evidence_fingerprint: 105153193d71ac57faebf1982966ec895b78027c00d642cb702798f6a46f5904
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/dlp-dataflow-deidentification
+  repository_id: 143059403
+  url: https://github.com/GoogleCloudPlatform/dlp-dataflow-deidentification
+  description: Multi Cloud Data Tokenization Solution By Using Dataflow and Cloud DLP
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-08-13T18:35:34Z'
+  stars: 99
+  readme_url: https://github.com/GoogleCloudPlatform/dlp-dataflow-deidentification/blob/master/README.md
+  readme_path: README.md
+  readme_sha: abb69f1b42ff2fbfd5aa439d456ce18493ed9b7e
+  manifest_paths:
+  - build.gradle
+  source_files_inspected:
+  - src/main/java/com/google/swarm/tokenization/avro/AvroColumnNamesDoFn.java
+  - src/main/java/com/google/swarm/tokenization/avro/AvroReaderSplittableDoFn.java
+  - src/main/java/com/google/swarm/tokenization/avro/AvroUtil.java
+  - src/main/java/com/google/swarm/tokenization/avro/ConvertAvroRecordToDlpRowDoFn.java
+  repository_tree:
+    status: captured
+    sha: 0d9660d339ca2b32a9ca2671dc56d6c613d1c6a7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> This repo contains a reference implementation for an end-to-end data tokenization solution. This solution
+    does the following:'
+  why_used: Multi Cloud Data Tokenization Solution By Using Dataflow and Cloud DLP
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/google/swarm/tokenization/avro/AvroColumnNamesDoFn.java,
+    src/main/java/com/google/swarm/tokenization/avro/AvroReaderSplittableDoFn.java, src/main/java/com/google/swarm/tokenization/avro/AvroUtil.java,
+    src/main/java/com/google/swarm/tokenization/avro/ConvertAvroRecordToDlpRowDoFn.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/dlp-dataflow-deidentification/blob/master/README.md
+  path: README.md
+  blob_sha: abb69f1b42ff2fbfd5aa439d456ce18493ed9b7e
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 63207b5d36339093ec9da3075ce40e781fef0c6c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 306135
+    Shell: 17142
+    Python: 817
+- type: Git tree
+  status: captured
+  sha: 0d9660d339ca2b32a9ca2671dc56d6c613d1c6a7
+  truncated: false
+- type: source_file
+  path: src/main/java/com/google/swarm/tokenization/avro/AvroColumnNamesDoFn.java
+  blob_sha: f0493d9b4b5e8e0990dc2d297e29695a17cf7be0
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/swarm/tokenization/avro/AvroReaderSplittableDoFn.java
+  blob_sha: 5fb5a21b8268ad0c4d8c9ad877492539f04a4922
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/swarm/tokenization/avro/AvroUtil.java
+  blob_sha: d2e202dbdfdf73972ca2fd1895b837dff8e6e54a
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/swarm/tokenization/avro/ConvertAvroRecordToDlpRowDoFn.java
+  blob_sha: 5db1cddbe5e4236ee6c6a118472a559bfaed08b6
+  retrieved: true

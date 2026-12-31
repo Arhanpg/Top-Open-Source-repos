@@ -1,0 +1,145 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:06:24+00:00'
+evidence_fingerprint: 1cd6ace2f21ab03df8d41b46f31d150c0b706d8ac5177dbbcb56e18d3cdb2220
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/distributed-load-testing-using-kubernetes
+  repository_id: 37495569
+  url: https://github.com/GoogleCloudPlatform/distributed-load-testing-using-kubernetes
+  description: Distributed load testing using Kubernetes on Google Container Engine
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-02T20:44:33Z'
+  stars: 445
+  readme_url: https://github.com/GoogleCloudPlatform/distributed-load-testing-using-kubernetes/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 541bed4551be214c17fea217c0a70c61b55c8a41
+  manifest_paths:
+  - Dockerfile
+  - docker-image/Dockerfile
+  - sample-webapp/requirements.txt
+  - docker-image/locust-tasks/requirements.txt
+  source_files_inspected:
+  - sample-webapp/main.py
+  - docker-image/locust-tasks/run.sh
+  - docker-image/locust-tasks/tasks.py
+  - scripts/start-proxy.sh
+  repository_tree:
+    status: captured
+    sha: 923653eba436691f64f2b588ca44d4edc26d8bce
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the archived sample code for the Distributed load testing using Google Kubernetes Engine tutorial,
+    which is now obsolete.
+  why_used: Distributed load testing using Kubernetes on Google Container Engine
+  core_features: []
+  technology_stack:
+    languages:
+    - Smarty
+    - Python
+    - Shell
+    - Dockerfile
+    - Groovy
+    frameworks_and_libraries: []
+    dependencies:
+    - Brotli
+    - ConfigArgParse
+    - Flask
+    - Flask-BasicAuth
+    - Flask-Cors
+    - Jinja2
+    - MarkupSafe
+    - Werkzeug
+    - certifi
+    - chardet
+    - charset-normalizer
+    - click
+    - gevent
+    - geventhttpclient
+    - greenlet
+    - idna
+    - importlib-metadata
+    - itsdangerous
+    - locust
+    - msgpack
+    - msgpack-python
+    - psutil
+    - pyzmq
+    - requests
+    - roundrobin
+    - six
+    - typing_extensions
+    - urllib3
+    - zipp
+    - zope.event
+    - zope.interface
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: sample-webapp/main.py,
+    docker-image/locust-tasks/run.sh, docker-image/locust-tasks/tasks.py, scripts/start-proxy.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/distributed-load-testing-using-kubernetes/blob/master/README.md
+  path: README.md
+  blob_sha: 541bed4551be214c17fea217c0a70c61b55c8a41
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: beaf1cdd227021afe2310aaad3e07a8f1c5d3b0c
+  retrieved: true
+- type: manifest
+  path: docker-image/Dockerfile
+  blob_sha: 0f0ff2c79593704c45a8d20a6ee54acf3108ee87
+  retrieved: true
+- type: manifest
+  path: sample-webapp/requirements.txt
+  blob_sha: 90d10ebc3c867b148a47fd910bfd6478f7a2c091
+  retrieved: true
+- type: manifest
+  path: docker-image/locust-tasks/requirements.txt
+  blob_sha: 1fa8603b1dcff934f6f6443fa17a3ea41dff812a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Smarty: 3976
+    Python: 3032
+    Shell: 2259
+    Dockerfile: 1328
+    Groovy: 146
+- type: Git tree
+  status: captured
+  sha: 923653eba436691f64f2b588ca44d4edc26d8bce
+  truncated: false
+- type: source_file
+  path: sample-webapp/main.py
+  blob_sha: 2040de7ac3fe7c433ce2c1bad29baa836689f4a9
+  retrieved: true
+- type: source_file
+  path: docker-image/locust-tasks/run.sh
+  blob_sha: 4f909ed33b6e1fd68204c9d5258f900371e2d528
+  retrieved: true
+- type: source_file
+  path: docker-image/locust-tasks/tasks.py
+  blob_sha: 4e6d6eac65ada60be5578d89e5accd76b73c1057
+  retrieved: true
+- type: source_file
+  path: scripts/start-proxy.sh
+  blob_sha: 8cc808f59bb446208998e43bc7ca52432265d835
+  retrieved: true

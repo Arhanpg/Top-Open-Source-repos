@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:19:46+00:00'
+evidence_fingerprint: 2b6a898eb090760c2af4a1d941b0bde897db55a8876e6c6426f06307d6de2b8a
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/aci-deploy
+  repository_id: 236430067
+  url: https://github.com/Azure/aci-deploy
+  description: Enable GitHub developers to deploy to Azure Container Instances using GitHub Actions
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-04-25T13:02:40Z'
+  stars: 70
+  readme_url: https://github.com/Azure/aci-deploy/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 5c48b5d27b45765880bf3234a5a5cd10d895d23f
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - lib/main.js
+  - lib/taskparameters.js
+  - src/main.ts
+  - src/taskparameters.ts
+  repository_tree:
+    status: captured
+    sha: 0811d112d75155c65543509f2e243f7af7abfa33
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: GitHub Actions gives you the flexibility to build an automated software development lifecycle workflow.
+  why_used: Enable GitHub developers to deploy to Azure Container Instances using GitHub Actions
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@actions/core'
+    - '@azure/arm-containerinstance'
+    - '@types/node'
+    - '@types/q'
+    - azure-actions-webclient
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/main.js, lib/taskparameters.js,
+    src/main.ts, src/taskparameters.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/aci-deploy/blob/master/README.md
+  path: README.md
+  blob_sha: 5c48b5d27b45765880bf3234a5a5cd10d895d23f
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: e26ba4e05ce6ef777ff9326c2574377c08e9f331
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 18424
+    JavaScript: 17472
+- type: Git tree
+  status: captured
+  sha: 0811d112d75155c65543509f2e243f7af7abfa33
+  truncated: false
+- type: source_file
+  path: lib/main.js
+  blob_sha: ebaff9d02830259ceb371d3966d185ef0d5eba5f
+  retrieved: true
+- type: source_file
+  path: lib/taskparameters.js
+  blob_sha: 34a6fa30b59c5186b39f035277b8207635011101
+  retrieved: true
+- type: source_file
+  path: src/main.ts
+  blob_sha: d75485d1df33dbb1fe71a279621f25fabb078d34
+  retrieved: true
+- type: source_file
+  path: src/taskparameters.ts
+  blob_sha: 6568aef72d32018bd3c8afae7dc1af43a5308449
+  retrieved: true

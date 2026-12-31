@@ -1,0 +1,233 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:13:24+00:00'
+evidence_fingerprint: e37bcd7b7fb1cf162c323bccb27eaf1218a461b8ab20c159442be7b69fac7093
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/data-compare-tool
+  repository_id: 442316143
+  url: https://github.com/awslabs/data-compare-tool
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-24T04:11:56Z'
+  stars: 15
+  readme_url: https://github.com/awslabs/data-compare-tool/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7a86fcad8c2871e4964f5012da7f6a9cf3db53e4
+  manifest_paths:
+  - pom.xml
+  - app/package.json
+  - cdk/package.json
+  - frontend/node/yarn/dist/package.json
+  source_files_inspected:
+  - src/main/java/com/datavalidationtool/Application.java
+  - app/src/App.tsx
+  - app/src/components/authComponents.tsx
+  - app/src/components/Container.jsx
+  repository_tree:
+    status: captured
+    sha: 2b19a8ba4561e074bd9eae1dcb9dec59cc27c992
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Table of Contents
+  why_used: Table of Contents
+  core_features:
+  - name: Validation for all tables in a schema or specific tables in a schema.
+    description: Validation for all tables in a schema or specific tables in a schema.
+    evidence:
+    - README.md#Features of Tool
+  - name: Validation for multiple schemas.
+    description: Validation for multiple schemas.
+    evidence:
+    - README.md#Features of Tool
+  - name: Ignore columns in a table from comparison.
+    description: Ignore columns in a table from comparison.
+    evidence:
+    - README.md#Features of Tool
+  - name: Ability to provide chunk size for comparison in a table. Will fetch that many rows from a table.
+    description: Ability to provide chunk size for comparison in a table. Will fetch that many rows from a table.
+    evidence:
+    - README.md#Features of Tool
+  - name: Ability to execute chunks in parallel.
+    description: Ability to execute chunks in parallel.
+    evidence:
+    - README.md#Features of Tool
+  - name: Ability to validate incremental data.
+    description: Ability to validate incremental data.
+    evidence:
+    - README.md#Features of Tool
+  - name: Option to get detail report for mismatch data.
+    description: Option to get detail report for mismatch data.
+    evidence:
+    - README.md#Features of Tool
+  - name: Compare partial data using SQL Filter.
+    description: Compare partial data using SQL Filter.
+    evidence:
+    - README.md#Features of Tool
+  - name: Compares Clob and Blob data types also.
+    description: Compares Clob and Blob data types also.
+    evidence:
+    - README.md#Features of Tool
+  - name: Supports Secrets in AWS Secret Manager to manage the database credentials and server details.
+    description: Supports Secrets in AWS Secret Manager to manage the database credentials and server details.
+    evidence:
+    - README.md#Features of Tool
+  - name: Option to provide unique columns for a table, if there is no primary key.
+    description: Option to provide unique columns for a table, if there is no primary key.
+    evidence:
+    - README.md#Features of Tool
+  - name: Ability to schedule validations.
+    description: Ability to schedule validations.
+    evidence:
+    - README.md#Features of Tool
+  - name: Ability to schedule incremental validations.
+    description: Ability to schedule incremental validations.
+    evidence:
+    - README.md#Features of Tool
+  - name: Ability to remediate mismatched data.
+    description: Ability to remediate mismatched data.
+    evidence:
+    - README.md#Features of Tool
+  - name: Option to view last run/validation details.
+    description: Option to view last run/validation details.
+    evidence:
+    - README.md#Features of Tool
+  technology_stack:
+    languages:
+    - JavaScript
+    - Java
+    - TypeScript
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@emotion/react'
+    - '@emotion/styled'
+    - '@mui/icons-material'
+    - '@mui/material'
+    - '@mui/x-data-grid'
+    - '@mui/x-data-grid-generator'
+    - '@types/jest'
+    - '@types/material-ui'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/react-router-dom'
+    - '@types/yup'
+    - amazon-cognito-identity-js
+    - aws-cdk
+    - aws-cdk-lib
+    - aws-java-sdk-core
+    - aws-java-sdk-secretsmanager
+    - aws-sdk
+    - axios
+    - classnames
+    - commons-collections4
+    - commons-lang3
+    - constructs
+    - data-validation-tool
+    - frontend-maven-plugin
+    - jest
+    - jsoup
+    - lombok
+    - maven-resources-plugin
+    - nth-check
+    - poi
+    - poi-ooxml
+    - poi-ooxml-schemas
+    - postgresql
+    - react
+    - react-burger-menu
+    - react-datepicker
+    - react-datetime-picker
+    - react-dom
+    - react-router-dom
+    - react-scripts
+    - react-select
+    - slf4j-api
+    - source-map-support
+    - spring-boot-maven-plugin
+    - spring-boot-starter-data-jdbc
+    - spring-boot-starter-parent
+    - spring-boot-starter-web
+    - springfox-swagger-ui
+    - springfox-swagger2
+    - styled-components
+    - ts-jest
+    - ts-node
+    - typescript
+    - web-vitals
+    - xmlbeans
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/datavalidationtool/Application.java,
+    app/src/App.tsx, app/src/components/authComponents.tsx, app/src/components/Container.jsx'
+  setup_and_usage: []
+  limitations:
+  - 'Limitations: - Random or Sample data validation.'
+  - 'Limitations: - Unable to check the progress percentage of comparison.'
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/data-compare-tool/blob/main/README.md
+  path: README.md
+  blob_sha: 7a86fcad8c2871e4964f5012da7f6a9cf3db53e4
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: f42d4fc37a10a84664f2acb2b1f2f245842b4f5e
+  retrieved: true
+- type: manifest
+  path: app/package.json
+  blob_sha: aeea8ac914ab093766c7686f348006f524d0b6e2
+  retrieved: true
+- type: manifest
+  path: cdk/package.json
+  blob_sha: ef5d5a93b01bba050f3fd460c4e6b99a430534f3
+  retrieved: true
+- type: manifest
+  path: frontend/node/yarn/dist/package.json
+  blob_sha: a94b5e293e371c6e39cc665d5819a10fe9b9835b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 206484
+    Java: 173164
+    TypeScript: 47284
+    CSS: 11229
+    HTML: 1745
+- type: Git tree
+  status: captured
+  sha: 2b19a8ba4561e074bd9eae1dcb9dec59cc27c992
+  truncated: false
+- type: source_file
+  path: src/main/java/com/datavalidationtool/Application.java
+  blob_sha: 9004d995e7c5d96fc208b2a8bdc7b790a0c28313
+  retrieved: true
+- type: source_file
+  path: app/src/App.tsx
+  blob_sha: 39b40a75a902ee614b9eea0fa9fcc509a31c962f
+  retrieved: true
+- type: source_file
+  path: app/src/components/authComponents.tsx
+  blob_sha: 0ca33e3014b202ee74e687477e77b1ddbd84a86e
+  retrieved: true
+- type: source_file
+  path: app/src/components/Container.jsx
+  blob_sha: 63101a96960e37c6064134ce1cd623962830262d
+  retrieved: true

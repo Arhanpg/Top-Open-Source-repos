@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:01:48+00:00'
+evidence_fingerprint: fa447a078e4b9c6c8e9d8c399c3eff1c0667ade390dfd1e81b20b1309b7d8b7c
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Build26-LAB511-create-advanced-postgres-powered-agentic-apps-with-azure-horizondb
+  repository_id: 1199706018
+  url: https://github.com/microsoft/Build26-LAB511-create-advanced-postgres-powered-agentic-apps-with-azure-horizondb
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-02T19:01:55Z'
+  stars: 4
+  readme_url: https://github.com/microsoft/Build26-LAB511-create-advanced-postgres-powered-agentic-apps-with-azure-horizondb/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a0f00b92e6623e66d814862aae86987c08c6a8ed
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - Scripts/azd/postprovision.sh
+  repository_tree:
+    status: captured
+    sha: e97b0c78c612649dea29c7519c71329ae7d998a0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This Microsoft Build 2026 lab walks you through building an **agentic legal research application** end
+    to end, powered by a single **Azure HorizonDB** (Postgres) instance acting as your relational store, full-text
+    search engine, vector database, graph database, **and** long-term memory store for the agent.
+  why_used: This Microsoft Build 2026 lab walks you through building an **agentic legal research application** end
+    to end, powered by a single **Azure HorizonDB** (Postgres) instance acting as your relational store, full-text
+    search engine, vector database, graph database, **and** long-term memory store for the agent.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - PowerShell
+    - Bicep
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - agent-framework
+    - gradio
+    - ipywidgets
+    - jupyter
+    - nest_asyncio
+    - openai
+    - psycopg
+    - pydantic
+    - python-dotenv
+    - requests
+    - uvicorn
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Scripts/azd/postprovision.sh'
+  setup_and_usage:
+  - 'Getting Started: 1. Open Code/1-data-setup.ipynb in VS Code and work through every cell top to bottom. Each
+    cell pairs a 🧠 Technical Background Notes block with a 📝 Tasks checklist so you always know what to look at.'
+  - 'Getting Started: 1. Once Notebook 1 finishes successfully, open Code/2-app-development.ipynb and do the same.'
+  - 'Getting Started: 1. In Part 3.9, running the final cell launches the Gradio UI on http://localhost:7860. Open
+    it in a browser and chat with your finished agent.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Build26-LAB511-create-advanced-postgres-powered-agentic-apps-with-azure-horizondb/blob/main/README.md
+  path: README.md
+  blob_sha: a0f00b92e6623e66d814862aae86987c08c6a8ed
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 6dfa395b4e7bdaae20f61a99991734bbcc3407a7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 2651149
+    PowerShell: 43385
+    Bicep: 8008
+    Shell: 1950
+- type: Git tree
+  status: captured
+  sha: e97b0c78c612649dea29c7519c71329ae7d998a0
+  truncated: false
+- type: source_file
+  path: Scripts/azd/postprovision.sh
+  blob_sha: a9135140053b6a357329f039fe41e555014e0949
+  retrieved: true

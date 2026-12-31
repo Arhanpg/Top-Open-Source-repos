@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-26T19:20:27+00:00
+- Generated: 2026-12-31T21:10:28+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: Dockerfile, go.mod, Makefile
 - Sampled source files: cmd/gateway/main.go, hack/build-gateway.sh, hack/connectivity-conformance.sh, hack/generate-attribution.sh
 - Git tree state: captured
-- Evidence fingerprint: 869c16b3643c951b96616cc1831666d75f399c83c453339604158282c2a510a7
+- Evidence fingerprint: 1fc3550fe09c8f65713d63ceb986579194e2f2d140cb0fe61d4d28ad163c14c1
 
 ## Unverified / unknown
 

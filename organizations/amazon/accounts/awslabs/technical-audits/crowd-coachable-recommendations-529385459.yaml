@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:02:48+00:00'
+evidence_fingerprint: 0c009881952f319b31874f574d1afc09b2b37b0042ef9ad3421d0b7abcbe9732
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/crowd-coachable-recommendations
+  repository_id: 529385459
+  url: https://github.com/awslabs/crowd-coachable-recommendations
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-29T01:38:40Z'
+  stars: 7
+  readme_url: https://github.com/awslabs/crowd-coachable-recommendations/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d23704f62fa8b4d707e75e67c1cbc754fd99100b
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - src/ccrec/__init__.py
+  - src/ccrec/env/__init__.py
+  - src/ccrec/env/base.py
+  - src/ccrec/env/dawid_skene_em.py
+  repository_tree:
+    status: captured
+    sha: 87840ae065e2000d9c67d11adb2881b43567f88d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '@inproceedings{chen2023active, author = {Chen, Zhuotong and Ma, Yifei and Kveton, Branislav and Deoras,
+    Anoop}, title = {Active Learning with Crowd Sourcing Improves Information Retrieval}, year = {2023}, maintitle
+    = {International Conference on Machine Learning}, booktitle = {Workshop on Interactive Learning with Implicit
+    Human Feedback} }'
+  why_used: '@inproceedings{chen2023active, author = {Chen, Zhuotong and Ma, Yifei and Kveton, Branislav and Deoras,
+    Anoop}, title = {Active Learning with Crowd Sourcing Improves Information Retrieval}, year = {2023}, maintitle
+    = {International Conference on Machine Learning}, booktitle = {Workshop on Interactive Learning with Implicit
+    Human Feedback} }'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - HTML
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/ccrec/__init__.py,
+    src/ccrec/env/__init__.py, src/ccrec/env/base.py, src/ccrec/env/dawid_skene_em.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/crowd-coachable-recommendations/blob/main/README.md
+  path: README.md
+  blob_sha: d23704f62fa8b4d707e75e67c1cbc754fd99100b
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 17c910440d66427049eda47ddb9fc79ffc5d150d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 148777
+    Jupyter Notebook: 111836
+    HTML: 11057
+    Shell: 344
+- type: Git tree
+  status: captured
+  sha: 87840ae065e2000d9c67d11adb2881b43567f88d
+  truncated: false
+- type: source_file
+  path: src/ccrec/__init__.py
+  blob_sha: 500c7830183a16eceb23c34801181922b4344c03
+  retrieved: true
+- type: source_file
+  path: src/ccrec/env/__init__.py
+  blob_sha: 5686e965d63ea9172d7490ac33c9fc19e64e231f
+  retrieved: true
+- type: source_file
+  path: src/ccrec/env/base.py
+  blob_sha: 89ad945c78a7f9b0823ebfab8dda7fe8620b86aa
+  retrieved: true
+- type: source_file
+  path: src/ccrec/env/dawid_skene_em.py
+  blob_sha: d922d37cf7737cd73c6fa1e862b2756a1a04b979
+  retrieved: true

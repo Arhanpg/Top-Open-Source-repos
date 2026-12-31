@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-31T10:06:33+00:00
+Updated: 2026-12-31T21:27:43+00:00
 
 ## Status counts
 
-- evidence_only: 674
+- evidence_only: 695
 
 ## Repository dossiers
 
@@ -603,6 +603,27 @@ Updated: 2026-12-31T10:06:33+00:00
 | amazon-elasticache-for-redis-workshop-546988752 | evidence_only | [amazon-elasticache-for-redis-workshop-546988752.md](amazon-elasticache-for-redis-workshop-546988752.md) | [amazon-elasticache-for-redis-workshop-546988752.yaml](amazon-elasticache-for-redis-workshop-546988752.yaml) |
 | amazon-elasticache-redis-and-memcached-java-client-examples-361086229 | evidence_only | [amazon-elasticache-redis-and-memcached-java-client-examples-361086229.md](amazon-elasticache-redis-and-memcached-java-client-examples-361086229.md) | [amazon-elasticache-redis-and-memcached-java-client-examples-361086229.yaml](amazon-elasticache-redis-and-memcached-java-client-examples-361086229.yaml) |
 | amazon-elasticache-redis-auto-scaling-438247208 | evidence_only | [amazon-elasticache-redis-auto-scaling-438247208.md](amazon-elasticache-redis-auto-scaling-438247208.md) | [amazon-elasticache-redis-auto-scaling-438247208.yaml](amazon-elasticache-redis-auto-scaling-438247208.yaml) |
+| amazon-elasticache-samples-198880362 | evidence_only | [amazon-elasticache-samples-198880362.md](amazon-elasticache-samples-198880362.md) | [amazon-elasticache-samples-198880362.yaml](amazon-elasticache-samples-198880362.yaml) |
+| amazon-elasticsearch-intro-workshop-243842543 | evidence_only | [amazon-elasticsearch-intro-workshop-243842543.md](amazon-elasticsearch-intro-workshop-243842543.md) | [amazon-elasticsearch-intro-workshop-243842543.yaml](amazon-elasticsearch-intro-workshop-243842543.yaml) |
+| amazon-elasticsearch-kibana-proxy-303975982 | evidence_only | [amazon-elasticsearch-kibana-proxy-303975982.md](amazon-elasticsearch-kibana-proxy-303975982.md) | [amazon-elasticsearch-kibana-proxy-303975982.yaml](amazon-elasticsearch-kibana-proxy-303975982.yaml) |
+| amazon-elasticsearch-lambda-samples-41927791 | evidence_only | [amazon-elasticsearch-lambda-samples-41927791.md](amazon-elasticsearch-lambda-samples-41927791.md) | [amazon-elasticsearch-lambda-samples-41927791.yaml](amazon-elasticsearch-lambda-samples-41927791.yaml) |
+| amazon-elasticsearch-service-with-authentication-129315121 | evidence_only | [amazon-elasticsearch-service-with-authentication-129315121.md](amazon-elasticsearch-service-with-authentication-129315121.md) | [amazon-elasticsearch-service-with-authentication-129315121.yaml](amazon-elasticsearch-service-with-authentication-129315121.yaml) |
+| amazon-elasticsearch-service-with-cognito-232879061 | evidence_only | [amazon-elasticsearch-service-with-cognito-232879061.md](amazon-elasticsearch-service-with-cognito-232879061.md) | [amazon-elasticsearch-service-with-cognito-232879061.yaml](amazon-elasticsearch-service-with-cognito-232879061.yaml) |
+| amazon-emr-on-eks-emr-studio-344515710 | evidence_only | [amazon-emr-on-eks-emr-studio-344515710.md](amazon-emr-on-eks-emr-studio-344515710.md) | [amazon-emr-on-eks-emr-studio-344515710.yaml](amazon-emr-on-eks-emr-studio-344515710.yaml) |
+| amazon-emr-on-eks-scale-test-tool-389715782 | evidence_only | [amazon-emr-on-eks-scale-test-tool-389715782.md](amazon-emr-on-eks-scale-test-tool-389715782.md) | [amazon-emr-on-eks-scale-test-tool-389715782.yaml](amazon-emr-on-eks-scale-test-tool-389715782.yaml) |
+| amazon-emr-on-outposts-blogpost-748089542 | evidence_only | [amazon-emr-on-outposts-blogpost-748089542.md](amazon-emr-on-outposts-blogpost-748089542.md) | [amazon-emr-on-outposts-blogpost-748089542.yaml](amazon-emr-on-outposts-blogpost-748089542.yaml) |
+| amazon-emr-optimize-data-processing-180463807 | evidence_only | [amazon-emr-optimize-data-processing-180463807.md](amazon-emr-optimize-data-processing-180463807.md) | [amazon-emr-optimize-data-processing-180463807.yaml](amazon-emr-optimize-data-processing-180463807.yaml) |
+| amazon-emr-ui-access-via-alb-257803697 | evidence_only | [amazon-emr-ui-access-via-alb-257803697.md](amazon-emr-ui-access-via-alb-257803697.md) | [amazon-emr-ui-access-via-alb-257803697.yaml](amazon-emr-ui-access-via-alb-257803697.yaml) |
+| amazon-emr-with-delta-lake-454607051 | evidence_only | [amazon-emr-with-delta-lake-454607051.md](amazon-emr-with-delta-lake-454607051.md) | [amazon-emr-with-delta-lake-454607051.yaml](amazon-emr-with-delta-lake-454607051.yaml) |
+| amazon-emr-with-juicefs-331818823 | evidence_only | [amazon-emr-with-juicefs-331818823.md](amazon-emr-with-juicefs-331818823.md) | [amazon-emr-with-juicefs-331818823.yaml](amazon-emr-with-juicefs-331818823.yaml) |
+| amazon-emr-yarn-capacity-scheduler-519868076 | evidence_only | [amazon-emr-yarn-capacity-scheduler-519868076.md](amazon-emr-yarn-capacity-scheduler-519868076.md) | [amazon-emr-yarn-capacity-scheduler-519868076.yaml](amazon-emr-yarn-capacity-scheduler-519868076.yaml) |
+| amazon-es-check-cw-alarms-112541416 | evidence_only | [amazon-es-check-cw-alarms-112541416.md](amazon-es-check-cw-alarms-112541416.md) | [amazon-es-check-cw-alarms-112541416.yaml](amazon-es-check-cw-alarms-112541416.yaml) |
+| amazon-es-service-recommended-alarms-334799960 | evidence_only | [amazon-es-service-recommended-alarms-334799960.md](amazon-es-service-recommended-alarms-334799960.md) | [amazon-es-service-recommended-alarms-334799960.yaml](amazon-es-service-recommended-alarms-334799960.yaml) |
+| amazon-eventbridge-cdk-audit-service-sample-321647027 | evidence_only | [amazon-eventbridge-cdk-audit-service-sample-321647027.md](amazon-eventbridge-cdk-audit-service-sample-321647027.md) | [amazon-eventbridge-cdk-audit-service-sample-321647027.yaml](amazon-eventbridge-cdk-audit-service-sample-321647027.yaml) |
+| amazon-eventbridge-for-ecr-api-calls-604416343 | evidence_only | [amazon-eventbridge-for-ecr-api-calls-604416343.md](amazon-eventbridge-for-ecr-api-calls-604416343.md) | [amazon-eventbridge-for-ecr-api-calls-604416343.yaml](amazon-eventbridge-for-ecr-api-calls-604416343.yaml) |
+| amazon-eventbridge-freshdesk-example-342376570 | evidence_only | [amazon-eventbridge-freshdesk-example-342376570.md](amazon-eventbridge-freshdesk-example-342376570.md) | [amazon-eventbridge-freshdesk-example-342376570.yaml](amazon-eventbridge-freshdesk-example-342376570.yaml) |
+| amazon-eventbridge-integration-with-auth0-267304447 | evidence_only | [amazon-eventbridge-integration-with-auth0-267304447.md](amazon-eventbridge-integration-with-auth0-267304447.md) | [amazon-eventbridge-integration-with-auth0-267304447.yaml](amazon-eventbridge-integration-with-auth0-267304447.yaml) |
+| amazon-eventbridge-integration-with-zendesk-267312351 | evidence_only | [amazon-eventbridge-integration-with-zendesk-267312351.md](amazon-eventbridge-integration-with-zendesk-267312351.md) | [amazon-eventbridge-integration-with-zendesk-267312351.yaml](amazon-eventbridge-integration-with-zendesk-267312351.yaml) |
 | amazon-prometheus-bedrock-agent-example-842113150 | evidence_only | [amazon-prometheus-bedrock-agent-example-842113150.md](amazon-prometheus-bedrock-agent-example-842113150.md) | [amazon-prometheus-bedrock-agent-example-842113150.yaml](amazon-prometheus-bedrock-agent-example-842113150.yaml) |
 | amazon-s3-cache-with-amazon-elasticache-redis-175710154 | evidence_only | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.md](amazon-s3-cache-with-amazon-elasticache-redis-175710154.md) | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml](amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml) |
 | amlas-sample-ml-engineering-agent-swarm-1372116853 | evidence_only | [amlas-sample-ml-engineering-agent-swarm-1372116853.md](amlas-sample-ml-engineering-agent-swarm-1372116853.md) | [amlas-sample-ml-engineering-agent-swarm-1372116853.yaml](amlas-sample-ml-engineering-agent-swarm-1372116853.yaml) |

@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:09:28+00:00'
+evidence_fingerprint: 4c25268871b52164cd9ade46731f24b3573faf13bd7b8f8195af97ca00189106
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/damon-tests
+  repository_id: 297704818
+  url: https://github.com/awslabs/damon-tests
+  description: Tests package for correctness verifications and performance evaluations of DAMON (https://damonitor.github.io)
+  default_branch: next
+  license_spdx: GPL-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-09-05T01:45:05Z'
+  stars: 7
+  readme_url: https://github.com/awslabs/damon-tests/blob/next/README.md
+  readme_path: README.md
+  readme_sha: dfe15ebd7461f941b17506e7701e0004edb5e0ff
+  manifest_paths:
+  - corr/tests/Makefile
+  source_files_inspected:
+  - cont/_for_tree_updates.sh
+  - cont/_local_setup.sh
+  - cont/_noti_results.sh
+  - cont/_remote_run_corr.sh
+  repository_tree:
+    status: captured
+    sha: 5d6e76c6f77f031a422aac6c31163012e86505b1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: THIS REPO IS DEPRECATED =======================
+  why_used: Tests package for correctness verifications and performance evaluations of DAMON (https://damonitor.github.io)
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - C
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cont/_for_tree_updates.sh,
+    cont/_local_setup.sh, cont/_noti_results.sh, cont/_remote_run_corr.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/damon-tests/blob/next/README.md
+  path: README.md
+  blob_sha: dfe15ebd7461f941b17506e7701e0004edb5e0ff
+  retrieved: true
+- type: manifest
+  path: corr/tests/Makefile
+  blob_sha: e9ce8fe55a6d33131366480948fc581270770a5a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 72917
+    C: 3548
+    Makefile: 709
+- type: Git tree
+  status: captured
+  sha: 5d6e76c6f77f031a422aac6c31163012e86505b1
+  truncated: false
+- type: source_file
+  path: cont/_for_tree_updates.sh
+  blob_sha: ac0b7dcd197542147fbed7425bff70c1f5360084
+  retrieved: true
+- type: source_file
+  path: cont/_local_setup.sh
+  blob_sha: 1f46b64e734ea56107ec46b4d835dce232224f7c
+  retrieved: true
+- type: source_file
+  path: cont/_noti_results.sh
+  blob_sha: 558e00c9e38cb9ab7ecbc89a86c56a1369797540
+  retrieved: true
+- type: source_file
+  path: cont/_remote_run_corr.sh
+  blob_sha: e289060a650e839652ca632ada396b6213fa7afe
+  retrieved: true

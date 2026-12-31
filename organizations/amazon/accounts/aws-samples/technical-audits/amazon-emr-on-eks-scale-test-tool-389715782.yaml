@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:10:36+00:00'
+evidence_fingerprint: 5f530b0fc92b0a2480fd02d2a9b68194d1157420fcdc3577b1111ecca79c1f5f
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-emr-on-eks-scale-test-tool
+  repository_id: 389715782
+  url: https://github.com/aws-samples/amazon-emr-on-eks-scale-test-tool
+  description: EMR on EKS - Scale testing tool
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-08-23T16:54:34Z'
+  stars: 5
+  readme_url: https://github.com/aws-samples/amazon-emr-on-eks-scale-test-tool/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1f28ca2acf821545f6cbe27dba208b58cb26e435
+  manifest_paths: []
+  source_files_inspected:
+  - scale_test_tool/__init__.py
+  - scale_test_tool/config/boto_client_config.py
+  - scale_test_tool/config/eks_cluster_config.py
+  repository_tree:
+    status: captured
+    sha: 3b786291bbc21fd8d595d44102cef6b3cf5c9982
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon EMR on EKS Scale Test tool allows users to submit sample/custom Spark jobs at scale to an EMR
+    on EKS Virtual Cluster. Users can customize the job and the job submission rate. The tool summarizes the results
+    of the scale test in a CSV file containing information about every job submitted during test execution.
+  why_used: EMR on EKS - Scale testing tool
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scale_test_tool/__init__.py,
+    scale_test_tool/config/__init__.py, scale_test_tool/config/boto_client_config.py, scale_test_tool/config/eks_cluster_config.py'
+  setup_and_usage:
+  - 'Run the installation script.: 1. Change variable CLUSTER_NAME to the Scale test EKS cluster in the installation.sh
+    file.'
+  - 'Run the installation script.: 1. Run the installation script'
+  - 'Run the installation script.: - chmod +x installation.sh (Make the script executable)'
+  - 'Run the installation script.: - ./installation.sh (Run the installation script)'
+  - 'Run the installation script.: **Note: This script needs to be run only once before running the scale test to
+    install all the pre-requisite tools required to run the'
+  - 'Run the installation script.: **This script will download and install the following things:**'
+  - 'Run the installation script.: 1. Install python3. This is pre-installed in cloud9 environment'
+  - 'Run the installation script.: 1. Install boto3 client. This is pre-installed in cloud9 environment'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-emr-on-eks-scale-test-tool/blob/main/README.md
+  path: README.md
+  blob_sha: 1f28ca2acf821545f6cbe27dba208b58cb26e435
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 17162
+    Shell: 12507
+- type: Git tree
+  status: captured
+  sha: 3b786291bbc21fd8d595d44102cef6b3cf5c9982
+  truncated: false
+- type: source_file
+  path: scale_test_tool/__init__.py
+  blob_sha: a51df947b1d3aa031abec02d56d3bc85138952c7
+  retrieved: true
+- type: source_file
+  path: scale_test_tool/config/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: scale_test_tool/config/boto_client_config.py
+  blob_sha: b2df8ed26d7128426266627701eca3497df5ff5a
+  retrieved: true
+- type: source_file
+  path: scale_test_tool/config/eks_cluster_config.py
+  blob_sha: aae31b7957e283f35f76815b902011f4bf22523c
+  retrieved: true

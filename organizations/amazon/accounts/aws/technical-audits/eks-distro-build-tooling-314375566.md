@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-26T19:16:52+00:00
+- Generated: 2026-12-31T21:06:33+00:00
 
 ## Project purpose
 
@@ -54,7 +54,7 @@ No setup information established.
 - Manifests: Makefile, builder-base/Dockerfile, builder-base/Makefile, eks-distro-base/Makefile, generate-attribution/package.json, helm-charts/Makefile
 - Sampled source files: tools/eksDistroBuildToolingOpsTools/cmd/consumerUpdater/main.go, tools/eksDistroBuildToolingOpsTools/cmd/eksDistroOpsProwPlugin/main.go, tools/minimalImageBuildTool/cmd/main.go, eks-distro-base/iptables-wrappers/main.go
 - Git tree state: captured
-- Evidence fingerprint: 3614518adb7f81ed5f69d729421150604e9668fac0d9a1cf8fcf2d1c2528f272
+- Evidence fingerprint: 63cb1940acfe7ccebd230191610c9e43f70b62fae5a3445ca391f4b960dbd748
 
 ## Unverified / unknown
 

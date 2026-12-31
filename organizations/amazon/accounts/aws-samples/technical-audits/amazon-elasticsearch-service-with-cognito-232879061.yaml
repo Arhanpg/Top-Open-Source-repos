@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:08:00+00:00'
+evidence_fingerprint: fd79816b8bbf908cc374e175546e622bda2699f4c4dcb68406bd6a72e5cd1d69
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-elasticsearch-service-with-cognito
+  repository_id: 232879061
+  url: https://github.com/aws-samples/amazon-elasticsearch-service-with-cognito
+  description: Launch Amazon Elasticsearch Service with Amazon Cognito User Pools.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-26T06:28:40Z'
+  stars: 55
+  readme_url: https://github.com/aws-samples/amazon-elasticsearch-service-with-cognito/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b692a203186cdde4cbeb68abdd2db1d3f647fc38
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - lib/search-stack.ts
+  - bin/search.ts
+  - functions/es-requests/es-requests.js
+  repository_tree:
+    status: captured
+    sha: a3ccb55ef9670489e75119d8ead4b5af0e719e11
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: To get started with Amazon Elasticsearch Service (Amazon ES), you must have a concept for authentication
+    and authorization for your search cluster. In addition to an IP-based access policy or a proxy server to protect
+    your search cluster, you can leverage AWS Identity and Access Management (IAM) with Amazon Cognito User Pools
+    to authenticate and authorize users. You can configure this using the AWS Management Console or the AWS Command
+    Line Interface (AWS CLI). More information on configuration can be found in the Amazon Cognito Authentication
+    for Kibana documentation.
+  why_used: Launch Amazon Elasticsearch Service with Amazon Cognito User Pools.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/aws-cloudformation'
+    - '@aws-cdk/aws-cognito'
+    - '@aws-cdk/aws-elasticsearch'
+    - '@aws-cdk/aws-sam'
+    - '@aws-cdk/core'
+    - '@types/node'
+    - '@types/yaml'
+    - aws-cdk
+    - aws-sdk
+    - source-map-support
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/search-stack.ts,
+    bin/search.ts, functions/es-requests/es-requests.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-elasticsearch-service-with-cognito/blob/main/README.md
+  path: README.md
+  blob_sha: b692a203186cdde4cbeb68abdd2db1d3f647fc38
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: aad61cb02f20ae45a44278de397ed5e02baf1a03
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 10618
+    JavaScript: 3828
+    Python: 2701
+    Shell: 627
+- type: Git tree
+  status: captured
+  sha: a3ccb55ef9670489e75119d8ead4b5af0e719e11
+  truncated: false
+- type: source_file
+  path: lib/search-stack.ts
+  blob_sha: cd2f20a0a2f96d4dbc93f20618e41bc580e747ef
+  retrieved: true
+- type: source_file
+  path: bin/search.ts
+  blob_sha: b7f36f5595658b8b04149fe7a112ec9a7354378f
+  retrieved: true
+- type: source_file
+  path: functions/es-requests/es-requests.js
+  blob_sha: ef147f89c84b150c028fd59492ab6862e2589f20
+  retrieved: true

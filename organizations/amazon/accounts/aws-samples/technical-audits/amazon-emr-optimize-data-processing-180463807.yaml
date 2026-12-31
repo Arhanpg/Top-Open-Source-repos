@@ -1,0 +1,137 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:13:16+00:00'
+evidence_fingerprint: 8874bfab11d80dc44785d1b6267cc1cf0601c4bf22e2d777c7d7e568ea17fbb7
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-emr-optimize-data-processing
+  repository_id: 180463807
+  url: https://github.com/aws-samples/amazon-emr-optimize-data-processing
+  description: Optimizing downstream data processing with Amazon Kinesis Data Firehose and Amazon EMR running Apache
+    Spark
+  default_branch: master
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-14T17:49:36Z'
+  stars: 14
+  readme_url: https://github.com/aws-samples/amazon-emr-optimize-data-processing/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 32a710f71fa1e12355e08fe182c648459d9359d4
+  manifest_paths:
+  - pom.xml
+  - kinesis-lambda/pom.xml
+  - sample-kinesis-producer/pom.xml
+  - spark-process/pom.xml
+  source_files_inspected:
+  - sample-kinesis-producer/src/main/java/com/optimize/downstream/entry/Main.java
+  - kinesis-lambda/src/main/java/com/optimize/downstream/additionaldata/AdditionalIOTData.java
+  - kinesis-lambda/src/main/java/com/optimize/downstream/additionaldata/TestAdditonalData.java
+  - kinesis-lambda/src/main/java/com/optimize/downstream/lambda/ProcessKinesisRecords.java
+  repository_tree:
+    status: captured
+    sha: 775e8231b6c8456e45c7f6e34d1e53ea6eba7602
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Optimizing downstream data processing with Amazon Kinesis Data Firehose and Amazon EMR running Apache
+    Spark
+  why_used: Optimizing downstream data processing with Amazon Kinesis Data Firehose and Amazon EMR running Apache
+    Spark
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Scala
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - amazon-kinesis-producer
+    - artifactory-maven-plugin
+    - aws-java-sdk
+    - aws-java-sdk-core
+    - aws-java-sdk-kinesis
+    - aws-lambda-java-core
+    - aws-lambda-java-events
+    - commons-io
+    - commons-lang3
+    - data-processing
+    - datafactory
+    - gson
+    - json
+    - json-simple
+    - kinesis-lambda
+    - maven-assembly-plugin
+    - maven-compiler-plugin
+    - maven-scala-plugin
+    - maven-surefire-plugin
+    - sample-kinesis-producer
+    - sbt-compiler-maven-plugin
+    - scala-reflect
+    - spark-core_2.11
+    - spark-process
+    - spark-sql_2.11
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: sample-kinesis-producer/src/main/java/com/optimize/downstream/entry/Main.java,
+    kinesis-lambda/src/main/java/com/optimize/downstream/additionaldata/AdditionalIOTData.java, kinesis-lambda/src/main/java/com/optimize/downstream/additionaldata/TestAdditonalData.java,
+    kinesis-lambda/src/main/java/com/optimize/downstream/lambda/ProcessKinesisRecords.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-emr-optimize-data-processing/blob/master/README.md
+  path: README.md
+  blob_sha: 32a710f71fa1e12355e08fe182c648459d9359d4
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: db0d0a619f1d5d6a49554d2b2c8d440ef9bf423b
+  retrieved: true
+- type: manifest
+  path: kinesis-lambda/pom.xml
+  blob_sha: 760777b6437f9e9f54bf35a595606adb360e2b15
+  retrieved: true
+- type: manifest
+  path: sample-kinesis-producer/pom.xml
+  blob_sha: 9ca7421937d5c5cdf660231d43aed156110802a2
+  retrieved: true
+- type: manifest
+  path: spark-process/pom.xml
+  blob_sha: ddaa8aff9a219f27784fbef00c1850e46c66df43
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 31635
+    Scala: 2376
+    Shell: 1968
+- type: Git tree
+  status: captured
+  sha: 775e8231b6c8456e45c7f6e34d1e53ea6eba7602
+  truncated: false
+- type: source_file
+  path: sample-kinesis-producer/src/main/java/com/optimize/downstream/entry/Main.java
+  blob_sha: 60fe05f72ddc61c19ed7b847a43babbc5fa08481
+  retrieved: true
+- type: source_file
+  path: kinesis-lambda/src/main/java/com/optimize/downstream/additionaldata/AdditionalIOTData.java
+  blob_sha: 45e3870e25253b58cb3d345c047da150b88a9f29
+  retrieved: true
+- type: source_file
+  path: kinesis-lambda/src/main/java/com/optimize/downstream/additionaldata/TestAdditonalData.java
+  blob_sha: 0277fc7e94d49d38fec27a1448702b50ad253143
+  retrieved: true
+- type: source_file
+  path: kinesis-lambda/src/main/java/com/optimize/downstream/lambda/ProcessKinesisRecords.java
+  blob_sha: 9ecabcd35a5cad1270bde3b34a89447c3f9c59ee
+  retrieved: true

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-26T23:58:53+00:00
+- Generated: 2026-12-31T21:16:58+00:00
 
 ## Project purpose
 
@@ -64,7 +64,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: package.json
 - Sampled source files: src/agentic-commerce/exact/index.ts, src/agentic-commerce/exact/server.ts, src/agentic-commerce/index.ts, src/dpop/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 29994728a0f1473bd7a93d6c5f746f657f53d12027d5942b3ae73d93656d7397
+- Evidence fingerprint: 4f9b5c9773d0ad407129df31d3b5a64271cf4cabc79fd987796d8965abc7ca96
 
 ## Unverified / unknown
 

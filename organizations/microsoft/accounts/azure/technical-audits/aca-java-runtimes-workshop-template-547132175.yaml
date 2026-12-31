@@ -1,0 +1,162 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:09:37+00:00'
+evidence_fingerprint: da70c641aa0d5799d9c10eaecdfc0feb6bfd9c557acc31f9a37deced69c7eb5d
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/aca-java-runtimes-workshop-template
+  repository_id: 547132175
+  url: https://github.com/Azure/aca-java-runtimes-workshop-template
+  description: Template for the aca-java-runtimes-workshop repository
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-11T11:41:23Z'
+  stars: 6
+  readme_url: https://github.com/Azure/aca-java-runtimes-workshop-template/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 04835e4b947f2441ab6de2c4ad7c02485c104cf6
+  manifest_paths:
+  - pom.xml
+  - micronaut-app/pom.xml
+  - quarkus-app/pom.xml
+  - springboot-app/pom.xml
+  - scripts/jmeter/pom.xml
+  source_files_inspected:
+  - micronaut-app/src/main/java/io/containerapps/javaruntime/workshop/micronaut/Application.java
+  - springboot-app/src/main/java/io/containerapps/javaruntime/workshop/springboot/SpringbootApplication.java
+  - micronaut-app/.mvn/wrapper/MavenWrapperDownloader.java
+  - quarkus-app/.mvn/wrapper/MavenWrapperDownloader.java
+  repository_tree:
+    status: captured
+    sha: 02e0c5b433d1bd9d763182edcf773250b97a809f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Check the Workshop.
+  why_used: Template for the aca-java-runtimes-workshop repository
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - Batchfile
+    - Shell
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - ${quarkus.platform.artifact-id}
+    - jakarta.annotation-api
+    - jmeter-maven-plugin
+    - jmeter-scripts
+    - junit-jupiter
+    - junit-jupiter-api
+    - junit-jupiter-engine
+    - logback-classic
+    - maven-compiler-plugin
+    - maven-failsafe-plugin
+    - maven-surefire-plugin
+    - micronaut-app
+    - micronaut-data-hibernate-jpa
+    - micronaut-data-processor
+    - micronaut-graal
+    - micronaut-http-client
+    - micronaut-http-server-netty
+    - micronaut-http-validation
+    - micronaut-inject
+    - micronaut-inject-java
+    - micronaut-jackson-databind
+    - micronaut-jdbc-hikari
+    - micronaut-maven-plugin
+    - micronaut-parent
+    - micronaut-test-junit5
+    - micronaut-test-rest-assured
+    - micronaut-validation
+    - parent
+    - postgresql
+    - quarkus-app
+    - quarkus-arc
+    - quarkus-hibernate-orm-panache
+    - quarkus-jdbc-postgresql
+    - quarkus-junit5
+    - quarkus-maven-plugin
+    - quarkus-resteasy
+    - quarkus-resteasy-jsonb
+    - rest-assured
+    - spring-boot-maven-plugin
+    - spring-boot-starter-data-jpa
+    - spring-boot-starter-parent
+    - spring-boot-starter-test
+    - spring-boot-starter-web
+    - springboot-app
+    - testcontainers
+    - testcontainers-bom
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: micronaut-app/src/main/java/io/containerapps/javaruntime/workshop/micronaut/Application.java,
+    springboot-app/src/main/java/io/containerapps/javaruntime/workshop/springboot/SpringbootApplication.java, micronaut-app/.mvn/wrapper/MavenWrapperDownloader.java,
+    quarkus-app/.mvn/wrapper/MavenWrapperDownloader.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/aca-java-runtimes-workshop-template/blob/main/README.md
+  path: README.md
+  blob_sha: 04835e4b947f2441ab6de2c4ad7c02485c104cf6
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: a89662ea67edfeea3b3c3badebe5dfed746be6f2
+  retrieved: true
+- type: manifest
+  path: micronaut-app/pom.xml
+  blob_sha: cbc86e74e6368fef37f980fd233b2bddcd2392b3
+  retrieved: true
+- type: manifest
+  path: quarkus-app/pom.xml
+  blob_sha: 6b4b1fa8f65162fa46e356fcd95d6a937160b015
+  retrieved: true
+- type: manifest
+  path: springboot-app/pom.xml
+  blob_sha: fae9592ff3e83d9102539884672f7fda1815316b
+  retrieved: true
+- type: manifest
+  path: scripts/jmeter/pom.xml
+  blob_sha: 6c9ec48b2919a87388053c139ae0e501150611fc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 245914
+    Batchfile: 6608
+    Shell: 2884
+    Java: 1297
+- type: Git tree
+  status: captured
+  sha: 02e0c5b433d1bd9d763182edcf773250b97a809f
+  truncated: false
+- type: source_file
+  path: micronaut-app/src/main/java/io/containerapps/javaruntime/workshop/micronaut/Application.java
+  blob_sha: 5e787beb70764ec0135d4fc4473f447b9ad2efb5
+  retrieved: true
+- type: source_file
+  path: springboot-app/src/main/java/io/containerapps/javaruntime/workshop/springboot/SpringbootApplication.java
+  blob_sha: 33ee8c5a517de705ca80ecc5d33ca4e378132d96
+  retrieved: true
+- type: source_file
+  path: micronaut-app/.mvn/wrapper/MavenWrapperDownloader.java
+  blob_sha: fc435c409b37a47a40f2d46f5e74a4ed7598bc8a
+  retrieved: true
+- type: source_file
+  path: quarkus-app/.mvn/wrapper/MavenWrapperDownloader.java
+  blob_sha: 84d1e60d8d2f339d7ddaab039a5e416c62e43243
+  retrieved: true

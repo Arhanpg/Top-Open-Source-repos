@@ -1,0 +1,155 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:17:06+00:00'
+evidence_fingerprint: cd587c8e52872f694071e0e4a1382357214c94347d750c7e7cc893785f565146
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-emr-with-juicefs
+  repository_id: 331818823
+  url: https://github.com/aws-samples/amazon-emr-with-juicefs
+  description: This is a quick start of using JuiceFS as storage backend for Amazon EMR cluster.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-08-18T20:12:30Z'
+  stars: 7
+  readme_url: https://github.com/aws-samples/amazon-emr-with-juicefs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ad3ef2333f9390306db5f713256eee4ddf417448
+  manifest_paths:
+  - source/package.json
+  - deployment/cdk-solution-helper/package.json
+  - source/benchmark-sample/tpcds-gen/Makefile
+  - source/benchmark-sample/tpcds-gen/pom.xml
+  source_files_inspected:
+  - deployment/cdk-solution-helper/index.js
+  - source/benchmark-sample/tpcds-gen/src/main/java/org/notmysock/tpcds/GenTable.java
+  - source/lib/cdk-solution-stack.ts
+  - source/lib/utils.ts
+  repository_tree:
+    status: captured
+    sha: 469e1ac1cbe3cf85192131449abe2fbe6c6264f3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 中文
+  why_used: This is a quick start of using JuiceFS as storage backend for Amazon EMR cluster.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - TypeScript
+    - Java
+    - Python
+    - JavaScript
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/assert'
+    - '@aws-cdk/aws-ec2'
+    - '@aws-cdk/aws-emr'
+    - '@aws-cdk/aws-iam'
+    - '@aws-cdk/aws-s3'
+    - '@aws-cdk/core'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk
+    - commons-cli
+    - eslint
+    - eslint-import-resolver-node
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - fs
+    - hadoop-client
+    - jest
+    - junit
+    - maven-compiler-plugin
+    - maven-dependency-plugin
+    - maven-jar-plugin
+    - mockito-core
+    - path-parse
+    - tpcds-gen
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: deployment/cdk-solution-helper/index.js,
+    source/benchmark-sample/tpcds-gen/src/main/java/org/notmysock/tpcds/GenTable.java, source/lib/cdk-solution-stack.ts,
+    source/lib/utils.ts'
+  setup_and_usage:
+  - 'Amazon EMR with JuiceFS QuickStart: This is a quick start of using JuiceFS as storage backend for Amazon EMR
+    cluster. JuiceFS is a POSIX-compatible shared filesystem specifically designed to work in the cloud that is
+    compatible with HDFS. JuiceFS can save 50%~70% cost comparing with self managed HDFS while achieving equivalent
+    performance as self managed HDFS.'
+  - 'Amazon EMR with JuiceFS QuickStart: This solutions also provide a TPC-DS benchmark sample to have a try. There''s
+    a benchmark-sample.zip file at your master node home directory of hadoop user.'
+  - 'Amazon EMR with JuiceFS QuickStart: TPC-DS is published by the Transaction Performance Management Committee
+    (TPC), the most well-known standardization organization for benchmarking data management systems. TPC-DS uses
+    a multidimensional data model such as star and snowflake. It contains 7 fact tables and 17 latitude tables with
+    an average of 18 columns per table. Its workload contain'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-emr-with-juicefs/blob/main/README.md
+  path: README.md
+  blob_sha: ad3ef2333f9390306db5f713256eee4ddf417448
+  retrieved: true
+- type: manifest
+  path: source/package.json
+  blob_sha: 7f8152ec72bde76ae7b20acba3a03c8275cfa0b4
+  retrieved: true
+- type: manifest
+  path: deployment/cdk-solution-helper/package.json
+  blob_sha: 89fac67ae16c456717c0bd454c8e87f043f7248d
+  retrieved: true
+- type: manifest
+  path: source/benchmark-sample/tpcds-gen/Makefile
+  blob_sha: bd97558c91dc90ac550b203e3c88331334ffaba5
+  retrieved: true
+- type: manifest
+  path: source/benchmark-sample/tpcds-gen/pom.xml
+  blob_sha: 1f3db6308c425c08e6cd8fbcb57013cc314e17a0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 29921
+    TypeScript: 18391
+    Java: 7716
+    Python: 3464
+    JavaScript: 3003
+    Makefile: 906
+- type: Git tree
+  status: captured
+  sha: 469e1ac1cbe3cf85192131449abe2fbe6c6264f3
+  truncated: false
+- type: source_file
+  path: deployment/cdk-solution-helper/index.js
+  blob_sha: 2100f1c92d905a837bedb9408094d2c23b0c0392
+  retrieved: true
+- type: source_file
+  path: source/benchmark-sample/tpcds-gen/src/main/java/org/notmysock/tpcds/GenTable.java
+  blob_sha: 8b1a76d6824557581394be835b42313d80fdf914
+  retrieved: true
+- type: source_file
+  path: source/lib/cdk-solution-stack.ts
+  blob_sha: 7c04a702eeacfc947de22b29e17817bd26ddcd2f
+  retrieved: true
+- type: source_file
+  path: source/lib/utils.ts
+  blob_sha: d5a330de69ff30eec2aff76bf630ee0cba320d38
+  retrieved: true

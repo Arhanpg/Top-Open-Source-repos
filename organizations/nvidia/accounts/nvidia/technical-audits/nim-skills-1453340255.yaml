@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:12:36+00:00'
+evidence_fingerprint: 39668d36d1ece043ad1dc7bf08118cf64afa6eb1fe47c7988ad4f093911d9cfe
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nim-skills
+  repository_id: 1453340255
+  url: https://github.com/NVIDIA/nim-skills
+  description: 'Agent skills for NVIDIA NIM: select, deploy, smoke-check, tune and benchmark.'
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-25T13:51:20Z'
+  stars: 0
+  readme_url: https://github.com/NVIDIA/nim-skills/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7586b3da07abcdc04ee6242bbf65f51aefb05bbd
+  manifest_paths:
+  - skills/nim-deploy/evals/environment/Dockerfile
+  - skills/nim-select/evals/environment/Dockerfile
+  - skills/nim-smoke-check/evals/environment/Dockerfile
+  source_files_inspected:
+  - skills/nim-benchmark/scripts/bench_guard.py
+  - skills/nim-benchmark/scripts/nb_accuracy.py
+  - skills/nim-benchmark/scripts/nb_common.py
+  - skills/nim-benchmark/scripts/nb_compare.py
+  repository_tree:
+    status: captured
+    sha: fe4187a539b44018eee83c76cbe1e089ec3ae1bd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Agent skills for NVIDIA NIM, in skills/. They help you select a NIM for your environment, deploy it,
+    smoke-check it, tune its performance and benchmark it.
+  why_used: 'Agent skills for NVIDIA NIM: select, deploy, smoke-check, tune and benchmark.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Standard ML
+    - Dockerfile
+    - Shell
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: skills/nim-benchmark/scripts/bench_guard.py,
+    skills/nim-benchmark/scripts/nb_accuracy.py, skills/nim-benchmark/scripts/nb_common.py, skills/nim-benchmark/scripts/nb_compare.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See SECURITY.md to report a vulnerability and for what each skill can reach.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nim-skills/blob/main/README.md
+  path: README.md
+  blob_sha: 7586b3da07abcdc04ee6242bbf65f51aefb05bbd
+  retrieved: true
+- type: manifest
+  path: skills/nim-deploy/evals/environment/Dockerfile
+  blob_sha: 70e6ff0fca22bf66ca87f3b689094a0ab06b2706
+  retrieved: true
+- type: manifest
+  path: skills/nim-select/evals/environment/Dockerfile
+  blob_sha: 6547deac30ac8e13799e9bc8922cedd5d330c72f
+  retrieved: true
+- type: manifest
+  path: skills/nim-smoke-check/evals/environment/Dockerfile
+  blob_sha: 8e488f8e24390e35364d549df3700f2e146e8884
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 4380685
+    Standard ML: 109825
+    Dockerfile: 15518
+    Shell: 3147
+    HTML: 307
+- type: Git tree
+  status: captured
+  sha: fe4187a539b44018eee83c76cbe1e089ec3ae1bd
+  truncated: false
+- type: source_file
+  path: skills/nim-benchmark/scripts/bench_guard.py
+  blob_sha: 56b080691fa5e78394830784d92379090fdfbef6
+  retrieved: true
+- type: source_file
+  path: skills/nim-benchmark/scripts/nb_accuracy.py
+  blob_sha: 108f8c108e754c8bd6d5024bae024bb765286890
+  retrieved: true
+- type: source_file
+  path: skills/nim-benchmark/scripts/nb_common.py
+  blob_sha: fb41186384b5f5ee582075f28c46e91adddfd45e
+  retrieved: true
+- type: source_file
+  path: skills/nim-benchmark/scripts/nb_compare.py
+  blob_sha: 41c9845d4933b24c6d9deda203e2047f3fa4388c
+  retrieved: true

@@ -1,0 +1,123 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:05:04+00:00'
+evidence_fingerprint: b0fb4b100c247fe9051400cd7434af37eb47cad3d1f83c6debd6217cdcb0d032
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/discord-bot
+  repository_id: 763547315
+  url: https://github.com/GoogleCloudPlatform/discord-bot
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-26T13:30:16Z'
+  stars: 4
+  readme_url: https://github.com/GoogleCloudPlatform/discord-bot/blob/main/README.md
+  readme_path: README.md
+  readme_sha: acf926a0f5a2175164b57ace8c4ef59fae9bbf3f
+  manifest_paths:
+  - Dockerfile
+  - pyproject.toml
+  - requirements.txt
+  - genai-bot/bot/Dockerfile
+  - genai-bot/bot/requirements.txt
+  source_files_inspected:
+  - adk-bot/app.py
+  - adk-bot/main.py
+  - genai-bot/bot/main.py
+  - adk-bot/agents/__init__.py
+  repository_tree:
+    status: captured
+    sha: 0d1f7956b6a7d43252958d9894c46de1b1978828
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Right now there are two versions of the bot code available:'
+  why_used: 'Right now there are two versions of the bot code available:'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - google-adk
+    - google-genai
+    - hikari
+    - platformdirs
+    - pydantic
+    - pytest
+    - pytest-asyncio
+    - python-dotenv
+    - python-magic
+    - requests
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: adk-bot/app.py, adk-bot/main.py,
+    genai-bot/bot/main.py, adk-bot/agents/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/discord-bot/blob/main/README.md
+  path: README.md
+  blob_sha: acf926a0f5a2175164b57ace8c4ef59fae9bbf3f
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 4608cbbc4ef1aec78017fd45ea5ee8ee7525926b
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 2971310ccdf64b8686190d62a9a36826ef088754
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: a7bd452c61039c44fc6c3650b494963d31e8d5f9
+  retrieved: true
+- type: manifest
+  path: genai-bot/bot/Dockerfile
+  blob_sha: 55bd189ee08e954037192b8f1c9d487e124077be
+  retrieved: true
+- type: manifest
+  path: genai-bot/bot/requirements.txt
+  blob_sha: 3461f32455d426891b3e84f7f14d2251f7dd3ec1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 51338
+    Dockerfile: 1099
+- type: Git tree
+  status: captured
+  sha: 0d1f7956b6a7d43252958d9894c46de1b1978828
+  truncated: false
+- type: source_file
+  path: adk-bot/app.py
+  blob_sha: 5914e7089c9451fbd6eea9eb8c854f1297f4ef46
+  retrieved: true
+- type: source_file
+  path: adk-bot/main.py
+  blob_sha: 00327d751967408282c084742af576770455b53a
+  retrieved: true
+- type: source_file
+  path: genai-bot/bot/main.py
+  blob_sha: 04f7c634efa76b4f0aa5417cbf112bbd5fd6a245
+  retrieved: true
+- type: source_file
+  path: adk-bot/agents/__init__.py
+  blob_sha: 66e2522e713b739d2d836525163a4755bab578ad
+  retrieved: true

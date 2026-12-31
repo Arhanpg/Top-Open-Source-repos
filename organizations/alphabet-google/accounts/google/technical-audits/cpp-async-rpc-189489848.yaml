@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:25:02+00:00'
+evidence_fingerprint: 23f264b4d73729fcba198bc9c015bdd2b87bb7dfb0f3576c83be6a73e17c75ca
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/cpp-async-rpc
+  repository_id: 189489848
+  url: https://github.com/google/cpp-async-rpc
+  description: Library for Asynchronicity, Serialization and Remoting
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-09-09T21:56:28Z'
+  stars: 75
+  readme_url: https://github.com/google/cpp-async-rpc/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 11e819d067a2f1360612815a639125b89b53f1e9
+  manifest_paths: []
+  source_files_inspected:
+  - src/arpc/address.cpp
+  - src/arpc/address.h
+  - src/arpc/address_resolver.cpp
+  - src/arpc/address_resolver.h
+  repository_tree:
+    status: captured
+    sha: df32ab216a3a92bc71049e62de5194a8fcd198c9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is cpp-async-rpc, a C++17 library supporting template meta-programming, asynchronous network programming,
+    binary serialization and RPC.
+  why_used: Library for Asynchronicity, Serialization and Remoting
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - Meson
+    - Python
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/arpc/address.cpp,
+    src/arpc/address.h, src/arpc/address_resolver.cpp, src/arpc/address_resolver.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/cpp-async-rpc/blob/master/README.md
+  path: README.md
+  blob_sha: 11e819d067a2f1360612815a639125b89b53f1e9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 404521
+    C: 69427
+    Meson: 5281
+    Python: 3695
+    Makefile: 853
+- type: Git tree
+  status: captured
+  sha: df32ab216a3a92bc71049e62de5194a8fcd198c9
+  truncated: false
+- type: source_file
+  path: src/arpc/address.cpp
+  blob_sha: 16aebb0b5865d3f4c78e004b3af74b1d2aefa0ae
+  retrieved: true
+- type: source_file
+  path: src/arpc/address.h
+  blob_sha: 6ccab0062840f9fdfc4312a7540de65fd66a1f14
+  retrieved: true
+- type: source_file
+  path: src/arpc/address_resolver.cpp
+  blob_sha: 75e38364b324b53b658637841d16a344bda333c2
+  retrieved: true
+- type: source_file
+  path: src/arpc/address_resolver.h
+  blob_sha: fd7c8dd54d7dc88c0431e0308290ddeb44c38c0a
+  retrieved: true

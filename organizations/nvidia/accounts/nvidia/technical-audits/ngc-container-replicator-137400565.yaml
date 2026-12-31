@@ -1,0 +1,135 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:06:01+00:00'
+evidence_fingerprint: ecfca68ba78a690963c48f10150d743a299be75c78193d25b745ef6f7d19f42b
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/ngc-container-replicator
+  repository_id: 137400565
+  url: https://github.com/NVIDIA/ngc-container-replicator
+  description: NGC Container Replicator
+  default_branch: master
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-12-26T20:29:38Z'
+  stars: 30
+  readme_url: https://github.com/NVIDIA/ngc-container-replicator/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 06f778b1933a917b50aa475d8bca9f119bfb924e
+  manifest_paths:
+  - python/Dockerfile
+  - python/Makefile
+  - python/requirements.txt
+  - python/setup.py
+  - replicator/Dockerfile
+  - replicator/Makefile
+  source_files_inspected:
+  - python/nvidia_deepops/cli.py
+  - python/entrypoint-devel.sh
+  - python/nvidia_deepops/__init__.py
+  - python/nvidia_deepops/docker/__init__.py
+  repository_tree:
+    status: captured
+    sha: fca022df43c9967f24cf481855b744f8f591cf00
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Clones nvcr.io using the either DGX (compute.nvidia.com) or NGC (ngc.nvidia.com) API keys.
+  why_used: NGC Container Replicator
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Makefile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - Jinja2
+    - PyYAML
+    - certifi
+    - chardet
+    - click
+    - contexttimer
+    - cookiecutter
+    - docker
+    - docker-pycreds
+    - idna
+    - requests
+    - six
+    - urllib3
+    - websocket-client
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: python/nvidia_deepops/cli.py,
+    python/entrypoint-devel.sh, python/nvidia_deepops/__init__.py, python/nvidia_deepops/docker/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/ngc-container-replicator/blob/master/README.md
+  path: README.md
+  blob_sha: 06f778b1933a917b50aa475d8bca9f119bfb924e
+  retrieved: true
+- type: manifest
+  path: python/Dockerfile
+  blob_sha: e890ec38ff0828a646693987ad83e2b4c9e67b8b
+  retrieved: true
+- type: manifest
+  path: python/Makefile
+  blob_sha: ec14239ed95432b1a1f0d677e6bf7e2762076792
+  retrieved: true
+- type: manifest
+  path: python/requirements.txt
+  blob_sha: c5091ba98cae9de0e87a2a056a42e387350a585d
+  retrieved: true
+- type: manifest
+  path: python/setup.py
+  blob_sha: bfe9a8746f7cfcfbef84508bf9ec4f3a369ed46e
+  retrieved: true
+- type: manifest
+  path: replicator/Dockerfile
+  blob_sha: 4c7894f504833e4be76d4cdbf795e073ce569862
+  retrieved: true
+- type: manifest
+  path: replicator/Makefile
+  blob_sha: ba219e3e18b5fcc29bc2902199a9fec7eb7127ed
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 91746
+    Shell: 5406
+    Makefile: 5018
+    Dockerfile: 3512
+- type: Git tree
+  status: captured
+  sha: fca022df43c9967f24cf481855b744f8f591cf00
+  truncated: false
+- type: source_file
+  path: python/nvidia_deepops/cli.py
+  blob_sha: 6b188f67a64e29b9dba7c6ccf405a2bc16ff222d
+  retrieved: true
+- type: source_file
+  path: python/entrypoint-devel.sh
+  blob_sha: 820934ea18a9a4613576a8e829cc00410d488e1f
+  retrieved: true
+- type: source_file
+  path: python/nvidia_deepops/__init__.py
+  blob_sha: 876acd31dfcdb7840e423ad49d1eb23cd6250546
+  retrieved: true
+- type: source_file
+  path: python/nvidia_deepops/docker/__init__.py
+  blob_sha: a39a7199b3b0e7c75875e55cbfd67931da719915
+  retrieved: true

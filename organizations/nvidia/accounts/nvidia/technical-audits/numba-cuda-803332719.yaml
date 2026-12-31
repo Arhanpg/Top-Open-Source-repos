@@ -1,0 +1,131 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:27:18+00:00'
+evidence_fingerprint: 9aaea86655ab9ae7011b9da3c19c9df4926cf6cebf4e34e139d0c56df7936342
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/numba-cuda
+  repository_id: 803332719
+  url: https://github.com/NVIDIA/numba-cuda
+  description: The CUDA target for Numba
+  default_branch: main
+  license_spdx: BSD-2-Clause
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-07T15:00:59Z'
+  stars: 304
+  readme_url: https://github.com/NVIDIA/numba-cuda/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9ea76d6db14a6068c2fc7db6ffb101edb97a4670
+  manifest_paths:
+  - pyproject.toml
+  - setup.py
+  - docs/Makefile
+  - testing/Makefile
+  source_files_inspected:
+  - numba_cuda/numba/cuda/core/analysis.py
+  - numba_cuda/numba/cuda/core/annotations/pretty_annotate.py
+  - numba_cuda/numba/cuda/core/annotations/type_annotations.py
+  repository_tree:
+    status: captured
+    sha: 19134d9fa412a2103a18c5ea8b57142773b98e33
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The CUDA target for Numba. Please visit the [official documentation](https://nvidia.github.io/numba-cuda)
+    to get started!
+  why_used: The CUDA target for Numba
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - C
+    - Cuda
+    - Shell
+    - Makefile
+    - PowerShell
+    - HTML
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - cuda-bindings
+    - cuda-core
+    - cuda-pathfinder
+    - numba
+    - numpy
+    - packaging
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: numba_cuda/numba/cuda/core/analysis.py,
+    numba_cuda/numba/cuda/core/annotations/__init__.py, numba_cuda/numba/cuda/core/annotations/pretty_annotate.py,
+    numba_cuda/numba/cuda/core/annotations/type_annotations.py'
+  setup_and_usage:
+  - 'Installation with pip or conda: Please refer to the Installation documentation.'
+  - 'Installation from source: Install as an editable install:'
+  - 'Installation from source: If you want to manage all run-time dependencies yourself, also pass the --no-deps
+    flag.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/numba-cuda/blob/main/README.md
+  path: README.md
+  blob_sha: 9ea76d6db14a6068c2fc7db6ffb101edb97a4670
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: b0ecc263aa2ff9f5e27d9a6891af66ff02b93c16
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 5ac36d3d61455b01c2d75f54078a1a7bd2a8fee4
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 4c2c0d0f4dce8652417b445c6822ee94f71627dd
+  retrieved: true
+- type: manifest
+  path: testing/Makefile
+  blob_sha: 014413407ebecd9dd018ecfb6e891e6a756ec9fb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 6308961
+    C++: 855894
+    C: 847178
+    Cuda: 21592
+    Shell: 15796
+    Makefile: 5074
+    PowerShell: 4379
+    HTML: 3462
+    Batchfile: 2848
+- type: Git tree
+  status: captured
+  sha: 19134d9fa412a2103a18c5ea8b57142773b98e33
+  truncated: false
+- type: source_file
+  path: numba_cuda/numba/cuda/core/analysis.py
+  blob_sha: aa579f0812875b8e13d40726b091e3c037a2c4e9
+  retrieved: true
+- type: source_file
+  path: numba_cuda/numba/cuda/core/annotations/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: numba_cuda/numba/cuda/core/annotations/pretty_annotate.py
+  blob_sha: 006ab59c25beabed83d8e055cb79be29f063c93a
+  retrieved: true
+- type: source_file
+  path: numba_cuda/numba/cuda/core/annotations/type_annotations.py
+  blob_sha: cb18f7db3264524c5f92e17ec41dd443c0bdc013
+  retrieved: true

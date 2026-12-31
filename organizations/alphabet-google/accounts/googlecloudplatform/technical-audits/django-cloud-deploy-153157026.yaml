@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:09:05+00:00'
+evidence_fingerprint: e3a35a6bf73b477b2c14d7a055f916a5f28213f3b7fbef97c8c4d355e3a42c64
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/django-cloud-deploy
+  repository_id: 153157026
+  url: https://github.com/GoogleCloudPlatform/django-cloud-deploy
+  description: Easier deployment of Django applications in the cloud.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-03-16T14:09:38Z'
+  stars: 59
+  readme_url: https://github.com/GoogleCloudPlatform/django-cloud-deploy/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ba26c9218f50bd8181621ee1405d99220bbef930
+  manifest_paths:
+  - setup.py
+  - django_cloud_deploy/skeleton/templates/Dockerfile
+  - django_cloud_deploy/skeleton/templates/requirements.txt
+  - django_cloud_deploy/tests/e2e/data/basic_django_project/requirements.txt
+  source_files_inspected:
+  - django_cloud_deploy/skeleton/__main__.py
+  - django_cloud_deploy/__init__.py
+  - django_cloud_deploy/__version__.py
+  - django_cloud_deploy/cli/__init__.py
+  repository_tree:
+    status: captured
+    sha: 5eced17818b39d0b61cbf39640ea81f8d4d8b06e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Django Deploy** is an experimental tool designed to make it easier to deploy new and existing Django
+    applications on public clouds (e.g. Kubernetes Engine).'
+  why_used: Easier deployment of Django applications in the cloud.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - Django
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: django_cloud_deploy/skeleton/__main__.py,
+    django_cloud_deploy/__init__.py, django_cloud_deploy/__version__.py, django_cloud_deploy/cli/__init__.py'
+  setup_and_usage:
+  - 'Getting Started: For the fastest path to a working Django application running in the cloud,'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/django-cloud-deploy/blob/master/README.md
+  path: README.md
+  blob_sha: ba26c9218f50bd8181621ee1405d99220bbef930
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 5b301edfc4e2793aac9b6d31933050496bba2390
+  retrieved: true
+- type: manifest
+  path: django_cloud_deploy/skeleton/templates/Dockerfile
+  blob_sha: 8ae87ffa5bded7f640ff9cd5adde80f90665e38b
+  retrieved: true
+- type: manifest
+  path: django_cloud_deploy/skeleton/templates/requirements.txt
+  blob_sha: 940f839ee45f5d9e0c7d49a21cbc4863f4f5bacc
+  retrieved: true
+- type: manifest
+  path: django_cloud_deploy/tests/e2e/data/basic_django_project/requirements.txt
+  blob_sha: 94a0e834408d71b5f1c45ddd266f294a0a804e9f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 583745
+    Shell: 997
+    Dockerfile: 635
+- type: Git tree
+  status: captured
+  sha: 5eced17818b39d0b61cbf39640ea81f8d4d8b06e
+  truncated: false
+- type: source_file
+  path: django_cloud_deploy/skeleton/__main__.py
+  blob_sha: 9d1cbdb76f284243a380e232b5df5de4884b25e9
+  retrieved: true
+- type: source_file
+  path: django_cloud_deploy/__init__.py
+  blob_sha: b0c7da3d7725b221298f8a38dadf11d4802dce0d
+  retrieved: true
+- type: source_file
+  path: django_cloud_deploy/__version__.py
+  blob_sha: b526e90bcad2256b87d3da3d2b94019395da7a84
+  retrieved: true
+- type: source_file
+  path: django_cloud_deploy/cli/__init__.py
+  blob_sha: b0c7da3d7725b221298f8a38dadf11d4802dce0d
+  retrieved: true

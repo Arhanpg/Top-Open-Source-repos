@@ -1,0 +1,76 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:05:19+00:00'
+evidence_fingerprint: 367eb3cffe8ec7bd716f7ed192588d2c4d699dd375c3605cdad53f410615c9e0
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-elasticsearch-lambda-samples
+  repository_id: 41927791
+  url: https://github.com/aws-samples/amazon-elasticsearch-lambda-samples
+  description: 'Data ingestion for Amazon Elasticsearch Service from S3 and Amazon Kinesis, using AWS Lambda: Sample
+    code'
+  default_branch: master
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2019-04-09T00:13:17Z'
+  stars: 385
+  readme_url: https://github.com/aws-samples/amazon-elasticsearch-lambda-samples/blob/master/README.md
+  readme_path: README.md
+  readme_sha: fac08f6873e378a5422fed32b6d5d9935ea211f6
+  manifest_paths: []
+  source_files_inspected:
+  - src/kinesis_lambda_es.js
+  - src/s3_lambda_es.js
+  repository_tree:
+    status: captured
+    sha: 6cd9bb49479332aa6d995c81d3f580a684fd42df
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'It is often useful to stream data, as it gets generated, for indexing in an Amazon Elasticsearch Service
+    domain. This helps fresh data to be available for search or analytics. To do this requires:'
+  why_used: 'Data ingestion for Amazon Elasticsearch Service from S3 and Amazon Kinesis, using AWS Lambda: Sample
+    code'
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/kinesis_lambda_es.js,
+    src/s3_lambda_es.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-elasticsearch-lambda-samples/blob/master/README.md
+  path: README.md
+  blob_sha: fac08f6873e378a5422fed32b6d5d9935ea211f6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 6668
+- type: Git tree
+  status: captured
+  sha: 6cd9bb49479332aa6d995c81d3f580a684fd42df
+  truncated: false
+- type: source_file
+  path: src/kinesis_lambda_es.js
+  blob_sha: 260c20cd68a7fb6b38db7dc9b09d70c0181fa685
+  retrieved: true
+- type: source_file
+  path: src/s3_lambda_es.js
+  blob_sha: 9c32d5d16095fab1ca21a82f06232a455ee54b5b
+  retrieved: true

@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:20:58+00:00'
+evidence_fingerprint: dc8bddb1df7de5e629cce124d22b884f59a764038c0ffc3a7fba9d400302bad7
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/aci-edge-sandbox
+  repository_id: 1409261159
+  url: https://github.com/Azure/aci-edge-sandbox
+  description: ACI SDK for Creating Hyper-V isolated Sandboxes on Edge devices.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T17:10:42Z'
+  stars: 0
+  readme_url: https://github.com/Azure/aci-edge-sandbox/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c25b0bfe17687470cf398442ce28a3d0af3dd177
+  manifest_paths:
+  - aci-edge-sandbox/Cargo.toml
+  - aci-edge-sandbox/model/Cargo.toml
+  source_files_inspected:
+  - aci-edge-sandbox/model/src/lib.rs
+  - aci-edge-sandbox/src/agent/mod.rs
+  - aci-edge-sandbox/src/lib.rs
+  - aci-edge-sandbox/model/src/capabilities.rs
+  repository_tree:
+    status: captured
+    sha: 2dab77f06e7879e2ba525acbd805757dde92f995
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ACI Edge Sandbox enables containerized applications to run in lightweight, Hyper-V isolated environments
+    on edge devices and on-premises infrastructure, without requiring the Azure control plane, giving you guarantees
+    that your application is as isolated in a container as it would be in a VM.
+  why_used: ACI SDK for Creating Hyper-V isolated Sandboxes on Edge devices.
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies:
+    - aci_edge_sandboxes_model
+    - getrandom
+    - humantime
+    - libloading
+    - nvx
+    - serde
+    - serde_json
+    - sha2
+    - static_assertions
+    - tempfile
+    - thiserror
+    - tokio
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: aci-edge-sandbox/model/src/lib.rs,
+    aci-edge-sandbox/src/agent/mod.rs, aci-edge-sandbox/src/lib.rs, aci-edge-sandbox/model/src/capabilities.rs'
+  setup_and_usage:
+  - 'Getting started: The SDK is the aci_edge_sandboxes Rust crate in aci-edge-sandbox/. Its'
+  - 'Getting started: README describes the API, backends, and configuration.'
+  - 'Getting started: Building it needs Rust 1.89 or later and Git:'
+  - 'Getting started: ACI_EDGE_SANDBOXES_AGENT_BUNDLE=skip cargo test --all-features'
+  - 'Getting started: The skip variable keeps --all-features builds from downloading the edge agent bundle.'
+  limitations:
+  - 'Security: **Please do not report security vulnerabilities through public GitHub issues.**'
+  - 'Security: For instructions on reporting security issues, see SECURITY.md.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/aci-edge-sandbox/blob/main/README.md
+  path: README.md
+  blob_sha: c25b0bfe17687470cf398442ce28a3d0af3dd177
+  retrieved: true
+- type: manifest
+  path: aci-edge-sandbox/Cargo.toml
+  blob_sha: d106daedc5be75c9ef78042aff4c9f0693218bd2
+  retrieved: true
+- type: manifest
+  path: aci-edge-sandbox/model/Cargo.toml
+  blob_sha: 28a4b89dc04886bc3cc74ebaee9e6b10158d20ce
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 722841
+    PowerShell: 84348
+- type: Git tree
+  status: captured
+  sha: 2dab77f06e7879e2ba525acbd805757dde92f995
+  truncated: false
+- type: source_file
+  path: aci-edge-sandbox/model/src/lib.rs
+  blob_sha: 11706e416d3226cf890be6610aa755311921ad98
+  retrieved: true
+- type: source_file
+  path: aci-edge-sandbox/src/agent/mod.rs
+  blob_sha: 9417cfaad3ee75f759e1d197d2b1f46e3f1a4256
+  retrieved: true
+- type: source_file
+  path: aci-edge-sandbox/src/lib.rs
+  blob_sha: 1a482db56e0a7344d757dfe6ca7c884029486951
+  retrieved: true
+- type: source_file
+  path: aci-edge-sandbox/model/src/capabilities.rs
+  blob_sha: 6dbe613a7b383a1ac37fe6137f7e62182a74051a
+  retrieved: true

@@ -1,0 +1,144 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:24:26+00:00'
+evidence_fingerprint: addd7f168b9e1e1c77ace8a1b5bd167974f05073178ded563eee6347ebf4cf3c
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/deeplearning-benchmark
+  repository_id: 74739201
+  url: https://github.com/awslabs/deeplearning-benchmark
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-18T01:50:38Z'
+  stars: 118
+  readme_url: https://github.com/awslabs/deeplearning-benchmark/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 457a4514aae2258992f69d3f01807d266293b025
+  manifest_paths:
+  - reporting/requirements.txt
+  - end_to_end_model_benchmark/java-bm/pom.xml
+  - end_to_end_model_benchmark/scala-bm/pom.xml
+  - scala-mxnet/java-bm/pom.xml
+  - scala-mxnet/scala-bm/pom.xml
+  source_files_inspected:
+  - end_to_end_model_benchmark/java-bm/src/main/java/mxnet/EndToEndModelWoPreprocessing.java
+  - end_to_end_model_benchmark/scala-bm/src/main/scala/mxnet/EndToEndModelWoPreprocessing.scala
+  - scala-mxnet/java-bm/src/main/java/mxnet/SSDObjectDetection.java
+  - scala-mxnet/java-bm/src/main/java/mxnet/Utils.java
+  repository_tree:
+    status: captured
+    sha: 527aed1c0bdd285d29545c9db13e7bf157d936d1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains scripts that compares the scalability of deep learning frameworks.
+  why_used: This repository contains scripts that compares the scalability of deep learning frameworks.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Scala
+    - Java
+    - Starlark
+    frameworks_and_libraries: []
+    dependencies:
+    - Babel
+    - PyYAML
+    - XlsxWriter
+    - boto3
+    - botocore
+    - docutils
+    - et-xmlfile
+    - javaBenchmark
+    - jdcal
+    - jmespath
+    - maven-compiler-plugin
+    - maven-dependency-plugin
+    - maven-jar-plugin
+    - maven-resources-plugin
+    - mxnet-full_${mxnet.scalaprofile}-${mxnet.profile}
+    - openpyxl
+    - python-dateutil
+    - pytz
+    - s3transfer
+    - scala-maven-plugin
+    - scalaBenchmark
+    - six
+    - slf4j-api
+    - slf4j-log4j12
+    - urllib3
+    build_and_package_tools:
+    - Maven project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: end_to_end_model_benchmark/java-bm/src/main/java/mxnet/EndToEndModelWoPreprocessing.java,
+    end_to_end_model_benchmark/scala-bm/src/main/scala/mxnet/EndToEndModelWoPreprocessing.scala, scala-mxnet/java-bm/src/main/java/mxnet/SSDObjectDetection.java,
+    scala-mxnet/java-bm/src/main/java/mxnet/Utils.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/deeplearning-benchmark/blob/master/README.md
+  path: README.md
+  blob_sha: 457a4514aae2258992f69d3f01807d266293b025
+  retrieved: true
+- type: manifest
+  path: reporting/requirements.txt
+  blob_sha: 169700e1306891f9229158b79db415abd3030045
+  retrieved: true
+- type: manifest
+  path: end_to_end_model_benchmark/java-bm/pom.xml
+  blob_sha: 65b6833e2ad236ea0ee49534220519f09ee58cac
+  retrieved: true
+- type: manifest
+  path: end_to_end_model_benchmark/scala-bm/pom.xml
+  blob_sha: bf548e25cb227146fc2e66957e2f7024105fe45c
+  retrieved: true
+- type: manifest
+  path: scala-mxnet/java-bm/pom.xml
+  blob_sha: 40cd3bb7cc7fe08cf14ebc60cf63cf818b46e27d
+  retrieved: true
+- type: manifest
+  path: scala-mxnet/scala-bm/pom.xml
+  blob_sha: d4554e20be323d57cc4d9d8482f61dc8fe892086
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 816813
+    Shell: 67407
+    Scala: 33465
+    Java: 14412
+    Starlark: 5658
+- type: Git tree
+  status: captured
+  sha: 527aed1c0bdd285d29545c9db13e7bf157d936d1
+  truncated: false
+- type: source_file
+  path: end_to_end_model_benchmark/java-bm/src/main/java/mxnet/EndToEndModelWoPreprocessing.java
+  blob_sha: 0ebf425f5a4ecfa0b93dc5bed7e17bda9f32c8f4
+  retrieved: true
+- type: source_file
+  path: end_to_end_model_benchmark/scala-bm/src/main/scala/mxnet/EndToEndModelWoPreprocessing.scala
+  blob_sha: a19c9c9d0199e5d5aa2be0edb8a6af747139e97e
+  retrieved: true
+- type: source_file
+  path: scala-mxnet/java-bm/src/main/java/mxnet/SSDObjectDetection.java
+  blob_sha: 546cffb4a2038443923dcaf9a23939551b9b6d83
+  retrieved: true
+- type: source_file
+  path: scala-mxnet/java-bm/src/main/java/mxnet/Utils.java
+  blob_sha: 4fe9c5fc078b9162ab3d403d8973d0e9d8ac5211
+  retrieved: true

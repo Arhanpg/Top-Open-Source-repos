@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:15:52+00:00'
+evidence_fingerprint: 62f1f526eda0b2c4a513f18e4f57de2d81dec72d87a9d2d70d518358c3daf5c1
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/ace-dtis
+  repository_id: 339833312
+  url: https://github.com/Azure/ace-dtis
+  description: Distributed training of Image segmentation on Azure Machine Learning
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-02-17T19:48:04Z'
+  stars: 0
+  readme_url: https://github.com/Azure/ace-dtis/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e9fd3c14ec5fbe3702bad475e008c8d8a31f0914
+  manifest_paths: []
+  source_files_inspected:
+  - training_scripts/azureml_adapter.py
+  - training_scripts/classification.py
+  - training_scripts/clean-data.py
+  - training_scripts/segmentation.py
+  repository_tree:
+    status: captured
+    sha: 74ae1b6bea9e3daa554bf155a82035c2d714c1c2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The repo will show how to complete distributional training of image segmentation on Azure ML.
+  why_used: Distributed training of Image segmentation on Azure Machine Learning
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: training_scripts/azureml_adapter.py,
+    training_scripts/classification.py, training_scripts/clean-data.py, training_scripts/segmentation.py'
+  setup_and_usage: []
+  limitations:
+  - 'Platform: We complete the distributional training in Azure ML by using mutiple nodes and mutiple GPU''s per
+    node.'
+  - 'Platform: Azure Machine Learning'
+  - 'Platform: To run the notebook, you need to have/create:'
+  - 'Platform: 1. Create/have Azure subscription'
+  - 'Platform: 2. Create/have Azure storage'
+  - 'Platform: 3. Create/have Azure ML workspace'
+  - 'Platform: 4. (Optional) Create/have Azure ML compute target (4 nodes of STANDARD_NC24) - this can be created
+    in notebook.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/ace-dtis/blob/main/README.md
+  path: README.md
+  blob_sha: e9fd3c14ec5fbe3702bad475e008c8d8a31f0914
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 15771
+    Python: 13031
+- type: Git tree
+  status: captured
+  sha: 74ae1b6bea9e3daa554bf155a82035c2d714c1c2
+  truncated: false
+- type: source_file
+  path: training_scripts/azureml_adapter.py
+  blob_sha: 19bf0e88ff64786a0557b5f4e5ae5d3033c55a82
+  retrieved: true
+- type: source_file
+  path: training_scripts/classification.py
+  blob_sha: 6157009dcab2c36d6aee2dbbe1fae067ef4d30f5
+  retrieved: true
+- type: source_file
+  path: training_scripts/clean-data.py
+  blob_sha: c3c30856efc7b88cc61650a8eb7fbe35853f03b0
+  retrieved: true
+- type: source_file
+  path: training_scripts/segmentation.py
+  blob_sha: 436835d005ae764ba23d5e3d65cadd642b135727
+  retrieved: true

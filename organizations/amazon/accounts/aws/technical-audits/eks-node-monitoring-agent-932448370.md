@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-26T19:22:51+00:00
+- Generated: 2026-12-31T21:11:48+00:00
 
 ## Project purpose
 
@@ -52,7 +52,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: cmd
 - Manifests: Dockerfile, go.mod, Makefile
 - Sampled source files: cmd/chroot/main.go, cmd/eks-node-monitoring-agent/main.go, .github/actions/bot/index.js, hack/generate-instance-info/main.go
 - Git tree state: captured
-- Evidence fingerprint: 44431e957b4fed993f63834cd11b625e6c77e215474d387dfcab9bfeff5eaf3f
+- Evidence fingerprint: af0a2467c5e9270202ace1127cb98c3da3713632e144b432be4e1ddc668534ec
 
 ## Unverified / unknown
 

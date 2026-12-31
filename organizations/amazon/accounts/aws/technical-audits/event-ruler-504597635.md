@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-26T23:56:28+00:00
+- Generated: 2026-12-31T21:15:28+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No setup information established.
 - Manifests: pom.xml
 - Sampled source files: src/main/software/amazon/event/ruler/ACFinder.java, src/main/software/amazon/event/ruler/ACStep.java, src/main/software/amazon/event/ruler/ACTask.java, src/main/software/amazon/event/ruler/AnythingBut.java
 - Git tree state: captured
-- Evidence fingerprint: 6cc0298cecf1f5a5d702b45f3ca825dd9fc2e8ae1b7f479d8944009d8e531c9b
+- Evidence fingerprint: c342c0325e4ffda9f265b3ad027ef1acedaaefd87ee10f1a54a78e8b0fdc025b
 
 ## Unverified / unknown
 

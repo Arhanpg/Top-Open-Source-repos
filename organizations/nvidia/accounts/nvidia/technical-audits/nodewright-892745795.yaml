@@ -1,0 +1,274 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:13:57+00:00'
+evidence_fingerprint: 32e1c9063a92b7a2a0570745760ed612b9086a9daeb10886f8823bad37130e22
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nodewright
+  repository_id: 892745795
+  url: https://github.com/NVIDIA/nodewright
+  description: A Kubernetes Operator to manage Node OS customizations.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-25T05:08:15Z'
+  stars: 79
+  readme_url: https://github.com/NVIDIA/nodewright/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ee7d17e0b553f1ab1e4ef7749a9754ea85c021f5
+  manifest_paths:
+  - Makefile
+  - agent/go.mod
+  - agent/Makefile
+  - operator/go.mod
+  - operator/Makefile
+  - tools/go.mod
+  source_files_inspected:
+  - agent/cmd/agent/main.go
+  - operator/cmd/cli/main.go
+  - operator/cmd/manager/main.go
+  - tools/cmd/agentrules/main.go
+  repository_tree:
+    status: captured
+    sha: b07e23f3b2d53e9fce62dd9e88b2e7b09217317b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**NodeWright** is a Kubernetes-aware package manager for cluster administrators to safely modify and
+    maintain underlying host declaratively at scale.'
+  why_used: A Kubernetes Operator to manage Node OS customizations.
+  core_features:
+  - name: '**Interruption Budget:** percent of nodes or count'
+    description: '**Interruption Budget:** percent of nodes or count'
+    evidence:
+    - README.md#Key Features
+  - name: '**Node Selectors:** selectors for which nodes to apply to (node labels)'
+    description: '**Node Selectors:** selectors for which nodes to apply to (node labels)'
+    evidence:
+    - README.md#Key Features
+  - name: '**Pod Non Interrupt Labels:** labels for pods to **never** interrupt'
+    description: '**Pod Non Interrupt Labels:** labels for pods to **never** interrupt'
+    evidence:
+    - README.md#Key Features
+  - name: '**Package Interrupt:** service (containerd, cron, anything systemd), or reboot'
+    description: '**Package Interrupt:** service (containerd, cron, anything systemd), or reboot'
+    evidence:
+    - README.md#Key Features
+  - name: '**Additional Tolerations:** are tolerations added to the packages'
+    description: '**Additional Tolerations:** are tolerations added to the packages'
+    evidence:
+    - README.md#Key Features
+  - name: '**Runtime Required**: requires node to come into the cluster with a taint, and will do work prior to
+      removing custom taint.'
+    description: '**Runtime Required**: requires node to come into the cluster with a taint, and will do work prior
+      to removing custom taint.'
+    evidence:
+    - README.md#Key Features
+  - name: '**Resource Management:** NodeWright uses Kubernetes LimitRange to set default CPU and memory requests/limits
+      for all containers in its namespace. You can overri'
+    description: '**Resource Management:** NodeWright uses Kubernetes LimitRange to set default CPU and memory requests/limits
+      for all containers in its namespace. You can override these defaults per-package in your NodeWright CR. Strict
+      validation is enforced: if you set any resource override, you must set all four fields (cpuRequest, cpuLimit,
+      memoryRequest, memoryLimit), and limits must be >= requests. See docs/operations/resource-management.md for
+      details and examples.'
+    evidence:
+    - README.md#Key Features
+  - name: '**Explicit Uninstall**: controlled, explicit uninstall of packages from nodes with uninstall.enabled
+      and uninstall.apply fields, webhook guards, finalizer-drive'
+    description: '**Explicit Uninstall**: controlled, explicit uninstall of packages from nodes with uninstall.enabled
+      and uninstall.apply fields, webhook guards, finalizer-driven cleanup on CR deletion, and cancel support.'
+    evidence:
+    - README.md#Key Features
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - JavaScript
+    - Makefile
+    - Python
+    - Go Template
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - cel.dev/expr
+    - github.com/Azure/go-ansiterm
+    - github.com/Masterminds/semver/v3
+    - github.com/antlr4-go/antlr/v4
+    - github.com/beorn7/perks
+    - github.com/blang/semver/v4
+    - github.com/cenkalti/backoff/v7
+    - github.com/cespare/xxhash/v2
+    - github.com/davecgh/go-spew
+    - github.com/emicklei/go-restful/v3
+    - github.com/evanphx/json-patch
+    - github.com/evanphx/json-patch/v5
+    - github.com/felixge/httpsnoop
+    - github.com/fsnotify/fsnotify
+    - github.com/fxamacker/cbor/v2
+    - github.com/go-errors/errors
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/go-logr/zapr
+    - github.com/go-openapi/core/json
+    - github.com/go-openapi/go-yaml
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/go-openapi/swag/cmdutils
+    - github.com/go-openapi/swag/conv
+    - github.com/go-openapi/swag/fileutils
+    - github.com/go-openapi/swag/jsonutils
+    - github.com/go-openapi/swag/loading
+    - github.com/go-openapi/swag/mangling
+    - github.com/go-openapi/swag/netutils
+    - github.com/go-openapi/swag/pools
+    - github.com/go-openapi/swag/stringutils
+    - github.com/go-openapi/swag/typeutils
+    - github.com/go-openapi/swag/yamlutils
+    - github.com/go-task/slim-sprig/v3
+    - github.com/google/btree
+    - github.com/google/cel-go
+    - github.com/google/gnostic-models
+    - github.com/google/go-cmp
+    - github.com/google/pprof
+    - github.com/google/uuid
+    - github.com/grpc-ecosystem/grpc-gateway/v2
+    - github.com/inconshreveable/mousetrap
+    - github.com/json-iterator/go
+    - github.com/liggitt/tabwriter
+    - github.com/moby/term
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/monochromegane/go-gitignore
+    - github.com/munnerz/goautoneg
+    - github.com/onsi/ginkgo/v2
+    - github.com/onsi/gomega
+    - github.com/pandatix/go-abnf
+    - github.com/peterbourgon/diskv
+    - github.com/pmezard/go-difflib
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/santhosh-tekuri/jsonschema/v6
+    - github.com/sethvargo/go-envconfig/v2
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/stretchr/objx
+    - github.com/stretchr/testify
+    - github.com/x448/float16
+    - github.com/xlab/treeprint
+    - github.com/yuin/gopher-lua
+    - go.opentelemetry.io/auto/sdk
+    - go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/exporters/otlp/otlptrace
+    - go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc
+    - go.opentelemetry.io/otel/log
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/sdk
+    - go.opentelemetry.io/otel/trace
+    - go.opentelemetry.io/proto/otlp
+    - go.uber.org/multierr
+    - go.uber.org/zap
+    - go.yaml.in/yaml/v2
+    - go.yaml.in/yaml/v3
+    - golang.org/x/exp
+    - golang.org/x/mod
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    - golang.org/x/tools
+    - gomodules.xyz/jsonpatch/v2
+    - google.golang.org/genproto/googleapis/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - gopkg.in/evanphx/json-patch.v4
+    - gopkg.in/inf.v0
+    - k8s.io/api
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: agent/cmd/agent/main.go,
+    operator/cmd/cli/main.go, operator/cmd/manager/main.go, tools/cmd/agentrules/main.go'
+  setup_and_usage:
+  - 'Verify installation: kubectl nodewright version --client-only'
+  - 'Verify installation: See the full CLI documentation for a specific version, oras, the release archives, building
+    from source, and detailed usage and examples.'
+  limitations:
+  - 'Security: Please report security vulnerabilities through NVIDIA''s Security Vulnerability Form. Do **not**
+    file public GitHub issues for security reports. See SECURITY.md for details.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nodewright/blob/main/README.md
+  path: README.md
+  blob_sha: ee7d17e0b553f1ab1e4ef7749a9754ea85c021f5
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 2d8b1896414912a0bbcdddafc9e8c3ad2b7f2243
+  retrieved: true
+- type: manifest
+  path: agent/go.mod
+  blob_sha: 716aad7dd5d9697ffb8c45d6efaf277a69255cac
+  retrieved: true
+- type: manifest
+  path: agent/Makefile
+  blob_sha: ed7fc1675ad67bd7c31e1e44116639a76eae6fb3
+  retrieved: true
+- type: manifest
+  path: operator/go.mod
+  blob_sha: bc42dad9a92304788d3a701942707300b42bd766
+  retrieved: true
+- type: manifest
+  path: operator/Makefile
+  blob_sha: d75bd9375ccb240e42aa58a66f667010cdf8b236
+  retrieved: true
+- type: manifest
+  path: tools/go.mod
+  blob_sha: 06b250e5c77b0485fa5d50e35e268a2e28562c63
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 3407724
+    Shell: 163819
+    JavaScript: 104631
+    Makefile: 69685
+    Python: 37193
+    Go Template: 19005
+    Dockerfile: 6302
+- type: Git tree
+  status: captured
+  sha: b07e23f3b2d53e9fce62dd9e88b2e7b09217317b
+  truncated: false
+- type: source_file
+  path: agent/cmd/agent/main.go
+  blob_sha: 811f65fc52496fbe37383a2ff152360cb0fb146f
+  retrieved: true
+- type: source_file
+  path: operator/cmd/cli/main.go
+  blob_sha: e7abcf012659a941f09319aceb6e87f02e3958ed
+  retrieved: true
+- type: source_file
+  path: operator/cmd/manager/main.go
+  blob_sha: 0067c12ffadc1ef172944ecbfa94f179117d7f80
+  retrieved: true
+- type: source_file
+  path: tools/cmd/agentrules/main.go
+  blob_sha: 47afc1648fbcc3ddbe1d30d3ae986e5dc28cd249
+  retrieved: true

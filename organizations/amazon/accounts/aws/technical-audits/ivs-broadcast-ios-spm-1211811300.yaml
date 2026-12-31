@@ -1,0 +1,70 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:21:45+00:00'
+evidence_fingerprint: f9068dd00e8ff0fc800361a99ab1e5f3e8f73840a6114396d9a7a585873e2ee1
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/ivs-broadcast-ios-spm
+  repository_id: 1211811300
+  url: https://github.com/aws/ivs-broadcast-ios-spm
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-22T01:47:00Z'
+  stars: 0
+  readme_url: https://github.com/aws/ivs-broadcast-ios-spm/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 230de7c6b0026901a192fa7e9d357c9d6d8a8768
+  manifest_paths: []
+  source_files_inspected:
+  - Package.swift
+  repository_tree:
+    status: captured
+    sha: 95ea791c70c6c73fa7cb5b6ffa5f069d37b5f3d3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the Swift Package Manager distribution for the Amazon Interactive Video Service
+    (IVS) Broadcast SDK for iOS, including support for real-time streaming.
+  why_used: This repository contains the Swift Package Manager distribution for the Amazon Interactive Video Service
+    (IVS) Broadcast SDK for iOS, including support for real-time streaming.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/ivs-broadcast-ios-spm/blob/main/README.md
+  path: README.md
+  blob_sha: 230de7c6b0026901a192fa7e9d357c9d6d8a8768
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 979
+- type: Git tree
+  status: captured
+  sha: 95ea791c70c6c73fa7cb5b6ffa5f069d37b5f3d3
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: c013ce0e36cccde96fc27c06303335e622ab309b
+  retrieved: true

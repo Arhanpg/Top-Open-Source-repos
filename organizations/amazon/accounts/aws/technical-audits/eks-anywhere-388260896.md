@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-26T19:09:44+00:00
+- Generated: 2026-12-31T21:01:17+00:00
 
 ## Project purpose
 
@@ -53,7 +53,7 @@ No setup information established.
 - Manifests: go.mod, Makefile, conformance/Makefile, designs/Dockerfile, designs/Makefile, docs/Dockerfile
 - Sampled source files: cmd/eks-a-tool/main.go, cmd/eksctl-anywhere/main.go, cmd/integration_test/main.go, manager/main.go
 - Git tree state: captured
-- Evidence fingerprint: f4e52aa0368d6b089ed63abab4d2a150ee7d9bb6c1689aec950fa76f9062f264
+- Evidence fingerprint: e5b4871053620be22a1336a6393571ac6a89063cd35d1761352503714ba8bbae
 
 ## Unverified / unknown
 

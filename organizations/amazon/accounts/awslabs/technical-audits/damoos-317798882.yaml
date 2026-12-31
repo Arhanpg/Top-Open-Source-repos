@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:10:45+00:00'
+evidence_fingerprint: f68035756c2a02f3757470f2d39c4d2c76005126a10577205b6fb7be1391d5af
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/damoos
+  repository_id: 317798882
+  url: https://github.com/awslabs/damoos
+  description: DAMON-based Optimal Operation Schemes
+  default_branch: main
+  license_spdx: GPL-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-09-05T01:47:05Z'
+  stars: 17
+  readme_url: https://github.com/awslabs/damoos/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5d02a1ed93682d34bc5e80012a128649d0b17ced
+  manifest_paths:
+  - scheme_adapters/multiD_polyfit_adapter/requirements.txt
+  - scheme_adapters/polyfit_adapter/requirements.txt
+  - scheme_adapters/pso_adapter/requirements.txt
+  - scheme_adapters/simple_adapter/requirements.txt
+  - scheme_adapters/simple_rl_adapter/requirements.txt
+  source_files_inspected:
+  - damoos.sh
+  - frontend/cleanup.sh
+  - frontend/get_metric.sh
+  - frontend/run_workloads.sh
+  repository_tree:
+    status: captured
+    sha: 688f17a7c9091dd8dcb3b85babe71f3960d1b790
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: THIS REPO IS DEPRECATED =======================
+  why_used: DAMON-based Optimal Operation Schemes
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: damoos.sh, frontend/cleanup.sh,
+    frontend/get_metric.sh, frontend/run_workloads.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/damoos/blob/main/README.md
+  path: README.md
+  blob_sha: 5d02a1ed93682d34bc5e80012a128649d0b17ced
+  retrieved: true
+- type: manifest
+  path: scheme_adapters/multiD_polyfit_adapter/requirements.txt
+  blob_sha: 6dd45dc18923035025d855aaf5cba0428fad57fe
+  retrieved: true
+- type: manifest
+  path: scheme_adapters/polyfit_adapter/requirements.txt
+  blob_sha: 643313e11f550e7d3af19a150bd3acfd0f2ee38c
+  retrieved: true
+- type: manifest
+  path: scheme_adapters/pso_adapter/requirements.txt
+  blob_sha: 6dd45dc18923035025d855aaf5cba0428fad57fe
+  retrieved: true
+- type: manifest
+  path: scheme_adapters/simple_adapter/requirements.txt
+  blob_sha: fcba5eb2d2d9633b89d70c51ab99ac8da918607d
+  retrieved: true
+- type: manifest
+  path: scheme_adapters/simple_rl_adapter/requirements.txt
+  blob_sha: e878ff72dc236aed0b26e3bba001488018449574
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 50680
+    Shell: 26643
+- type: Git tree
+  status: captured
+  sha: 688f17a7c9091dd8dcb3b85babe71f3960d1b790
+  truncated: false
+- type: source_file
+  path: damoos.sh
+  blob_sha: 204a4f34f91ff79a62276a776e8c4ac1d3e4a9ad
+  retrieved: true
+- type: source_file
+  path: frontend/cleanup.sh
+  blob_sha: d86175fc5652ff85aa1477e203e679d5020d9a5f
+  retrieved: true
+- type: source_file
+  path: frontend/get_metric.sh
+  blob_sha: b46750da29c3486f07540f1f0e1529c0b58f7733
+  retrieved: true
+- type: source_file
+  path: frontend/run_workloads.sh
+  blob_sha: 212d38aa98d8f66eb81ee1c9ef61e80d5284cbdd
+  retrieved: true

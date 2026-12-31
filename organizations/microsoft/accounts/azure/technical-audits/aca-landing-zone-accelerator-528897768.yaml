@@ -1,0 +1,186 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:10:53+00:00'
+evidence_fingerprint: 228198f568a637c5b29dff94f81bc749a4317886af15abe37c5c740ec7244a05
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/aca-landing-zone-accelerator
+  repository_id: 528897768
+  url: https://github.com/Azure/aca-landing-zone-accelerator
+  description: The Azure Container Apps landing zone accelerator is an open-source collection of architectural guidance
+    and reference implementation to accelerate deployment of Azure Container Apps at scale.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-03T01:32:11Z'
+  stars: 217
+  readme_url: https://github.com/Azure/aca-landing-zone-accelerator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 611ce8ae15d95131cbf43616a89f3775df410f34
+  manifest_paths:
+  - scenarios/aca-internal/bicep/sample-apps/PCF-spring-boot/src/pom.xml
+  - scenarios/aca-internal/bicep/sample-apps/jobs/src/aca-jobs/Dockerfile
+  - scenarios/aca-internal/bicep/sample-apps/PCF-spring-boot/src/docker/Dockerfile
+  - scenarios/aca-internal/bicep/sample-apps/PCF-spring-boot/src/spring-petclinic-api-gateway/pom.xml
+  - scenarios/aca-internal/bicep/sample-apps/PCF-spring-boot/src/spring-petclinic-customers-service/pom.xml
+  - scenarios/aca-internal/bicep/sample-apps/PCF-spring-boot/src/spring-petclinic-vets-service/pom.xml
+  source_files_inspected:
+  - scenarios/aca-internal/bicep/sample-apps/PCF-spring-boot/src/spring-petclinic-api-gateway/src/main/resources/static/scripts/app.js
+  - scenarios/aca-internal/bicep/sample-apps/jobs/src/aca-jobs/IJob.cs
+  - scenarios/aca-internal/bicep/sample-apps/jobs/src/aca-jobs/MessageProcessor.cs
+  - scenarios/aca-internal/bicep/sample-apps/jobs/src/aca-jobs/MessageReceiver.cs
+  repository_tree:
+    status: captured
+    sha: d6d3d503ff6eb0c567d2117c0f5342eca00b6b25
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Azure landing zone accelerators provide architectural guidance, reference architectures, reference implementations,
+    and automation to deploy workload platforms on Azure at scale. They are aligned with industry proven practices,
+    such as those presented in Azure landing zones guidance in the Cloud Adoption Framework.
+  why_used: The Azure Container Apps landing zone accelerator is an open-source collection of architectural guidance
+    and reference implementation to accelerate deployment of Azure Container Apps at scale.
+  core_features: []
+  technology_stack:
+    languages:
+    - Bicep
+    - HCL
+    - Java
+    - HTML
+    - C#
+    - JavaScript
+    - Less
+    - Shell
+    - PowerShell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - angular-ui-router
+    - angularjs
+    - api-gateway
+    - assertj-core
+    - bootstrap
+    - cache-api
+    - caffeine
+    - chaos-monkey-spring-boot
+    - customers-service
+    - docker-maven-plugin
+    - git-commit-id-maven-plugin
+    - hsqldb
+    - jakarta.xml.bind-api
+    - jolokia-core
+    - jquery
+    - junit-jupiter-api
+    - junit-jupiter-engine
+    - lombok
+    - maven-release-plugin
+    - maven-resources-plugin
+    - micrometer-registry-prometheus
+    - mockito-core
+    - mockwebserver
+    - mysql-connector-j
+    - resilience4j-micrometer
+    - spring-boot-configuration-processor
+    - spring-boot-devtools
+    - spring-boot-maven-plugin
+    - spring-boot-starter-actuator
+    - spring-boot-starter-cache
+    - spring-boot-starter-data-jpa
+    - spring-boot-starter-parent
+    - spring-boot-starter-test
+    - spring-boot-starter-web
+    - spring-cloud-azure-dependencies
+    - spring-cloud-azure-starter-jdbc-mysql
+    - spring-cloud-dependencies
+    - spring-cloud-services-dependencies
+    - spring-cloud-services-starter-config-client
+    - spring-cloud-services-starter-service-registry
+    - spring-cloud-starter-bootstrap
+    - spring-cloud-starter-circuitbreaker-reactor-resilience4j
+    - spring-cloud-starter-gateway
+    - spring-cloud-starter-sleuth
+    - spring-petclinic-microservices
+    - vets-service
+    - webjars-locator-core
+    - wro4j-maven-plugin
+    build_and_package_tools:
+    - Docker build configuration
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scenarios/aca-internal/bicep/sample-apps/PCF-spring-boot/src/spring-petclinic-api-gateway/src/main/resources/static/scripts/app.js,
+    scenarios/aca-internal/bicep/sample-apps/jobs/src/aca-jobs/IJob.cs, scenarios/aca-internal/bicep/sample-apps/jobs/src/aca-jobs/MessageProcessor.cs,
+    scenarios/aca-internal/bicep/sample-apps/jobs/src/aca-jobs/MessageReceiver.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/aca-landing-zone-accelerator/blob/main/README.md
+  path: README.md
+  blob_sha: 611ce8ae15d95131cbf43616a89f3775df410f34
+  retrieved: true
+- type: manifest
+  path: scenarios/aca-internal/bicep/sample-apps/PCF-spring-boot/src/pom.xml
+  blob_sha: 9902ce03457a4ed20d95ac187675bef99138cad9
+  retrieved: true
+- type: manifest
+  path: scenarios/aca-internal/bicep/sample-apps/jobs/src/aca-jobs/Dockerfile
+  blob_sha: ba660082c536934fe78d93da8764629490755263
+  retrieved: true
+- type: manifest
+  path: scenarios/aca-internal/bicep/sample-apps/PCF-spring-boot/src/docker/Dockerfile
+  blob_sha: d49a4b3fdc9cb3c650c3f0d8e010fa92923c9eec
+  retrieved: true
+- type: manifest
+  path: scenarios/aca-internal/bicep/sample-apps/PCF-spring-boot/src/spring-petclinic-api-gateway/pom.xml
+  blob_sha: fac219441f84bb30f4ee98f99d44793d592e8e6c
+  retrieved: true
+- type: manifest
+  path: scenarios/aca-internal/bicep/sample-apps/PCF-spring-boot/src/spring-petclinic-customers-service/pom.xml
+  blob_sha: c4f179bdf1c147d1f39e1ea8e3e631bf3bd4eede
+  retrieved: true
+- type: manifest
+  path: scenarios/aca-internal/bicep/sample-apps/PCF-spring-boot/src/spring-petclinic-vets-service/pom.xml
+  blob_sha: 3f96b445014013e3caf67e0b4e1991da61df3542
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Bicep: 423420
+    HCL: 136841
+    Java: 67893
+    HTML: 12368
+    C#: 10180
+    JavaScript: 9562
+    Less: 8815
+    Shell: 6655
+    PowerShell: 1704
+    Dockerfile: 1523
+- type: Git tree
+  status: captured
+  sha: d6d3d503ff6eb0c567d2117c0f5342eca00b6b25
+  truncated: false
+- type: source_file
+  path: scenarios/aca-internal/bicep/sample-apps/PCF-spring-boot/src/spring-petclinic-api-gateway/src/main/resources/static/scripts/app.js
+  blob_sha: 66db62a2716d5d8b58b7cca98bd86ce9600f7632
+  retrieved: true
+- type: source_file
+  path: scenarios/aca-internal/bicep/sample-apps/jobs/src/aca-jobs/IJob.cs
+  blob_sha: fa7c9452a7cd9afbabcdf9ba9f5cc21e83beee2b
+  retrieved: true
+- type: source_file
+  path: scenarios/aca-internal/bicep/sample-apps/jobs/src/aca-jobs/MessageProcessor.cs
+  blob_sha: d05d94ffcf18b54a2b75268deca7738a13fd1d2d
+  retrieved: true
+- type: source_file
+  path: scenarios/aca-internal/bicep/sample-apps/jobs/src/aca-jobs/MessageReceiver.cs
+  blob_sha: ed35fc18b432a58679f5c1ff1500ff673afbd603
+  retrieved: true

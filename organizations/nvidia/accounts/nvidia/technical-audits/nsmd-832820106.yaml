@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:26:06+00:00'
+evidence_fingerprint: 0064861b68108250252406f2796e1429be22984258fb76f7610136251e3cc2ef
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nsmd
+  repository_id: 832820106
+  url: https://github.com/NVIDIA/nsmd
+  description: MCTP VDM-based Nvidia System Management API
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-24T20:57:46Z'
+  stars: 12
+  readme_url: https://github.com/NVIDIA/nsmd/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: 46a5ddc124cabc95c41241917ed902a74bef4eec
+  manifest_paths: []
+  source_files_inspected:
+  - common/coroutine.hpp
+  - common/coroutineSemaphore.hpp
+  - common/dBusAsyncUtils.hpp
+  - common/dBusHandler.cpp
+  repository_tree:
+    status: captured
+    sha: c508f202ec2059961e32cfee934f2d06cce373a8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: bash sudo apt update && sudo apt install build-essential g++-14 gcc-14 libdbus-1-dev libssl-dev nlohmann-json3-dev
+    pkg-config python3-dev sccache valgrind pip install --user meson ninja
+  why_used: MCTP VDM-based Nvidia System Management API
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - Meson
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: common/coroutine.hpp,
+    common/coroutineSemaphore.hpp, common/dBusAsyncUtils.hpp, common/dBusHandler.cpp'
+  setup_and_usage:
+  - 'Installing clang-format-20 for CI Usage: To ensure code consistency and formatting standards in the CI pipeline,
+    clang-format-20 needs to be installed. Follow the steps below to install clang-format-20 on your system:'
+  - 'Class Inheritance and Usage Context: **CRITICAL:** The shouldLog() API is available only in classes that inherit
+    from NsmObject, which inherits from StateChangeLogger:'
+  - 'Class Inheritance and Usage Context: class StateChangeLogger {'
+  - 'Class Inheritance and Usage Context: // Provides shouldLog() method'
+  - 'Class Inheritance and Usage Context: class NsmObject : virtual public StateChangeLogger {'
+  - 'Class Inheritance and Usage Context: // Inherits shouldLog() method'
+  - 'Class Inheritance and Usage Context: class YourClass : public NsmObject {'
+  - 'Class Inheritance and Usage Context: // Your class has access to shouldLog() via inheritance'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nsmd/blob/develop/README.md
+  path: README.md
+  blob_sha: 46a5ddc124cabc95c41241917ed902a74bef4eec
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 20711729
+    C: 1747692
+    Meson: 113605
+    Python: 54491
+- type: Git tree
+  status: captured
+  sha: c508f202ec2059961e32cfee934f2d06cce373a8
+  truncated: false
+- type: source_file
+  path: common/coroutine.hpp
+  blob_sha: 39b451d4b790b045109a660dc65fe7a4e96151fe
+  retrieved: true
+- type: source_file
+  path: common/coroutineSemaphore.hpp
+  blob_sha: f6d5d007d88ee1a7ef86e91d9024b17b727663b5
+  retrieved: true
+- type: source_file
+  path: common/dBusAsyncUtils.hpp
+  blob_sha: 1978b4f4b50cd02773a29ec767f62a0a86198aa3
+  retrieved: true
+- type: source_file
+  path: common/dBusHandler.cpp
+  blob_sha: 11666c12a00af4832ed96d016cb2a8091c73830b
+  retrieved: true

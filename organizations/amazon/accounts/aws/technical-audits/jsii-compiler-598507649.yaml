@@ -1,0 +1,170 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:26:31+00:00'
+evidence_fingerprint: 5a5583b6bf82d7d08e707e8b520591ef64e1974e566e22f62a33ed7c02d38e4c
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/jsii-compiler
+  repository_id: 598507649
+  url: https://github.com/aws/jsii-compiler
+  description: The jsii compiler for TypeScript
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-27T00:25:55Z'
+  stars: 50
+  readme_url: https://github.com/aws/jsii-compiler/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 75175706cced1f5805da3fcf364f14da6255b2f4
+  manifest_paths:
+  - package.json
+  - fixtures/jsii-calc/package.json
+  - tsdk/ts6/package.json
+  - fixtures/@fixtures/jsii-calc-bundled/package.json
+  - fixtures/@fixtures/jsii-composite/package.json
+  - fixtures/@scope/jsii-calc-base-of-base/package.json
+  source_files_inspected:
+  - fixtures/@fixtures/jsii-composite/lib/index.ts
+  - fixtures/@scope/jsii-calc-base-of-base/lib/index.ts
+  - fixtures/@scope/jsii-calc-base/lib/deep/index.ts
+  - fixtures/@scope/jsii-calc-base/lib/index.ts
+  repository_tree:
+    status: captured
+    sha: 62708ac72442dfc74356c6e1b901b28f2be68a27
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: jsii allows code in any language to naturally interact with JavaScript classes. It is the technology
+    that enables the [AWS Cloud Development Kit][cdk] to deliver polyglot libraries from a single codebase!
+  why_used: The jsii compiler for TypeScript
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Shell
+    - JavaScript
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@actions/core'
+    - '@actions/github'
+    - '@fixtures/jsii-calc-bundled'
+    - '@jsii/check-node'
+    - '@jsii/spec'
+    - '@microsoft/tsdoc'
+    - '@scope/jsii-calc-base'
+    - '@scope/jsii-calc-lib'
+    - '@swc/core'
+    - '@swc/jest'
+    - '@types/clone'
+    - '@types/deep-equal'
+    - '@types/glob'
+    - '@types/jest'
+    - '@types/lockfile'
+    - '@types/node'
+    - '@types/semver'
+    - '@types/tar'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@typescript/native'
+    - case
+    - chalk
+    - clone
+    - constructs
+    - eslint
+    - eslint-config-prettier
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - eslint-plugin-prettier
+    - eslint-plugin-unicorn
+    - fast-check
+    - fast-deep-equal
+    - glob
+    - jest
+    - jsii-1.x
+    - lockfile
+    - log4js
+    - npm
+    - npm-check-updates
+    - prettier
+    - projen
+    - semver
+    - semver-intersect
+    - spdx-license-list
+    - tar
+    - tsx
+    - typescript
+    - yargs
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: fixtures/@fixtures/jsii-composite/lib/index.ts,
+    fixtures/@scope/jsii-calc-base-of-base/lib/index.ts, fixtures/@scope/jsii-calc-base/lib/deep/index.ts, fixtures/@scope/jsii-calc-base/lib/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/jsii-compiler/blob/main/README.md
+  path: README.md
+  blob_sha: 75175706cced1f5805da3fcf364f14da6255b2f4
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: ca7693d45f6a33e8a6c5d649b6f4f4fa85e57f53
+  retrieved: true
+- type: manifest
+  path: fixtures/jsii-calc/package.json
+  blob_sha: 9bfbd740ffbd645bbeb38ec59c405f694b101993
+  retrieved: true
+- type: manifest
+  path: tsdk/ts6/package.json
+  blob_sha: cc77cc67bf40c06e9a89472e5578c0cc7aaf1b42
+  retrieved: true
+- type: manifest
+  path: fixtures/@fixtures/jsii-calc-bundled/package.json
+  blob_sha: e07c358a9373d7e84cdb3020a331f2efc6f9cfec
+  retrieved: true
+- type: manifest
+  path: fixtures/@fixtures/jsii-composite/package.json
+  blob_sha: f87183a3059a396fa6def91464eaeea9ff669cc8
+  retrieved: true
+- type: manifest
+  path: fixtures/@scope/jsii-calc-base-of-base/package.json
+  blob_sha: eaffc365035cb166337aa69b078879852a782f59
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 1994494
+    Shell: 932
+    JavaScript: 931
+    Batchfile: 30
+- type: Git tree
+  status: captured
+  sha: 62708ac72442dfc74356c6e1b901b28f2be68a27
+  truncated: false
+- type: source_file
+  path: fixtures/@fixtures/jsii-composite/lib/index.ts
+  blob_sha: c9d0031e6a0702993e246f60f71117987e827552
+  retrieved: true
+- type: source_file
+  path: fixtures/@scope/jsii-calc-base-of-base/lib/index.ts
+  blob_sha: c9d0031e6a0702993e246f60f71117987e827552
+  retrieved: true
+- type: source_file
+  path: fixtures/@scope/jsii-calc-base/lib/deep/index.ts
+  blob_sha: 714278cc1871067e0ec9b3577a42e0446fd336eb
+  retrieved: true
+- type: source_file
+  path: fixtures/@scope/jsii-calc-base/lib/index.ts
+  blob_sha: 5b7d8f1d1f676e9a0c3d49d789568ac6190ed0ef
+  retrieved: true

@@ -1,0 +1,176 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:08:17+00:00'
+evidence_fingerprint: 594d00451c5676ae088f64628dbfbee68c9d08974aaa9d3ff4cca8f113fb461f
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/aca-java-runtimes-workshop
+  repository_id: 535709619
+  url: https://github.com/Azure/aca-java-runtimes-workshop
+  description: Host the code and the documentation of the Azure Container Apps workshop for Java runtimes (Quarkus,
+    Micronaut, Spring Boot)
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-14T21:18:42Z'
+  stars: 17
+  readme_url: https://github.com/Azure/aca-java-runtimes-workshop/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 04835e4b947f2441ab6de2c4ad7c02485c104cf6
+  manifest_paths:
+  - pom.xml
+  - docs/pom.xml
+  - micronaut-app/pom.xml
+  - quarkus-app/pom.xml
+  - springboot-app/pom.xml
+  - scripts/jmeter/pom.xml
+  source_files_inspected:
+  - micronaut-app/src/main/java/io/containerapps/javaruntime/workshop/micronaut/Application.java
+  - micronaut-app/src/main/java/io/containerapps/javaruntime/workshop/micronaut/MicronautResource.java
+  - micronaut-app/src/main/java/io/containerapps/javaruntime/workshop/micronaut/Statistics.java
+  - micronaut-app/src/main/java/io/containerapps/javaruntime/workshop/micronaut/StatisticsRepository.java
+  repository_tree:
+    status: captured
+    sha: 50006bbaf959df9be3948920f70028f41c4e962b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Check the Workshop.
+  why_used: Host the code and the documentation of the Azure Container Apps workshop for Java runtimes (Quarkus,
+    Micronaut, Spring Boot)
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - Java
+    - Shell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - ${quarkus.platform.artifact-id}
+    - asciidoctor-maven-plugin
+    - asciidoctorj-diagram
+    - asciidoctorj-diagram-plantuml
+    - docs
+    - jakarta.annotation-api
+    - jmeter-maven-plugin
+    - jmeter-scripts
+    - junit-jupiter
+    - junit-jupiter-api
+    - junit-jupiter-engine
+    - logback-classic
+    - maven-compiler-plugin
+    - maven-failsafe-plugin
+    - maven-surefire-plugin
+    - micronaut-app
+    - micronaut-data-hibernate-jpa
+    - micronaut-data-processor
+    - micronaut-graal
+    - micronaut-http-client
+    - micronaut-http-server-netty
+    - micronaut-http-validation
+    - micronaut-inject
+    - micronaut-inject-java
+    - micronaut-jackson-databind
+    - micronaut-jdbc-hikari
+    - micronaut-maven-plugin
+    - micronaut-parent
+    - micronaut-test-junit5
+    - micronaut-test-rest-assured
+    - micronaut-validation
+    - parent
+    - plantuml
+    - plantuml-maven-plugin
+    - postgresql
+    - quarkus-app
+    - quarkus-arc
+    - quarkus-hibernate-orm
+    - quarkus-hibernate-orm-panache
+    - quarkus-jdbc-postgresql
+    - quarkus-junit5
+    - quarkus-maven-plugin
+    - quarkus-resteasy
+    - quarkus-resteasy-jsonb
+    - rest-assured
+    - spring-boot-maven-plugin
+    - spring-boot-starter-data-jpa
+    - spring-boot-starter-parent
+    - spring-boot-starter-test
+    - spring-boot-starter-web
+    - springboot-app
+    - testcontainers
+    - testcontainers-bom
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: micronaut-app/src/main/java/io/containerapps/javaruntime/workshop/micronaut/Application.java,
+    micronaut-app/src/main/java/io/containerapps/javaruntime/workshop/micronaut/MicronautResource.java, micronaut-app/src/main/java/io/containerapps/javaruntime/workshop/micronaut/Statistics.java,
+    micronaut-app/src/main/java/io/containerapps/javaruntime/workshop/micronaut/StatisticsRepository.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/aca-java-runtimes-workshop/blob/main/README.md
+  path: README.md
+  blob_sha: 04835e4b947f2441ab6de2c4ad7c02485c104cf6
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 7508bb42d27b8765df705e3e63e3ce7bc4e1e1d5
+  retrieved: true
+- type: manifest
+  path: docs/pom.xml
+  blob_sha: 5eb9abc93f4429a00098eb4804883eb5d04eb373
+  retrieved: true
+- type: manifest
+  path: micronaut-app/pom.xml
+  blob_sha: 8919c1d529effd234c59f0aebff499e62275a7b9
+  retrieved: true
+- type: manifest
+  path: quarkus-app/pom.xml
+  blob_sha: 4915776e3804bc9b9b3fa249e12b61e95f372fec
+  retrieved: true
+- type: manifest
+  path: springboot-app/pom.xml
+  blob_sha: fae9592ff3e83d9102539884672f7fda1815316b
+  retrieved: true
+- type: manifest
+  path: scripts/jmeter/pom.xml
+  blob_sha: 6c9ec48b2919a87388053c139ae0e501150611fc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 245914
+    Java: 33380
+    Shell: 28360
+    Batchfile: 7680
+- type: Git tree
+  status: captured
+  sha: 50006bbaf959df9be3948920f70028f41c4e962b
+  truncated: false
+- type: source_file
+  path: micronaut-app/src/main/java/io/containerapps/javaruntime/workshop/micronaut/Application.java
+  blob_sha: 5e787beb70764ec0135d4fc4473f447b9ad2efb5
+  retrieved: true
+- type: source_file
+  path: micronaut-app/src/main/java/io/containerapps/javaruntime/workshop/micronaut/MicronautResource.java
+  blob_sha: 658d4a26617bde26e27a051dffd5f7bd10f6b0bd
+  retrieved: true
+- type: source_file
+  path: micronaut-app/src/main/java/io/containerapps/javaruntime/workshop/micronaut/Statistics.java
+  blob_sha: 811db33aa348e655d18ddb1f88061c7bd4991223
+  retrieved: true
+- type: source_file
+  path: micronaut-app/src/main/java/io/containerapps/javaruntime/workshop/micronaut/StatisticsRepository.java
+  blob_sha: 3e13557cb50fbea9e91f7fd1708d0d4bdeffb50f
+  retrieved: true

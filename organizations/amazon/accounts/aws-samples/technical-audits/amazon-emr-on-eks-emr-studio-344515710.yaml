@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:09:20+00:00'
+evidence_fingerprint: ec4d1b54fd13022ecbef5bfe455c4f0f3546a77a90de2a8d467ed8815292dc31
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-emr-on-eks-emr-studio
+  repository_id: 344515710
+  url: https://github.com/aws-samples/amazon-emr-on-eks-emr-studio
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-07-01T14:04:09Z'
+  stars: 5
+  readme_url: https://github.com/aws-samples/amazon-emr-on-eks-emr-studio/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7215c41953958b9efc1065db9256950dc530d292
+  manifest_paths: []
+  source_files_inspected:
+  - deploy_eks_cluster_bash.sh
+  - deploy_eks_cluster_fargate_bash.sh
+  - parameters.sh
+  - prepare_cloud9.sh
+  repository_tree:
+    status: captured
+    sha: 85a1c753ff50390a531028ad7c3418a4d977a3e6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon EMR on EKS provides a deployment option for Amazon EMR that allows you to run analytics workloads
+    on Amazon Elastic Kubernetes Service (EKS). This is an attractive option as it permits running applications
+    on a common pool of resources without having to provision infrastructure. In addition, you can use Amazon EMR
+    Studio to build analytics code running on EKS clusters. EMR Studio is a web-based, integrated development environment
+    (IDE) using fully managed Jupyter notebooks that can be attached to any EMR cluster including EMR on EKS. It
+    uses AWS Single Sign-On (SSO) to log directly to EMR Studio through a secure URL using corporate credentials.
+  why_used: Amazon EMR on EKS provides a deployment option for Amazon EMR that allows you to run analytics workloads
+    on Amazon Elastic Kubernetes Service (EKS). This is an attractive option as it permits running applications
+    on a common pool of resources without having to provision infrastructure. In addition, you can use Amazon EMR
+    Studio to build analytics code running on EKS clusters. EMR Studio is a web-based, integrated development environment
+    (IDE) using fully managed Jupyter notebooks that can be attached to any EMR cluster including EMR on EKS. It
+    uses AWS Single Sign-On (SSO) to log directly to EMR Studio through a secure URL using corporate credentials.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: deploy_eks_cluster_bash.sh,
+    deploy_eks_cluster_fargate_bash.sh, parameters.sh, prepare_cloud9.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-emr-on-eks-emr-studio/blob/main/README.md
+  path: README.md
+  blob_sha: 7215c41953958b9efc1065db9256950dc530d292
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 45747
+- type: Git tree
+  status: captured
+  sha: 85a1c753ff50390a531028ad7c3418a4d977a3e6
+  truncated: false
+- type: source_file
+  path: deploy_eks_cluster_bash.sh
+  blob_sha: 9ca6d567ded57b3f48b8a6eb640a8867a6f7546d
+  retrieved: true
+- type: source_file
+  path: deploy_eks_cluster_fargate_bash.sh
+  blob_sha: b62f5c93ee2ddcf70832c6bf6a036753207a9db4
+  retrieved: true
+- type: source_file
+  path: parameters.sh
+  blob_sha: b901ae7e2d509e389c4101a3ef4d758b9be26d97
+  retrieved: true
+- type: source_file
+  path: prepare_cloud9.sh
+  blob_sha: 90e5cbf809cdfc31d3f3000c65173715ce72f88d
+  retrieved: true

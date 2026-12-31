@@ -1,0 +1,131 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:27:02+00:00'
+evidence_fingerprint: 5536e0439aec178e7e56870ab9fd5b45d78bc50fb627f84def7d3ade80a3ad12
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BuildCast
+  repository_id: 90911620
+  url: https://github.com/microsoft/BuildCast
+  description: Example UWP Media Application to show best practices
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-13T17:50:04Z'
+  stars: 454
+  readme_url: https://github.com/microsoft/BuildCast/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ab0119422d33e61ec86b1abc89fe4b0bd748f26c
+  manifest_paths: []
+  source_files_inspected:
+  - src/BuildCast/App.xaml.cs
+  - src/BuildCast/Controls/CustomMediaPlayer.xaml.cs
+  - src/BuildCast/Controls/CustomMTC.xaml.cs
+  - src/BuildCast/Controls/RemoteControl.xaml.cs
+  repository_tree:
+    status: captured
+    sha: bee2a8a4a2458cd9ffee9e983f8510fb67405a74
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '--- topic: sample languages: products: ---'
+  why_used: Example UWP Media Application to show best practices
+  core_features:
+  - name: Fluent design system (Acrylic material, Reveal highlight, Connected animations, ParallaxView, an Adobe
+      XD UX Prototype etc)
+    description: Fluent design system (Acrylic material, Reveal highlight, Connected animations, ParallaxView, an
+      Adobe XD UX Prototype etc)
+    evidence:
+    - README.md#Features
+  - name: XAML controls and features (NavigationView, swipe commanding, context menu with icons and SVG assets,
+      LoadedImageService, conditional XAML etc)
+    description: XAML controls and features (NavigationView, swipe commanding, context menu with icons and SVG assets,
+      LoadedImageService, conditional XAML etc)
+    evidence:
+    - README.md#Features
+  - name: Media playback including picture-in-picture and fullscreen views
+    description: Media playback including picture-in-picture and fullscreen views
+    evidence:
+    - README.md#Features
+  - name: Inking and smart ink
+    description: Inking and smart ink
+    evidence:
+    - README.md#Features
+  - name: Project Rome and AppServices
+    description: Project Rome and AppServices
+    evidence:
+    - README.md#Features
+  - name: Background download service, Entity Framework and SQLite
+    description: Background download service, Entity Framework and SQLite
+    evidence:
+    - README.md#Features
+  - name: Windows composition APIs (InteractionTracker, implicit animations, scene lighting)
+    description: Windows composition APIs (InteractionTracker, implicit animations, scene lighting)
+    evidence:
+    - README.md#Features
+  - name: Notifications with progress bar
+    description: Notifications with progress bar
+    evidence:
+    - README.md#Features
+  - name: Share contract
+    description: Share contract
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/BuildCast/App.xaml.cs,
+    src/BuildCast/Controls/CustomMediaPlayer.xaml.cs, src/BuildCast/Controls/CustomMTC.xaml.cs, src/BuildCast/Controls/RemoteControl.xaml.cs'
+  setup_and_usage: []
+  limitations:
+  - 'Known Issues: - Download progress reported via toasts / action center will not update when the app quits, even
+    though the download will proceed using background transfer service. This is due to a known platform gap'
+  - 'Known Issues: - Deploying / running BuildCast on a XBOX will result in the app crashing due to a platform bug
+    that is being investigated. More details here.'
+  - 'Known Issues: - A number of warnings have not been addressed'
+  - 'Known Issues: - Things that didn''t make it from the Build talk:'
+  - 'Known Issues: - TreeView control: did not ship in the final Fall Creator''s update'
+  - 'Known Issues: - 360 video playback: this will come in a future update to the app'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BuildCast/blob/master/README.md
+  path: README.md
+  blob_sha: ab0119422d33e61ec86b1abc89fe4b0bd748f26c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 374856
+- type: Git tree
+  status: captured
+  sha: bee2a8a4a2458cd9ffee9e983f8510fb67405a74
+  truncated: false
+- type: source_file
+  path: src/BuildCast/App.xaml.cs
+  blob_sha: a56752928f67eb27b6977d8271f1b295ea2b05ca
+  retrieved: true
+- type: source_file
+  path: src/BuildCast/Controls/CustomMediaPlayer.xaml.cs
+  blob_sha: 5504fceaffd23474d9a0c648b8436b469ba3f121
+  retrieved: true
+- type: source_file
+  path: src/BuildCast/Controls/CustomMTC.xaml.cs
+  blob_sha: 0e6e12d00534faac0954cff8feb69475868a7925
+  retrieved: true
+- type: source_file
+  path: src/BuildCast/Controls/RemoteControl.xaml.cs
+  blob_sha: ae443528041e3302f22e459993dad0f1bd27bea5
+  retrieved: true

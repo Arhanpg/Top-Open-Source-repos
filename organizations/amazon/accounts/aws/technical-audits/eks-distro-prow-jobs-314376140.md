@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-26T19:18:03+00:00
+- Generated: 2026-12-31T21:07:52+00:00
 
 ## Project purpose
 
@@ -54,7 +54,7 @@ No setup information established.
 - Manifests: go.mod, linter/Makefile, templater/Makefile
 - Sampled source files: linter/main.go, templater/main.go, scripts/buildkitd-entrypoint.sh, scripts/disk-usage-entrypoint.sh
 - Git tree state: captured
-- Evidence fingerprint: bad26e22872ee4b77d7aa64fd5b5405055f36264adff1fe783ff0ef2ee5e5910
+- Evidence fingerprint: 236fa733df71e2fc418d3908aa7b285c76be588d92024d5b91e4fff90241579d
 
 ## Unverified / unknown
 

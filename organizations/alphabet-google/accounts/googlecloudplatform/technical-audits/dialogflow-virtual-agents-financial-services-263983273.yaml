@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:02:24+00:00'
+evidence_fingerprint: 9f83bb946ece6ed4ea4ca71ea19b08ab8cda433ad2f249d34ba02bf2197e3454
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/dialogflow-virtual-agents-financial-services
+  repository_id: 263983273
+  url: https://github.com/GoogleCloudPlatform/dialogflow-virtual-agents-financial-services
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-11-17T20:25:30Z'
+  stars: 8
+  readme_url: https://github.com/GoogleCloudPlatform/dialogflow-virtual-agents-financial-services/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 0658baef656d611e5e9809feecc0913b7daeeda5
+  manifest_paths:
+  - agent-template-banking/agent-template/package.json
+  - agent-template-banking/dialogflow-fulfillment/package.json
+  - agent-template-capital-markets/agent-template/package.json
+  - agent-template-capital-markets/dialogflow-fulfillment/package.json
+  - agent-template-insurance/agent-template/package.json
+  - agent-template-insurance/dialogflow-fulfillment/package.json
+  source_files_inspected:
+  - agent-template-banking/dialogflow-fulfillment/index.js
+  - agent-template-capital-markets/dialogflow-fulfillment/index.js
+  - agent-template-insurance/dialogflow-fulfillment/index.js
+  repository_tree:
+    status: captured
+    sha: d60f113f8e63a134a2565efd50afbc469401f87c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Licensed to the Apache Software Foundation (ASF) under one or more contributor license agreements. See
+    the NOTICE file distributed with this work for additional information regarding copyright ownership. The ASF
+    licenses this file to You under the Apache License, Version 2.0 (the "License"); you may not use this file except
+    in compliance with the License. You may obtain a copy of the License at
+  why_used: Licensed to the Apache Software Foundation (ASF) under one or more contributor license agreements. See
+    the NOTICE file distributed with this work for additional information regarding copyright ownership. The ASF
+    licenses this file to You under the Apache License, Version 2.0 (the "License"); you may not use this file except
+    in compliance with the License. You may obtain a copy of the License at
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@googlemaps/google-maps-services-js'
+    - actions-on-google
+    - dialogflow
+    - dialogflow-fulfillment
+    - firebase-admin
+    - firebase-functions
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: agent-template-banking/dialogflow-fulfillment/index.js,
+    agent-template-capital-markets/dialogflow-fulfillment/index.js, agent-template-insurance/dialogflow-fulfillment/index.js'
+  setup_and_usage: []
+  limitations:
+  - 'Integrate Your Agent with Text-based Third-Party Conversation Platform: Dialogflow has integrated with various
+    text-based conversation platforms such'
+  - 'Integrate Your Agent with Text-based Third-Party Conversation Platform: as Facebook, Telegram, Line, Slack,
+    etc. You can follow instructions in the'
+  - 'Integrate Your Agent with Text-based Third-Party Conversation Platform: Integrations page to integrate'
+  - 'Integrate Your Agent with Text-based Third-Party Conversation Platform: with the platform of your choice.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/dialogflow-virtual-agents-financial-services/blob/master/README.md
+  path: README.md
+  blob_sha: 0658baef656d611e5e9809feecc0913b7daeeda5
+  retrieved: true
+- type: manifest
+  path: agent-template-banking/agent-template/package.json
+  blob_sha: 688e939808b0bf8c432ef202b337538a1a82607d
+  retrieved: true
+- type: manifest
+  path: agent-template-banking/dialogflow-fulfillment/package.json
+  blob_sha: 253f72153fae122c38e08e836e9c60c43d994247
+  retrieved: true
+- type: manifest
+  path: agent-template-capital-markets/agent-template/package.json
+  blob_sha: 688e939808b0bf8c432ef202b337538a1a82607d
+  retrieved: true
+- type: manifest
+  path: agent-template-capital-markets/dialogflow-fulfillment/package.json
+  blob_sha: e6bd3f6f4aa3a4e3d53cfd2866b62e547833e834
+  retrieved: true
+- type: manifest
+  path: agent-template-insurance/agent-template/package.json
+  blob_sha: 688e939808b0bf8c432ef202b337538a1a82607d
+  retrieved: true
+- type: manifest
+  path: agent-template-insurance/dialogflow-fulfillment/package.json
+  blob_sha: e6bd3f6f4aa3a4e3d53cfd2866b62e547833e834
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 23289
+- type: Git tree
+  status: captured
+  sha: d60f113f8e63a134a2565efd50afbc469401f87c
+  truncated: false
+- type: source_file
+  path: agent-template-banking/dialogflow-fulfillment/index.js
+  blob_sha: 55ea59371f22f58ffabcd3c252074402cfd0d456
+  retrieved: true
+- type: source_file
+  path: agent-template-capital-markets/dialogflow-fulfillment/index.js
+  blob_sha: 822b497dfa09db89f7f9c13b15d0cbc8fff77411
+  retrieved: true
+- type: source_file
+  path: agent-template-insurance/dialogflow-fulfillment/index.js
+  blob_sha: fd7bd3569630d63d99e0e81efd732481a6068254
+  retrieved: true

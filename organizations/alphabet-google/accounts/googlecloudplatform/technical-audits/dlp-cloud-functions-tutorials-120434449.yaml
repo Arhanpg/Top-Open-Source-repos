@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:11:40+00:00'
+evidence_fingerprint: cc6067130eb22fb997efc51db5442e3dd9840bbe3c7386de55e7d882fa18d1fb
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/dlp-cloud-functions-tutorials
+  repository_id: 120434449
+  url: https://github.com/GoogleCloudPlatform/dlp-cloud-functions-tutorials
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-05T13:37:31Z'
+  stars: 32
+  readme_url: https://github.com/GoogleCloudPlatform/dlp-cloud-functions-tutorials/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 199a600fe41d834037a7f05b1197233f578c1080
+  manifest_paths:
+  - gcs-dlp-classification-python/requirements.txt
+  - terraform/src/requirements.txt
+  source_files_inspected:
+  - gcs-dlp-classification-python/main.py
+  repository_tree:
+    status: captured
+    sha: 82f1beb0af8dc6a14e9efbfeabf08ed225903a1e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains a set of 'serverless' examples to illustrate how to use the Data Loss Prevention
+    API without managing any servers.
+  why_used: This repository contains a set of 'serverless' examples to illustrate how to use the Data Loss Prevention
+    API without managing any servers.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Python
+    - Shell
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - google-cloud-dlp
+    - google-cloud-logging
+    - google-cloud-pubsub
+    - google-cloud-storage
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: gcs-dlp-classification-python/main.py'
+  setup_and_usage:
+  - 'Quickstart: Clone this repository'
+  - 'Quickstart: git clone https://github.com/GoogleCloudPlatform/dlp-cloud-functions-tutorials.git'
+  - 'Quickstart: Change directory to one of the example directories'
+  - 'Quickstart: Follow the walkthrough in the tutorial associated with the python example for configuration details
+    of Cloud platform products (Cloud Storage, Cloud Pub/Sub and Cloud IAM permissions) and adapt accordingly using
+    the accompanying README for each example.'
+  - 'Quickstart: Note: you may wish to reuse the same project to try all examples if so :'
+  - 'Quickstart: * Ensure you delete all files from the buckets you configured for the first tutorial in the series
+    before re-using.'
+  - 'Quickstart: * Delete any exsting cloud functions you have deployed'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/dlp-cloud-functions-tutorials/blob/master/README.md
+  path: README.md
+  blob_sha: 199a600fe41d834037a7f05b1197233f578c1080
+  retrieved: true
+- type: manifest
+  path: gcs-dlp-classification-python/requirements.txt
+  blob_sha: aabefbf4e31afb507228241dd9075a78eeff6db9
+  retrieved: true
+- type: manifest
+  path: terraform/src/requirements.txt
+  blob_sha: aabefbf4e31afb507228241dd9075a78eeff6db9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 12428
+    Python: 7254
+    Shell: 3126
+    JavaScript: 1946
+- type: Git tree
+  status: captured
+  sha: 82f1beb0af8dc6a14e9efbfeabf08ed225903a1e
+  truncated: false
+- type: source_file
+  path: gcs-dlp-classification-python/main.py
+  blob_sha: 4dc65b1a5e97a4cb35ad419e6594cebd2cd417f8
+  retrieved: true

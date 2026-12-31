@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-26T19:10:55+00:00
+- Generated: 2026-12-31T21:02:33+00:00
 
 ## Project purpose
 
@@ -54,7 +54,7 @@ No setup information established.
 - Manifests: Makefile, tools/version-tracker/go.mod, tools/version-tracker/Makefile, projects/apache/cloudstack-cloudmonkey/Makefile, projects/aquasecurity/trivy/Makefile, projects/aws-containers/hello-eks-anywhere/Makefile
 - Sampled source files: projects/aws/bottlerocket-bootstrap/pkg/providers/snow/main.go, projects/aws/bottlerocket-bootstrap/main.go, projects/aws/image-builder/main.go, projects/aws/upgrader/main.go
 - Git tree state: captured
-- Evidence fingerprint: ddb74ffde759ec8a13d6a77703d796c89eb2501fc259901de29cc5766a4ec265
+- Evidence fingerprint: bcd1d2fe3068d00ec7800635c3a917ca29c12e0a09644fd1e2e92245ebd6531b
 
 ## Unverified / unknown
 

@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:18:02+00:00'
+evidence_fingerprint: 5ff6da89010097cb67a12673dfcca027f1df9e6f33ea742f8751137fa3aa165d
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/docker-ci-helper
+  repository_id: 272782562
+  url: https://github.com/GoogleCloudPlatform/docker-ci-helper
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-13T17:35:05Z'
+  stars: 10
+  readme_url: https://github.com/GoogleCloudPlatform/docker-ci-helper/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ca1af75f3fef041d270a59adadd20df109fddc74
+  manifest_paths:
+  - docker/python/Dockerfile
+  - tests/python/requirements.txt
+  - tests/python/testdata/Dockerfile
+  source_files_inspected:
+  - ci/install-gcloud.sh
+  - run_tests_local.sh
+  - trampoline_v2.sh
+  repository_tree:
+    status: captured
+    sha: 6bce3476cb029c18c36a6e6151e70e67879bf7d1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains trampoline_v2.sh, a shell script for running another script in a Docker container.
+    The primary use case of this shell script is to use it as a test driver on various CI systems.
+  why_used: This repository contains trampoline_v2.sh, a shell script for running another script in a Docker container.
+    The primary use case of this shell script is to use it as a test driver on various CI systems.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - pytest
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ci/install-gcloud.sh,
+    run_tests_local.sh, trampoline_v2.sh'
+  setup_and_usage:
+  - 'Installation: To use the trampoline script, copy the trampoline_v2.sh to your repository ('
+  - 'Installation: example in python-docs-samples'
+  - 'Installation: ) and set build_file in your Kokoro build configuration to the'
+  - 'Installation: file ([example in python-docs-samples''s python3.9 jobs]('
+  - 'Installation: https://github.com/GoogleCloudPlatform/python-docs-samples/blob/6d2cb2fae50370b3f6b9ba17c48fa137ce7f3f5b/.kokoro/python3.9/common.cfg#L29)).'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/docker-ci-helper/blob/master/README.md
+  path: README.md
+  blob_sha: ca1af75f3fef041d270a59adadd20df109fddc74
+  retrieved: true
+- type: manifest
+  path: docker/python/Dockerfile
+  blob_sha: b4329a6cf3e37959552e96464913c5c793be3abe
+  retrieved: true
+- type: manifest
+  path: tests/python/requirements.txt
+  blob_sha: 79738af5f268e456c29a3f2fc6743431a591182e
+  retrieved: true
+- type: manifest
+  path: tests/python/testdata/Dockerfile
+  blob_sha: e18b365e455efcf252dfea512db362098f6aa388
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 19114
+    Python: 7626
+    Dockerfile: 2254
+- type: Git tree
+  status: captured
+  sha: 6bce3476cb029c18c36a6e6151e70e67879bf7d1
+  truncated: false
+- type: source_file
+  path: ci/install-gcloud.sh
+  blob_sha: 4ef6b09df1ed90a0e0b3e5b245da6f2fd07f8ba7
+  retrieved: true
+- type: source_file
+  path: run_tests_local.sh
+  blob_sha: 04346d6b5165d9fd7584d731ad67ead0f8d17f29
+  retrieved: true
+- type: source_file
+  path: trampoline_v2.sh
+  blob_sha: a5e5ed5d905fd24cb569afed812657e7139b7ee9
+  retrieved: true

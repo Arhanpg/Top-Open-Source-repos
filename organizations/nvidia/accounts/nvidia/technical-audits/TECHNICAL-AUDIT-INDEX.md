@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-31T10:06:30+00:00
+Updated: 2026-12-31T21:28:00+00:00
 
 ## Status counts
 
-- evidence_only: 484
+- evidence_only: 505
 - manual_reviewed: 38
 
 ## Repository dossiers
@@ -459,10 +459,31 @@ Updated: 2026-12-31T10:06:30+00:00
 | nephele-319423844 | evidence_only | [nephele-319423844.md](nephele-319423844.md) | [nephele-319423844.yaml](nephele-319423844.yaml) |
 | nephele-packages-319424076 | evidence_only | [nephele-packages-319424076.md](nephele-packages-319424076.md) | [nephele-packages-319424076.yaml](nephele-packages-319424076.yaml) |
 | networking-yang-1154559127 | evidence_only | [networking-yang-1154559127.md](networking-yang-1154559127.md) | [networking-yang-1154559127.yaml](networking-yang-1154559127.yaml) |
+| newton-samples-1398847897 | evidence_only | [newton-samples-1398847897.md](newton-samples-1398847897.md) | [newton-samples-1398847897.yaml](newton-samples-1398847897.yaml) |
+| newton-skills-1365809411 | evidence_only | [newton-skills-1365809411.md](newton-skills-1365809411.md) | [newton-skills-1365809411.yaml](newton-skills-1365809411.yaml) |
+| ngc-container-environment-modules-264042658 | evidence_only | [ngc-container-environment-modules-264042658.md](ngc-container-environment-modules-264042658.md) | [ngc-container-environment-modules-264042658.yaml](ngc-container-environment-modules-264042658.yaml) |
+| ngc-container-replicator-137400565 | evidence_only | [ngc-container-replicator-137400565.md](ngc-container-replicator-137400565.md) | [ngc-container-replicator-137400565.yaml](ngc-container-replicator-137400565.yaml) |
+| ngc-examples-108311179 | evidence_only | [ngc-examples-108311179.md](ngc-examples-108311179.md) | [ngc-examples-108311179.yaml](ngc-examples-108311179.yaml) |
+| ngpt-884321161 | evidence_only | [ngpt-884321161.md](ngpt-884321161.md) | [ngpt-884321161.yaml](ngpt-884321161.yaml) |
+| nim-anywhere-528073285 | evidence_only | [nim-anywhere-528073285.md](nim-anywhere-528073285.md) | [nim-anywhere-528073285.yaml](nim-anywhere-528073285.yaml) |
+| nim-deploy-807269146 | evidence_only | [nim-deploy-807269146.md](nim-deploy-807269146.md) | [nim-deploy-807269146.yaml](nim-deploy-807269146.yaml) |
+| nim-skills-1453340255 | evidence_only | [nim-skills-1453340255.md](nim-skills-1453340255.md) | [nim-skills-1453340255.yaml](nim-skills-1453340255.yaml) |
 | noca-1308157901 | evidence_only | [noca-1308157901.md](noca-1308157901.md) | [noca-1308157901.yaml](noca-1308157901.yaml) |
+| nodewright-892745795 | evidence_only | [nodewright-892745795.md](nodewright-892745795.md) | [nodewright-892745795.yaml](nodewright-892745795.yaml) |
+| nodewright-packages-892746166 | evidence_only | [nodewright-packages-892746166.md](nodewright-packages-892746166.md) | [nodewright-packages-892746166.yaml](nodewright-packages-892746166.yaml) |
 | nomos-1246889904 | evidence_only | [nomos-1246889904.md](nomos-1246889904.md) | [nomos-1246889904.yaml](nomos-1246889904.yaml) |
+| nova-1186506719 | evidence_only | [nova-1186506719.md](nova-1186506719.md) | [nova-1186506719.yaml](nova-1186506719.yaml) |
 | nppdx-1279262943 | evidence_only | [nppdx-1279262943.md](nppdx-1279262943.md) | [nppdx-1279262943.yaml](nppdx-1279262943.yaml) |
+| nsight-1373545014 | evidence_only | [nsight-1373545014.md](nsight-1373545014.md) | [nsight-1373545014.yaml](nsight-1373545014.yaml) |
+| nsight-aftermath-samples-201073293 | evidence_only | [nsight-aftermath-samples-201073293.md](nsight-aftermath-samples-201073293.md) | [nsight-aftermath-samples-201073293.yaml](nsight-aftermath-samples-201073293.yaml) |
+| nsight-perf-daemon-1444552602 | evidence_only | [nsight-perf-daemon-1444552602.md](nsight-perf-daemon-1444552602.md) | [nsight-perf-daemon-1444552602.yaml](nsight-perf-daemon-1444552602.yaml) |
+| nsight-perf-sdk-for-ai-1444563004 | evidence_only | [nsight-perf-sdk-for-ai-1444563004.md](nsight-perf-sdk-for-ai-1444563004.md) | [nsight-perf-sdk-for-ai-1444563004.yaml](nsight-perf-sdk-for-ai-1444563004.yaml) |
+| nsight-python-1083630255 | evidence_only | [nsight-python-1083630255.md](nsight-python-1083630255.md) | [nsight-python-1083630255.yaml](nsight-python-1083630255.yaml) |
+| nsight-training-247754766 | evidence_only | [nsight-training-247754766.md](nsight-training-247754766.md) | [nsight-training-247754766.yaml](nsight-training-247754766.yaml) |
+| nsight-vscode-edition-368908762 | evidence_only | [nsight-vscode-edition-368908762.md](nsight-vscode-edition-368908762.md) | [nsight-vscode-edition-368908762.yaml](nsight-vscode-edition-368908762.yaml) |
 | nsightsystemsplugins-1149770146 | evidence_only | [nsightsystemsplugins-1149770146.md](nsightsystemsplugins-1149770146.md) | [nsightsystemsplugins-1149770146.yaml](nsightsystemsplugins-1149770146.yaml) |
+| nsmd-832820106 | evidence_only | [nsmd-832820106.md](nsmd-832820106.md) | [nsmd-832820106.yaml](nsmd-832820106.yaml) |
+| numba-cuda-803332719 | evidence_only | [numba-cuda-803332719.md](numba-cuda-803332719.md) | [numba-cuda-803332719.yaml](numba-cuda-803332719.yaml) |
 | nurec-1396422519 | evidence_only | [nurec-1396422519.md](nurec-1396422519.md) | [nurec-1396422519.yaml](nurec-1396422519.yaml) |
 | nv-kernels-772692705 | evidence_only | [nv-kernels-772692705.md](nv-kernels-772692705.md) | [nv-kernels-772692705.yaml](nv-kernels-772692705.yaml) |
 | nvflare-388876833 | evidence_only | [nvflare-388876833.md](nvflare-388876833.md) | [nvflare-388876833.yaml](nvflare-388876833.yaml) |

@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:12:04+00:00'
+evidence_fingerprint: 5feed494fe67266e7ebec1b5ed3c641b3c7c03d1ab236c471bf4af882b3cf014
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/data-classification-checker
+  repository_id: 169450670
+  url: https://github.com/awslabs/data-classification-checker
+  description: Type system to detect accidental logging and inappropriate use of critical data in Java applications.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-11-11T13:43:33Z'
+  stars: 8
+  readme_url: https://github.com/awslabs/data-classification-checker/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 33ba58e60c7f63cfce00310e5da06aeb31e5d814
+  manifest_paths:
+  - build.gradle
+  source_files_inspected:
+  - src/main/java/com/amazon/checkerframework/checker/data_classification/ClassificationPolymorphism.java
+  - src/main/java/com/amazon/checkerframework/checker/data_classification/DataClassificationAnnotatedTypeFactory.java
+  - src/main/java/com/amazon/checkerframework/checker/data_classification/DataClassificationChecker.java
+  - src/main/java/com/amazon/checkerframework/checker/data_classification/DataClassificationVisitor.java
+  repository_tree:
+    status: captured
+    sha: f03448b218137ac6f2c5dd1d5eef2aa1e5b73081
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A Java compiler plugin that checks that that data of a certain classification can only be passed to functions
+    that are also classified as being able to handle that data.
+  why_used: Type system to detect accidental logging and inappropriate use of critical data in Java applications.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/amazon/checkerframework/checker/data_classification/ClassificationPolymorphism.java,
+    src/main/java/com/amazon/checkerframework/checker/data_classification/DataClassificationAnnotatedTypeFactory.java,
+    src/main/java/com/amazon/checkerframework/checker/data_classification/DataClassificationChecker.java, src/main/java/com/amazon/checkerframework/checker/data_classification/DataClassificationVisitor.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/data-classification-checker/blob/master/README.md
+  path: README.md
+  blob_sha: 33ba58e60c7f63cfce00310e5da06aeb31e5d814
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: d9a3207a5e428350ee846e5f39cb723345bf0c02
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 69743
+- type: Git tree
+  status: captured
+  sha: f03448b218137ac6f2c5dd1d5eef2aa1e5b73081
+  truncated: false
+- type: source_file
+  path: src/main/java/com/amazon/checkerframework/checker/data_classification/ClassificationPolymorphism.java
+  blob_sha: b65c3256f7b077b35ceca9cd8437abb950b50ac6
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazon/checkerframework/checker/data_classification/DataClassificationAnnotatedTypeFactory.java
+  blob_sha: c4a56b93442812209d924ae7660170b99f51f62d
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazon/checkerframework/checker/data_classification/DataClassificationChecker.java
+  blob_sha: 6e73b5864798fa7c40dbe392e61a014afc10f562
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazon/checkerframework/checker/data_classification/DataClassificationVisitor.java
+  blob_sha: d47da1809bf9dcc1c063797ddb81625e635ef97e
+  retrieved: true

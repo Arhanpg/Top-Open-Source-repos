@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-25T09:29:01+00:00
+- Generated: 2026-12-31T21:07:29+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, rollup/project/package.json, scripts/rollup/project/package.json, test/resources/appVariant1/package.json, test/resources/appVariant2/package.json, test/resources/appVariantOData/package.json
 - Sampled source files: src/index.ts, rollup/overrides/sap/ui/fl/apply/_internal/changes/descriptor/app/AddNewDataSource.js, src/adapters/abapAdapter.ts, src/adapters/adapter.ts
 - Git tree state: captured
-- Evidence fingerprint: a8e0b034d4ad775ec9a061a37180d96597bbe88611cc6ab0ac7e249d0aea8942
+- Evidence fingerprint: 69dc038d6a517b74de67412296b66c5ada6fb61356358978a369de0fb09d452f
 
 ## Unverified / unknown
 

@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:19:53+00:00'
+evidence_fingerprint: de30493e20e6053ca54d0a755b649666fb992574af2594233dc7371ad57ab76a
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Build26-OD836-from-test-kitchen-to-table-a-demo-driven-tour-of-foundry-portal-for-ai-developers
+  repository_id: 1232395363
+  url: https://github.com/microsoft/Build26-OD836-from-test-kitchen-to-table-a-demo-driven-tour-of-foundry-portal-for-ai-developers
+  description: Demo walkthrough from rapid experimentation in Foundry portal's playground to production-ready agent
+    deployment — workflow design, model management, and observability for developers. From Microsoft Build 2026.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-19T20:55:03Z'
+  stars: 4
+  readme_url: https://github.com/microsoft/Build26-OD836-from-test-kitchen-to-table-a-demo-driven-tour-of-foundry-portal-for-ai-developers/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 54ebfa0866dd78b8ec45f288665f54a1d81b34ef
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - .devcontainer/post-create.sh
+  repository_tree:
+    status: captured
+    sha: f5389099d78ab244ceb726e462343bd1b7985d06
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Follow a live journey from rapid experimentation in the Foundry portal's playground to production-ready
+    agent deployment. Discover how the portal's user interface streamlines workflow design, model management, and
+    monitoring, making it easy for developers to discover, build, iterate, and manage their artificial intelligence
+    solutions in a manner that complements their code-first mindset. By mapping each portal capability to familiar
+    developer tasks, we will also reinforce how the portal enhances the code-first experience with richer observability
+    features to give a more comprehensive understanding of system behaviors that may not be visible through code
+    alone.
+  why_used: Demo walkthrough from rapid experimentation in Foundry portal's playground to production-ready agent
+    deployment — workflow design, model management, and observability for developers. From Microsoft Build 2026.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - mkdocs-material
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .devcontainer/post-create.sh'
+  setup_and_usage:
+  - '🚀 Getting started: If you''re following these steps at your own pace:'
+  - '🚀 Getting started: - Create an Azure subscription if you don''t have one.'
+  - '🚀 Getting started: - Go to Microsoft Foundry.'
+  - '🚀 Getting started: - Create your first Foundry project.'
+  - '🚀 Getting started: You might need an Azure subscription to follow the steps in this repo. If you need one,
+    start your free journey here: https://aka.ms/devrelft'
+  - '🚀 Getting started: The Azure free trial provides $200 credit for 30 days. Some features may incur costs after
+    the trial. Check the Azure pricing calculator to estimate costs.'
+  - '🚀 Getting started: Free tier limitations: The Azure free subscription has significant constraints that may
+    prevent full implementation of this repo:'
+  - '🚀 Getting started: - Model access: Some advanced models such as GPT-5 and Claude may not be available or may
+    have very limited quotas.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Build26-OD836-from-test-kitchen-to-table-a-demo-driven-tour-of-foundry-portal-for-ai-developers/blob/main/README.md
+  path: README.md
+  blob_sha: 54ebfa0866dd78b8ec45f288665f54a1d81b34ef
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 2ef6ce8c3de6197d50736a830b16cec2b192e335
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 329
+- type: Git tree
+  status: captured
+  sha: f5389099d78ab244ceb726e462343bd1b7985d06
+  truncated: false
+- type: source_file
+  path: .devcontainer/post-create.sh
+  blob_sha: 4995839009b935b44573fee9706ea33589a61670
+  retrieved: true

@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:16:50+00:00'
+evidence_fingerprint: 2d8fdd621b09a64d18199d821e50d759a21ef5e8094080bc2733cee9cdfc9245
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/dlp-rdb-bq-import
+  repository_id: 168039642
+  url: https://github.com/GoogleCloudPlatform/dlp-rdb-bq-import
+  description: Relational Database Import to Big Query with Dataflow and DLP API
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-12-16T17:23:11Z'
+  stars: 18
+  readme_url: https://github.com/GoogleCloudPlatform/dlp-rdb-bq-import/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a1a3e4b5b8ca17dc182e27730d92e3e64a572f57
+  manifest_paths:
+  - build.gradle
+  source_files_inspected:
+  - src/main/java/com/google/swarm/sqlserver/migration/BQReidentificationPipeline.java
+  - src/main/java/com/google/swarm/sqlserver/migration/common/BigQueryTableDestination.java
+  - src/main/java/com/google/swarm/sqlserver/migration/common/BigQueryTableRowDoFn.java
+  - src/main/java/com/google/swarm/sqlserver/migration/common/BQReIdentificationPipelineOptions.java
+  repository_tree:
+    status: captured
+    sha: 9a02e0f5691d578f4291ba44b624a3889c239944
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a PoC to use dataflow and DLP api to securely tokenize and import data from a relational database
+    to big Query. The instructions below describe how to use this pipeline with a sample SQL Server database created
+    in GKE and use of DLP template to tokenize PII data before it's persisted in Big Query.
+  why_used: Relational Database Import to Big Query with Dataflow and DLP API
+  core_features: []
+  technology_stack:
+    languages:
+    - TSQL
+    - Java
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/google/swarm/sqlserver/migration/BQReidentificationPipeline.java,
+    src/main/java/com/google/swarm/sqlserver/migration/common/BigQueryTableDestination.java, src/main/java/com/google/swarm/sqlserver/migration/common/BigQueryTableRowDoFn.java,
+    src/main/java/com/google/swarm/sqlserver/migration/common/BQReIdentificationPipelineOptions.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/dlp-rdb-bq-import/blob/master/README.md
+  path: README.md
+  blob_sha: a1a3e4b5b8ca17dc182e27730d92e3e64a572f57
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 800fb3be3a1764ed981c8320b774338e3da22587
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TSQL: 143538
+    Java: 73997
+    Shell: 3351
+- type: Git tree
+  status: captured
+  sha: 9a02e0f5691d578f4291ba44b624a3889c239944
+  truncated: false
+- type: source_file
+  path: src/main/java/com/google/swarm/sqlserver/migration/BQReidentificationPipeline.java
+  blob_sha: 4c176f5f45546e513c2ca534aa427f78e079b43b
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/swarm/sqlserver/migration/common/BigQueryTableDestination.java
+  blob_sha: 8a2225f2c52594a8e0698f35617418a12ff5fd67
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/swarm/sqlserver/migration/common/BigQueryTableRowDoFn.java
+  blob_sha: 594f455566081d8edd13325eccc71da2c4732f45
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/swarm/sqlserver/migration/common/BQReIdentificationPipelineOptions.java
+  blob_sha: dc1a58cac6fa3d39c5a3e33b8afd1fbde2df9f41
+  retrieved: true

@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:12:12+00:00'
+evidence_fingerprint: 527f4b297955297264ca36dd9045d4c13bdf0a37ed5f5f924ce8b77692f7db0e
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/aca-review-apps
+  repository_id: 532407594
+  url: https://github.com/Azure/aca-review-apps
+  description: Enable GitHub developers to create a new revision of Azure Container App for review by using GitHub
+    Actions
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-04T14:58:22Z'
+  stars: 52
+  readme_url: https://github.com/Azure/aca-review-apps/blob/main/README.md
+  readme_path: README.md
+  readme_sha: fc6ebd6452f7f50706d39ef1db6122fba4e41630
+  manifest_paths:
+  - package.json
+  - .devcontainer/Dockerfile
+  - example/Dockerfile
+  source_files_inspected:
+  - src/main.ts
+  - src/taskparameters.ts
+  - .devcontainer/library-scripts/docker-in-docker-debian.sh
+  repository_tree:
+    status: captured
+    sha: c28da0f0494e54ab502018c341d5e02fdc95a4fa
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: GitHub Actions provides the flexibility to build automated workflows for the software development lifecycle.
+  why_used: Enable GitHub developers to create a new revision of Azure Container App for review by using GitHub
+    Actions
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - TypeScript
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@actions/core'
+    - '@azure/arm-appcontainers'
+    - '@azure/identity'
+    - '@types/node'
+    - azure-actions-webclient
+    - debug
+    - typescript
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main.ts, src/taskparameters.ts,
+    .devcontainer/library-scripts/docker-in-docker-debian.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/aca-review-apps/blob/main/README.md
+  path: README.md
+  blob_sha: fc6ebd6452f7f50706d39ef1db6122fba4e41630
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 14cd0da41cce2d40c7205e23cbf0bc51d597141b
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 02133cf9cd4e1ad0f49954531d541fea603b75cc
+  retrieved: true
+- type: manifest
+  path: example/Dockerfile
+  blob_sha: 9e777d6a040b5a55e8d765923486a72dbed3a6b9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 17450
+    TypeScript: 10775
+    Dockerfile: 2215
+- type: Git tree
+  status: captured
+  sha: c28da0f0494e54ab502018c341d5e02fdc95a4fa
+  truncated: false
+- type: source_file
+  path: src/main.ts
+  blob_sha: 33f11539e4942fa7ff13073c8fd917bdbb8f2497
+  retrieved: true
+- type: source_file
+  path: src/taskparameters.ts
+  blob_sha: 16af59d0756ff2351e187e863f9e6e441537ab45
+  retrieved: true
+- type: source_file
+  path: .devcontainer/library-scripts/docker-in-docker-debian.sh
+  blob_sha: 429836ef40c5186da1d7183266a3a6efe727ab3a
+  retrieved: true

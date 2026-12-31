@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:15:36+00:00'
+evidence_fingerprint: bbb2faab90e6529b66684aeb4759f5e78b8d246873a7ccf48c219271d87f34a2
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-emr-with-delta-lake
+  repository_id: 454607051
+  url: https://github.com/aws-samples/amazon-emr-with-delta-lake
+  description: Amazon EMR Notebook to show how to read from and write to Delta tables with Amazon EMR
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-28T02:22:53Z'
+  stars: 17
+  readme_url: https://github.com/aws-samples/amazon-emr-with-delta-lake/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 73fa0d30f9fca1244dcbb5c5d523b236ff1fa991
+  manifest_paths:
+  - emr_studio_with_emr_on_ec2/requirements.txt
+  source_files_inspected:
+  - emr_studio_with_emr_on_ec2/app.py
+  - emr_studio_with_emr_on_ec2/cdk_stacks/__init__.py
+  - emr_studio_with_emr_on_ec2/cdk_stacks/emr_cluster.py
+  - emr_studio_with_emr_on_ec2/cdk_stacks/emr_studio.py
+  repository_tree:
+    status: captured
+    sha: cc3da72852e602277ae0dd1d3a56208f3d4ccd7b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This guide helps you quickly explore the main features of Delta Lake. It provides code snippets that
+    show how to read from and write to Delta tables with Amazon EMR.
+  why_used: Amazon EMR Notebook to show how to read from and write to Delta tables with Amazon EMR
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Batchfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-cdk-lib
+    - constructs
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: emr_studio_with_emr_on_ec2/app.py,
+    emr_studio_with_emr_on_ec2/cdk_stacks/__init__.py, emr_studio_with_emr_on_ec2/cdk_stacks/emr_cluster.py, emr_studio_with_emr_on_ec2/cdk_stacks/emr_studio.py'
+  setup_and_usage:
+  - 'Quickstart: 1. Create an **EMR Studio integrated with EMR on EC2** using AWS CDK (Check details in instructions)'
+  - 'Quickstart: 2. Open the Amazon EMR console at https://console.aws.amazon.com/elasticmapreduce/'
+  - 'Quickstart: 3. Open the EMR Studio and create an **EMR Studio Workspace**'
+  - 'Quickstart: 4. Launch the EMR Studio Workspace'
+  - 'Quickstart: 5. Attach the EMR Cluster to a Jupyter Notebook by following quick guide:'
+  - 'Quickstart: On the EMR Studio Workspace Web Console.'
+  - 'Quickstart: - Step 1. Create a new workspace without attaching the EMR cluster.'
+  - 'Quickstart: - Step 2. Launch the workspace.'
+  limitations:
+  - 'Compatibility with Apache Spark: :information_source: ** The following table lists are lastly updated on 3
+    Aug 2024 **'
+  - 'Compatibility with Apache Spark: | Delta lake version | Apache Spark version |'
+  - 'Compatibility with Apache Spark: |--------------------|----------------------|'
+  - 'Compatibility with Apache Spark: | 0.7.x and 0.8.x | 3.0.x |'
+  - 'Compatibility with Apache Spark: | Below 0.7.x | 2.4.2 - 2.4. \ |'
+  - 'Compatibility with Apache Spark: * More infomration at: Delta Lake releases'
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-emr-with-delta-lake/blob/main/README.md
+  path: README.md
+  blob_sha: 73fa0d30f9fca1244dcbb5c5d523b236ff1fa991
+  retrieved: true
+- type: manifest
+  path: emr_studio_with_emr_on_ec2/requirements.txt
+  blob_sha: 805552e9827e62171e3dd180098c125bb47535e2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 97647
+    Python: 14643
+    Batchfile: 437
+    Shell: 27
+- type: Git tree
+  status: captured
+  sha: cc3da72852e602277ae0dd1d3a56208f3d4ccd7b
+  truncated: false
+- type: source_file
+  path: emr_studio_with_emr_on_ec2/app.py
+  blob_sha: 5053e53341740c269205044fa52194af12da682d
+  retrieved: true
+- type: source_file
+  path: emr_studio_with_emr_on_ec2/cdk_stacks/__init__.py
+  blob_sha: c6ee1bd5a04e6974149dddec8053dae192bf3146
+  retrieved: true
+- type: source_file
+  path: emr_studio_with_emr_on_ec2/cdk_stacks/emr_cluster.py
+  blob_sha: 534dd4f644eee5a396f3cdfd106ee5cb4909698c
+  retrieved: true
+- type: source_file
+  path: emr_studio_with_emr_on_ec2/cdk_stacks/emr_studio.py
+  blob_sha: d73fc5ba5addd23bdb2c85a5f1021a9744ea9f34
+  retrieved: true

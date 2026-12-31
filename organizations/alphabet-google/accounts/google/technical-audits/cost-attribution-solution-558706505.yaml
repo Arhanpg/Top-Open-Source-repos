@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:07:36+00:00'
+evidence_fingerprint: 90b45a3c93d0900cf63926f9c009485dc1193dd4880e2612f4a177764f917b4d
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/cost-attribution-solution
+  repository_id: 558706505
+  url: https://github.com/google/cost-attribution-solution
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-06T12:47:39Z'
+  stars: 40
+  readme_url: https://github.com/google/cost-attribution-solution/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3d39249f22a00f215c9fa9e0f871216d1e6cc3ff
+  manifest_paths:
+  - reactive-governance/alert/src/requirements.txt
+  - reactive-governance/report/src/requirements.txt
+  - reactive-governance/label-automation/project_label_automation/src/requirements.txt
+  source_files_inspected:
+  - reactive-governance/alert/src/cas_alert.py
+  - reactive-governance/label-automation/project_label_automation/src/automate_project_label.py
+  - reactive-governance/report/src/cas_report.py
+  repository_tree:
+    status: captured
+    sha: 0ad4c623ebc6c67d8258192a038814cbfcb681a6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> This repository consists solutions and tools to effectively use labels for managing Google Cloud >
+    resources at scale.'
+  why_used: '> This repository consists solutions and tools to effectively use labels for managing Google Cloud
+    > resources at scale.'
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - fsspec
+    - gcsfs
+    - google-api-python-client
+    - google-cloud-asset
+    - google-cloud-functions
+    - google-cloud-pubsub
+    - google-cloud-resource-manager
+    - google-cloud-storage
+    - google-events
+    - pandas
+    - tabulate
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: reactive-governance/alert/src/cas_alert.py,
+    reactive-governance/label-automation/project_label_automation/src/automate_project_label.py, reactive-governance/report/src/cas_report.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/cost-attribution-solution/blob/main/README.md
+  path: README.md
+  blob_sha: 3d39249f22a00f215c9fa9e0f871216d1e6cc3ff
+  retrieved: true
+- type: manifest
+  path: reactive-governance/alert/src/requirements.txt
+  blob_sha: 9b8c78613c17a31efd243c54664428f43f07f45f
+  retrieved: true
+- type: manifest
+  path: reactive-governance/report/src/requirements.txt
+  blob_sha: 64b9e1516e3e0fc5cb1070b97fc0cd9ff8ac3ad8
+  retrieved: true
+- type: manifest
+  path: reactive-governance/label-automation/project_label_automation/src/requirements.txt
+  blob_sha: dc674c61762e95e8f3004d97b9dc43c0e345b3de
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 32147
+    Python: 13827
+- type: Git tree
+  status: captured
+  sha: 0ad4c623ebc6c67d8258192a038814cbfcb681a6
+  truncated: false
+- type: source_file
+  path: reactive-governance/alert/src/cas_alert.py
+  blob_sha: 2bbe1554fb00197268a775f0dd4ee800b70fa1ee
+  retrieved: true
+- type: source_file
+  path: reactive-governance/label-automation/project_label_automation/src/automate_project_label.py
+  blob_sha: 3a61ac1359b38d904fa7b9341d4e380ff03e06e0
+  retrieved: true
+- type: source_file
+  path: reactive-governance/report/src/cas_report.py
+  blob_sha: 67f0c8eaac957486aa6a26f6e0a04fad39e3a200
+  retrieved: true

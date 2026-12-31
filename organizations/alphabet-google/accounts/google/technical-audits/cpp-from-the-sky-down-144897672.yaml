@@ -1,0 +1,138 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:26:14+00:00'
+evidence_fingerprint: 00dbac526e085190b7dd6afe37aa7be1adc473deeec4832865af0f3b0f03b56d
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/cpp-from-the-sky-down
+  repository_id: 144897672
+  url: https://github.com/google/cpp-from-the-sky-down
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-12-09T20:46:32Z'
+  stars: 275
+  readme_url: https://github.com/google/cpp-from-the-sky-down/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 82a1765c63999f318012f1193afdeed3df934a78
+  manifest_paths:
+  - cpp20_tagged_tuple/CMakeLists.txt
+  - rust/Cargo.toml
+  - rust_gmail_sorter/Cargo.toml
+  - tagged_sqlite/CMakeLists.txt
+  - meta_struct_20/cppcon_version/CMakeLists.txt
+  - rust/tagged_rusqlite/Cargo.toml
+  source_files_inspected:
+  - rust/tagged_rusqlite/src/lib.rs
+  - rust/tagged_rusqlite_example/src/lib.rs
+  - rust/tagged_rusqlite_example/src/main.rs
+  - rust/tagged_rusqlite_proc/src/lib.rs
+  repository_tree:
+    status: captured
+    sha: 32b802e5ae4d1c72ce31bdbd6b6751d8ab1ff37c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository will hold explanations, documentations,examples and libraries developed for C++ From
+    The Sky Down.
+  why_used: This repository will hold explanations, documentations,examples and libraries developed for C++ From
+    The Sky Down.
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - C++
+    - Rust
+    - CMake
+    frameworks_and_libraries: []
+    dependencies:
+    - anyhow
+    - chrono
+    - dotenv
+    - google-gmail1
+    - html2text
+    - hyper
+    - hyper-rustls
+    - itertools
+    - pancurses
+    - rusqlite
+    - serde
+    - serde_json
+    - tagged_rusqlite_proc
+    - tagged_rusqlite_proc_impl
+    - tokio
+    build_and_package_tools:
+    - Cargo manifest
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: rust/tagged_rusqlite/src/lib.rs,
+    rust/tagged_rusqlite_example/src/lib.rs, rust/tagged_rusqlite_example/src/main.rs, rust/tagged_rusqlite_proc/src/lib.rs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/cpp-from-the-sky-down/blob/master/README.md
+  path: README.md
+  blob_sha: 82a1765c63999f318012f1193afdeed3df934a78
+  retrieved: true
+- type: manifest
+  path: cpp20_tagged_tuple/CMakeLists.txt
+  blob_sha: 12289aafc17cd8aa4e7b16541c6db4d455138e9b
+  retrieved: true
+- type: manifest
+  path: rust/Cargo.toml
+  blob_sha: 4d6de6013df941259580207228e10342f5765cc6
+  retrieved: true
+- type: manifest
+  path: rust_gmail_sorter/Cargo.toml
+  blob_sha: dc8e652b5aeff5a0e248f29174f6d37ec7d7285c
+  retrieved: true
+- type: manifest
+  path: tagged_sqlite/CMakeLists.txt
+  blob_sha: c343c4dd75cea4444c80291baec1b3d433f969ca
+  retrieved: true
+- type: manifest
+  path: meta_struct_20/cppcon_version/CMakeLists.txt
+  blob_sha: 0910e512e989768dc3ac9b1036eacd93c2a7b7c0
+  retrieved: true
+- type: manifest
+  path: rust/tagged_rusqlite/Cargo.toml
+  blob_sha: 717c531cc1f77111dea7dd2c7b57b2546f28d0c3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 897845
+    C++: 300594
+    Rust: 31880
+    CMake: 2931
+- type: Git tree
+  status: captured
+  sha: 32b802e5ae4d1c72ce31bdbd6b6751d8ab1ff37c
+  truncated: false
+- type: source_file
+  path: rust/tagged_rusqlite/src/lib.rs
+  blob_sha: 71ca0eff444e7342bd9729273b5f0d8fa7e5f548
+  retrieved: true
+- type: source_file
+  path: rust/tagged_rusqlite_example/src/lib.rs
+  blob_sha: 329bf162b3c6196bf4f11358cb575e844b322dde
+  retrieved: true
+- type: source_file
+  path: rust/tagged_rusqlite_example/src/main.rs
+  blob_sha: 7cfc920f81b998c4f8f2096696cd829ee1e688f6
+  retrieved: true
+- type: source_file
+  path: rust/tagged_rusqlite_proc/src/lib.rs
+  blob_sha: f0d63b1e2d29f9af905d815f58e6867fd26f4310
+  retrieved: true

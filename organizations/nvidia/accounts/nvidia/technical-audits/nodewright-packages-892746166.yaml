@@ -1,0 +1,130 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:15:09+00:00'
+evidence_fingerprint: 60485255c518b7be9fc2932c9547802ca22af085a3ad09baa6121fd84e7ff37e
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nodewright-packages
+  repository_id: 892746166
+  url: https://github.com/NVIDIA/nodewright-packages
+  description: Packages for the Skyhook Kubernetes Operator.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-14T17:07:31Z'
+  stars: 10
+  readme_url: https://github.com/NVIDIA/nodewright-packages/blob/main/README.md
+  readme_path: README.md
+  readme_sha: dad3951eed6139da2c3e204f24ff9dc9ad472445
+  manifest_paths:
+  - makefile
+  - bind-mount/Dockerfile
+  - copy-fail/Dockerfile
+  - kata-containers/Dockerfile
+  - kdump/Dockerfile
+  - nvidia-setup/Dockerfile
+  source_files_inspected:
+  - bind-mount/skyhook_dir/bind_mount.sh
+  - bind-mount/skyhook_dir/install.sh
+  - bind-mount/skyhook_dir/install_check.sh
+  - bind-mount/skyhook_dir/post_interrupt.sh
+  repository_tree:
+    status: captured
+    sha: dfe7075a91460a14ac12bb6a0ce7d0ada4484cb3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '*Formerly known as Skyhook Packages*'
+  why_used: Packages for the Skyhook Kubernetes Operator.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Python
+    - Dockerfile
+    - Makefile
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bind-mount/skyhook_dir/bind_mount.sh,
+    bind-mount/skyhook_dir/install.sh, bind-mount/skyhook_dir/install_check.sh, bind-mount/skyhook_dir/post_interrupt.sh'
+  setup_and_usage:
+  - 'Getting Started: 1. **Choose a package** that fits your use case:'
+  - 'Getting Started: - shellscript for custom scripts and automation'
+  - 'Getting Started: - bind-mount for a persistent alias to an existing host filesystem'
+  - 'Getting Started: - tuning for system-level configuration management'
+  - 'Getting Started: - tuned for automated performance tuning with the tuned daemon'
+  - 'Getting Started: - kdump for kernel crash dump collection and debugging'
+  - 'Getting Started: 2. **Review the package README** for specific usage instructions and examples'
+  - 'Getting Started: 3. **Create a NodeWright Custom Resource** referencing the package'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nodewright-packages/blob/main/README.md
+  path: README.md
+  blob_sha: dad3951eed6139da2c3e204f24ff9dc9ad472445
+  retrieved: true
+- type: manifest
+  path: makefile
+  blob_sha: 7309f817b91f9928a276c1619fa0bb7255ffd3c0
+  retrieved: true
+- type: manifest
+  path: bind-mount/Dockerfile
+  blob_sha: a2485928c64d15f030d5c42bd2cd29bf72b77985
+  retrieved: true
+- type: manifest
+  path: copy-fail/Dockerfile
+  blob_sha: a2485928c64d15f030d5c42bd2cd29bf72b77985
+  retrieved: true
+- type: manifest
+  path: kata-containers/Dockerfile
+  blob_sha: e46a8011e7c6db443abdf0093d75332075c038b8
+  retrieved: true
+- type: manifest
+  path: kdump/Dockerfile
+  blob_sha: a2485928c64d15f030d5c42bd2cd29bf72b77985
+  retrieved: true
+- type: manifest
+  path: nvidia-setup/Dockerfile
+  blob_sha: a2485928c64d15f030d5c42bd2cd29bf72b77985
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 541959
+    Python: 481308
+    Dockerfile: 13794
+    Makefile: 9319
+    JavaScript: 1100
+- type: Git tree
+  status: captured
+  sha: dfe7075a91460a14ac12bb6a0ce7d0ada4484cb3
+  truncated: false
+- type: source_file
+  path: bind-mount/skyhook_dir/bind_mount.sh
+  blob_sha: 41aefbf42b1f783d2b9d72e2985b39a93aa84069
+  retrieved: true
+- type: source_file
+  path: bind-mount/skyhook_dir/install.sh
+  blob_sha: ccca58cfc4af790d0661094e0a89352c56431d1e
+  retrieved: true
+- type: source_file
+  path: bind-mount/skyhook_dir/install_check.sh
+  blob_sha: b37639d5627425bf1b4b0db63208510f9617092f
+  retrieved: true
+- type: source_file
+  path: bind-mount/skyhook_dir/post_interrupt.sh
+  blob_sha: 1ee3c2579496d228cc9c973d855261da92337878
+  retrieved: true

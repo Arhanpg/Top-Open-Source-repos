@@ -1,0 +1,147 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:17:14+00:00'
+evidence_fingerprint: 59fc2b71c03c087ee8654e20072ad92b5bf100038d98f3924f5ad821680390a1
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/data-transformation-pipeline-cdk-constructs
+  repository_id: 863187128
+  url: https://github.com/awslabs/data-transformation-pipeline-cdk-constructs
+  description: This project provides Cloud Development Kit (CDK) constructs, patterns, and use cases to assist with
+    building Data Transformation Pipelines.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-05-14T15:57:25Z'
+  stars: 9
+  readme_url: https://github.com/awslabs/data-transformation-pipeline-cdk-constructs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7a0995a8bfcd189d322c74d27429cbbea1739aa4
+  manifest_paths:
+  - package.json
+  - cdk-sample/package.json
+  - src/use-cases/blender/container/Dockerfile
+  - src/use-cases/blender/container/requirements.txt
+  - src/use-cases/blender/container/main/utils/requirements.txt
+  source_files_inspected:
+  - src/constructs/aws-batch-fargate-submit-job-sfn-chain/index.ts
+  - src/constructs/aws-batch-fargate/index.ts
+  - src/constructs/aws-lambda-invoke-sfn-chain/index.ts
+  - src/constructs/aws-state-machine-with-log-group-from-chain/index.ts
+  repository_tree:
+    status: captured
+    sha: 824ec69cd49ce414862ef51ed773f3abf13c70da
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> All classes are under active development and subject to non-backward compatible changes or removal
+    in any > future version. These are not subject to the Semantic Versioning model. > This means that while you
+    may use them, you may need to update your source code when upgrading to a newer version of this package.'
+  why_used: This project provides Cloud Development Kit (CDK) constructs, patterns, and use cases to assist with
+    building Data Transformation Pipelines.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    - JavaScript
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/aws-lambda-python-alpha'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk
+    - aws-cdk-lib
+    - boto3
+    - botocore
+    - cdk-nag
+    - constructs
+    - eslint
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - jest
+    - jest-junit
+    - jsii
+    - jsii-diff
+    - jsii-docgen
+    - jsii-pacmak
+    - jsii-rosetta
+    - projen
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/constructs/aws-batch-fargate-submit-job-sfn-chain/index.ts,
+    src/constructs/aws-batch-fargate/index.ts, src/constructs/aws-lambda-invoke-sfn-chain/index.ts, src/constructs/aws-state-machine-with-log-group-from-chain/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/data-transformation-pipeline-cdk-constructs/blob/main/README.md
+  path: README.md
+  blob_sha: 7a0995a8bfcd189d322c74d27429cbbea1739aa4
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 39bbf3711f36f535b71f23e1772a86ca96e0b571
+  retrieved: true
+- type: manifest
+  path: cdk-sample/package.json
+  blob_sha: a89ef90f8fce1689be69c7c315281e2c618f8bc9
+  retrieved: true
+- type: manifest
+  path: src/use-cases/blender/container/Dockerfile
+  blob_sha: 2ec35d11af5971a910d855d8a4a0a75c5904285d
+  retrieved: true
+- type: manifest
+  path: src/use-cases/blender/container/requirements.txt
+  blob_sha: 94bbd78792b6ebb74b80585ff20f4b627674676b
+  retrieved: true
+- type: manifest
+  path: src/use-cases/blender/container/main/utils/requirements.txt
+  blob_sha: 94bbd78792b6ebb74b80585ff20f4b627674676b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 73360
+    Python: 50045
+    JavaScript: 1316
+    Dockerfile: 624
+- type: Git tree
+  status: captured
+  sha: 824ec69cd49ce414862ef51ed773f3abf13c70da
+  truncated: false
+- type: source_file
+  path: src/constructs/aws-batch-fargate-submit-job-sfn-chain/index.ts
+  blob_sha: f29b02c2427abfb2c9a1cfa68257df6ce21f56da
+  retrieved: true
+- type: source_file
+  path: src/constructs/aws-batch-fargate/index.ts
+  blob_sha: ec8b8f7f2cd500c67fb9de7a672d01c98636f569
+  retrieved: true
+- type: source_file
+  path: src/constructs/aws-lambda-invoke-sfn-chain/index.ts
+  blob_sha: aa3d0ae6cc0b122aa72e1b4862d2bdf4f9e9a868
+  retrieved: true
+- type: source_file
+  path: src/constructs/aws-state-machine-with-log-group-from-chain/index.ts
+  blob_sha: 4e9f8e91a2b1f46470f4a68c35b2f2d650bbc370
+  retrieved: true

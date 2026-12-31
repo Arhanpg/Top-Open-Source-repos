@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-12-31T10:06:35+00:00
+Updated: 2026-12-31T21:28:12+00:00
 
 ## Status counts
 
-- evidence_only: 584
+- evidence_only: 605
 - insufficient_evidence: 4
 
 ## Repository dossiers
@@ -19,11 +19,32 @@ Updated: 2026-12-31T10:06:35+00:00
 | aad-extension-510886573 | evidence_only | [aad-extension-510886573.md](aad-extension-510886573.md) | [aad-extension-510886573.yaml](aad-extension-510886573.yaml) |
 | aad-fs-267681032 | evidence_only | [aad-fs-267681032.md](aad-fs-267681032.md) | [aad-fs-267681032.yaml](aad-fs-267681032.yaml) |
 | aad-pod-identity-128431578 | evidence_only | [aad-pod-identity-128431578.md](aad-pod-identity-128431578.md) | [aad-pod-identity-128431578.yaml](aad-pod-identity-128431578.yaml) |
+| aad-pod-identity-io-295777192 | evidence_only | [aad-pod-identity-io-295777192.md](aad-pod-identity-io-295777192.md) | [aad-pod-identity-io-295777192.yaml](aad-pod-identity-io-295777192.yaml) |
+| aaz-382250772 | evidence_only | [aaz-382250772.md](aaz-382250772.md) | [aaz-382250772.yaml](aaz-382250772.yaml) |
+| aaz-dev-tools-382253463 | evidence_only | [aaz-dev-tools-382253463.md](aaz-dev-tools-382253463.md) | [aaz-dev-tools-382253463.yaml](aaz-dev-tools-382253463.yaml) |
 | abap-cloud-sdk-for-azure-1317068670 | evidence_only | [abap-cloud-sdk-for-azure-1317068670.md](abap-cloud-sdk-for-azure-1317068670.md) | [abap-cloud-sdk-for-azure-1317068670.yaml](abap-cloud-sdk-for-azure-1317068670.yaml) |
+| abfs-backport-272525093 | evidence_only | [abfs-backport-272525093.md](abfs-backport-272525093.md) | [abfs-backport-272525093.yaml](abfs-backport-272525093.yaml) |
+| aca-dotnet-workshop-592399301 | evidence_only | [aca-dotnet-workshop-592399301.md](aca-dotnet-workshop-592399301.md) | [aca-dotnet-workshop-592399301.yaml](aca-dotnet-workshop-592399301.yaml) |
+| aca-java-runtimes-workshop-535709619 | evidence_only | [aca-java-runtimes-workshop-535709619.md](aca-java-runtimes-workshop-535709619.md) | [aca-java-runtimes-workshop-535709619.yaml](aca-java-runtimes-workshop-535709619.yaml) |
+| aca-java-runtimes-workshop-template-547132175 | evidence_only | [aca-java-runtimes-workshop-template-547132175.md](aca-java-runtimes-workshop-template-547132175.md) | [aca-java-runtimes-workshop-template-547132175.yaml](aca-java-runtimes-workshop-template-547132175.yaml) |
+| aca-landing-zone-accelerator-528897768 | evidence_only | [aca-landing-zone-accelerator-528897768.md](aca-landing-zone-accelerator-528897768.md) | [aca-landing-zone-accelerator-528897768.yaml](aca-landing-zone-accelerator-528897768.yaml) |
+| aca-review-apps-532407594 | evidence_only | [aca-review-apps-532407594.md](aca-review-apps-532407594.md) | [aca-review-apps-532407594.yaml](aca-review-apps-532407594.yaml) |
+| acaftalive-820899260 | evidence_only | [acaftalive-820899260.md](acaftalive-820899260.md) | [acaftalive-820899260.yaml](acaftalive-820899260.yaml) |
+| accelerator-bootstrap-modules-760046975 | evidence_only | [accelerator-bootstrap-modules-760046975.md](accelerator-bootstrap-modules-760046975.md) | [accelerator-bootstrap-modules-760046975.yaml](accelerator-bootstrap-modules-760046975.yaml) |
 | accelerator-gaming-545711559 | evidence_only | [accelerator-gaming-545711559.md](accelerator-gaming-545711559.md) | [accelerator-gaming-545711559.yaml](accelerator-gaming-545711559.yaml) |
 | accelerator-power-apps-511950821 | evidence_only | [accelerator-power-apps-511950821.md](accelerator-power-apps-511950821.md) | [accelerator-power-apps-511950821.yaml](accelerator-power-apps-511950821.yaml) |
 | accord-net-142935983 | evidence_only | [accord-net-142935983.md](accord-net-142935983.md) | [accord-net-142935983.yaml](accord-net-142935983.yaml) |
 | ace-azure-ml-118836505 | evidence_only | [ace-azure-ml-118836505.md](ace-azure-ml-118836505.md) | [ace-azure-ml-118836505.yaml](ace-azure-ml-118836505.yaml) |
+| ace-dtis-339833312 | evidence_only | [ace-dtis-339833312.md](ace-dtis-339833312.md) | [ace-dtis-339833312.yaml](ace-dtis-339833312.yaml) |
+| ace-kma-339822590 | evidence_only | [ace-kma-339822590.md](ace-kma-339822590.md) | [ace-kma-339822590.yaml](ace-kma-339822590.yaml) |
+| ace-luna-339833024 | evidence_only | [ace-luna-339833024.md](ace-luna-339833024.md) | [ace-luna-339833024.yaml](ace-luna-339833024.yaml) |
+| aci-deploy-236430067 | evidence_only | [aci-deploy-236430067.md](aci-deploy-236430067.md) | [aci-deploy-236430067.yaml](aci-deploy-236430067.yaml) |
+| aci-edge-sandbox-1409261159 | evidence_only | [aci-edge-sandbox-1409261159.md](aci-edge-sandbox-1409261159.md) | [aci-edge-sandbox-1409261159.yaml](aci-edge-sandbox-1409261159.yaml) |
+| aci-support-584830778 | evidence_only | [aci-support-584830778.md](aci-support-584830778.md) | [aci-support-584830778.yaml](aci-support-584830778.yaml) |
+| acr-72820841 | evidence_only | [acr-72820841.md](acr-72820841.md) | [acr-72820841.yaml](acr-72820841.yaml) |
+| acr-build-308560424 | evidence_only | [acr-build-308560424.md](acr-build-308560424.md) | [acr-build-308560424.yaml](acr-build-308560424.yaml) |
+| acr-builder-98698223 | evidence_only | [acr-builder-98698223.md](acr-builder-98698223.md) | [acr-builder-98698223.yaml](acr-builder-98698223.yaml) |
+| acr-cli-193805272 | evidence_only | [acr-cli-193805272.md](acr-cli-193805272.md) | [acr-cli-193805272.yaml](acr-cli-193805272.yaml) |
 | acs-78799422 | evidence_only | [acs-78799422.md](acs-78799422.md) | [acs-78799422.yaml](acs-78799422.yaml) |
 | acs-deployment-tutorial-88418799 | evidence_only | [acs-deployment-tutorial-88418799.md](acs-deployment-tutorial-88418799.md) | [acs-deployment-tutorial-88418799.yaml](acs-deployment-tutorial-88418799.yaml) |
 | acss-preview-481264489 | evidence_only | [acss-preview-481264489.md](acss-preview-481264489.md) | [acss-preview-481264489.yaml](acss-preview-481264489.yaml) |

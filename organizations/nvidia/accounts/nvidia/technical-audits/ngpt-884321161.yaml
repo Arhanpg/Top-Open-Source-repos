@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:08:40+00:00'
+evidence_fingerprint: a4a661812d75d0a81b0e17c1a47ff5c160b2a5bbff1924f65f58617df804d860
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/ngpt
+  repository_id: 884321161
+  url: https://github.com/NVIDIA/ngpt
+  description: Normalized Transformer (nGPT)
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-11-19T03:22:57Z'
+  stars: 218
+  readme_url: https://github.com/NVIDIA/ngpt/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e2bf9116e93d882f65bdd17c780551857a7ce050
+  manifest_paths: []
+  source_files_inspected:
+  - configurator.py
+  - launcher.sh
+  - model.py
+  - train.py
+  repository_tree:
+    status: captured
+    sha: 1c0b5a8f0425c91517d75625bad4f8c209c7b8fd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Copyright(c) 2024 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+  why_used: Normalized Transformer (nGPT)
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: configurator.py, launcher.sh,
+    model.py, train.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/ngpt/blob/main/README.md
+  path: README.md
+  blob_sha: e2bf9116e93d882f65bdd17c780551857a7ce050
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 39281
+    Shell: 3813
+- type: Git tree
+  status: captured
+  sha: 1c0b5a8f0425c91517d75625bad4f8c209c7b8fd
+  truncated: false
+- type: source_file
+  path: configurator.py
+  blob_sha: bb9e26e963c074f956a0b71b2eb74d25e22fb984
+  retrieved: true
+- type: source_file
+  path: launcher.sh
+  blob_sha: 0c550d47a5f3bbae180148d904e122d5a733b640
+  retrieved: true
+- type: source_file
+  path: model.py
+  blob_sha: a4f2507162ff5b40e03a4f271cdd557b4218ac9f
+  retrieved: true
+- type: source_file
+  path: train.py
+  blob_sha: ba5a18d2f9185d408004e51e7c1514864c631b6b
+  retrieved: true

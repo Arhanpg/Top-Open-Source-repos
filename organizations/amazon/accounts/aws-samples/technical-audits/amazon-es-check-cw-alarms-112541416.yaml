@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:19:29+00:00'
+evidence_fingerprint: 6750b4027de72aff52370bd075baf3753a572cc8e17a63580e96fd9ae619ddbe
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-es-check-cw-alarms
+  repository_id: 112541416
+  url: https://github.com/aws-samples/amazon-es-check-cw-alarms
+  description: This sample code checks, and optionally creates, recommended CloudWatch alarms for your Amazon Elasticsearch
+    service domain.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-02-16T17:33:43Z'
+  stars: 13
+  readme_url: https://github.com/aws-samples/amazon-es-check-cw-alarms/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ebf832ae74daed654d710f1babaa04e768b726e7
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - es-check-cwalarms.py
+  - es-create-cwalarms.py
+  repository_tree:
+    status: captured
+    sha: 81895e2d510c859b2a28615e4a5e5fa2ecb95c3d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Amazon Elasticsearch Service Stats and Alarms ==================== This is a set of scripts that addresses
+    some common needs found in a complex Amazon Elasticsearch Service environment. Currently it consists of 2 subcomponents:'
+  why_used: This sample code checks, and optionally creates, recommended CloudWatch alarms for your Amazon Elasticsearch
+    service domain.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - argparse
+    - boto3
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: es-check-cwalarms.py,
+    es-create-cwalarms.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-es-check-cw-alarms/blob/master/README.md
+  path: README.md
+  blob_sha: ebf832ae74daed654d710f1babaa04e768b726e7
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: f6f82d747d1fd56a8cc6a76d0ce224eedf725515
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 43496
+- type: Git tree
+  status: captured
+  sha: 81895e2d510c859b2a28615e4a5e5fa2ecb95c3d
+  truncated: false
+- type: source_file
+  path: es-check-cwalarms.py
+  blob_sha: b8613c44c0e15e676602e97ad2a703303d17ee51
+  retrieved: true
+- type: source_file
+  path: es-create-cwalarms.py
+  blob_sha: 54c57238fc2a2887626d2f892bb08c91f19db401
+  retrieved: true

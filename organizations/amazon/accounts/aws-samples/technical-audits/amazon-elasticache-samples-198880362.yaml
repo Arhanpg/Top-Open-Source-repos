@@ -1,0 +1,169 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:01:25+00:00'
+evidence_fingerprint: 819e0433562e4a424aab16012eb944ba09935ee03020765f4d65a4f27d2452fb
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-elasticache-samples
+  repository_id: 198880362
+  url: https://github.com/aws-samples/amazon-elasticache-samples
+  description: Samples and documentation for using the Amazon ElastiCache Redis and Memcached
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-05T01:41:25Z'
+  stars: 100
+  readme_url: https://github.com/aws-samples/amazon-elasticache-samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a5942488024e1e8e40d59f90a84421678411a8d1
+  manifest_paths:
+  - agentic-memory-with-valkey/pyproject.toml
+  - agentic-memory-with-valkey/requirements.txt
+  - compression-example/requirements.txt
+  - database-caching/requirements.txt
+  - durable-session-store/Dockerfile
+  - durable-session-store/pyproject.toml
+  source_files_inspected:
+  - agentic-memory-with-valkey/src/agentic_shopping_demo/cli.py
+  - durable-session-store/app/main.py
+  - jdbc-caching-demo/backend/src/main/java/com/example/Application.java
+  - kvtrace/src/kvtrace/cli.py
+  repository_tree:
+    status: captured
+    sha: fd7aa07676d93a4c67b4fca7d8c9414ef0291c99
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Code Samples, tools and documentation for using with Amazon ElastiCache for Valkey, Memcached and Redis
+    OSS.
+  why_used: Samples and documentation for using the Amazon ElastiCache Redis and Memcached
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - JavaScript
+    - Go
+    - Java
+    - Shell
+    - CSS
+    - HTML
+    - HCL
+    - Dockerfile
+    - PLpgSQL
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - PyMySQL
+    - boto3
+    - chainlit
+    - fastapi
+    - iniconfig
+    - lz4
+    - mem0ai
+    - mypy
+    - mypy-boto3-bedrock-agent-runtime
+    - mypy-extensions
+    - numpy
+    - packaging
+    - pluggy
+    - pydantic-ai
+    - pygments
+    - pytest
+    - qrcode
+    - redis
+    - requests
+    - requests-aws4auth
+    - spacy
+    - strands-agents
+    - strands-agents-tools
+    - strands-valkey-session-manager
+    - typing-extensions
+    - uvicorn
+    - valkey
+    - valkey-glide
+    - valkey-glide-sync
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: agentic-memory-with-valkey/src/agentic_shopping_demo/cli.py,
+    durable-session-store/app/main.py, jdbc-caching-demo/backend/src/main/java/com/example/Application.java, kvtrace/src/kvtrace/cli.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-elasticache-samples/blob/main/README.md
+  path: README.md
+  blob_sha: a5942488024e1e8e40d59f90a84421678411a8d1
+  retrieved: true
+- type: manifest
+  path: agentic-memory-with-valkey/pyproject.toml
+  blob_sha: 95fbf01798df47c0d794c411413a201e482cf853
+  retrieved: true
+- type: manifest
+  path: agentic-memory-with-valkey/requirements.txt
+  blob_sha: 8333f243e2c391f568c3ee4831bf9ca4b010097c
+  retrieved: true
+- type: manifest
+  path: compression-example/requirements.txt
+  blob_sha: 4411f73d04b1af503276ddb631fc9e5f4a9af4cd
+  retrieved: true
+- type: manifest
+  path: database-caching/requirements.txt
+  blob_sha: 5e6773ad070aacd0db86b79c935406547cbcf7b5
+  retrieved: true
+- type: manifest
+  path: durable-session-store/Dockerfile
+  blob_sha: c4f9e119c184fbf4913fea26700f35c7d9e6aaf2
+  retrieved: true
+- type: manifest
+  path: durable-session-store/pyproject.toml
+  blob_sha: 7f277bad9c430239ece152292ad9a0f9b9467966
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 7337967
+    TypeScript: 1271252
+    JavaScript: 644076
+    Go: 549397
+    Java: 292484
+    Shell: 275716
+    CSS: 139162
+    HTML: 52820
+    HCL: 50089
+    Dockerfile: 27402
+    PLpgSQL: 8653
+    Makefile: 5646
+- type: Git tree
+  status: captured
+  sha: fd7aa07676d93a4c67b4fca7d8c9414ef0291c99
+  truncated: false
+- type: source_file
+  path: agentic-memory-with-valkey/src/agentic_shopping_demo/cli.py
+  blob_sha: 3ce0db681f7480d8b0f090c6d8f64bb92d433ca4
+  retrieved: true
+- type: source_file
+  path: durable-session-store/app/main.py
+  blob_sha: 1c8aac32a467231141fee8df1de5d256b546cbc4
+  retrieved: true
+- type: source_file
+  path: jdbc-caching-demo/backend/src/main/java/com/example/Application.java
+  blob_sha: 8dc620913ed8199456da30fc22cd1782d1a7cd30
+  retrieved: true
+- type: source_file
+  path: kvtrace/src/kvtrace/cli.py
+  blob_sha: 02c12465790d7287c295853217fd2a0ba4013dfa
+  retrieved: true

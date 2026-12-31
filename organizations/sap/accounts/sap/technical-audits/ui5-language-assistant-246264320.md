@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-25T09:21:41+00:00
+- Generated: 2026-12-31T21:03:29+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, packages/binding-parser/package.json, packages/binding/package.json, packages/constant/package.json, packages/context/package.json, packages/fe/package.json
 - Sampled source files: packages/binding-parser/src/ast/index.ts, packages/binding-parser/src/lexer/index.ts, packages/binding-parser/src/parser/index.ts, packages/binding-parser/src/types/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 7fd2258adc1cd5785912c8a2069cb3a0188793dd89e5e850d6ff7b0339158747
+- Evidence fingerprint: 92da929f0a3e3937d8a4faf4b4c5b2fbe77f9c1ef7d1f58bad8ba249f55db77e
 
 ## Unverified / unknown
 

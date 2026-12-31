@@ -1,0 +1,195 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:15:45+00:00'
+evidence_fingerprint: 1bcfe2eedb8f82996fa27f79dba15c9e2fc7cc20c585c1ca817a878f6f8ab23e
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/data-solutions-framework-on-aws
+  repository_id: 674134205
+  url: https://github.com/awslabs/data-solutions-framework-on-aws
+  description: 'An open-source framework that simplifies implementation of data solutions. '
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-12-02T04:14:07Z'
+  stars: 147
+  readme_url: https://github.com/awslabs/data-solutions-framework-on-aws/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6de7435afe6584671f818204a2361c3a396561a3
+  manifest_paths:
+  - package.json
+  - framework/package.json
+  - website/package.json
+  - examples/datazone-msk-governance/package.json
+  - examples/datazone-msk-governance/requirements.txt
+  - examples/dsf-quickstart/package.json
+  source_files_inspected:
+  - framework/src/consumption/index.ts
+  - framework/src/consumption/lib/athena/index.ts
+  - framework/src/consumption/lib/index.ts
+  - framework/src/consumption/lib/opensearch/index.ts
+  repository_tree:
+    status: captured
+    sha: 340d394e29acb85301810eca00214904bcfcf081
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Data Solutions Framework (DSF) on AWS is a framework for implementation and delivery of data solutions
+    with built-in AWS best practices. DSF is an abstraction atop AWS services based on AWS Cloud Development Kit
+    (CDK) L3 constructs, packaged as a library.
+  why_used: An open-source framework that simplifies implementation of data solutions.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - MDX
+    - JavaScript
+    - CSS
+    - Dockerfile
+    - Shell
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/cli-lib-alpha'
+    - '@aws-cdk/lambda-layer-kubectl-v33'
+    - '@babel/eslint-parser'
+    - '@cdklabs/aws-data-solutions-framework'
+    - '@docusaurus/core'
+    - '@docusaurus/logger'
+    - '@docusaurus/module-type-aliases'
+    - '@docusaurus/preset-classic'
+    - '@docusaurus/theme-mermaid'
+    - '@docusaurus/types'
+    - '@jest/globals'
+    - '@mdx-js/react'
+    - '@stylistic/eslint-plugin'
+    - '@types/eslint'
+    - '@types/jest'
+    - '@types/js-yaml'
+    - '@types/node'
+    - '@types/semver'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk-lib
+    - aws-cdk.aws_lambda_python_alpha
+    - cdk-nag
+    - clsx
+    - commit-and-tag-version
+    - constructs
+    - docusaurus-lunr-search
+    - esbuild
+    - eslint
+    - eslint-config-airbnb
+    - eslint-config-prettier
+    - eslint-import-resolver-typescript
+    - eslint-plugin-header
+    - eslint-plugin-import
+    - eslint-plugin-jsx-a11y
+    - eslint-plugin-local-rules
+    - eslint-plugin-react
+    - eslint-plugin-react-hooks
+    - glob
+    - jest
+    - jest-junit
+    - jest-runner-groups
+    - js-yaml
+    - jsii
+    - jsii-diff
+    - jsii-docgen
+    - jsii-pacmak
+    - jsii-rosetta
+    - lerna
+    - lerna-projen
+    - node-libcurl
+    - prettier
+    - prism-react-renderer
+    - projen
+    - raw-loader
+    - react
+    - react-dom
+    - rosetta
+    - semver
+    - simple-base
+    - stylelint
+    - sync-request-curl
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: framework/src/consumption/index.ts,
+    framework/src/consumption/lib/athena/index.ts, framework/src/consumption/lib/index.ts, framework/src/consumption/lib/opensearch/index.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/data-solutions-framework-on-aws/blob/main/README.md
+  path: README.md
+  blob_sha: 6de7435afe6584671f818204a2361c3a396561a3
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 7cb358110531ffc016a97854235ce75c37f54e6c
+  retrieved: true
+- type: manifest
+  path: framework/package.json
+  blob_sha: de07b00443d33bcfdbf46a38b54ad59c83f928af
+  retrieved: true
+- type: manifest
+  path: website/package.json
+  blob_sha: 004278c9261e94ed8636fd957d74fb379fe4c413
+  retrieved: true
+- type: manifest
+  path: examples/datazone-msk-governance/package.json
+  blob_sha: d24f989d45b0eac95a3c046a568bfd00de401d79
+  retrieved: true
+- type: manifest
+  path: examples/datazone-msk-governance/requirements.txt
+  blob_sha: 8bb5d8cd2bada8085364de5de79688599196b0a8
+  retrieved: true
+- type: manifest
+  path: examples/dsf-quickstart/package.json
+  blob_sha: 56ddb319f40fb138af98b1eef79d66825fc3652c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 1347389
+    MDX: 204650
+    JavaScript: 124076
+    CSS: 4149
+    Dockerfile: 543
+    Shell: 460
+    Python: 273
+- type: Git tree
+  status: captured
+  sha: 340d394e29acb85301810eca00214904bcfcf081
+  truncated: false
+- type: source_file
+  path: framework/src/consumption/index.ts
+  blob_sha: ed563aca65b1c1880c67c36c13e62e3dc83d3464
+  retrieved: true
+- type: source_file
+  path: framework/src/consumption/lib/athena/index.ts
+  blob_sha: 67c74beb6f14c1b9fb301742ee54ad65098bd7d0
+  retrieved: true
+- type: source_file
+  path: framework/src/consumption/lib/index.ts
+  blob_sha: 81417237b0b83dde4fb1662ffaa0f73d0d494937
+  retrieved: true
+- type: source_file
+  path: framework/src/consumption/lib/opensearch/index.ts
+  blob_sha: 2ad9490b07300c2070d7dc40068449753c017d01
+  retrieved: true

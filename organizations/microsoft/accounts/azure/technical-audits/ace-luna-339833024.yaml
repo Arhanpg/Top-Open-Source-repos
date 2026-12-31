@@ -1,0 +1,141 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:18:34+00:00'
+evidence_fingerprint: d81fa94afcfc94d319f91cce97e9fa345bd7f236196cca62bad260db25a66ed5
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/ace-luna
+  repository_id: 339833024
+  url: https://github.com/Azure/ace-luna
+  description: Sell your application through Azure Marketplace SaaS offer using Project Luna
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-04T10:35:21Z'
+  stars: 3
+  readme_url: https://github.com/Azure/ace-luna/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6eb6b62bc687a3b4a6cafafaebf7573a7bace0fc
+  manifest_paths:
+  - src/Luna.UI/enduser_client/package.json
+  - src/Luna.UI/isv_client/package.json
+  source_files_inspected:
+  - src/Luna.UI/enduser_client/src/models/index.ts
+  - src/Luna.UI/isv_client/src/models/index.ts
+  - src/Luna.API/Controllers/Admin/ArmTemplateController.cs
+  - src/Luna.API/Controllers/Admin/ArmTemplateParameterController.cs
+  repository_tree:
+    status: captured
+    sha: f970992eac7547381756ba90be99a53aa2f0e08c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Publishing your applications in Azure Marketplace and enabling transaction through Microsoft allows users
+    to discover and subscribe your applications directly from Azure portal. It dramatically increases the visibility
+    of your applications. However, publishing a SaaS offer and enable transaction through Microsoft usually required
+    extra coding work in your application, including enabling AAD authentication, implementing the fulfillment API,
+    billing API and the user landing page. This work is non-trivial especially if you are not familiar with Azure.
+  why_used: Sell your application through Azure Marketplace SaaS offer using Project Luna
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - TypeScript
+    - TSQL
+    - PowerShell
+    - CSS
+    - HTML
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@loadable/component'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-adal'
+    - '@types/react-dom'
+    - '@types/react-router-dom'
+    - '@types/uuid'
+    - '@types/yup'
+    - '@uifabric/fluent-theme'
+    - aws-amplify
+    - axios
+    - formik
+    - json-to-url
+    - moment
+    - office-ui-fabric-react
+    - query-string
+    - react
+    - react-aad-msal
+    - react-adal
+    - react-confirm-alert
+    - react-dom
+    - react-moment
+    - react-router-dom
+    - react-scripts
+    - react-storage-hooks
+    - react-toastify
+    - typescript
+    - uuid
+    - yup
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Luna.UI/enduser_client/src/models/index.ts,
+    src/Luna.UI/isv_client/src/models/index.ts, src/Luna.API/Controllers/Admin/ArmTemplateController.cs, src/Luna.API/Controllers/Admin/ArmTemplateParameterController.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/ace-luna/blob/main/README.md
+  path: README.md
+  blob_sha: 6eb6b62bc687a3b4a6cafafaebf7573a7bace0fc
+  retrieved: true
+- type: manifest
+  path: src/Luna.UI/enduser_client/package.json
+  blob_sha: 7761e32fdd5779dbb908b8871190d056c5c5c4f9
+  retrieved: true
+- type: manifest
+  path: src/Luna.UI/isv_client/package.json
+  blob_sha: 555f71d0ec82c4dbd3bf318c9a19bad973220241
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 883083
+    TypeScript: 597309
+    TSQL: 48275
+    PowerShell: 34598
+    CSS: 32919
+    HTML: 3463
+    JavaScript: 810
+    Shell: 10
+- type: Git tree
+  status: captured
+  sha: f970992eac7547381756ba90be99a53aa2f0e08c
+  truncated: false
+- type: source_file
+  path: src/Luna.UI/enduser_client/src/models/index.ts
+  blob_sha: 4ca5e7547102f0445f2c31455c65203d49d6769b
+  retrieved: true
+- type: source_file
+  path: src/Luna.UI/isv_client/src/models/index.ts
+  blob_sha: 9bd2300f6da2adf3bf400b8d7eade04b2cc6d836
+  retrieved: true
+- type: source_file
+  path: src/Luna.API/Controllers/Admin/ArmTemplateController.cs
+  blob_sha: b279be9ba40e578e82bb9eef910f8477070a3965
+  retrieved: true
+- type: source_file
+  path: src/Luna.API/Controllers/Admin/ArmTemplateParameterController.cs
+  blob_sha: c2baacb8d7396158fa22ccb2be73eff16260a640
+  retrieved: true

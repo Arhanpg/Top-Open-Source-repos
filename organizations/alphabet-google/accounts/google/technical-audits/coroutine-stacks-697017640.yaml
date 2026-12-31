@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:02:16+00:00'
+evidence_fingerprint: bef84ce9c1595e0ad1aeb1afb1ba740cdfe184c9adfc9956a32855edf72c813c
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/coroutine-stacks
+  repository_id: 697017640
+  url: https://github.com/google/coroutine-stacks
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-16T15:58:44Z'
+  stars: 140
+  readme_url: https://github.com/google/coroutine-stacks/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 45a204c528803ed6649f0e0c18ddcc5d825170b5
+  manifest_paths:
+  - build.gradle.kts
+  - src/testData/requirements.txt
+  source_files_inspected:
+  - src/main/kotlin/com/google/coroutinestacks/CoroutineStacksBundle.kt
+  - src/main/kotlin/com/google/coroutinestacks/CoroutineStacksToolWindowFactory.kt
+  - src/main/kotlin/com/google/coroutinestacks/CoroutineTraceForestBuilder.kt
+  - src/main/kotlin/com/google/coroutinestacks/ui/buttons.kt
+  repository_tree:
+    status: captured
+    sha: f3c3e707e5b5232936120d29a1f94f09ff417463
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project was developed during Google Summer of Code 2023 and is dedicated to creating an Intellij
+    Plugin that will enhance the coroutine debugging experience by creating a view with the graph representation
+    of coroutines and their stack traces, similar to how it is done in the Parallel Stacks feature of the JetBrains
+    Rider IDE.
+  why_used: This project was developed during Google Summer of Code 2023 and is dedicated to creating an Intellij
+    Plugin that will enhance the coroutine debugging experience by creating a view with the graph representation
+    of coroutines and their stack traces, similar to how it is done in the Parallel Stacks feature of the JetBrains
+    Rider IDE.
+  core_features: []
+  technology_stack:
+    languages:
+    - Kotlin
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - pygtrie
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/kotlin/com/google/coroutinestacks/CoroutineStacksBundle.kt,
+    src/main/kotlin/com/google/coroutinestacks/CoroutineStacksToolWindowFactory.kt, src/main/kotlin/com/google/coroutinestacks/CoroutineTraceForestBuilder.kt,
+    src/main/kotlin/com/google/coroutinestacks/ui/buttons.kt'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/coroutine-stacks/blob/main/README.md
+  path: README.md
+  blob_sha: 45a204c528803ed6649f0e0c18ddcc5d825170b5
+  retrieved: true
+- type: manifest
+  path: build.gradle.kts
+  blob_sha: 73a9214835fbba576e7acb58ad50d55d87174310
+  retrieved: true
+- type: manifest
+  path: src/testData/requirements.txt
+  blob_sha: 26873d00435e6d7c40df0d93048fb6eb6baaf1d6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Kotlin: 55594
+    Python: 2878
+- type: Git tree
+  status: captured
+  sha: f3c3e707e5b5232936120d29a1f94f09ff417463
+  truncated: false
+- type: source_file
+  path: src/main/kotlin/com/google/coroutinestacks/CoroutineStacksBundle.kt
+  blob_sha: 42977f64f6179f6777ea107709171e1459bde1d0
+  retrieved: true
+- type: source_file
+  path: src/main/kotlin/com/google/coroutinestacks/CoroutineStacksToolWindowFactory.kt
+  blob_sha: 46df6bbd49b0f492346958106acac640f24a3c35
+  retrieved: true
+- type: source_file
+  path: src/main/kotlin/com/google/coroutinestacks/CoroutineTraceForestBuilder.kt
+  blob_sha: 6c36abfb37a42dd8f30ed0b81a4c76885e304474
+  retrieved: true
+- type: source_file
+  path: src/main/kotlin/com/google/coroutinestacks/ui/buttons.kt
+  blob_sha: 27069c6214b8d6215253ca06182b63ee1d44b7f1
+  retrieved: true

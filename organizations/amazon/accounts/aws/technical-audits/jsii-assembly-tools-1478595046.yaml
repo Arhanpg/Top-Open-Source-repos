@@ -1,0 +1,158 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:25:18+00:00'
+evidence_fingerprint: 83953559c60970f65b9258919f341b79f9b9f630a210458edfb326eec368d68e
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/jsii-assembly-tools
+  repository_id: 1478595046
+  url: https://github.com/aws/jsii-assembly-tools
+  description: Libraries and tools that read, validate and compare jsii assemblies
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-23T10:13:27Z'
+  stars: 0
+  readme_url: https://github.com/aws/jsii-assembly-tools/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 91945ece6c4dffe61454912b5d0eaf971b4654eb
+  manifest_paths:
+  - package.json
+  - packages/jsii-config/package.json
+  - packages/jsii-diff/package.json
+  - packages/jsii-reflect/package.json
+  - packages/oo-ascii-tree/package.json
+  - packages/@jsii/check-node/package.json
+  source_files_inspected:
+  - packages/@jsii/check-node/src/index.ts
+  - packages/@jsii/spec/src/index.ts
+  - packages/jsii-config/src/index.ts
+  - packages/jsii-diff/src/index.ts
+  repository_tree:
+    status: captured
+    sha: bceb7c9bf870d85ff637b782e5a01cb431bf406d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the libraries and tools that read, validate and compare _jsii assemblies_. An
+    assembly is the .jsii file the [jsii compiler][jsii-compiler] writes next to a compiled TypeScript library.
+    It describes the library's public API in a language-independent way.
+  why_used: Libraries and tools that read, validate and compare jsii assemblies
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Shell
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@inquirer/prompts'
+    - '@jest/globals'
+    - '@jsii/check-node'
+    - '@jsii/spec'
+    - '@types/fs-extra'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/semver'
+    - '@types/tar-fs'
+    - '@types/yargs'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@yarnpkg/types'
+    - cdklabs-projen-project-types
+    - chalk
+    - commit-and-tag-version
+    - constructs
+    - eslint
+    - eslint-config-prettier
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - eslint-plugin-prettier
+    - fs-extra
+    - jest
+    - jest-junit
+    - jsii
+    - jsii-reflect
+    - log4js
+    - nx
+    - oo-ascii-tree
+    - prettier
+    - projen
+    - semver
+    - ts-jest
+    - tsx
+    - typescript
+    - yargs
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/@jsii/check-node/src/index.ts,
+    packages/@jsii/spec/src/index.ts, packages/jsii-config/src/index.ts, packages/jsii-diff/src/index.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/jsii-assembly-tools/blob/main/README.md
+  path: README.md
+  blob_sha: 91945ece6c4dffe61454912b5d0eaf971b4654eb
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 646b0d5b5131b623c7625bbb1c85e4d1349567b5
+  retrieved: true
+- type: manifest
+  path: packages/jsii-config/package.json
+  blob_sha: ac4c011ff3902e03ace6a6d80ec998dbdea5c8bb
+  retrieved: true
+- type: manifest
+  path: packages/jsii-diff/package.json
+  blob_sha: a2d62d7c66175ee2efdabed364b23cb93c957f9a
+  retrieved: true
+- type: manifest
+  path: packages/jsii-reflect/package.json
+  blob_sha: 39669c5b95a0d01759acdf58e2309d1169b039c4
+  retrieved: true
+- type: manifest
+  path: packages/oo-ascii-tree/package.json
+  blob_sha: af478dbd7116a5c4e6b6d96db45c373d2bec77d1
+  retrieved: true
+- type: manifest
+  path: packages/@jsii/check-node/package.json
+  blob_sha: 9fa731c9b09758631a12d25469e4dd88338759a2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 385378
+    Shell: 1831
+    JavaScript: 1252
+- type: Git tree
+  status: captured
+  sha: bceb7c9bf870d85ff637b782e5a01cb431bf406d
+  truncated: false
+- type: source_file
+  path: packages/@jsii/check-node/src/index.ts
+  blob_sha: fd04761ee2992232384dde690091fb4db9c03b41
+  retrieved: true
+- type: source_file
+  path: packages/@jsii/spec/src/index.ts
+  blob_sha: 6ed0e6f3c0705bb17bb13e5cf1be17ffa5276d7c
+  retrieved: true
+- type: source_file
+  path: packages/jsii-config/src/index.ts
+  blob_sha: 8b019d80d570096a9e38882814f67d96336d99f5
+  retrieved: true
+- type: source_file
+  path: packages/jsii-diff/src/index.ts
+  blob_sha: 5d79cd1e35f6ef72b4ea616458407c66342663e1
+  retrieved: true

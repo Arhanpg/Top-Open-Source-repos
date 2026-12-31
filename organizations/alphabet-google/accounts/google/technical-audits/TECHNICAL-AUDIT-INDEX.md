@@ -1,11 +1,11 @@
 # Technical audits — google
 
-Updated: 2026-12-31T10:06:43+00:00
+Updated: 2026-12-31T21:28:05+00:00
 
 ## Status counts
 
-- evidence_only: 611
-- insufficient_evidence: 15
+- evidence_only: 629
+- insufficient_evidence: 19
 - manual_reviewed: 8
 
 ## Repository dossiers
@@ -571,6 +571,28 @@ Updated: 2026-12-31T10:06:43+00:00
 | cornerstonemath-120966200 | evidence_only | [cornerstonemath-120966200.md](cornerstonemath-120966200.md) | [cornerstonemath-120966200.yaml](cornerstonemath-120966200.yaml) |
 | cornerstonetools-119077938 | evidence_only | [cornerstonetools-119077938.md](cornerstonetools-119077938.md) | [cornerstonetools-119077938.yaml](cornerstonetools-119077938.yaml) |
 | cornerstonewadoimageloader-119078137 | evidence_only | [cornerstonewadoimageloader-119078137.md](cornerstonewadoimageloader-119078137.md) | [cornerstonewadoimageloader-119078137.yaml](cornerstonewadoimageloader-119078137.yaml) |
+| cornerstonewebimageloader-119078064 | evidence_only | [cornerstonewebimageloader-119078064.md](cornerstonewebimageloader-119078064.md) | [cornerstonewebimageloader-119078064.yaml](cornerstonewebimageloader-119078064.yaml) |
+| coroutine-stacks-697017640 | evidence_only | [coroutine-stacks-697017640.md](coroutine-stacks-697017640.md) | [coroutine-stacks-697017640.yaml](coroutine-stacks-697017640.yaml) |
+| corpuscrawler-102909145 | evidence_only | [corpuscrawler-102909145.md](corpuscrawler-102909145.md) | [corpuscrawler-102909145.yaml](corpuscrawler-102909145.yaml) |
+| cortex-demos-149193334 | evidence_only | [cortex-demos-149193334.md](cortex-demos-149193334.md) | [cortex-demos-149193334.yaml](cortex-demos-149193334.yaml) |
+| coset-357896530 | evidence_only | [coset-357896530.md](coset-357896530.md) | [coset-357896530.yaml](coset-357896530.yaml) |
+| cost-attribution-solution-558706505 | evidence_only | [cost-attribution-solution-558706505.md](cost-attribution-solution-558706505.md) | [cost-attribution-solution-558706505.yaml](cost-attribution-solution-558706505.yaml) |
+| country-tracker-1420760887 | evidence_only | [country-tracker-1420760887.md](country-tracker-1420760887.md) | [country-tracker-1420760887.yaml](country-tracker-1420760887.yaml) |
+| course-builder-16525884 | insufficient_evidence | [course-builder-16525884.md](course-builder-16525884.md) | [course-builder-16525884.yaml](course-builder-16525884.yaml) |
+| coursebuilder-android-container-module-29038991 | evidence_only | [coursebuilder-android-container-module-29038991.md](coursebuilder-android-container-module-29038991.md) | [coursebuilder-android-container-module-29038991.yaml](coursebuilder-android-container-module-29038991.yaml) |
+| coursebuilder-core-23325230 | evidence_only | [coursebuilder-core-23325230.md](coursebuilder-core-23325230.md) | [coursebuilder-core-23325230.yaml](coursebuilder-core-23325230.yaml) |
+| coursebuilder-hello-world-module-33280497 | evidence_only | [coursebuilder-hello-world-module-33280497.md](coursebuilder-hello-world-module-33280497.md) | [coursebuilder-hello-world-module-33280497.yaml](coursebuilder-hello-world-module-33280497.yaml) |
+| coursebuilder-learning-analytics-22233423 | insufficient_evidence | [coursebuilder-learning-analytics-22233423.md](coursebuilder-learning-analytics-22233423.md) | [coursebuilder-learning-analytics-22233423.yaml](coursebuilder-learning-analytics-22233423.yaml) |
+| coursebuilder-lti-module-22929729 | evidence_only | [coursebuilder-lti-module-22929729.md](coursebuilder-lti-module-22929729.md) | [coursebuilder-lti-module-22929729.yaml](coursebuilder-lti-module-22929729.yaml) |
+| coursebuilder-releases-23325278 | insufficient_evidence | [coursebuilder-releases-23325278.md](coursebuilder-releases-23325278.md) | [coursebuilder-releases-23325278.yaml](coursebuilder-releases-23325278.yaml) |
+| coursebuilder-resources-23325297 | insufficient_evidence | [coursebuilder-resources-23325297.md](coursebuilder-resources-23325297.md) | [coursebuilder-resources-23325297.yaml](coursebuilder-resources-23325297.yaml) |
+| coursebuilder-xblock-module-14211357 | evidence_only | [coursebuilder-xblock-module-14211357.md](coursebuilder-xblock-module-14211357.md) | [coursebuilder-xblock-module-14211357.yaml](coursebuilder-xblock-module-14211357.yaml) |
+| coverage-44787605 | evidence_only | [coverage-44787605.md](coverage-44787605.md) | [coverage-44787605.yaml](coverage-44787605.yaml) |
+| covid19-face-shield-258060595 | evidence_only | [covid19-face-shield-258060595.md](covid19-face-shield-258060595.md) | [covid19-face-shield-258060595.yaml](covid19-face-shield-258060595.yaml) |
+| cpix-cc-202783655 | evidence_only | [cpix-cc-202783655.md](cpix-cc-202783655.md) | [cpix-cc-202783655.yaml](cpix-cc-202783655.yaml) |
+| cpp-async-rpc-189489848 | evidence_only | [cpp-async-rpc-189489848.md](cpp-async-rpc-189489848.md) | [cpp-async-rpc-189489848.yaml](cpp-async-rpc-189489848.yaml) |
+| cpp-from-the-sky-down-144897672 | evidence_only | [cpp-from-the-sky-down-144897672.md](cpp-from-the-sky-down-144897672.md) | [cpp-from-the-sky-down-144897672.yaml](cpp-from-the-sky-down-144897672.yaml) |
+| cpp-frp-78839282 | evidence_only | [cpp-frp-78839282.md](cpp-frp-78839282.md) | [cpp-frp-78839282.yaml](cpp-frp-78839282.yaml) |
 | csp-validator-5815969 | evidence_only | [csp-validator-5815969.md](csp-validator-5815969.md) | [csp-validator-5815969.yaml](csp-validator-5815969.yaml) |
 | ctap2-test-tool-261977210 | evidence_only | [ctap2-test-tool-261977210.md](ctap2-test-tool-261977210.md) | [ctap2-test-tool-261977210.yaml](ctap2-test-tool-261977210.yaml) |
 | ctap2-test-tool-corpus-311733589 | evidence_only | [ctap2-test-tool-corpus-311733589.md](ctap2-test-tool-corpus-311733589.md) | [ctap2-test-tool-corpus-311733589.yaml](ctap2-test-tool-corpus-311733589.yaml) |

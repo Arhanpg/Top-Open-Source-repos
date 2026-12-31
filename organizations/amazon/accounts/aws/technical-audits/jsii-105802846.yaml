@@ -1,0 +1,193 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:24:11+00:00'
+evidence_fingerprint: 1019deb2c6d0512c2d7593eae8ab79ec0d53fc466a0d077ec2de18ed827812be
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/jsii
+  repository_id: 105802846
+  url: https://github.com/aws/jsii
+  description: jsii allows code in any language to naturally interact with JavaScript classes. It is the technology
+    that enables the AWS Cloud Development Kit to deliver polyglot libraries from a single codebase!
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-23T13:56:45Z'
+  stars: 2869
+  readme_url: https://github.com/aws/jsii/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a6440a5b8a53b7a67328d25728ac3db1dd5f57bc
+  manifest_paths:
+  - package.json
+  - packages/codemaker/package.json
+  - packages/jsii-calc/package.json
+  - packages/jsii-pacmak/package.json
+  - tools/jsii-build-tools/package.json
+  - tools/jsii-compliance/package.json
+  source_files_inspected:
+  - packages/@jsii/dotnet-runtime-test/lib/index.ts
+  - packages/@jsii/dotnet-runtime/lib/index.ts
+  - packages/@jsii/go-runtime/lib/index.ts
+  - packages/@jsii/java-runtime/lib/index.ts
+  repository_tree:
+    status: captured
+    sha: 21afd2a8a60df8317d040ebcf71e2fe7d647ee55
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: jsii allows code in any language to naturally interact with JavaScript classes. It is the technology
+    that enables the [AWS Cloud Development Kit][cdk] to deliver polyglot libraries from a single codebase!
+  why_used: jsii allows code in any language to naturally interact with JavaScript classes. It is the technology
+    that enables the AWS Cloud Development Kit to deliver polyglot libraries from a single codebase!
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - C#
+    - Java
+    - Go
+    - Python
+    - JavaScript
+    - Shell
+    - CSS
+    - PowerShell
+    - F#
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@fixtures/jsii-calc-bundled'
+    - '@jest/types'
+    - '@jsii/check-node'
+    - '@jsii/dotnet-runtime'
+    - '@jsii/go-runtime'
+    - '@jsii/java-runtime'
+    - '@jsii/spec'
+    - '@scope/jsii-calc-base'
+    - '@scope/jsii-calc-lib'
+    - '@types/clone'
+    - '@types/commonmark'
+    - '@types/diff'
+    - '@types/fs-extra'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/semver'
+    - '@types/yargs'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@yarnpkg/types'
+    - camelcase
+    - chalk
+    - clone
+    - codemaker
+    - commonmark
+    - decamelize
+    - diff
+    - escape-string-regexp
+    - eslint
+    - eslint-config-prettier
+    - eslint-import-resolver-node
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - eslint-plugin-prettier
+    - fs-extra
+    - jest
+    - jest-circus
+    - jest-config
+    - jest-expect-message
+    - jsii
+    - jsii-build-tools
+    - jsii-calc
+    - jsii-reflect
+    - jsii-rosetta
+    - npm-check-updates
+    - nx
+    - prettier
+    - pyright
+    - semver
+    - spdx-license-list
+    - standard-version
+    - tablemark
+    - ts-node
+    - typescript
+    - xmlbuilder
+    - yargs
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/@jsii/dotnet-runtime-test/lib/index.ts,
+    packages/@jsii/dotnet-runtime/lib/index.ts, packages/@jsii/go-runtime/lib/index.ts, packages/@jsii/java-runtime/lib/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/jsii/blob/main/README.md
+  path: README.md
+  blob_sha: a6440a5b8a53b7a67328d25728ac3db1dd5f57bc
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: e288d0f79d2deb63bbd8818b842f0ae1e722822c
+  retrieved: true
+- type: manifest
+  path: packages/codemaker/package.json
+  blob_sha: e134ba22e5754d78a42d75e1f7ab59965e25f155
+  retrieved: true
+- type: manifest
+  path: packages/jsii-calc/package.json
+  blob_sha: 28af7dd5cb11309d924e1047872cfbc60e6c2295
+  retrieved: true
+- type: manifest
+  path: packages/jsii-pacmak/package.json
+  blob_sha: bb68ccf1b6666c2bb85d0cab46b0bfc39a046fb3
+  retrieved: true
+- type: manifest
+  path: tools/jsii-build-tools/package.json
+  blob_sha: f3862c203f3efee520fd68da7aa5c5890a159cb8
+  retrieved: true
+- type: manifest
+  path: tools/jsii-compliance/package.json
+  blob_sha: b245cc86233589f0b33de13f51761f189317a9e3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 1267261
+    C#: 471979
+    Java: 269594
+    Go: 207300
+    Python: 188607
+    JavaScript: 37826
+    Shell: 19515
+    CSS: 4505
+    PowerShell: 3305
+    F#: 442
+    Batchfile: 30
+- type: Git tree
+  status: captured
+  sha: 21afd2a8a60df8317d040ebcf71e2fe7d647ee55
+  truncated: false
+- type: source_file
+  path: packages/@jsii/dotnet-runtime-test/lib/index.ts
+  blob_sha: 61cf00c15189951481c8d24b0c407aa0ac8ece6e
+  retrieved: true
+- type: source_file
+  path: packages/@jsii/dotnet-runtime/lib/index.ts
+  blob_sha: 61cf00c15189951481c8d24b0c407aa0ac8ece6e
+  retrieved: true
+- type: source_file
+  path: packages/@jsii/go-runtime/lib/index.ts
+  blob_sha: d41638ebd7c596f1d138416ea817ef451ed4222c
+  retrieved: true
+- type: source_file
+  path: packages/@jsii/java-runtime/lib/index.ts
+  blob_sha: 9c3ba1db7d66c72f6a10211b78057b3d934e64ad
+  retrieved: true

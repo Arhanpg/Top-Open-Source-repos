@@ -1,0 +1,79 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:01:07+00:00'
+evidence_fingerprint: 6ca3e3abff11954a585386225a0642c4bd30197c1f95acf3177f0dcad0e85de8
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/dialogflow-log-parser-dataflow-bigquery
+  repository_id: 283053542
+  url: https://github.com/GoogleCloudPlatform/dialogflow-log-parser-dataflow-bigquery
+  description: This repository contains an example of how to leverage Cloud Dataflow and BigQuery to view Dialogflow
+    interactions.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-04-21T01:02:15Z'
+  stars: 23
+  readme_url: https://github.com/GoogleCloudPlatform/dialogflow-log-parser-dataflow-bigquery/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 86416453932707692186be505408cd13105bfd6c
+  manifest_paths: []
+  source_files_inspected:
+  - stackdriverdataflowbigquery.py
+  repository_tree:
+    status: captured
+    sha: dc78c51580ed35628f5cec1c09d6b935921afed7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains an example of how to leverage Cloud Dataflow and BigQuery to view Dialogflow
+    interactions.
+  why_used: This repository contains an example of how to leverage Cloud Dataflow and BigQuery to view Dialogflow
+    interactions.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: stackdriverdataflowbigquery.py'
+  setup_and_usage:
+  - 'Installation: 1. Enable the Dataflow API'
+  - 'Installation: gcloud services enable dataflow'
+  - 'Installation: 2. Create a Storage Bucket for Dataflow Staging'
+  - 'Installation: gsutil mb gs://[BUCKET_NAME]/'
+  - 'Installation: 3. Create a folder in the newly created bucket in the Google Cloud Console Storage Browser called
+    __tmp__'
+  - 'Installation: 4. Create a Pub/Sub Topic'
+  - 'Installation: gcloud pubsub topics create [TOPIC_NAME]'
+  - 'Installation: 5. Create a Cloud Logging sink'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/dialogflow-log-parser-dataflow-bigquery/blob/master/README.md
+  path: README.md
+  blob_sha: 86416453932707692186be505408cd13105bfd6c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 10093
+- type: Git tree
+  status: captured
+  sha: dc78c51580ed35628f5cec1c09d6b935921afed7
+  truncated: false
+- type: source_file
+  path: stackdriverdataflowbigquery.py
+  blob_sha: f1f4059ec41cd0b7b50d5bf88a1e4a61c8141f96
+  retrieved: true

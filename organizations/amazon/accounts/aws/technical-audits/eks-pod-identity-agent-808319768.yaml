@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-26T19:24:03+00:00'
-evidence_fingerprint: ef1f1f23092183a16e1bd99718e0dea362b9fcce09327a2c8ab4990d393da5c4
+generated_at: '2026-12-31T21:13:08+00:00'
+evidence_fingerprint: 4166962757ee99d1834a6103115d9a9b19f32cc80f34acb174f4ee573b55ef31
 repository_metadata:
   company: Amazon
   account: aws
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-15T19:31:12Z'
+  pushed_at: '2026-12-24T19:58:50Z'
   stars: 100
   readme_url: https://github.com/aws/eks-pod-identity-agent/blob/main/README.md
   readme_path: README.md
@@ -32,7 +32,7 @@ repository_metadata:
   - cmd/pod_deletion_test.go
   repository_tree:
     status: captured
-    sha: c429c2e663d46315d430f49009a754d24aad8eef
+    sha: 3a452cf9d1eb412afa995a9ffa18ff76dd9ba97b
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -69,6 +69,7 @@ analysis:
     - github.com/cespare/xxhash/v2
     - github.com/cncf/xds/go
     - github.com/container-storage-interface/spec
+    - github.com/cyphar/filepath-securejoin
     - github.com/davecgh/go-spew
     - github.com/emicklei/go-restful/v3
     - github.com/envoyproxy/go-control-plane/envoy
@@ -105,6 +106,7 @@ analysis:
     - github.com/modern-go/reflect2
     - github.com/munnerz/goautoneg
     - github.com/onsi/gomega
+    - github.com/opencontainers/selinux
     - github.com/planetscale/vtprotobuf
     - github.com/pmezard/go-difflib
     - github.com/prometheus/client_golang
@@ -148,8 +150,6 @@ analysis:
     - k8s.io/kubelet
     - k8s.io/utils
     - sigs.k8s.io/aws-iam-authenticator
-    - sigs.k8s.io/json
-    - sigs.k8s.io/randfill
     build_and_package_tools:
     - Docker build configuration
     - Go module manifest
@@ -186,7 +186,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: 2b003c38d5fc6e598f3027c07addbff65f94f4e9
+  blob_sha: f7516081ae3843393aa4281704196d994c346419
   retrieved: true
 - type: manifest
   path: Makefile
@@ -202,14 +202,14 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Go: 2133293
+    Go: 2134364
     Shell: 9547
     Makefile: 5299
     Go Template: 3872
     Dockerfile: 742
 - type: Git tree
   status: captured
-  sha: c429c2e663d46315d430f49009a754d24aad8eef
+  sha: 3a452cf9d1eb412afa995a9ffa18ff76dd9ba97b
   truncated: false
 - type: source_file
   path: cmd/eks-pod-identity-csi-driver/main.go

@@ -1,0 +1,76 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:20:41+00:00'
+evidence_fingerprint: ae1729396f12e38c9951d9b4146a0d26325f78b20c4283a7fcda325ad8b16b6c
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-es-service-recommended-alarms
+  repository_id: 334799960
+  url: https://github.com/aws-samples/amazon-es-service-recommended-alarms
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-04-29T18:36:00Z'
+  stars: 6
+  readme_url: https://github.com/aws-samples/amazon-es-service-recommended-alarms/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d09a8fb6b9b9555654bd1d1513d93e498e0b3f07
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: eb966f3703490667b2e486ea515c7cedaef65754
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The AmazonESRecommendedAlarm utility enables you to quickly create and manage CloudWatch metric alarms
+    for your Amazon ES domain. Amazon ES domains send performance metrics to Amazon CloudWatch every minute. You
+    can view the metrics and monitor the performance of your cluster in the Amazon Elasticsearch Service console.
+  why_used: The AmazonESRecommendedAlarm utility enables you to quickly create and manage CloudWatch metric alarms
+    for your Amazon ES domain. Amazon ES domains send performance metrics to Amazon CloudWatch every minute. You
+    can view the metrics and monitor the performance of your cluster in the Amazon Elasticsearch Service console.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Getting Started: Following screenshot illustrates the parameters required to deploy the template.'
+  - 'Getting Started: |Parameter| Description|'
+  - 'Getting Started: | Amazon ES domain name | Enter the domain name (do not enter the endpoint) |'
+  - 'Getting Started: | Total number of nodes | Enter the total No. of nodes in the cluster including data nodes,
+    master nodes and UltraWarm nodes |'
+  - 'Getting Started: | Dedicated master nodes | If domain has dedicated master nodes then enter Y, else N |'
+  - 'Getting Started: | Encryption at rest | If domain has encryption enabled with Customer Master Key then enter
+    Y, else N |'
+  - 'Getting Started: | Topic Name | Enter the SNS topic name. CloudFormation will add the stack name as suffix
+    of the topic |'
+  - 'Getting Started: | SNS Email | Enter the email address you want to get notification |'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-es-service-recommended-alarms/blob/main/README.md
+  path: README.md
+  blob_sha: d09a8fb6b9b9555654bd1d1513d93e498e0b3f07
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: eb966f3703490667b2e486ea515c7cedaef65754
+  truncated: false

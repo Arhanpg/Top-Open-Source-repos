@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-25T09:36:21+00:00
+- Generated: 2026-12-31T21:11:25+00:00
 
 ## Project purpose
 
@@ -51,7 +51,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, packages/qcrypt/package.json, test/authenticator/package.json, test/core/package.json
 - Sampled source files: src/index.ts, src/reuse/index.ts, src/scripts/locators/qmateLocatorSrc/index.ts, src/bin/typesGenerator.ts
 - Git tree state: captured
-- Evidence fingerprint: 30378fc64090144ec87d16b2ffda254111dc39aed6b0985f51537bea4cd14d75
+- Evidence fingerprint: 86b89535fe715a4a1e82e0d0932b12a2a4fd208a02c3c30851bd295a5676cb7f
 
 ## Unverified / unknown
 

@@ -1,11 +1,11 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-31T10:06:28+00:00
+Updated: 2026-12-31T21:27:50+00:00
 
 ## Status counts
 
-- evidence_only: 634
-- insufficient_evidence: 21
+- evidence_only: 654
+- insufficient_evidence: 22
 
 ## Repository dossiers
 
@@ -658,10 +658,31 @@ Updated: 2026-12-31T10:06:28+00:00
 | tensorflowfundamentals-390106527 | evidence_only | [tensorflowfundamentals-390106527.md](tensorflowfundamentals-390106527.md) | [tensorflowfundamentals-390106527.yaml](tensorflowfundamentals-390106527.yaml) |
 | terminal-242250002 | evidence_only | [terminal-242250002.md](terminal-242250002.md) | [terminal-242250002.yaml](terminal-242250002.yaml) |
 | test-int-180620-273143087 | evidence_only | [test-int-180620-273143087.md](test-int-180620-273143087.md) | [test-int-180620-273143087.yaml](test-int-180620-273143087.yaml) |
+| test-perf-301220-325442083 | insufficient_evidence | [test-perf-301220-325442083.md](test-perf-301220-325442083.md) | [test-perf-301220-325442083.yaml](test-perf-301220-325442083.yaml) |
+| test-ppe-0521-01-369166079 | evidence_only | [test-ppe-0521-01-369166079.md](test-ppe-0521-01-369166079.md) | [test-ppe-0521-01-369166079.yaml](test-ppe-0521-01-369166079.yaml) |
+| test-ppe-200521-05-369137340 | evidence_only | [test-ppe-200521-05-369137340.md](test-ppe-200521-05-369137340.md) | [test-ppe-200521-05-369137340.yaml](test-ppe-200521-05-369137340.yaml) |
+| test-prod-120321-01-346929171 | evidence_only | [test-prod-120321-01-346929171.md](test-prod-120321-01-346929171.md) | [test-prod-120321-01-346929171.yaml](test-prod-120321-01-346929171.yaml) |
+| test-provision-ref-prod-msdocs-345893689 | evidence_only | [test-provision-ref-prod-msdocs-345893689.md](test-provision-ref-prod-msdocs-345893689.md) | [test-provision-ref-prod-msdocs-345893689.yaml](test-provision-ref-prod-msdocs-345893689.yaml) |
+| test-pubdev-120421-357027094 | evidence_only | [test-pubdev-120421-357027094.md](test-pubdev-120421-357027094.md) | [test-pubdev-120421-357027094.yaml](test-pubdev-120421-357027094.yaml) |
+| testint25061414-193646070 | evidence_only | [testint25061414-193646070.md](testint25061414-193646070.md) | [testint25061414-193646070.yaml](testint25061414-193646070.yaml) |
+| testjuchen8303-101860013 | evidence_only | [testjuchen8303-101860013.md](testjuchen8303-101860013.md) | [testjuchen8303-101860013.yaml](testjuchen8303-101860013.yaml) |
+| testjuchen8304-101878290 | evidence_only | [testjuchen8304-101878290.md](testjuchen8304-101878290.md) | [testjuchen8304-101878290.yaml](testjuchen8304-101878290.yaml) |
+| testlocalizedrepo-85281285 | evidence_only | [testlocalizedrepo-85281285.md](testlocalizedrepo-85281285.md) | [testlocalizedrepo-85281285.yaml](testlocalizedrepo-85281285.yaml) |
+| testserviceaccount1-163467116 | evidence_only | [testserviceaccount1-163467116.md](testserviceaccount1-163467116.md) | [testserviceaccount1-163467116.yaml](testserviceaccount1-163467116.yaml) |
+| trace-processor-docs-241956462 | evidence_only | [trace-processor-docs-241956462.md](trace-processor-docs-241956462.md) | [trace-processor-docs-241956462.yaml](trace-processor-docs-241956462.yaml) |
+| trace-processor-reference-docs-241975682 | evidence_only | [trace-processor-reference-docs-241975682.md](trace-processor-reference-docs-241975682.md) | [trace-processor-reference-docs-241975682.yaml](trace-processor-reference-docs-241975682.yaml) |
 | train-package-azure-ml-module-for-iot-edge-295705698 | evidence_only | [train-package-azure-ml-module-for-iot-edge-295705698.md](train-package-azure-ml-module-for-iot-edge-295705698.md) | [train-package-azure-ml-module-for-iot-edge-295705698.yaml](train-package-azure-ml-module-for-iot-edge-295705698.yaml) |
+| transfertest0314-84898530 | evidence_only | [transfertest0314-84898530.md](transfertest0314-84898530.md) | [transfertest0314-84898530.yaml](transfertest0314-84898530.yaml) |
+| typography-issues-143462880 | evidence_only | [typography-issues-143462880.md](typography-issues-143462880.md) | [typography-issues-143462880.yaml](typography-issues-143462880.yaml) |
+| v-caxian-devtask744854-test01-568685960 | evidence_only | [v-caxian-devtask744854-test01-568685960.md](v-caxian-devtask744854-test01-568685960.md) | [v-caxian-devtask744854-test01-568685960.yaml](v-caxian-devtask744854-test01-568685960.yaml) |
 | vba-docs-130898701 | evidence_only | [vba-docs-130898701.md](vba-docs-130898701.md) | [vba-docs-130898701.yaml](vba-docs-130898701.yaml) |
+| vcpkg-docs-563472204 | evidence_only | [vcpkg-docs-563472204.md](vcpkg-docs-563472204.md) | [vcpkg-docs-563472204.yaml](vcpkg-docs-563472204.yaml) |
 | virtualization-documentation-39787532 | evidence_only | [virtualization-documentation-39787532.md](virtualization-documentation-39787532.md) | [virtualization-documentation-39787532.yaml](virtualization-documentation-39787532.yaml) |
+| visualfsharpdocs-44340752 | evidence_only | [visualfsharpdocs-44340752.md](visualfsharpdocs-44340752.md) | [visualfsharpdocs-44340752.yaml](visualfsharpdocs-44340752.yaml) |
+| visualstudio-docs-73740273 | evidence_only | [visualstudio-docs-73740273.md](visualstudio-docs-73740273.md) | [visualstudio-docs-73740273.yaml](visualstudio-docs-73740273.yaml) |
 | vpatj-664903038 | evidence_only | [vpatj-664903038.md](vpatj-664903038.md) | [vpatj-664903038.yaml](vpatj-664903038.yaml) |
+| vsts-rest-api-specs-68042887 | evidence_only | [vsts-rest-api-specs-68042887.md](vsts-rest-api-specs-68042887.md) | [vsts-rest-api-specs-68042887.yaml](vsts-rest-api-specs-68042887.yaml) |
+| vue-docs-image-recognition-271393983 | evidence_only | [vue-docs-image-recognition-271393983.md](vue-docs-image-recognition-271393983.md) | [vue-docs-image-recognition-271393983.yaml](vue-docs-image-recognition-271393983.yaml) |
 | wdac-toolkit-222558613 | evidence_only | [wdac-toolkit-222558613.md](wdac-toolkit-222558613.md) | [wdac-toolkit-222558613.yaml](wdac-toolkit-222558613.yaml) |
 | wsl-54581275 | evidence_only | [wsl-54581275.md](wsl-54581275.md) | [wsl-54581275.yaml](wsl-54581275.yaml) |
 | xandr-docs-959369406 | evidence_only | [xandr-docs-959369406.md](xandr-docs-959369406.md) | [xandr-docs-959369406.yaml](xandr-docs-959369406.yaml) |

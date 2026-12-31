@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:08:24+00:00'
+evidence_fingerprint: 9091e9ef7847506e832a0a79882afbb850c793e783f3f2d620030ddc76305486
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Build26-LAB521-improving-agent-behavior-using-reinforcement-learning-from-traces
+  repository_id: 1199706714
+  url: https://github.com/microsoft/Build26-LAB521-improving-agent-behavior-using-reinforcement-learning-from-traces
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-09T09:33:35Z'
+  stars: 7
+  readme_url: https://github.com/microsoft/Build26-LAB521-improving-agent-behavior-using-reinforcement-learning-from-traces/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c79079e469f2688aa84fa69e2ecdc001ff4b8d23
+  manifest_paths:
+  - src/requirements.txt
+  - src/function_app/requirements.txt
+  source_files_inspected:
+  - src/function_app/function_app.py
+  - src/reference files/lab-notebook.py
+  - src/scripts/submit-rft.py
+  repository_tree:
+    status: captured
+    sha: 9f92e4e3b77f0fe18e805f9fae06567fa7580c9c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**This repo is where attendees go to continue their learning after your session — and your Copilot agent
+    will help you set it up.**'
+  why_used: '**This repo is where attendees go to continue their learning after your session — and your Copilot
+    agent will help you set it up.**'
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Shell
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies:
+    - aiohttp
+    - azure-ai-projects
+    - fastapi
+    - gunicorn
+    - matplotlib
+    - openai
+    - pandas
+    - python-dotenv
+    - requests
+    - tabulate
+    - tiktoken
+    - uvicorn
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/function_app/function_app.py,
+    src/reference files/lab-notebook.py, src/scripts/submit-rft.py'
+  setup_and_usage:
+  - '🏫 Getting started in a guided session: To get started in a guided lab session:'
+  - '🏫 Getting started in a guided session: - Open this repo in the GitHub Codespace your facilitator prepared the
+    link will be provided at the start of the lab'
+  - '🏫 Getting started in a guided session: - Run the script /get-env to update your .env variables and /submit-rft
+    to submit your fine tuning job'
+  - '🏫 Getting started in a guided session: - Open src/01-introduction-setup.ipynb and follow the instructions from
+    there'
+  - '🏠 Getting started in your own environment: If you''re following these steps at your own pace:'
+  - '🏠 Getting started in your own environment: - Clone this repository or create Codespaces'
+  - '🏠 Getting started in your own environment: - Create a Microsoft Foundry project and deploy an o4-mini model'
+  - '🏠 Getting started in your own environment: - Update the .env files with your Azure OpenAI endpoint and Key'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Build26-LAB521-improving-agent-behavior-using-reinforcement-learning-from-traces/blob/main/README.md
+  path: README.md
+  blob_sha: c79079e469f2688aa84fa69e2ecdc001ff4b8d23
+  retrieved: true
+- type: manifest
+  path: src/requirements.txt
+  blob_sha: b612c4dd8c4d7dec975c588e017ff243e65451c6
+  retrieved: true
+- type: manifest
+  path: src/function_app/requirements.txt
+  blob_sha: 2ad2efd26861e4137b055f362aa0bede96d0f636
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 353839
+    Python: 72465
+    Shell: 3759
+    PowerShell: 3012
+- type: Git tree
+  status: captured
+  sha: 9f92e4e3b77f0fe18e805f9fae06567fa7580c9c
+  truncated: false
+- type: source_file
+  path: src/function_app/function_app.py
+  blob_sha: a8b29c5e44f58a818ccb573bf09545e11b66aad0
+  retrieved: true
+- type: source_file
+  path: src/reference files/lab-notebook.py
+  blob_sha: c71e889499a7dd6fe04eaf8c0cf85ebc85affb3e
+  retrieved: true
+- type: source_file
+  path: src/scripts/submit-rft.py
+  blob_sha: 5c8f5d0c6f1a4bd6dae622c6cb84411f2b763d55
+  retrieved: true

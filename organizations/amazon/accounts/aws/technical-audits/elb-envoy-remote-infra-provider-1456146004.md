@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-26T23:52:52+00:00
+- Generated: 2026-12-31T21:14:20+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: Dockerfile, go.mod, Makefile
 - Sampled source files: main.go, hack/lib/release.sh, pkg/algorithm/maps.go, pkg/algorithm/maps_test.go
 - Git tree state: captured
-- Evidence fingerprint: bf531ab338325a7a49dce32dad3cd06871a4a9a6488b9e1f5b455aa31d7769c6
+- Evidence fingerprint: 8857cc0806dac28ea3d88d75c1d977d7b06ed8673120afa47f5e27d93be6cd9f
 
 ## Unverified / unknown
 

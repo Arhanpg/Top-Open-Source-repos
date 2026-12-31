@@ -1,0 +1,175 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:04:17+00:00'
+evidence_fingerprint: c3f5d33759657b6bd64b26e96b64bcf6d9d56393cc913ed7f9efb47760475eb8
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/aaz-dev-tools
+  repository_id: 382253463
+  url: https://github.com/Azure/aaz-dev-tools
+  description: Atomic Azure CLI Dev Tools
+  default_branch: dev
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-10T03:05:59Z'
+  stars: 27
+  readme_url: https://github.com/Azure/aaz-dev-tools/blob/dev/README.md
+  readme_path: README.md
+  readme_sha: f36a984e6d83993400022d016106f2a15e33185a
+  manifest_paths:
+  - package.json
+  - requirements.txt
+  - setup.py
+  - docs/Gemfile
+  - eng/scripts/package.json
+  - src/typespec-aaz/package.json
+  source_files_inspected:
+  - src/aaz_dev/app/app.py
+  - src/aaz_dev/app/main.py
+  - src/typespec-aaz/src/index.ts
+  - src/typespec-aaz/src/testing/index.ts
+  repository_tree:
+    status: captured
+    sha: 11b7485145d660b0dc86a787c1ea3c1e8c6c8395
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The *aaz-dev* tool is designed to generate atomic Azure CLI commands from OpenAPI specifications. For
+    more information, please refer to document and video.
+  why_used: Atomic Azure CLI Dev Tools
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - Jinja
+    - JavaScript
+    - HTML
+    - CSS
+    - Shell
+    - TypeSpec
+    frameworks_and_libraries: []
+    dependencies:
+    - '@azure-tools/typespec-azure-core'
+    - '@azure-tools/typespec-azure-resource-manager'
+    - '@azure-tools/typespec-client-generator-core'
+    - '@azure-tools/typespec-liftr-base'
+    - '@pnpm/find-workspace-packages'
+    - '@pnpm/logger'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@typespec/compiler'
+    - '@typespec/http'
+    - '@typespec/json-schema'
+    - '@typespec/library-linter'
+    - '@typespec/openapi'
+    - '@typespec/rest'
+    - '@typespec/versioning'
+    - '@vitest/coverage-v8'
+    - '@vitest/ui'
+    - Jinja2
+    - MarkupSafe
+    - azdev
+    - azure-mgmt-core
+    - cachelib
+    - change-case
+    - click
+    - eslint
+    - flask
+    - fuzzywuzzy
+    - jsonschema
+    - lxml
+    - packaging
+    - picocolors
+    - pluralizer
+    - prettier
+    - python-Levenshtein
+    - pyyaml
+    - rimraf
+    - schematics
+    - setuptools
+    - typescript
+    - vitest
+    - xmltodict
+    build_and_package_tools:
+    - Bundler manifest
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/aaz_dev/app/app.py,
+    src/aaz_dev/app/main.py, src/typespec-aaz/src/index.ts, src/typespec-aaz/src/testing/index.ts'
+  setup_and_usage:
+  - 'Installation: Currently, we can install it with a .whl file. Later on, we''ll publish it to PyPI to support
+    *pip install* way of installation.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/aaz-dev-tools/blob/dev/README.md
+  path: README.md
+  blob_sha: f36a984e6d83993400022d016106f2a15e33185a
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 264654a1fc2337e65db4f8d783d39154398542de
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 82d5bad758e0ae3ee9f9f0d17d3bff8e79ed1a95
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: a828882e669ba9c4e88e05efabe98cfbc706781f
+  retrieved: true
+- type: manifest
+  path: docs/Gemfile
+  blob_sha: a7ded70f2a8d830d6167165bb6d004b6d314586f
+  retrieved: true
+- type: manifest
+  path: eng/scripts/package.json
+  blob_sha: d6cb392a44acdb74513d50be54254b760c71c637
+  retrieved: true
+- type: manifest
+  path: src/typespec-aaz/package.json
+  blob_sha: 6899415aa28cab6d6cdc380e0259579a2f03480c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 2008039
+    TypeScript: 799185
+    Jinja: 65622
+    JavaScript: 6432
+    HTML: 1546
+    CSS: 928
+    Shell: 474
+    TypeSpec: 30
+- type: Git tree
+  status: captured
+  sha: 11b7485145d660b0dc86a787c1ea3c1e8c6c8395
+  truncated: false
+- type: source_file
+  path: src/aaz_dev/app/app.py
+  blob_sha: 70f20352aa0cc7d051afb430c6a3e5fe7a8297bb
+  retrieved: true
+- type: source_file
+  path: src/aaz_dev/app/main.py
+  blob_sha: f0fd772dc39bcb7bf50342ce8b6272ab309a5092
+  retrieved: true
+- type: source_file
+  path: src/typespec-aaz/src/index.ts
+  blob_sha: 38c00345589394482f2e38cee6b444bfaf7f69bc
+  retrieved: true
+- type: source_file
+  path: src/typespec-aaz/src/testing/index.ts
+  blob_sha: db64db7e06ef04e615cdcc6ec05de829d9035071
+  retrieved: true

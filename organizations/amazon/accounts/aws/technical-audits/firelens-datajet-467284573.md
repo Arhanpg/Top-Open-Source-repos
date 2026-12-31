@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-27T00:01:17+00:00
+- Generated: 2026-12-31T21:18:10+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: app
 - Manifests: Dockerfile, Makefile, package.json, apps/contribution-report/package.json, apps/firelens-stability/package.json, apps/magic-mirror/Dockerfile
 - Sampled source files: apps/mountebank-mock/mountebank-source/src/models/http/index.js, apps/mountebank-mock/mountebank-source/src/models/https/index.js, apps/mountebank-mock/mountebank-source/src/models/smtp/index.js, apps/mountebank-mock/mountebank-source/src/models/tcp/index.js
 - Git tree state: captured
-- Evidence fingerprint: c75c84fd848027c538ff5a20f20290ec145748834f8ebbbd8806b9d7fd8efca5
+- Evidence fingerprint: 5c1d0d01642edeea833d6fb09fe83de4ac7d8fe1968d4979e66e081848c2ad96
 
 ## Unverified / unknown
 

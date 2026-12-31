@@ -1,0 +1,72 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:14:43+00:00'
+evidence_fingerprint: 22ef310dc8f950883be94d00c333ab140f8304002521b68e203c0af6edd43064
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/accelerator-bootstrap-modules
+  repository_id: 760046975
+  url: https://github.com/Azure/accelerator-bootstrap-modules
+  description: Terraform modules that support version control system bootstrapping for the ALZ Accelerators
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-16T11:08:30Z'
+  stars: 39
+  readme_url: https://github.com/Azure/accelerator-bootstrap-modules/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 53268fefb1dbf93fd3515550d3b23a1db7cc5658
+  manifest_paths:
+  - Makefile
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 9fd0db11d1d70f2e7556e1bd3803e9792bb78539
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the Terraform modules that are used to deploy the accelerator bootstrap environments
+    for Azure Landing Zones.
+  why_used: Terraform modules that support version control system bootstrapping for the ALZ Accelerators
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - PowerShell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/accelerator-bootstrap-modules/blob/main/README.md
+  path: README.md
+  blob_sha: 53268fefb1dbf93fd3515550d3b23a1db7cc5658
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: ed2c0189ef5eb6053abefe8fa1fcb2af1f0d8dc8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 287330
+    PowerShell: 29379
+    Makefile: 437
+- type: Git tree
+  status: captured
+  sha: 9fd0db11d1d70f2e7556e1bd3803e9792bb78539
+  truncated: false

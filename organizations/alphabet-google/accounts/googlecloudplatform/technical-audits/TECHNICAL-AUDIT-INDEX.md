@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-31T10:06:45+00:00
+Updated: 2026-12-31T21:27:47+00:00
 
 ## Status counts
 
-- evidence_only: 584
+- evidence_only: 606
 - insufficient_evidence: 6
 
 ## Repository dossiers
@@ -584,7 +584,29 @@ Updated: 2026-12-31T10:06:45+00:00
 | dialogflow-email-agent-demo-410089688 | evidence_only | [dialogflow-email-agent-demo-410089688.md](dialogflow-email-agent-demo-410089688.md) | [dialogflow-email-agent-demo-410089688.yaml](dialogflow-email-agent-demo-410089688.yaml) |
 | dialogflow-flutter-grpc-362392307 | evidence_only | [dialogflow-flutter-grpc-362392307.md](dialogflow-flutter-grpc-362392307.md) | [dialogflow-flutter-grpc-362392307.yaml](dialogflow-flutter-grpc-362392307.yaml) |
 | dialogflow-integrations-201554482 | evidence_only | [dialogflow-integrations-201554482.md](dialogflow-integrations-201554482.md) | [dialogflow-integrations-201554482.yaml](dialogflow-integrations-201554482.yaml) |
+| dialogflow-log-parser-dataflow-bigquery-283053542 | evidence_only | [dialogflow-log-parser-dataflow-bigquery-283053542.md](dialogflow-log-parser-dataflow-bigquery-283053542.md) | [dialogflow-log-parser-dataflow-bigquery-283053542.yaml](dialogflow-log-parser-dataflow-bigquery-283053542.yaml) |
+| dialogflow-virtual-agents-financial-services-263983273 | evidence_only | [dialogflow-virtual-agents-financial-services-263983273.md](dialogflow-virtual-agents-financial-services-263983273.md) | [dialogflow-virtual-agents-financial-services-263983273.yaml](dialogflow-virtual-agents-financial-services-263983273.yaml) |
+| dicomweb-wsi-viewer-179099360 | evidence_only | [dicomweb-wsi-viewer-179099360.md](dicomweb-wsi-viewer-179099360.md) | [dicomweb-wsi-viewer-179099360.yaml](dicomweb-wsi-viewer-179099360.yaml) |
+| discord-bot-763547315 | evidence_only | [discord-bot-763547315.md](discord-bot-763547315.md) | [discord-bot-763547315.yaml](discord-bot-763547315.yaml) |
+| distributed-load-testing-using-kubernetes-37495569 | evidence_only | [distributed-load-testing-using-kubernetes-37495569.md](distributed-load-testing-using-kubernetes-37495569.md) | [distributed-load-testing-using-kubernetes-37495569.yaml](distributed-load-testing-using-kubernetes-37495569.yaml) |
+| diy-sample-sandbox-cloud-run-1113401981 | evidence_only | [diy-sample-sandbox-cloud-run-1113401981.md](diy-sample-sandbox-cloud-run-1113401981.md) | [diy-sample-sandbox-cloud-run-1113401981.yaml](diy-sample-sandbox-cloud-run-1113401981.yaml) |
 | diy-tools-238751362 | evidence_only | [diy-tools-238751362.md](diy-tools-238751362.md) | [diy-tools-238751362.yaml](diy-tools-238751362.yaml) |
+| django-cloud-deploy-153157026 | evidence_only | [django-cloud-deploy-153157026.md](django-cloud-deploy-153157026.md) | [django-cloud-deploy-153157026.yaml](django-cloud-deploy-153157026.yaml) |
+| django-demo-app-unicodex-212110787 | evidence_only | [django-demo-app-unicodex-212110787.md](django-demo-app-unicodex-212110787.md) | [django-demo-app-unicodex-212110787.yaml](django-demo-app-unicodex-212110787.yaml) |
+| dlp-cloud-functions-tutorials-120434449 | evidence_only | [dlp-cloud-functions-tutorials-120434449.md](dlp-cloud-functions-tutorials-120434449.md) | [dlp-cloud-functions-tutorials-120434449.yaml](dlp-cloud-functions-tutorials-120434449.yaml) |
+| dlp-dataflow-deidentification-143059403 | evidence_only | [dlp-dataflow-deidentification-143059403.md](dlp-dataflow-deidentification-143059403.md) | [dlp-dataflow-deidentification-143059403.yaml](dlp-dataflow-deidentification-143059403.yaml) |
+| dlp-filter-for-envoy-282085897 | evidence_only | [dlp-filter-for-envoy-282085897.md](dlp-filter-for-envoy-282085897.md) | [dlp-filter-for-envoy-282085897.yaml](dlp-filter-for-envoy-282085897.yaml) |
+| dlp-pdf-redaction-397686712 | evidence_only | [dlp-pdf-redaction-397686712.md](dlp-pdf-redaction-397686712.md) | [dlp-pdf-redaction-397686712.yaml](dlp-pdf-redaction-397686712.yaml) |
+| dlp-rdb-bq-import-168039642 | evidence_only | [dlp-rdb-bq-import-168039642.md](dlp-rdb-bq-import-168039642.md) | [dlp-rdb-bq-import-168039642.yaml](dlp-rdb-bq-import-168039642.yaml) |
+| docker-ci-helper-272782562 | evidence_only | [docker-ci-helper-272782562.md](docker-ci-helper-272782562.md) | [docker-ci-helper-272782562.yaml](docker-ci-helper-272782562.yaml) |
+| docker-clamav-malware-scanner-205389083 | evidence_only | [docker-clamav-malware-scanner-205389083.md](docker-clamav-malware-scanner-205389083.md) | [docker-clamav-malware-scanner-205389083.yaml](docker-clamav-malware-scanner-205389083.yaml) |
+| docker-credential-gcr-64682937 | evidence_only | [docker-credential-gcr-64682937.md](docker-credential-gcr-64682937.md) | [docker-credential-gcr-64682937.yaml](docker-credential-gcr-64682937.yaml) |
+| docker-registry-driver-gcs-18578314 | evidence_only | [docker-registry-driver-gcs-18578314.md](docker-registry-driver-gcs-18578314.md) | [docker-registry-driver-gcs-18578314.yaml](docker-registry-driver-gcs-18578314.yaml) |
+| docker-wait-53076232 | evidence_only | [docker-wait-53076232.md](docker-wait-53076232.md) | [docker-wait-53076232.yaml](docker-wait-53076232.yaml) |
+| document-ai-samples-462886051 | evidence_only | [document-ai-samples-462886051.md](document-ai-samples-462886051.md) | [document-ai-samples-462886051.yaml](document-ai-samples-462886051.yaml) |
+| document-analytics-on-bigquery-954201436 | evidence_only | [document-analytics-on-bigquery-954201436.md](document-analytics-on-bigquery-954201436.md) | [document-analytics-on-bigquery-954201436.yaml](document-analytics-on-bigquery-954201436.yaml) |
+| document-intake-accelerator-532043924 | evidence_only | [document-intake-accelerator-532043924.md](document-intake-accelerator-532043924.md) | [document-intake-accelerator-532043924.yaml](document-intake-accelerator-532043924.yaml) |
+| documentai-fraud-detection-demo-350429510 | evidence_only | [documentai-fraud-detection-demo-350429510.md](documentai-fraud-detection-demo-350429510.md) | [documentai-fraud-detection-demo-350429510.yaml](documentai-fraud-detection-demo-350429510.yaml) |
 | ez-wsi-dicomweb-607867551 | evidence_only | [ez-wsi-dicomweb-607867551.md](ez-wsi-dicomweb-607867551.md) | [ez-wsi-dicomweb-607867551.yaml](ez-wsi-dicomweb-607867551.yaml) |
 | filestore-snapshot-scheduler-527922435 | evidence_only | [filestore-snapshot-scheduler-527922435.md](filestore-snapshot-scheduler-527922435.md) | [filestore-snapshot-scheduler-527922435.yaml](filestore-snapshot-scheduler-527922435.yaml) |
 | github-557646489 | insufficient_evidence | [github-557646489.md](github-557646489.md) | [github-557646489.yaml](github-557646489.yaml) |

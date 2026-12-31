@@ -1,0 +1,81 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:03:43+00:00'
+evidence_fingerprint: fa74bd4031577ec69e395751061d80272dc2df139fffc885b5d3bd0a17e58a1f
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/dicomweb-wsi-viewer
+  repository_id: 179099360
+  url: https://github.com/GoogleCloudPlatform/dicomweb-wsi-viewer
+  description: Proof of concept whole slide imaging viewer on top of Google Cloud Healthcare DICOM API.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-01-06T19:13:26Z'
+  stars: 41
+  readme_url: https://github.com/GoogleCloudPlatform/dicomweb-wsi-viewer/blob/master/README.md
+  readme_path: README.md
+  readme_sha: b69b354950f4a09da37657feac30193368aed508
+  manifest_paths: []
+  source_files_inspected:
+  - viewer.js
+  repository_tree:
+    status: captured
+    sha: 9441457cad0ce3ea6224c0e680a7b0fa50528fb7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains a proof-of-concept whole slide imaging viewer powered by a DICOMweb server.
+    This particular tool uses the Google Cloud Healthcare API DICOMweb implementation.
+  why_used: Proof of concept whole slide imaging viewer on top of Google Cloud Healthcare DICOM API.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: viewer.js'
+  setup_and_usage:
+  - 'Getting Started: Once you''ve created a DICOM store with some DICOM WSIs in it, the following'
+  - 'Getting Started: steps will bring up the viewer:'
+  - 'Getting Started: 1) Clone this repository'
+  - 'Getting Started: 2) Insert client secret id:'
+  - 'Getting Started: - Open Google Cloud Console'
+  - 'Getting Started: - Create new OAuth Client ID (type ''Web application'')'
+  - 'Getting Started: - When setting up the OAuth consent screen make sure to add https://www.googleapis.com/auth/cloud-healthcare
+    to the list of scopes.'
+  - 'Getting Started: - Add http://localhost:8000 to the Authorized JavaScript Origins & Authorized redirect URIs'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/dicomweb-wsi-viewer/blob/master/README.md
+  path: README.md
+  blob_sha: b69b354950f4a09da37657feac30193368aed508
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 17311
+    HTML: 2098
+    CSS: 950
+- type: Git tree
+  status: captured
+  sha: 9441457cad0ce3ea6224c0e680a7b0fa50528fb7
+  truncated: false
+- type: source_file
+  path: viewer.js
+  blob_sha: 77a11ab89a83d7f2c8dcbd94b9bc532279c0f97a
+  retrieved: true

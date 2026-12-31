@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:23:14+00:00'
+evidence_fingerprint: ccdb4377ca4e6bc7d9ae8bef4e78fd2b6eb68923f6e96dfe0b8eff391711e32e
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/decode-answer-logical-form
+  repository_id: 628015418
+  url: https://github.com/awslabs/decode-answer-logical-form
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-14T18:01:03Z'
+  stars: 32
+  readme_url: https://github.com/awslabs/decode-answer-logical-form/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1da341e2ab72952e0f247cfffef174eb96987162
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - config.sh
+  - DecAF/Datasets/QA/CWQ/parse_sparql.py
+  - DecAF/Datasets/QA/CWQ/preprocess_QA.py
+  - DecAF/Datasets/QA/CWQ/preprocess_SP.py
+  repository_tree:
+    status: captured
+    sha: 2b960a798392aa0c7c7e730d5cc0bd13294f26f8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This is the official implementation of our paper "DecAF: Joint Decoding Answer and Logical Form for
+    Knowledge Base Question Answering through Retrieval", in ICLR 2023 OpenReview arXiv.'
+  why_used: 'This is the official implementation of our paper "DecAF: Joint Decoding Answer and Logical Form for
+    Knowledge Base Question Answering through Retrieval", in ICLR 2023 OpenReview arXiv.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - SPARQLWrapper
+    - faiss-cpu
+    - hydra
+    - jsonlines
+    - networkx
+    - omegaconf
+    - pyserini
+    - sentencepiece
+    - spacy
+    - torch
+    - tqdm
+    - wandb
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: config.sh, DecAF/Datasets/QA/CWQ/parse_sparql.py,
+    DecAF/Datasets/QA/CWQ/preprocess_QA.py, DecAF/Datasets/QA/CWQ/preprocess_SP.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/decode-answer-logical-form/blob/main/README.md
+  path: README.md
+  blob_sha: 1da341e2ab72952e0f247cfffef174eb96987162
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 5a3484fce699a07b9130af32b0e0f68ce5e80a0b
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: bf54cd11abac4120d06b9b98dc27875a1fca8f3f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 113795
+    Shell: 4243
+- type: Git tree
+  status: captured
+  sha: 2b960a798392aa0c7c7e730d5cc0bd13294f26f8
+  truncated: false
+- type: source_file
+  path: config.sh
+  blob_sha: 3b9340b513c772a4962a800cbe9fa4339fd89bdc
+  retrieved: true
+- type: source_file
+  path: DecAF/Datasets/QA/CWQ/parse_sparql.py
+  blob_sha: 6e307d2e4219c8abe49e7260c69d53827fa6472b
+  retrieved: true
+- type: source_file
+  path: DecAF/Datasets/QA/CWQ/preprocess_QA.py
+  blob_sha: 7cc1082f66c6611add0ac525956dcabb64b0a888
+  retrieved: true
+- type: source_file
+  path: DecAF/Datasets/QA/CWQ/preprocess_SP.py
+  blob_sha: df8b93b36e5a3ce51a18f530edb09fb07b2889ee
+  retrieved: true

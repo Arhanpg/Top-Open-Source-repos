@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:21:29+00:00'
+evidence_fingerprint: 189f6cad896649545fe8cd8613a8269d0846672a56bb4deb0f42cad3c22ecfed
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/coverage
+  repository_id: 44787605
+  url: https://github.com/google/coverage
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-08-05T01:57:02Z'
+  stars: 28
+  readme_url: https://github.com/google/coverage/blob/master/README.md
+  readme_path: README.md
+  readme_sha: af0fe4afa9b9bed956cb46c07c491f98b1c6d4eb
+  manifest_paths: []
+  source_files_inspected:
+  - example/c/example.c
+  - example/go/example.go
+  - example/go/example_test.go
+  repository_tree:
+    status: captured
+    sha: e494b9ff9f397ff6b8c790c660361257b95eb063
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: coverage.el generates code coverage profiles and overlays them in GNU Emacs buffers.
+  why_used: coverage.el generates code coverage profiles and overlays them in GNU Emacs buffers.
+  core_features: []
+  technology_stack:
+    languages:
+    - Emacs Lisp
+    - Go
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: example/c/example.c,
+    example/go/example.go, example/go/example_test.go'
+  setup_and_usage:
+  - 'Installation: (add-to-list ''load-path "/path/to/coverage/directory")'
+  - 'Installation: The package requires GNU Emacs 24.3+.'
+  - 'Installation: To test the package after installation'
+  - 'Installation: * open coverage-test.el'
+  - 'Installation: * Run eval-buffer (M-x eval-buffer RET)'
+  - 'Installation: * Run ert (M-x ert RET t RET)'
+  - 'Usage: Open and follow instructions in files'
+  - 'Usage: * examples/go/example.go'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/coverage/blob/master/README.md
+  path: README.md
+  blob_sha: af0fe4afa9b9bed956cb46c07c491f98b1c6d4eb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Emacs Lisp: 40282
+    Go: 1919
+    C: 1192
+- type: Git tree
+  status: captured
+  sha: e494b9ff9f397ff6b8c790c660361257b95eb063
+  truncated: false
+- type: source_file
+  path: example/c/example.c
+  blob_sha: a1aacfaf9ec5380c6db180b4628b8b8f454c04fa
+  retrieved: true
+- type: source_file
+  path: example/go/example.go
+  blob_sha: 73d9fef04bea903cc9d6263485097b06cb54a816
+  retrieved: true
+- type: source_file
+  path: example/go/example_test.go
+  blob_sha: 97fada68b5a979148897f281e0dbe2bd67160069
+  retrieved: true

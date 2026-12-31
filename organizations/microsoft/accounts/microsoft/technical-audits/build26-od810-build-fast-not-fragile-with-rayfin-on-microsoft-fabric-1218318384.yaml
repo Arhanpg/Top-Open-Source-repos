@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:14:52+00:00'
+evidence_fingerprint: 86056f5a83be07ed96382e49add50615c47fc14a40e89396e757785651964f36
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Build26-OD810-build-fast-not-fragile-with-rayfin-on-microsoft-fabric
+  repository_id: 1218318384
+  url: https://github.com/microsoft/Build26-OD810-build-fast-not-fragile-with-rayfin-on-microsoft-fabric
+  description: Demo resources for shipping apps with Rayfin on Microsoft Fabric — typesafe schemas, APIs, functions,
+    storage, and app hosting with built-in governance and analytics. From Microsoft Build 2026.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-21T07:02:37Z'
+  stars: 8
+  readme_url: https://github.com/microsoft/Build26-OD810-build-fast-not-fragile-with-rayfin-on-microsoft-fabric/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bbdf526348808598cfc16ad057b43c864a4441a9
+  manifest_paths:
+  - src/package.json
+  source_files_inspected:
+  - src/rayfin/data/Comment.ts
+  - src/rayfin/data/Like.ts
+  - src/rayfin/data/Recipe.ts
+  - src/rayfin/data/schema.ts
+  repository_tree:
+    status: captured
+    sha: ae95a89087991a5487484fa8fd9077fd046cd92a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Ship new apps in minutes without hand-rolling auth, data, and hosting. In this session, see how Microsoft
+    Fabric gives developers and coding agents a code-first backend with typesafe schemas, APIs, functions, storage,
+    and app hosting. Watch a simple app go from idea to running experience, with Fabric-native data ready for governance,
+    analytics, and AI from day one.
+  why_used: Demo resources for shipping apps with Rayfin on Microsoft Fabric — typesafe schemas, APIs, functions,
+    storage, and app hosting with built-in governance and analytics. From Microsoft Build 2026.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@microsoft/rayfin-auth-provider-fabric'
+    - '@microsoft/rayfin-cli'
+    - '@microsoft/rayfin-client'
+    - '@microsoft/rayfin-core'
+    - '@microsoft/rayfin-mcp'
+    - '@microsoft/rayfin-storage'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@vitejs/plugin-react'
+    - react
+    - react-dom
+    - react-router-dom
+    - typescript
+    - vite
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/rayfin/data/Comment.ts,
+    src/rayfin/data/Like.ts, src/rayfin/data/Recipe.ts, src/rayfin/data/schema.ts'
+  setup_and_usage:
+  - '🚀 Getting started: To follow this session at your own pace, explore the sample app — **Contoso Chef**, a recipe-sharing
+    app built with Rayfin on Microsoft Fabric:'
+  - '🚀 Getting started: - Clone this repository'
+  - '🚀 Getting started: - Open the /src/ folder and follow the Contoso Chef README to deploy the sample to Microsoft
+    Fabric with rayfin up'
+  - '🚀 Getting started: - Browse the session walkthrough for a slide-by-slide narrative of the session and notes
+    on each demo'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Build26-OD810-build-fast-not-fragile-with-rayfin-on-microsoft-fabric/blob/main/README.md
+  path: README.md
+  blob_sha: bbdf526348808598cfc16ad057b43c864a4441a9
+  retrieved: true
+- type: manifest
+  path: src/package.json
+  blob_sha: 5fc66f011ebee720ac1abe845866aaab6b13500e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 99541
+    CSS: 18757
+    HTML: 458
+- type: Git tree
+  status: captured
+  sha: ae95a89087991a5487484fa8fd9077fd046cd92a
+  truncated: false
+- type: source_file
+  path: src/rayfin/data/Comment.ts
+  blob_sha: cac07cbdebb6a7240be7873a735b0a7528e2cb0f
+  retrieved: true
+- type: source_file
+  path: src/rayfin/data/Like.ts
+  blob_sha: 79c8ed0272c20a0f1edad90ab7918a2408d17329
+  retrieved: true
+- type: source_file
+  path: src/rayfin/data/Recipe.ts
+  blob_sha: f6b73fa47bcc0bd0d55db7e760b6793c6ecea23c
+  retrieved: true
+- type: source_file
+  path: src/rayfin/data/schema.ts
+  blob_sha: b9cd14036ca2d21261c85eedead3d4e8bfb9ec0c
+  retrieved: true

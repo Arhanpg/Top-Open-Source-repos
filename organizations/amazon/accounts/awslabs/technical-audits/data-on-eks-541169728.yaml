@@ -1,0 +1,223 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:14:37+00:00'
+evidence_fingerprint: dd71e9e492cc75c98b4e3d369da3cc21fb33d068929c306b0a8a0b1334a1f64f
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/data-on-eks
+  repository_id: 541169728
+  url: https://github.com/awslabs/data-on-eks
+  description: DoEKS is a tool to build, deploy and scale Data Platforms on Amazon EKS
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-24T01:02:17Z'
+  stars: 871
+  readme_url: https://github.com/awslabs/data-on-eks/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0aa745e92b5260efd23e078e23006c36719af3b4
+  manifest_paths:
+  - website/package.json
+  - data-stacks/spark-on-eks/docker/Dockerfile
+  - data-stacks/airflow-on-eks/examples/dag-bundles/pyproject.toml
+  - data-stacks/spark-on-eks/benchmarks/spark-operator-benchmarks/pyproject.toml
+  - data-stacks/flink-on-eks/examples/src/producer/Dockerfile
+  - data-stacks/flink-on-eks/examples/src/producer/pyproject.toml
+  source_files_inspected:
+  - website/src/components/BenchmarkDashboard/index.js
+  - website/src/components/HomepageFeatures/index.js
+  - website/src/pages/index.js
+  - website/src/theme/Footer/index.js
+  repository_tree:
+    status: captured
+    sha: 3a0891d31b5cf1e2463b743c04aaa44320e96b8d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Open-source blueprints for streaming, batch, query and AI inference on Kubernetes, with the agents, MCP
+    servers and semantic layers that let AI work with your data.
+  why_used: DoEKS is a tool to build, deploy and scale Data Platforms on Amazon EKS
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - HCL
+    - Jupyter Notebook
+    - CSS
+    - Python
+    - JavaScript
+    - Dockerfile
+    - Go Template
+    - Java
+    - MDX
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/core'
+    - '@babel/eslint-parser'
+    - '@babel/plugin-syntax-jsx'
+    - '@babel/preset-react'
+    - '@docusaurus/core'
+    - '@docusaurus/faster'
+    - '@docusaurus/logger'
+    - '@docusaurus/preset-classic'
+    - '@docusaurus/theme-mermaid'
+    - '@icon-park/react'
+    - '@mdx-js/react'
+    - '@mermaid-js/layout-elk'
+    - apache-airflow
+    - apache-airflow-providers-cncf-kubernetes
+    - blinker
+    - brotli
+    - cachetools
+    - certifi
+    - charset-normalizer
+    - chart.js
+    - click
+    - clsx
+    - configargparse
+    - docusaurus-lunr-search
+    - eslint
+    - eslint-config-airbnb
+    - eslint-config-prettier
+    - eslint-plugin-header
+    - eslint-plugin-import
+    - eslint-plugin-jsx-a11y
+    - eslint-plugin-react
+    - eslint-plugin-react-hooks
+    - flask
+    - flask-cors
+    - flask-login
+    - front-matter-loader
+    - gevent
+    - geventhttpclient
+    - google-auth
+    - greenlet
+    - idna
+    - itsdangerous
+    - jinja2
+    - js-yaml
+    - kubernetes
+    - locust
+    - lucide-react
+    - markupsafe
+    - msgpack
+    - oauthlib
+    - prettier
+    - prism-react-renderer
+    - psutil
+    - pyasn1
+    - pyasn1-modules
+    - python-dateutil
+    - python-dotenv
+    - pyyaml
+    - pyzmq
+    - raw-loader
+    - react
+    - react-dom
+    - react-icons
+    - react-slick
+    - remark-frontmatter
+    - requests
+    - requests-oauthlib
+    - roundrobin
+    - rsa
+    - serve
+    - six
+    - slick-carousel
+    - stylelint
+    - tomli
+    - typing-extensions
+    - urllib3
+    - websocket-client
+    - werkzeug
+    - zope-event
+    - zope-interface
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: website/src/components/BenchmarkDashboard/index.js,
+    website/src/components/HomepageFeatures/index.js, website/src/pages/index.js, website/src/theme/Footer/index.js'
+  setup_and_usage:
+  - 'Quick start: Each data stack deploys a complete EKS cluster plus its workloads (about 30 minutes):'
+  - 'Quick start: git clone https://github.com/awslabs/data-on-eks.git'
+  - 'Quick start: cd data-on-eks/data-stacks/spark-on-eks'
+  - 'Quick start: Then point kubectl at the new cluster:'
+  - 'Quick start: export KUBECONFIG=kubeconfig.yaml'
+  - 'Quick start: Run ./cleanup.sh from the same directory to remove everything. Browse all stacks in data-stacks/
+    or on the website.'
+  limitations:
+  - 'Security: See CONTRIBUTING for how to report a security issue.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/data-on-eks/blob/main/README.md
+  path: README.md
+  blob_sha: 0aa745e92b5260efd23e078e23006c36719af3b4
+  retrieved: true
+- type: manifest
+  path: website/package.json
+  blob_sha: 7d9bb5bd6291bc9273f85f81cef63b444cc55420
+  retrieved: true
+- type: manifest
+  path: data-stacks/spark-on-eks/docker/Dockerfile
+  blob_sha: 964a997b32e50aa56f48add72ba3d6636861c331
+  retrieved: true
+- type: manifest
+  path: data-stacks/airflow-on-eks/examples/dag-bundles/pyproject.toml
+  blob_sha: 48c923c8d67288919f2f4102d60aa41748951e27
+  retrieved: true
+- type: manifest
+  path: data-stacks/spark-on-eks/benchmarks/spark-operator-benchmarks/pyproject.toml
+  blob_sha: dd48a70988c430df1858094075b5242a25af847a
+  retrieved: true
+- type: manifest
+  path: data-stacks/flink-on-eks/examples/src/producer/Dockerfile
+  blob_sha: b0f2936928a997804de188ede69cb73c3660eae4
+  retrieved: true
+- type: manifest
+  path: data-stacks/flink-on-eks/examples/src/producer/pyproject.toml
+  blob_sha: 27da8c508ddd451bf3b86f54ddefe1880f7387b6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 248930
+    HCL: 177746
+    Jupyter Notebook: 158061
+    CSS: 139284
+    Python: 129780
+    JavaScript: 112822
+    Dockerfile: 4471
+    Go Template: 3265
+    Java: 1398
+    MDX: 300
+- type: Git tree
+  status: captured
+  sha: 3a0891d31b5cf1e2463b743c04aaa44320e96b8d
+  truncated: false
+- type: source_file
+  path: website/src/components/BenchmarkDashboard/index.js
+  blob_sha: e8aad4ce8ad439c8bb9996f005be965bf4cd1c3a
+  retrieved: true
+- type: source_file
+  path: website/src/components/HomepageFeatures/index.js
+  blob_sha: 6bca69817f79c669319edd7ec39947caed9aebc3
+  retrieved: true
+- type: source_file
+  path: website/src/pages/index.js
+  blob_sha: f4d316c00a40fffab2b3d4cd21be5f3907ebf51b
+  retrieved: true
+- type: source_file
+  path: website/src/theme/Footer/index.js
+  blob_sha: 99d114a006f4951fb1378081d0d3054d23546a4a
+  retrieved: true

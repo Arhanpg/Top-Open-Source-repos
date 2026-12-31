@@ -1,0 +1,147 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:19:40+00:00'
+evidence_fingerprint: 893bd5aa956eadcd2dc7a169ef062133699d6b152c151c7c457127ddfa3b28d5
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/dataspace-connector-on-aws
+  repository_id: 1146063300
+  url: https://github.com/awslabs/dataspace-connector-on-aws
+  description: Dataspace Connector on AWS
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-14T17:16:40Z'
+  stars: 11
+  readme_url: https://github.com/awslabs/dataspace-connector-on-aws/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b8e8b2d60fe5d9f88232062a7e454a841fc233e6
+  manifest_paths:
+  - cdk/package.json
+  - edc/build.gradle.kts
+  - mcp/pyproject.toml
+  - edc/control-plane/build.gradle.kts
+  - edc/control-plane/Dockerfile
+  - edc/data-plane/build.gradle.kts
+  source_files_inspected:
+  - cdk/lib/app.ts
+  - mcp/server.py
+  - cdk/lib/basyx/access-rules.ts
+  - cdk/lib/basyx/basyx-stack.ts
+  repository_tree:
+    status: captured
+    sha: 85600e37721b956727f710bb50311c8984effb00
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 🚀 Deploy and manage a fleet of Dataspace Connectors for Catena-X on production-ready AWS infrastructure,
+    from a single connector to hundreds, all managed through configuration.
+  why_used: Dataspace Connector on AWS
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Kotlin
+    - Python
+    - Shell
+    - Dockerfile
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-secrets-manager'
+    - '@tsconfig/node24'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - aws-cdk
+    - aws-cdk-lib
+    - boto3
+    - constructs
+    - eslint
+    - eslint-config-prettier
+    - fastmcp
+    - httpx
+    - jest
+    - js-yaml
+    - prettier
+    - ts-jest
+    - typescript
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    - Docker build configuration
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cdk/lib/app.ts, mcp/server.py,
+    cdk/lib/basyx/access-rules.ts, cdk/lib/basyx/basyx-stack.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/dataspace-connector-on-aws/blob/main/README.md
+  path: README.md
+  blob_sha: b8e8b2d60fe5d9f88232062a7e454a841fc233e6
+  retrieved: true
+- type: manifest
+  path: cdk/package.json
+  blob_sha: 8a3e6a0a41dfc39418753802923622e733869017
+  retrieved: true
+- type: manifest
+  path: edc/build.gradle.kts
+  blob_sha: 8a8784b45b7db341991cfddd3c5714ce3a4f386c
+  retrieved: true
+- type: manifest
+  path: mcp/pyproject.toml
+  blob_sha: e661813fed59ad4e5268cef8f5d6f70d520977f6
+  retrieved: true
+- type: manifest
+  path: edc/control-plane/build.gradle.kts
+  blob_sha: f3ab3b2d10cf360f44f36ffe5187d26288f2e758
+  retrieved: true
+- type: manifest
+  path: edc/control-plane/Dockerfile
+  blob_sha: b91f5ad92c9ca9a8f21f8c8bdbd14f8b9b20c2fc
+  retrieved: true
+- type: manifest
+  path: edc/data-plane/build.gradle.kts
+  blob_sha: a590d783f7ad764851e2ec0321392ea1d5cd1fb6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 226509
+    Kotlin: 206229
+    Python: 60818
+    Shell: 4540
+    Dockerfile: 1250
+    JavaScript: 738
+- type: Git tree
+  status: captured
+  sha: 85600e37721b956727f710bb50311c8984effb00
+  truncated: false
+- type: source_file
+  path: cdk/lib/app.ts
+  blob_sha: b19a275f0d5cb5dfecfa36f32b1dbb5886474ed8
+  retrieved: true
+- type: source_file
+  path: mcp/server.py
+  blob_sha: 7854a9895c67ccabb27459bdead25c1a1cca4194
+  retrieved: true
+- type: source_file
+  path: cdk/lib/basyx/access-rules.ts
+  blob_sha: ad2490935f895b40ea23348099b5c4fb627e60b9
+  retrieved: true
+- type: source_file
+  path: cdk/lib/basyx/basyx-stack.ts
+  blob_sha: 144a851b22844aeb36c1252da024fa3ab7cecfdb
+  retrieved: true

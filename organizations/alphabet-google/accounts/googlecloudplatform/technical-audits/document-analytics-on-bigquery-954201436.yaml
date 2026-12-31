@@ -1,0 +1,121 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:25:11+00:00'
+evidence_fingerprint: 272a9a5bc48fcb478e3d73a65d76f9174d3d29329a4543a83cac51002b45701d
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/document-analytics-on-bigquery
+  repository_id: 954201436
+  url: https://github.com/GoogleCloudPlatform/document-analytics-on-bigquery
+  description: A deployable Intelligent Clinical Trial Platform showcasing unified healthcare document analytics
+    within BigQuery. It uses Document AI, Gemini, and embeddings to unify unstructured clinical data (PDFs/TXTs)
+    for graph traversal and scalable semantic search.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-21T16:24:51Z'
+  stars: 10
+  readme_url: https://github.com/GoogleCloudPlatform/document-analytics-on-bigquery/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 53050a6b0920e8ce7a89ed959457304dc3b29ee1
+  manifest_paths:
+  - frontend/Dockerfile
+  - frontend/requirements.txt
+  source_files_inspected:
+  - frontend/app.py
+  - quick-install.sh
+  - scripts/orchestrate_ingestion.py
+  - scripts/parameterize.py
+  repository_tree:
+    status: captured
+    sha: 215b92b38b57f8b085c4fc9a3cd61bd3f4afafc8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This solution provides a comprehensive, agentic framework for analyzing healthcare documents—specifically
+    Clinical Study Summary Reports (CSSR) and Patient Profiles—using a "Zero-Copy RAG" architecture on Google Cloud.
+    It leverages BigQuery as the central data and AI orchestration engine, integrating Document AI, Vertex AI (Gemini),
+    and BigQuery Graph to transform unstructured PDF reports into a structured, searchable, and relational Knowledge
+    Graph.
+  why_used: A deployable Intelligent Clinical Trial Platform showcasing unified healthcare document analytics within
+    BigQuery. It uses Document AI, Gemini, and embeddings to unify unstructured clinical data (PDFs/TXTs) for graph
+    traversal and scalable semantic search.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Shell
+    - CSS
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - db-dtypes
+    - google-cloud-bigquery
+    - google-cloud-storage
+    - pandas
+    - pdf2image
+    - plotly
+    - pyyaml
+    - streamlit
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: frontend/app.py, quick-install.sh,
+    scripts/orchestrate_ingestion.py, scripts/parameterize.py'
+  setup_and_usage:
+  - 'Quick Start: [](https://console.cloud.google.com/bigquery?cloudshell=true&cloudshell_git_repo=https://github.com/GoogleCloudPlatform/document-analytics-on-bigquery&cloudshell_tutorial=tutorial.md)'
+  - 'Quick Start: See INSTALLATION.md for step-by-step deployment instructions, or run ./quick-install.sh.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/document-analytics-on-bigquery/blob/main/README.md
+  path: README.md
+  blob_sha: 53050a6b0920e8ce7a89ed959457304dc3b29ee1
+  retrieved: true
+- type: manifest
+  path: frontend/Dockerfile
+  blob_sha: 61a922628725f70070a717cd6e6726f07fd760b5
+  retrieved: true
+- type: manifest
+  path: frontend/requirements.txt
+  blob_sha: feef0c5952a3221dd796813d64649c20b1b00f64
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 1732326
+    Python: 79932
+    Shell: 10598
+    CSS: 5903
+    Dockerfile: 831
+- type: Git tree
+  status: captured
+  sha: 215b92b38b57f8b085c4fc9a3cd61bd3f4afafc8
+  truncated: false
+- type: source_file
+  path: frontend/app.py
+  blob_sha: 1cac309904b4a88d5abdaf1b39b83a0c93a089b0
+  retrieved: true
+- type: source_file
+  path: quick-install.sh
+  blob_sha: 98df73059032d5cec136164ce1f70e4147a7a41b
+  retrieved: true
+- type: source_file
+  path: scripts/orchestrate_ingestion.py
+  blob_sha: 5dc0fd7be8de7d5f36728c7d97d5ae69c854087f
+  retrieved: true
+- type: source_file
+  path: scripts/parameterize.py
+  blob_sha: c544a70ea3ac7504b0e5402d190e02f3736a36ba
+  retrieved: true

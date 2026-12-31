@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-31T21:23:54+00:00'
+evidence_fingerprint: ad3107340003f6974c46ba0403eef31cb6d347a93f2df5623b1d069bc5ab8fb0
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/cpix_cc
+  repository_id: 202783655
+  url: https://github.com/google/cpix_cc
+  description: A C++ implementation of CPIX specification for the exchange of encryption keys and DRM information.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-08-16T21:11:48Z'
+  stars: 15
+  readme_url: https://github.com/google/cpix_cc/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e9399f844a7a4367620bc46ca26adafdb74ccd29
+  manifest_paths: []
+  source_files_inspected:
+  - aes_cryptor.cc
+  - aes_cryptor.h
+  - aes_cryptor_test.cc
+  - content_key.cc
+  repository_tree:
+    status: captured
+    sha: 265c95017175f79f375ed90ea536476d6f517384
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This library implements the __CPIX 2.2 Specification__ for the exchange of encryption keys and DRM information.
+  why_used: A C++ implementation of CPIX specification for the exchange of encryption keys and DRM information.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: aes_cryptor.cc, aes_cryptor.h,
+    aes_cryptor_test.cc, content_key.cc'
+  setup_and_usage:
+  - 'Quickstart: The CPIXMessage class represents an entire document, so whether you want to create a new document
+    from scratch or read and modify an existing one, start with a CPIXMessage object.'
+  - 'Quickstart: Please refer to examples for examples on how to use the library.'
+  - 'Add keys with usage rules with different policies: // First ContentKey and UsageRule'
+  - 'Add keys with usage rules with different policies: std::unique_ptr sd_key(new ContentKey);'
+  - 'Add keys with usage rules with different policies: sd_key->set_key_id(sd_kid_raw_bytes);'
+  - 'Add keys with usage rules with different policies: sd_key->SetKeyValue(sd_key_value_raw_bytes);'
+  - 'Add keys with usage rules with different policies: message.AddContentKey(std::move(sd_key));'
+  - 'Add keys with usage rules with different policies: std::unique_ptr sd_rule(new UsageRule);'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/cpix_cc/blob/master/README.md
+  path: README.md
+  blob_sha: e9399f844a7a4367620bc46ca26adafdb74ccd29
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 181446
+    Python: 13876
+- type: Git tree
+  status: captured
+  sha: 265c95017175f79f375ed90ea536476d6f517384
+  truncated: false
+- type: source_file
+  path: aes_cryptor.cc
+  blob_sha: f641d0124509566ba08ee402e315af7b592f3f68
+  retrieved: true
+- type: source_file
+  path: aes_cryptor.h
+  blob_sha: 224e38c81f4470cbf7c8a6c58fedbf516659763b
+  retrieved: true
+- type: source_file
+  path: aes_cryptor_test.cc
+  blob_sha: 1234114f9175ae8f10fe41c1a1c88244f21f78d8
+  retrieved: true
+- type: source_file
+  path: content_key.cc
+  blob_sha: 722c434c6436f42385587e3d98d7089b0aa6be9a
+  retrieved: true
