@@ -39,3 +39,8 @@ Track candidate-to-adopt ratio, false-positive recommendations, dependency vulne
 ## Status
 
 This is a governance proposal; it does not mark all indexed repositories or dossiers as manually reviewed.
+
+
+## Independent phase execution
+
+The repository-specific implementation sequence, upstream/downstream dependencies, standalone release gate and Boss handoff criteria are maintained in [Independent Execution Plan](INDEPENDENT_EXECUTION_PLAN_2026-12-31.md). This plan supplements the existing architecture alignment and does not mark any phase complete.
