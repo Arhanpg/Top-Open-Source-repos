@@ -112,3 +112,12 @@ Exit criteria:
 - Each pack chooses only the required skills and approved sandbox capabilities.
 - A generated catalogue entry cannot be promoted to manually audited or adopted without direct source/POC evidence.
 - Boss receives read-only dossiers and does not automatically execute or copy upstream source code.
+
+
+## SkillPack and future architecture references
+
+- [Repository phase SkillPack](../skill-packs/phase-skill-pack.v1.json)
+- [Append-only post-roadmap architecture extensions](POST_ROADMAP_ARCHITECTURE_EXTENSIONS_2027.md)
+- [Central skill adoption and governance programme](https://github.com/Arhanpg/Skills.md-/blob/main/docs/SKILL_ADOPTION_AND_PHASE_EXTENSION_2026-12-31.md)
+
+The SkillPack is a phase-selection overlay, not proof of runtime skill loading or callable capability readiness. Preserve the canonical phase numbering above.
