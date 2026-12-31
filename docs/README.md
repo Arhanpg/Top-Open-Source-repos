@@ -2,6 +2,13 @@
 
 This directory contains research reports, operating procedures, schemas and status definitions. The root [README](../README.md) is the catalogue homepage for domain, company and account-level discovery.
 
+## Open-source repository evaluation skill
+
+- [Canonical evaluation skill](../skills/open-source-repository-evaluation/SKILL.md)
+- [SkillManifest](../skills/open-source-repository-evaluation/skill-manifest.json)
+- [Evaluation SkillPack](../skill-packs/evaluation-workflow.v1.json)
+- [Skill test matrix](OPEN_SOURCE_EVALUATION_SKILL_TEST_MATRIX.md)
+
 ## Current operating references
 
 | Document | Use |

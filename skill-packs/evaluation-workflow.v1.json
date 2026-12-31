@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "pack_id": "top-open-source-repos.evaluation-workflow",
+  "pack_version": "1.0.0",
+  "display_name": "Top Open Source Repositories — Evaluation Workflow",
+  "owner_repository": "Arhanpg/Top-Open-Source-repos",
+  "activation": {
+    "triggers": [
+      "Evaluate a public repository for possible use in the owner's engineering ecosystem",
+      "Prepare a source-backed repository audit or adoption dossier"
+    ],
+    "non_triggers": [
+      "Only browsing the catalogue with no evaluation task",
+      "Automatic execution or adoption of an upstream repository"
+    ]
+  },
+  "skills": [
+    {
+      "skill_id": "oss.repository-evaluation",
+      "version_range": "^0.1.0",
+      "requirement": "REQUIRED",
+      "precedence": 120,
+      "reason": "Canonical evaluation, license/security and reproducible-adoption workflow."
+    },
+    {
+      "skill_id": "security.dependency-review",
+      "version_range": "^0.1.0",
+      "requirement": "RECOMMENDED",
+      "precedence": 100,
+      "reason": "Apply to manifests, lockfiles, SBOMs and transitive dependencies."
+    },
+    {
+      "skill_id": "security.threat-modeling",
+      "version_range": "^0.1.0",
+      "requirement": "RECOMMENDED",
+      "precedence": 100,
+      "reason": "Apply before executing or integrating untrusted software."
+    },
+    {
+      "skill_id": "testing.test-strategy",
+      "version_range": "^0.1.0",
+      "requirement": "RECOMMENDED",
+      "precedence": 90,
+      "reason": "Design bounded, reproducible functional and failure tests."
+    }
+  ],
+  "conflict_policy": "BLOCK_AND_ESCALATE",
+  "context_budget_tokens": 16000,
+  "approval_inheritance": "MOST_RESTRICTIVE_WINS",
+  "capability_refs": [],
+  "phase_ids": [
+    "DISCOVER",
+    "TRIAGE",
+    "SOURCE_AUDIT",
+    "LICENSE_SECURITY_REVIEW",
+    "ISOLATED_POC",
+    "ADOPTION_DECISION",
+    "TARGET_INTEGRATION"
+  ],
+  "tool_allowlist": [],
+  "notes": "Instruction-only research pack. It does not grant shell, network, dependency-installation, repository-write or deployment capabilities. Unknown upstream code is never run on the host. Generated catalogue dossiers are not equivalent to manual review or reproducible execution."
+}

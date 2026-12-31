@@ -25,6 +25,15 @@ The current aggregate status is maintained in [Technical Audit Progress](docs/TE
 - Open the detailed per-account audit register: [Account-level technical-audit indexes](#4-account-level-technical-audit-indexes).
 - Read batch reports, schemas and methodology: [Research reports and operating documentation](#5-research-reports-and-operating-documentation).
 
+## Open-source evaluation skill
+
+- [Canonical repository-evaluation skill](skills/open-source-repository-evaluation/SKILL.md)
+- [SkillManifest](skills/open-source-repository-evaluation/skill-manifest.json)
+- [Evaluation SkillPack](skill-packs/evaluation-workflow.v1.json)
+- [Skill test matrix](docs/OPEN_SOURCE_EVALUATION_SKILL_TEST_MATRIX.md)
+
+The catalogue supports evidence-backed candidate discovery and selective adoption. Generated dossier coverage is not equivalent to exhaustive source review, license clearance, reproducible testing, security audit or adoption approval.
+
 ---
 
 ## 1. Browse by technical domain
