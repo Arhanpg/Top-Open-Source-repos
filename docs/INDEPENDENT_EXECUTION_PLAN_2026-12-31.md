@@ -95,3 +95,20 @@ Do not start Boss integration until the repository provides:
 ## Phase tracking record
 
 Track each phase with one of: **NOT STARTED, IN PROGRESS, BLOCKED, PASS, FAIL**. A phase can be marked PASS only with commit SHA, exact test commands, environment/tool versions and retained test evidence. Keep planned work separate from verified functionality.
+
+
+### Phase 7 — OSS audit SkillManifest and SkillPack
+
+**Status:** PLANNED after the standalone adoption dossier and sandboxed POC gates.
+
+Deliverables:
+- Create a SkillManifest for OSS technical adoption and map generic dependencies: repository onboarding, dependency review, threat modeling, code review, contract testing and skill-supply-chain review.
+- Build SkillPacks for metadata triage, licence/security audit, source-level architecture review, sandbox POC and adoption decision.
+- Preserve exact upstream commit, source paths, licence/notice, model/data/asset terms and content hashes in skill provenance.
+- Keep upstream skill packs non-routable until review; never auto-run scripts or install dependencies based on a skill.
+- Add trigger tests distinguishing catalogue search, technical audit, security/license review and actual adoption request.
+
+Exit criteria:
+- Each pack chooses only the required skills and approved sandbox capabilities.
+- A generated catalogue entry cannot be promoted to manually audited or adopted without direct source/POC evidence.
+- Boss receives read-only dossiers and does not automatically execute or copy upstream source code.
