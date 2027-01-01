@@ -70,6 +70,13 @@
       "requirement": "OPTIONAL",
       "precedence": 60,
       "reason": "Optional pinned ECC source guidance for public market/open-source research. Review source provenance, license and current evidence before use; reference grants no tools or permissions."
+    },
+    {
+      "skill_id": "oss-technical-adoption",
+      "version_range": "^0.1.0",
+      "requirement": "RECOMMENDED",
+      "precedence": 105,
+      "reason": "Use after initial repository evaluation when assessing a concrete integration path; pin provenance, complete licence and supply-chain review, and run only a restricted reproducible proof of concept. No upstream code is executed or copied without owner approval."
     }
   ],
   "conflict_policy": "BLOCK_AND_ESCALATE",
