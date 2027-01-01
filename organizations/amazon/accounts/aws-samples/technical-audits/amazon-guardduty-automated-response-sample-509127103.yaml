@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:48:08+00:00'
+evidence_fingerprint: eb18d06182315536f2cb46b47efa49b21cbcb62fd0d89eacad46abbebd93cc7b
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-guardduty-automated-response-sample
+  repository_id: 509127103
+  url: https://github.com/aws-samples/amazon-guardduty-automated-response-sample
+  description: Automated Amazon GuardDuty Security Response
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-12-23T01:01:42Z'
+  stars: 29
+  readme_url: https://github.com/aws-samples/amazon-guardduty-automated-response-sample/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 60ca41b7d71fc066c3d9a2e89a3a625daf30638f
+  manifest_paths:
+  - Makefile
+  - pyproject.toml
+  - src/requirements.txt
+  source_files_inspected:
+  - src/quarantine/__init__.py
+  - src/quarantine/constants.py
+  - src/quarantine/lambda_handler.py
+  - src/quarantine/plugins/01_console_screenshot.py
+  repository_tree:
+    status: captured
+    sha: 57ef9e4da66050fce0fb60aff155c3cf2ca440f4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This project, when deployed in an AWS account, will break your application if Amazon GuardDuty detects
+    activity related to running EC2 instances, IAM credentials or S3 buckets. This is by design. Using Amazon GuardDuty,
+    this project will monitor for malicious activity occuring in your account and automatically respond by doing
+    the following:'
+  why_used: Automated Amazon GuardDuty Security Response
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/quarantine/__init__.py,
+    src/quarantine/constants.py, src/quarantine/lambda_handler.py, src/quarantine/plugins/01_console_screenshot.py'
+  setup_and_usage:
+  - 'Installation: The CloudFormation stack must be deployed in the same AWS account and region where a GuardDuty
+    detector has been configured and your EC2 instances are running.'
+  - 'Installation: git clone https://github.com/aws-samples/amazon-guardduty-automated-response-sample'
+  - 'Installation: cd amazon-guardduty-automated-response-sample'
+  - 'Installation: --tags "GITHUB_ORG=aws-samples GITHUB_REPO=amazon-guardduty-automated-response-sample"'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-guardduty-automated-response-sample/blob/main/README.md
+  path: README.md
+  blob_sha: 60ca41b7d71fc066c3d9a2e89a3a625daf30638f
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: d0ba45bfee14172b18c0e869d7e8ae913143ebe8
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 3532d54946619501b6d124fbf3cc3834cba01eac
+  retrieved: true
+- type: manifest
+  path: src/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: GitHub Languages API
+  values:
+    Python: 68186
+    Makefile: 352
+- type: Git tree
+  status: captured
+  sha: 57ef9e4da66050fce0fb60aff155c3cf2ca440f4
+  truncated: false
+- type: source_file
+  path: src/quarantine/__init__.py
+  blob_sha: ae95cd26a55b3e3a0e7fd1d26ca9e66b54c1e0c4
+  retrieved: true
+- type: source_file
+  path: src/quarantine/constants.py
+  blob_sha: 0433189c4da4c1bf8d4d733db042cb6eee2a8323
+  retrieved: true
+- type: source_file
+  path: src/quarantine/lambda_handler.py
+  blob_sha: 42bbe663b352698f0896375c2c16761cd82a484b
+  retrieved: true
+- type: source_file
+  path: src/quarantine/plugins/01_console_screenshot.py
+  blob_sha: 5463dcbd9f1567bdab0d31b8d937f3a2ad9e5930
+  retrieved: true

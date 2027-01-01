@@ -1,0 +1,140 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:34:17+00:00'
+evidence_fingerprint: 9024da9f2d89b207f657d5d5904552fb19b96cf95e627584101b8a6861361c2b
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/opensearch-java-aws
+  repository_id: 1356822943
+  url: https://github.com/aws/opensearch-java-aws
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-22T05:53:33Z'
+  stars: 1
+  readme_url: https://github.com/aws/opensearch-java-aws/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 076db376a91b0d9ff3601bdff803e124be5f674a
+  manifest_paths:
+  - build.gradle.kts
+  - .ci/Dockerfile
+  - buildSrc/build.gradle.kts
+  - java-client/build.gradle.kts
+  - java-codegen/build.gradle.kts
+  - samples/build.gradle.kts
+  source_files_inspected:
+  - samples/src/main/java/software/amazon/opensearch/client/samples/Main.java
+  - java-client/src/main/java/software/amazon/opensearch/client/aos/_types/EmptyTransform.java
+  - java-client/src/main/java/software/amazon/opensearch/client/aos/_types/FieldSort.java
+  - java-client/src/main/java/software/amazon/opensearch/client/aos/_types/FieldSortNumericType.java
+  repository_tree:
+    status: captured
+    sha: f79435eb46f697b2af9769da783547d9fe3c0140
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository provides typed Java data-plane clients for:'
+  why_used: 'This repository provides typed Java data-plane clients for:'
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Mustache
+    - Shell
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: samples/src/main/java/software/amazon/opensearch/client/samples/Main.java,
+    java-client/src/main/java/software/amazon/opensearch/client/aos/_types/EmptyTransform.java, java-client/src/main/java/software/amazon/opensearch/client/aos/_types/FieldSort.java,
+    java-client/src/main/java/software/amazon/opensearch/client/aos/_types/FieldSortNumericType.java'
+  setup_and_usage:
+  - 'Quick start: AOS: The endpoint may be a full HTTPS URL or a bare host. The client signs requests'
+  - 'Quick start: AOS: with the AOS SigV4 service name es.'
+  - 'Quick start: AOS: import java.util.Map;'
+  - 'Quick start: AOS: import software.amazon.awssdk.http.SdkHttpClient;'
+  - 'Quick start: AOS: import software.amazon.awssdk.http.urlconnection.UrlConnectionHttpClient;'
+  - 'Quick start: AOS: import software.amazon.opensearch.client.aos.OpenSearchClient;'
+  - 'Quick start: AOS: import software.amazon.opensearch.client.aos.core.SearchResponse;'
+  - 'Quick start: AOS: import software.amazon.awssdk.regions.Region;'
+  limitations:
+  - 'Current limitations: - The specialized Bulk, Index, Create, Update, Mget, and Msearch'
+  - 'Current limitations: APIs are available in both packages. Termvectors is available only in AOS'
+  - 'Current limitations: because it is excluded from the AOSS API surface.'
+  - 'Current limitations: - The final Maven coordinate, publication metadata, and release process remain'
+  - 'Current limitations: - AOS and AOSS models are separate types even when their API shapes match.'
+  - 'Security: See AWS Security for information about'
+  - 'Security: reporting security issues. Do not disclose credentials in issues, examples,'
+  - 'Security: logs, or test fixtures.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/opensearch-java-aws/blob/main/README.md
+  path: README.md
+  blob_sha: 076db376a91b0d9ff3601bdff803e124be5f674a
+  retrieved: true
+- type: manifest
+  path: build.gradle.kts
+  blob_sha: ba226bb85742660b51baf805e27c11d108422d43
+  retrieved: true
+- type: manifest
+  path: .ci/Dockerfile
+  blob_sha: 8508ccb3ad9f0b61be9c60919e4e0271b0961a78
+  retrieved: true
+- type: manifest
+  path: buildSrc/build.gradle.kts
+  blob_sha: 7dbaa72553a3b18efa03ea44a2b3dc7856a8753c
+  retrieved: true
+- type: manifest
+  path: java-client/build.gradle.kts
+  blob_sha: 53084f21621056cf48262353a6e85f58a4bfec98
+  retrieved: true
+- type: manifest
+  path: java-codegen/build.gradle.kts
+  blob_sha: fd5f353f561203c2ec82ead2e835e1649e5daa96
+  retrieved: true
+- type: manifest
+  path: samples/build.gradle.kts
+  blob_sha: 438f4e88b9b3bf330e0a86faf9f8ecd4aec2f18b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 35778813
+    Mustache: 97502
+    Shell: 6028
+    Python: 4807
+    Dockerfile: 2070
+- type: Git tree
+  status: captured
+  sha: f79435eb46f697b2af9769da783547d9fe3c0140
+  truncated: false
+- type: source_file
+  path: samples/src/main/java/software/amazon/opensearch/client/samples/Main.java
+  blob_sha: 03784d70e7450ae20e834c39fd3fc1c81e03f4b6
+  retrieved: true
+- type: source_file
+  path: java-client/src/main/java/software/amazon/opensearch/client/aos/_types/EmptyTransform.java
+  blob_sha: c00b353b5b50d7fed57d4ff05f0a24cbc9079740
+  retrieved: true
+- type: source_file
+  path: java-client/src/main/java/software/amazon/opensearch/client/aos/_types/FieldSort.java
+  blob_sha: 799ab4ccb1b8d5e2c116a268756f860416bd191d
+  retrieved: true
+- type: source_file
+  path: java-client/src/main/java/software/amazon/opensearch/client/aos/_types/FieldSortNumericType.java
+  blob_sha: bbd002f7c4a43ab2bf84d3aaf242da068fcd8f49
+  retrieved: true

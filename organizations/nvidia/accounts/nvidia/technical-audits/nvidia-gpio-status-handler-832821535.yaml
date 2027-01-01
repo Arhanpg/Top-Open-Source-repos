@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:47:36+00:00'
+evidence_fingerprint: 12eece0b403abd348598e67f7cca19d1593fd6b727bc6a41f4cee971495a96e9
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nvidia-gpio-status-handler
+  repository_id: 832821535
+  url: https://github.com/NVIDIA/nvidia-gpio-status-handler
+  description: Monitor and react to GPIO changes
+  default_branch: develop
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-08T09:11:03Z'
+  stars: 3
+  readme_url: https://github.com/NVIDIA/nvidia-gpio-status-handler/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: 3d818517f1d443cf07d51582af9c457a6394268e
+  manifest_paths: []
+  source_files_inspected:
+  - gpio_chips.cpp
+  - gpio_chips.hpp
+  - gpio_json_config.cpp
+  - gpio_json_config.hpp
+  repository_tree:
+    status: captured
+    sha: 7206ac0804b6decd47b185822f908f13157a7240
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NVIDIA GPIO Status Handler
+  why_used: Monitor and react to GPIO changes
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Meson
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: gpio_chips.cpp, gpio_chips.hpp,
+    gpio_json_config.cpp, gpio_json_config.hpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nvidia-gpio-status-handler/blob/develop/README.md
+  path: README.md
+  blob_sha: 3d818517f1d443cf07d51582af9c457a6394268e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 50353
+    Meson: 3460
+- type: Git tree
+  status: captured
+  sha: 7206ac0804b6decd47b185822f908f13157a7240
+  truncated: false
+- type: source_file
+  path: gpio_chips.cpp
+  blob_sha: 73db21afe44f5e1da74a282fc89e5196bd465fd6
+  retrieved: true
+- type: source_file
+  path: gpio_chips.hpp
+  blob_sha: 09f5c038e4043bfbc16844c29aa1b459db3b3dff
+  retrieved: true
+- type: source_file
+  path: gpio_json_config.cpp
+  blob_sha: c2169db2891b79b856edba6ae52c68d467d4c912
+  retrieved: true
+- type: source_file
+  path: gpio_json_config.hpp
+  blob_sha: 43ded703897b45e799fd0ee70c2e112534766395
+  retrieved: true

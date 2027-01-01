@@ -1,0 +1,72 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:44:56+00:00'
+evidence_fingerprint: fee76a4e72eb4b1cf01ab3a336bbd538c90f4028b6519def9acc7830b5103f30
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-genomics-cli-demos
+  repository_id: 484559155
+  url: https://github.com/aws-samples/amazon-genomics-cli-demos
+  description: Demos of what can be done with the Amazon Genomics CLI
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-04-26T16:16:47Z'
+  stars: 3
+  readme_url: https://github.com/aws-samples/amazon-genomics-cli-demos/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e55afc406277605835be1ec7ba4dfb68947d0ab9
+  manifest_paths: []
+  source_files_inspected:
+  - profiling-workflow-performance/utils.py
+  repository_tree:
+    status: captured
+    sha: 20061bc0de1f6424ff6974b42245f11e82db378e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Amazon Genomics CLI is an open source tool for genomics and life science customers that provides
+    an easy-to-use command line interface for quickly deploying cloud infrastructure and running genomics workflows
+    on Amazon Web Services (AWS).
+  why_used: Demos of what can be done with the Amazon Genomics CLI
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: profiling-workflow-performance/utils.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-genomics-cli-demos/blob/main/README.md
+  path: README.md
+  blob_sha: e55afc406277605835be1ec7ba4dfb68947d0ab9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 111889
+    Python: 2430
+- type: Git tree
+  status: captured
+  sha: 20061bc0de1f6424ff6974b42245f11e82db378e
+  truncated: false
+- type: source_file
+  path: profiling-workflow-performance/utils.py
+  blob_sha: af9c32d4d6e9451509bf2273129cf3acd53dfaaf
+  retrieved: true

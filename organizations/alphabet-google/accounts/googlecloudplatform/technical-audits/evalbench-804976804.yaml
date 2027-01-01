@@ -1,0 +1,190 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:38:20+00:00'
+evidence_fingerprint: 0ba53c5803c11116266b38b48d2fdd11fd49840d2971c27b81abf111dc5561a5
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/evalbench
+  repository_id: 804976804
+  url: https://github.com/GoogleCloudPlatform/evalbench
+  description: EvalBench is a flexible framework designed to measure the quality of generative AI (GenAI) workflows
+    around database specific tasks.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-25T14:04:35Z'
+  stars: 116
+  readme_url: https://github.com/GoogleCloudPlatform/evalbench/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 228ef2a84c8262dc33de89982558d382bb0e06f5
+  manifest_paths:
+  - Makefile
+  - pyproject.toml
+  - evalbench_service/Dockerfile
+  - viewer/pyproject.toml
+  source_files_inspected:
+  - datasets/db-engine-convertor/src/db_convertor/__init__.py
+  - datasets/db-engine-convertor/src/db_convertor/converters/__init__.py
+  - datasets/db-engine-convertor/src/db_convertor/converters/base.py
+  - datasets/db-engine-convertor/src/db_convertor/converters/bq_to_pg.py
+  repository_tree:
+    status: captured
+    sha: db46026ce7f6c5c13b8bd834fabb8f9edfa8bd8f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: EvalBench is a framework for evaluating **AI agents**. It runs real agents — coding CLIs such as Gemini
+    CLI, Claude Code, Codex CLI, and Antigravity CLI, as well as conversational data agents — through realistic
+    multi-turn scenarios, captures every turn and tool call, and scores the resulting trajectory for correctness,
+    goal completion, behavior, latency, and cost.
+  why_used: EvalBench is a flexible framework designed to measure the quality of generative AI (GenAI) workflows
+    around database specific tasks.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - JavaScript
+    - Makefile
+    - Assembly
+    - Dockerfile
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - GitPython
+    - a2a-sdk
+    - absl-py
+    - aiologger
+    - anthropic
+    - backoff
+    - cloud-sql-python-connector
+    - dbt-bigquery
+    - dbt-core
+    - dbt-postgres
+    - gevent
+    - google-adk
+    - google-auth
+    - google-cloud-aiplatform
+    - google-cloud-alloydb-connector
+    - google-cloud-bigquery
+    - google-cloud-bigtable
+    - google-cloud-dataform
+    - google-cloud-firestore
+    - google-cloud-geminidataanalytics
+    - google-cloud-iam
+    - google-cloud-secret-manager
+    - google-cloud-spanner
+    - google-cloud-storage
+    - google-genai
+    - grpcio
+    - grpcio-tools
+    - gunicorn
+    - httpcore
+    - httpx
+    - ipykernel
+    - jsonschema
+    - jupyter-client
+    - jupyter-server
+    - kubernetes
+    - mcp
+    - mesop
+    - mongomock
+    - nbformat
+    - pandas
+    - pandas-gbq
+    - protobuf
+    - pyaml
+    - pyaml_env
+    - pyarrow
+    - pymongo
+    - pymysql
+    - ratelimit
+    - redis
+    - rich
+    - sqlalchemy
+    - sqlalchemy-pytds
+    - sqlalchemy-spanner
+    - sqlglot
+    - sqlparse
+    - tabulate
+    - tornado
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: datasets/db-engine-convertor/src/db_convertor/__init__.py,
+    datasets/db-engine-convertor/src/db_convertor/converters/__init__.py, datasets/db-engine-convertor/src/db_convertor/converters/base.py,
+    datasets/db-engine-convertor/src/db_convertor/converters/bq_to_pg.py'
+  setup_and_usage:
+  - 'Getting started: > *Note*: EvalBench requires Python 3.11 or higher and **uv**. Agent evaluations also need
+    each CLI''s runtime (for example, **Node.js and npm** for Gemini CLI) — see each agent''s guide.'
+  limitations:
+  - '4. Run an NL2SQL evaluation &nbsp;&nbsp;[](https://colab.research.google.com/github/GoogleCloudPlatform/evalbench/blob/main/docs/examples/sqlite_example.ipynb):
+    The same entry point runs NL2SQL — only the run config changes. This example generates and scores DQL queries
+    against the db_blog dataset on a local SQLite database:'
+  - '4. Run an NL2SQL evaluation &nbsp;&nbsp;[](https://colab.research.google.com/github/GoogleCloudPlatform/evalbench/blob/main/docs/examples/sqlite_example.ipynb):
+    export EVAL_CONFIG=datasets/bat/example_run_config.yaml'
+  - '4. Run an NL2SQL evaluation &nbsp;&nbsp;[](https://colab.research.google.com/github/GoogleCloudPlatform/evalbench/blob/main/docs/examples/sqlite_example.ipynb):
+    See example_run_config.yaml for the dataset, database, generation, and scorer settings used, and the NL2SQL
+    guide for query types, database setup, and reporting.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/evalbench/blob/main/README.md
+  path: README.md
+  blob_sha: 228ef2a84c8262dc33de89982558d382bb0e06f5
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 8100070188f72634a47fa969f275211edc6b2411
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 5938b4b3f63c59c75fb484346d75fa111fb353b5
+  retrieved: true
+- type: manifest
+  path: evalbench_service/Dockerfile
+  blob_sha: 90625b71284388d30b52cf65a71f952d7ed30b35
+  retrieved: true
+- type: manifest
+  path: viewer/pyproject.toml
+  blob_sha: afd909f894c70e55ec1307bf30c1c7e646132a70
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 4856390
+    Shell: 33249
+    JavaScript: 10049
+    Makefile: 9510
+    Assembly: 2626
+    Dockerfile: 2418
+    CSS: 900
+- type: Git tree
+  status: captured
+  sha: db46026ce7f6c5c13b8bd834fabb8f9edfa8bd8f
+  truncated: false
+- type: source_file
+  path: datasets/db-engine-convertor/src/db_convertor/__init__.py
+  blob_sha: 1d054aedee730213b2ebe4f6ded712b3e76d0788
+  retrieved: true
+- type: source_file
+  path: datasets/db-engine-convertor/src/db_convertor/converters/__init__.py
+  blob_sha: 3172d7b25dc6edee9de7a579ec9dcadaf7978386
+  retrieved: true
+- type: source_file
+  path: datasets/db-engine-convertor/src/db_convertor/converters/base.py
+  blob_sha: 16e789d7dd3f4122ac21a3e50b5edbea1cd62176
+  retrieved: true
+- type: source_file
+  path: datasets/db-engine-convertor/src/db_convertor/converters/bq_to_pg.py
+  blob_sha: c4847a78a72c1a06fcab3caa72cfe0137ce5e1d9
+  retrieved: true

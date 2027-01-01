@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:33:44+00:00'
+evidence_fingerprint: f27bd599a0e6dfedbb1cad4fec249c8dff4a987162c1d6b633c72e8fb9c44a8b
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/CEDAR.GitHub.Collector
+  repository_id: 282058629
+  url: https://github.com/microsoft/CEDAR.GitHub.Collector
+  description: Data collection pipeline for GitHub
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-09-21T00:54:00Z'
+  stars: 18
+  readme_url: https://github.com/microsoft/CEDAR.GitHub.Collector/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8ccdd0b5659c9bbf32bea3cafc3b918984e560c5
+  manifest_paths: []
+  source_files_inspected:
+  - GitHub.Collectors.Authentication/GitHubAppAuthenticationBase.cs
+  - GitHub.Collectors.Authentication/IGitHubAppAuthentication.cs
+  - GitHub.Collectors.Functions/GitHubFunctions.cs
+  - GitHub.Collectors.Functions/ServiceStartup.cs
+  repository_tree:
+    status: captured
+    sha: da594954cc051f643078747dec2b4b2694c03089
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'CEDAR.GitHub.Collector is a set of Azure Functions to collect engineering metadata from GitHub. It consists
+    of four collectors: 1. Main: the main collector processes the data coming directly from the GitHub Webhooks
+    2. Delta: the delta collector makes requests against the EventsTimeline API to ensure that data is not missed
+    through the main collector 3. Onboarding: the onboarding collector collects current state of a given GitHub
+    repository / organization 4. Traffic: the traffic collects Traffic API data'
+  why_used: Data collection pipeline for GitHub
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: GitHub.Collectors.Authentication/GitHubAppAuthenticationBase.cs,
+    GitHub.Collectors.Authentication/IGitHubAppAuthentication.cs, GitHub.Collectors.Functions/GitHubFunctions.cs,
+    GitHub.Collectors.Functions/ServiceStartup.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/CEDAR.GitHub.Collector/blob/main/README.md
+  path: README.md
+  blob_sha: 8ccdd0b5659c9bbf32bea3cafc3b918984e560c5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 249110
+- type: Git tree
+  status: captured
+  sha: da594954cc051f643078747dec2b4b2694c03089
+  truncated: false
+- type: source_file
+  path: GitHub.Collectors.Authentication/GitHubAppAuthenticationBase.cs
+  blob_sha: 7a23a65687c4949fc53d5af484111e950a838717
+  retrieved: true
+- type: source_file
+  path: GitHub.Collectors.Authentication/IGitHubAppAuthentication.cs
+  blob_sha: 199d115ef5559159ac861c5f1029ac680adb6821
+  retrieved: true
+- type: source_file
+  path: GitHub.Collectors.Functions/GitHubFunctions.cs
+  blob_sha: 25206a21c1a90cea6b829fa88cfaf857a6e8d0c8
+  retrieved: true
+- type: source_file
+  path: GitHub.Collectors.Functions/ServiceStartup.cs
+  blob_sha: 52aba015a2a0c969d148dcf1ea7b0476e2fd4c5d
+  retrieved: true

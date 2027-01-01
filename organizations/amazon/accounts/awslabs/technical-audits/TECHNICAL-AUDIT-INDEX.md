@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2027-01-01T10:25:50+00:00
+Updated: 2027-01-01T21:52:36+00:00
 
 ## Status counts
 
-- evidence_only: 631
+- evidence_only: 655
 
 ## Repository dossiers
 
@@ -616,6 +616,30 @@ Updated: 2027-01-01T10:25:50+00:00
 | dsql-fallback-replicator-1498532802 | evidence_only | [dsql-fallback-replicator-1498532802.md](dsql-fallback-replicator-1498532802.md) | [dsql-fallback-replicator-1498532802.yaml](dsql-fallback-replicator-1498532802.yaml) |
 | dsql-migration-toolkit-1337772698 | evidence_only | [dsql-migration-toolkit-1337772698.md](dsql-migration-toolkit-1337772698.md) | [dsql-migration-toolkit-1337772698.yaml](dsql-migration-toolkit-1337772698.yaml) |
 | dti-protein-language-models-608399358 | evidence_only | [dti-protein-language-models-608399358.md](dti-protein-language-models-608399358.md) | [dti-protein-language-models-608399358.yaml](dti-protein-language-models-608399358.yaml) |
+| durepa-hybrid-qa-436078542 | evidence_only | [durepa-hybrid-qa-436078542.md](durepa-hybrid-qa-436078542.md) | [durepa-hybrid-qa-436078542.yaml](durepa-hybrid-qa-436078542.yaml) |
+| duvet-372960341 | evidence_only | [duvet-372960341.md](duvet-372960341.md) | [duvet-372960341.yaml](duvet-372960341.yaml) |
+| duvet-action-1016237894 | evidence_only | [duvet-action-1016237894.md](duvet-action-1016237894.md) | [duvet-action-1016237894.yaml](duvet-action-1016237894.yaml) |
+| dynamic-training-with-apache-mxnet-on-aws-157440687 | evidence_only | [dynamic-training-with-apache-mxnet-on-aws-157440687.md](dynamic-training-with-apache-mxnet-on-aws-157440687.md) | [dynamic-training-with-apache-mxnet-on-aws-157440687.yaml](dynamic-training-with-apache-mxnet-on-aws-157440687.yaml) |
+| dynamodb-backup-scheduler-114697057 | evidence_only | [dynamodb-backup-scheduler-114697057.md](dynamodb-backup-scheduler-114697057.md) | [dynamodb-backup-scheduler-114697057.yaml](dynamodb-backup-scheduler-114697057.yaml) |
+| dynamodb-continuous-backup-69304901 | evidence_only | [dynamodb-continuous-backup-69304901.md](dynamodb-continuous-backup-69304901.md) | [dynamodb-continuous-backup-69304901.yaml](dynamodb-continuous-backup-69304901.yaml) |
+| dynamodb-cross-region-library-26242560 | evidence_only | [dynamodb-cross-region-library-26242560.md](dynamodb-cross-region-library-26242560.md) | [dynamodb-cross-region-library-26242560.yaml](dynamodb-cross-region-library-26242560.yaml) |
+| dynamodb-data-mapper-js-106052753 | evidence_only | [dynamodb-data-mapper-js-106052753.md](dynamodb-data-mapper-js-106052753.md) | [dynamodb-data-mapper-js-106052753.yaml](dynamodb-data-mapper-js-106052753.yaml) |
+| dynamodb-document-js-sdk-24920979 | evidence_only | [dynamodb-document-js-sdk-24920979.md](dynamodb-document-js-sdk-24920979.md) | [dynamodb-document-js-sdk-24920979.yaml](dynamodb-document-js-sdk-24920979.yaml) |
+| dynamodb-shell-592256327 | evidence_only | [dynamodb-shell-592256327.md](dynamodb-shell-592256327.md) | [dynamodb-shell-592256327.yaml](dynamodb-shell-592256327.yaml) |
+| dynamodb-streams-kinesis-adapter-26369855 | evidence_only | [dynamodb-streams-kinesis-adapter-26369855.md](dynamodb-streams-kinesis-adapter-26369855.md) | [dynamodb-streams-kinesis-adapter-26369855.yaml](dynamodb-streams-kinesis-adapter-26369855.yaml) |
+| dynamodb-transactions-10943591 | evidence_only | [dynamodb-transactions-10943591.md](dynamodb-transactions-10943591.md) | [dynamodb-transactions-10943591.yaml](dynamodb-transactions-10943591.yaml) |
+| dynein-312885986 | evidence_only | [dynein-312885986.md](dynein-312885986.md) | [dynein-312885986.yaml](dynein-312885986.yaml) |
+| ec2-classic-mirror-59692036 | evidence_only | [ec2-classic-mirror-59692036.md](ec2-classic-mirror-59692036.md) | [ec2-classic-mirror-59692036.yaml](ec2-classic-mirror-59692036.yaml) |
+| ec2-fleet-compare-72891386 | evidence_only | [ec2-fleet-compare-72891386.md](ec2-fleet-compare-72891386.md) | [ec2-fleet-compare-72891386.yaml](ec2-fleet-compare-72891386.yaml) |
+| ec2-migrate-longer-id-70272037 | evidence_only | [ec2-migrate-longer-id-70272037.md](ec2-migrate-longer-id-70272037.md) | [ec2-migrate-longer-id-70272037.yaml](ec2-migrate-longer-id-70272037.yaml) |
+| ec2-spot-fleet-bamboo-plugin-99280178 | evidence_only | [ec2-spot-fleet-bamboo-plugin-99280178.md](ec2-spot-fleet-bamboo-plugin-99280178.md) | [ec2-spot-fleet-bamboo-plugin-99280178.yaml](ec2-spot-fleet-bamboo-plugin-99280178.yaml) |
+| ec2-spot-jenkins-plugin-49990501 | evidence_only | [ec2-spot-jenkins-plugin-49990501.md](ec2-spot-jenkins-plugin-49990501.md) | [ec2-spot-jenkins-plugin-49990501.yaml](ec2-spot-jenkins-plugin-49990501.yaml) |
+| ec2-spot-labs-40509314 | evidence_only | [ec2-spot-labs-40509314.md](ec2-spot-labs-40509314.md) | [ec2-spot-labs-40509314.yaml](ec2-spot-labs-40509314.yaml) |
+| ec2-spot-workshops-170595201 | evidence_only | [ec2-spot-workshops-170595201.md](ec2-spot-workshops-170595201.md) | [ec2-spot-workshops-170595201.yaml](ec2-spot-workshops-170595201.yaml) |
+| ec2watch-76888118 | evidence_only | [ec2watch-76888118.md](ec2watch-76888118.md) | [ec2watch-76888118.yaml](ec2watch-76888118.yaml) |
+| ecr-cleanup-lambda-73850657 | evidence_only | [ecr-cleanup-lambda-73850657.md](ecr-cleanup-lambda-73850657.md) | [ecr-cleanup-lambda-73850657.yaml](ecr-cleanup-lambda-73850657.yaml) |
+| ecs-cluster-manager-155621991 | evidence_only | [ecs-cluster-manager-155621991.md](ecs-cluster-manager-155621991.md) | [ecs-cluster-manager-155621991.yaml](ecs-cluster-manager-155621991.yaml) |
+| ecs-nginx-reverse-proxy-93189774 | evidence_only | [ecs-nginx-reverse-proxy-93189774.md](ecs-nginx-reverse-proxy-93189774.md) | [ecs-nginx-reverse-proxy-93189774.yaml](ecs-nginx-reverse-proxy-93189774.yaml) |
 | eventwinnower-1199870788 | evidence_only | [eventwinnower-1199870788.md](eventwinnower-1199870788.md) | [eventwinnower-1199870788.yaml](eventwinnower-1199870788.yaml) |
 | fastthaig2p-1332692074 | evidence_only | [fastthaig2p-1332692074.md](fastthaig2p-1332692074.md) | [fastthaig2p-1332692074.yaml](fastthaig2p-1332692074.yaml) |
 | git-llm-pick-1013131524 | evidence_only | [git-llm-pick-1013131524.md](git-llm-pick-1013131524.md) | [git-llm-pick-1013131524.yaml](git-llm-pick-1013131524.yaml) |

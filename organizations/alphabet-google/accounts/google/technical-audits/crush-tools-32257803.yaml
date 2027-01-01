@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:35:04+00:00'
+evidence_fingerprint: cf80f265ed742d5e5e102d22512039886792e0a28faef64535f9237fb3d8931f
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/crush-tools
+  repository_id: 32257803
+  url: https://github.com/google/crush-tools
+  description: Automatically exported from code.google.com/p/crush-tools
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2016-02-20T05:17:09Z'
+  stars: 147
+  readme_url: https://github.com/google/crush-tools/blob/master/README
+  readme_path: README
+  readme_sha: 271fbc91bb2b63ecbc2bea4abfa304994a47dca0
+  manifest_paths: []
+  source_files_inspected:
+  - src/aggregate/aggregate.c
+  - src/aggregate/aggregate.h
+  - src/aggregate2/aggregate2.c
+  - src/bin/testharness.sh
+  repository_tree:
+    status: captured
+    sha: 7688127d71923afd2c37b5c60e01a5714943cf34
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: CRUSH is a free, open-source collection of Custom Reporting Utilities for SHell.
+  why_used: Automatically exported from code.google.com/p/crush-tools
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - C
+    - Perl
+    - Python
+    - HTML
+    - Brainfuck
+    - Objective-C
+    - C++
+    - Perl 6
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/aggregate/aggregate.c,
+    src/aggregate/aggregate.h, src/aggregate2/aggregate2.c, src/bin/testharness.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/crush-tools/blob/master/README
+  path: README
+  blob_sha: 271fbc91bb2b63ecbc2bea4abfa304994a47dca0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 433723
+    C: 354729
+    Perl: 47886
+    Python: 5566
+    HTML: 5352
+    Brainfuck: 2192
+    Objective-C: 1932
+    C++: 1809
+    Perl 6: 1180
+- type: Git tree
+  status: captured
+  sha: 7688127d71923afd2c37b5c60e01a5714943cf34
+  truncated: false
+- type: source_file
+  path: src/aggregate/aggregate.c
+  blob_sha: 7262a70b3c83b1adf2006d1ac49131e9640db0c3
+  retrieved: true
+- type: source_file
+  path: src/aggregate/aggregate.h
+  blob_sha: 99bd2cc64d805f1a9a2605b8ed4bce0276888c46
+  retrieved: true
+- type: source_file
+  path: src/aggregate2/aggregate2.c
+  blob_sha: dadacde98dd86244514783681b79437005b590e6
+  retrieved: true
+- type: source_file
+  path: src/bin/testharness.sh
+  blob_sha: b3d5c9812584232c2ae77d502627beb06377b648
+  retrieved: true

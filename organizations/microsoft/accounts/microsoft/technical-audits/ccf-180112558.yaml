@@ -1,0 +1,154 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:29:13+00:00'
+evidence_fingerprint: fc7c416a22eaafaa94218e50f07ff3ff01815041d28b7455a18be86ed0c58a78
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/CCF
+  repository_id: 180112558
+  url: https://github.com/microsoft/CCF
+  description: Confidential Consortium Framework
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-24T14:47:12Z'
+  stars: 890
+  readme_url: https://github.com/microsoft/CCF/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9c93eaba7dd009172eb09c42d66a93d355e7977f
+  manifest_paths:
+  - CMakeLists.txt
+  - .devcontainer/Dockerfile
+  - doc/requirements.txt
+  - python/pyproject.toml
+  - samples/CMakeLists.txt
+  - scripts/requirements.txt
+  source_files_inspected:
+  - 3rdparty/internal/tee-attestation-verification/attestation/src/lib.rs
+  - 3rdparty/internal/tee-attestation-verification/attestation/src/pinned_arks/mod.rs
+  - 3rdparty/internal/tee-attestation-verification/attestation/src/snp/mod.rs
+  - 3rdparty/internal/tee-attestation-verification/caci/src/lib.rs
+  repository_tree:
+    status: captured
+    sha: 35c607edda9e4c3bca2cab0a26c2e4a98fea9cb3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Confidential Consortium Framework (CCF) is an open-source framework for building a new category of
+    secure, highly available, and performant applications that focus on multi-party compute and data.
+  why_used: Confidential Consortium Framework
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - Lean
+    - TypeScript
+    - CMake
+    - Shell
+    - Rust
+    - JavaScript
+    - Jinja
+    - C
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - GitPython
+    - breathe
+    - cbor2
+    - cryptography
+    - cwt
+    - furo
+    - httpx
+    - packaging
+    - sphinx
+    - sphinx-autobuild
+    - sphinx-copybutton
+    - sphinx-design
+    - sphinx-inline-tabs
+    - sphinx-pele
+    - sphinxcontrib.openapi
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: 3rdparty/internal/tee-attestation-verification/attestation/src/lib.rs,
+    3rdparty/internal/tee-attestation-verification/attestation/src/pinned_arks/mod.rs, 3rdparty/internal/tee-attestation-verification/attestation/src/snp/mod.rs,
+    3rdparty/internal/tee-attestation-verification/caci/src/lib.rs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/CCF/blob/main/README.md
+  path: README.md
+  blob_sha: 9c93eaba7dd009172eb09c42d66a93d355e7977f
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 43794804296085673a02dadb9720776e164539b5
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: e184622a7a03b396150b466cb8e164b82033ae78
+  retrieved: true
+- type: manifest
+  path: doc/requirements.txt
+  blob_sha: aa3890cbb412c977c284e5586c67709213399061
+  retrieved: true
+- type: manifest
+  path: python/pyproject.toml
+  blob_sha: 56b7eaa2791b696b76f1d97e44d47165bf817f9f
+  retrieved: true
+- type: manifest
+  path: samples/CMakeLists.txt
+  blob_sha: 6e016bc8f9e498809b7dfa2268f365bd0827c1fd
+  retrieved: true
+- type: manifest
+  path: scripts/requirements.txt
+  blob_sha: 974ebf6d310b93f2e0470abdc700a8b1c691d6bc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 7000375
+    Python: 2654233
+    Lean: 674879
+    TypeScript: 155051
+    CMake: 108440
+    Shell: 94124
+    Rust: 34931
+    JavaScript: 20174
+    Jinja: 7602
+    C: 5299
+    Dockerfile: 2416
+- type: Git tree
+  status: captured
+  sha: 35c607edda9e4c3bca2cab0a26c2e4a98fea9cb3
+  truncated: false
+- type: source_file
+  path: 3rdparty/internal/tee-attestation-verification/attestation/src/lib.rs
+  blob_sha: a3b8c14821145a0be68f32239960a04d6c1dca5f
+  retrieved: true
+- type: source_file
+  path: 3rdparty/internal/tee-attestation-verification/attestation/src/pinned_arks/mod.rs
+  blob_sha: 35d7de10e738537bb889b83268823303b7a484ef
+  retrieved: true
+- type: source_file
+  path: 3rdparty/internal/tee-attestation-verification/attestation/src/snp/mod.rs
+  blob_sha: 8853145bae72b8eeb4ef0c91b030f10e83ba96b9
+  retrieved: true
+- type: source_file
+  path: 3rdparty/internal/tee-attestation-verification/caci/src/lib.rs
+  blob_sha: 65c746736e49976d10671fa767cef4263a91440e
+  retrieved: true

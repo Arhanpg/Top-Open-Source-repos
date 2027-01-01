@@ -1,0 +1,150 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:45:28+00:00'
+evidence_fingerprint: f6e908167b2deaa0f44aa37f0ce1b66647ecb825bc5b5cd472916ca95afcec04
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nvidia-fdr
+  repository_id: 887375955
+  url: https://github.com/NVIDIA/nvidia-fdr
+  description: Nvidia Flight Data Recorder for the BMC
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-15T09:10:47Z'
+  stars: 3
+  readme_url: https://github.com/NVIDIA/nvidia-fdr/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: 1ae3514d7bd8241cc847dce3050c503eee0306e5
+  manifest_paths:
+  - Dockerfile
+  - benchmarkCode/CMakeLists.txt
+  - fdrtool/Makefile
+  - fdrtool/requirements.txt
+  - fdrtool/setup.py
+  source_files_inspected:
+  - main.cpp
+  - automation/yaml_generator.py
+  - benchmarkCode/benchmarkTest.cpp
+  - dbus_accessor.cpp
+  repository_tree:
+    status: captured
+    sha: fc83b2e339de95af88c8d188d991e9b51d92c860
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: These steps were verified on Ubuntu 22.04.
+  why_used: Nvidia Flight Data Recorder for the BMC
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - Shell
+    - Meson
+    - BitBake
+    - Makefile
+    - Dockerfile
+    - CMake
+    frameworks_and_libraries: []
+    dependencies:
+    - ConfigArgParse
+    - certifi
+    - charset-normalizer
+    - cobs
+    - decorator
+    - idna
+    - influxdb-client
+    - jsonpatch
+    - jsonpath-rw
+    - jsonpointer
+    - ply
+    - prometheus_client
+    - protobuf
+    - pyinstaller
+    - python-dateutil
+    - pyyaml
+    - reactivex
+    - redfish
+    - requests
+    - requests-toolbelt
+    - requests-unixsocket
+    - six
+    - tqdm
+    - typing_extensions
+    - urllib3
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.cpp, automation/yaml_generator.py,
+    benchmarkCode/benchmarkTest.cpp, dbus_accessor.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nvidia-fdr/blob/develop/README.md
+  path: README.md
+  blob_sha: 1ae3514d7bd8241cc847dce3050c503eee0306e5
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: cf0eb6f46655c265af5c8b4114375b1b0b0cf872
+  retrieved: true
+- type: manifest
+  path: benchmarkCode/CMakeLists.txt
+  blob_sha: 5f97ac05b74b736995b735722de05dfc8f54192d
+  retrieved: true
+- type: manifest
+  path: fdrtool/Makefile
+  blob_sha: 3c03fd0a12ba8f9fda70501ece7e140c9436058b
+  retrieved: true
+- type: manifest
+  path: fdrtool/requirements.txt
+  blob_sha: 571ea922033cc366d9212ddcfd46b9c03ff838ce
+  retrieved: true
+- type: manifest
+  path: fdrtool/setup.py
+  blob_sha: 235aaa50dec641370fc3fe27aec24868c291e6b1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 458889
+    Python: 217088
+    Shell: 31269
+    Meson: 13290
+    BitBake: 1589
+    Makefile: 1370
+    Dockerfile: 668
+    CMake: 581
+- type: Git tree
+  status: captured
+  sha: fc83b2e339de95af88c8d188d991e9b51d92c860
+  truncated: false
+- type: source_file
+  path: main.cpp
+  blob_sha: b3989a7533b6e49174477a1cff8b4f4d1df05ad1
+  retrieved: true
+- type: source_file
+  path: automation/yaml_generator.py
+  blob_sha: af96c4b39314357b930948d5984fe3b738e6e56d
+  retrieved: true
+- type: source_file
+  path: benchmarkCode/benchmarkTest.cpp
+  blob_sha: ad6045c4221949808b069d3c1f275a7d3112fc35
+  retrieved: true
+- type: source_file
+  path: dbus_accessor.cpp
+  blob_sha: 6a09ac8462bf8b1b029e3e6a203b087228ba550a
+  retrieved: true

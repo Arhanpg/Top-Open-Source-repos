@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:42:48+00:00'
+evidence_fingerprint: 12440e0c7dca6a344bfb681a76d28a7cb35e92bb23c58479b40ea0768752b0fc
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-gamelift-unreal-engine
+  repository_id: 384288967
+  url: https://github.com/aws-samples/amazon-gamelift-unreal-engine
+  description: 'This repository contains code used for the video series, Building Games on AWS: Amazon GameLift
+    with Unreal Engine.'
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-01-22T01:54:16Z'
+  stars: 19
+  readme_url: https://github.com/aws-samples/amazon-gamelift-unreal-engine/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0e36280a8b90a8b143c20cea3b59ec859f78a890
+  manifest_paths: []
+  source_files_inspected:
+  - lambda/GameLiftUnreal-CognitoLogin.py
+  - lambda/GameLiftUnreal-StartGameLiftSession.py
+  - unreal/OfflineMainMenuWidget.cpp
+  - unreal/OfflineMainMenuWidget.h
+  repository_tree:
+    status: captured
+    sha: 7e9694fefc15e26237ea6111295b096722e024b9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains code used for the video series, Building Games on AWS: Amazon GameLift with
+    Unreal Engine. For the full guide, please see the video series.'
+  why_used: 'This repository contains code used for the video series, Building Games on AWS: Amazon GameLift with
+    Unreal Engine.'
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lambda/GameLiftUnreal-CognitoLogin.py,
+    lambda/GameLiftUnreal-StartGameLiftSession.py, unreal/OfflineMainMenuWidget.cpp, unreal/OfflineMainMenuWidget.h'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-gamelift-unreal-engine/blob/main/README.md
+  path: README.md
+  blob_sha: 0e36280a8b90a8b143c20cea3b59ec859f78a890
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 4603
+    Python: 3940
+- type: Git tree
+  status: captured
+  sha: 7e9694fefc15e26237ea6111295b096722e024b9
+  truncated: false
+- type: source_file
+  path: lambda/GameLiftUnreal-CognitoLogin.py
+  blob_sha: 3870cc5f3eabfcd0b73bf14f664d5cd2bb4d0276
+  retrieved: true
+- type: source_file
+  path: lambda/GameLiftUnreal-StartGameLiftSession.py
+  blob_sha: 0e4510a3a7367b047b659217e0fb8e6e722bbf42
+  retrieved: true
+- type: source_file
+  path: unreal/OfflineMainMenuWidget.cpp
+  blob_sha: dd9b81b54788c6bfb27f081fc1ee584ef06a03b0
+  retrieved: true
+- type: source_file
+  path: unreal/OfflineMainMenuWidget.h
+  blob_sha: 3fab1fa1bf1f68b59a41ff1256bd191bdc6823c9
+  retrieved: true

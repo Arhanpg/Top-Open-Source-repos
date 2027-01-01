@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:42:33+00:00'
+evidence_fingerprint: ce7e2c5d6535f65b1bdb9163ad07a790d76774ed7be726235bb029e8d457a896
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/explainable_ai_sdk
+  repository_id: 268872911
+  url: https://github.com/GoogleCloudPlatform/explainable_ai_sdk
+  description: This is an SDK for Google Cloud Explainable AI service. Explainable AI SDK helps users build explanation
+    metadata for their models and visualize feature attributions returned from the model.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-01-25T00:48:52Z'
+  stars: 24
+  readme_url: https://github.com/GoogleCloudPlatform/explainable_ai_sdk/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ecd53d12fdd30d78d14a84cc7c78567e8ca6d669
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - explainable_ai_sdk/__init__.py
+  - explainable_ai_sdk/common/__init__.py
+  - explainable_ai_sdk/common/attribution.py
+  - explainable_ai_sdk/common/constants.py
+  repository_tree:
+    status: captured
+    sha: 06d6b63a3bda11edcabb01a5ae94165a29eb9135
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a Python SDK for Google Cloud Explainable AI, an explanation service that provides insight into
+    machine learning models deployed on AI Platform. The Explainable AI SDK helps to visualize explanation results,
+    and to define _explanation metadata_ for the explanation service.
+  why_used: This is an SDK for Google Cloud Explainable AI service. Explainable AI SDK helps users build explanation
+    metadata for their models and visualize feature attributions returned from the model.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - google.auth
+    - ipython
+    - matplotlib
+    - numpy
+    - requests
+    - tensorflow
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: explainable_ai_sdk/__init__.py,
+    explainable_ai_sdk/common/__init__.py, explainable_ai_sdk/common/attribution.py, explainable_ai_sdk/common/constants.py'
+  setup_and_usage:
+  - 'Installation: The Explainable AI SDK supports models built with:'
+  - 'Installation: - Python 3.7 and later'
+  - 'Installation: - TensorFlow 1.15 or TensorFlow 2.x.'
+  - 'Installation: The Explainable AI SDK is preinstalled on'
+  - 'Installation: Google Cloud AI Platform Notebooks'
+  - 'Installation: 1. Make sure that you have'
+  - 'Installation: installed Cloud SDK. In'
+  - 'Installation: order to communicate with Cloud AI Platform, the Explainable AI SDK requires'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/explainable_ai_sdk/blob/master/README.md
+  path: README.md
+  blob_sha: ecd53d12fdd30d78d14a84cc7c78567e8ca6d669
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 307aa78c892ea02a57a65585c9985d776ffeea75
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 531e6d8c6327c8c181eca3043e4b3883f9689434
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 418783
+- type: Git tree
+  status: captured
+  sha: 06d6b63a3bda11edcabb01a5ae94165a29eb9135
+  truncated: false
+- type: source_file
+  path: explainable_ai_sdk/__init__.py
+  blob_sha: fe8b3dc42a347dab697efcdd90ec347a90791d96
+  retrieved: true
+- type: source_file
+  path: explainable_ai_sdk/common/__init__.py
+  blob_sha: 690df65fb6bcf4a88a5d3418508789dbc4a162f8
+  retrieved: true
+- type: source_file
+  path: explainable_ai_sdk/common/attribution.py
+  blob_sha: 5229b1ca3f6ee06df9812f758c20dda89aae095e
+  retrieved: true
+- type: source_file
+  path: explainable_ai_sdk/common/constants.py
+  blob_sha: 723628642d0c6c1b140155dc98f6463a41f3fc1d
+  retrieved: true

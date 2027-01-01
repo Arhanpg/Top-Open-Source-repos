@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:47:04+00:00'
+evidence_fingerprint: bafab73f772fd5027bcbaa07e2130aea1651e73637b807169d5e2926c8978ce6
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-guardduty-alexa-sample
+  repository_id: 121472128
+  url: https://github.com/aws-samples/amazon-guardduty-alexa-sample
+  description: Alexa GuardDuty Sample Skill
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2018-05-03T18:26:18Z'
+  stars: 13
+  readme_url: https://github.com/aws-samples/amazon-guardduty-alexa-sample/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a679a7fe81cfcffe4c50b6a5dc328dd69b334cc9
+  manifest_paths: []
+  source_files_inspected:
+  - lambda/lambda_function.py
+  repository_tree:
+    status: captured
+    sha: 6020c83e1d84eefd23ba1b703c508a00e651e9b2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Deploy a sample custom Alexa skill and use an Alexa-enabled device, such as Amazon Echo to obtain information
+    about GuardDuty findings across your AWS accounts and regions. This will enable you to quickly understand current
+    GuardDuty finding statistics and details through the Alexa voice interface. The information provided by this
+    sample skill is intended to give you a broad overview of GuardDuty finding statistics, severities and descriptions.
+    With this information, you may wish to log into the GuardDuty console or another analysis tool to drill further
+    into the findings data.
+  why_used: Alexa GuardDuty Sample Skill
+  core_features:
+  - name: Multi-Region support
+    description: Multi-Region support
+    evidence:
+    - README.md#Features
+  - name: DetectorId auto discovery
+    description: DetectorId auto discovery
+    evidence:
+    - README.md#Features
+  - name: '"Ask GuardDuty to get Flash Briefing" powered by get_findings_statistics. Uses an environment variable
+      with comma separated region ids.'
+    description: '"Ask GuardDuty to get Flash Briefing" powered by get_findings_statistics. Uses an environment
+      variable with comma separated region ids.'
+    evidence:
+    - README.md#Features
+  - name: Response provides high / med / low severity labels
+    description: Response provides high / med / low severity labels
+    evidence:
+    - README.md#Features
+  - name: Instance Id / IP redaction
+    description: Instance Id / IP redaction
+    evidence:
+    - README.md#Features
+  - name: Error detection for disabled / regions not configured
+    description: Error detection for disabled / regions not configured
+    evidence:
+    - README.md#Features
+  - name: CloudFormation deployment for Lambda component
+    description: CloudFormation deployment for Lambda component
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lambda/lambda_function.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-guardduty-alexa-sample/blob/master/README.md
+  path: README.md
+  blob_sha: a679a7fe81cfcffe4c50b6a5dc328dd69b334cc9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 24965
+- type: Git tree
+  status: captured
+  sha: 6020c83e1d84eefd23ba1b703c508a00e651e9b2
+  truncated: false
+- type: source_file
+  path: lambda/lambda_function.py
+  blob_sha: 1f25d031952f04a173ee90f5ef223132f1b2d2aa
+  retrieved: true

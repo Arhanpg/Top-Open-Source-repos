@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:30:40+00:00'
+evidence_fingerprint: 8331afe6bfc4f8e4841f36beeac23ba0f46ff0fc77a057fd65fefc44e480918a
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nvex-log-collectors
+  repository_id: 1400434125
+  url: https://github.com/NVIDIA/nvex-log-collectors
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-22T19:06:13Z'
+  stars: 0
+  readme_url: https://github.com/NVIDIA/nvex-log-collectors/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0ef817a531a5182d3c798295cd4280c47d87ea57
+  manifest_paths: []
+  source_files_inspected:
+  - runai/cluster.sh
+  - runai/gpu.sh
+  - runai/scheduler_snapshot.sh
+  - runai/workload.sh
+  repository_tree:
+    status: captured
+    sha: 0d939303c7baa9af87c800b75b03430630bfd2a5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A collection of diagnostic scripts maintained by the NVEX team for support and troubleshooting. The scripts
+    run in the user's environment with the user's existing credentials and generate local diagnostic archives.
+  why_used: A collection of diagnostic scripts maintained by the NVEX team for support and troubleshooting. The
+    scripts run in the user's environment with the user's existing credentials and generate local diagnostic archives.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: runai/cluster.sh,
+    runai/gpu.sh, runai/scheduler_snapshot.sh, runai/workload.sh'
+  setup_and_usage:
+  - 'Getting started: Review the Run:AI prerequisites and usage instructions, then run the required collector from
+    its directory. For example:'
+  - 'Getting started: Diagnostic archives may contain confidential information. Review their contents before sharing,
+    and consult the security policy.'
+  limitations:
+  - 'Security: See the security policy for private vulnerability reporting, diagnostic-data handling, and Run:AI
+    threat model guidance.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nvex-log-collectors/blob/main/README.md
+  path: README.md
+  blob_sha: 0ef817a531a5182d3c798295cd4280c47d87ea57
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 123691
+- type: Git tree
+  status: captured
+  sha: 0d939303c7baa9af87c800b75b03430630bfd2a5
+  truncated: false
+- type: source_file
+  path: runai/cluster.sh
+  blob_sha: a969fd526903dee3e3e979a47f4ebe8420f8295f
+  retrieved: true
+- type: source_file
+  path: runai/gpu.sh
+  blob_sha: a62eb8d6b919420de6c6ad2a7e26ff76543ab79b
+  retrieved: true
+- type: source_file
+  path: runai/scheduler_snapshot.sh
+  blob_sha: 3d928aeffb8228107a5289a45c1211e9158ae510
+  retrieved: true
+- type: source_file
+  path: runai/workload.sh
+  blob_sha: 03c63fa850edc0ca727204477718f50d7d83f3a2
+  retrieved: true

@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:47:44+00:00'
+evidence_fingerprint: a17db679f702fe10272da2609ec8523a57165cd7fc38774c25c73eaf6af155e0
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/custom-bidding-script-builder
+  repository_id: 617007241
+  url: https://github.com/google/custom-bidding-script-builder
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-09-13T17:45:16Z'
+  stars: 10
+  readme_url: https://github.com/google/custom-bidding-script-builder/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4643ee540b4a3ceda5362dfee0e9f5c3d72e5a3b
+  manifest_paths: []
+  source_files_inspected:
+  - core_functionality/main.js
+  - core_functionality/python_parser.js
+  - core_functionality/spreadsheet_reader.js
+  - core_functionality/tracking.js
+  repository_tree:
+    status: captured
+    sha: a7c0a1fc5e988e7ddd64542ec9b8833b480f7ddc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Create Custom Bidding scripts without writing any Python**'
+  why_used: '**Create Custom Bidding scripts without writing any Python**'
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: core_functionality/main.js,
+    core_functionality/python_parser.js, core_functionality/spreadsheet_reader.js, core_functionality/tracking.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/custom-bidding-script-builder/blob/main/README.md
+  path: README.md
+  blob_sha: 4643ee540b4a3ceda5362dfee0e9f5c3d72e5a3b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 18066
+    HTML: 1047
+- type: Git tree
+  status: captured
+  sha: a7c0a1fc5e988e7ddd64542ec9b8833b480f7ddc
+  truncated: false
+- type: source_file
+  path: core_functionality/main.js
+  blob_sha: c046bb73ff3365a310f1b587b507f0c3e693c769
+  retrieved: true
+- type: source_file
+  path: core_functionality/python_parser.js
+  blob_sha: 2bff96739d0639edf26448ae3d536215f968ef9e
+  retrieved: true
+- type: source_file
+  path: core_functionality/spreadsheet_reader.js
+  blob_sha: 479afb48ed9ba94b804d0847e39d55629c2e5607
+  retrieved: true
+- type: source_file
+  path: core_functionality/tracking.js
+  blob_sha: b1be2263a64461d1a4a6c740e60f2d76886a50f3
+  retrieved: true

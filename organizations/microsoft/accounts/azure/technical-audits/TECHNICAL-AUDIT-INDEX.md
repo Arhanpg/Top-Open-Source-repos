@@ -1,11 +1,11 @@
 # Technical audits — azure
 
-Updated: 2027-01-01T10:26:03+00:00
+Updated: 2027-01-01T21:52:31+00:00
 
 ## Status counts
 
-- evidence_only: 627
-- insufficient_evidence: 4
+- evidence_only: 650
+- insufficient_evidence: 5
 
 ## Repository dossiers
 
@@ -77,19 +77,43 @@ Updated: 2027-01-01T10:26:03+00:00
 | adx-mon-586116083 | evidence_only | [adx-mon-586116083.md](adx-mon-586116083.md) | [adx-mon-586116083.yaml](adx-mon-586116083.yaml) |
 | adxiotanalytics-458194255 | evidence_only | [adxiotanalytics-458194255.md](adxiotanalytics-458194255.md) | [adxiotanalytics-458194255.yaml](adxiotanalytics-458194255.yaml) |
 | aed-oobe-327101901 | evidence_only | [aed-oobe-327101901.md](aed-oobe-327101901.md) | [aed-oobe-327101901.yaml](aed-oobe-327101901.yaml) |
+| agent-app-agentic-856679713 | insufficient_evidence | [agent-app-agentic-856679713.md](agent-app-agentic-856679713.md) | [agent-app-agentic-856679713.yaml](agent-app-agentic-856679713.yaml) |
+| agent-app-ingestion-659298698 | evidence_only | [agent-app-ingestion-659298698.md](agent-app-ingestion-659298698.md) | [agent-app-ingestion-659298698.yaml](agent-app-ingestion-659298698.yaml) |
+| agent-app-mcp-980085822 | evidence_only | [agent-app-mcp-980085822.md](agent-app-mcp-980085822.md) | [agent-app-mcp-980085822.yaml](agent-app-mcp-980085822.yaml) |
+| agent-app-orchestrator-659297455 | evidence_only | [agent-app-orchestrator-659297455.md](agent-app-orchestrator-659297455.md) | [agent-app-orchestrator-659297455.yaml](agent-app-orchestrator-659297455.yaml) |
+| agent-app-ui-951274402 | evidence_only | [agent-app-ui-951274402.md](agent-app-ui-951274402.md) | [agent-app-ui-951274402.yaml](agent-app-ui-951274402.yaml) |
+| agent-innovator-lab-911089624 | evidence_only | [agent-innovator-lab-911089624.md](agent-innovator-lab-911089624.md) | [agent-innovator-lab-911089624.yaml](agent-innovator-lab-911089624.yaml) |
+| agent-landing-zone-659267694 | evidence_only | [agent-landing-zone-659267694.md](agent-landing-zone-659267694.md) | [agent-landing-zone-659267694.yaml](agent-landing-zone-659267694.yaml) |
+| agent-openai-python-banking-assistant-1092019833 | evidence_only | [agent-openai-python-banking-assistant-1092019833.md](agent-openai-python-banking-assistant-1092019833.md) | [agent-openai-python-banking-assistant-1092019833.yaml](agent-openai-python-banking-assistant-1092019833.yaml) |
 | agentbaker-239001792 | evidence_only | [agentbaker-239001792.md](agentbaker-239001792.md) | [agentbaker-239001792.yaml](agentbaker-239001792.yaml) |
+| agentic-cli-for-aks-1042303836 | evidence_only | [agentic-cli-for-aks-1042303836.md](agentic-cli-for-aks-1042303836.md) | [agentic-cli-for-aks-1042303836.yaml](agentic-cli-for-aks-1042303836.yaml) |
 | agenticaha-1126283141 | evidence_only | [agenticaha-1126283141.md](agenticaha-1126283141.md) | [agenticaha-1126283141.yaml](agenticaha-1126283141.yaml) |
+| agentops-1161883340 | evidence_only | [agentops-1161883340.md](agentops-1161883340.md) | [agentops-1161883340.yaml](agentops-1161883340.yaml) |
+| agentops-workshop-1250344532 | evidence_only | [agentops-workshop-1250344532.md](agentops-workshop-1250344532.md) | [agentops-workshop-1250344532.yaml](agentops-workshop-1250344532.yaml) |
 | agentverse-1224524691 | evidence_only | [agentverse-1224524691.md](agentverse-1224524691.md) | [agentverse-1224524691.yaml](agentverse-1224524691.yaml) |
+| agw-pep-custom-names-731071768 | evidence_only | [agw-pep-custom-names-731071768.md](agw-pep-custom-names-731071768.md) | [agw-pep-custom-names-731071768.yaml](agw-pep-custom-names-731071768.yaml) |
+| ahds-reference-architecture-656564528 | evidence_only | [ahds-reference-architecture-656564528.md](ahds-reference-architecture-656564528.md) | [ahds-reference-architecture-656564528.yaml](ahds-reference-architecture-656564528.yaml) |
+| ai-agent-service-promptflow-966566310 | evidence_only | [ai-agent-service-promptflow-966566310.md](ai-agent-service-promptflow-966566310.md) | [ai-agent-service-promptflow-966566310.yaml](ai-agent-service-promptflow-966566310.yaml) |
 | ai-benchmarking-guide-855396056 | evidence_only | [ai-benchmarking-guide-855396056.md](ai-benchmarking-guide-855396056.md) | [ai-benchmarking-guide-855396056.yaml](ai-benchmarking-guide-855396056.yaml) |
 | ai-dev-days-hackathon-1138339526 | evidence_only | [ai-dev-days-hackathon-1138339526.md](ai-dev-days-hackathon-1138339526.md) | [ai-dev-days-hackathon-1138339526.yaml](ai-dev-days-hackathon-1138339526.yaml) |
+| ai-document-processing-pipeline-989247495 | evidence_only | [ai-document-processing-pipeline-989247495.md](ai-document-processing-pipeline-989247495.md) | [ai-document-processing-pipeline-989247495.yaml](ai-document-processing-pipeline-989247495.yaml) |
+| ai-document-processor-924915319 | evidence_only | [ai-document-processor-924915319.md](ai-document-processor-924915319.md) | [ai-document-processor-924915319.yaml](ai-document-processor-924915319.yaml) |
+| ai-foundry-workshop-913594964 | evidence_only | [ai-foundry-workshop-913594964.md](ai-foundry-workshop-913594964.md) | [ai-foundry-workshop-913594964.yaml](ai-foundry-workshop-913594964.yaml) |
+| ai-hub-757336183 | evidence_only | [ai-hub-757336183.md](ai-hub-757336183.md) | [ai-hub-757336183.yaml](ai-hub-757336183.yaml) |
 | ai-iac-prompts-770708937 | evidence_only | [ai-iac-prompts-770708937.md](ai-iac-prompts-770708937.md) | [ai-iac-prompts-770708937.yaml](ai-iac-prompts-770708937.yaml) |
 | ai-in-a-box-685709378 | evidence_only | [ai-in-a-box-685709378.md](ai-in-a-box-685709378.md) | [ai-in-a-box-685709378.yaml](ai-in-a-box-685709378.yaml) |
 | ai-in-production-guide-768007797 | evidence_only | [ai-in-production-guide-768007797.md](ai-in-production-guide-768007797.md) | [ai-in-production-guide-768007797.yaml](ai-in-production-guide-768007797.yaml) |
+| ai-infrastructure-on-azure-959739319 | evidence_only | [ai-infrastructure-on-azure-959739319.md](ai-infrastructure-on-azure-959739319.md) | [ai-infrastructure-on-azure-959739319.yaml](ai-infrastructure-on-azure-959739319.yaml) |
 | ai-landing-zones-954386495 | evidence_only | [ai-landing-zones-954386495.md](ai-landing-zones-954386495.md) | [ai-landing-zones-954386495.yaml](ai-landing-zones-954386495.yaml) |
 | ai-lifecycle-compass-1218502921 | evidence_only | [ai-lifecycle-compass-1218502921.md](ai-lifecycle-compass-1218502921.md) | [ai-lifecycle-compass-1218502921.yaml](ai-lifecycle-compass-1218502921.yaml) |
 | ai-on-infra-lab-921338085 | evidence_only | [ai-on-infra-lab-921338085.md](ai-on-infra-lab-921338085.md) | [ai-on-infra-lab-921338085.yaml](ai-on-infra-lab-921338085.yaml) |
 | ai-predictivemaintenance-117167227 | evidence_only | [ai-predictivemaintenance-117167227.md](ai-predictivemaintenance-117167227.md) | [ai-predictivemaintenance-117167227.yaml](ai-predictivemaintenance-117167227.yaml) |
 | ai-security-risk-assessment-434393980 | evidence_only | [ai-security-risk-assessment-434393980.md](ai-security-risk-assessment-434393980.md) | [ai-security-risk-assessment-434393980.yaml](ai-security-risk-assessment-434393980.yaml) |
+| ai-solution-accelerators-list-533363872 | evidence_only | [ai-solution-accelerators-list-533363872.md](ai-solution-accelerators-list-533363872.md) | [ai-solution-accelerators-list-533363872.yaml](ai-solution-accelerators-list-533363872.yaml) |
+| ai-toolkit-iot-edge-110296682 | evidence_only | [ai-toolkit-iot-edge-110296682.md](ai-toolkit-iot-edge-110296682.md) | [ai-toolkit-iot-edge-110296682.yaml](ai-toolkit-iot-edge-110296682.yaml) |
+| aigateway-1307068848 | evidence_only | [aigateway-1307068848.md](aigateway-1307068848.md) | [aigateway-1307068848.yaml](aigateway-1307068848.yaml) |
+| aihub-716016480 | evidence_only | [aihub-716016480.md](aihub-716016480.md) | [aihub-716016480.yaml](aihub-716016480.yaml) |
+| aimazure-298129435 | evidence_only | [aimazure-298129435.md](aimazure-298129435.md) | [aimazure-298129435.yaml](aimazure-298129435.yaml) |
 | airflowmeethyderabaddemo2023-730060680 | evidence_only | [airflowmeethyderabaddemo2023-730060680.md](airflowmeethyderabaddemo2023-730060680.md) | [airflowmeethyderabaddemo2023-730060680.yaml](airflowmeethyderabaddemo2023-730060680.yaml) |
 | aks-108296269 | evidence_only | [aks-108296269.md](aks-108296269.md) | [aks-108296269.yaml](aks-108296269.yaml) |
 | aks-caf-solutionfactory-280221526 | evidence_only | [aks-caf-solutionfactory-280221526.md](aks-caf-solutionfactory-280221526.md) | [aks-caf-solutionfactory-280221526.yaml](aks-caf-solutionfactory-280221526.yaml) |

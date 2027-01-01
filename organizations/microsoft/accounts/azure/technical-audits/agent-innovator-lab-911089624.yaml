@@ -1,0 +1,169 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:32:33+00:00'
+evidence_fingerprint: c15f727ce3b7c65c90cf33f0640865ffa03cc6ee321236b11bbf307256354708
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/agent-innovator-lab
+  repository_id: 911089624
+  url: https://github.com/Azure/agent-innovator-lab
+  description: Agent Innovator Lab – building AI agents on Azure, covering search optimization, agent design, evaluation,
+    and RAG best practices.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-20T14:45:01Z'
+  stars: 58
+  readme_url: https://github.com/Azure/agent-innovator-lab/blob/main/README.md
+  readme_path: README.md
+  readme_sha: eb1d39cf65e8adca53b0818d492bb335d4c3eee5
+  manifest_paths:
+  - Gemfile
+  - requirements.txt
+  - 4_general_inquiry_sample/pyproject.toml
+  - 3_optimization-design-ptn/03_prompt-optimization/requirements.txt
+  - 0_basic-agent/LangGraph/my_agent/requirements.txt
+  - 2_eval-design-ptn/02_azure-evaluation-sdk/CustomRetrievalEvaluator/requirements.txt
+  source_files_inspected:
+  - 3_optimization-design-ptn/04_memory-management/src/faiss.py
+  - 0_basic-agent/LangGraph/my_agent/agent.py
+  repository_tree:
+    status: captured
+    sha: e186871ed297f05de061399189c498ab39604849
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Agent Innovator Lab is designed to provide a structured learning experience for AI agent development
+    by leveraging Microsoft Azure's core services (Data & AI, App, and Infra). Each lab focuses on a specific topic,
+    covering areas such as search algorithm optimization, agentic design patterns, and evaluation frameworks. Through
+    this hands-on workshop, participants will gain practical experience in building, optimizing, and evaluating
+    Azure-based AI agents, ultimately driving innovation and enhancing real-world AI system deployment. This repository
+    includes RAG best practices, along with tools and techniques for innovating current architecture.
+  why_used: Agent Innovator Lab – building AI agents on Azure, covering search optimization, agent design, evaluation,
+    and RAG best practices.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - HTML
+    - Python
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies:
+    - agent-framework
+    - agent-framework-azure-ai
+    - agent-framework-core
+    - asyncio
+    - autogenstudio
+    - azure-ai-agents
+    - azure-ai-evaluation
+    - azure-ai-inference
+    - azure-ai-ml
+    - azure-ai-projects
+    - azure-identity
+    - azure-monitor-opentelemetry
+    - azure-search-documents
+    - beautifulsoup4
+    - bs4
+    - datasets
+    - httpx
+    - ipywidgets
+    - langchain-experimental
+    - langchain-openai
+    - langchain_anthropic
+    - langchain_community
+    - langchain_openai
+    - langgraph
+    - llama-index
+    - llama-index-core
+    - matplotlib
+    - nbimporter
+    - nest-asyncio
+    - nltk
+    - openai
+    - pandas
+    - promptflow-devkit
+    - pyarrow
+    - python-dotenv
+    - pyyaml
+    - requests
+    - scrapy
+    - semantic-kernel
+    - tavily-python
+    - tenacity
+    - tiktoken
+    build_and_package_tools:
+    - Bundler manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: 3_optimization-design-ptn/04_memory-management/src/__iniit__.py,
+    3_optimization-design-ptn/04_memory-management/src/faiss.py, 0_basic-agent/LangGraph/my_agent/__init__.py, 0_basic-agent/LangGraph/my_agent/agent.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/agent-innovator-lab/blob/main/README.md
+  path: README.md
+  blob_sha: eb1d39cf65e8adca53b0818d492bb335d4c3eee5
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: 11066c1912429935534d0ebda4c1e4772089fabe
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 3b998a1a57a5b9feb87f622fb04f05abab3bebec
+  retrieved: true
+- type: manifest
+  path: 4_general_inquiry_sample/pyproject.toml
+  blob_sha: 8a9572e19fada928810d5fe234fb19672190d343
+  retrieved: true
+- type: manifest
+  path: 3_optimization-design-ptn/03_prompt-optimization/requirements.txt
+  blob_sha: 9df7d40ed195d67b9a8679f5e8ecafed7d703ea6
+  retrieved: true
+- type: manifest
+  path: 0_basic-agent/LangGraph/my_agent/requirements.txt
+  blob_sha: 6ee8229016cc69299b3116cc5d9b01a470166e6d
+  retrieved: true
+- type: manifest
+  path: 2_eval-design-ptn/02_azure-evaluation-sdk/CustomRetrievalEvaluator/requirements.txt
+  blob_sha: 182607af40740154325ca15658b2c860082ff202
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 14766294
+    HTML: 345954
+    Python: 198175
+    Ruby: 1317
+- type: Git tree
+  status: captured
+  sha: e186871ed297f05de061399189c498ab39604849
+  truncated: false
+- type: source_file
+  path: 3_optimization-design-ptn/04_memory-management/src/__iniit__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: 3_optimization-design-ptn/04_memory-management/src/faiss.py
+  blob_sha: cc2a93bc8d5f96e2abd722cb6f25123d3eb654be
+  retrieved: true
+- type: source_file
+  path: 0_basic-agent/LangGraph/my_agent/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: 0_basic-agent/LangGraph/my_agent/agent.py
+  blob_sha: 0fd22a93761f2730018cbed3d68de9389d2e4d1c
+  retrieved: true

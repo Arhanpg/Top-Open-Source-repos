@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2027-01-01T10:26:06+00:00
+Updated: 2027-01-01T21:52:39+00:00
 
 ## Status counts
 
-- evidence_only: 629
+- evidence_only: 654
 - insufficient_evidence: 6
 
 ## Repository dossiers
@@ -630,8 +630,33 @@ Updated: 2027-01-01T10:26:06+00:00
 | endpoints-framework-maven-plugin-69406496 | evidence_only | [endpoints-framework-maven-plugin-69406496.md](endpoints-framework-maven-plugin-69406496.md) | [endpoints-framework-maven-plugin-69406496.yaml](endpoints-framework-maven-plugin-69406496.yaml) |
 | endpoints-grpcrest-python-127254556 | evidence_only | [endpoints-grpcrest-python-127254556.md](endpoints-grpcrest-python-127254556.md) | [endpoints-grpcrest-python-127254556.yaml](endpoints-grpcrest-python-127254556.yaml) |
 | endpoints-proto-datastore-9479136 | evidence_only | [endpoints-proto-datastore-9479136.md](endpoints-proto-datastore-9479136.md) | [endpoints-proto-datastore-9479136.yaml](endpoints-proto-datastore-9479136.yaml) |
+| endpoints-quickstart-90290343 | evidence_only | [endpoints-quickstart-90290343.md](endpoints-quickstart-90290343.md) | [endpoints-quickstart-90290343.yaml](endpoints-quickstart-90290343.yaml) |
+| endpoints-samples-57920352 | evidence_only | [endpoints-samples-57920352.md](endpoints-samples-57920352.md) | [endpoints-samples-57920352.yaml](endpoints-samples-57920352.yaml) |
+| enterprise-gcve-foundation-747626907 | evidence_only | [enterprise-gcve-foundation-747626907.md](enterprise-gcve-foundation-747626907.md) | [enterprise-gcve-foundation-747626907.yaml](enterprise-gcve-foundation-747626907.yaml) |
+| enterprise-knowledge-solution-823236166 | evidence_only | [enterprise-knowledge-solution-823236166.md](enterprise-knowledge-solution-823236166.md) | [enterprise-knowledge-solution-823236166.yaml](enterprise-knowledge-solution-823236166.yaml) |
+| enterprise-linux-stig-builder-701411838 | evidence_only | [enterprise-linux-stig-builder-701411838.md](enterprise-linux-stig-builder-701411838.md) | [enterprise-linux-stig-builder-701411838.yaml](enterprise-linux-stig-builder-701411838.yaml) |
+| envoy-processor-examples-453221423 | evidence_only | [envoy-processor-examples-453221423.md](envoy-processor-examples-453221423.md) | [envoy-processor-examples-453221423.yaml](envoy-processor-examples-453221423.yaml) |
+| eos-block-producer-402256061 | evidence_only | [eos-block-producer-402256061.md](eos-block-producer-402256061.md) | [eos-block-producer-402256061.yaml](eos-block-producer-402256061.yaml) |
+| err-stackdriver-67247414 | evidence_only | [err-stackdriver-67247414.md](err-stackdriver-67247414.md) | [err-stackdriver-67247414.yaml](err-stackdriver-67247414.yaml) |
+| esp-v2-225969992 | evidence_only | [esp-v2-225969992.md](esp-v2-225969992.md) | [esp-v2-225969992.yaml](esp-v2-225969992.yaml) |
+| essai-889098973 | evidence_only | [essai-889098973.md](essai-889098973.md) | [essai-889098973.yaml](essai-889098973.yaml) |
+| etcd-docker-202312552 | evidence_only | [etcd-docker-202312552.md](etcd-docker-202312552.md) | [etcd-docker-202312552.yaml](etcd-docker-202312552.yaml) |
+| evalbench-804976804 | evidence_only | [evalbench-804976804.md](evalbench-804976804.md) | [evalbench-804976804.yaml](evalbench-804976804.yaml) |
+| evaluating-cost-and-performance-of-bigquery-workloads-654498313 | evidence_only | [evaluating-cost-and-performance-of-bigquery-workloads-654498313.md](evaluating-cost-and-performance-of-bigquery-workloads-654498313.md) | [evaluating-cost-and-performance-of-bigquery-workloads-654498313.yaml](evaluating-cost-and-performance-of-bigquery-workloads-654498313.yaml) |
+| eventarc-samples-358138151 | evidence_only | [eventarc-samples-358138151.md](eventarc-samples-358138151.md) | [eventarc-samples-358138151.yaml](eventarc-samples-358138151.yaml) |
+| eventarc-web-feed-567846831 | evidence_only | [eventarc-web-feed-567846831.md](eventarc-web-feed-567846831.md) | [eventarc-web-feed-567846831.yaml](eventarc-web-feed-567846831.yaml) |
+| explainable-ai-sdk-268872911 | evidence_only | [explainable-ai-sdk-268872911.md](explainable-ai-sdk-268872911.md) | [explainable-ai-sdk-268872911.yaml](explainable-ai-sdk-268872911.yaml) |
+| express-oauth2-handlers-175461511 | evidence_only | [express-oauth2-handlers-175461511.md](express-oauth2-handlers-175461511.md) | [express-oauth2-handlers-175461511.yaml](express-oauth2-handlers-175461511.yaml) |
+| extproc-icap-1452448196 | evidence_only | [extproc-icap-1452448196.md](extproc-icap-1452448196.md) | [extproc-icap-1452448196.yaml](extproc-icap-1452448196.yaml) |
 | ez-wsi-dicomweb-607867551 | evidence_only | [ez-wsi-dicomweb-607867551.md](ez-wsi-dicomweb-607867551.md) | [ez-wsi-dicomweb-607867551.yaml](ez-wsi-dicomweb-607867551.yaml) |
+| ezcx-547453403 | evidence_only | [ezcx-547453403.md](ezcx-547453403.md) | [ezcx-547453403.yaml](ezcx-547453403.yaml) |
+| ezytf-833486050 | evidence_only | [ezytf-833486050.md](ezytf-833486050.md) | [ezytf-833486050.yaml](ezytf-833486050.yaml) |
+| fda-mystudies-229289804 | evidence_only | [fda-mystudies-229289804.md](fda-mystudies-229289804.md) | [fda-mystudies-229289804.yaml](fda-mystudies-229289804.yaml) |
+| fda-mystudies-flutter-412115560 | evidence_only | [fda-mystudies-flutter-412115560.md](fda-mystudies-flutter-412115560.md) | [fda-mystudies-flutter-412115560.yaml](fda-mystudies-flutter-412115560.yaml) |
+| federated-learning-447134645 | evidence_only | [federated-learning-447134645.md](federated-learning-447134645.md) | [federated-learning-447134645.yaml](federated-learning-447134645.yaml) |
+| field-solutions-arch-building-blocks-860042877 | evidence_only | [field-solutions-arch-building-blocks-860042877.md](field-solutions-arch-building-blocks-860042877.md) | [field-solutions-arch-building-blocks-860042877.yaml](field-solutions-arch-building-blocks-860042877.yaml) |
 | filestore-snapshot-scheduler-527922435 | evidence_only | [filestore-snapshot-scheduler-527922435.md](filestore-snapshot-scheduler-527922435.md) | [filestore-snapshot-scheduler-527922435.yaml](filestore-snapshot-scheduler-527922435.yaml) |
+| firebase-android-client-57232745 | evidence_only | [firebase-android-client-57232745.md](firebase-android-client-57232745.md) | [firebase-android-client-57232745.yaml](firebase-android-client-57232745.yaml) |
 | github-557646489 | insufficient_evidence | [github-557646489.md](github-557646489.md) | [github-557646489.yaml](github-557646489.yaml) |
 | iot-icebreaker-61675003 | evidence_only | [iot-icebreaker-61675003.md](iot-icebreaker-61675003.md) | [iot-icebreaker-61675003.yaml](iot-icebreaker-61675003.yaml) |
 | kbatch-219865624 | evidence_only | [kbatch-219865624.md](kbatch-219865624.md) | [kbatch-219865624.yaml](kbatch-219865624.yaml) |

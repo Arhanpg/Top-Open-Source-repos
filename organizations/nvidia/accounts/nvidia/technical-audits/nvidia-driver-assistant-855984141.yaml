@@ -1,0 +1,75 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:44:24+00:00'
+evidence_fingerprint: 6a18f094b064026666e3a2e79678724324ac1a6cd7cf0098f05c6f0617628a15
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nvidia-driver-assistant
+  repository_id: 855984141
+  url: https://github.com/NVIDIA/nvidia-driver-assistant
+  description: A tool to help users deciding on which NVIDIA graphics driver to install, based on the detected system's
+    hardware.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-20T07:42:24Z'
+  stars: 4
+  readme_url: https://github.com/NVIDIA/nvidia-driver-assistant/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8780d7746bc4b3ff12678a7d7027930ba7f9b782
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - setup.py
+  repository_tree:
+    status: captured
+    sha: bf70223d939399a673bd7e22a62329e7d745a096
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This piece of software is meant to help users deciding on which NVIDIA graphics driver to install, based
+    on the detected system's hardware.
+  why_used: A tool to help users deciding on which NVIDIA graphics driver to install, based on the detected system's
+    hardware.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: setup.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nvidia-driver-assistant/blob/main/README.md
+  path: README.md
+  blob_sha: 8780d7746bc4b3ff12678a7d7027930ba7f9b782
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 752c846f4073378d15312cc4cbcde04ad49d8e16
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 64189
+- type: Git tree
+  status: captured
+  sha: bf70223d939399a673bd7e22a62329e7d745a096
+  truncated: false
+- type: source_file
+  path: setup.py
+  blob_sha: 752c846f4073378d15312cc4cbcde04ad49d8e16
+  retrieved: true

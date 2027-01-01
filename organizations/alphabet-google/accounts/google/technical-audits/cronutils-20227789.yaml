@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:26:04+00:00'
+evidence_fingerprint: 9ecde2581a8c3642e641766f107a3995c16d16a3d2e2ddd1efc712f1fb733cd3
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/cronutils
+  repository_id: 20227789
+  url: https://github.com/google/cronutils
+  description: utilities to assist running periodic batch processing jobs
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-04-05T13:31:53Z'
+  stars: 118
+  readme_url: https://github.com/google/cronutils/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2f545f0947c71465e278dbd374543ba9b8a70835
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - regtest.sh
+  - runalarm.c
+  - runlock.c
+  - runstat.c
+  repository_tree:
+    status: captured
+    sha: 23fa72b271d131d0dda3f9fcb5149d434a9d0e07
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: cronutils - utilities to assist running batch processing jobs =============================================================
+  why_used: utilities to assist running periodic batch processing jobs
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Roff
+    - Shell
+    - Makefile
+    - Starlark
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: regtest.sh, runalarm.c,
+    runlock.c, runstat.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/cronutils/blob/main/README.md
+  path: README.md
+  blob_sha: 2f545f0947c71465e278dbd374543ba9b8a70835
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 381fd3aa958c5636ff2335ee0c3c16a416bbb803
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 24219
+    Roff: 3829
+    Shell: 2779
+    Makefile: 2038
+    Starlark: 1245
+- type: Git tree
+  status: captured
+  sha: 23fa72b271d131d0dda3f9fcb5149d434a9d0e07
+  truncated: false
+- type: source_file
+  path: regtest.sh
+  blob_sha: fb5a29226d189d97b7da36a3d7875be9a2303f9e
+  retrieved: true
+- type: source_file
+  path: runalarm.c
+  blob_sha: 95a40acacea274d6d705c4bf48c0983a0151c42e
+  retrieved: true
+- type: source_file
+  path: runlock.c
+  blob_sha: 75ac08fb41b66ee1e94eacdebc458234213093a4
+  retrieved: true
+- type: source_file
+  path: runstat.c
+  blob_sha: fd0465ef9e9d6fe19de0a051a2bd6524df98c700
+  retrieved: true

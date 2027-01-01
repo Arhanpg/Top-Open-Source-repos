@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:26:12+00:00'
+evidence_fingerprint: e37506afed417f1e9010bd1774e3fe065d785dc166f96fb04196d45253416d77
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/endpoints-quickstart
+  repository_id: 90290343
+  url: https://github.com/GoogleCloudPlatform/endpoints-quickstart
+  description: Cloud Endpoints Quickstart Scripts
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-02-08T04:55:57Z'
+  stars: 75
+  readme_url: https://github.com/GoogleCloudPlatform/endpoints-quickstart/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 994a1f2f2dbddb187fbd531d7cb10294d970b90e
+  manifest_paths:
+  - app/requirements.txt
+  source_files_inspected:
+  - app/main.py
+  - app/airports.py
+  - scripts/delete_project.sh
+  - scripts/deploy_api.sh
+  repository_tree:
+    status: captured
+    sha: 85121fbb7c44c125ae20d38e4d58e390458520c9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: These scripts help you get started with Google Cloud Endpoints quickly and easily. They are designed
+    for use with the [Endpoints Quickstart Guide](https://cloud.google.com/endpoints/docs/quickstart-endpoints).
+  why_used: Cloud Endpoints Quickstart Scripts
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - flask
+    - gunicorn
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/main.py, app/airports.py,
+    scripts/delete_project.sh, scripts/deploy_api.sh'
+  setup_and_usage:
+  - 'Cloud Endpoints Quickstart Scripts: These scripts help you get started with Google Cloud Endpoints'
+  - 'Cloud Endpoints Quickstart Scripts: quickly and easily. They are designed for use with the'
+  - 'Cloud Endpoints Quickstart Scripts: Quickstart Guide](https://cloud.google.com/endpoints/docs/quickstart-endpoints).'
+  - 'Cloud Endpoints Quickstart Scripts: The included API lets you query the name of an airport from its'
+  - 'Cloud Endpoints Quickstart Scripts: three-letter IATA code.'
+  - 'Cloud Endpoints Quickstart Scripts: *This is an example application, not an official Google product.*'
+  - 'Usage: ./deploy_api.sh; : Deploy the API.'
+  - 'Usage: ./deploy_app.sh; : Deploy the backend app.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/endpoints-quickstart/blob/master/README.md
+  path: README.md
+  blob_sha: 994a1f2f2dbddb187fbd531d7cb10294d970b90e
+  retrieved: true
+- type: manifest
+  path: app/requirements.txt
+  blob_sha: e4a286caa7761048a246fb14590d5d9728216ee2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 16001
+    Python: 2625
+- type: Git tree
+  status: captured
+  sha: 85121fbb7c44c125ae20d38e4d58e390458520c9
+  truncated: false
+- type: source_file
+  path: app/main.py
+  blob_sha: 86c7081515f4f056a249be5e09142458191fa42b
+  retrieved: true
+- type: source_file
+  path: app/airports.py
+  blob_sha: c7cf6f199ae1b0600c40a236ed46fd8f5b5b2563
+  retrieved: true
+- type: source_file
+  path: scripts/delete_project.sh
+  blob_sha: 1ba910f0604eb8de9b09d687db7c8b02d37b40df
+  retrieved: true
+- type: source_file
+  path: scripts/deploy_api.sh
+  blob_sha: c3ca52e0d3f49037bf0af9d5714e64a7b799b5c8
+  retrieved: true

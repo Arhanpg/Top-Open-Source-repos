@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:35:20+00:00'
+evidence_fingerprint: 9cec70432246766d6e149cdb5fefbb34ddde58e605a69a66a4785cb8bb9ea440
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/opsworks-cookbooks
+  repository_id: 8270619
+  url: https://github.com/aws/opsworks-cookbooks
+  description: Chef Cookbooks for the AWS OpsWorks Service
+  default_branch: release-chef-11.10
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-10T09:16:55Z'
+  stars: 1039
+  readme_url: https://github.com/aws/opsworks-cookbooks/blob/release-chef-11.10/README.md
+  readme_path: README.md
+  readme_sha: 5ad35f84068ec1b7f7ccfd58e44518524ae263d9
+  manifest_paths:
+  - Gemfile
+  source_files_inspected:
+  - agent_version/attributes/customize.rb
+  - agent_version/attributes/default.rb
+  - agent_version/metadata.rb
+  - agent_version/recipes/default.rb
+  repository_tree:
+    status: captured
+    sha: 86fadecb9d937ba9436d79bea4aefddec0550e5d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: opsworks-cookbooks ==================
+  why_used: Chef Cookbooks for the AWS OpsWorks Service
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    - HTML
+    - Shell
+    - Perl
+    - Python
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: agent_version/attributes/customize.rb,
+    agent_version/attributes/default.rb, agent_version/metadata.rb, agent_version/recipes/default.rb'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/opsworks-cookbooks/blob/release-chef-11.10/README.md
+  path: README.md
+  blob_sha: 5ad35f84068ec1b7f7ccfd58e44518524ae263d9
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: 6a92ed0686d3747dc8df375c4cdb91e72b36c2dd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 472919
+    HTML: 156120
+    Shell: 11445
+    Perl: 8443
+    Python: 4550
+    JavaScript: 406
+- type: Git tree
+  status: captured
+  sha: 86fadecb9d937ba9436d79bea4aefddec0550e5d
+  truncated: false
+- type: source_file
+  path: agent_version/attributes/customize.rb
+  blob_sha: a61868d70a66c1b1702c98107567bc1f4655552f
+  retrieved: true
+- type: source_file
+  path: agent_version/attributes/default.rb
+  blob_sha: fe2d24fd176c25258a79ab0bfadbfa7938cef502
+  retrieved: true
+- type: source_file
+  path: agent_version/metadata.rb
+  blob_sha: c78efe2f15e5aea2c587b3922fbe41432747d99a
+  retrieved: true
+- type: source_file
+  path: agent_version/recipes/default.rb
+  blob_sha: 5e9e6077f2e5eea8810198e6f320e5f653a2e31c
+  retrieved: true

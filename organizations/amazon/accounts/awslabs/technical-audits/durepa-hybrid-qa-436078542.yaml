@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:26:36+00:00'
+evidence_fingerprint: f15a5e53c3f6e8e3d79699d7e0022fa5f4e5d22f975eeae1a7ed051941d3747c
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/durepa-hybrid-qa
+  repository_id: 436078542
+  url: https://github.com/awslabs/durepa-hybrid-qa
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-03-22T07:15:19Z'
+  stars: 12
+  readme_url: https://github.com/awslabs/durepa-hybrid-qa/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 39a2f1f466c9fa338a093f236b800e180696c5ea
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - src/run_fusion_in_decoder.py
+  - src/utils.py
+  - src/utils_data.py
+  - src/utils_fusion_in_decoder.py
+  repository_tree:
+    status: captured
+    sha: 8a262a554f959409c2a76872f770f744438f86e6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Code and model from our ACL 2021 paper.
+  why_used: Code and model from our ACL 2021 paper.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - jsonlines
+    - omegaconf
+    - pytorch-lightning
+    - transformers
+    - wandb
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/run_fusion_in_decoder.py,
+    src/utils.py, src/utils_data.py, src/utils_fusion_in_decoder.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/durepa-hybrid-qa/blob/main/README.md
+  path: README.md
+  blob_sha: 39a2f1f466c9fa338a093f236b800e180696c5ea
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: e72c05b3c81707a97d635e42b924de0a336c46f3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 133592
+- type: Git tree
+  status: captured
+  sha: 8a262a554f959409c2a76872f770f744438f86e6
+  truncated: false
+- type: source_file
+  path: src/run_fusion_in_decoder.py
+  blob_sha: f00a4095ec66faf4f8c794ebc3102fdb5c1e3c52
+  retrieved: true
+- type: source_file
+  path: src/utils.py
+  blob_sha: a375d823ed516976990a977935f2c5693df3e51f
+  retrieved: true
+- type: source_file
+  path: src/utils_data.py
+  blob_sha: 1e240dfcb717af201b65d69ce276e2b2cee803b8
+  retrieved: true
+- type: source_file
+  path: src/utils_fusion_in_decoder.py
+  blob_sha: 85c4684229270e5bf34cd5dd9fcf9b2a5dc44816
+  retrieved: true

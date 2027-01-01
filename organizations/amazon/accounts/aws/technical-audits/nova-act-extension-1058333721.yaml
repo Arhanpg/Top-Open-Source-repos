@@ -1,0 +1,172 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:28:40+00:00'
+evidence_fingerprint: 439f4060e6d31efb0ddd7f491613694a13f04aa15b423a224e94197262b81ddf
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/nova-act-extension
+  repository_id: 1058333721
+  url: https://github.com/aws/nova-act-extension
+  description: Amazon Nova Act is an AWS service for building and deploying highly reliable AI agents that automate
+    UI-based workflows at scale.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-29T16:48:15Z'
+  stars: 65
+  readme_url: https://github.com/aws/nova-act-extension/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6f3e1ed1f367133cb0162f7da22905fc5ce45a1a
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/components/index.ts
+  - src/core/commands/index.ts
+  - src/core/integration/index.ts
+  - src/chatTemplate/novaActV1.ts
+  repository_tree:
+    status: captured
+    sha: 652d2f38e1064a7dcab0afb2f7b50cb863d5e1e3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon Nova Act is available as an AWS service to build and manage fleets of reliable AI agents for automating
+    production UI workflows at scale. Nova Act completes repetitive UI workflows in the browser and escalates to
+    a human supervisor when appropriate. You can define workflows by combining the flexibility of natural language
+    with Python code. Start by exploring in the web playground at nova.amazon.com/act, develop and debug in your
+    IDE, deploy to AWS, and monitor your workflows in the AWS Console, all in just a few steps.
+  why_used: Amazon Nova Act is an AWS service for building and deploying highly reliable AI agents that automate
+    UI-based workflows at scale.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - CSS
+    - Python
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-sts'
+    - '@aws-sdk/credential-providers'
+    - '@eslint/js'
+    - '@monaco-editor/loader'
+    - '@pmmmwh/react-refresh-webpack-plugin'
+    - '@trivago/prettier-plugin-sort-imports'
+    - '@types/lodash'
+    - '@types/mocha'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/sinon'
+    - '@types/vscode'
+    - '@types/vscode-webview'
+    - '@types/which'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@vscode/test-cli'
+    - '@vscode/test-electron'
+    - '@vscode/vsce'
+    - bufferutil
+    - css-loader
+    - eslint
+    - eslint-config-prettier
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - eslint-plugin-prettier
+    - eslint-plugin-promise
+    - eslint-plugin-sonarjs
+    - eslint-plugin-sort-keys-fix
+    - eslint-plugin-unicorn
+    - eslint-plugin-unused-imports
+    - glob
+    - globals
+    - husky
+    - lint-staged
+    - lodash
+    - mocha
+    - monaco-editor
+    - nyc
+    - prettier
+    - react
+    - react-dom
+    - react-refresh
+    - react-refresh-typescript
+    - sinon
+    - style-loader
+    - ts-loader
+    - typescript
+    - utf-8-validate
+    - webpack
+    - webpack-cli
+    - webpack-dev-server
+    - which
+    - ws
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/components/index.ts,
+    src/core/commands/index.ts, src/core/integration/index.ts, src/chatTemplate/novaActV1.ts'
+  setup_and_usage:
+  - 'Installation: Install the extension and open the welcome page for an interactive walkthrough. You can also
+    run Nova Act: Start Walkthrough from the Command Palette (Cmd+Shift+P / Ctrl+Shift+P) anytime.'
+  - 'Installation: The extension auto-detects Python 3.10+. If needed, manually configure your Python interpreter
+    through your IDE''s settings. See Setting Python Interpreter for details.'
+  - 'UV Python Installation Issues: If you installed Python using uv (a fast Python package installer), you may
+    encounter virtual environment creation errors during Nova Act setup.'
+  - 'UV Python Installation Issues: - Error message: Command ''[.../.nova-act-env/bin/python'', ''-m'', ''ensurepip'',
+    ...]'' returned non-zero exit status 1'
+  - 'UV Python Installation Issues: - Fresh installation fails during "Creating virtual environment" step'
+  - 'UV Python Installation Issues: UV-installed Python distributions are optimized for UV''s workflow and may lack
+    the ensurepip module required for standard Python virtual environment creation.'
+  - 'UV Python Installation Issues: The Nova Act extension currently requires Python installed via Homebrew, system
+    package managers, or python.org installers. UV-installed Python is not yet supported.'
+  - 'UV Python Installation Issues: **Recommended Solutions:**'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/nova-act-extension/blob/main/README.md
+  path: README.md
+  blob_sha: 6f3e1ed1f367133cb0162f7da22905fc5ce45a1a
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 9ee41684eb0e829872d3fce3ba7a945941c210a6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 723958
+    CSS: 89498
+    Python: 11126
+    JavaScript: 7303
+    Shell: 411
+- type: Git tree
+  status: captured
+  sha: 652d2f38e1064a7dcab0afb2f7b50cb863d5e1e3
+  truncated: false
+- type: source_file
+  path: src/components/index.ts
+  blob_sha: a99a08bc191f83d03834d63a329c20e9a26ebb6d
+  retrieved: true
+- type: source_file
+  path: src/core/commands/index.ts
+  blob_sha: 05f1a4c9c010e6f6fe84a1f8aed454a09c2e72ae
+  retrieved: true
+- type: source_file
+  path: src/core/integration/index.ts
+  blob_sha: e78e78715d2c89bfbc75b5902f37608d4389e7d3
+  retrieved: true
+- type: source_file
+  path: src/chatTemplate/novaActV1.ts
+  blob_sha: fce7c1b454a7b73ee7d1e26f14557d21d0543b97
+  retrieved: true

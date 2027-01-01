@@ -1,0 +1,139 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:42:40+00:00'
+evidence_fingerprint: 722de0ce6041f67427dbbe2053b2a0c53c9da21364786f5020e6eb942d287345
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/porting-advisor-for-graviton
+  repository_id: 588337096
+  url: https://github.com/aws/porting-advisor-for-graviton
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-11-11T18:16:32Z'
+  stars: 215
+  readme_url: https://github.com/aws/porting-advisor-for-graviton/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 362bfc15d35dcfb39da5863874abe4db5b5183cb
+  manifest_paths:
+  - Dockerfile
+  - requirements.txt
+  - src/advisor/tools/graviton-ready-java/pom.xml
+  source_files_inspected:
+  - src/advisor/main.py
+  - sample-projects/go-samples/compatible/main.go
+  - sample-projects/go-samples/incompatible/main.go
+  - sample-projects/java-samples/main.java
+  repository_tree:
+    status: captured
+    sha: 6aa8eef57082d598b41dd6c4548703baf0f48097
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Porting Advisor for Graviton =============================
+  why_used: Porting Advisor for Graviton =============================
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Java
+    - HTML
+    - Shell
+    - PowerShell
+    - Dockerfile
+    - Go
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies:
+    - GravitonReadyAssessor
+    - Jinja2
+    - MarkupSafe
+    - XlsxWriter
+    - altgraph
+    - annotations
+    - jackson-databind
+    - junit
+    - lombok
+    - maven-clean-plugin
+    - maven-compiler-plugin
+    - maven-deploy-plugin
+    - maven-install-plugin
+    - maven-jar-plugin
+    - maven-project-info-reports-plugin
+    - maven-resources-plugin
+    - maven-shade-plugin
+    - maven-site-plugin
+    - maven-surefire-plugin
+    - org.osgi.framework
+    - packaging
+    - picocli
+    - progressbar33
+    - pyparsing
+    build_and_package_tools:
+    - Docker build configuration
+    - Maven project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/advisor/main.py,
+    sample-projects/go-samples/compatible/main.go, sample-projects/go-samples/incompatible/main.go, sample-projects/java-samples/main.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/porting-advisor-for-graviton/blob/main/README.md
+  path: README.md
+  blob_sha: 362bfc15d35dcfb39da5863874abe4db5b5183cb
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 579eb8af284fd845f9bcb00df60ca3375c4cdfd3
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 98a5b6e94cf31dfedca5278c1e9a8a0d9544f6c2
+  retrieved: true
+- type: manifest
+  path: src/advisor/tools/graviton-ready-java/pom.xml
+  blob_sha: 6e38adbe164d8907c8fc7690ceecfe4850e97bbd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 298669
+    Java: 27105
+    HTML: 20795
+    Shell: 13174
+    PowerShell: 9622
+    Dockerfile: 764
+    Go: 215
+    Ruby: 19
+- type: Git tree
+  status: captured
+  sha: 6aa8eef57082d598b41dd6c4548703baf0f48097
+  truncated: false
+- type: source_file
+  path: src/advisor/main.py
+  blob_sha: ebb77e407e90ffabd89c0259c6edcb5b759d2516
+  retrieved: true
+- type: source_file
+  path: sample-projects/go-samples/compatible/main.go
+  blob_sha: cb68d9f2847964f1768e301a23df374a3a60c933
+  retrieved: true
+- type: source_file
+  path: sample-projects/go-samples/incompatible/main.go
+  blob_sha: d0266eebc18b87160901165e86b42097c0749bb3
+  retrieved: true
+- type: source_file
+  path: sample-projects/java-samples/main.java
+  blob_sha: 402c3bf5b6d4e4525b1330b0f83f48b8e46b885a
+  retrieved: true

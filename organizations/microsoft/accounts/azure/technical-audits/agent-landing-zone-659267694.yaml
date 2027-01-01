@@ -1,0 +1,146 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:33:37+00:00'
+evidence_fingerprint: fe8424983573571516e04b4d467d504bfdeaf03b6266f91feb17eb1d6a8295df
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/agent-landing-zone
+  repository_id: 659267694
+  url: https://github.com/Azure/agent-landing-zone
+  description: Enterprise-grade landing zone for AI agent applications on Azure. Deploy the secure infrastructure,
+    the agent app, or both — built on Microsoft Foundry and Microsoft Agent Framework, with Zero-Trust networking,
+    observability and IaC.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-26T21:47:47Z'
+  stars: 1205
+  readme_url: https://github.com/Azure/agent-landing-zone/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a8255a274588b4592606ccfe7cce0821e49e4c39
+  manifest_paths:
+  - config/requirements.txt
+  - util/requirements.txt
+  - .github/scripts/requirements.txt
+  - config/aifoundry/setup.py
+  - config/containerapps/setup.py
+  - config/continuity/setup.py
+  source_files_inspected:
+  - samples/custom-app/containerapp/src/app.py
+  - samples/custom-app/hosted/src/main.py
+  - config/appdefinition/__main__.py
+  - .github/scripts/issue-triage-label.py
+  repository_tree:
+    status: captured
+    sha: db7f4a5698db84569320d1b30908f1d80ce79f72
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'page_type: sample languages: products: urlFragment: agent-landing-zone name: Agent Landing Zone description:
+    Secure, enterprise-ready landing zone for deploying AI agent applications on Microsoft Foundry, with optional
+    network isolation and IaC-first deployment. -->'
+  why_used: Enterprise-grade landing zone for AI agent applications on Azure. Deploy the secure infrastructure,
+    the agent app, or both — built on Microsoft Foundry and Microsoft Agent Framework, with Zero-Trust networking,
+    observability and IaC.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - PowerShell
+    - HCL
+    - Bicep
+    - Shell
+    - Jinja
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - azure-ai-projects
+    - azure-appconfiguration
+    - azure-identity
+    - azure-keyvault-secrets
+    - azure-mgmt-appcontainers
+    - azure-mgmt-cognitiveservices
+    - azure-mgmt-cosmosdb
+    - azure-mgmt-resource
+    - click
+    - jinja2
+    - jsonschema
+    - psycopg
+    - python-hcl2
+    - requests
+    - tabulate
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: samples/custom-app/containerapp/src/app.py,
+    samples/custom-app/hosted/src/main.py, config/appdefinition/__main__.py, .github/scripts/issue-triage-label.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/agent-landing-zone/blob/main/README.md
+  path: README.md
+  blob_sha: a8255a274588b4592606ccfe7cce0821e49e4c39
+  retrieved: true
+- type: manifest
+  path: config/requirements.txt
+  blob_sha: fe246eb57a13afc5736f4a1bc5d4376fe5bb80d9
+  retrieved: true
+- type: manifest
+  path: util/requirements.txt
+  blob_sha: 247a05e664896e2c1df53aa69ed1b0e7c9a97366
+  retrieved: true
+- type: manifest
+  path: .github/scripts/requirements.txt
+  blob_sha: f62ce0c56db2b5d134cff98f7fb1625023cd2874
+  retrieved: true
+- type: manifest
+  path: config/aifoundry/setup.py
+  blob_sha: 9064da4628118d8b09ce8f8be3c11d1dc53f4c30
+  retrieved: true
+- type: manifest
+  path: config/containerapps/setup.py
+  blob_sha: 3bff66b6a059686f14eb6c0533e3be0e748427db
+  retrieved: true
+- type: manifest
+  path: config/continuity/setup.py
+  blob_sha: 2693c096513ec6a4483071b323e26e52df2820fb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 2291238
+    PowerShell: 1032791
+    HCL: 644149
+    Bicep: 501094
+    Shell: 103387
+    Jinja: 36694
+- type: Git tree
+  status: captured
+  sha: db7f4a5698db84569320d1b30908f1d80ce79f72
+  truncated: false
+- type: source_file
+  path: samples/custom-app/containerapp/src/app.py
+  blob_sha: 2095bd18eeb30ebac3d28b06b1df92c4fc1b9717
+  retrieved: true
+- type: source_file
+  path: samples/custom-app/hosted/src/main.py
+  blob_sha: 208513b141c62863888eecda67d56eea37608dba
+  retrieved: true
+- type: source_file
+  path: config/appdefinition/__main__.py
+  blob_sha: df7a21207d26b539d563f09eb9eb9ecf46e2c4d8
+  retrieved: true
+- type: source_file
+  path: .github/scripts/issue-triage-label.py
+  blob_sha: 05f89c14869c35a8e909b409fde793227c43b08f
+  retrieved: true

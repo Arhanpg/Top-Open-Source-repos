@@ -1,0 +1,170 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:39:40+00:00'
+evidence_fingerprint: 61a85a77494eee298546dd1d156c269c4dbc87c01391ae454b553bbbac988d95
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-gamelift-testing-toolkit
+  repository_id: 497887348
+  url: https://github.com/aws-samples/amazon-gamelift-testing-toolkit
+  description: Amazon GameLift Testing Toolkit
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-17T22:53:30Z'
+  stars: 27
+  readme_url: https://github.com/aws-samples/amazon-gamelift-testing-toolkit/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0a7d72f22d13333c61c9a317a07986901df35e3b
+  manifest_paths:
+  - package.json
+  - docs/docs/Dockerfile
+  - ManagementConsole/UI/package.json
+  - SampleGame/Game/Dockerfile
+  - ManagementConsole/UI/static/package.json
+  source_files_inspected:
+  - ManagementConsole/Backend/ManagementService/Lib/CloudWatchRequestHandler.cs
+  - ManagementConsole/Backend/ManagementService/Lib/DynamoDbRequestHandler.cs
+  - ManagementConsole/Backend/ManagementService/Lib/GameLiftRequestHandler.cs
+  - ManagementConsole/Backend/ManagementService/Lib/GameLiftStateHandler.cs
+  repository_tree:
+    status: captured
+    sha: 0ac8d18f7b9b5a417427a6529766da33697a647d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A test harness and visualisation tool for Amazon GameLift and Amazon GameLift FlexMatch. The toolkit
+    lets you visualise your GameLift infrastructure, launch virtual players, and iterate upon your FlexMatch rule
+    sets with the FlexMatch simulator.
+  why_used: Amazon GameLift Testing Toolkit
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - TypeScript
+    - HTML
+    - CSS
+    - PLSQL
+    - JavaScript
+    - Dockerfile
+    - PowerShell
+    - Shell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-amplify/auth'
+    - '@aws-amplify/core'
+    - '@babel/core'
+    - '@babel/preset-env'
+    - '@types/file-saver'
+    - '@types/jquery'
+    - '@types/jsoneditor'
+    - '@types/node'
+    - '@types/websocket'
+    - aws-amplify
+    - aws-arn-parser
+    - aws-cdk
+    - babel-loader
+    - clean-webpack-plugin
+    - copy-webpack-plugin
+    - datatables.net-bs4
+    - datatables.net-buttons-bs4
+    - datatables.net-responsive-bs4
+    - datatables.net-rowreorder-bs4
+    - file-loader
+    - file-saver
+    - html-webpack-plugin
+    - jquery
+    - jsoneditor
+    - jsonpath
+    - mdbootstrap
+    - phaser
+    - phaser3-rex-plugins
+    - progress-webpack-plugin
+    - raw-loader
+    - terser-webpack-plugin
+    - ts-loader
+    - typescript
+    - webfontloader
+    - webpack
+    - webpack-cli
+    - webpack-dev-server
+    - webpack-merge
+    - write-file-webpack-plugin
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ManagementConsole/Backend/ManagementService/Lib/CloudWatchRequestHandler.cs,
+    ManagementConsole/Backend/ManagementService/Lib/DynamoDbRequestHandler.cs, ManagementConsole/Backend/ManagementService/Lib/GameLiftRequestHandler.cs,
+    ManagementConsole/Backend/ManagementService/Lib/GameLiftStateHandler.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-gamelift-testing-toolkit/blob/main/README.md
+  path: README.md
+  blob_sha: 0a7d72f22d13333c61c9a317a07986901df35e3b
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: e9356b1d3ed6d7f0dcd4ec740229277704430a26
+  retrieved: true
+- type: manifest
+  path: docs/docs/Dockerfile
+  blob_sha: e919c3b46dbab107fc25b8034c8e7b6235d307d2
+  retrieved: true
+- type: manifest
+  path: ManagementConsole/UI/package.json
+  blob_sha: f52c741220a14fc4ba53e9e81361d87098706d76
+  retrieved: true
+- type: manifest
+  path: SampleGame/Game/Dockerfile
+  blob_sha: 29d3be113be606f5886fef4babea882550d74759
+  retrieved: true
+- type: manifest
+  path: ManagementConsole/UI/static/package.json
+  blob_sha: 6df048aa2367ae3eb0599187219495bfbf317c93
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 563441
+    TypeScript: 501957
+    HTML: 65133
+    CSS: 14757
+    PLSQL: 11219
+    JavaScript: 2394
+    Dockerfile: 1136
+    PowerShell: 1057
+    Shell: 649
+    Batchfile: 42
+- type: Git tree
+  status: captured
+  sha: 0ac8d18f7b9b5a417427a6529766da33697a647d
+  truncated: false
+- type: source_file
+  path: ManagementConsole/Backend/ManagementService/Lib/CloudWatchRequestHandler.cs
+  blob_sha: a5716e5c5994a582cb9f3560edaa35bdaacfa0e7
+  retrieved: true
+- type: source_file
+  path: ManagementConsole/Backend/ManagementService/Lib/DynamoDbRequestHandler.cs
+  blob_sha: 7e283d140bfb43c6b88e0238e16ca246bbe54cca
+  retrieved: true
+- type: source_file
+  path: ManagementConsole/Backend/ManagementService/Lib/GameLiftRequestHandler.cs
+  blob_sha: cc5c162e92055c9e02052dd0975589d89c7d7238
+  retrieved: true
+- type: source_file
+  path: ManagementConsole/Backend/ManagementService/Lib/GameLiftStateHandler.cs
+  blob_sha: 90490459a66ce4725918f1ec010164373c4f20ce
+  retrieved: true

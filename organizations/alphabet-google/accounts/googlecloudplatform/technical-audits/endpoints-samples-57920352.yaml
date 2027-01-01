@@ -1,0 +1,149 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:27:21+00:00'
+evidence_fingerprint: a772da114e848659d21c19efefb3ec97c640dbafcb72cdf30ce825b0d18be70a
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/endpoints-samples
+  repository_id: 57920352
+  url: https://github.com/GoogleCloudPlatform/endpoints-samples
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-25T17:29:00Z'
+  stars: 88
+  readme_url: https://github.com/GoogleCloudPlatform/endpoints-samples/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 24e221de8e6834d2af819fba9e3a2ee44bfe980d
+  manifest_paths:
+  - clients/firebase-android/build.gradle
+  - gae-to-gae-auth/client/requirements.txt
+  - gae-to-gae-auth/greeting_app/requirements.txt
+  - gae-to-gae-auth/relay_app/requirements.txt
+  - serverless-dual-backend/appengine/requirements.txt
+  - serverless-dual-backend/cloudfunction/package.json
+  source_files_inspected:
+  - serverless-dual-backend/appengine/main.py
+  - serverless-dual-backend/cloudfunction/index.js
+  - clients/firebase-android/app/src/facebook/java/com/google/firebase/quickstart/auth/FacebookLoginActivity.java
+  - clients/firebase-android/app/src/main/java/com/google/firebase/quickstart/auth/AnonymousAuthActivity.java
+  repository_tree:
+    status: captured
+    sha: d5acea821c315d97c96dbf5eaa5a1dffdca37ab0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains samples and utilities for using Google Cloud Endpoints on GCE(Google Compute
+    Engine) or GKE(Google Kubernetes Engine)
+  why_used: This repository contains samples and utilities for using Google Cloud Endpoints on GCE(Google Compute
+    Engine) or GKE(Google Kubernetes Engine)
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Objective-C
+    - Python
+    - HTML
+    - Shell
+    - Jinja
+    - CSS
+    - JavaScript
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies:
+    - '@google-cloud/datastore'
+    - '@google-cloud/functions-emulator'
+    - '@google-cloud/nodejs-repo-tools'
+    - Flask
+    - ava
+    - google-auth
+    - google-cloud-datastore
+    - google-endpoints
+    - google-endpoints-api-management
+    - proxyquire
+    - requests
+    - sinon
+    - supertest
+    - uuid
+    build_and_package_tools:
+    - Gradle build file
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: serverless-dual-backend/appengine/main.py,
+    serverless-dual-backend/cloudfunction/index.js, clients/firebase-android/app/src/facebook/java/com/google/firebase/quickstart/auth/FacebookLoginActivity.java,
+    clients/firebase-android/app/src/main/java/com/google/firebase/quickstart/auth/AnonymousAuthActivity.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/endpoints-samples/blob/master/README.md
+  path: README.md
+  blob_sha: 24e221de8e6834d2af819fba9e3a2ee44bfe980d
+  retrieved: true
+- type: manifest
+  path: clients/firebase-android/build.gradle
+  blob_sha: 4870b7c4d8618a6a2ef181f40e06988aaa48be56
+  retrieved: true
+- type: manifest
+  path: gae-to-gae-auth/client/requirements.txt
+  blob_sha: 4aa36be07e664f549e1eca9120a02cfc019f3cc4
+  retrieved: true
+- type: manifest
+  path: gae-to-gae-auth/greeting_app/requirements.txt
+  blob_sha: 2bef046df56c7d562030930484a9a8315b4459d0
+  retrieved: true
+- type: manifest
+  path: gae-to-gae-auth/relay_app/requirements.txt
+  blob_sha: 2bef046df56c7d562030930484a9a8315b4459d0
+  retrieved: true
+- type: manifest
+  path: serverless-dual-backend/appengine/requirements.txt
+  blob_sha: 31fb29dc8873b20c47594d71e90320a1c25f6987
+  retrieved: true
+- type: manifest
+  path: serverless-dual-backend/cloudfunction/package.json
+  blob_sha: 6236b96974921e24e1d66289cd32f4ad28ba2227
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 59538
+    Objective-C: 50708
+    Python: 27077
+    HTML: 21729
+    Shell: 8452
+    Jinja: 3254
+    CSS: 1227
+    JavaScript: 1175
+    Ruby: 291
+- type: Git tree
+  status: captured
+  sha: d5acea821c315d97c96dbf5eaa5a1dffdca37ab0
+  truncated: false
+- type: source_file
+  path: serverless-dual-backend/appengine/main.py
+  blob_sha: 2961f622df653e02bfaf8e04978299d62960abfa
+  retrieved: true
+- type: source_file
+  path: serverless-dual-backend/cloudfunction/index.js
+  blob_sha: 2cca993941da39b0ad8df832429c75fd727baca2
+  retrieved: true
+- type: source_file
+  path: clients/firebase-android/app/src/facebook/java/com/google/firebase/quickstart/auth/FacebookLoginActivity.java
+  blob_sha: d2a3065e7f0c677321f4c9ec3ce5c0ce99615010
+  retrieved: true
+- type: source_file
+  path: clients/firebase-android/app/src/main/java/com/google/firebase/quickstart/auth/AnonymousAuthActivity.java
+  blob_sha: a405fcace954a6d16481b0deda65c594b9013a3c
+  retrieved: true

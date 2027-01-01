@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:32:24+00:00'
+evidence_fingerprint: 4c21d16531e61791fc146dd5a848c34b8a207636609134011a5004bb5a6f4cb3
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/dynamodb-continuous-backup
+  repository_id: 69304901
+  url: https://github.com/awslabs/dynamodb-continuous-backup
+  description: Continuous backup automation for Amazon DynamoDB
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-09-02T09:21:59Z'
+  stars: 179
+  readme_url: https://github.com/awslabs/dynamodb-continuous-backup/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 46638e678a75538fc0bff4ce6def7451feb111ba
+  manifest_paths: []
+  source_files_inspected:
+  - src/build.sh
+  - src/deploy.py
+  - src/deprovision_tables.py
+  - src/dynamo_continuous_backup.py
+  repository_tree:
+    status: captured
+    sha: 5722409f278d561089e739f765de569b8d105afe
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon DynamoDB is a fast and flexible NoSQL database service for all applications that need consistent,
+    single-digit millisecond latency at any scale. For data durability, Tables are automatically distributed across
+    3 facilities in an AWS Region of your choice, and ensure continous operation even in the case of AZ level interruption
+    of service.
+  why_used: Continuous backup automation for Amazon DynamoDB
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/build.sh, src/deploy.py,
+    src/deprovision_tables.py, src/dynamo_continuous_backup.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/dynamodb-continuous-backup/blob/master/README.md
+  path: README.md
+  blob_sha: 46638e678a75538fc0bff4ce6def7451feb111ba
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 27371
+    Shell: 991
+- type: Git tree
+  status: captured
+  sha: 5722409f278d561089e739f765de569b8d105afe
+  truncated: false
+- type: source_file
+  path: src/build.sh
+  blob_sha: 7195ec53b33d24d67aa8105f0dff5ad8f89aa2cf
+  retrieved: true
+- type: source_file
+  path: src/deploy.py
+  blob_sha: abe12ee388ba57c49f49fdda874438bc5915454d
+  retrieved: true
+- type: source_file
+  path: src/deprovision_tables.py
+  blob_sha: 246011ff6c1090852fa202fd323cc74a3612388d
+  retrieved: true
+- type: source_file
+  path: src/dynamo_continuous_backup.py
+  blob_sha: 339ede416ee64cf8bdeb4d3956fd21b1e807258f
+  retrieved: true

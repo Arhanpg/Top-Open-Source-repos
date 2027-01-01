@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:31:12+00:00'
+evidence_fingerprint: c936aed2cb47baacb89028f6f58f9ffa236c60e2b57fbe132db8c8241dd0b5cf
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-fsx-for-lustre-usage-metrics-to-amazon-cloudwatch
+  repository_id: 422655089
+  url: https://github.com/aws-samples/amazon-fsx-for-lustre-usage-metrics-to-amazon-cloudwatch
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-11-12T16:37:12Z'
+  stars: 1
+  readme_url: https://github.com/aws-samples/amazon-fsx-for-lustre-usage-metrics-to-amazon-cloudwatch/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 921df9a14f8cc6a4588f9683a964ce4a76fb8759
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - fsxlcw/main.py
+  - fsxlcw/utils/diskfill.py
+  repository_tree:
+    status: captured
+    sha: a12f40db005cebdc42565b266586ec8e82695c55
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The fsxlcw software sends Amazon FSxL (FileSystem for Lustre) quota/limit and usage metrics to Amazon
+    CloudWatch. **Metrics:**
+  why_used: The fsxlcw software sends Amazon FSxL (FileSystem for Lustre) quota/limit and usage metrics to Amazon
+    CloudWatch. **Metrics:**
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: fsxlcw/main.py, fsxlcw/__init__.py,
+    fsxlcw/utils/__init__.py, fsxlcw/utils/diskfill.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-fsx-for-lustre-usage-metrics-to-amazon-cloudwatch/blob/main/README.md
+  path: README.md
+  blob_sha: 921df9a14f8cc6a4588f9683a964ce4a76fb8759
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: e9ef4ee1f27269c73eeb4ae9b7cdc5a454b1dad2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 3286
+- type: Git tree
+  status: captured
+  sha: a12f40db005cebdc42565b266586ec8e82695c55
+  truncated: false
+- type: source_file
+  path: fsxlcw/main.py
+  blob_sha: 5134f2856e27fae14485d68b20110dde4715b369
+  retrieved: true
+- type: source_file
+  path: fsxlcw/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: fsxlcw/utils/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: fsxlcw/utils/diskfill.py
+  blob_sha: e30a5328b2f83d194d0693b28c5980a290b6bc54
+  retrieved: true

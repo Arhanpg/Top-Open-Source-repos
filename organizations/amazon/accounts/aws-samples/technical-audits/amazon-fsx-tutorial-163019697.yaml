@@ -1,0 +1,80 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:33:20+00:00'
+evidence_fingerprint: 1c43e34439d60d0d2f9bd473039637003b160829efd792f82b3daf9f119d9e07
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-fsx-tutorial
+  repository_id: 163019697
+  url: https://github.com/aws-samples/amazon-fsx-tutorial
+  description: Learn more about Amazon FSx and get hands-on experience.
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-09-14T16:42:57Z'
+  stars: 15
+  readme_url: https://github.com/aws-samples/amazon-fsx-tutorial/blob/master/readme.adoc
+  readme_path: readme.adoc
+  readme_sha: fb27a0e993dd7c715b7aa9b40541159f0fab52b3
+  manifest_paths: []
+  source_files_inspected:
+  - fsx-auto-space-release/fsx-cache-eviction.py
+  - lustre/fsx-ior-read-benchmark.sh
+  - lustre/storage-activity-reporter/lambda_function.py
+  repository_tree:
+    status: captured
+    sha: f50dff26b07b06214ecf4551367e443440005f01
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '= Cloud File Storage the AWSome Way! :icons: :linkattrs: :imagesdir: resources/images'
+  why_used: Learn more about Amazon FSx and get hands-on experience.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: fsx-auto-space-release/fsx-cache-eviction.py,
+    lustre/fsx-ior-read-benchmark.sh, lustre/storage-activity-reporter/lambda_function.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-fsx-tutorial/blob/master/readme.adoc
+  path: readme.adoc
+  blob_sha: fb27a0e993dd7c715b7aa9b40541159f0fab52b3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 22216
+    Shell: 1596
+- type: Git tree
+  status: captured
+  sha: f50dff26b07b06214ecf4551367e443440005f01
+  truncated: false
+- type: source_file
+  path: fsx-auto-space-release/fsx-cache-eviction.py
+  blob_sha: 5714970c74dbb33cfd628936e9dbb42e15ea27c8
+  retrieved: true
+- type: source_file
+  path: lustre/fsx-ior-read-benchmark.sh
+  blob_sha: 7863dc9132601b69acd5d30432383fc759d38850
+  retrieved: true
+- type: source_file
+  path: lustre/storage-activity-reporter/lambda_function.py
+  blob_sha: e044bfeb74a1323e79cf16331ff5e94677771ae7
+  retrieved: true

@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:37:05+00:00'
+evidence_fingerprint: ef6cf0ae25a99f6c3a93cb66d219197514456dd17f8422de54f28bf4448ed5c8
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nvidia-azure-samples
+  repository_id: 1266289134
+  url: https://github.com/NVIDIA/nvidia-azure-samples
+  description: This repository maintains sample applications designed for NVIDIA software tools integrated with
+    Microsoft Azure.  For select demonstrations, the sample code is contained within this repository.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-22T09:49:28Z'
+  stars: 6
+  readme_url: https://github.com/NVIDIA/nvidia-azure-samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 855b42fa9753ba6530ca84d22e471b8c5634761f
+  manifest_paths:
+  - agentic/aca-samples/aiq-aca-ai-search-foundry/Dockerfile
+  - inference/aca/nemotron_asr/requirements.txt
+  - inference/switchyard/shim/requirements.txt
+  source_files_inspected:
+  - agentic/nemoclaw/build-ai-agent/apps/lab_services.py
+  - agentic/nemoclaw/build-ai-agent/infra/build-template.py
+  - agentic/nemoclaw/build-ai-agent/infra/check-teardown.sh
+  - agentic/nemoclaw/build-ai-agent/infra/connect-cloud-shell.sh
+  repository_tree:
+    status: captured
+    sha: 424c441806ba3f38a814a4a28ad13812a1253454
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository maintains sample applications designed for NVIDIA software tools integrated with Microsoft
+    Azure.
+  why_used: This repository maintains sample applications designed for NVIDIA software tools integrated with Microsoft
+    Azure.  For select demonstrations, the sample code is contained within this repository.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Bicep
+    - Jupyter Notebook
+    - Shell
+    - JavaScript
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - aiohttp
+    - nvidia-riva-client
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: agentic/nemoclaw/build-ai-agent/apps/lab_services.py,
+    agentic/nemoclaw/build-ai-agent/infra/build-template.py, agentic/nemoclaw/build-ai-agent/infra/check-teardown.sh,
+    agentic/nemoclaw/build-ai-agent/infra/connect-cloud-shell.sh'
+  setup_and_usage:
+  - 'Quickstart: 1. Clone this repository:'
+  - 'Quickstart: git clone https://github.com/NVIDIA/nvidia-azure-samples'
+  - 'Quickstart: cd nvidia-azure-samples'
+  - 'Quickstart: 2. Browse the Samples section below and pick the one that matches'
+  - 'Quickstart: 3. Follow the README inside that sample''s directory for setup and run'
+  - 'Usage: Each sample directory contains its own README with detailed deployment and usage'
+  - 'Usage: instructions. In general:'
+  - 'Usage: 1. Provision the required Azure infrastructure (cluster, compute, networking,'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nvidia-azure-samples/blob/main/README.md
+  path: README.md
+  blob_sha: 855b42fa9753ba6530ca84d22e471b8c5634761f
+  retrieved: true
+- type: manifest
+  path: agentic/aca-samples/aiq-aca-ai-search-foundry/Dockerfile
+  blob_sha: 4094876e64029df17389fb760b7f7dc326acb925
+  retrieved: true
+- type: manifest
+  path: inference/aca/nemotron_asr/requirements.txt
+  blob_sha: 9be4af681f813a6b6b04d5edb49f4c945af325c9
+  retrieved: true
+- type: manifest
+  path: inference/switchyard/shim/requirements.txt
+  blob_sha: 6a37f7b6342e2759c8a76ace20ac10c1b1c808ce
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 193085
+    Bicep: 119492
+    Jupyter Notebook: 90863
+    Shell: 45302
+    JavaScript: 8042
+    Dockerfile: 1031
+- type: Git tree
+  status: captured
+  sha: 424c441806ba3f38a814a4a28ad13812a1253454
+  truncated: false
+- type: source_file
+  path: agentic/nemoclaw/build-ai-agent/apps/lab_services.py
+  blob_sha: dbc039da429908a96899ce9600b3a99d18c154a7
+  retrieved: true
+- type: source_file
+  path: agentic/nemoclaw/build-ai-agent/infra/build-template.py
+  blob_sha: 3366fb138e65de012c11e5c2027413c4c9c8918a
+  retrieved: true
+- type: source_file
+  path: agentic/nemoclaw/build-ai-agent/infra/check-teardown.sh
+  blob_sha: b63a42120dee98f0f45c93017f50f92d1f789b08
+  retrieved: true
+- type: source_file
+  path: agentic/nemoclaw/build-ai-agent/infra/connect-cloud-shell.sh
+  blob_sha: 2a8b5ad7523175dee33ce0ab67e4da69b982fb9c
+  retrieved: true

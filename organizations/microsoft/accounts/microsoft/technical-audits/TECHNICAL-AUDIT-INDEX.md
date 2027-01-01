@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2027-01-01T10:25:54+00:00
+Updated: 2027-01-01T21:52:43+00:00
 
 ## Status counts
 
-- evidence_only: 633
+- evidence_only: 657
 - insufficient_evidence: 1
 - manual_reviewed: 3
 
@@ -646,6 +646,30 @@ Updated: 2027-01-01T10:25:54+00:00
 | catbootcampfeedback-1149477756 | evidence_only | [catbootcampfeedback-1149477756.md](catbootcampfeedback-1149477756.md) | [catbootcampfeedback-1149477756.yaml](catbootcampfeedback-1149477756.yaml) |
 | caveat-1264481347 | evidence_only | [caveat-1264481347.md](caveat-1264481347.md) | [caveat-1264481347.yaml](caveat-1264481347.yaml) |
 | cbl-mariner-linux-kernel-338173144 | evidence_only | [cbl-mariner-linux-kernel-338173144.md](cbl-mariner-linux-kernel-338173144.md) | [cbl-mariner-linux-kernel-338173144.yaml](cbl-mariner-linux-kernel-338173144.yaml) |
+| cbl-mariner-smartnic-516834341 | evidence_only | [cbl-mariner-smartnic-516834341.md](cbl-mariner-smartnic-516834341.md) | [cbl-mariner-smartnic-516834341.yaml](cbl-mariner-smartnic-516834341.yaml) |
+| cbm-365944020 | evidence_only | [cbm-365944020.md](cbm-365944020.md) | [cbm-365944020.yaml](cbm-365944020.yaml) |
+| ccf-180112558 | evidence_only | [ccf-180112558.md](ccf-180112558.md) | [ccf-180112558.yaml](ccf-180112558.yaml) |
+| cdm-118198720 | evidence_only | [cdm-118198720.md](cdm-118198720.md) | [cdm-118198720.yaml](cdm-118198720.yaml) |
+| cdn-csu-samples-753694937 | evidence_only | [cdn-csu-samples-753694937.md](cdn-csu-samples-753694937.md) | [cdn-csu-samples-753694937.yaml](cdn-csu-samples-753694937.yaml) |
+| ced-icd-707448340 | evidence_only | [ced-icd-707448340.md](ced-icd-707448340.md) | [ced-icd-707448340.yaml](ced-icd-707448340.yaml) |
+| cedar-core-collector-282059410 | evidence_only | [cedar-core-collector-282059410.md](cedar-core-collector-282059410.md) | [cedar-core-collector-282059410.yaml](cedar-core-collector-282059410.yaml) |
+| cedar-github-collector-282058629 | evidence_only | [cedar-github-collector-282058629.md](cedar-github-collector-282058629.md) | [cedar-github-collector-282058629.yaml](cedar-github-collector-282058629.yaml) |
+| cela-ipg-academic-roundtable-open-source-presentation-144068214 | evidence_only | [cela-ipg-academic-roundtable-open-source-presentation-144068214.md](cela-ipg-academic-roundtable-open-source-presentation-144068214.md) | [cela-ipg-academic-roundtable-open-source-presentation-144068214.yaml](cela-ipg-academic-roundtable-open-source-presentation-144068214.yaml) |
+| cela-ogc-intelligent-feedback-145070892 | evidence_only | [cela-ogc-intelligent-feedback-145070892.md](cela-ogc-intelligent-feedback-145070892.md) | [cela-ogc-intelligent-feedback-145070892.yaml](cela-ogc-intelligent-feedback-145070892.yaml) |
+| cela-outlook-tag-management-177916828 | evidence_only | [cela-outlook-tag-management-177916828.md](cela-outlook-tag-management-177916828.md) | [cela-outlook-tag-management-177916828.yaml](cela-outlook-tag-management-177916828.yaml) |
+| cfpo-950531362 | evidence_only | [cfpo-950531362.md](cfpo-950531362.md) | [cfpo-950531362.yaml](cfpo-950531362.yaml) |
+| cfu-152269820 | evidence_only | [cfu-152269820.md](cfu-152269820.md) | [cfu-152269820.yaml](cfu-152269820.yaml) |
+| ci-work-1278988968 | evidence_only | [ci-work-1278988968.md](ci-work-1278988968.md) | [ci-work-1278988968.yaml](ci-work-1278988968.yaml) |
+| cilogprocessor-346135043 | evidence_only | [cilogprocessor-346135043.md](cilogprocessor-346135043.md) | [cilogprocessor-346135043.yaml](cilogprocessor-346135043.yaml) |
+| clap-560994406 | evidence_only | [clap-560994406.md](clap-560994406.md) | [clap-560994406.yaml](clap-560994406.yaml) |
+| clog-245093269 | evidence_only | [clog-245093269.md](clog-245093269.md) | [clog-245093269.yaml](clog-245093269.yaml) |
+| clrinstrumentationengine-144217162 | evidence_only | [clrinstrumentationengine-144217162.md](clrinstrumentationengine-144217162.md) | [clrinstrumentationengine-144217162.yaml](clrinstrumentationengine-144217162.yaml) |
+| clues-399981076 | evidence_only | [clues-399981076.md](clues-399981076.md) | [clues-399981076.yaml](clues-399981076.yaml) |
+| cmake-32880463 | evidence_only | [cmake-32880463.md](cmake-32880463.md) | [cmake-32880463.yaml](cmake-32880463.yaml) |
+| cntk-46918116 | evidence_only | [cntk-46918116.md](cntk-46918116.md) | [cntk-46918116.yaml](cntk-46918116.yaml) |
+| cntk-docker-49525913 | evidence_only | [cntk-docker-49525913.md](cntk-docker-49525913.md) | [cntk-docker-49525913.yaml](cntk-docker-49525913.yaml) |
+| cntk-fastrcnndetector-84566311 | evidence_only | [cntk-fastrcnndetector-84566311.md](cntk-fastrcnndetector-84566311.md) | [cntk-fastrcnndetector-84566311.yaml](cntk-fastrcnndetector-84566311.yaml) |
+| cntk-r-99622501 | evidence_only | [cntk-r-99622501.md](cntk-r-99622501.md) | [cntk-r-99622501.yaml](cntk-r-99622501.yaml) |
 | github-194898737 | evidence_only | [github-194898737.md](github-194898737.md) | [github-194898737.yaml](github-194898737.yaml) |
 | net-interactive-kernels-ads-342423762 | evidence_only | [net-interactive-kernels-ads-342423762.md](net-interactive-kernels-ads-342423762.md) | [net-interactive-kernels-ads-342423762.yaml](net-interactive-kernels-ads-342423762.yaml) |
 | net-modernization-in-a-day-255536764 | evidence_only | [net-modernization-in-a-day-255536764.md](net-modernization-in-a-day-255536764.md) | [net-modernization-in-a-day-255536764.yaml](net-modernization-in-a-day-255536764.yaml) |

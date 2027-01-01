@@ -1,0 +1,132 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:37:44+00:00'
+evidence_fingerprint: 2d6f9f8f45db72828735857d088144bfa3c0cb3a4d974e741a2893f1e838491f
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/dynamodb-streams-kinesis-adapter
+  repository_id: 26369855
+  url: https://github.com/awslabs/dynamodb-streams-kinesis-adapter
+  description: The Amazon DynamoDB Streams Adapter implements the Amazon Kinesis interface so that your application
+    can use KCL to consume and process data from a DynamoDB stream.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-18T12:47:32Z'
+  stars: 103
+  readme_url: https://github.com/awslabs/dynamodb-streams-kinesis-adapter/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9106db5e107b8d61e151d7225bdd942d6097bdba
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/amazonaws/services/dynamodbv2/streamsadapter/adapter/DynamoDBStreamsClientRecord.java
+  - src/main/java/com/amazonaws/services/dynamodbv2/streamsadapter/adapter/DynamoDBStreamsGetRecordsResponseAdapter.java
+  - src/main/java/com/amazonaws/services/dynamodbv2/streamsadapter/AmazonDynamoDBStreamsAdapterClient.java
+  - src/main/java/com/amazonaws/services/dynamodbv2/streamsadapter/common/DynamoDBStreamsRequestsBuilder.java
+  repository_tree:
+    status: captured
+    sha: 9d2edee12e0c1a355e126ab313ffa35b7652cade
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: DynamoDB Streams Kinesis Adapter implements the Amazon Kinesis interface so that your application can
+    use Amazon Kinesis Client Library \(KCL\) to consume and process data from a DynamoDB stream. You can get started
+    in minutes using *Maven*.
+  why_used: The Amazon DynamoDB Streams Adapter implements the Amazon Kinesis interface so that your application
+    can use KCL to consume and process data from a DynamoDB stream.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - DynamoDBLocal
+    - amazon-kinesis-client
+    - awaitility
+    - central-publishing-maven-plugin
+    - cloudwatch
+    - dynamodb
+    - dynamodb-streams-kinesis-adapter
+    - guava
+    - hamcrest-all
+    - junit
+    - junit-jupiter-api
+    - junit-jupiter-params
+    - kinesis
+    - lombok
+    - maven-compiler-plugin
+    - maven-dependency-plugin
+    - maven-gpg-plugin
+    - maven-javadoc-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - mockito-core
+    - mockito-junit-jupiter
+    - spotbugs-annotations
+    - sqlite4java
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/amazonaws/services/dynamodbv2/streamsadapter/adapter/DynamoDBStreamsClientRecord.java,
+    src/main/java/com/amazonaws/services/dynamodbv2/streamsadapter/adapter/DynamoDBStreamsGetRecordsResponseAdapter.java,
+    src/main/java/com/amazonaws/services/dynamodbv2/streamsadapter/AmazonDynamoDBStreamsAdapterClient.java, src/main/java/com/amazonaws/services/dynamodbv2/streamsadapter/common/DynamoDBStreamsRequestsBuilder.java'
+  setup_and_usage:
+  - 'Getting Started: • **Sign up for AWS** - Before you begin, you need an AWS account. Please see the [AWS Account
+    and Credentials][6] section of the developer guide for information about how to create an AWS account and retrieve
+    your AWS credentials. You don''t'
+  - 'Getting Started: need this if you''re using DynamoDB Local.'
+  - 'Getting Started: • **Minimum requirements** - To run the SDK you will need Java 8+. For more information about
+    the requirements and optimum settings for the SDK, please see the [Java SDKv2 documentation][7]'
+  - 'Getting Started: • **Install the DynamoDB Streams Kinesis Adapter** - Using _Maven_ is the recommended way
+    to install the DynamoDB Streams Kinesis Adapter and its dependencies, including the AWS SDK for Java. To download
+    the code from GitHub, simply clone the'
+  - 'Getting Started: repository by running: git clone https://github.com/awslabs/dynamodb-streams-kinesis-adapter.git,
+    and run the Maven command described below in "Building From Source". You may also depend on the maven artifact
+    [com.amazonaws:dynamodb-streams-'
+  - 'Getting Started: • **Build your first application** - There is a walkthrough to help you build first application
+    using this adapter. Please see [Using the DynamoDB Streams Kinesis Adapter to Process Stream Records][9].'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/dynamodb-streams-kinesis-adapter/blob/master/README.md
+  path: README.md
+  blob_sha: 9106db5e107b8d61e151d7225bdd942d6097bdba
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: cc65183589461da1e069ca9fd1e498a6c4caa648
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 600684
+- type: Git tree
+  status: captured
+  sha: 9d2edee12e0c1a355e126ab313ffa35b7652cade
+  truncated: false
+- type: source_file
+  path: src/main/java/com/amazonaws/services/dynamodbv2/streamsadapter/adapter/DynamoDBStreamsClientRecord.java
+  blob_sha: b0897b5504c589754b17f4fb9095185ff8ea3841
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/services/dynamodbv2/streamsadapter/adapter/DynamoDBStreamsGetRecordsResponseAdapter.java
+  blob_sha: dc26c9ea76fd95a6522696c3f09e3883d12a4b3d
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/services/dynamodbv2/streamsadapter/AmazonDynamoDBStreamsAdapterClient.java
+  blob_sha: 8a48d85a6ac4204714f408459bfd96d38a2fe491
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/services/dynamodbv2/streamsadapter/common/DynamoDBStreamsRequestsBuilder.java
+  blob_sha: 5427b5499492cf4baf2c6ee7ae8712c660db2c51
+  retrieved: true

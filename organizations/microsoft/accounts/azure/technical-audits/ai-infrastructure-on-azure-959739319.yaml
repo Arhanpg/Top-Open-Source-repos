@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:46:17+00:00'
+evidence_fingerprint: 4b466a84bf24c4762763bb14a9dbf78fa53d92daf897d2145177ce65f9811ea5
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/ai-infrastructure-on-azure
+  repository_id: 959739319
+  url: https://github.com/Azure/ai-infrastructure-on-azure
+  description: This repositories contains examples and best practices for AI workloads on Azure
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-20T08:55:18Z'
+  stars: 30
+  readme_url: https://github.com/Azure/ai-infrastructure-on-azure/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7c3fa309e3805fe45393e592f356c3d017216903
+  manifest_paths:
+  - tools/ai-infrastructure-mcp/requirements.txt
+  - examples/llm-foundry/docker/Dockerfile
+  - examples/megatron-lm/GPT3-175B/docker/Dockerfile
+  - infrastructure_validations/aks/NCCL/docker/Dockerfile
+  - infrastructure_validations/aks/NHC/docker/Dockerfile
+  source_files_inspected:
+  - tools/ai-infrastructure-mcp/ai_infrastructure_mcp/server.py
+  - infrastructure_references/aks/scripts/deploy-aks.sh
+  - infrastructure_references/azure_cyclecloud_workspace_for_slurm/scripts/deploy-ccws.sh
+  - infrastructure_validations/aks/NHC/docker/aznhc_entrypoint.sh
+  repository_tree:
+    status: captured
+    sha: 933093e954421190b89e2c3b315aa92443390ce8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 1. Overview 2. Infrastructure References Catalog 3. Storage References Catalog 4. AI Training Example
+    Catalog 5. Infrastructure Validation Catalog 6. Scheduling and Workload Management 7. Utilities Catalog 8. AI
+    Infrastructure MCP Server 9. Contributing 10. Trademarks 11. Contributors
+  why_used: This repositories contains examples and best practices for AI workloads on Azure
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Python
+    - Bicep
+    - Go Template
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - fastmcp
+    - paramiko
+    - pytest
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: tools/ai-infrastructure-mcp/ai_infrastructure_mcp/server.py,
+    infrastructure_references/aks/scripts/deploy-aks.sh, infrastructure_references/azure_cyclecloud_workspace_for_slurm/scripts/deploy-ccws.sh,
+    infrastructure_validations/aks/NHC/docker/aznhc_entrypoint.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/ai-infrastructure-on-azure/blob/main/README.md
+  path: README.md
+  blob_sha: 7c3fa309e3805fe45393e592f356c3d017216903
+  retrieved: true
+- type: manifest
+  path: tools/ai-infrastructure-mcp/requirements.txt
+  blob_sha: 7e454cc0542b988ac16eb7052108b8e6b2cee225
+  retrieved: true
+- type: manifest
+  path: examples/llm-foundry/docker/Dockerfile
+  blob_sha: 39791ddac749181a5cc09a1c92bca94e5fb508df
+  retrieved: true
+- type: manifest
+  path: examples/megatron-lm/GPT3-175B/docker/Dockerfile
+  blob_sha: 8d6b99f64e9c0922558147ed7abe10eb1cfd8cc7
+  retrieved: true
+- type: manifest
+  path: infrastructure_validations/aks/NCCL/docker/Dockerfile
+  blob_sha: e08c187069671ff6364ddb07227139085e83eeda
+  retrieved: true
+- type: manifest
+  path: infrastructure_validations/aks/NHC/docker/Dockerfile
+  blob_sha: 63ad3980f8d200b497b0c4602614ce9110432693
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 112061
+    Python: 85248
+    Bicep: 24430
+    Go Template: 6637
+    Dockerfile: 4458
+- type: Git tree
+  status: captured
+  sha: 933093e954421190b89e2c3b315aa92443390ce8
+  truncated: false
+- type: source_file
+  path: tools/ai-infrastructure-mcp/ai_infrastructure_mcp/server.py
+  blob_sha: 04ff6a15f0a2f7617f530893bafc416796c47848
+  retrieved: true
+- type: source_file
+  path: infrastructure_references/aks/scripts/deploy-aks.sh
+  blob_sha: d1b5dbdad60f8e7a36af4c02b45e3caa8c50eff7
+  retrieved: true
+- type: source_file
+  path: infrastructure_references/azure_cyclecloud_workspace_for_slurm/scripts/deploy-ccws.sh
+  blob_sha: 2afa05c006f1d04373141388346bd6d154080ba5
+  retrieved: true
+- type: source_file
+  path: infrastructure_validations/aks/NHC/docker/aznhc_entrypoint.sh
+  blob_sha: 4a75a48916001fa61dded84cd70c086ce0e6a3b2
+  retrieved: true

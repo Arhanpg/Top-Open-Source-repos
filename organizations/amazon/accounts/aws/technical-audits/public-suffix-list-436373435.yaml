@@ -1,0 +1,73 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:49:04+00:00'
+evidence_fingerprint: ba1888f1ab69680f5bf779227ecbcb6dc32576d4b683ec1d8c8241dc4f549ceb
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/public-suffix-list
+  repository_id: 436373435
+  url: https://github.com/aws/public-suffix-list
+  description: A fork of the Public Suffix List, for organizing/collating AWS contributions onto the PSL.
+  default_branch: intent
+  license_spdx: null
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-10-09T15:23:32Z'
+  stars: 2
+  readme_url: https://github.com/aws/public-suffix-list/blob/intent/README.md
+  readme_path: README.md
+  readme_sha: 75c4883b2d1957200473a8bfb6388b2235f849ed
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 65dad94c75ecabda834868b4adda73cba2a48bbd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository is a fork of the Public Suffix List, created so that AWS's engineering teams can streamline
+    AWS-specific updates to the PSL. Branches in this repository represent 'work in progress' that will be contributed
+    to the PSL when ready. This repository is **not** intended for public usage and does not represent the current
+    state of the PSL.
+  why_used: A fork of the Public Suffix List, for organizing/collating AWS contributions onto the PSL.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Python
+    - JavaScript
+    - Makefile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/public-suffix-list/blob/intent/README.md
+  path: README.md
+  blob_sha: 75c4883b2d1957200473a8bfb6388b2235f849ed
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 38981
+    Python: 10942
+    JavaScript: 3049
+    Makefile: 1414
+    Shell: 1139
+- type: Git tree
+  status: captured
+  sha: 65dad94c75ecabda834868b4adda73cba2a48bbd
+  truncated: false

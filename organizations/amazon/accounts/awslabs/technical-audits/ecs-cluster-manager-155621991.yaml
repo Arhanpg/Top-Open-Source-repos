@@ -1,0 +1,73 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:50:24+00:00'
+evidence_fingerprint: 5b2645d589f6064ea200505bca84810083848fe58bcc860c33ba9142212ff349
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/ecs-cluster-manager
+  repository_id: 155621991
+  url: https://github.com/awslabs/ecs-cluster-manager
+  description: This project is meant to automate and simplify the lifecycle management of an ECS cluster.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-03-14T19:50:21Z'
+  stars: 51
+  readme_url: https://github.com/awslabs/ecs-cluster-manager/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 491bedbd6202d669bc2e8b025562a1e409b31c7e
+  manifest_paths: []
+  source_files_inspected:
+  - lambda/ecs-lifecycle-hook-launch.py
+  - lambda/ecs-lifecycle-hook-terminate.py
+  repository_tree:
+    status: captured
+    sha: 38e97193a2b95e1f7454280feb28a269ed80e12c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project is meant to automate and simplify the lifecycle management of an ECS cluster.
+  why_used: This project is meant to automate and simplify the lifecycle management of an ECS cluster.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lambda/ecs-lifecycle-hook-launch.py,
+    lambda/ecs-lifecycle-hook-terminate.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/ecs-cluster-manager/blob/master/README.md
+  path: README.md
+  blob_sha: 491bedbd6202d669bc2e8b025562a1e409b31c7e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 23242
+- type: Git tree
+  status: captured
+  sha: 38e97193a2b95e1f7454280feb28a269ed80e12c
+  truncated: false
+- type: source_file
+  path: lambda/ecs-lifecycle-hook-launch.py
+  blob_sha: 96d37afffd4e6e28f939d7f7417d5487bda9c877
+  retrieved: true
+- type: source_file
+  path: lambda/ecs-lifecycle-hook-terminate.py
+  blob_sha: ba5fcf8df66e5a1d4010a6a06dd55f6e221ed1ef
+  retrieved: true

@@ -1,0 +1,160 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:30:26+00:00'
+evidence_fingerprint: 9d91f813643cb14749a5040d9aae78788806bcf2b2c8ff017840d2854a4ad4ac
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/CDM
+  repository_id: 118198720
+  url: https://github.com/microsoft/CDM
+  description: 'The Common Data Model (CDM) is a standard and extensible collection of schemas (entities, attributes,
+    relationships) that represents business concepts and activities with well-defined semantics, to facilitate data
+    interoperability. Examples of entities include: Account, Contact, Lead, Opportunity, Product, etc.'
+  default_branch: master
+  license_spdx: CC-BY-4.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-01-22T21:07:02Z'
+  stars: 1843
+  readme_url: https://github.com/microsoft/CDM/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 6475a54ac7ab8391e6089aa47a66b194e329e6ba
+  manifest_paths:
+  - samples/pom.xml
+  - objectModel/Java/pom.xml
+  - objectModel/Python/requirements.txt
+  - objectModel/Python/setup.py
+  - objectModel/TypeScript/package.json
+  - objectModel/Java/cdmstandards/pom.xml
+  source_files_inspected:
+  - objectModel/TypeScript/CdmStandards/index.ts
+  - objectModel/TypeScript/index.ts
+  - objectModel/TypeScript/Persistence/CdmFolder/types/index.ts
+  - objectModel/TypeScript/Persistence/index.ts
+  repository_tree:
+    status: captured
+    sha: d05d7b5a8b9872af231e0e5dc8d4b25ff3271f8a
+    truncated: true
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Starting with CDM SDK release 1.7.1 the CdmStandardsAdapter is no longer requiring CDM Schema Store to
+    provision foundational definitions required for CDM metadata parsing, as they are now bundled in the SDK binaries
+    directly. The bundled definitions **do not** include CDM application schemas (e.g. schemaDocuments/core), schemaDocuments/FinancialServices)...),
+    only the foundational definitions in the schemaDocuments) root are included to reduce binary size. If you have
+    a dependency to these additional schemas, please package them and reference them from your project.
+  why_used: 'The Common Data Model (CDM) is a standard and extensible collection of schemas (entities, attributes,
+    relationships) that represents business concepts and activities with well-defined semantics, to facilitate data
+    interoperability. Examples of entities include: Account, Contact, Lead, Opportunity, Product, etc.'
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Java
+    - TypeScript
+    - Python
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@azure/msal-node'
+    - '@babel/preset-env'
+    - '@types/jest'
+    - '@types/node'
+    - babelify
+    - cdm-parent
+    - cdm-schema-parent
+    - cdm.objectmodel.cdmstandards
+    - commondatamodel-objectmodel-cdmstandards
+    - eslint
+    - flatten-maven-plugin
+    - guid-typescript
+    - jest
+    - jest-junit
+    - maven-gpg-plugin
+    - maven-javadoc-plugin
+    - maven-source-plugin
+    - msal
+    - msrest
+    - nest-asyncio
+    - nexus-staging-maven-plugin
+    - pom-parent-samples
+    - python-dateutil
+    - regex
+    - ts-jest
+    - ts-stopwatch
+    - typescript
+    - using-statement
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Maven project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: objectModel/TypeScript/CdmStandards/index.ts,
+    objectModel/TypeScript/index.ts, objectModel/TypeScript/Persistence/CdmFolder/types/index.ts, objectModel/TypeScript/Persistence/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/CDM/blob/master/README.md
+  path: README.md
+  blob_sha: 6475a54ac7ab8391e6089aa47a66b194e329e6ba
+  retrieved: true
+- type: manifest
+  path: samples/pom.xml
+  blob_sha: 1efaccfde35d02dcd38413e9b30367d43812870b
+  retrieved: true
+- type: manifest
+  path: objectModel/Java/pom.xml
+  blob_sha: d1927231f8c406449dcbb2be5bd3d760f8f71fed
+  retrieved: true
+- type: manifest
+  path: objectModel/Python/requirements.txt
+  blob_sha: 491a38cbeb39aeb238d08624ecaece3046a8951d
+  retrieved: true
+- type: manifest
+  path: objectModel/Python/setup.py
+  blob_sha: 817586cbec38260b878e129e5a2b52209e175cee
+  retrieved: true
+- type: manifest
+  path: objectModel/TypeScript/package.json
+  blob_sha: 95bd639b82be6c8fdb73ef5816c0cf131f228975
+  retrieved: true
+- type: manifest
+  path: objectModel/Java/cdmstandards/pom.xml
+  blob_sha: 47fb0b0b0e86d3e66ba1ea29757648dd6811baa0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 3446330
+    Java: 3295451
+    TypeScript: 2806986
+    Python: 2628423
+    PowerShell: 4655
+- type: Git tree
+  status: captured
+  sha: d05d7b5a8b9872af231e0e5dc8d4b25ff3271f8a
+  truncated: true
+- type: source_file
+  path: objectModel/TypeScript/CdmStandards/index.ts
+  blob_sha: b468b8d1bd75ece2a6b1b0facb65003b698d2ee6
+  retrieved: true
+- type: source_file
+  path: objectModel/TypeScript/index.ts
+  blob_sha: dcb6cb63804d9e93320c70656df7c650f8486045
+  retrieved: true
+- type: source_file
+  path: objectModel/TypeScript/Persistence/CdmFolder/types/index.ts
+  blob_sha: 09723ea64e8402db5b4d388a5b01040ec2376ae4
+  retrieved: true
+- type: source_file
+  path: objectModel/TypeScript/Persistence/index.ts
+  blob_sha: 24df7a2d7a1822be8d143f48a39d939ce79c3ef1
+  retrieved: true

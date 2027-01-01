@@ -1,0 +1,191 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:38:36+00:00'
+evidence_fingerprint: 9e29808d161600277ce99c8d0e981ff1198141a8fc965857b76d5bba117f89d6
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-gamelift-remote-plus
+  repository_id: 350909046
+  url: https://github.com/aws-samples/amazon-gamelift-remote-plus
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-03-24T03:09:11Z'
+  stars: 14
+  readme_url: https://github.com/aws-samples/amazon-gamelift-remote-plus/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ed7b27b95420bfd8de8f0c51e13e8f55e33d5274
+  manifest_paths: []
+  source_files_inspected:
+  - src/App.xaml.cs
+  - src/KeyConvert/AssemblyInfo.cpp
+  - src/KeyConvert/CLR.cpp
+  - src/KeyConvert/CLR.h
+  repository_tree:
+    status: captured
+    sha: 282ff1e787d0a83063d3f8d8c5a2933bd32857e6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Users of Amazon GameLift have from time to time requested help accessing fleet instances using Secure
+    Shell (SSH) for fleets running Linux, and Remote Desktop Protocol (RDP) for fleets running Windows. Performing
+    these operations manually each time is laborious, so this tool turns these remote connections into a couple
+    of clicks. More details are given about the features in the Features section below.
+  why_used: Users of Amazon GameLift have from time to time requested help accessing fleet instances using Secure
+    Shell (SSH) for fleets running Linux, and Remote Desktop Protocol (RDP) for fleets running Windows. Performing
+    these operations manually each time is laborious, so this tool turns these remote connections into a couple
+    of clicks. More details are given about the features in the Features section below.
+  core_features:
+  - name: Users can select a region and see all the fleets in the region. Fleets are shown with their fleet id,
+      name, and status.
+    description: Users can select a region and see all the fleets in the region. Fleets are shown with their fleet
+      id, name, and status.
+    evidence:
+    - README.md#Features
+  - name: Selecting a fleet permits the user one-click access to the fleet in the AWS console, using the 'View in
+      Console' button.
+    description: Selecting a fleet permits the user one-click access to the fleet in the AWS console, using the
+      'View in Console' button.
+    evidence:
+    - README.md#Features
+  - name: 'Selecting a fleet permits the user one-click deletion of the fleet, using the ''Delete Fleet'' button.
+      The ''Delete Fleet'' button is greyed out initially, and may '
+    description: Selecting a fleet permits the user one-click deletion of the fleet, using the 'Delete Fleet' button.
+      The 'Delete Fleet' button is greyed out initially, and may be enabled by means of a setting in the Settings
+      window.
+    evidence:
+    - README.md#Features
+  - name: 'Selecting a fleet permits opening of a scaling window. The scaling window enables the minimum, desired
+      and maximum number of instances to be set easily using a '
+    description: Selecting a fleet permits opening of a scaling window. The scaling window enables the minimum,
+      desired and maximum number of instances to be set easily using a slider control.
+    evidence:
+    - README.md#Features
+  - name: When a fleet is selected, the current scaling parameters (min, max, desired, idle, active), and a list
+      of instances in the fleet is shown. Fleet instances are s
+    description: When a fleet is selected, the current scaling parameters (min, max, desired, idle, active), and
+      a list of instances in the fleet is shown. Fleet instances are shown with their instance id, IP address, and
+      status.
+    evidence:
+    - README.md#Features
+  - name: Selecting a fleet instance permits the user one-click connection to the fleet instance. If necessary,
+      PuTTY is downloaded and installed, the correct ports are o
+    description: Selecting a fleet instance permits the user one-click connection to the fleet instance. If necessary,
+      PuTTY is downloaded and installed, the correct ports are opened on the fleet instance to the user's local
+      machine, access credentials are obtained for the instance from GameLift API, the credentials are converted
+      into a usable format, and the correct tool is opened to provide remote access to the instance. This saves
+      users a lot of time over using the command line.
+    evidence:
+    - README.md#Features
+  - name: A setting is provided to open an additional remote debugging port on the fleet if enabled. Check the box
+      and type in a port number. When connecting to an instan
+    description: A setting is provided to open an additional remote debugging port on the fleet if enabled. Check
+      the box and type in a port number. When connecting to an instance, the port specified will be opened, as well
+      as port 22 (for connecting to Linux instances with SSH) or port 3389 (for connecting to Windows instances
+      with Remote Desktop).
+    evidence:
+    - README.md#Features
+  - name: A setting is provided to provide a custom CIDR to open ports for, in the event that a proxy or VPN is
+      in use, for example.
+    description: A setting is provided to provide a custom CIDR to open ports for, in the event that a proxy or
+      VPN is in use, for example.
+    evidence:
+    - README.md#Features
+  - name: Aliases in the region may also be shown in a simple drop down list by clicking on it.
+    description: Aliases in the region may also be shown in a simple drop down list by clicking on it.
+    evidence:
+    - README.md#Features
+  - name: Selecting an alias permits the user one-click access to the alias in the AWS console, using the 'View
+      in Console' button.
+    description: Selecting an alias permits the user one-click access to the alias in the AWS console, using the
+      'View in Console' button.
+    evidence:
+    - README.md#Features
+  - name: Selecting an alias permits the user one-click deletion of the alias, using the 'Delete Alias' button.
+      The 'Delete Alias' button is greyed out initially, and may
+    description: Selecting an alias permits the user one-click deletion of the alias, using the 'Delete Alias' button.
+      The 'Delete Alias' button is greyed out initially, and may be enabled by means of a setting in the Settings
+      window.
+    evidence:
+    - README.md#Features
+  - name: Builds in the region may also be shown in a simple drop down list by clicking on it.
+    description: Builds in the region may also be shown in a simple drop down list by clicking on it.
+    evidence:
+    - README.md#Features
+  - name: Selecting a build permits the user one-click access to the build in the AWS console, using the 'View in
+      Console' button. The user is also permitted one-click ac
+    description: Selecting a build permits the user one-click access to the build in the AWS console, using the
+      'View in Console' button. The user is also permitted one-click access to create a fleet from the build in
+      the AWS console, using the 'Create Fleet' button.
+    evidence:
+    - README.md#Features
+  - name: 'Selecting a build permits the user one-click deletion of the build, using the ''Delete Build'' button.
+      The ''Delete Alias'' button is greyed out initially, and may '
+    description: Selecting a build permits the user one-click deletion of the build, using the 'Delete Build' button.
+      The 'Delete Alias' button is greyed out initially, and may be enabled by means of a setting in the Settings
+      window.
+    evidence:
+    - README.md#Features
+  - name: When closing the application, the user is offered the option to close any ports on any fleets that were
+      opened by the utility.
+    description: When closing the application, the user is offered the option to close any ports on any fleets that
+      were opened by the utility.
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - C++
+    - C#
+    - C
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/App.xaml.cs, src/KeyConvert/AssemblyInfo.cpp,
+    src/KeyConvert/CLR.cpp, src/KeyConvert/CLR.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-gamelift-remote-plus/blob/main/README.md
+  path: README.md
+  blob_sha: ed7b27b95420bfd8de8f0c51e13e8f55e33d5274
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 226893
+    C#: 55300
+    C: 18642
+    Batchfile: 6152
+- type: Git tree
+  status: captured
+  sha: 282ff1e787d0a83063d3f8d8c5a2933bd32857e6
+  truncated: false
+- type: source_file
+  path: src/App.xaml.cs
+  blob_sha: 3d56eb106743cbd195af24a5f682b4e22ea8945c
+  retrieved: true
+- type: source_file
+  path: src/KeyConvert/AssemblyInfo.cpp
+  blob_sha: af98f9a5cf7fd87c3aa27f71df906f507ca463a3
+  retrieved: true
+- type: source_file
+  path: src/KeyConvert/CLR.cpp
+  blob_sha: c3922374b07e2da557dbe49ef34c00d8a2bd74f8
+  retrieved: true
+- type: source_file
+  path: src/KeyConvert/CLR.h
+  blob_sha: 3cc4cd1c53c2ece5f831ddd2dbee8a07a8fa8144
+  retrieved: true

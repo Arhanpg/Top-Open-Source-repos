@@ -1,0 +1,157 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:31:29+00:00'
+evidence_fingerprint: 9e654573305e5be9b960fe6a43826af00f99da769c3ac395e50d0e486179f9f0
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/agent-app-ui
+  repository_id: 951274402
+  url: https://github.com/Azure/agent-app-ui
+  description: Chainlit user interface for conversational agent experiences in the Agent Landing Zone. Connects
+    to the orchestrator and supports customization and theming.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-26T00:03:16Z'
+  stars: 10
+  readme_url: https://github.com/Azure/agent-app-ui/blob/main/README.md
+  readme_path: README.md
+  readme_sha: dbb30f35f9672298c103dc883cefffe11214dab5
+  manifest_paths:
+  - Dockerfile
+  - pyproject.toml
+  - requirements.txt
+  - tests/Dockerfile
+  - .github/scripts/requirements.txt
+  source_files_inspected:
+  - app.py
+  - main.py
+  - src/gpt_rag_ui/__init__.py
+  - src/gpt_rag_ui/api/__init__.py
+  repository_tree:
+    status: captured
+    sha: 5abb8eacd579c21ceab7d4ef454afa6e68309671
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'page_type: sample languages: products: urlFragment: agent-app-ui name: Agent Landing Zone Web UI description:
+    Chainlit web UI for Agent Landing Zone, delivering conversational agent experiences on Microsoft Foundry and
+    Microsoft Agent Framework. -->'
+  why_used: Chainlit user interface for conversational agent experiences in the Agent Landing Zone. Connects to
+    the orchestrator and supports customization and theming.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - JavaScript
+    - PowerShell
+    - Shell
+    - CSS
+    - HTML
+    - Dockerfile
+    - Bicep
+    frameworks_and_libraries: []
+    dependencies:
+    - PyJWT
+    - PyYAML
+    - agent-framework-core
+    - agent-framework-durabletask
+    - aiohttp
+    - azure-appconfiguration
+    - azure-appconfiguration-provider
+    - azure-applicationinsights
+    - azure-cosmos
+    - azure-identity
+    - azure-monitor-opentelemetry
+    - azure-monitor-opentelemetry-exporter
+    - azure-storage-blob
+    - chainlit
+    - durabletask
+    - fastapi
+    - httpx
+    - itsdangerous
+    - jsonschema
+    - msal
+    - openai
+    - opentelemetry-instrumentation-httpx
+    - pydantic
+    - python-dotenv
+    - starlette
+    - tenacity
+    - types-grpcio
+    - uvicorn
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app.py, main.py, src/gpt_rag_ui/__init__.py,
+    src/gpt_rag_ui/api/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/agent-app-ui/blob/main/README.md
+  path: README.md
+  blob_sha: dbb30f35f9672298c103dc883cefffe11214dab5
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 3f63024734d4f5a88567222c038bab332d72c551
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: f82950b00ea742a14ad430191bac15bd9db33a89
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: f0715e08d930e7e9983cfdb87b664835ddab9d89
+  retrieved: true
+- type: manifest
+  path: tests/Dockerfile
+  blob_sha: 4f7cd99705aebe4aaf88fc3a830ad8fd9d406f18
+  retrieved: true
+- type: manifest
+  path: .github/scripts/requirements.txt
+  blob_sha: d63820f2222b381d8be70d5dd229ceee58a0b3cc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1590318
+    JavaScript: 28993
+    PowerShell: 16488
+    Shell: 12214
+    CSS: 8357
+    HTML: 4512
+    Dockerfile: 1177
+    Bicep: 31
+- type: Git tree
+  status: captured
+  sha: 5abb8eacd579c21ceab7d4ef454afa6e68309671
+  truncated: false
+- type: source_file
+  path: app.py
+  blob_sha: 2b07372584826b7307665f3d1b6c5abfdbf84afe
+  retrieved: true
+- type: source_file
+  path: main.py
+  blob_sha: fa261512e59644c3084337e7536439e8e276ed7d
+  retrieved: true
+- type: source_file
+  path: src/gpt_rag_ui/__init__.py
+  blob_sha: d0262b6bc249e6de145cbbebe25115a90f90b484
+  retrieved: true
+- type: source_file
+  path: src/gpt_rag_ui/api/__init__.py
+  blob_sha: 209cd78f1afcd71fb13342cf9516a3004e9d8907
+  retrieved: true

@@ -1,0 +1,143 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:49:29+00:00'
+evidence_fingerprint: 9e5f5697921580d797f983b48e0da1a199ff83ddc4a7318d3e3fc997ba7386f3
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/aigateway
+  repository_id: 1307068848
+  url: https://github.com/Azure/aigateway
+  description: Azure AI Gateway is a fully managed gateway for AI traffic.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-24T00:03:29Z'
+  stars: 26
+  readme_url: https://github.com/Azure/aigateway/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 11d605ad2c8c004d1fbf585880b05e4b9ed56bdc
+  manifest_paths:
+  - labs/package.json
+  - tools/migrate-apim/pyproject.toml
+  - labs/02-first-model-call/infra/package.json
+  - labs/02-first-model-call/infra/requirements.txt
+  - labs/04-federate-mcp-tools/infra/requirements.txt
+  - labs/11-entra-rbac/infra/package.json
+  source_files_inspected:
+  - labs/16-foundry-hosted-agent/infra/src/gateway-agent/main.py
+  - labs/33-copilot-obo-mcp/infra/mcp-server/server.py
+  - tools/migrate-apim/migrate_apim/__main__.py
+  - tools/migrate-apim/migrate_apim/cli.py
+  repository_tree:
+    status: captured
+    sha: 3b81ec3a5758b06632310e7a32a5c093e68fae33
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Secure, observe, and control AI apps and agents from one place. Build and deploy with confidence.**'
+  why_used: Azure AI Gateway is a fully managed gateway for AI traffic.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - JavaScript
+    - HCL
+    - Bicep
+    - CSS
+    - PowerShell
+    - Shell
+    - TypeScript
+    - C#
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@azure/identity'
+    - gray-matter
+    - httpx
+    - marked
+    - mcp
+    - openai
+    - shiki
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: labs/16-foundry-hosted-agent/infra/src/gateway-agent/main.py,
+    labs/33-copilot-obo-mcp/infra/mcp-server/server.py, tools/migrate-apim/migrate_apim/__main__.py, tools/migrate-apim/migrate_apim/cli.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/aigateway/blob/main/README.md
+  path: README.md
+  blob_sha: 11d605ad2c8c004d1fbf585880b05e4b9ed56bdc
+  retrieved: true
+- type: manifest
+  path: labs/package.json
+  blob_sha: a93af293db39bd99d67b6211983c550b05e73a7f
+  retrieved: true
+- type: manifest
+  path: tools/migrate-apim/pyproject.toml
+  blob_sha: a0d6fcea099a8e42c304eff7794d8f0eb3709e4b
+  retrieved: true
+- type: manifest
+  path: labs/02-first-model-call/infra/package.json
+  blob_sha: 1fcc2f97d73c2b895e84d6433e1f5ce715eff1db
+  retrieved: true
+- type: manifest
+  path: labs/02-first-model-call/infra/requirements.txt
+  blob_sha: 219176c3708385e6c156071510f19b40d27ca5e8
+  retrieved: true
+- type: manifest
+  path: labs/04-federate-mcp-tools/infra/requirements.txt
+  blob_sha: 7fb07e6306d36ea1adb2ce45e68920e53a0a4525
+  retrieved: true
+- type: manifest
+  path: labs/11-entra-rbac/infra/package.json
+  blob_sha: 6836f569c037e3feb26e0ac6d5669435a9edb962
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1684560
+    Jupyter Notebook: 490773
+    JavaScript: 416247
+    HCL: 370113
+    Bicep: 345122
+    CSS: 132782
+    PowerShell: 117745
+    Shell: 109998
+    TypeScript: 7535
+    C#: 4902
+    Dockerfile: 580
+- type: Git tree
+  status: captured
+  sha: 3b81ec3a5758b06632310e7a32a5c093e68fae33
+  truncated: false
+- type: source_file
+  path: labs/16-foundry-hosted-agent/infra/src/gateway-agent/main.py
+  blob_sha: f1b3c2e2d0ab2787895ed3b1a4da7c2ce34d4d31
+  retrieved: true
+- type: source_file
+  path: labs/33-copilot-obo-mcp/infra/mcp-server/server.py
+  blob_sha: 9c4fef57a8fdfc9313c562222e00790a8780753e
+  retrieved: true
+- type: source_file
+  path: tools/migrate-apim/migrate_apim/__main__.py
+  blob_sha: bfdcd0c1158dff4fcc25157b317419f0a89dd33f
+  retrieved: true
+- type: source_file
+  path: tools/migrate-apim/migrate_apim/cli.py
+  blob_sha: 19e0f9a9a27bd53efa820c527c76f056be82cd93
+  retrieved: true

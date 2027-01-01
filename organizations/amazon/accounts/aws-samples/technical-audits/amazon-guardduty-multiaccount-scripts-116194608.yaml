@@ -1,0 +1,82 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:52:24+00:00'
+evidence_fingerprint: 9bc6b642b02ebb565dbdbab8275c926b9cf5cf1bbccbb3444694510a4bc82d19
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-guardduty-multiaccount-scripts
+  repository_id: 116194608
+  url: https://github.com/aws-samples/amazon-guardduty-multiaccount-scripts
+  description: This script automates the process of running the GuardDuty multi-account workflow across a group
+    of accounts that are in your control
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-09-17T14:57:07Z'
+  stars: 131
+  readme_url: https://github.com/aws-samples/amazon-guardduty-multiaccount-scripts/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 27f4f944ea76bca34868044ed411b5e06f7b07b9
+  manifest_paths: []
+  source_files_inspected:
+  - disableguardduty.py
+  - enableguardduty.py
+  - updatefeatures.py
+  repository_tree:
+    status: captured
+    sha: a2bdbb4d571d4079f700c312cf8ddcecedfca421
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: These scripts automate the process of enabling and disabling Amazon GuardDuty simultaneously across a
+    group of AWS accounts that are in your control. (Note, that you can have one master account and up to a 1000
+    member accounts).
+  why_used: This script automates the process of running the GuardDuty multi-account workflow across a group of
+    accounts that are in your control
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: disableguardduty.py,
+    enableguardduty.py, updatefeatures.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-guardduty-multiaccount-scripts/blob/master/README.md
+  path: README.md
+  blob_sha: 27f4f944ea76bca34868044ed411b5e06f7b07b9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 43794
+- type: Git tree
+  status: captured
+  sha: a2bdbb4d571d4079f700c312cf8ddcecedfca421
+  truncated: false
+- type: source_file
+  path: disableguardduty.py
+  blob_sha: 951f84e1cfba29f75e62731857d96a15ca6bbef9
+  retrieved: true
+- type: source_file
+  path: enableguardduty.py
+  blob_sha: 857ab084fa3c23d7fce9041b998fabaa2612b210
+  retrieved: true
+- type: source_file
+  path: updatefeatures.py
+  blob_sha: 1361170195f6fa5cc3de69503e02d75ab79afc22
+  retrieved: true

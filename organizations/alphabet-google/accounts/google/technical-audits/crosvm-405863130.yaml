@@ -1,0 +1,210 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:29:37+00:00'
+evidence_fingerprint: bc167b9593435fc0abfafbb3ac9184b0ef035f4a4f3a2f97ed508158bdc4ca54
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/crosvm
+  repository_id: 405863130
+  url: https://github.com/google/crosvm
+  description: The Chrome OS Virtual Machine Monitor - Mirror of https://chromium.googlesource.com/crosvm/crosvm/
+  default_branch: main
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-24T03:26:18Z'
+  stars: 1401
+  readme_url: https://github.com/google/crosvm/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4d85b1ad34c5001df247cf4b6c0c776a6998bf64
+  manifest_paths:
+  - Cargo.toml
+  - pyproject.toml
+  - aarch64/Cargo.toml
+  - aarch64_sys_reg/Cargo.toml
+  - acpi_tables/Cargo.toml
+  - android_audio/Cargo.toml
+  source_files_inspected:
+  - aarch64/src/lib.rs
+  - aarch64_sys_reg/src/lib.rs
+  - acpi_tables/src/lib.rs
+  - android_audio/src/lib.rs
+  repository_tree:
+    status: captured
+    sha: 90f81c390048798df085e6923ef23a405a59340f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**The ChromeOS Virtual Machine Monitor**'
+  why_used: The Chrome OS Virtual Machine Monitor - Mirror of https://chromium.googlesource.com/crosvm/crosvm/
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - Python
+    - C
+    - Shell
+    - Dockerfile
+    - Starlark
+    - Makefile
+    - PowerShell
+    - Assembly
+    - HTML
+    - Linker Script
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - aarch64_sys_reg
+    - acpi_tables
+    - anyhow
+    - arch
+    - argh
+    - argh_helpers
+    - async-trait
+    - audio_streams
+    - base
+    - cfg-if
+    - crash_report
+    - cros_async
+    - cros_fdt
+    - cros_tracing
+    - crosvm_cli
+    - device_virtio_block
+    - device_virtio_console
+    - device_virtio_net
+    - device_virtio_rng
+    - device_virtio_scsi
+    - device_virtio_snd
+    - device_virtio_tpm
+    - device_virtio_vsock
+    - devices
+    - disk
+    - document-features
+    - futures
+    - gdbstub
+    - gdbstub_arch
+    - hypervisor
+    - jail
+    - kernel_cmdline
+    - kernel_loader
+    - kvm_sys
+    - libc
+    - libcras
+    - log
+    - metrics
+    - metrics_events
+    - net_util
+    - proc_init
+    - protobuf
+    - protos
+    - rand
+    - remain
+    - resources
+    - rutabaga_gfx
+    - scudo
+    - serde
+    - serde_json
+    - serde_keyvalue
+    - smallvec
+    - static_assertions
+    - swap
+    - sync
+    - tempfile
+    - thiserror
+    - uuid
+    - vendor_devices
+    - vm_control
+    - vm_memory
+    - vmm_vhost
+    - zerocopy
+    build_and_package_tools:
+    - Cargo manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: aarch64/src/lib.rs,
+    aarch64_sys_reg/src/lib.rs, acpi_tables/src/lib.rs, android_audio/src/lib.rs'
+  setup_and_usage:
+  - '🚀 Getting Started: The recommended way to build and develop crosvm is using the provided development container.'
+  - 'Basic Usage: Follow this example usage to run a'
+  limitations:
+  - '🔒 Security Architecture: crosvm is designed with a "process-per-device" model:'
+  - '🔒 Security Architecture: 1. **Main Process**: Handles VM initialization and core orchestration.'
+  - '🔒 Security Architecture: 1. **Device Processes**: Each virtio device can be forked into its own process.'
+  - '🔒 Security Architecture: 1. **Sandboxing**: Each device process is jailed using'
+  - '🔒 Security Architecture: - **Namespaces**: VFS (pivot_root), PID, User, and Network isolation.'
+  - '🔒 Security Architecture: - **Seccomp**: Strict BPF filters restrict syscalls to only those required by the
+    specific'
+  - '🔒 Security Architecture: - **Capabilities**: All unnecessary Linux capabilities are dropped.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/crosvm/blob/main/README.md
+  path: README.md
+  blob_sha: 4d85b1ad34c5001df247cf4b6c0c776a6998bf64
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: 1c5131ba239a9b6a94576c0bc3778221cf75784a
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 2d341f3d8c3e2ff61975b7020a723d56ac08ced0
+  retrieved: true
+- type: manifest
+  path: aarch64/Cargo.toml
+  blob_sha: 2b822253645f6dcf1fb56544f9c4a4f5b77bdac8
+  retrieved: true
+- type: manifest
+  path: aarch64_sys_reg/Cargo.toml
+  blob_sha: 32a1a5af52c210dfbd05dcf4826d9cd6fd25aa26
+  retrieved: true
+- type: manifest
+  path: acpi_tables/Cargo.toml
+  blob_sha: 543801943e2dc6ba973aa1e879b25c839c844c30
+  retrieved: true
+- type: manifest
+  path: android_audio/Cargo.toml
+  blob_sha: 03657b9317296feb944eb6d7ab95e8faac122332
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 13760868
+    Python: 301082
+    C: 98116
+    Shell: 81580
+    Dockerfile: 12832
+    Starlark: 12812
+    Makefile: 9921
+    PowerShell: 5800
+    Assembly: 1780
+    HTML: 841
+    Linker Script: 746
+    Batchfile: 113
+- type: Git tree
+  status: captured
+  sha: 90f81c390048798df085e6923ef23a405a59340f
+  truncated: false
+- type: source_file
+  path: aarch64/src/lib.rs
+  blob_sha: c57b262f045d69bd389527d6def7a6620f945dff
+  retrieved: true
+- type: source_file
+  path: aarch64_sys_reg/src/lib.rs
+  blob_sha: 4fc00f9554b8fb8f02d71ee571bb9a1484cee991
+  retrieved: true
+- type: source_file
+  path: acpi_tables/src/lib.rs
+  blob_sha: 8664c36d619a76ab6ebf7015e9f76df7422fc1c9
+  retrieved: true
+- type: source_file
+  path: android_audio/src/lib.rs
+  blob_sha: 3204df7d21db2873a3474ea3d5f8cf733efa707c
+  retrieved: true

@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:31:04+00:00'
+evidence_fingerprint: 1150c4f9335d3f393375394e190a53b54655cc037d03afc5d52ffc5730eda0df
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/nova-prompt-optimizer
+  repository_id: 1008631029
+  url: https://github.com/aws/nova-prompt-optimizer
+  description: A Python SDK for optimizing prompts for Amazon Nova Models.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-16T17:31:20Z'
+  stars: 57
+  readme_url: https://github.com/aws/nova-prompt-optimizer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b3735b0066034c0cb59fad836ec8c73bd5df49e3
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  source_files_inspected:
+  - src/amzn_nova_prompt_optimizer/__init__.py
+  - src/amzn_nova_prompt_optimizer/__version__.py
+  - src/amzn_nova_prompt_optimizer/core/evaluation/__init__.py
+  repository_tree:
+    status: captured
+    sha: ad5642884c975d8c685b1e261075984870ce9dd4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A Python SDK for optimizing prompts for Amazon Nova and other models deployed on AWS.
+  why_used: A Python SDK for optimizing prompts for Amazon Nova Models.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - boto3-stubs
+    - botocore
+    - dspy
+    - h11
+    - jinja2
+    - numpy
+    - setuptools
+    - urllib3
+    - virtualenv
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/amzn_nova_prompt_optimizer/__init__.py,
+    src/amzn_nova_prompt_optimizer/__version__.py, src/amzn_nova_prompt_optimizer/core/__init__.py, src/amzn_nova_prompt_optimizer/core/evaluation/__init__.py'
+  setup_and_usage:
+  - 'Installation: Install the library using'
+  - 'Installation: pip3 install nova-prompt-optimizer'
+  - '🚀 Quick Start: SageMaker Endpoints: Optimize prompts for models deployed on Amazon SageMaker in just a few
+    steps:'
+  - 'Example Usage: from amzn_nova_prompt_optimizer.core.input_adapters.dataset_adapter import JSONDatasetAdapter'
+  - 'Example Usage: input_columns = {"input"}'
+  - 'Example Usage: output_columns = {"answer"}'
+  - 'Example Usage: dataset_adapter = JSONDatasetAdapter(input_columns, output_columns)'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/nova-prompt-optimizer/blob/main/README.md
+  path: README.md
+  blob_sha: b3735b0066034c0cb59fad836ec8c73bd5df49e3
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: bafcc588b90e0b935c62c8c239d5493597809acf
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 7ce34ca29fad66fa6aaad8a7a3aa4c06d753f360
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 306006
+    Shell: 618
+- type: Git tree
+  status: captured
+  sha: ad5642884c975d8c685b1e261075984870ce9dd4
+  truncated: false
+- type: source_file
+  path: src/amzn_nova_prompt_optimizer/__init__.py
+  blob_sha: b4d058e51b07b8352f897392707a28d92d467734
+  retrieved: true
+- type: source_file
+  path: src/amzn_nova_prompt_optimizer/__version__.py
+  blob_sha: 1383b0a55bbdcc1be22ccd6791627e51f14e96e0
+  retrieved: true
+- type: source_file
+  path: src/amzn_nova_prompt_optimizer/core/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/amzn_nova_prompt_optimizer/core/evaluation/__init__.py
+  blob_sha: bc64a1a60fb9c129f49e1ce69c00e08502520907
+  retrieved: true

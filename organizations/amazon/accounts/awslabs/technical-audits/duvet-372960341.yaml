@@ -1,0 +1,179 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:27:44+00:00'
+evidence_fingerprint: 0bd30e921bd608b9d023de3b946f11c0b3c0fd2c62cbc690bd4bf6f44867121e
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/duvet
+  repository_id: 372960341
+  url: https://github.com/awslabs/duvet
+  description: A requirements traceability tool
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-07T15:01:47Z'
+  stars: 182
+  readme_url: https://github.com/awslabs/duvet/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 273a356aefdfa366373f53f112b8ef25fa26bbcc
+  manifest_paths:
+  - Cargo.toml
+  - duvet-core/Cargo.toml
+  - duvet-coverage/Cargo.toml
+  - duvet-macros/Cargo.toml
+  - duvet/Cargo.toml
+  - xtask/Cargo.toml
+  source_files_inspected:
+  - duvet-core/src/lib.rs
+  - duvet-coverage/src/lib.rs
+  - duvet-macros/src/lib.rs
+  - duvet/src/lib.rs
+  repository_tree:
+    status: captured
+    sha: 890a7e564db31ec3b181b4ad4f0f65e4e41e50a5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Duvet is a tool that establishes a bidirectional link between implementation and specification. This
+    practice is called requirements traceability, which is defined as:'
+  why_used: A requirements traceability tool
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - JavaScript
+    - HTML
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - anyhow
+    - blake3
+    - bolero
+    - bytes
+    - clap
+    - console
+    - darling
+    - duvet-core
+    - duvet-coverage
+    - duvet-macros
+    - futures
+    - glob
+    - globset
+    - http
+    - insta
+    - lazy_static
+    - miette
+    - mimalloc
+    - once_cell
+    - proc-macro2
+    - pulldown-cmark
+    - quick-xml
+    - quote
+    - regex
+    - reqwest
+    - rustc-hash
+    - schemars
+    - serde
+    - serde_json
+    - serde_spanned
+    - similar
+    - slug
+    - syn
+    - thiserror
+    - tokio
+    - tokio-util
+    - toml
+    - toml_edit
+    - tracing
+    - tracing-subscriber
+    - tree-sitter
+    - tree-sitter-java
+    - triple_accel
+    - url
+    - v_jsonescape
+    - verus_builtin
+    - verus_builtin_macros
+    - vstd
+    - xshell
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: duvet-core/src/lib.rs,
+    duvet-coverage/src/lib.rs, duvet-macros/src/lib.rs, duvet/src/lib.rs'
+  setup_and_usage:
+  - 'Quick Start: Before getting started, Duvet requires a rust toolchain.'
+  - 'Quick Start: $ cargo install duvet --locked'
+  - 'Quick Start: 2. Initialize repository'
+  - 'Quick Start: In this example, we are using Rust. However, Duvet can be used with any language.'
+  - 'Quick Start: $ duvet init --lang-rust --specification https://www.rfc-editor.org/rfc/rfc2324'
+  - 'Quick Start: 3. Add a implementation comment in the project'
+  - 'Quick Start: //= https://www.rfc-editor.org/rfc/rfc2324#section-2.1.1'
+  - 'Quick Start: //# A coffee pot server MUST accept both the BREW and POST method'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/duvet/blob/main/README.md
+  path: README.md
+  blob_sha: 273a356aefdfa366373f53f112b8ef25fa26bbcc
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: 8b66d3013bc46ef1668257b4872d619e3edccdd5
+  retrieved: true
+- type: manifest
+  path: duvet-core/Cargo.toml
+  blob_sha: 09bb1a25834f776021f402f4d8657472cecfb477
+  retrieved: true
+- type: manifest
+  path: duvet-coverage/Cargo.toml
+  blob_sha: c7254cf2f2f8b7467c2c2460e12d587598c7c01a
+  retrieved: true
+- type: manifest
+  path: duvet-macros/Cargo.toml
+  blob_sha: 6255f9c5b4ba73bf65358b64dc31bce3a088e3a3
+  retrieved: true
+- type: manifest
+  path: duvet/Cargo.toml
+  blob_sha: a84ae34987949bb8497ed6c9d67189c42aa21170
+  retrieved: true
+- type: manifest
+  path: xtask/Cargo.toml
+  blob_sha: 331ece94aa3f9bb8aac675d554166e4911a1cb16
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 1006991
+    JavaScript: 37585
+    HTML: 334
+    Makefile: 220
+- type: Git tree
+  status: captured
+  sha: 890a7e564db31ec3b181b4ad4f0f65e4e41e50a5
+  truncated: false
+- type: source_file
+  path: duvet-core/src/lib.rs
+  blob_sha: 3dbf7c96f224e88e91087db3266313a23254bb31
+  retrieved: true
+- type: source_file
+  path: duvet-coverage/src/lib.rs
+  blob_sha: 8927fdfe5333a2b4a091ffca28e9cc7705edca3a
+  retrieved: true
+- type: source_file
+  path: duvet-macros/src/lib.rs
+  blob_sha: 47cf692f684d290b014b4ae1e1c5af727399b767
+  retrieved: true
+- type: source_file
+  path: duvet/src/lib.rs
+  blob_sha: 18c767dbb4b2f54153040097f8377499e3e70d89
+  retrieved: true

@@ -1,0 +1,137 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:41:33+00:00'
+evidence_fingerprint: a97d382aa152a220be34e9ce72068b7533783291e884d2c3942c4b494ef7cfad
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/eventarc-web-feed
+  repository_id: 567846831
+  url: https://github.com/GoogleCloudPlatform/eventarc-web-feed
+  description: A serverless and extensible event-driven system for reacting to legacy web feed events
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-26T04:28:21Z'
+  stars: 7
+  readme_url: https://github.com/GoogleCloudPlatform/eventarc-web-feed/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6f3d7e72ac1bf6a6473853df43b4d9f5389a21a8
+  manifest_paths:
+  - Makefile
+  - .devcontainer/Dockerfile
+  - src/feed-reader/go.mod
+  - src/subscribers/_example_subscriber/requirements.txt
+  - src/subscribers/chat-publisher/requirements.txt
+  - src/subscribers/gcp-health-slack-publisher/requirements.txt
+  source_files_inspected:
+  - src/subscribers/_example_subscriber/main.py
+  - src/subscribers/chat-publisher/main.py
+  - src/subscribers/gcp-health-slack-publisher/main.py
+  - src/subscribers/slack-publisher/main.py
+  repository_tree:
+    status: captured
+    sha: 1c98ca1018e9a4f9df0becaecf7c591b7d8bf18a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Web syndication is a form of syndication in which content is made available from one website to other
+    sites via pollable feeds. Over the years, the industry has standardized around certain web syndication web feed
+    protocols such as RSS, Atom), and most recently, JSON Feed, for exposing site content updates to users. Despite
+    the age of these protocols, they are still widely used today for publishing consumable feeds.
+  why_used: A serverless and extensible event-driven system for reacting to legacy web feed events
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Python
+    - Go
+    - Shell
+    - Makefile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - cloud.google.com/go/firestore
+    - cloud.google.com/go/pubsub
+    - functions-framework
+    - github.com/GoogleCloudPlatform/functions-framework-go
+    - github.com/cloudevents/sdk-go/v2
+    - github.com/mmcdole/gofeed
+    - html-slacker
+    - requests
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/subscribers/_example_subscriber/main.py,
+    src/subscribers/chat-publisher/main.py, src/subscribers/gcp-health-slack-publisher/main.py, src/subscribers/slack-publisher/main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/eventarc-web-feed/blob/main/README.md
+  path: README.md
+  blob_sha: 6f3d7e72ac1bf6a6473853df43b4d9f5389a21a8
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: c6570e62edd3d417c60a82570482cd8ecdf552c1
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 9b5589074df6ce1a19ed1c6190f7e7d2c402611f
+  retrieved: true
+- type: manifest
+  path: src/feed-reader/go.mod
+  blob_sha: 5fb85699c8bb433e5becf5e3de934c100079c8ad
+  retrieved: true
+- type: manifest
+  path: src/subscribers/_example_subscriber/requirements.txt
+  blob_sha: 3470832406a1e8e9925a8330e465a6d286c2f217
+  retrieved: true
+- type: manifest
+  path: src/subscribers/chat-publisher/requirements.txt
+  blob_sha: 08b4589e5393f53a84497d81529e105ee0dc0188
+  retrieved: true
+- type: manifest
+  path: src/subscribers/gcp-health-slack-publisher/requirements.txt
+  blob_sha: d0d8717ad36af095c45c90e09becffda9cd02d06
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 24511
+    Python: 11956
+    Go: 4568
+    Shell: 4252
+    Makefile: 3237
+    Dockerfile: 991
+- type: Git tree
+  status: captured
+  sha: 1c98ca1018e9a4f9df0becaecf7c591b7d8bf18a
+  truncated: false
+- type: source_file
+  path: src/subscribers/_example_subscriber/main.py
+  blob_sha: 1fa03bf5ae8f777757c24d24ef3e307e19467b5a
+  retrieved: true
+- type: source_file
+  path: src/subscribers/chat-publisher/main.py
+  blob_sha: 0efe16d2fd15da9c1cdd94793fb7e57b2551286c
+  retrieved: true
+- type: source_file
+  path: src/subscribers/gcp-health-slack-publisher/main.py
+  blob_sha: 8e650de1e81c83715c55706b96409fc3cba9dc3b
+  retrieved: true
+- type: source_file
+  path: src/subscribers/slack-publisher/main.py
+  blob_sha: e4c6ebd5e14e7a982adfd50d4e0168382b9abdbd
+  retrieved: true

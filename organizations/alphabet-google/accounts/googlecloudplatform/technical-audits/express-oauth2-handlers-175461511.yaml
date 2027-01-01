@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:43:36+00:00'
+evidence_fingerprint: 8e8c27cc394836ee2a993b1dc52abab5bd6c1058065caa95f6a6108c69173ff0
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/express-oauth2-handlers
+  repository_id: 175461511
+  url: https://github.com/GoogleCloudPlatform/express-oauth2-handlers
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-24T19:03:25Z'
+  stars: 23
+  readme_url: https://github.com/GoogleCloudPlatform/express-oauth2-handlers/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 89590a252863ca31dc36b3b16843150bba488c78
+  manifest_paths:
+  - package.json
+  - samples/package.json
+  - system-test/function/package.json
+  source_files_inspected:
+  - index.js
+  - system-test/function/index.js
+  - .jsdoc.js
+  - .kokoro/docs.sh
+  repository_tree:
+    status: captured
+    sha: 32fd930134298802a11089307d893e1cc0324c86
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This library provides pre-built boilerplate code for obtaining and storing OAuth 2.0 tokens on Google
+    Cloud Platform.
+  why_used: This library provides pre-built boilerplate code for obtaining and storing OAuth 2.0 tokens on Google
+    Cloud Platform.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Shell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@google-cloud/datastore'
+    - '@google-cloud/kms'
+    - ava
+    - cookie
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-node
+    - eslint-plugin-prettier
+    - google-auth-library
+    - googleapis
+    - nconf
+    - nyc
+    - pify
+    - prettier
+    - proxyquire
+    - sha.js
+    - sinon
+    - swap-case
+    - tweetnacl
+    - tweetnacl-util
+    - uuid
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: index.js, system-test/function/index.js,
+    .jsdoc.js, .kokoro/docs.sh'
+  setup_and_usage:
+  - 'Installation: npm install @google-cloud/express-oauth2-handlers'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/express-oauth2-handlers/blob/master/README.md
+  path: README.md
+  blob_sha: 89590a252863ca31dc36b3b16843150bba488c78
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 1c4811e60f44468a4f4a2eeaa8274431a41c1cbb
+  retrieved: true
+- type: manifest
+  path: samples/package.json
+  blob_sha: c0c9653a4b21a5f0d0d8e6e017771ecde10ce0f3
+  retrieved: true
+- type: manifest
+  path: system-test/function/package.json
+  blob_sha: b860def8ccae6722636f1083fb0192a70d06856c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 54627
+    Shell: 6559
+    Batchfile: 1054
+- type: Git tree
+  status: captured
+  sha: 32fd930134298802a11089307d893e1cc0324c86
+  truncated: false
+- type: source_file
+  path: index.js
+  blob_sha: 78f2c1aaa3131304e289fce4ac250239104f0a57
+  retrieved: true
+- type: source_file
+  path: system-test/function/index.js
+  blob_sha: fca42e492985ea5efb67da6c28382e1f64e5d7d1
+  retrieved: true
+- type: source_file
+  path: .jsdoc.js
+  blob_sha: 4ebdf9b8c299d87bd125999687c66b69c3edcb78
+  retrieved: true
+- type: source_file
+  path: .kokoro/docs.sh
+  blob_sha: a4f318794e6a5c234c78f7be7c21a34b833e0b0e
+  retrieved: true

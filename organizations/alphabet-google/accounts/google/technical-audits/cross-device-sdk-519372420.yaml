@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:27:12+00:00'
+evidence_fingerprint: 8142970828c157309c7773a3a2c0204ce1b51c6ff6d8e69c457597dbc8cb8b39
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/cross-device-sdk
+  repository_id: 519372420
+  url: https://github.com/google/cross-device-sdk
+  description: The Cross device SDK allows developers to build rich multi-device experiences with a simple and intuitive
+    set of APIs
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-08-25T20:04:25Z'
+  stars: 104
+  readme_url: https://github.com/google/cross-device-sdk/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d8d9c602a2032c150a9ce76507cba031486c759f
+  manifest_paths:
+  - build.gradle.kts
+  - crossdevice/build.gradle.kts
+  source_files_inspected:
+  - crossdevice/src/main/kotlin/com/google/ambient/crossdevice/analytics/FirelogLoggerTransport.kt
+  - crossdevice/src/main/kotlin/com/google/ambient/crossdevice/connections/ConnectionsException.kt
+  - crossdevice/src/main/kotlin/com/google/ambient/crossdevice/connections/RemoteConnection.kt
+  - crossdevice/src/main/kotlin/com/google/ambient/crossdevice/connections/RemoteConnectionImpl.kt
+  repository_tree:
+    status: captured
+    sha: 98d2ec43930f38d3a27298c13fa2f216ffbcf401
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: First announced during the Google I/O ‘22 Multi-device development session, our Cross device SDK allows
+    developers to build rich multi-device experiences with a simple and intuitive set of APIs. This SDK abstracts
+    away the intricacies involved with working with device discovery, authentication, and connection protocols,
+    allowing you to focus on what matters most—building delightful user experiences and connecting these experiences
+    across a variety of form factors and platforms.
+  why_used: The Cross device SDK allows developers to build rich multi-device experiences with a simple and intuitive
+    set of APIs
+  core_features: []
+  technology_stack:
+    languages:
+    - Kotlin
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: crossdevice/src/main/kotlin/com/google/ambient/crossdevice/analytics/FirelogLoggerTransport.kt,
+    crossdevice/src/main/kotlin/com/google/ambient/crossdevice/connections/ConnectionsException.kt, crossdevice/src/main/kotlin/com/google/ambient/crossdevice/connections/RemoteConnection.kt,
+    crossdevice/src/main/kotlin/com/google/ambient/crossdevice/connections/RemoteConnectionImpl.kt'
+  setup_and_usage:
+  - 'Getting started with Developer Preview: to get started and try out the Developer Preview of the Cross device
+    SDK for'
+  - 'Getting started with Developer Preview: Android. Make sure to check out our Rock Paper Scissor sample app'
+  - 'Getting started with Developer Preview: on GitHub for a demonstration on how to work with the various APIs
+    and our'
+  - 'Getting started with Developer Preview: Multi-device development session'
+  - 'Getting started with Developer Preview: for a general overview of the SDK.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/cross-device-sdk/blob/main/README.md
+  path: README.md
+  blob_sha: d8d9c602a2032c150a9ce76507cba031486c759f
+  retrieved: true
+- type: manifest
+  path: build.gradle.kts
+  blob_sha: fa3e4c5c8720fadc59b60991675d8cb31312be03
+  retrieved: true
+- type: manifest
+  path: crossdevice/build.gradle.kts
+  blob_sha: e3e06957c4f5083392b25fdb4a249e397f69be51
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Kotlin: 184777
+- type: Git tree
+  status: captured
+  sha: 98d2ec43930f38d3a27298c13fa2f216ffbcf401
+  truncated: false
+- type: source_file
+  path: crossdevice/src/main/kotlin/com/google/ambient/crossdevice/analytics/FirelogLoggerTransport.kt
+  blob_sha: ce24da3164b254e63cf5e427ef1aa9e70ccd13d3
+  retrieved: true
+- type: source_file
+  path: crossdevice/src/main/kotlin/com/google/ambient/crossdevice/connections/ConnectionsException.kt
+  blob_sha: 2edb9ca9fb092bb2ec2264969462956f67104de2
+  retrieved: true
+- type: source_file
+  path: crossdevice/src/main/kotlin/com/google/ambient/crossdevice/connections/RemoteConnection.kt
+  blob_sha: 69f188b6f406c1e4ceb84cefcc65f7c2511fef63
+  retrieved: true
+- type: source_file
+  path: crossdevice/src/main/kotlin/com/google/ambient/crossdevice/connections/RemoteConnectionImpl.kt
+  blob_sha: 9e17154842bb6e99bf3f07cc81c242e88af0f6b9
+  retrieved: true

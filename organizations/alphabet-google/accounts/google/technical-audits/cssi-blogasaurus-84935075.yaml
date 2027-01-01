@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:38:12+00:00'
+evidence_fingerprint: 107c22f0c649c63ed17bbad12846e51a686b7975b0cc9fe60d54b13389a536fa
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/cssi-blogasaurus
+  repository_id: 84935075
+  url: https://github.com/google/cssi-blogasaurus
+  description: A sample web app project from the Computer Science Summer Institute.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-06-05T00:00:11Z'
+  stars: 7
+  readme_url: https://github.com/google/cssi-blogasaurus/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 75b936f5f3a0badb4a60f9a88c41590c5776ad2e
+  manifest_paths: []
+  source_files_inspected:
+  - main.py
+  - models.py
+  - static/comment.js
+  repository_tree:
+    status: captured
+    sha: 21a4b42d500005b9cdd3119162f517f4ad94e5da
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a simple web application that hosts a blog with comments. It is part of the educational curriculum
+    used at Google's [Computer Science Summer Institute](https://edu.google.com/resources/programs/computer-science-summer-institute/).
+  why_used: A sample web app project from the Computer Science Summer Institute.
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - Python
+    - JavaScript
+    - CSS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, models.py,
+    static/comment.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/cssi-blogasaurus/blob/master/README.md
+  path: README.md
+  blob_sha: 75b936f5f3a0badb4a60f9a88c41590c5776ad2e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 8634
+    Python: 6784
+    JavaScript: 1681
+    CSS: 1110
+- type: Git tree
+  status: captured
+  sha: 21a4b42d500005b9cdd3119162f517f4ad94e5da
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: dd19a537815d2583c1bef0fa53b0437a629cb933
+  retrieved: true
+- type: source_file
+  path: models.py
+  blob_sha: 5f1b51ee63ba640a6118b1c55430eab164626a9d
+  retrieved: true
+- type: source_file
+  path: static/comment.js
+  blob_sha: b4718fc9d2943a284247ac4ce74b65b9c899b63c
+  retrieved: true

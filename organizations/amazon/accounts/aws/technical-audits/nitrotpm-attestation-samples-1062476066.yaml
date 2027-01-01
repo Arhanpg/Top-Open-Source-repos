@@ -1,0 +1,65 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:26:20+00:00'
+evidence_fingerprint: 68508d81179e1a46191404c90ebbc65de02324a28f06c15b424468bded69466e
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/nitrotpm-attestation-samples
+  repository_id: 1062476066
+  url: https://github.com/aws/nitrotpm-attestation-samples
+  description: NitroTPM Attestation Samples
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-08T14:56:42Z'
+  stars: 22
+  readme_url: https://github.com/aws/nitrotpm-attestation-samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: be86306ab296bcc90df6281386d847e41bf84c2f
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 2fdf1703b1320928d69c4f4761ab53838df15b1b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains configurations and examples for creating Attestable AMIs. At the moment, this
+    includes:'
+  why_used: NitroTPM Attestation Samples
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Nix
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/nitrotpm-attestation-samples/blob/main/README.md
+  path: README.md
+  blob_sha: be86306ab296bcc90df6281386d847e41bf84c2f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 271479
+    Nix: 61672
+- type: Git tree
+  status: captured
+  sha: 2fdf1703b1320928d69c4f4761ab53838df15b1b
+  truncated: false

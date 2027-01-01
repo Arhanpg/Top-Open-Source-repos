@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:39:32+00:00'
+evidence_fingerprint: 1e50af29ad4a5b5aff051492f258ed50fa4c505256488504175534e5693a24bb
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/pgactive
+  repository_id: 623729642
+  url: https://github.com/aws/pgactive
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-10T16:48:53Z'
+  stars: 1115
+  readme_url: https://github.com/aws/pgactive/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d6f708e566bc705ba1f1cdfa3a6c4144bb724ea9
+  manifest_paths: []
+  source_files_inspected:
+  - src/compat/14/pg_dump/common.c
+  - src/compat/14/pg_dump/compress_io.c
+  - src/compat/14/pg_dump/compress_io.h
+  - src/compat/14/pg_dump/dumputils.c
+  repository_tree:
+    status: captured
+    sha: 777b18fc47e36c2a7ce8ad7a32d295eb52ef72ed
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: pgactive is a PostgreSQL replication extension for creating an active-active database.
+  why_used: pgactive is a PostgreSQL replication extension for creating an active-active database.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - PLpgSQL
+    - Perl
+    - Meson
+    - Makefile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/compat/14/pg_dump/common.c,
+    src/compat/14/pg_dump/compress_io.c, src/compat/14/pg_dump/compress_io.h, src/compat/14/pg_dump/dumputils.c'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/pgactive/blob/main/README.md
+  path: README.md
+  blob_sha: d6f708e566bc705ba1f1cdfa3a6c4144bb724ea9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 7817335
+    PLpgSQL: 670399
+    Perl: 280938
+    Meson: 15462
+    Makefile: 11773
+    Shell: 2254
+- type: Git tree
+  status: captured
+  sha: 777b18fc47e36c2a7ce8ad7a32d295eb52ef72ed
+  truncated: false
+- type: source_file
+  path: src/compat/14/pg_dump/common.c
+  blob_sha: 52e64ace784abd0e6ed5e9f034c98d5c39ab4c27
+  retrieved: true
+- type: source_file
+  path: src/compat/14/pg_dump/compress_io.c
+  blob_sha: 7685a7d96fa5553d1061516b9d6139bde989c9d2
+  retrieved: true
+- type: source_file
+  path: src/compat/14/pg_dump/compress_io.h
+  blob_sha: 1eafbd84566868ea989283fd34b77ff2884d9f17
+  retrieved: true
+- type: source_file
+  path: src/compat/14/pg_dump/dumputils.c
+  blob_sha: 86a01e4391a43903d64e318cc8072e63a48cd2c0
+  retrieved: true

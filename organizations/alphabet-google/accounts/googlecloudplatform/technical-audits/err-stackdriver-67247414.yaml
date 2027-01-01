@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:34:08+00:00'
+evidence_fingerprint: a4ad7052a41e7d3c36811aa6ffc714aef935851d201666d48c5a65af9fece4c7
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/err-stackdriver
+  repository_id: 67247414
+  url: https://github.com/GoogleCloudPlatform/err-stackdriver
+  description: Google Cloud ChatOps plugin for Errbot
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2016-10-21T21:01:40Z'
+  stars: 14
+  readme_url: https://github.com/GoogleCloudPlatform/err-stackdriver/blob/master/README.rst
+  readme_path: README.rst
+  readme_sha: 22eedb08f7348db170d8001b94cbe1223ee8c224
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - tools/server/test_server.py
+  - bigquery.py
+  - charts/__init__.py
+  - charts/interval.py
+  repository_tree:
+    status: captured
+    sha: ae8eaa934b9ec5730cf41e4e99451bfcd90cb8e9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '.. image:: https://img.shields.io/travis/GoogleCloudPlatform/err-stackdriver/master.svg :target: https://travis-ci.org/GoogleCloudPlatform/err-stackdriver/'
+  why_used: Google Cloud ChatOps plugin for Errbot
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - google-api-python-client
+    - matplotlib
+    - oauth2client
+    - python-dateutil
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: tools/server/test_server.py,
+    bigquery.py, charts/__init__.py, charts/interval.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/err-stackdriver/blob/master/README.rst
+  path: README.rst
+  blob_sha: 22eedb08f7348db170d8001b94cbe1223ee8c224
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: b4e5976794cb78abe36903d24a077b66d9a7bc24
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 55119
+- type: Git tree
+  status: captured
+  sha: ae8eaa934b9ec5730cf41e4e99451bfcd90cb8e9
+  truncated: false
+- type: source_file
+  path: tools/server/test_server.py
+  blob_sha: b1e03ff343f5b29a9f3c3344717715b7b805900e
+  retrieved: true
+- type: source_file
+  path: bigquery.py
+  blob_sha: a405090eec9cd3101e9923570817cc381f535d6a
+  retrieved: true
+- type: source_file
+  path: charts/__init__.py
+  blob_sha: c8ac9d354ee760c0c4b7cb2271ce49bcf3675b58
+  retrieved: true
+- type: source_file
+  path: charts/interval.py
+  blob_sha: 74a5ddf0ff52c3f8782d7ebc7cb464ff567d8b50
+  retrieved: true

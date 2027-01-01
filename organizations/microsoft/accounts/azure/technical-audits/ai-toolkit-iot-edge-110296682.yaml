@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:48:24+00:00'
+evidence_fingerprint: 775aab4103f824a693616b9f864dc7beaafcd14e9d778ad56895efe980bf5227
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/ai-toolkit-iot-edge
+  repository_id: 110296682
+  url: https://github.com/Azure/ai-toolkit-iot-edge
+  description: AI Toolkit for Azure IoT Edge
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-11-28T19:35:41Z'
+  stars: 193
+  readme_url: https://github.com/Azure/ai-toolkit-iot-edge/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e4c2d6775888d483420e0a382e635fba1555bd65
+  manifest_paths: []
+  source_files_inspected:
+  - amliotedge/datagenerators/SimulatedDevice.py
+  - amliotedge/Extensions/IoTEdge/install.sh
+  - IoT Edge anomaly detection tutorial/iot_score.py
+  - MNIST classification with TensorFlow/webservice_driver.py
+  repository_tree:
+    status: captured
+    sha: b2a45fa3e78243c539c8b5d12313fb9960a4f30f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The integration of Azure Machine Learning and Azure IoT Edge enables organizations and developers to
+    apply AI and ML to data that can’t make it to the cloud due to data sovereignty, privacy, and/or bandwidth issues.
+    All models created using Azure Machine Learning can now be deployed to IoT gateways and devices with the Azure
+    IoT Edge runtime. Models are operationalized as containers and can run on many types of hardware, from very
+    small devices all the way to powerful servers.
+  why_used: AI Toolkit for Azure IoT Edge
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - C#
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: amliotedge/datagenerators/SimulatedDevice.py,
+    amliotedge/Extensions/IoTEdge/install.sh, IoT Edge anomaly detection tutorial/iot_score.py, MNIST classification
+    with TensorFlow/webservice_driver.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/ai-toolkit-iot-edge/blob/master/README.md
+  path: README.md
+  blob_sha: e4c2d6775888d483420e0a382e635fba1555bd65
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 46911
+    C#: 13954
+    Python: 13340
+    Shell: 376
+- type: Git tree
+  status: captured
+  sha: b2a45fa3e78243c539c8b5d12313fb9960a4f30f
+  truncated: false
+- type: source_file
+  path: amliotedge/datagenerators/SimulatedDevice.py
+  blob_sha: 4baf605d5a51697b0592d79880c252c9940eb6a7
+  retrieved: true
+- type: source_file
+  path: amliotedge/Extensions/IoTEdge/install.sh
+  blob_sha: ea6e13e1c95759869fc65c04633c832340c6e670
+  retrieved: true
+- type: source_file
+  path: IoT Edge anomaly detection tutorial/iot_score.py
+  blob_sha: 129ae464b7c60faab3556ab00e5fc914e739f50d
+  retrieved: true
+- type: source_file
+  path: MNIST classification with TensorFlow/webservice_driver.py
+  blob_sha: 9b765da8ed33094a127cf74e1db3bbbe69e42921
+  retrieved: true

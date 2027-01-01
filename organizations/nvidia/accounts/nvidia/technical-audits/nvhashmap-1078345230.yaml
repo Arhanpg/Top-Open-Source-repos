@@ -1,0 +1,121 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:33:53+00:00'
+evidence_fingerprint: cc61375555856d3a7ffe22e45651b912aa6c48262e8ed015c2a00bf6ce9acf78
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nvhashmap
+  repository_id: 1078345230
+  url: https://github.com/NVIDIA/nvhashmap
+  description: High-performance, header-only C++ hashmap for accelerating embedding lookups. Optimized for NVIDIA
+    Grace CPU.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-21T10:20:17Z'
+  stars: 8
+  readme_url: https://github.com/NVIDIA/nvhashmap/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bdccde52489c20733714753ec146d535e814a86a
+  manifest_paths:
+  - CMakeLists.txt
+  - tests/CMakeLists.txt
+  - third_party/CMakeLists.txt
+  - tools/CMakeLists.txt
+  - tests/compile/CMakeLists.txt
+  - tools/benchmark/CMakeLists.txt
+  source_files_inspected:
+  - include/nvhashmap/allocator.hpp
+  - include/nvhashmap/cache.hpp
+  - include/nvhashmap/common.hpp
+  - include/nvhashmap/conf.hpp
+  repository_tree:
+    status: captured
+    sha: 68e271ed734cf3d805202f1153a87d4c3335c35c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'SPDX-FileCopyrightText: Copyright (c) 2024-2025 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+    SPDX-License-Identifier: Apache-2.0'
+  why_used: High-performance, header-only C++ hashmap for accelerating embedding lookups. Optimized for NVIDIA Grace
+    CPU.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: include/nvhashmap/allocator.hpp,
+    include/nvhashmap/cache.hpp, include/nvhashmap/common.hpp, include/nvhashmap/conf.hpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nvhashmap/blob/main/README.md
+  path: README.md
+  blob_sha: bdccde52489c20733714753ec146d535e814a86a
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: bc5fc43f78ccb8f0abd04950bcd0102f6f1e0f3d
+  retrieved: true
+- type: manifest
+  path: tests/CMakeLists.txt
+  blob_sha: 0db745f1464aa702e74fefe01b7248ac47c80a6a
+  retrieved: true
+- type: manifest
+  path: third_party/CMakeLists.txt
+  blob_sha: b4a7c1dd474c35b649e75fcaf3e18bfd9a190c9a
+  retrieved: true
+- type: manifest
+  path: tools/CMakeLists.txt
+  blob_sha: abca6311381758f896d3ac98449d4b9b952eaa67
+  retrieved: true
+- type: manifest
+  path: tests/compile/CMakeLists.txt
+  blob_sha: dd5d61fd018181e7d4f4337eadc3a9c5c51084fb
+  retrieved: true
+- type: manifest
+  path: tools/benchmark/CMakeLists.txt
+  blob_sha: 0e74e69b06377ddbf9d44385f0d04797ddd32a0d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 751432
+    CMake: 34944
+    Shell: 2797
+- type: Git tree
+  status: captured
+  sha: 68e271ed734cf3d805202f1153a87d4c3335c35c
+  truncated: false
+- type: source_file
+  path: include/nvhashmap/allocator.hpp
+  blob_sha: af9b11a42f20b9996772bc646e8d45dcf014d55a
+  retrieved: true
+- type: source_file
+  path: include/nvhashmap/cache.hpp
+  blob_sha: 50fcaa33314620eedf1dfb2ce1e6aaf0bdfe8ef3
+  retrieved: true
+- type: source_file
+  path: include/nvhashmap/common.hpp
+  blob_sha: e4388cc4fd45a49876e63f170dfbb7b70a713e33
+  retrieved: true
+- type: source_file
+  path: include/nvhashmap/conf.hpp
+  blob_sha: 0e9da578b89b3357b12899781efa1a0d70cfae80
+  retrieved: true

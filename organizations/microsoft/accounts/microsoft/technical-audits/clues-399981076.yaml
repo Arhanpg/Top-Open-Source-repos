@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:46:24+00:00'
+evidence_fingerprint: 060f9fbb4505d04f317758072b7bbd68b9a34c6fb244652afda95750b3f72a89
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/CLUES
+  repository_id: 399981076
+  url: https://github.com/microsoft/CLUES
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-05-15T21:56:53Z'
+  stars: 34
+  readme_url: https://github.com/microsoft/CLUES/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2c55b81f7017566d8ca0584603a78d6be07bbafc
+  manifest_paths: []
+  source_files_inspected:
+  - classic_finetuning/prepro_clues_ext.py
+  - classic_finetuning/prepro_clues_gen.py
+  - classic_finetuning/run_clues_batch.sh
+  - classic_finetuning/run_clues_data_process.sh
+  repository_tree:
+    status: captured
+    sha: b3b4f3411dc2195b57d77dc0bb5cc4f39341f35e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo contains the data and source code for baseline models in the NeurIPS 2021 benchmark paper for
+    Constrained Language Understanding Evaluation Standard (CLUES) under MIT License.
+  why_used: This repo contains the data and source code for baseline models in the NeurIPS 2021 benchmark paper
+    for Constrained Language Understanding Evaluation Standard (CLUES) under MIT License.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: classic_finetuning/prepro_clues_ext.py,
+    classic_finetuning/prepro_clues_gen.py, classic_finetuning/run_clues_batch.sh, classic_finetuning/run_clues_data_process.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/CLUES/blob/main/README.md
+  path: README.md
+  blob_sha: 2c55b81f7017566d8ca0584603a78d6be07bbafc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 42237
+    Python: 38979
+- type: Git tree
+  status: captured
+  sha: b3b4f3411dc2195b57d77dc0bb5cc4f39341f35e
+  truncated: false
+- type: source_file
+  path: classic_finetuning/prepro_clues_ext.py
+  blob_sha: 17160b3a5372fade6b7d1da83eac97c67e9a6471
+  retrieved: true
+- type: source_file
+  path: classic_finetuning/prepro_clues_gen.py
+  blob_sha: a7f523d5b5215329d2659f78f4caa23a2e7e3f00
+  retrieved: true
+- type: source_file
+  path: classic_finetuning/run_clues_batch.sh
+  blob_sha: f4089230539cc3535acc6ea1414c3fd2b51ce8da
+  retrieved: true
+- type: source_file
+  path: classic_finetuning/run_clues_data_process.sh
+  blob_sha: c12292cf059c26a381b059825b6682237a26b10b
+  retrieved: true

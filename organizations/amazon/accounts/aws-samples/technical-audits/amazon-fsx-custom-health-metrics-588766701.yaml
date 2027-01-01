@@ -1,0 +1,63 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:27:36+00:00'
+evidence_fingerprint: 5be7a82da4d3fb222f9b4cd5da54c22c96b5e60f75822e90b8e4c940672a28d9
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-fsx-custom-health-metrics
+  repository_id: 588766701
+  url: https://github.com/aws-samples/amazon-fsx-custom-health-metrics
+  description: A CloudFormation stack that populates custom filesystem availability metrics to CloudWatch
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-01-14T00:59:08Z'
+  stars: 3
+  readme_url: https://github.com/aws-samples/amazon-fsx-custom-health-metrics/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 25549aaa7156ea84c7cb658289c9bea9a4b2a827
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 26f3c6a90d0478967eb599a855fb9f0cce71bc04
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A CloudFormation stack that deploys a Lambda function and its necessary minimum permissions IAM policies
+    to poll FSx file system availability status and publish it as a custom metric. Filesystems returning a value
+    of AVAILABLE publish a metric of 1, else 0
+  why_used: A CloudFormation stack that populates custom filesystem availability metrics to CloudWatch
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-fsx-custom-health-metrics/blob/main/README.md
+  path: README.md
+  blob_sha: 25549aaa7156ea84c7cb658289c9bea9a4b2a827
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 26f3c6a90d0478967eb599a855fb9f0cce71bc04
+  truncated: false

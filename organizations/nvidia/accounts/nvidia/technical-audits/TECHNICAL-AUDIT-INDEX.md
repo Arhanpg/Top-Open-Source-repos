@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2027-01-01T10:25:43+00:00
+Updated: 2027-01-01T21:52:29+00:00
 
 ## Status counts
 
-- evidence_only: 527
+- evidence_only: 551
 - manual_reviewed: 38
 
 ## Repository dossiers
@@ -507,10 +507,34 @@ Updated: 2027-01-01T10:25:43+00:00
 | nvbench-demo-344263703 | evidence_only | [nvbench-demo-344263703.md](nvbench-demo-344263703.md) | [nvbench-demo-344263703.yaml](nvbench-demo-344263703.yaml) |
 | nvbmc-docs-788536396 | evidence_only | [nvbmc-docs-788536396.md](nvbmc-docs-788536396.md) | [nvbmc-docs-788536396.yaml](nvbmc-docs-788536396.yaml) |
 | nvcf-byoo-otel-collector-1165150639 | evidence_only | [nvcf-byoo-otel-collector-1165150639.md](nvcf-byoo-otel-collector-1165150639.md) | [nvcf-byoo-otel-collector-1165150639.yaml](nvcf-byoo-otel-collector-1165150639.yaml) |
+| nvcf-go-1160434322 | evidence_only | [nvcf-go-1160434322.md](nvcf-go-1160434322.md) | [nvcf-go-1160434322.yaml](nvcf-go-1160434322.yaml) |
+| nvcf-otelconfig-1165151668 | evidence_only | [nvcf-otelconfig-1165151668.md](nvcf-otelconfig-1165151668.md) | [nvcf-otelconfig-1165151668.yaml](nvcf-otelconfig-1165151668.yaml) |
+| nvcomp-282334359 | evidence_only | [nvcomp-282334359.md](nvcomp-282334359.md) | [nvcomp-282334359.yaml](nvcomp-282334359.yaml) |
+| nvex-log-collectors-1400434125 | evidence_only | [nvex-log-collectors-1400434125.md](nvex-log-collectors-1400434125.md) | [nvex-log-collectors-1400434125.yaml](nvex-log-collectors-1400434125.yaml) |
 | nvflare-388876833 | evidence_only | [nvflare-388876833.md](nvflare-388876833.md) | [nvflare-388876833.yaml](nvflare-388876833.yaml) |
+| nvflow-1178385789 | evidence_only | [nvflow-1178385789.md](nvflow-1178385789.md) | [nvflow-1178385789.yaml](nvflow-1178385789.yaml) |
+| nvgpu-27143632 | evidence_only | [nvgpu-27143632.md](nvgpu-27143632.md) | [nvgpu-27143632.yaml](nvgpu-27143632.yaml) |
+| nvhashmap-1078345230 | evidence_only | [nvhashmap-1078345230.md](nvhashmap-1078345230.md) | [nvhashmap-1078345230.yaml](nvhashmap-1078345230.yaml) |
 | nvidia-ai-enterprise-azureml-639108663 | evidence_only | [nvidia-ai-enterprise-azureml-639108663.md](nvidia-ai-enterprise-azureml-639108663.md) | [nvidia-ai-enterprise-azureml-639108663.yaml](nvidia-ai-enterprise-azureml-639108663.yaml) |
+| nvidia-app-skills-1355004507 | evidence_only | [nvidia-app-skills-1355004507.md](nvidia-app-skills-1355004507.md) | [nvidia-app-skills-1355004507.yaml](nvidia-app-skills-1355004507.yaml) |
+| nvidia-aws-samples-1265627651 | evidence_only | [nvidia-aws-samples-1265627651.md](nvidia-aws-samples-1265627651.md) | [nvidia-aws-samples-1265627651.yaml](nvidia-aws-samples-1265627651.yaml) |
+| nvidia-azure-samples-1266289134 | evidence_only | [nvidia-azure-samples-1266289134.md](nvidia-azure-samples-1266289134.md) | [nvidia-azure-samples-1266289134.yaml](nvidia-azure-samples-1266289134.yaml) |
+| nvidia-cloud-functions-1170978979 | evidence_only | [nvidia-cloud-functions-1170978979.md](nvidia-cloud-functions-1170978979.md) | [nvidia-cloud-functions-1170978979.yaml](nvidia-cloud-functions-1170978979.yaml) |
+| nvidia-code-mgmt-788536548 | evidence_only | [nvidia-code-mgmt-788536548.md](nvidia-code-mgmt-788536548.md) | [nvidia-code-mgmt-788536548.yaml](nvidia-code-mgmt-788536548.yaml) |
 | nvidia-comms-perf-suite-1059593972 | evidence_only | [nvidia-comms-perf-suite-1059593972.md](nvidia-comms-perf-suite-1059593972.md) | [nvidia-comms-perf-suite-1059593972.yaml](nvidia-comms-perf-suite-1059593972.yaml) |
+| nvidia-container-runtime-102534028 | evidence_only | [nvidia-container-runtime-102534028.md](nvidia-container-runtime-102534028.md) | [nvidia-container-runtime-102534028.yaml](nvidia-container-runtime-102534028.yaml) |
+| nvidia-container-toolkit-221778368 | evidence_only | [nvidia-container-toolkit-221778368.md](nvidia-container-toolkit-221778368.md) | [nvidia-container-toolkit-221778368.yaml](nvidia-container-toolkit-221778368.yaml) |
+| nvidia-dlfw-inspect-917261613 | evidence_only | [nvidia-dlfw-inspect-917261613.md](nvidia-dlfw-inspect-917261613.md) | [nvidia-dlfw-inspect-917261613.yaml](nvidia-dlfw-inspect-917261613.yaml) |
+| nvidia-docker-45557469 | evidence_only | [nvidia-docker-45557469.md](nvidia-docker-45557469.md) | [nvidia-docker-45557469.yaml](nvidia-docker-45557469.yaml) |
+| nvidia-driver-assistant-855984141 | evidence_only | [nvidia-driver-assistant-855984141.md](nvidia-driver-assistant-855984141.md) | [nvidia-driver-assistant-855984141.yaml](nvidia-driver-assistant-855984141.yaml) |
+| nvidia-fdr-887375955 | evidence_only | [nvidia-fdr-887375955.md](nvidia-fdr-887375955.md) | [nvidia-fdr-887375955.yaml](nvidia-fdr-887375955.yaml) |
+| nvidia-gcp-samples-306153632 | evidence_only | [nvidia-gcp-samples-306153632.md](nvidia-gcp-samples-306153632.md) | [nvidia-gcp-samples-306153632.yaml](nvidia-gcp-samples-306153632.yaml) |
 | nvidia-genai-creator-toolkit-1203177756 | evidence_only | [nvidia-genai-creator-toolkit-1203177756.md](nvidia-genai-creator-toolkit-1203177756.md) | [nvidia-genai-creator-toolkit-1203177756.yaml](nvidia-genai-creator-toolkit-1203177756.yaml) |
+| nvidia-gpio-status-handler-832821535 | evidence_only | [nvidia-gpio-status-handler-832821535.md](nvidia-gpio-status-handler-832821535.md) | [nvidia-gpio-status-handler-832821535.yaml](nvidia-gpio-status-handler-832821535.yaml) |
+| nvidia-hpcg-807267816 | evidence_only | [nvidia-hpcg-807267816.md](nvidia-hpcg-807267816.md) | [nvidia-hpcg-807267816.yaml](nvidia-hpcg-807267816.yaml) |
+| nvidia-installer-5785788 | evidence_only | [nvidia-installer-5785788.md](nvidia-installer-5785788.md) | [nvidia-installer-5785788.yaml](nvidia-installer-5785788.yaml) |
+| nvidia-ipmi-oem-788536563 | evidence_only | [nvidia-ipmi-oem-788536563.md](nvidia-ipmi-oem-788536563.md) | [nvidia-ipmi-oem-788536563.yaml](nvidia-ipmi-oem-788536563.yaml) |
+| nvidia-kaggle-1263337741 | evidence_only | [nvidia-kaggle-1263337741.md](nvidia-kaggle-1263337741.md) | [nvidia-kaggle-1263337741.yaml](nvidia-kaggle-1263337741.yaml) |
 | nvidiaopticalflowsdk-186455511 | evidence_only | [nvidiaopticalflowsdk-186455511.md](nvidiaopticalflowsdk-186455511.md) | [nvidiaopticalflowsdk-186455511.yaml](nvidiaopticalflowsdk-186455511.yaml) |
 | nvimagecodec-700454162 | evidence_only | [nvimagecodec-700454162.md](nvimagecodec-700454162.md) | [nvimagecodec-700454162.yaml](nvimagecodec-700454162.yaml) |
 | nvpipe-78773103 | manual_reviewed | [nvpipe-78773103.md](nvpipe-78773103.md) | [nvpipe-78773103.yaml](nvpipe-78773103.yaml) |

@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:35:36+00:00'
+evidence_fingerprint: 6f290e7f2294280002c170cce22ab905ea6a2a923f0e1dd6c9d944a8399cab3c
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/dynamodb-document-js-sdk
+  repository_id: 24920979
+  url: https://github.com/awslabs/dynamodb-document-js-sdk
+  description: DynamoDB Document SDK in Javascript
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2020-06-02T18:26:21Z'
+  stars: 252
+  readme_url: https://github.com/awslabs/dynamodb-document-js-sdk/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 762ee34f386610a8290883849de36decda825a8f
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - lib/condition.js
+  - lib/datatypes.js
+  - lib/dynamodb-doc.js
+  - lib/formatter.js
+  repository_tree:
+    status: captured
+    sha: a51c8c04544ac5f12960bc983efc9ee38bfc2bd3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**NOTE:** As of September 10, 2015, this version of the Document SDK will be deprecated in favor of
+    the [AWS.DynamoDB.DocumentClient][1] in the [official AWS SDK for JavaScript][2]. This repository will continued
+    to be hosted, but not maintained outside of bug reports. In addition, discussion and request for guidance should
+    be directed at the [official AWS SDK for JavaScript][2]. Here''s how you can get started with [the new client!][3]'
+  why_used: DynamoDB Document SDK in Javascript
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - JavaScript
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-sdk
+    - chai
+    - mocha
+    - uglify-js
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/condition.js,
+    lib/datatypes.js, lib/dynamodb-doc.js, lib/formatter.js'
+  setup_and_usage:
+  - 'Basic Usage:: // Basic Scalar Datatypes'
+  - 'Basic Usage:: params.TableName = "Users";'
+  - 'Basic Usage:: params.Item = {UserId : "John",'
+  - 'Basic Usage:: Pic : docClient.StrToBin("someURI")};'
+  - 'Basic Usage:: docClient.putItem(params, pfunc);'
+  - 'Basic Usage:: params.TableName = "Users";'
+  - 'Basic Usage:: params.Key = {UserId : "John"};'
+  - 'Basic Usage:: docClient.getItem(params, pfunc);'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/dynamodb-document-js-sdk/blob/master/README.md
+  path: README.md
+  blob_sha: 762ee34f386610a8290883849de36decda825a8f
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 752a7783f5fe88098f81a282de972c743ddcaea3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 64369
+    JavaScript: 61490
+    CSS: 8775
+- type: Git tree
+  status: captured
+  sha: a51c8c04544ac5f12960bc983efc9ee38bfc2bd3
+  truncated: false
+- type: source_file
+  path: lib/condition.js
+  blob_sha: 00057383a95faba5f1a4789f3c6f3dda778a70eb
+  retrieved: true
+- type: source_file
+  path: lib/datatypes.js
+  blob_sha: 5308483c1cebe65353992fe14b66ec723ecfa4f7
+  retrieved: true
+- type: source_file
+  path: lib/dynamodb-doc.js
+  blob_sha: 8fd3c27a98689bdb4b8a6921abd960063eb77537
+  retrieved: true
+- type: source_file
+  path: lib/formatter.js
+  blob_sha: 3633ca3c4007ace5b48dae68ac3d076ea9bcbb3f
+  retrieved: true

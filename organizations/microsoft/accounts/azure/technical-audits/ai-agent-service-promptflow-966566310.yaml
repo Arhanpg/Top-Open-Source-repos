@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:41:01+00:00'
+evidence_fingerprint: 8b7144e0e0a9065d31c2cc708a4208898272e14a3a8e4e21da91477ab248a510
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/ai-agent-service-promptflow
+  repository_id: 966566310
+  url: https://github.com/Azure/ai-agent-service-promptflow
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-04-15T21:09:49Z'
+  stars: 0
+  readme_url: https://github.com/Azure/ai-agent-service-promptflow/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8d6decfb63e39da69c515c68da42d84fc2495a9e
+  manifest_paths:
+  - ai-agent-pf/Dockerfile
+  - pf_image_build/Dockerfile
+  - pf_image_build/requirements.txt
+  - ai-agent-pf/model/requirements.txt
+  source_files_inspected:
+  - ai-agent-pf/model/.promptflow/lkg_sources/echo.py
+  - ai-agent-pf/model/.promptflow/lkg_sources/model_node.py
+  - ai-agent-pf/model/.promptflow/lkg_sources/node2.py
+  - ai-agent-pf/model/.promptflow/lkg_sources/node3.py
+  repository_tree:
+    status: captured
+    sha: c821557f28c982adefeaf00bdfbbd1a44044d4d0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository demonstrates how to implement and deploy an AI Agent grounded with Bing Search using
+    Azure AI Agent service and Promptflow. The entire solution is hosted as an Azure AI Foundry deployment endpoint.
+  why_used: This repository demonstrates how to implement and deploy an AI Agent grounded with Bing Search using
+    Azure AI Agent service and Promptflow. The entire solution is hosted as an Azure AI Foundry deployment endpoint.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    - Jinja
+    frameworks_and_libraries: []
+    dependencies:
+    - azure-ai-projects
+    - azure-identity
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ai-agent-pf/model/.promptflow/lkg_sources/echo.py,
+    ai-agent-pf/model/.promptflow/lkg_sources/model_node.py, ai-agent-pf/model/.promptflow/lkg_sources/node2.py,
+    ai-agent-pf/model/.promptflow/lkg_sources/node3.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/ai-agent-service-promptflow/blob/main/README.md
+  path: README.md
+  blob_sha: 8d6decfb63e39da69c515c68da42d84fc2495a9e
+  retrieved: true
+- type: manifest
+  path: ai-agent-pf/Dockerfile
+  blob_sha: 0b1e764b8c41d0f15e5988880583449f42f663fb
+  retrieved: true
+- type: manifest
+  path: pf_image_build/Dockerfile
+  blob_sha: 74563f8c0f80fb18a54f3008656eecdc9a8c85a6
+  retrieved: true
+- type: manifest
+  path: pf_image_build/requirements.txt
+  blob_sha: 42aa0b1934b0dc403c791a4b1e06bbe2ff27f335
+  retrieved: true
+- type: manifest
+  path: ai-agent-pf/model/requirements.txt
+  blob_sha: 2608ba6b6820cca79c23691d63fcc33fdd1df1f8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 9808
+    Shell: 1739
+    Dockerfile: 1246
+    Jinja: 150
+- type: Git tree
+  status: captured
+  sha: c821557f28c982adefeaf00bdfbbd1a44044d4d0
+  truncated: false
+- type: source_file
+  path: ai-agent-pf/model/.promptflow/lkg_sources/echo.py
+  blob_sha: 94438d1c4429f126026b9306371dc54f75750548
+  retrieved: true
+- type: source_file
+  path: ai-agent-pf/model/.promptflow/lkg_sources/model_node.py
+  blob_sha: 43570be55cfc4c86cc071c6fb7baa7a6ab67222e
+  retrieved: true
+- type: source_file
+  path: ai-agent-pf/model/.promptflow/lkg_sources/node2.py
+  blob_sha: de862ef17fd6c57006e289fcc91494fa15708be0
+  retrieved: true
+- type: source_file
+  path: ai-agent-pf/model/.promptflow/lkg_sources/node3.py
+  blob_sha: 73e4282f56569f92b43f36d639a05a9502510be2
+  retrieved: true

@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:49:44+00:00'
+evidence_fingerprint: 78ac6692132306b4e0023b51cef053a618c201747b3e2cae9fd145c709dd0f8a
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nvidia-installer
+  repository_id: 5785788
+  url: https://github.com/NVIDIA/nvidia-installer
+  description: NVIDIA driver installer
+  default_branch: main
+  license_spdx: GPL-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-01T17:13:10Z'
+  stars: 160
+  readme_url: https://github.com/NVIDIA/nvidia-installer/blob/main/README
+  readme_path: README
+  readme_sha: 6a117de72b0b952938fab202688eaf6acaa3c332
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - backup.c
+  - backup.h
+  - command-list.c
+  - command-list.h
+  repository_tree:
+    status: captured
+    sha: 2872d358e35fc50c08db77a7d6b106d63c73e222
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: __________________________________________________________________________
+  why_used: NVIDIA driver installer
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Makefile
+    - M4
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: backup.c, backup.h,
+    command-list.c, command-list.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nvidia-installer/blob/main/README
+  path: README
+  blob_sha: 6a117de72b0b952938fab202688eaf6acaa3c332
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: ad1d3fb63a35e3a3eb75b690100fd92ef140d839
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 1042023
+    Makefile: 38623
+    M4: 5575
+- type: Git tree
+  status: captured
+  sha: 2872d358e35fc50c08db77a7d6b106d63c73e222
+  truncated: false
+- type: source_file
+  path: backup.c
+  blob_sha: 91db60b66ff6c672abb8613bf93fd61907788f3c
+  retrieved: true
+- type: source_file
+  path: backup.h
+  blob_sha: 8b65fba3656425a017f3fdee405768d4610591a2
+  retrieved: true
+- type: source_file
+  path: command-list.c
+  blob_sha: b28e7bf9523fa1bb658dd7da4bc689aec7aa89be
+  retrieved: true
+- type: source_file
+  path: command-list.h
+  blob_sha: 34f4e20c99e9b9093c8bcc55a8ed2343c03aae3c
+  retrieved: true

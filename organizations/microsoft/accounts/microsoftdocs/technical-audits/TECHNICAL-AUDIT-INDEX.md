@@ -1,10 +1,10 @@
 # Technical audits — microsoftdocs
 
-Updated: 2027-01-01T10:25:56+00:00
+Updated: 2027-01-01T21:52:40+00:00
 
 ## Status counts
 
-- evidence_only: 676
+- evidence_only: 680
 - insufficient_evidence: 22
 
 ## Repository dossiers
@@ -706,6 +706,10 @@ Updated: 2027-01-01T10:25:56+00:00
 | winnerrortest516-129699525 | evidence_only | [winnerrortest516-129699525.md](winnerrortest516-129699525.md) | [winnerrortest516-129699525.yaml](winnerrortest516-129699525.yaml) |
 | winrt-api-79375310 | evidence_only | [winrt-api-79375310.md](winrt-api-79375310.md) | [winrt-api-79375310.yaml](winrt-api-79375310.yaml) |
 | winrt-related-79375879 | evidence_only | [winrt-related-79375879.md](winrt-related-79375879.md) | [winrt-related-79375879.yaml](winrt-related-79375879.yaml) |
+| winui-api-140345534 | evidence_only | [winui-api-140345534.md](winui-api-140345534.md) | [winui-api-140345534.yaml](winui-api-140345534.yaml) |
 | wsl-54581275 | evidence_only | [wsl-54581275.md](wsl-54581275.md) | [wsl-54581275.yaml](wsl-54581275.yaml) |
+| xamarin-communitytoolkit-272539796 | evidence_only | [xamarin-communitytoolkit-272539796.md](xamarin-communitytoolkit-272539796.md) | [xamarin-communitytoolkit-272539796.yaml](xamarin-communitytoolkit-272539796.yaml) |
 | xandr-docs-959369406 | evidence_only | [xandr-docs-959369406.md](xandr-docs-959369406.md) | [xandr-docs-959369406.yaml](xandr-docs-959369406.yaml) |
+| xbox-live-docs-174619955 | evidence_only | [xbox-live-docs-174619955.md](xbox-live-docs-174619955.md) | [xbox-live-docs-174619955.yaml](xbox-live-docs-174619955.yaml) |
 | xboxlive-api-92339726 | evidence_only | [xboxlive-api-92339726.md](xboxlive-api-92339726.md) | [xboxlive-api-92339726.yaml](xboxlive-api-92339726.yaml) |
+| zhihongli-test-447449219 | evidence_only | [zhihongli-test-447449219.md](zhihongli-test-447449219.md) | [zhihongli-test-447449219.yaml](zhihongli-test-447449219.yaml) |

@@ -1,0 +1,209 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:45:53+00:00'
+evidence_fingerprint: 3c58dce69318fd3b1ad048e0364a6cab44591539f77a5c8095a6d64a44ccc8dd
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/porting-assistant-dotnet-ui
+  repository_id: 325113551
+  url: https://github.com/aws/porting-assistant-dotnet-ui
+  description: Porting Assistant for .NET is an analysis tool that scans .NET Framework applications and generates
+    a .NET Core compatibility assessment, helping customers port their applications to Linux faster.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-08-26T22:20:53Z'
+  stars: 65
+  readme_url: https://github.com/aws/porting-assistant-dotnet-ui/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4e957526cd7259d9421019407e4bbc8dbaedd1d2
+  manifest_paths:
+  - package.json
+  - packages/csharp/package.json
+  - packages/electron/package.json
+  - packages/integration-test/package.json
+  - packages/react/package.json
+  source_files_inspected:
+  - packages/react/src/store/actions/index.ts
+  - packages/react/src/store/reducers/index.ts
+  - packages/react/src/store/sagas/index.ts
+  - packages/electron/src/electron-backend.ts
+  repository_tree:
+    status: captured
+    sha: 3b239e864f0361e8aa339cac22c06cb3a0bffa15
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Porting Assistant for .NET is an analysis tool that scans .NET Framework applications and generates a
+    .NET Core compatibility assessment, helping customers port their applications to Linux faster.
+  why_used: Porting Assistant for .NET is an analysis tool that scans .NET Framework applications and generates
+    a .NET Core compatibility assessment, helping customers port their applications to Linux faster.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - C#
+    - SCSS
+    - JavaScript
+    - HTML
+    - Shell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-crypto/sha256-browser'
+    - '@aws-sdk/credential-provider-node'
+    - '@aws-sdk/credential-providers'
+    - '@aws-sdk/node-http-handler'
+    - '@aws-sdk/protocol-http'
+    - '@aws-sdk/shared-ini-file-loader'
+    - '@aws-sdk/signature-v4'
+    - '@aws-sdk/types'
+    - '@awsui/collection-hooks'
+    - '@awsui/components-react'
+    - '@awsui/design-tokens'
+    - '@awsui/global-styles'
+    - '@commitlint/cli'
+    - '@commitlint/config-conventional'
+    - '@porting-assistant/react'
+    - '@types/classnames'
+    - '@types/jest'
+    - '@types/ncp'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/react-redux'
+    - '@types/react-router-dom'
+    - '@types/redux-logger'
+    - '@types/redux-mock-store'
+    - '@types/semver'
+    - '@types/uuid'
+    - '@types/xmldom'
+    - '@types/yargs'
+    - ace-builds
+    - aws-sdk
+    - axios
+    - axios-retry
+    - classnames
+    - compare-versions
+    - cross-env
+    - csv-stringify
+    - electron
+    - electron-builder
+    - electron-cgi
+    - electron-is-dev
+    - electron-log
+    - electron-store
+    - electron-updater
+    - eslint-config-prettier
+    - eslint-plugin-flowtype
+    - eslint-plugin-simple-import-sort
+    - git-commit-template
+    - husky
+    - immer
+    - jest
+    - jszip
+    - lerna
+    - lint-staged
+    - ncp
+    - node-sass
+    - pidusage
+    - prettier
+    - re-reselect
+    - react
+    - react-dom
+    - react-error-boundary
+    - react-hook-form
+    - react-redux
+    - react-router-dom
+    - react-scripts
+    - redux
+    - redux-logger
+    - redux-saga
+    - reselect
+    - run-script-os
+    - spectron
+    - ts-jest
+    - ts-node
+    - typesafe-actions
+    - typescript
+    - typescript-json-schema
+    - uuid
+    - vis-data
+    - vis-network
+    - wait-on
+    - winston
+    - winston-daily-rotate-file
+    - xmldom
+    - yargs
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/react/src/store/actions/index.ts,
+    packages/react/src/store/reducers/index.ts, packages/react/src/store/sagas/index.ts, packages/electron/src/electron-backend.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/porting-assistant-dotnet-ui/blob/main/README.md
+  path: README.md
+  blob_sha: 4e957526cd7259d9421019407e4bbc8dbaedd1d2
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 6b35b2bad164ac373cbfd1562647d4df4bdc5129
+  retrieved: true
+- type: manifest
+  path: packages/csharp/package.json
+  blob_sha: d8f870defd1a2964e97e079b23949f0452710a3d
+  retrieved: true
+- type: manifest
+  path: packages/electron/package.json
+  blob_sha: 96c2653264eceb67e53883d162bb47b9f729ce81
+  retrieved: true
+- type: manifest
+  path: packages/integration-test/package.json
+  blob_sha: 450c213f03d75fdad71069a55355cabc0d2035a6
+  retrieved: true
+- type: manifest
+  path: packages/react/package.json
+  blob_sha: 3a87a9eff3cc9a9293046a3676b3afadcbfe6a7e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 556739
+    C#: 106473
+    SCSS: 7749
+    JavaScript: 6647
+    HTML: 1647
+    Shell: 1163
+    Batchfile: 573
+- type: Git tree
+  status: captured
+  sha: 3b239e864f0361e8aa339cac22c06cb3a0bffa15
+  truncated: false
+- type: source_file
+  path: packages/react/src/store/actions/index.ts
+  blob_sha: a753bed221784ca50b4a60d5b11d70935f0457b7
+  retrieved: true
+- type: source_file
+  path: packages/react/src/store/reducers/index.ts
+  blob_sha: f92090a2c38db49ec00d3b1c6ab1e51ba01bfd9e
+  retrieved: true
+- type: source_file
+  path: packages/react/src/store/sagas/index.ts
+  blob_sha: ab71b5484e6ce3be59b5620fa616d1f915407db5
+  retrieved: true
+- type: source_file
+  path: packages/electron/src/electron-backend.ts
+  blob_sha: 64887b5912dadf3485983f525876bf7b20101440
+  retrieved: true

@@ -1,0 +1,78 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:41:56+00:00'
+evidence_fingerprint: 43aa6de4983aa36e24f5bafcc1eb96cfc08891cc49ac6abfbd76b6185d054389
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/ec2-fleet-compare
+  repository_id: 72891386
+  url: https://github.com/awslabs/ec2-fleet-compare
+  description: A small command line utility to find the most effective EC2 instances that match a set of requirements.
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-05-01T20:30:00Z'
+  stars: 29
+  readme_url: https://github.com/awslabs/ec2-fleet-compare/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a437c12f02dcb39009b6c403fef3db7290188b71
+  manifest_paths: []
+  source_files_inspected:
+  - src/ec2FleetCompare/ec2FleetCompare.go
+  repository_tree:
+    status: captured
+    sha: 0e73c8dd8e0ec7e00a94d63f57d1dee9e6a3603e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Is a small / fast command-line tool which determine the instance types that fulfil your needs. Filter
+    the output based on fleet size (both specific, or min number of instances), # of vcpu''s, GB''s of memory, network
+    and disk requirements. The tool will compare all instance variations that meet your criteria and then output
+    a table showing instance/hour cost and total cost per Month.'
+  why_used: A small command line utility to find the most effective EC2 instances that match a set of requirements.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/ec2FleetCompare/ec2FleetCompare.go'
+  setup_and_usage:
+  - 'Usage: To view help / option information. All options have defaults, the various options over-ride them.'
+  - 'Usage: ./ec2FleetCompare --help'
+  - 'Example Usage: Find linux based ec2 instances with over 8GB ram and at least 4 VCPU''s'
+  - 'Example Usage: ./ec2FleetCompare -c 4 -m 8'
+  - 'Example Usage: Find cost of 70 c3.xlarge instances with a 3 year partial RI'
+  - 'Example Usage: ./ec2FleetCompare -n 70 -i c3.xlarge -ri partial3'
+  - 'Example Usage: Find Windows based ec2 instances that have at least 1TB of SSD instance store disk available.'
+  - 'Example Usage: ./ec2FleetCompare -os win -dt ssd -d 1024'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/ec2-fleet-compare/blob/master/README.md
+  path: README.md
+  blob_sha: a437c12f02dcb39009b6c403fef3db7290188b71
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 23018
+- type: Git tree
+  status: captured
+  sha: 0e73c8dd8e0ec7e00a94d63f57d1dee9e6a3603e
+  truncated: false
+- type: source_file
+  path: src/ec2FleetCompare/ec2FleetCompare.go
+  blob_sha: 6407ffab1070a7f6bd9f10059388d00ff2cc4aa5
+  retrieved: true

@@ -1,0 +1,158 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:27:28+00:00'
+evidence_fingerprint: 2a5ce9c31aa5b44085e5c2fd5fd925b33036bbb7427a9e8cbaac6e95127e9927
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/nova-act
+  repository_id: 946281616
+  url: https://github.com/aws/nova-act
+  description: Amazon Nova Act is an AWS service for building and deploying highly reliable AI agents that automate
+    UI-based workflows at scale.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-08T02:58:10Z'
+  stars: 919
+  readme_url: https://github.com/aws/nova-act/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d87d6ddfac9203fa117e7057eb82d4383df2f305
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  - src/nova_act/cli/browser/commands/setup/setup.py
+  - src/nova_act/cli/workflow/services/agentcore/templates/Dockerfile
+  - src/nova_act/cli/workflow/services/agentcore/templates/requirements.txt
+  source_files_inspected:
+  - src/nova_act/cli/cli.py
+  - src/nova_act/__init__.py
+  - src/nova_act/__version__.py
+  - src/nova_act/asyncio/__init__.py
+  repository_tree:
+    status: captured
+    sha: 22826c1e2fc0ef659ffb1313e2cdcdccc01e6aa9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A Python SDK for Amazon Nova Act.
+  why_used: Amazon Nova Act is an AWS service for building and deploying highly reliable AI agents that automate
+    UI-based workflows at scale.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - JavaScript
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - Deprecated
+    - bedrock-agentcore
+    - boto3
+    - boto3-stubs
+    - cryptography
+    - fire
+    - injector
+    - install-playwright
+    - jsonschema
+    - mypy-boto3-s3
+    - nova-act
+    - numpy
+    - pandas
+    - pillow
+    - playwright
+    - pydantic
+    - pytz
+    - pyyaml
+    - requests
+    - retry
+    - strands-agents
+    - strands-agents-tools
+    - tenacity
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/nova_act/cli/cli.py,
+    src/nova_act/__init__.py, src/nova_act/__version__.py, src/nova_act/asyncio/__init__.py'
+  setup_and_usage:
+  - 'Installation: Alternatively, you can build nova-act. Clone this repo, and then:'
+  - 'Quick Start: _Note: The first time you run NovaAct, it may take 1 to 2 minutes to start. This is because NovaAct
+    needs to install Playwright modules. Subsequent runs will only take a few seconds to start. This functionality
+    can be toggled off by setting the NOVA_ACT_SKIP_PLAYWRIGHT_INSTALL environment variable._'
+  limitations:
+  - 'Security Options: NovaAct is initialized with secure default behaviors which you may want to relax depending
+    on your use-case.'
+  - 'Known limitations: Our vision for Nova Act is to provide key capabilities to build useful agents at scale.
+    If you encounter limitations with Nova Act — please provide feedback to nova-act@amazon.com to help us make
+    it better.'
+  - 'Known limitations: - act() cannot interact with non-browser applications;'
+  - 'Known limitations: - act() cannot interact with the browser window. This means that browser modals such as
+    those requesting access to use your location don''t interfere with act() but must be manually acknowledged if
+    desired;'
+  - 'Known limitations: - Screen size constraints;'
+  - 'Known limitations: - Nova Act is optimized for resolutions between 864×1296 and 1536×2304; and'
+  - 'Known limitations: - Performance may degrade outside this range'
+  - 'Known limitations: - You can adjust the screen dimensions using screen_width and screen_height parameters (e.g.,
+    screen_width=1920, screen_height=1080)'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/nova-act/blob/main/README.md
+  path: README.md
+  blob_sha: d87d6ddfac9203fa117e7057eb82d4383df2f305
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 835175f9c25aaba8806205ba5a9dd975e53532b4
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: bb7715c4b2bdc48ad68f46b54ff0f6bef0ba41ca
+  retrieved: true
+- type: manifest
+  path: src/nova_act/cli/browser/commands/setup/setup.py
+  blob_sha: ad63223f44bcc086b92ade04229a3a6f04b1a5b5
+  retrieved: true
+- type: manifest
+  path: src/nova_act/cli/workflow/services/agentcore/templates/Dockerfile
+  blob_sha: 15eb6f4a2a3fe12e98609ec79f2d6ee193324015
+  retrieved: true
+- type: manifest
+  path: src/nova_act/cli/workflow/services/agentcore/templates/requirements.txt
+  blob_sha: 0526dbc2f2a7d10735c5d9dae874f82fb5c835a4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1645828
+    JavaScript: 21018
+    Dockerfile: 2438
+- type: Git tree
+  status: captured
+  sha: 22826c1e2fc0ef659ffb1313e2cdcdccc01e6aa9
+  truncated: false
+- type: source_file
+  path: src/nova_act/cli/cli.py
+  blob_sha: 78228b25749b29c36fdc98ef726ac88d7e8a987f
+  retrieved: true
+- type: source_file
+  path: src/nova_act/__init__.py
+  blob_sha: 32a30aab779a05b3a0280052fcb7632b17477823
+  retrieved: true
+- type: source_file
+  path: src/nova_act/__version__.py
+  blob_sha: 9cf7612577a053465a6195ff010ea6a4b41edaa1
+  retrieved: true
+- type: source_file
+  path: src/nova_act/asyncio/__init__.py
+  blob_sha: e53697b5fd7d6861dd19a6bd57e42b8620ae616b
+  retrieved: true

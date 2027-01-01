@@ -1,0 +1,135 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:46:33+00:00'
+evidence_fingerprint: cec9e2d3a65d3af2f38b005a3eea295cdb3fade2be2556bbf60f15596c70f476
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nvidia-gcp-samples
+  repository_id: 306153632
+  url: https://github.com/NVIDIA/nvidia-gcp-samples
+  description: NVIDIA GPU Accelerated Application Samples in Google Cloud Platform
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-20T21:40:12Z'
+  stars: 25
+  readme_url: https://github.com/NVIDIA/nvidia-gcp-samples/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c59876cc530c14e7aa08c4b8beabb4f22ee98f32
+  manifest_paths:
+  - agentic/agent-platform/pdf-parsing-agent/notebooks/requirements.txt
+  - data-processing/dataflow/tensorflow/bert-qa-tf-dataflow/Dockerfile
+  - data-processing/dataflow/tensorflow/t5-dataflow-gpu-cpu/Dockerfile
+  - data-processing/dataflow/tensorrt/bert-qa-trt-dataflow/Dockerfile
+  - inference/cloud-run/nim/llm-nim/Dockerfile
+  - training/agent-platform/rapids/xgboost-multi-node/Dockerfile
+  source_files_inspected:
+  - agentic/agent-platform/aiq/nemotron-aiq-example/deploy/compose/vertex_proxy.py
+  - agentic/agent-platform/aiq/nemotron-aiq-example/tools/vertex_chat_completions_proxy.py
+  - agentic/agent-platform/aiq/nemotron-aiq-example/tools/vertex_raw_predict_client.py
+  - data-processing/dataflow/tensorflow/bert-qa-tf-dataflow/bert_squad2_qa_cpu.py
+  repository_tree:
+    status: captured
+    sha: 9dd4132cfc0ae1b62dac7ce4761d3f9e079a7f8d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Table Of Contents**'
+  why_used: NVIDIA GPU Accelerated Application Samples in Google Cloud Platform
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Shell
+    - HCL
+    - Dockerfile
+    - Go Template
+    frameworks_and_libraries: []
+    dependencies:
+    - google-adk
+    - google-auth
+    - google-cloud-aiplatform
+    - nest-asyncio
+    - openai
+    - pillow
+    - pymupdf
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: agentic/agent-platform/aiq/nemotron-aiq-example/deploy/compose/vertex_proxy.py,
+    agentic/agent-platform/aiq/nemotron-aiq-example/tools/vertex_chat_completions_proxy.py, agentic/agent-platform/aiq/nemotron-aiq-example/tools/vertex_raw_predict_client.py,
+    data-processing/dataflow/tensorflow/bert-qa-tf-dataflow/bert_squad2_qa_cpu.py'
+  setup_and_usage: []
+  limitations:
+  - 'NVIDIA GPU Accelerated Application Samples in Google Cloud Platform: **Table Of Contents**'
+  - 'NVIDIA GPU Accelerated Application Samples in Google Cloud Platform: - Additional Resources'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nvidia-gcp-samples/blob/master/README.md
+  path: README.md
+  blob_sha: c59876cc530c14e7aa08c4b8beabb4f22ee98f32
+  retrieved: true
+- type: manifest
+  path: agentic/agent-platform/pdf-parsing-agent/notebooks/requirements.txt
+  blob_sha: 86fa86c28901fe10d24d18611689c98774f59638
+  retrieved: true
+- type: manifest
+  path: data-processing/dataflow/tensorflow/bert-qa-tf-dataflow/Dockerfile
+  blob_sha: 19d950c7c91189f312d8d9ef6cffcb2c88359632
+  retrieved: true
+- type: manifest
+  path: data-processing/dataflow/tensorflow/t5-dataflow-gpu-cpu/Dockerfile
+  blob_sha: f7ded52be8f7fbcf9418666c3dfe48035cedce62
+  retrieved: true
+- type: manifest
+  path: data-processing/dataflow/tensorrt/bert-qa-trt-dataflow/Dockerfile
+  blob_sha: 5dc59a70361e6df750b5dd14fff99da21093b55a
+  retrieved: true
+- type: manifest
+  path: inference/cloud-run/nim/llm-nim/Dockerfile
+  blob_sha: 5568466894ac675c2e57eb478f4f3c7d2c982b78
+  retrieved: true
+- type: manifest
+  path: training/agent-platform/rapids/xgboost-multi-node/Dockerfile
+  blob_sha: 140e55ae5caeca9a30bc326bee71fffe0108afc8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 529618
+    Python: 368043
+    Shell: 79569
+    HCL: 45724
+    Dockerfile: 22693
+    Go Template: 4419
+- type: Git tree
+  status: captured
+  sha: 9dd4132cfc0ae1b62dac7ce4761d3f9e079a7f8d
+  truncated: false
+- type: source_file
+  path: agentic/agent-platform/aiq/nemotron-aiq-example/deploy/compose/vertex_proxy.py
+  blob_sha: fbfd52f0d0b80cbda30af412ed7f0d914c89f3a4
+  retrieved: true
+- type: source_file
+  path: agentic/agent-platform/aiq/nemotron-aiq-example/tools/vertex_chat_completions_proxy.py
+  blob_sha: 7c29243666e1a2d32e82761443ba4d15a9902cdb
+  retrieved: true
+- type: source_file
+  path: agentic/agent-platform/aiq/nemotron-aiq-example/tools/vertex_raw_predict_client.py
+  blob_sha: ce5344814cb629326290f13ebf9c49d73a7ddbb6
+  retrieved: true
+- type: source_file
+  path: data-processing/dataflow/tensorflow/bert-qa-tf-dataflow/bert_squad2_qa_cpu.py
+  blob_sha: c4404544a79d44b1b715b8a06c9572fbc976dbb3
+  retrieved: true

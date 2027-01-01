@@ -1,0 +1,153 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:30:49+00:00'
+evidence_fingerprint: 0915e3c29abf9d7c01e93895d926283f90720b0f06771f4f3e2074d37585ec79
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/crubit
+  repository_id: 465233624
+  url: https://github.com/google/crubit
+  description: A bidirectional bindings generator for C++ and Rust.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-27T02:38:26Z'
+  stars: 1175
+  readme_url: https://github.com/google/crubit/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6262e01a10329caac1295d45b6e10eb5f1ea1a37
+  manifest_paths:
+  - Cargo.toml
+  - CMakeLists.txt
+  - crubit_explorer/Cargo.toml
+  - support/CMakeLists.txt
+  - .github/rbe/dockerfile
+  - cargo/build/Cargo.toml
+  source_files_inspected:
+  - crubit_explorer/src/main.rs
+  - support/crubit_support/src/lib.rs
+  - support/ffi_11/src/lib.rs
+  - tools/mdbook_live_snippet/src/lib.rs
+  repository_tree:
+    status: captured
+    sha: f2d54b123ae2fde77501d4e1795859c2fba47d18
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Crubit is a bidirectional bindings generator for C++ and Rust, allowing users to:'
+  why_used: A bidirectional bindings generator for C++ and Rust.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Rust
+    - Starlark
+    - C
+    - CMake
+    - Scheme
+    - CSS
+    - TypeScript
+    - Python
+    - JavaScript
+    - Shell
+    - Handlebars
+    - HTML
+    - SWIG
+    frameworks_and_libraries: []
+    dependencies:
+    - axum
+    - base64
+    - cc
+    - googletest
+    - object
+    - roxmltree
+    - serde
+    - serde_json
+    - tempfile
+    - tokio
+    - tower
+    build_and_package_tools:
+    - Cargo manifest
+    - CMake configuration
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: crubit_explorer/src/main.rs,
+    support/crubit_support/src/lib.rs, support/ffi_11/src/lib.rs, tools/mdbook_live_snippet/src/lib.rs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/crubit/blob/main/README.md
+  path: README.md
+  blob_sha: 6262e01a10329caac1295d45b6e10eb5f1ea1a37
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: 6e74985679f7441676f7bb70d3cbf06430aa440b
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: afc3d8c2e66cdcd1ed76c1faf578dd01d300cff5
+  retrieved: true
+- type: manifest
+  path: crubit_explorer/Cargo.toml
+  blob_sha: 5167b2ff371ef15202f7384b20aeaa716c163eb0
+  retrieved: true
+- type: manifest
+  path: support/CMakeLists.txt
+  blob_sha: 6d828b640e168109dce7cac9c975e0d359b1b5b9
+  retrieved: true
+- type: manifest
+  path: .github/rbe/dockerfile
+  blob_sha: 3bb2890bd8176c5c0fa947f026fb9944356716cd
+  retrieved: true
+- type: manifest
+  path: cargo/build/Cargo.toml
+  blob_sha: 9992678dda7486bb89c851f254649ecbbfe9797c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 11649140
+    Rust: 9593733
+    Starlark: 1010935
+    C: 201608
+    CMake: 121710
+    Scheme: 58455
+    CSS: 57796
+    TypeScript: 51947
+    Python: 40674
+    JavaScript: 32917
+    Shell: 31414
+    Handlebars: 16792
+    HTML: 11799
+    SWIG: 1334
+- type: Git tree
+  status: captured
+  sha: f2d54b123ae2fde77501d4e1795859c2fba47d18
+  truncated: false
+- type: source_file
+  path: crubit_explorer/src/main.rs
+  blob_sha: 78d1fccf1db0acc9e7d38cac9805736b0becb722
+  retrieved: true
+- type: source_file
+  path: support/crubit_support/src/lib.rs
+  blob_sha: d3544c6560bda0c12a3a1d629b9ec9c53177b892
+  retrieved: true
+- type: source_file
+  path: support/ffi_11/src/lib.rs
+  blob_sha: 3213583d3ce8b87c2e88e8ed35c257ecca9c093d
+  retrieved: true
+- type: source_file
+  path: tools/mdbook_live_snippet/src/lib.rs
+  blob_sha: b11cd3cc9bcf1fd2f1c9ea084b468869359d8f60
+  retrieved: true

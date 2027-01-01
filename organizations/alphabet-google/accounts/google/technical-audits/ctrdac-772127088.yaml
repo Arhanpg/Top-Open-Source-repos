@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:44:32+00:00'
+evidence_fingerprint: 52280eebd4e194fc6215cf3d5a0e7a5526a87fbf9402eaee55cdb04c98f38209
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/ctrdac
+  repository_id: 772127088
+  url: https://github.com/google/ctrdac
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-01-30T13:56:30Z'
+  stars: 13
+  readme_url: https://github.com/google/ctrdac/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1edd9820d6dc291564a164fdb9a987cc0a7e0c31
+  manifest_paths:
+  - go.mod
+  source_files_inspected:
+  - main.go
+  - auth/google/googleauth.go
+  - auth/google/googleauth_test.go
+  - common/listener.go
+  repository_tree:
+    status: captured
+    sha: ac0f4873e7f8473768272a2f33718acd0fc81f84
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**This is not an officially supported Google product.**'
+  why_used: '**This is not an officially supported Google product.**'
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    frameworks_and_libraries: []
+    dependencies:
+    - cloud.google.com/go/compute
+    - cloud.google.com/go/compute/metadata
+    - github.com/containerd/containerd/api
+    - github.com/containerd/containerd/v2
+    - github.com/evanphx/json-patch
+    - github.com/go-logr/logr
+    - github.com/go-test/deep
+    - github.com/gogo/protobuf
+    - github.com/golang/glog
+    - github.com/golang/protobuf
+    - github.com/google/go-cmp
+    - github.com/google/gofuzz
+    - github.com/google/uuid
+    - github.com/json-iterator/go
+    - github.com/mattbaird/jsonpatch
+    - github.com/microsoft/go-winio
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/pkg/errors
+    - golang.org/x/exp
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sys
+    - golang.org/x/text
+    - google.golang.org/appengine
+    - google.golang.org/genproto
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - gopkg.in/inf.v0
+    - gopkg.in/yaml.v2
+    - k8s.io/api
+    - k8s.io/apimachinery
+    - k8s.io/klog/v2
+    - k8s.io/utils
+    - sigs.k8s.io/json
+    - sigs.k8s.io/structured-merge-diff/v4
+    - toolman.org/net/peercred
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.go, auth/google/googleauth.go,
+    auth/google/googleauth_test.go, common/listener.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/ctrdac/blob/main/README.md
+  path: README.md
+  blob_sha: 1edd9820d6dc291564a164fdb9a987cc0a7e0c31
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: d5e5213d5a270808cf94cc3e77fc1b2408c8f603
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 119812
+- type: Git tree
+  status: captured
+  sha: ac0f4873e7f8473768272a2f33718acd0fc81f84
+  truncated: false
+- type: source_file
+  path: main.go
+  blob_sha: 2ddbafa026090d9aae6f2082295985a112a62151
+  retrieved: true
+- type: source_file
+  path: auth/google/googleauth.go
+  blob_sha: eecdc7962c4e83319c93be48182705c247c4f051
+  retrieved: true
+- type: source_file
+  path: auth/google/googleauth_test.go
+  blob_sha: e8288628034bcf455de35570cc47c4730109a481
+  retrieved: true
+- type: source_file
+  path: common/listener.go
+  blob_sha: 2e5592e6f335de63276f936c4bc8a8d09180439e
+  retrieved: true

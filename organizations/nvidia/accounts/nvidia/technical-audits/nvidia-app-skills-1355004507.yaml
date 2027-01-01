@@ -1,0 +1,72 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:34:56+00:00'
+evidence_fingerprint: 7dd9106ced4e7f03c06f40d46d104f95108526201f2bffb252978f66b0810216
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nvidia-app-skills
+  repository_id: 1355004507
+  url: https://github.com/NVIDIA/nvidia-app-skills
+  description: Nvidia App Skills
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-01T16:08:50Z'
+  stars: 4
+  readme_url: https://github.com/NVIDIA/nvidia-app-skills/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 98fc383940596584aa6a633203af2946a81a6eec
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: bc764b23aa1ec612ce7c89e48b1d6f4da2915237
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains an agent skill for operating NVIDIA App through its local Model Context Protocol
+    (MCP) server. The skill supports NVIDIA App queries and actions for applications, drivers, game optimization,
+    laptop features, and selected In-Game Overlay workflows.
+  why_used: Nvidia App Skills
+  core_features: []
+  technology_stack:
+    languages:
+    - Standard ML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Usage: Ask your agent to perform a supported NVIDIA App task. For example:'
+  - 'Usage: - "Show my NVIDIA driver status."'
+  - 'Usage: - "List the games and applications detected by NVIDIA App."'
+  - 'Usage: - "Optimize the graphics settings for Cyberpunk 2077."'
+  - 'Usage: - "Start recording my gameplay."'
+  - 'Usage: - "Save my Instant Replay."'
+  - 'Usage: - "Show the Statistics Overlay."'
+  - 'Usage: - "Enable RTX Dynamic Vibrance."'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nvidia-app-skills/blob/main/README.md
+  path: README.md
+  blob_sha: 98fc383940596584aa6a633203af2946a81a6eec
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Standard ML: 5865
+- type: Git tree
+  status: captured
+  sha: bc764b23aa1ec612ce7c89e48b1d6f4da2915237
+  truncated: false

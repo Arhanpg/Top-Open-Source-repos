@@ -1,0 +1,139 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:47:13+00:00'
+evidence_fingerprint: 9c2439417b2b4ed8fa3b405c8796d9b7de5fc09e9c5cda5d3a319b434f337b67
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/ec2-spot-workshops
+  repository_id: 170595201
+  url: https://github.com/awslabs/ec2-spot-workshops
+  description: Collection of workshops to demonstrate best practices in using Amazon EC2 Spot Instances. https://aws.amazon.com/ec2/spot/
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-28T00:05:09Z'
+  stars: 189
+  readme_url: https://github.com/awslabs/ec2-spot-workshops/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 37f1993885b40022eefde09023c52e43fe4b92e3
+  manifest_paths:
+  - Dockerfile
+  - workshops/karpenter/Dockerfile
+  - workshops/karpenter/requirements.txt
+  - workshops/ec2-auto-scaling-with-multiple-instance-types-and-purchase-options/cdk/requirements.txt
+  - workshops/ecs-spot-capacity-providers/webapp/Dockerfile
+  - workshops/ecs-spot-capacity-providers/webapp/requirements.txt
+  source_files_inspected:
+  - workshops/amazon-ec2-spot-cicd-workshop/gitlab-spot/demo-app/app.py
+  - workshops/ec2-auto-scaling-with-multiple-instance-types-and-purchase-options/cdk/app.py
+  - workshops/ecs-spot-capacity-providers/webapp/app.py
+  - workshops/karpenter/main.go
+  repository_tree:
+    status: captured
+    sha: 5f7fd99757b65907c064bc88a06b8216ee68cf21
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Collection of workshops to demonstrate best practices in using Amazon EC2 Spot Instances. https://aws.amazon.com/ec2/spot/
+  why_used: Collection of workshops to demonstrate best practices in using Amazon EC2 Spot Instances. https://aws.amazon.com/ec2/spot/
+  core_features: []
+  technology_stack:
+    languages:
+    - CSS
+    - Python
+    - HCL
+    - HTML
+    - Shell
+    - Dockerfile
+    - Go
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - Flask-Cors
+    - aws-cdk.aws-cloud9
+    - aws-cdk.aws-ec2
+    - aws-cdk.aws-iam
+    - aws-cdk.core
+    - boto3
+    - ec2-metadata
+    - requests
+    - signals
+    - tqdm
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: workshops/amazon-ec2-spot-cicd-workshop/gitlab-spot/demo-app/app.py,
+    workshops/ec2-auto-scaling-with-multiple-instance-types-and-purchase-options/cdk/app.py, workshops/ecs-spot-capacity-providers/webapp/app.py,
+    workshops/karpenter/main.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/ec2-spot-workshops/blob/master/README.md
+  path: README.md
+  blob_sha: 37f1993885b40022eefde09023c52e43fe4b92e3
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 7e60545b620ecbf1c481ccc981c7df435b9552e0
+  retrieved: true
+- type: manifest
+  path: workshops/karpenter/Dockerfile
+  blob_sha: 14939c48d0bc90d7f89ff4aecfd3e66efbe50a58
+  retrieved: true
+- type: manifest
+  path: workshops/karpenter/requirements.txt
+  blob_sha: 91e4674078764de58fda746d970924272652fcb7
+  retrieved: true
+- type: manifest
+  path: workshops/ec2-auto-scaling-with-multiple-instance-types-and-purchase-options/cdk/requirements.txt
+  blob_sha: bf18e93137a1a223a9dc22d827e1ca8b61051830
+  retrieved: true
+- type: manifest
+  path: workshops/ecs-spot-capacity-providers/webapp/Dockerfile
+  blob_sha: b35250d77d19acb8fdcb8b0a92e6f0f40e968909
+  retrieved: true
+- type: manifest
+  path: workshops/ecs-spot-capacity-providers/webapp/requirements.txt
+  blob_sha: 1ba7667559ce3d4650cd53c700768b1da11b065f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    CSS: 70274
+    Python: 21132
+    HCL: 19614
+    HTML: 15713
+    Shell: 5832
+    Dockerfile: 3225
+    Go: 2334
+- type: Git tree
+  status: captured
+  sha: 5f7fd99757b65907c064bc88a06b8216ee68cf21
+  truncated: false
+- type: source_file
+  path: workshops/amazon-ec2-spot-cicd-workshop/gitlab-spot/demo-app/app.py
+  blob_sha: 8f1c9c7b506e2f3d7ef1a05f89a07af8411058dd
+  retrieved: true
+- type: source_file
+  path: workshops/ec2-auto-scaling-with-multiple-instance-types-and-purchase-options/cdk/app.py
+  blob_sha: 9dcb665c4780c471bb6952567930c1dc00ac3382
+  retrieved: true
+- type: source_file
+  path: workshops/ecs-spot-capacity-providers/webapp/app.py
+  blob_sha: 402311a1c8c55da643f86347b92071ccab7964af
+  retrieved: true
+- type: source_file
+  path: workshops/karpenter/main.go
+  blob_sha: 3644a45905b0aadbd976a1b3a02f391436388548
+  retrieved: true

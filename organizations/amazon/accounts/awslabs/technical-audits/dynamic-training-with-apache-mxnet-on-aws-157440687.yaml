@@ -1,0 +1,166 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:30:09+00:00'
+evidence_fingerprint: be7fe4bca9a4a5954baecad023780f3bdede0b3c0c20934b0de8420d666289ba
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/dynamic-training-with-apache-mxnet-on-aws
+  repository_id: 157440687
+  url: https://github.com/awslabs/dynamic-training-with-apache-mxnet-on-aws
+  description: Dynamic training with Apache MXNet reduces cost and time for training deep neural networks by leveraging
+    AWS cloud elasticity and scale. The system reduces training cost and time by dynamically updating the training
+    cluster size during training, with minimal impact on model training accuracy.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-11-25T22:23:19Z'
+  stars: 56
+  readme_url: https://github.com/awslabs/dynamic-training-with-apache-mxnet-on-aws/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 254577b48948b61d65d39bb363aecb7243fccb2f
+  manifest_paths:
+  - CMakeLists.txt
+  - Makefile
+  - amalgamation/Makefile
+  - cpp-package/CMakeLists.txt
+  - docs/Dockerfile
+  - docs/Makefile
+  source_files_inspected:
+  - example/gluon/style_transfer/main.py
+  - example/gluon/tree_lstm/main.py
+  - example/speech_recognition/main.py
+  - 3rdparty/dmlc-core/src/build_config.cc
+  repository_tree:
+    status: captured
+    sha: 8c50265b43add0e91e30245cc7af3c2558c248f5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Dynamic Training (DT) is an experimental fork of MXNet that you can use for dynamically scaling your
+    training jobs.
+  why_used: Dynamic training with Apache MXNet reduces cost and time for training deep neural networks by leveraging
+    AWS cloud elasticity and scale. The system reduces training cost and time by dynamically updating the training
+    cluster size during training, with minimal impact on model training accuracy.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - Jupyter Notebook
+    - Perl
+    - Scala
+    - Cuda
+    - Julia
+    - Clojure
+    - R
+    - Shell
+    - SWIG
+    - C
+    - Java
+    - CMake
+    - Makefile
+    - MATLAB
+    - Smalltalk
+    - Dockerfile
+    - Groovy
+    - Batchfile
+    - Cython
+    - StringTemplate
+    - PowerShell
+    - ANTLR
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: example/gluon/style_transfer/main.py,
+    example/gluon/tree_lstm/main.py, example/speech_recognition/main.py, 3rdparty/dmlc-core/src/build_config.cc'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/dynamic-training-with-apache-mxnet-on-aws/blob/master/README.md
+  path: README.md
+  blob_sha: 254577b48948b61d65d39bb363aecb7243fccb2f
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 52a9596daba6aa5eb0831f6c7df85fa45b6c26e9
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 879975f5cd7e2ee4dadf68cef0d842c3abc3f18e
+  retrieved: true
+- type: manifest
+  path: amalgamation/Makefile
+  blob_sha: d4b2ee0ef22854891d5e96e0a6a2c9138d5862ab
+  retrieved: true
+- type: manifest
+  path: cpp-package/CMakeLists.txt
+  blob_sha: f7fbc77e1a5e960996e4fde8443ff6aef42fa656
+  retrieved: true
+- type: manifest
+  path: docs/Dockerfile
+  blob_sha: 99bb3d5be492c24e764dda2e02afd2a381a4f671
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 90603b0875fc67145e4f1797c9764c0a38be4cce
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 6325263
+    C++: 6137373
+    Jupyter Notebook: 1661171
+    Perl: 1543153
+    Scala: 1122307
+    Cuda: 815181
+    Julia: 398664
+    Clojure: 389028
+    R: 351618
+    Shell: 302716
+    SWIG: 139863
+    C: 123225
+    Java: 112674
+    CMake: 86446
+    Makefile: 64718
+    MATLAB: 34903
+    Smalltalk: 34620
+    Dockerfile: 33516
+    Groovy: 17492
+    Batchfile: 13130
+    Cython: 11966
+    StringTemplate: 9154
+    PowerShell: 6150
+    ANTLR: 1731
+- type: Git tree
+  status: captured
+  sha: 8c50265b43add0e91e30245cc7af3c2558c248f5
+  truncated: false
+- type: source_file
+  path: example/gluon/style_transfer/main.py
+  blob_sha: dde992ae70054315ca47243b0bd5842d5551fc87
+  retrieved: true
+- type: source_file
+  path: example/gluon/tree_lstm/main.py
+  blob_sha: ad5d59f7a47d16d7cb7a30643884f877f16515d4
+  retrieved: true
+- type: source_file
+  path: example/speech_recognition/main.py
+  blob_sha: e45026343de7f5a98846ae75883fb910032e5a0e
+  retrieved: true
+- type: source_file
+  path: 3rdparty/dmlc-core/src/build_config.cc
+  blob_sha: 44f3692cbf3ebcb1dc285894b561f0a74aa1c094
+  retrieved: true

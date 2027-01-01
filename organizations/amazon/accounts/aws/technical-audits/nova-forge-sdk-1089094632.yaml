@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:29:52+00:00'
+evidence_fingerprint: 2bdd8df4e4455e6957ba9957376afa5c1d5853cc151afd6b55af0b85c947d87c
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/nova-forge-sdk
+  repository_id: 1089094632
+  url: https://github.com/aws/nova-forge-sdk
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-06T19:33:24Z'
+  stars: 14
+  readme_url: https://github.com/aws/nova-forge-sdk/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 84347919feab16d64d00cf772da2e410c2b1004b
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - src/amzn_nova_forge/__init__.py
+  - src/amzn_nova_forge/__version__.py
+  - src/amzn_nova_forge/core/__init__.py
+  - src/amzn_nova_forge/core/constants.py
+  repository_tree:
+    status: captured
+    sha: 139b60dc01f44e2151e31e29779c2dce460d8ecd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> **DEPRECATED** — This package (amzn-nova-forge) is deprecated and will no longer receive feature updates.
+    > Please use the **SageMaker Python SDK V3** (pip install "sagemaker>=3.19.0") for Amazon Nova model customization.
+    > 📓 SageMaker SDK sample notebook: Nova Serverless End-to-End Example on GitHub'
+  why_used: '> **DEPRECATED** — This package (amzn-nova-forge) is deprecated and will no longer receive feature
+    updates. > Please use the **SageMaker Python SDK V3** (pip install "sagemaker>=3.19.0") for Amazon Nova model
+    customization. > 📓 SageMaker SDK sample notebook: Nova Serverless End-to-End Example on GitHub'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - filetype
+    - matplotlib
+    - pyarrow
+    - pydantic
+    - sagemaker
+    - tqdm
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/amzn_nova_forge/__init__.py,
+    src/amzn_nova_forge/__version__.py, src/amzn_nova_forge/core/__init__.py, src/amzn_nova_forge/core/constants.py'
+  setup_and_usage:
+  - 'Installation: pip install "sagemaker>=3.19.0"'
+  - 'Installation: Requires Python 3.10 or later.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/nova-forge-sdk/blob/main/README.md
+  path: README.md
+  blob_sha: 84347919feab16d64d00cf772da2e410c2b1004b
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 1d9b0ace137e32091541e976282a507bcf6f78f7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 4105829
+- type: Git tree
+  status: captured
+  sha: 139b60dc01f44e2151e31e29779c2dce460d8ecd
+  truncated: false
+- type: source_file
+  path: src/amzn_nova_forge/__init__.py
+  blob_sha: c7f01174be72aca690e7239e220e4a6b3c73632c
+  retrieved: true
+- type: source_file
+  path: src/amzn_nova_forge/__version__.py
+  blob_sha: c5127bff6907f69e735c63decf53db8cd534e846
+  retrieved: true
+- type: source_file
+  path: src/amzn_nova_forge/core/__init__.py
+  blob_sha: ded1d020a1daf0259970d93b74a87754017528ed
+  retrieved: true
+- type: source_file
+  path: src/amzn_nova_forge/core/constants.py
+  blob_sha: 1895c2ef63eef288a00a4cad3e3874cfc1c9697a
+  retrieved: true

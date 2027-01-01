@@ -1,0 +1,139 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:36:32+00:00'
+evidence_fingerprint: c0cbdd8ca2a3e813e5cff45dbcab0decfd64a64a5aa8deaad9bc4ce496ac7783
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-gamelift-fleetiq-with-amazon-ecs
+  repository_id: 345591092
+  url: https://github.com/aws-samples/amazon-gamelift-fleetiq-with-amazon-ecs
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-19T20:12:27Z'
+  stars: 27
+  readme_url: https://github.com/aws-samples/amazon-gamelift-fleetiq-with-amazon-ecs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3cccb3faf027225b080692991636392c579eb508
+  manifest_paths:
+  - LinuxServerBuild/Dockerfile
+  - BackendServices/functions/requirements.txt
+  source_files_inspected:
+  - UnityProject/Assets/Scripts/Server/Server.cs
+  - BackendServices/deploy.sh
+  - BackendServices/functions/requestgamesession.py
+  repository_tree:
+    status: captured
+    sha: f59cd70f707a5b08fa218e1c76debb9c9a1d865a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains an example solution on how to scale a fleet of game servers on Elastic Container
+    Service and match players to game sessions using a Serverless backend. Game Sessions are managed by Amazon GameLift
+    FleetIQ. All resources are deployed with Infrastructure as Code using CloudFormation, Serverless Application
+    Model, Docker and bash scripts. With Amazon GameLift FleetIQ you can leverage Spot Instances with significant
+    cost reductions compared to On-Demand Instances.
+  why_used: This repository contains an example solution on how to scale a fleet of game servers on Elastic Container
+    Service and match players to game sessions using a Serverless backend. Game Sessions are managed by Amazon GameLift
+    FleetIQ. All resources are deployed with Infrastructure as Code using CloudFormation, Serverless Application
+    Model, Docker and bash scripts. With Amazon GameLift FleetIQ you can leverage Spot Instances with significant
+    cost reductions compared to On-Demand Instances.
+  core_features:
+  - name: GameLift FleetIQ used to provision a Game Server Group. EC2 instances in the group will register to an
+      ECS Cluster as workers
+    description: GameLift FleetIQ used to provision a Game Server Group. EC2 instances in the group will register
+      to an ECS Cluster as workers
+    evidence:
+    - README.md#Key Features
+  - name: Game Server Tasks deployed to the ECS Cluster by a serverless scaler service to always keep all instances
+      fully utilized
+    description: Game Server Tasks deployed to the ECS Cluster by a serverless scaler service to always keep all
+      instances fully utilized
+    evidence:
+    - README.md#Key Features
+  - name: A Serverless API used for claiming game sessions from GameLift FleetIQ. Deployed with Serverless Application
+      Model
+    description: A Serverless API used for claiming game sessions from GameLift FleetIQ. Deployed with Serverless
+      Application Model
+    evidence:
+    - README.md#Key Features
+  - name: CloudFormation used to deploy all infrastructure resources
+    description: CloudFormation used to deploy all infrastructure resources
+    evidence:
+    - README.md#Key Features
+  - name: Cognito used for player identities. Requests against the API are signed with Cognito credentials
+    description: Cognito used for player identities. Requests against the API are signed with Cognito credentials
+    evidence:
+    - README.md#Key Features
+  - name: Unity used on both server and client side. Unity server build is deployed as a Linux Docker container
+    description: Unity used on both server and client side. Unity server build is deployed as a Linux Docker container
+    evidence:
+    - README.md#Key Features
+  technology_stack:
+    languages:
+    - C#
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - redis
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: UnityProject/Assets/Scripts/Server/Server.cs,
+    BackendServices/deploy.sh, BackendServices/functions/__init__.py, BackendServices/functions/requestgamesession.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-gamelift-fleetiq-with-amazon-ecs/blob/main/README.md
+  path: README.md
+  blob_sha: 3cccb3faf027225b080692991636392c579eb508
+  retrieved: true
+- type: manifest
+  path: LinuxServerBuild/Dockerfile
+  blob_sha: ad7dc88dc2724facb01503331c37b91f79857802
+  retrieved: true
+- type: manifest
+  path: BackendServices/functions/requirements.txt
+  blob_sha: 74b362f93c002e0257df61b28a51c3a7e263fdb6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 54642
+    Python: 9992
+    Shell: 7314
+    Dockerfile: 158
+- type: Git tree
+  status: captured
+  sha: f59cd70f707a5b08fa218e1c76debb9c9a1d865a
+  truncated: false
+- type: source_file
+  path: UnityProject/Assets/Scripts/Server/Server.cs
+  blob_sha: 71f8017fbc8c8170d5d008f76a528583fa0ca9eb
+  retrieved: true
+- type: source_file
+  path: BackendServices/deploy.sh
+  blob_sha: 889f9db764a987b1793656305b59c6ccb26e403f
+  retrieved: true
+- type: source_file
+  path: BackendServices/functions/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: BackendServices/functions/requestgamesession.py
+  blob_sha: f09d4b2387a4d1978281172971339a485facbeeb
+  retrieved: true

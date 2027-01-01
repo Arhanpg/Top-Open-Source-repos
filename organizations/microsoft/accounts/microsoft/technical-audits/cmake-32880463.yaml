@@ -1,0 +1,214 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:47:29+00:00'
+evidence_fingerprint: fa345e4e6fc88eadb0196ef77357de0035ebafb611e77165efdfab8e4ac64b79
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/CMake
+  repository_id: 32880463
+  url: https://github.com/microsoft/CMake
+  description: CMake, the cross-platform, open-source build system.
+  default_branch: cmake-daemon
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-11-17T18:55:51Z'
+  stars: 197
+  readme_url: https://github.com/microsoft/CMake/blob/cmake-daemon/README.rst
+  readme_path: README.rst
+  readme_sha: 19b9ed9f414027bdd5e0330ebab6336740a081bf
+  manifest_paths:
+  - CMakeLists.txt
+  - Auxiliary/CMakeLists.txt
+  - Source/CMakeLists.txt
+  - Tests/CMakeLists.txt
+  - Utilities/CMakeLists.txt
+  - Auxiliary/bash-completion/CMakeLists.txt
+  source_files_inspected:
+  - Modules/CheckIPOSupported/main.c
+  - Modules/CheckIPOSupported/main.cpp
+  - Modules/FortranCInterface/Verify/main.c
+  - Utilities/cmcppdap/src/any_test.cpp
+  repository_tree:
+    status: captured
+    sha: b792f2c060cd31b86f41502fc728466aff7546a4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: CMake *****
+  why_used: CMake, the cross-platform, open-source build system.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - C++
+    - CMake
+    - Roff
+    - Shell
+    - Vim Script
+    - Python
+    - Yacc
+    - Cuda
+    - PowerShell
+    - Lex
+    - Dockerfile
+    - Fortran
+    - Emacs Lisp
+    - Assembly
+    - Component Pascal
+    - Makefile
+    - Objective-C
+    - Tcl
+    - Java
+    - Perl
+    - CSS
+    - C#
+    - HIP
+    - ISPC
+    - Pascal
+    - HTML
+    - Objective-C++
+    - MATLAB
+    - M4
+    - Batchfile
+    - Swift
+    - AppleScript
+    - PHP
+    - JavaScript
+    - Pike
+    - M
+    - Ruby
+    - SWIG
+    - HLSL
+    - Rust
+    - Rich Text Format
+    - R
+    - sed
+    - Forth
+    - Q#
+    - Limbo
+    - TeX
+    - D
+    - Gnuplot
+    - Lua
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Modules/CheckIPOSupported/main.c,
+    Modules/CheckIPOSupported/main.cpp, Modules/FortranCInterface/Verify/main.c, Utilities/cmcppdap/src/any_test.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/CMake/blob/cmake-daemon/README.rst
+  path: README.rst
+  blob_sha: 19b9ed9f414027bdd5e0330ebab6336740a081bf
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 825277593b8e197eb49a33b7af0261d9a94153be
+  retrieved: true
+- type: manifest
+  path: Auxiliary/CMakeLists.txt
+  blob_sha: ff6d308635bd5b8dc6242cbee6fb079d8e230a75
+  retrieved: true
+- type: manifest
+  path: Source/CMakeLists.txt
+  blob_sha: ff49eeff918bcdf50ff8de9b3a5fc2e23a5dc46f
+  retrieved: true
+- type: manifest
+  path: Tests/CMakeLists.txt
+  blob_sha: 9e0c54e427916c88889e5392bad860abc720d706
+  retrieved: true
+- type: manifest
+  path: Utilities/CMakeLists.txt
+  blob_sha: 9b434f081ef3fb9fee6d2991599006dde4f835fd
+  retrieved: true
+- type: manifest
+  path: Auxiliary/bash-completion/CMakeLists.txt
+  blob_sha: 2c9e44817527579ba9557298541841330fbd96b8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 18604913
+    C++: 14115245
+    CMake: 12441050
+    Roff: 317724
+    Shell: 211570
+    Vim Script: 187865
+    Python: 185212
+    Yacc: 61362
+    Cuda: 50525
+    PowerShell: 46178
+    Lex: 37156
+    Dockerfile: 35984
+    Fortran: 24256
+    Emacs Lisp: 19411
+    Assembly: 18018
+    Component Pascal: 17847
+    Makefile: 12545
+    Objective-C: 11707
+    Tcl: 8582
+    Java: 8397
+    Perl: 7945
+    CSS: 6417
+    C#: 5883
+    HIP: 5791
+    ISPC: 4804
+    Pascal: 4405
+    HTML: 3469
+    Objective-C++: 2727
+    MATLAB: 2539
+    M4: 2229
+    Batchfile: 1752
+    Swift: 1745
+    AppleScript: 1582
+    PHP: 1498
+    JavaScript: 1497
+    Pike: 1338
+    M: 1271
+    Ruby: 1237
+    SWIG: 1028
+    HLSL: 967
+    Rust: 809
+    Rich Text Format: 408
+    R: 291
+    sed: 254
+    Forth: 186
+    Q#: 103
+    Limbo: 67
+    TeX: 23
+    D: 16
+    Gnuplot: 14
+    Lua: 9
+- type: Git tree
+  status: captured
+  sha: b792f2c060cd31b86f41502fc728466aff7546a4
+  truncated: false
+- type: source_file
+  path: Modules/CheckIPOSupported/main.c
+  blob_sha: db0956cbe3b05b925183ca3bd47c78e9098991d8
+  retrieved: true
+- type: source_file
+  path: Modules/CheckIPOSupported/main.cpp
+  blob_sha: 5be0864eeeeaab3b406d13850f01829597e918f3
+  retrieved: true
+- type: source_file
+  path: Modules/FortranCInterface/Verify/main.c
+  blob_sha: 582ef1d9096cae4b73ddff2a8a47c9d0c0d20a90
+  retrieved: true
+- type: source_file
+  path: Utilities/cmcppdap/src/any_test.cpp
+  blob_sha: 7dfb73ce86f1e24d8fe0392bf2baa3d9645749ca
+  retrieved: true

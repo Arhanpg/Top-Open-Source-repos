@@ -1,0 +1,184 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:48:33+00:00'
+evidence_fingerprint: 11f8061330c3755045d417b87aa7dcc41db57ea4cbd11dee5552eee10c98c33c
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/CNTK
+  repository_id: 46918116
+  url: https://github.com/microsoft/CNTK
+  description: Microsoft Cognitive Toolkit (CNTK), an open source deep-learning toolkit
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-03-11T07:31:35Z'
+  stars: 17578
+  readme_url: https://github.com/microsoft/CNTK/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 8bc6b38807db9074eb56f8a8dc017957d09dafd5
+  manifest_paths:
+  - CMakeLists.txt
+  - Makefile
+  - bindings/python/setup.py
+  - bindings/csharp/CNTKLibraryManagedDll/CMakeLists.txt
+  - bindings/csharp/Swig/CMakeLists.txt
+  - bindings/java/Swig/pom.xml
+  source_files_inspected:
+  - Source/CNTKv2LibraryDll/proto/onnx/patch/onnxruntime/core/common/logging/ostream_sink.cc
+  - Source/CNTKv2LibraryDll/proto/onnx/patch/onnxruntime/core/framework/path_lib.cc
+  - Source/CNTKv2LibraryDll/proto/onnx/patch/onnxruntime/core/platform/windows/env.cc
+  - Source/CNTKv2LibraryDll/proto/onnx/patch/onnxruntime/core/platform/windows/env_time.cc
+  repository_tree:
+    status: captured
+    sha: 6c7905c764dc74c984f08df4b382fc6253a764aa
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Microsoft Cognitive Toolkit (https://cntk.ai) is a unified deep learning toolkit that describes neural
+    networks as a series of computational steps via a directed graph. In this directed graph, leaf nodes represent
+    input values or network parameters, while other nodes represent matrix operations upon their inputs. CNTK allows
+    users to easily realize and combine popular model types such as feed-forward DNNs, convolutional nets (CNNs),
+    and recurrent networks (RNNs/LSTMs). It implements stochastic gradient descent (SGD, error backpropagation)
+    learning with automatic differentiation and parallelization across multiple GPUs and servers. CNTK has been
+    available under an open-source license since April 2015. It is our hope that the community will take advantage
+    of CNTK to share ideas more quickly through the exchange of open source working code.
+  why_used: Microsoft Cognitive Toolkit (CNTK), an open source deep-learning toolkit
+  core_features:
+  - name: Moved to CUDA 10 for both Windows and Linux.
+    description: Moved to CUDA 10 for both Windows and Linux.
+    evidence:
+    - README.md#Highlights of this release
+  - name: Support advance RNN loop in ONNX export.
+    description: Support advance RNN loop in ONNX export.
+    evidence:
+    - README.md#Highlights of this release
+  - name: Export larger than 2GB models in ONNX format.
+    description: Export larger than 2GB models in ONNX format.
+    evidence:
+    - README.md#Highlights of this release
+  - name: Support FP16 in Brain Script train action.
+    description: Support FP16 in Brain Script train action.
+    evidence:
+    - README.md#Highlights of this release
+  technology_stack:
+    languages:
+    - C++
+    - Jupyter Notebook
+    - Python
+    - Cuda
+    - C#
+    - Shell
+    - SWIG
+    - Bikeshed
+    - PowerShell
+    - Makefile
+    - C
+    - Batchfile
+    - CMake
+    - Dockerfile
+    - Java
+    - Perl
+    - BrighterScript
+    - MATLAB
+    - HTML
+    - Awk
+    frameworks_and_libraries: []
+    dependencies:
+    - cntk
+    - nexus-staging-maven-plugin
+    build_and_package_tools:
+    - CMake configuration
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Source/CNTKv2LibraryDll/proto/onnx/patch/onnxruntime/core/common/logging/ostream_sink.cc,
+    Source/CNTKv2LibraryDll/proto/onnx/patch/onnxruntime/core/framework/path_lib.cc, Source/CNTKv2LibraryDll/proto/onnx/patch/onnxruntime/core/platform/windows/env.cc,
+    Source/CNTKv2LibraryDll/proto/onnx/patch/onnxruntime/core/platform/windows/env_time.cc'
+  setup_and_usage:
+  - 'Installation: * Windows (Python-only / Script-driven / Manual)'
+  - 'Installation: * Linux (Python-only / Script-driven / Manual / Docker)'
+  - 'Installation: * CNTK backend for Keras'
+  - 'Installation: * Setup CNTK development environment'
+  - 'Installation: * Windows (Script-driven / Manual)'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/CNTK/blob/master/README.md
+  path: README.md
+  blob_sha: 8bc6b38807db9074eb56f8a8dc017957d09dafd5
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 4f585e4319f7ed1065928a7d2718075c9a1c6f80
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: cb651d080ec56bfb787c7b2cb7636d38ed8659c7
+  retrieved: true
+- type: manifest
+  path: bindings/python/setup.py
+  blob_sha: 7232eed73358479c4b19dac5e87843e5ebe0a691
+  retrieved: true
+- type: manifest
+  path: bindings/csharp/CNTKLibraryManagedDll/CMakeLists.txt
+  blob_sha: 9bd9fba384a2fc00d85dca9bb80032e1b0808640
+  retrieved: true
+- type: manifest
+  path: bindings/csharp/Swig/CMakeLists.txt
+  blob_sha: 3bd0dab621e16467cc7696d297e2b9ac48aa5bfc
+  retrieved: true
+- type: manifest
+  path: bindings/java/Swig/pom.xml
+  blob_sha: 877239b85fc88be51888c7ff43e08688bd0430d5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 10906168
+    Jupyter Notebook: 4765537
+    Python: 2396698
+    Cuda: 762435
+    C#: 201374
+    Shell: 173589
+    SWIG: 167469
+    Bikeshed: 133021
+    PowerShell: 131647
+    Makefile: 84671
+    C: 62917
+    Batchfile: 43142
+    CMake: 35987
+    Dockerfile: 21103
+    Java: 12743
+    Perl: 12728
+    BrighterScript: 10390
+    MATLAB: 2932
+    HTML: 2164
+    Awk: 675
+- type: Git tree
+  status: captured
+  sha: 6c7905c764dc74c984f08df4b382fc6253a764aa
+  truncated: false
+- type: source_file
+  path: Source/CNTKv2LibraryDll/proto/onnx/patch/onnxruntime/core/common/logging/ostream_sink.cc
+  blob_sha: 9d1fdfd4d72cf6c76b392762067ab1051c241243
+  retrieved: true
+- type: source_file
+  path: Source/CNTKv2LibraryDll/proto/onnx/patch/onnxruntime/core/framework/path_lib.cc
+  blob_sha: 0d1fc0ed42e53fa9a227f2ba96f87ebc30762dc0
+  retrieved: true
+- type: source_file
+  path: Source/CNTKv2LibraryDll/proto/onnx/patch/onnxruntime/core/platform/windows/env.cc
+  blob_sha: 62051cd71c28a6b64eefeb80b361707c56ab9df5
+  retrieved: true
+- type: source_file
+  path: Source/CNTKv2LibraryDll/proto/onnx/patch/onnxruntime/core/platform/windows/env_time.cc
+  blob_sha: 8547a63d6c4778a81a6ec88d683a175518352b7a
+  retrieved: true

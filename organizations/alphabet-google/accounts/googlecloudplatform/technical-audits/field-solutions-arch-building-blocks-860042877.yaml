@@ -1,0 +1,73 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:51:04+00:00'
+evidence_fingerprint: 62e567c3b14911da9fb2ad02d6739c83db275ed32561a44673a0455b80304926
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/field-solutions-arch-building-blocks
+  repository_id: 860042877
+  url: https://github.com/GoogleCloudPlatform/field-solutions-arch-building-blocks
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-01-28T17:41:25Z'
+  stars: 1
+  readme_url: https://github.com/GoogleCloudPlatform/field-solutions-arch-building-blocks/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2735fabc852fb6050ae0c93ed299cc008dc2f659
+  manifest_paths:
+  - Makefile
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: b90a858807769eea5fb890a18822cdebad8b31f5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is not an officially supported Google product. This project is not eligible for the [Google Open
+    Source Software Vulnerability Rewards Program](https://bughunters.google.com/open-source-security).
+  why_used: This is not an officially supported Google product. This project is not eligible for the [Google Open
+    Source Software Vulnerability Rewards Program](https://bughunters.google.com/open-source-security).
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Usage: Using this module is as simple as defining a **module** resource in your Terraform configuration and
+    referencing this Git repository as the **source**.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/field-solutions-arch-building-blocks/blob/main/README.md
+  path: README.md
+  blob_sha: 2735fabc852fb6050ae0c93ed299cc008dc2f659
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 8abab5201dbea2de13be7f942262363a0e71cce0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 28364
+    Makefile: 2884
+- type: Git tree
+  status: captured
+  sha: b90a858807769eea5fb890a18822cdebad8b31f5
+  truncated: false

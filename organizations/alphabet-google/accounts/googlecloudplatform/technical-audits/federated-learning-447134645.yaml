@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:50:00+00:00'
+evidence_fingerprint: 0024886f1c13ab4db4b07b07aa7a5e8e1e32068f5fd10e7326058f412560b7c6
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/federated-learning
+  repository_id: 447134645
+  url: https://github.com/GoogleCloudPlatform/federated-learning
+  description: Federated Learning on Google Cloud
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-22T19:45:46Z'
+  stars: 22
+  readme_url: https://github.com/GoogleCloudPlatform/federated-learning/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4a8d887b6741bb5bc9d5a67c3f2a827dd7a529a2
+  manifest_paths:
+  - container-images/ci-tooling/Dockerfile
+  - container-images/ci-tooling/package.json
+  source_files_inspected:
+  - config/lint/commitlint.config.js
+  - scripts/common.sh
+  - scripts/lint-commits.sh
+  - scripts/lint.sh
+  repository_tree:
+    status: captured
+    sha: 5f09a35ddb7bb05131ef521272c6a673dd7486b7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains a reference architecture that creates and helps you secure a Google Cloud environment
+    that is ready for you to implement Federated Learning (FL) use cases on Google Cloud.
+  why_used: Federated Learning on Google Cloud
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Dockerfile
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@commitlint/cli'
+    - '@commitlint/config-conventional'
+    - release-please
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: config/lint/commitlint.config.js,
+    scripts/common.sh, scripts/lint-commits.sh, scripts/lint.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Understanding security controls: For more information about the controls that this reference architecture'
+  - 'Understanding security controls: implements to help you secure your environment, see'
+  - 'Understanding security controls: GKE security controls.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/federated-learning/blob/main/README.md
+  path: README.md
+  blob_sha: 4a8d887b6741bb5bc9d5a67c3f2a827dd7a529a2
+  retrieved: true
+- type: manifest
+  path: container-images/ci-tooling/Dockerfile
+  blob_sha: 714e15d2e50993318edb88a763e1ec5cd7adf258
+  retrieved: true
+- type: manifest
+  path: container-images/ci-tooling/package.json
+  blob_sha: 0f3b597e044497d4a8cb49bfccefd1a15fbba592
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 3458
+    Dockerfile: 949
+    JavaScript: 289
+- type: Git tree
+  status: captured
+  sha: 5f09a35ddb7bb05131ef521272c6a673dd7486b7
+  truncated: false
+- type: source_file
+  path: config/lint/commitlint.config.js
+  blob_sha: 9730e91f2d07d24fbc118b641b25fdbd36b072bb
+  retrieved: true
+- type: source_file
+  path: scripts/common.sh
+  blob_sha: 3079620b4d3a8a68de8d976e810c185a66ee08cf
+  retrieved: true
+- type: source_file
+  path: scripts/lint-commits.sh
+  blob_sha: 4857c571474f27bb49b4f93193f2d2d3737094d3
+  retrieved: true
+- type: source_file
+  path: scripts/lint.sh
+  blob_sha: 7e8e09979a578c3e51edfed32724842782e0c483
+  retrieved: true

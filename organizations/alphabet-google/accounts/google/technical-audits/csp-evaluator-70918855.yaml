@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:37:12+00:00'
+evidence_fingerprint: 02193eff195f13522a79451b7547d7f9f74141c6c425ad369c9fc8432a093647
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/csp-evaluator
+  repository_id: 70918855
+  url: https://github.com/google/csp-evaluator
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-26T12:52:22Z'
+  stars: 408
+  readme_url: https://github.com/google/csp-evaluator/blob/master/README.md
+  readme_path: README.md
+  readme_sha: dcfe196fc736a9009b40713690b98cf67acbfd32
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - allowlist_bypasses/angular.ts
+  - allowlist_bypasses/flash.ts
+  - allowlist_bypasses/jsonp.ts
+  - checks/checker.ts
+  repository_tree:
+    status: captured
+    sha: cf80da0aad6b616baadacb613453654a6c345903
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '--------------------------------------------------------------------------------'
+  why_used: '--------------------------------------------------------------------------------'
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/jasmine'
+    - jasmine
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: allowlist_bypasses/angular.ts,
+    allowlist_bypasses/flash.ts, allowlist_bypasses/jsonp.ts, checks/checker.ts'
+  setup_and_usage:
+  - 'Example Usage: import {CspEvaluator} from "csp_evaluator/dist/evaluator.js";'
+  - 'Example Usage: import {CspParser} from "csp_evaluator/dist/parser.js";'
+  - 'Example Usage: const parsed = new CspParser("script-src https://google.com").csp;'
+  - 'Example Usage: console.log(new CspEvaluator(parsed).evaluate());'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/csp-evaluator/blob/master/README.md
+  path: README.md
+  blob_sha: dcfe196fc736a9009b40713690b98cf67acbfd32
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 2c78c9dfdb8265c92fee3023682342f031ba1ea7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 153157
+- type: Git tree
+  status: captured
+  sha: cf80da0aad6b616baadacb613453654a6c345903
+  truncated: false
+- type: source_file
+  path: allowlist_bypasses/angular.ts
+  blob_sha: 2eb45c0727be0b14dbb599389ad69c32ac27439d
+  retrieved: true
+- type: source_file
+  path: allowlist_bypasses/flash.ts
+  blob_sha: 58ca769d18e232b3e1bf53835bb2975f5ada21b0
+  retrieved: true
+- type: source_file
+  path: allowlist_bypasses/jsonp.ts
+  blob_sha: 621223d29f8cc0128aaebb789a0072ad50d84615
+  retrieved: true
+- type: source_file
+  path: checks/checker.ts
+  blob_sha: 3cda548958cbfa5884c134ac6a5d0b20e96164a4
+  retrieved: true

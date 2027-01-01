@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:43:44+00:00'
+evidence_fingerprint: 2c1351a1388980607c53886dca1a8023564f753a6e4488af76ca1340c3d1b4e6
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/porting-assistant-dotnet-client
+  repository_id: 294246265
+  url: https://github.com/aws/porting-assistant-dotnet-client
+  description: The 'Porting Assistant for .NET' is a standalone compatibility analyzer that helps customers to port
+    their .NET Framework (“.NET”) applications to .NET Core on Linux.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-03-20T00:01:09Z'
+  stars: 142
+  readme_url: https://github.com/aws/porting-assistant-dotnet-client/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4beac7b438947f6baf96a34ae3c4595636f9d435
+  manifest_paths: []
+  source_files_inspected:
+  - src/PortingAssistant.Client.Analysis/AnalysisHandler.cs
+  - src/PortingAssistant.Client.Analysis/CacheService.cs
+  - src/PortingAssistant.Client.Analysis/IAnalysisHandler.cs
+  - src/PortingAssistant.Client.Analysis/ICacheService.cs
+  repository_tree:
+    status: captured
+    sha: b3b006b8bba5ffad4f9a8ec322ab9dda6c9024ea
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Porting Assistant for .NET provides tools such as Porting Assistant for .NET standalone tool and Porting
+    Assistant for .NET Visual Studio IDE Extension. Both tools provide functionality that scans .NET Framework applications
+    and generates a .NET compatibility assessment, helping customers port their applications to Linux faster.
+  why_used: The 'Porting Assistant for .NET' is a standalone compatibility analyzer that helps customers to port
+    their .NET Framework (“.NET”) applications to .NET Core on Linux.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Shell
+    - Visual Basic .NET
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/PortingAssistant.Client.Analysis/AnalysisHandler.cs,
+    src/PortingAssistant.Client.Analysis/CacheService.cs, src/PortingAssistant.Client.Analysis/IAnalysisHandler.cs,
+    src/PortingAssistant.Client.Analysis/ICacheService.cs'
+  setup_and_usage:
+  - 'Getting Started: * Add the Porting Assistant NuGet package source into your Nuget configuration.'
+  - 'Getting Started: * https://s3-us-west-2.amazonaws.com/aws.portingassistant.dotnet.download/nuget/index.json'
+  - 'Getting Started: * Add **PortingAssistant.Client** to your project as a Nuget Package.'
+  - 'Getting Started: * Follow the example below to see how the library can be integrated into your application
+    for analyzing and porting an application.'
+  - 'Getting Started: var solutionPath = "/user/projects/TestProject/TestProject.sln";'
+  - 'Getting Started: var outputPath = "/tmp/";'
+  - 'Getting Started: /* Create configuration object */'
+  - 'Getting Started: var configuration = new PortingAssistantConfiguration();'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/porting-assistant-dotnet-client/blob/main/README.md
+  path: README.md
+  blob_sha: 4beac7b438947f6baf96a34ae3c4595636f9d435
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 764026
+    Shell: 2486
+    Visual Basic .NET: 654
+- type: Git tree
+  status: captured
+  sha: b3b006b8bba5ffad4f9a8ec322ab9dda6c9024ea
+  truncated: false
+- type: source_file
+  path: src/PortingAssistant.Client.Analysis/AnalysisHandler.cs
+  blob_sha: 1578b1b0ccf8ad571035520914a4fcb9a291fada
+  retrieved: true
+- type: source_file
+  path: src/PortingAssistant.Client.Analysis/CacheService.cs
+  blob_sha: cb3250a06c3ca66c65b2b696bc58eb996492978e
+  retrieved: true
+- type: source_file
+  path: src/PortingAssistant.Client.Analysis/IAnalysisHandler.cs
+  blob_sha: 17fbc484b244469e0a34445f9136bdc3a9cabfe1
+  retrieved: true
+- type: source_file
+  path: src/PortingAssistant.Client.Analysis/ICacheService.cs
+  blob_sha: ecd55c15ae124fe302e337fbf0c99841bf21f3d5
+  retrieved: true

@@ -1,0 +1,175 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:30:17+00:00'
+evidence_fingerprint: 02025d4acf0d972d9f6da0be321ded171ba7049da102afa764499f4efdec7269
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/agent-app-orchestrator
+  repository_id: 659297455
+  url: https://github.com/Azure/agent-app-orchestrator
+  description: Agent orchestration service for the Agent Landing Zone, built on Microsoft Foundry Agent Service
+    and Microsoft Agent Framework. Coordinates specialized agents for conversational experiences with grounded knowledge,
+    NL2SQL and MCP tools.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-26T14:36:39Z'
+  stars: 111
+  readme_url: https://github.com/Azure/agent-app-orchestrator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0d972245206df3a0d15def8f84092bd3a58e8966
+  manifest_paths:
+  - Dockerfile
+  - pyproject.toml
+  - requirements.txt
+  - frontend/package.json
+  - .github/scripts/requirements.txt
+  source_files_inspected:
+  - src/main.py
+  - frontend/src/App.tsx
+  - frontend/src/components/AccessDeniedState.tsx
+  - frontend/src/components/BootstrapError.tsx
+  repository_tree:
+    status: captured
+    sha: ab748568e3626e00872172d371ef8b3d9460875b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'page_type: sample languages: products: urlFragment: agent-app-orchestrator name: Agent Landing Zone
+    Orchestrator description: Python orchestration service for Agent Landing Zone conversational agents. -->'
+  why_used: Agent orchestration service for the Agent Landing Zone, built on Microsoft Foundry Agent Service and
+    Microsoft Agent Framework. Coordinates specialized agents for conversational experiences with grounded knowledge,
+    NL2SQL and MCP tools.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - PowerShell
+    - Shell
+    - Jinja
+    - JavaScript
+    - Jupyter Notebook
+    - CSS
+    - Dockerfile
+    - HTML
+    - Bicep
+    frameworks_and_libraries: []
+    dependencies:
+    - '@azure/msal-browser'
+    - '@azure/msal-react'
+    - '@eslint/js'
+    - '@radix-ui/react-dialog'
+    - '@radix-ui/react-dropdown-menu'
+    - '@radix-ui/react-select'
+    - '@radix-ui/react-slot'
+    - '@tailwindcss/typography'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@vitejs/plugin-react-swc'
+    - PyYAML
+    - agent-framework-core
+    - agent-framework-foundry
+    - agent-framework-openai
+    - autoprefixer
+    - azure-appconfiguration-provider
+    - azure-identity
+    - azure-monitor-opentelemetry
+    - class-variance-authority
+    - clsx
+    - eslint
+    - eslint-plugin-react-hooks
+    - eslint-plugin-react-refresh
+    - globals
+    - jsonschema
+    - lucide-react
+    - next-themes
+    - postcss
+    - react
+    - react-dom
+    - recharts
+    - tailwind-merge
+    - tailwindcss
+    - tailwindcss-animate
+    - typescript
+    - typescript-eslint
+    - vite
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main.py, frontend/src/App.tsx,
+    frontend/src/components/AccessDeniedState.tsx, frontend/src/components/BootstrapError.tsx'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/agent-app-orchestrator/blob/main/README.md
+  path: README.md
+  blob_sha: 0d972245206df3a0d15def8f84092bd3a58e8966
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: e56ba9262aa5b878d216f54bf17d9b943a5ccb23
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 54944ae39da653733f67d5417251d25b9ef5df0c
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 8b76b33f804e3c852189304d3ed214c33b9a8c39
+  retrieved: true
+- type: manifest
+  path: frontend/package.json
+  blob_sha: cd0f07e756dc196e38191cb266989690c88d8743
+  retrieved: true
+- type: manifest
+  path: .github/scripts/requirements.txt
+  blob_sha: f62ce0c56db2b5d134cff98f7fb1625023cd2874
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1071189
+    TypeScript: 96875
+    PowerShell: 48657
+    Shell: 13117
+    Jinja: 5995
+    JavaScript: 2192
+    Jupyter Notebook: 1790
+    CSS: 1494
+    Dockerfile: 932
+    HTML: 376
+    Bicep: 31
+- type: Git tree
+  status: captured
+  sha: ab748568e3626e00872172d371ef8b3d9460875b
+  truncated: false
+- type: source_file
+  path: src/main.py
+  blob_sha: 12edbe8e3c0bb74c464f38c3c4e98ab9ca48b1dd
+  retrieved: true
+- type: source_file
+  path: frontend/src/App.tsx
+  blob_sha: bbe6fe5e52f69e72a9a9408aef71e77ffefe96e2
+  retrieved: true
+- type: source_file
+  path: frontend/src/components/AccessDeniedState.tsx
+  blob_sha: 768cc6ac5e27b2171a48ad78d650bc0acdb738ca
+  retrieved: true
+- type: source_file
+  path: frontend/src/components/BootstrapError.tsx
+  blob_sha: 19c4ef812a39db24e2f2ad3745bc3e5ab0b0cd23
+  retrieved: true

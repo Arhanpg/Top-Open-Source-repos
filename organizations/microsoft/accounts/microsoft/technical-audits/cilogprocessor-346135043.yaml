@@ -1,0 +1,70 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:42:08+00:00'
+evidence_fingerprint: b6e29166fae023ddc888f3b50061c6bd144e268743e02a8e0a8360d096ec9471
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/CILogProcessor
+  repository_id: 346135043
+  url: https://github.com/microsoft/CILogProcessor
+  description: Dynamics 365 Customer Insight helper Azure Function that takes diagnostic settings events from Azure
+    Event Hubs and post them into Log Analytics workspace
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2022-11-28T19:08:30Z'
+  stars: 3
+  readme_url: https://github.com/microsoft/CILogProcessor/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ee33986a04f7959735eea3d762a149b7096b3219
+  manifest_paths: []
+  source_files_inspected:
+  - CILogProcessor.cs
+  repository_tree:
+    status: captured
+    sha: 84ef92e2f451796c38c1b91e03798e3dd60cb26c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A basic Azure function that reads Customer Insights Diagnostics Settings events from Event Hubs and sends
+    them to a Log Analytics Workspace via data collector api
+  why_used: Dynamics 365 Customer Insight helper Azure Function that takes diagnostic settings events from Azure
+    Event Hubs and post them into Log Analytics workspace
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: CILogProcessor.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/CILogProcessor/blob/main/README.md
+  path: README.md
+  blob_sha: ee33986a04f7959735eea3d762a149b7096b3219
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 5747
+- type: Git tree
+  status: captured
+  sha: 84ef92e2f451796c38c1b91e03798e3dd60cb26c
+  truncated: false
+- type: source_file
+  path: CILogProcessor.cs
+  blob_sha: 7c10686f2054191adf0cb24de2b1e396d975c859
+  retrieved: true

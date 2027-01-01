@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2027-01-01T10:25:39+00:00
+Updated: 2027-01-01T21:52:33+00:00
 
 ## Status counts
 
-- evidence_only: 717
+- evidence_only: 742
 
 ## Repository dossiers
 
@@ -646,6 +646,31 @@ Updated: 2027-01-01T10:25:39+00:00
 | amazon-frauddetector-mlops-multiaccount-cdk-330509403 | evidence_only | [amazon-frauddetector-mlops-multiaccount-cdk-330509403.md](amazon-frauddetector-mlops-multiaccount-cdk-330509403.md) | [amazon-frauddetector-mlops-multiaccount-cdk-330509403.yaml](amazon-frauddetector-mlops-multiaccount-cdk-330509403.yaml) |
 | amazon-freertos-config-quickstart-lpc540-212451629 | evidence_only | [amazon-freertos-config-quickstart-lpc540-212451629.md](amazon-freertos-config-quickstart-lpc540-212451629.md) | [amazon-freertos-config-quickstart-lpc540-212451629.yaml](amazon-freertos-config-quickstart-lpc540-212451629.yaml) |
 | amazon-freertos-iot-conveyor-belt-156792541 | evidence_only | [amazon-freertos-iot-conveyor-belt-156792541.md](amazon-freertos-iot-conveyor-belt-156792541.md) | [amazon-freertos-iot-conveyor-belt-156792541.yaml](amazon-freertos-iot-conveyor-belt-156792541.yaml) |
+| amazon-freertos-ota-scripts-190813781 | evidence_only | [amazon-freertos-ota-scripts-190813781.md](amazon-freertos-ota-scripts-190813781.md) | [amazon-freertos-ota-scripts-190813781.yaml](amazon-freertos-ota-scripts-190813781.yaml) |
+| amazon-fsx-custom-health-metrics-588766701 | evidence_only | [amazon-fsx-custom-health-metrics-588766701.md](amazon-fsx-custom-health-metrics-588766701.md) | [amazon-fsx-custom-health-metrics-588766701.yaml](amazon-fsx-custom-health-metrics-588766701.yaml) |
+| amazon-fsx-ebs-snapshot-mgmt-sample-379038347 | evidence_only | [amazon-fsx-ebs-snapshot-mgmt-sample-379038347.md](amazon-fsx-ebs-snapshot-mgmt-sample-379038347.md) | [amazon-fsx-ebs-snapshot-mgmt-sample-379038347.yaml](amazon-fsx-ebs-snapshot-mgmt-sample-379038347.yaml) |
+| amazon-fsx-for-lustre-ephemeral-429940535 | evidence_only | [amazon-fsx-for-lustre-ephemeral-429940535.md](amazon-fsx-for-lustre-ephemeral-429940535.md) | [amazon-fsx-for-lustre-ephemeral-429940535.yaml](amazon-fsx-for-lustre-ephemeral-429940535.yaml) |
+| amazon-fsx-for-lustre-usage-metrics-to-amazon-cloudwatch-422655089 | evidence_only | [amazon-fsx-for-lustre-usage-metrics-to-amazon-cloudwatch-422655089.md](amazon-fsx-for-lustre-usage-metrics-to-amazon-cloudwatch-422655089.md) | [amazon-fsx-for-lustre-usage-metrics-to-amazon-cloudwatch-422655089.yaml](amazon-fsx-for-lustre-usage-metrics-to-amazon-cloudwatch-422655089.yaml) |
+| amazon-fsx-for-netapp-ontap-python-client-examples-566979539 | evidence_only | [amazon-fsx-for-netapp-ontap-python-client-examples-566979539.md](amazon-fsx-for-netapp-ontap-python-client-examples-566979539.md) | [amazon-fsx-for-netapp-ontap-python-client-examples-566979539.yaml](amazon-fsx-for-netapp-ontap-python-client-examples-566979539.yaml) |
+| amazon-fsx-tutorial-163019697 | evidence_only | [amazon-fsx-tutorial-163019697.md](amazon-fsx-tutorial-163019697.md) | [amazon-fsx-tutorial-163019697.yaml](amazon-fsx-tutorial-163019697.yaml) |
+| amazon-fsx-workshop-154870823 | evidence_only | [amazon-fsx-workshop-154870823.md](amazon-fsx-workshop-154870823.md) | [amazon-fsx-workshop-154870823.yaml](amazon-fsx-workshop-154870823.yaml) |
+| amazon-gamelift-anywhere-sample-685804597 | evidence_only | [amazon-gamelift-anywhere-sample-685804597.md](amazon-gamelift-anywhere-sample-685804597.md) | [amazon-gamelift-anywhere-sample-685804597.yaml](amazon-gamelift-anywhere-sample-685804597.yaml) |
+| amazon-gamelift-fleetiq-with-amazon-ecs-345591092 | evidence_only | [amazon-gamelift-fleetiq-with-amazon-ecs-345591092.md](amazon-gamelift-fleetiq-with-amazon-ecs-345591092.md) | [amazon-gamelift-fleetiq-with-amazon-ecs-345591092.yaml](amazon-gamelift-fleetiq-with-amazon-ecs-345591092.yaml) |
+| amazon-gamelift-persistent-sample-339731228 | evidence_only | [amazon-gamelift-persistent-sample-339731228.md](amazon-gamelift-persistent-sample-339731228.md) | [amazon-gamelift-persistent-sample-339731228.yaml](amazon-gamelift-persistent-sample-339731228.yaml) |
+| amazon-gamelift-remote-plus-350909046 | evidence_only | [amazon-gamelift-remote-plus-350909046.md](amazon-gamelift-remote-plus-350909046.md) | [amazon-gamelift-remote-plus-350909046.yaml](amazon-gamelift-remote-plus-350909046.yaml) |
+| amazon-gamelift-testing-toolkit-497887348 | evidence_only | [amazon-gamelift-testing-toolkit-497887348.md](amazon-gamelift-testing-toolkit-497887348.md) | [amazon-gamelift-testing-toolkit-497887348.yaml](amazon-gamelift-testing-toolkit-497887348.yaml) |
+| amazon-gamelift-ultrafrogroyale-large-match-sample-207893022 | evidence_only | [amazon-gamelift-ultrafrogroyale-large-match-sample-207893022.md](amazon-gamelift-ultrafrogroyale-large-match-sample-207893022.md) | [amazon-gamelift-ultrafrogroyale-large-match-sample-207893022.yaml](amazon-gamelift-ultrafrogroyale-large-match-sample-207893022.yaml) |
+| amazon-gamelift-unity-154228932 | evidence_only | [amazon-gamelift-unity-154228932.md](amazon-gamelift-unity-154228932.md) | [amazon-gamelift-unity-154228932.yaml](amazon-gamelift-unity-154228932.yaml) |
+| amazon-gamelift-unreal-engine-384288967 | evidence_only | [amazon-gamelift-unreal-engine-384288967.md](amazon-gamelift-unreal-engine-384288967.md) | [amazon-gamelift-unreal-engine-384288967.yaml](amazon-gamelift-unreal-engine-384288967.yaml) |
+| amazon-genai-datalake-745586984 | evidence_only | [amazon-genai-datalake-745586984.md](amazon-genai-datalake-745586984.md) | [amazon-genai-datalake-745586984.yaml](amazon-genai-datalake-745586984.yaml) |
+| amazon-genomics-cli-demos-484559155 | evidence_only | [amazon-genomics-cli-demos-484559155.md](amazon-genomics-cli-demos-484559155.md) | [amazon-genomics-cli-demos-484559155.yaml](amazon-genomics-cli-demos-484559155.yaml) |
+| amazon-genomics-cli-sagemaker-sample-code-475566487 | evidence_only | [amazon-genomics-cli-sagemaker-sample-code-475566487.md](amazon-genomics-cli-sagemaker-sample-code-475566487.md) | [amazon-genomics-cli-sagemaker-sample-code-475566487.yaml](amazon-genomics-cli-sagemaker-sample-code-475566487.yaml) |
+| amazon-guardduty-alexa-sample-121472128 | evidence_only | [amazon-guardduty-alexa-sample-121472128.md](amazon-guardduty-alexa-sample-121472128.md) | [amazon-guardduty-alexa-sample-121472128.yaml](amazon-guardduty-alexa-sample-121472128.yaml) |
+| amazon-guardduty-automated-response-sample-509127103 | evidence_only | [amazon-guardduty-automated-response-sample-509127103.md](amazon-guardduty-automated-response-sample-509127103.md) | [amazon-guardduty-automated-response-sample-509127103.yaml](amazon-guardduty-automated-response-sample-509127103.yaml) |
+| amazon-guardduty-cloudwatch-frequency-script-359950666 | evidence_only | [amazon-guardduty-cloudwatch-frequency-script-359950666.md](amazon-guardduty-cloudwatch-frequency-script-359950666.md) | [amazon-guardduty-cloudwatch-frequency-script-359950666.yaml](amazon-guardduty-cloudwatch-frequency-script-359950666.yaml) |
+| amazon-guardduty-for-aws-organizations-with-terraform-383028617 | evidence_only | [amazon-guardduty-for-aws-organizations-with-terraform-383028617.md](amazon-guardduty-for-aws-organizations-with-terraform-383028617.md) | [amazon-guardduty-for-aws-organizations-with-terraform-383028617.yaml](amazon-guardduty-for-aws-organizations-with-terraform-383028617.yaml) |
+| amazon-guardduty-multi-account-coverage-report-865571891 | evidence_only | [amazon-guardduty-multi-account-coverage-report-865571891.md](amazon-guardduty-multi-account-coverage-report-865571891.md) | [amazon-guardduty-multi-account-coverage-report-865571891.yaml](amazon-guardduty-multi-account-coverage-report-865571891.yaml) |
+| amazon-guardduty-multiaccount-scripts-116194608 | evidence_only | [amazon-guardduty-multiaccount-scripts-116194608.md](amazon-guardduty-multiaccount-scripts-116194608.md) | [amazon-guardduty-multiaccount-scripts-116194608.yaml](amazon-guardduty-multiaccount-scripts-116194608.yaml) |
 | amazon-prometheus-bedrock-agent-example-842113150 | evidence_only | [amazon-prometheus-bedrock-agent-example-842113150.md](amazon-prometheus-bedrock-agent-example-842113150.md) | [amazon-prometheus-bedrock-agent-example-842113150.yaml](amazon-prometheus-bedrock-agent-example-842113150.yaml) |
 | amazon-s3-cache-with-amazon-elasticache-redis-175710154 | evidence_only | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.md](amazon-s3-cache-with-amazon-elasticache-redis-175710154.md) | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml](amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml) |
 | amlas-sample-ml-engineering-agent-swarm-1372116853 | evidence_only | [amlas-sample-ml-engineering-agent-swarm-1372116853.md](amlas-sample-ml-engineering-agent-swarm-1372116853.md) | [amlas-sample-ml-engineering-agent-swarm-1372116853.yaml](amlas-sample-ml-engineering-agent-swarm-1372116853.yaml) |

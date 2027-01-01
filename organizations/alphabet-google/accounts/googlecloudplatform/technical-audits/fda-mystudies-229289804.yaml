@@ -1,0 +1,161 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:47:53+00:00'
+evidence_fingerprint: 6a8479af5d7aac569f223324cafbeadb891b8c7cf75831837012efa4dbb6bf1e
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/fda-mystudies
+  repository_id: 229289804
+  url: https://github.com/GoogleCloudPlatform/fda-mystudies
+  description: FDA MyStudies
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-21T04:05:28Z'
+  stars: 68
+  readme_url: https://github.com/GoogleCloudPlatform/fda-mystudies/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 022167b9503a0bce6abcd520786c8807b16b3f68
+  manifest_paths:
+  - Android/build.gradle
+  - auth-server/pom.xml
+  - common-modules/Dockerfile
+  - common-modules/pom.xml
+  - hydra/Dockerfile
+  - participant-manager-datastore/pom.xml
+  source_files_inspected:
+  - auth-server/oauth-scim-service/src/main/java/com/google/cloud/healthcare/fdamystudies/Application.java
+  - participant-manager-datastore/participant-manager-service/src/main/java/com/google/cloud/healthcare/fdamystudies/Application.java
+  - participant-manager/src/app/http-interceptors/index.ts
+  - Android/app/src/androidTest/java/com/harvard/AppFirebaseMessagingServiceTest.java
+  repository_tree:
+    status: captured
+    sha: 8a146a8e4079faab4de52aab0e2275700d611e41
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Copyright 2020 Google LLC Use of this source code is governed by an MIT-style license that can be found
+    in the LICENSE file or at https://opensource.org/licenses/MIT. -->
+  why_used: FDA MyStudies
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Objective-C
+    - Swift
+    - HTML
+    - TypeScript
+    - JavaScript
+    - CSS
+    - HCL
+    - SCSS
+    - Shell
+    - GLSL
+    - Dockerfile
+    - C
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies:
+    - auth-server
+    - common-modules
+    - participant-manager-datastore
+    build_and_package_tools:
+    - Gradle build file
+    - Docker build configuration
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: auth-server/oauth-scim-service/src/main/java/com/google/cloud/healthcare/fdamystudies/Application.java,
+    participant-manager-datastore/participant-manager-service/src/main/java/com/google/cloud/healthcare/fdamystudies/Application.java,
+    participant-manager/src/app/http-interceptors/index.ts, Android/app/src/androidTest/java/com/harvard/AppFirebaseMessagingServiceTest.java'
+  setup_and_usage: []
+  limitations:
+  - 'Platform components and repo organization: Component | Intended users | Purpose | Directories'
+  - 'Platform components and repo organization: ----------------|----------------------|------------|----------------'
+  - 'Platform components and repo organization: Study builder | Researchers and clinicians | No-code user interface
+    for authoring studies (demo screens) | study-builder/ study-datastore/'
+  - 'Platform components and repo organization: Participant manager | Study coordinators | No-code user interface
+    to manage participant enrollment (demo screens) | participant-manager/ participant-manager-datastore/'
+  - 'Platform components and repo organization: Mobile applications | Study participants | Apps to discover, enroll
+    and participate in studies (demo screens) | iOS/ Android/'
+  - 'Platform components and repo organization: Response datastore | Researchers and analysts | Collects and stores
+    participant response data for downstream analysis | response-datastore/'
+  - 'Platform components and repo organization: Participant datastore | | Manages participant data such as contact
+    information and consent forms | participant-datastore/'
+  - 'Platform components and repo organization: Auth | | Manages account creation, login, logout and resource requests
+    | hydra/ auth-server/'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/fda-mystudies/blob/master/README.md
+  path: README.md
+  blob_sha: 022167b9503a0bce6abcd520786c8807b16b3f68
+  retrieved: true
+- type: manifest
+  path: Android/build.gradle
+  blob_sha: 0cb10b50aad41a79ac73dafe0fd1dd1d2032696b
+  retrieved: true
+- type: manifest
+  path: auth-server/pom.xml
+  blob_sha: ffd8911b339fb971e07e4949885c3329390952d0
+  retrieved: true
+- type: manifest
+  path: common-modules/Dockerfile
+  blob_sha: 161b5d7b837ac19d2173a77989cfca3d20d0f557
+  retrieved: true
+- type: manifest
+  path: common-modules/pom.xml
+  blob_sha: 7266edd0e2e51fcd6424f69c53cc06a57149e70b
+  retrieved: true
+- type: manifest
+  path: hydra/Dockerfile
+  blob_sha: c58002d0100f4adeb99fd67c3106db1229c656ac
+  retrieved: true
+- type: manifest
+  path: participant-manager-datastore/pom.xml
+  blob_sha: 360f02860c720015d2cb6c47a04d2d6c3a3c5d5c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 11043064
+    Objective-C: 4334845
+    Swift: 1687840
+    HTML: 909747
+    TypeScript: 364999
+    JavaScript: 328783
+    CSS: 161854
+    HCL: 135508
+    SCSS: 88227
+    Shell: 45867
+    GLSL: 4305
+    Dockerfile: 2106
+    C: 2068
+    Ruby: 797
+- type: Git tree
+  status: captured
+  sha: 8a146a8e4079faab4de52aab0e2275700d611e41
+  truncated: false
+- type: source_file
+  path: auth-server/oauth-scim-service/src/main/java/com/google/cloud/healthcare/fdamystudies/Application.java
+  blob_sha: a76d28ee7f1fc6729a6bf699c008a55c935b76fe
+  retrieved: true
+- type: source_file
+  path: participant-manager-datastore/participant-manager-service/src/main/java/com/google/cloud/healthcare/fdamystudies/Application.java
+  blob_sha: a014abbc6e2ffffb392b58492d99e28866b6ac99
+  retrieved: true
+- type: source_file
+  path: participant-manager/src/app/http-interceptors/index.ts
+  blob_sha: 65232f00578ffb2b4e399879075225b6c6443d47
+  retrieved: true
+- type: source_file
+  path: Android/app/src/androidTest/java/com/harvard/AppFirebaseMessagingServiceTest.java
+  blob_sha: 0d948d78f20bc15430ba8c795dd4c1b34c4296bc
+  retrieved: true

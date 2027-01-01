@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:48:48+00:00'
+evidence_fingerprint: eb402ec0ba798099208bbc7f38c3182899f7e061514abd49e9f8ae6329acdfca
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/custom-tab-groups
+  repository_id: 357927177
+  url: https://github.com/google/custom-tab-groups
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-04-14T17:20:14Z'
+  stars: 4
+  readme_url: https://github.com/google/custom-tab-groups/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 12d4f97c6e2e70c6223e0bdc837cbc5492bb47d8
+  manifest_paths: []
+  source_files_inspected:
+  - src/async.js
+  - src/background-wrapper.js
+  - src/background.js
+  - src/options.js
+  repository_tree:
+    status: captured
+    sha: 9ad155143d811368927393f24d4aefef051dd85b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This Chrome extension lets you configure a list of URLs to automatically sort into Tab Groups. The configuration
+    is entered as text, e.g.:'
+  why_used: 'This Chrome extension lets you configure a list of URLs to automatically sort into Tab Groups. The
+    configuration is entered as text, e.g.:'
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/async.js, src/background-wrapper.js,
+    src/background.js, src/options.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/custom-tab-groups/blob/main/README.md
+  path: README.md
+  blob_sha: 12d4f97c6e2e70c6223e0bdc837cbc5492bb47d8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 9466
+    HTML: 1877
+- type: Git tree
+  status: captured
+  sha: 9ad155143d811368927393f24d4aefef051dd85b
+  truncated: false
+- type: source_file
+  path: src/async.js
+  blob_sha: 7b936e30f89132550731e738c1c7e2d9b12c4799
+  retrieved: true
+- type: source_file
+  path: src/background-wrapper.js
+  blob_sha: 43ab39162fb465e5a6dd2369600bce5497d13e30
+  retrieved: true
+- type: source_file
+  path: src/background.js
+  blob_sha: 5e77792e5835dbc12841c5b9b897ee043829853f
+  retrieved: true
+- type: source_file
+  path: src/options.js
+  blob_sha: cf8205d0f13b65c5be7df204a05058aab1b6a232
+  retrieved: true

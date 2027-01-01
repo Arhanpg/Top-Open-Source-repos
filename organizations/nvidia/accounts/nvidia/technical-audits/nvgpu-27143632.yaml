@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:32:48+00:00'
+evidence_fingerprint: 858aea40c64da891c55c62ce0ebd5f9ffa3d30abe6179c442c19c4a53324bb06
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nvgpu
+  repository_id: 27143632
+  url: https://github.com/NVIDIA/nvgpu
+  description: null
+  default_branch: master
+  license_spdx: null
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2014-11-25T19:58:06Z'
+  stars: 14
+  readme_url: https://github.com/NVIDIA/nvgpu/blob/master/README
+  readme_path: README
+  readme_sha: b5d43a80722d8fc5e393538aa0a4417260819be6
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - gk20a/as_gk20a.c
+  - gk20a/as_gk20a.h
+  - gk20a/channel_gk20a.c
+  - gk20a/channel_gk20a.h
+  repository_tree:
+    status: captured
+    sha: 2162ec6e05a1761007eeb2c570736956a8e69da9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The code presented here is from NVIDIA's internal dev-kernel-3.10 Linux kernel branch @ commit 85e66d9e32f18056d55cd1781c9c76d80c0bc069.
+  why_used: The code presented here is from NVIDIA's internal dev-kernel-3.10 Linux kernel branch @ commit 85e66d9e32f18056d55cd1781c9c76d80c0bc069.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - C++
+    - Makefile
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: gk20a/as_gk20a.c,
+    gk20a/as_gk20a.h, gk20a/channel_gk20a.c, gk20a/channel_gk20a.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nvgpu/blob/master/README
+  path: README
+  blob_sha: b5d43a80722d8fc5e393538aa0a4417260819be6
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 417063ae19cb23b5fa47789b8b2330a0309cb854
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 979566
+    C++: 229517
+    Makefile: 1087
+    Python: 278
+- type: Git tree
+  status: captured
+  sha: 2162ec6e05a1761007eeb2c570736956a8e69da9
+  truncated: false
+- type: source_file
+  path: gk20a/as_gk20a.c
+  blob_sha: 34423d211248e875f0ea24bff79c37f070bc418b
+  retrieved: true
+- type: source_file
+  path: gk20a/as_gk20a.h
+  blob_sha: 166000a83bc8642838f0ad1940a4194e3e80b439
+  retrieved: true
+- type: source_file
+  path: gk20a/channel_gk20a.c
+  blob_sha: de51e83ee575c1ffe5a35965beff0730da5e216e
+  retrieved: true
+- type: source_file
+  path: gk20a/channel_gk20a.h
+  blob_sha: 263ca291f42f4c174ecb853ff3d158f92959ea7c
+  retrieved: true

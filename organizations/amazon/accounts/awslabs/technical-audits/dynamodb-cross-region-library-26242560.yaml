@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:33:28+00:00'
+evidence_fingerprint: 62cdcc2842aa763cf19641443d1339bc7d449867c9d24443687eee3158e89c47
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/dynamodb-cross-region-library
+  repository_id: 26242560
+  url: https://github.com/awslabs/dynamodb-cross-region-library
+  description: A library to facilitate cross-region replication with Amazon DynamoDB Streams.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-10-26T17:05:32Z'
+  stars: 275
+  readme_url: https://github.com/awslabs/dynamodb-cross-region-library/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ab6705a117b42cf76182edecc2edf876a11d77f3
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/amazonaws/services/dynamodbv2/streams/connectors/CommandLineArgs.java
+  - src/main/java/com/amazonaws/services/dynamodbv2/streams/connectors/CommandLineInterface.java
+  - src/main/java/com/amazonaws/services/dynamodbv2/streams/connectors/DynamoDBBuffer.java
+  - src/main/java/com/amazonaws/services/dynamodbv2/streams/connectors/DynamoDBConnectorConstants.java
+  repository_tree:
+    status: captured
+    sha: e683e50cb8783f5d0090c141657202bde1e24997
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**_[IMPORTANT]_ Dynamodb now provides server-side support for cross-region replication using Global
+    Tables. Please use that instead of this client-side library. For more details about Global Tables, please see
+    https://aws.amazon.com/dynamodb/global-tables/**'
+  why_used: A library to facilitate cross-region replication with Amazon DynamoDB Streams.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - amazon-kinesis-client
+    - amazon-kinesis-connectors
+    - aws-java-sdk-bom
+    - aws-java-sdk-cloudwatch
+    - aws-java-sdk-dynamodb
+    - aws-java-sdk-logs
+    - commons-lang3
+    - download-maven-plugin
+    - dynamodb-cross-region-replication
+    - dynamodb-streams-kinesis-adapter
+    - easymock
+    - guava
+    - jcommander
+    - junit
+    - log4j
+    - lombok
+    - maven-compiler-plugin
+    - maven-dependency-plugin
+    - maven-failsafe-plugin
+    - maven-resources-plugin
+    - maven-shade-plugin
+    - maven-surefire-plugin
+    - powermock-api-easymock
+    - powermock-module-junit4
+    - process-exec-maven-plugin
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/amazonaws/services/dynamodbv2/streams/connectors/CommandLineArgs.java,
+    src/main/java/com/amazonaws/services/dynamodbv2/streams/connectors/CommandLineInterface.java, src/main/java/com/amazonaws/services/dynamodbv2/streams/connectors/DynamoDBBuffer.java,
+    src/main/java/com/amazonaws/services/dynamodbv2/streams/connectors/DynamoDBConnectorConstants.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/dynamodb-cross-region-library/blob/master/README.md
+  path: README.md
+  blob_sha: ab6705a117b42cf76182edecc2edf876a11d77f3
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: ee6a05e86385f13b7671e2fa49661e043bed6472
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 101697
+- type: Git tree
+  status: captured
+  sha: e683e50cb8783f5d0090c141657202bde1e24997
+  truncated: false
+- type: source_file
+  path: src/main/java/com/amazonaws/services/dynamodbv2/streams/connectors/CommandLineArgs.java
+  blob_sha: c39dc5e6ab46899b5cb5723ee87de80bc67aeeb5
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/services/dynamodbv2/streams/connectors/CommandLineInterface.java
+  blob_sha: c88ce3774609f6c9c0f4a76f6a4ac9f24229ce5b
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/services/dynamodbv2/streams/connectors/DynamoDBBuffer.java
+  blob_sha: 4d271eb26c3b7c1a5a2f7e4cb9d29f9a4ff824d8
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/services/dynamodbv2/streams/connectors/DynamoDBConnectorConstants.java
+  blob_sha: df0a034329228d58a3b64cb872340f4e9e5aad7a
+  retrieved: true

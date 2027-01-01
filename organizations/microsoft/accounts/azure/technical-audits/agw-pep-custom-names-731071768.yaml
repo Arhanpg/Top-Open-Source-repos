@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:38:52+00:00'
+evidence_fingerprint: 50582596aa89ef11b4c312374366040bd9d809ac6ee97e63a646a6e0465e4296
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/agw-pep-custom-names
+  repository_id: 731071768
+  url: https://github.com/Azure/agw-pep-custom-names
+  description: 'Azure Application Gateway: Private Endpoint Custom Name Solution Reference Architecture and Tests'
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-11T09:14:45Z'
+  stars: 6
+  readme_url: https://github.com/Azure/agw-pep-custom-names/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 44f564b72f81470f6880df6a0489b15f12ebda6c
+  manifest_paths:
+  - tests/Dockerfile
+  - samples/java/pom.xml
+  - modules/bind_dns/bind/Dockerfile
+  source_files_inspected:
+  - samples/java/src/main/java/com/sample/App.java
+  - samples/python/connectPostgreSQL.py
+  - samples/python/sendEventHubs.py
+  repository_tree:
+    status: captured
+    sha: 18fb8d81032001e126e6bc917e9ffc4a9f7c39fd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> All backend pools are configured with the service FQDN.'
+  why_used: 'Azure Application Gateway: Private Endpoint Custom Name Solution Reference Architecture and Tests'
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - C#
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - azure-core
+    - azure-core-amqp
+    - azure-identity
+    - azure-messaging-eventhubs
+    - demo
+    - maven-clean-plugin
+    - maven-compiler-plugin
+    - maven-deploy-plugin
+    - maven-install-plugin
+    - maven-jar-plugin
+    - maven-project-info-reports-plugin
+    - maven-resources-plugin
+    - maven-site-plugin
+    - maven-surefire-plugin
+    build_and_package_tools:
+    - Docker build configuration
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: samples/java/src/main/java/com/sample/App.java,
+    samples/python/connectPostgreSQL.py, samples/python/sendEventHubs.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/agw-pep-custom-names/blob/main/README.md
+  path: README.md
+  blob_sha: 44f564b72f81470f6880df6a0489b15f12ebda6c
+  retrieved: true
+- type: manifest
+  path: tests/Dockerfile
+  blob_sha: 1f7c38f40f5df39a02242024fef8d01501579a24
+  retrieved: true
+- type: manifest
+  path: samples/java/pom.xml
+  blob_sha: 274589cdbf19a8904d84d89e9b9adaab85c5dcb0
+  retrieved: true
+- type: manifest
+  path: modules/bind_dns/bind/Dockerfile
+  blob_sha: 370958c385aedb1bfceadca6eddcd60da338921d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 139495
+    C#: 15833
+    Dockerfile: 1094
+    Shell: 147
+- type: Git tree
+  status: captured
+  sha: 18fb8d81032001e126e6bc917e9ffc4a9f7c39fd
+  truncated: false
+- type: source_file
+  path: samples/java/src/main/java/com/sample/App.java
+  blob_sha: 6a3b0c941c6ddbfc40b1539d91b767af5ffbca0e
+  retrieved: true
+- type: source_file
+  path: samples/python/connectPostgreSQL.py
+  blob_sha: 1b99476626f0c70747ede269258157d715cbb1c2
+  retrieved: true
+- type: source_file
+  path: samples/python/sendEventHubs.py
+  blob_sha: d9ad5092cad1d6bcf747e00757074eae38d5fadc
+  retrieved: true

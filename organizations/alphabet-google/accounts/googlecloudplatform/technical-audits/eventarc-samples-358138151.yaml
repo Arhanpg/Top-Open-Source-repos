@@ -1,0 +1,137 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:40:29+00:00'
+evidence_fingerprint: 9b7c5f7cc44fb244f147ed40ddc7a59db679c6f0fd2d31bb88dde28fe616b1d1
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/eventarc-samples
+  repository_id: 358138151
+  url: https://github.com/GoogleCloudPlatform/eventarc-samples
+  description: This repository contains a collection of samples for Eventarc for various use cases.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-20T04:51:23Z'
+  stars: 85
+  readme_url: https://github.com/GoogleCloudPlatform/eventarc-samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f331852da5d6e2145ff2d4d7777de5faf228ee4a
+  manifest_paths:
+  - eventarc-advanced-quickstart/Dockerfile
+  - processing-pipelines/Dockerfile
+  - bigquery-jobs-notifier/gcf/requirements.txt
+  - bigquery-jobs-notifier/run/Dockerfile
+  - bigquery-jobs-notifier/run/requirements.txt
+  - eventarc-events/EventListGenerator/Dockerfile
+  source_files_inspected:
+  - bigquery-jobs-notifier/gcf/main.py
+  - bigquery-jobs-notifier/run/app.py
+  - eventarc-advanced-quickstart/server.py
+  - eventarc-agentic-workflows/services/log_events/server.js
+  repository_tree:
+    status: captured
+    sha: 0a39188d98f3f6a436069258c479a97e6f3088f7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Eventarc lets you asynchronously deliver events from different event sources (Google Cloud sources with
+    Audit Logs, Cloud Storage buckets and Pub/Sub topics) to different event consumers (Cloud Run services, Cloud
+    Functions, Workflows and GKE services).
+  why_used: This repository contains a collection of samples for Eventarc for various use cases.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Python
+    - HTML
+    - Shell
+    - JavaScript
+    - HCL
+    - Dockerfile
+    - Java
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - cloudevents
+    - gunicorn
+    - sendgrid
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bigquery-jobs-notifier/gcf/main.py,
+    bigquery-jobs-notifier/run/app.py, eventarc-advanced-quickstart/server.py, eventarc-agentic-workflows/services/log_events/server.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/eventarc-samples/blob/main/README.md
+  path: README.md
+  blob_sha: f331852da5d6e2145ff2d4d7777de5faf228ee4a
+  retrieved: true
+- type: manifest
+  path: eventarc-advanced-quickstart/Dockerfile
+  blob_sha: 85ca3103a3542811efedf6610ebf933af8cc98a4
+  retrieved: true
+- type: manifest
+  path: processing-pipelines/Dockerfile
+  blob_sha: 9d74ab2ed44315b242a6c719d93a5abb6f4e5ae7
+  retrieved: true
+- type: manifest
+  path: bigquery-jobs-notifier/gcf/requirements.txt
+  blob_sha: 8e5f88b65badac42b0fa688b5bfb25b65f42f07d
+  retrieved: true
+- type: manifest
+  path: bigquery-jobs-notifier/run/Dockerfile
+  blob_sha: 972fb3e20e3e8c9f24bc5c754d1d00efb4816b00
+  retrieved: true
+- type: manifest
+  path: bigquery-jobs-notifier/run/requirements.txt
+  blob_sha: 4d328012c81f2ac8d851a2478c303d6648a3efe0
+  retrieved: true
+- type: manifest
+  path: eventarc-events/EventListGenerator/Dockerfile
+  blob_sha: 88e25f4945bb9a6d014bd613f839388806f38fd1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 93876
+    Python: 58145
+    HTML: 43985
+    Shell: 42165
+    JavaScript: 37196
+    HCL: 33618
+    Dockerfile: 14368
+    Java: 10800
+    CSS: 7204
+- type: Git tree
+  status: captured
+  sha: 0a39188d98f3f6a436069258c479a97e6f3088f7
+  truncated: false
+- type: source_file
+  path: bigquery-jobs-notifier/gcf/main.py
+  blob_sha: 89cca541d28073f5b8a88a2b81a4f937691b1546
+  retrieved: true
+- type: source_file
+  path: bigquery-jobs-notifier/run/app.py
+  blob_sha: da870861d47fcd31947fc0548a0c8ca3e5f59cd9
+  retrieved: true
+- type: source_file
+  path: eventarc-advanced-quickstart/server.py
+  blob_sha: c673fc50f87d4db04170e59bca5f71fdf151458e
+  retrieved: true
+- type: source_file
+  path: eventarc-agentic-workflows/services/log_events/server.js
+  blob_sha: 434ac19586e6a557f0df518dc3db42e80d51785f
+  retrieved: true

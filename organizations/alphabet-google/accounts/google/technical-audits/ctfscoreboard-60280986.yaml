@@ -1,0 +1,151 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:43:28+00:00'
+evidence_fingerprint: 932c02a5e06b586118998ab30a1e0bb4192b1a3c1a2b9de8187aa7417ddcde74
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/ctfscoreboard
+  repository_id: 60280986
+  url: https://github.com/google/ctfscoreboard
+  description: Scoreboard for Capture The Flag competitions.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-06-04T16:09:35Z'
+  stars: 174
+  readme_url: https://github.com/google/ctfscoreboard/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 16d0fd429257be1bd1dace7f98160578c4f57c49
+  manifest_paths:
+  - Dockerfile
+  - Makefile
+  - requirements.txt
+  - doc/developing/requirements.txt
+  source_files_inspected:
+  - main.py
+  - scoreboard/main.py
+  - static/js/app.js
+  - .hooks/pre-commit.sh
+  repository_tree:
+    status: captured
+    sha: 192b483a94a142d34c02dd66da63041786bf9ad5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a basic CTF Scoreboard, with support for teams or individual competitors, and a handful of other
+    features.
+  why_used: Scoreboard for Capture The Flag competitions.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - JavaScript
+    - HTML
+    - SCSS
+    - Makefile
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - Flask-RESTful
+    - Flask-SQLAlchemy
+    - Flask-Scss
+    - Jinja2
+    - MarkupSafe
+    - PyMySQL
+    - SQLAlchemy
+    - Werkzeug
+    - aniso8601
+    - argparse
+    - coverage
+    - flake8
+    - flask-testing
+    - google-cloud-logging
+    - google-cloud-storage
+    - itsdangerous
+    - mailjet_rest
+    - mock
+    - pbkdf2
+    - pylibmc
+    - python-dateutil
+    - pytz
+    - requests
+    - six
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, scoreboard/main.py,
+    static/js/app.js, .hooks/pre-commit.sh'
+  setup_and_usage:
+  - 'Installation: 1. Install Python with PIP and setuptools. If you''d like to use a virtualenv,'
+  - 'Installation: set one up and activate it now. Please note that only Python 3.6+ is'
+  - 'Installation: officially supported at the present time, but it should still work on Python 2.7.'
+  - 'Installation: 2. Install the dependencies:'
+  - 'Installation: pip install -r requirements.txt'
+  - 'Installation: 3. Install a database library. For MySQL, consider PyMySQL. For Postgres,'
+  - 'Installation: use psycopg2. (Others may work; untested.)'
+  - 'Installation: 4. Write a config.py for your relevant installation. An example is provided in'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/ctfscoreboard/blob/main/README.md
+  path: README.md
+  blob_sha: 16d0fd429257be1bd1dace7f98160578c4f57c49
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: d5f009a06268870264b149aa5a01d22061966f13
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: c83a168bba3832117f046f2aa9a83cdd761bd5a8
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 932a4f0a6a14663534188c51f527ef65f2f1227b
+  retrieved: true
+- type: manifest
+  path: doc/developing/requirements.txt
+  blob_sha: 078d86e63016b5dbc8330771522fb1bc88d21743
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 216795
+    JavaScript: 128035
+    HTML: 46017
+    SCSS: 13249
+    Makefile: 867
+    Dockerfile: 753
+    Shell: 584
+- type: Git tree
+  status: captured
+  sha: 192b483a94a142d34c02dd66da63041786bf9ad5
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: 4a28e84b6c88743e5f9403d937524b2fe9440da6
+  retrieved: true
+- type: source_file
+  path: scoreboard/main.py
+  blob_sha: eecf45876f373a756b30270f38a941ee14262929
+  retrieved: true
+- type: source_file
+  path: static/js/app.js
+  blob_sha: e4f3154ce913795216b7f9fb6fc75a72a0fb5251
+  retrieved: true
+- type: source_file
+  path: .hooks/pre-commit.sh
+  blob_sha: 1f0e627f2c9f5ba6a8170c34924c329080096734
+  retrieved: true

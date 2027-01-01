@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:45:36+00:00'
+evidence_fingerprint: e1b1262144092f2c6f64f1acd532ae4509560bc19c1333c09b2432f38e9acaad
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/cuckoo-index
+  repository_id: 255549123
+  url: https://github.com/google/cuckoo-index
+  description: 'Cuckoo Index: A Lightweight Secondary Index Structure'
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-12-02T18:31:31Z'
+  stars: 128
+  readme_url: https://github.com/google/cuckoo-index/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 824b149c6f5bb8233a0778543e7f48467f4741f2
+  manifest_paths:
+  - CMakeLists.txt
+  source_files_inspected:
+  - bitmap_benchmark_test.cc
+  - build_benchmark.cc
+  - common/bit_packing.h
+  - common/bit_packing_benchmark.cc
+  repository_tree:
+    status: captured
+    sha: 09b9e17feb80b022a7e7346a170795d0098c1ebb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**NOTE** This is not an officially supported Google product.'
+  why_used: 'Cuckoo Index: A Lightweight Secondary Index Structure'
+  core_features:
+  - name: 100% correct results for lookups with occurring keys (as opposed to per-partition filters).
+    description: 100% correct results for lookups with occurring keys (as opposed to per-partition filters).
+    evidence:
+    - README.md#Features
+  - name: Configurable scan rate (ratio of false positive partitions) for lookups with non-occurring keys.
+    description: Configurable scan rate (ratio of false positive partitions) for lookups with non-occurring keys.
+    evidence:
+    - README.md#Features
+  - name: Much smaller footprint size than full-fledged indexes that store full-sized keys.
+    description: Much smaller footprint size than full-fledged indexes that store full-sized keys.
+    evidence:
+    - README.md#Features
+  - name: Smaller footprint size than per-partition filters for low-to-medium cardinality columns.
+    description: Smaller footprint size than per-partition filters for low-to-medium cardinality columns.
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - C++
+    - Starlark
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bitmap_benchmark_test.cc,
+    build_benchmark.cc, common/bit_packing.h, common/bit_packing_benchmark.cc'
+  setup_and_usage: []
+  limitations:
+  - 'Limitations: * Requires access to all keys at build time.'
+  - 'Limitations: * Relatively high build time (in O(n) but with a high constant factor) compared to e.g. per-partition
+    Bloom filters.'
+  - 'Limitations: * Once built, CI is immutable but fast to query (it uses a rank support structure for efficient
+    rank calls).'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/cuckoo-index/blob/master/README.md
+  path: README.md
+  blob_sha: 824b149c6f5bb8233a0778543e7f48467f4741f2
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 75dbf91e3a714127fb92f32ad409893ec8f5075c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 303815
+    Starlark: 17095
+    CMake: 14990
+- type: Git tree
+  status: captured
+  sha: 09b9e17feb80b022a7e7346a170795d0098c1ebb
+  truncated: false
+- type: source_file
+  path: bitmap_benchmark_test.cc
+  blob_sha: 797affd2b7c939c4f8992c5699714e7fce07bbfa
+  retrieved: true
+- type: source_file
+  path: build_benchmark.cc
+  blob_sha: 6710c6b001e0738d754286942f34f0fbc555c1e4
+  retrieved: true
+- type: source_file
+  path: common/bit_packing.h
+  blob_sha: 7edf0d13950f7d451aa95bc7be6944f9fd2fce7f
+  retrieved: true
+- type: source_file
+  path: common/bit_packing_benchmark.cc
+  blob_sha: eee0e0e763d5522dfe89898bd91da4aacf522f99
+  retrieved: true

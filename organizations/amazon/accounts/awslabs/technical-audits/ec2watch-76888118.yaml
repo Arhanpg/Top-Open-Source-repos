@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:48:16+00:00'
+evidence_fingerprint: 37db756070509635dfd0d78e7153a555602737a12941f86fd2ba036d49d1c93a
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/ec2watch
+  repository_id: 76888118
+  url: https://github.com/awslabs/ec2watch
+  description: 'ec2watch is a simple tool that can capture screenshots of an EC2 instance''s console for display,
+    automatically updating on a set interval. '
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2016-12-23T19:29:18Z'
+  stars: 12
+  readme_url: https://github.com/awslabs/ec2watch/blob/master/README.md
+  readme_path: README.md
+  readme_sha: dc4ffd5ee00d6fb0b4f84289711a3d942a23590e
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/ec2watch/Main.java
+  - src/main/java/ec2watch/EC2Watch.java
+  - src/main/java/ec2watch/ImageViewer.java
+  repository_tree:
+    status: captured
+    sha: 94a4468b566fe944c722ee885444dbc9565503a4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ec2watch is a simple tool that can capture screenshots of an EC2 instance's console repeatedly and display
+    them. The tool invokes the GetConsoleScreenshot API so the necessary IAM permissions are required.
+  why_used: ec2watch is a simple tool that can capture screenshots of an EC2 instance's console for display, automatically
+    updating on a set interval.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-java-sdk-ec2
+    - commons-cli
+    - ec2watch
+    - maven-shade-plugin
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/ec2watch/Main.java,
+    src/main/java/ec2watch/EC2Watch.java, src/main/java/ec2watch/ImageViewer.java'
+  setup_and_usage:
+  - 'Usage: usage: java -jar ec2watch.jar [ ] INSTANCE_ID'
+  - 'Usage: Example: java -jar ec2watch.jar i-04e2556b3868fdb6d'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/ec2watch/blob/master/README.md
+  path: README.md
+  blob_sha: dc4ffd5ee00d6fb0b4f84289711a3d942a23590e
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 4a0c73d443aff3fbf0f81fc51b9e65d5e61ebdad
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 7428
+- type: Git tree
+  status: captured
+  sha: 94a4468b566fe944c722ee885444dbc9565503a4
+  truncated: false
+- type: source_file
+  path: src/main/java/ec2watch/Main.java
+  blob_sha: 8defd9dd7a7f0a9b1370dd28706f6ab237d31fc4
+  retrieved: true
+- type: source_file
+  path: src/main/java/ec2watch/EC2Watch.java
+  blob_sha: db6eb944e2aa9bbede13558f020b3ec0ff4970a9
+  retrieved: true
+- type: source_file
+  path: src/main/java/ec2watch/ImageViewer.java
+  blob_sha: 8c42fdcd8b6c25ae89ff6f31a46bc92150c02c64
+  retrieved: true

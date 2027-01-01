@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:51:45+00:00'
+evidence_fingerprint: 4919d7b14aa44e05904e4405a438c6faaaeac62c123ac4a95567259b212b6779
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/CNTK-docker
+  repository_id: 49525913
+  url: https://github.com/microsoft/CNTK-docker
+  description: Microsoft Cognitive Toolkit (CNTK) Docker Images
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-13T17:53:28Z'
+  stars: 28
+  readme_url: https://github.com/microsoft/CNTK-docker/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 7d3822d392617457be5cfbc76ae0283eedfef77a
+  manifest_paths:
+  - ubuntu-14.04/version_1/1.7.2/cpu/runtime/Dockerfile
+  - ubuntu-14.04/version_1/1.7.2/gpu/runtime/Dockerfile
+  - ubuntu-14.04/version_2/1bitsgd/runtime/python-2/Dockerfile
+  - ubuntu-14.04/version_2/1bitsgd/runtime/python-3/Dockerfile
+  - ubuntu-14.04/version_2/2.0.beta10.0/cpu/runtime/Dockerfile
+  - ubuntu-14.04/version_2/2.0.beta10.0/gpu/runtime/Dockerfile
+  source_files_inspected:
+  - ubuntu-14.04/version_2/2.0.beta10.0/cpu/runtime/install-cntk-docker.sh
+  - ubuntu-14.04/version_2/2.0.beta10.0/cpu/runtime/python-2.7/install-cntk-docker.sh
+  - ubuntu-14.04/version_2/2.0.beta10.0/gpu/runtime/install-cntk-docker.sh
+  - ubuntu-14.04/version_2/2.0.beta10.0/gpu/runtime/python-2.7/install-cntk-docker.sh
+  repository_tree:
+    status: captured
+    sha: 8c4d32e5b629a09f50d2160a9fcd28dcafd8d05a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**See how to use the images in CNTK Wiki.**'
+  why_used: Microsoft Cognitive Toolkit (CNTK) Docker Images
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ubuntu-14.04/version_2/2.0.beta10.0/cpu/runtime/install-cntk-docker.sh,
+    ubuntu-14.04/version_2/2.0.beta10.0/cpu/runtime/python-2.7/install-cntk-docker.sh, ubuntu-14.04/version_2/2.0.beta10.0/gpu/runtime/install-cntk-docker.sh,
+    ubuntu-14.04/version_2/2.0.beta10.0/gpu/runtime/python-2.7/install-cntk-docker.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/CNTK-docker/blob/master/README.md
+  path: README.md
+  blob_sha: 7d3822d392617457be5cfbc76ae0283eedfef77a
+  retrieved: true
+- type: manifest
+  path: ubuntu-14.04/version_1/1.7.2/cpu/runtime/Dockerfile
+  blob_sha: c933125bc62f0ca416ab10ab109bf3d2cb11f5d3
+  retrieved: true
+- type: manifest
+  path: ubuntu-14.04/version_1/1.7.2/gpu/runtime/Dockerfile
+  blob_sha: 553d1838251240de1d2a26184b7666ebe8299cdc
+  retrieved: true
+- type: manifest
+  path: ubuntu-14.04/version_2/1bitsgd/runtime/python-2/Dockerfile
+  blob_sha: 2d94bb89c4cbc1a2d5dcba1196ec3a22310cc49c
+  retrieved: true
+- type: manifest
+  path: ubuntu-14.04/version_2/1bitsgd/runtime/python-3/Dockerfile
+  blob_sha: a94a1b4b38d76e278107b9e60d3532fa94db3260
+  retrieved: true
+- type: manifest
+  path: ubuntu-14.04/version_2/2.0.beta10.0/cpu/runtime/Dockerfile
+  blob_sha: a2193134f0dbe21bcefe3d9831898ddc40633426
+  retrieved: true
+- type: manifest
+  path: ubuntu-14.04/version_2/2.0.beta10.0/gpu/runtime/Dockerfile
+  blob_sha: 4cf67324649fd151e646672a5485d06f2d4ff94f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 102550
+    Dockerfile: 55121
+- type: Git tree
+  status: captured
+  sha: 8c4d32e5b629a09f50d2160a9fcd28dcafd8d05a
+  truncated: false
+- type: source_file
+  path: ubuntu-14.04/version_2/2.0.beta10.0/cpu/runtime/install-cntk-docker.sh
+  blob_sha: b4757bacac1d5abc34d3d5cba76308beec4dbd1f
+  retrieved: true
+- type: source_file
+  path: ubuntu-14.04/version_2/2.0.beta10.0/cpu/runtime/python-2.7/install-cntk-docker.sh
+  blob_sha: 5394c9557c07b89e93f63568ad88953cb902124a
+  retrieved: true
+- type: source_file
+  path: ubuntu-14.04/version_2/2.0.beta10.0/gpu/runtime/install-cntk-docker.sh
+  blob_sha: b4757bacac1d5abc34d3d5cba76308beec4dbd1f
+  retrieved: true
+- type: source_file
+  path: ubuntu-14.04/version_2/2.0.beta10.0/gpu/runtime/python-2.7/install-cntk-docker.sh
+  blob_sha: 5394c9557c07b89e93f63568ad88953cb902124a
+  retrieved: true

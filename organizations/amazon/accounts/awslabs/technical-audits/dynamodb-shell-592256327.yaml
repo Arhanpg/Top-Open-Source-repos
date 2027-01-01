@@ -1,0 +1,143 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:36:41+00:00'
+evidence_fingerprint: 94fcbdd219e9cf5960b8bda933b71a3020d9cfa699e9826439baf103665c6a23
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/dynamodb-shell
+  repository_id: 592256327
+  url: https://github.com/awslabs/dynamodb-shell
+  description: A command line client (shell) for AWS DynamoDB that offers DDL and DML support similar to CLIs for
+    other databases.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-14T03:58:50Z'
+  stars: 167
+  readme_url: https://github.com/awslabs/dynamodb-shell/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ebe863e73645c41b29f9e6a30c982eccc356b29c
+  manifest_paths:
+  - CMakeLists.txt
+  - pyproject.toml
+  - python/CMakeLists.txt
+  - web/CMakeLists.txt
+  - web/package.json
+  - examples/ddbshlib_features_sample/CMakeLists.txt
+  source_files_inspected:
+  - cli/main.cpp
+  - python/ddbsh/__main__.py
+  - web/app.js
+  - python/src/bindings.cpp
+  repository_tree:
+    status: captured
+    sha: 33900182dc876c2b88b41aaa6b6d56b33c4e680e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Try ddbsh in your browser at .** The page runs the latest release; the credentials you paste stay
+    in the tab (configuration 3).'
+  why_used: A command line client (shell) for AWS DynamoDB that offers DDL and DML support similar to CLIs for other
+    databases.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - JavaScript
+    - Shell
+    - Python
+    - Yacc
+    - CMake
+    - HTML
+    - Lex
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    build_and_package_tools:
+    - CMake configuration
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cli/main.cpp, python/ddbsh/__main__.py,
+    web/app.js, python/src/bindings.cpp'
+  setup_and_usage:
+  - 'Quickstart: Build the library and shell (full details in docs/BUILDING.md):'
+  - 'Quickstart: Run one command against DynamoDB (credentials and region resolve through the'
+  - 'Quickstart: ./build/ddbsh -c ''select * from Movies where year = 2014;'''
+  - 'Quickstart: Or start the interactive shell, type SQL-like statements terminated by ;,'
+  - 'Quickstart: and run them with go on a line of its own:'
+  - 'Quickstart: ddbsh - version 0.12.11'
+  - 'Quickstart: us-east-1> show tables;'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/dynamodb-shell/blob/main/README.md
+  path: README.md
+  blob_sha: ebe863e73645c41b29f9e6a30c982eccc356b29c
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 6566ee070c626d349a58fd89ac80dcb8f37bbe23
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: d9e0345e2a6f2314271affe02221855270ac402c
+  retrieved: true
+- type: manifest
+  path: python/CMakeLists.txt
+  blob_sha: d89b4070f2e597ac3c9e36fad0e875de7d82d9cb
+  retrieved: true
+- type: manifest
+  path: web/CMakeLists.txt
+  blob_sha: 4c782cbedd60c3220a9acc3fbec19b3ae04fdaea
+  retrieved: true
+- type: manifest
+  path: web/package.json
+  blob_sha: 9323a7e829511ef109cb06852d1a2f67eb87a536
+  retrieved: true
+- type: manifest
+  path: examples/ddbshlib_features_sample/CMakeLists.txt
+  blob_sha: 1a8e5d4b357861eb873935d39ddd4649495db72b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 1782078
+    JavaScript: 255636
+    Shell: 169379
+    Python: 100352
+    Yacc: 82288
+    CMake: 53447
+    HTML: 24459
+    Lex: 15575
+    CSS: 10422
+- type: Git tree
+  status: captured
+  sha: 33900182dc876c2b88b41aaa6b6d56b33c4e680e
+  truncated: false
+- type: source_file
+  path: cli/main.cpp
+  blob_sha: 807fa0136acc6c41307219a6751d32671488f2ba
+  retrieved: true
+- type: source_file
+  path: python/ddbsh/__main__.py
+  blob_sha: c1e1aa005d4fe702b5c6af777ebe2ee7e9665a72
+  retrieved: true
+- type: source_file
+  path: web/app.js
+  blob_sha: 34a57f667d0987756518bb9fb5d18efb75076122
+  retrieved: true
+- type: source_file
+  path: python/src/bindings.cpp
+  blob_sha: 583660ed8a9c1b9556dd8892fa1f467905962845
+  retrieved: true

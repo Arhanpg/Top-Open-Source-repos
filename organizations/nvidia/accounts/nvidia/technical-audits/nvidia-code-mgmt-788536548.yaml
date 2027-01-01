@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:39:08+00:00'
+evidence_fingerprint: d8a692ffa9c076ebffd5e586c2fd8b1322e3d25bf6eaa9ea0973b263d3b3fac7
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nvidia-code-mgmt
+  repository_id: 788536548
+  url: https://github.com/NVIDIA/nvidia-code-mgmt
+  description: Non-PLDM firmware update infrastructure
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-24T20:57:22Z'
+  stars: 6
+  readme_url: https://github.com/NVIDIA/nvidia-code-mgmt/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: c682ee18b45106a5d8aed77e58ca9cb87f63fb39
+  manifest_paths: []
+  source_files_inspected:
+  - nvidia_igx/igx/src/main.cpp
+  - nvidia_igx/igx_fuse/src/main.cpp
+  - nvidia_igx/smcu/src/main.cpp
+  - prebootdiag/src/main.cpp
+  repository_tree:
+    status: captured
+    sha: daca708e9ed8018022af6cec966c62cbd02f907d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'nvidia-code-mgmt is a service to provide management for nvidia code, including:'
+  why_used: Non-PLDM firmware update infrastructure
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Meson
+    - Shell
+    - Python
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: nvidia_igx/igx/src/main.cpp,
+    nvidia_igx/igx_fuse/src/main.cpp, nvidia_igx/smcu/src/main.cpp, prebootdiag/src/main.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nvidia-code-mgmt/blob/develop/README.md
+  path: README.md
+  blob_sha: c682ee18b45106a5d8aed77e58ca9cb87f63fb39
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 4727671
+    Meson: 132554
+    Shell: 51313
+    Python: 19880
+    C: 50
+- type: Git tree
+  status: captured
+  sha: daca708e9ed8018022af6cec966c62cbd02f907d
+  truncated: false
+- type: source_file
+  path: nvidia_igx/igx/src/main.cpp
+  blob_sha: 04d2e52e8e16323ee26e5c7fdad0ebff6439f884
+  retrieved: true
+- type: source_file
+  path: nvidia_igx/igx_fuse/src/main.cpp
+  blob_sha: 940399cefa7706b004b475eaffb5879c1b073db4
+  retrieved: true
+- type: source_file
+  path: nvidia_igx/smcu/src/main.cpp
+  blob_sha: 657308ace067d0c4af79baadb47b1db90b6abcc3
+  retrieved: true
+- type: source_file
+  path: prebootdiag/src/main.cpp
+  blob_sha: d5b713b85bb3911634e4f1ddfd33bd15262c49a5
+  retrieved: true

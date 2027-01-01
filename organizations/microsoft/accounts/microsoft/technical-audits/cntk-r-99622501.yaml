@@ -1,0 +1,72 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:50:40+00:00'
+evidence_fingerprint: 5933160cab0e088161ec6024472d3a7128af27577fe0826987c9b4c08bd99a56
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/CNTK-R
+  repository_id: 99622501
+  url: https://github.com/microsoft/CNTK-R
+  description: R bindings to the CNTK library
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-11-28T22:55:58Z'
+  stars: 34
+  readme_url: https://github.com/microsoft/CNTK-R/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a4d16c33f26cf331d01a936202dcb8a5ae4e26a0
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 956f493986a2e4836cd7d5565fb23be636645a24
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Please take a look at the package website microsoft.github.io/CNTK-R for complete documentation.
+  why_used: R bindings to the CNTK library
+  core_features: []
+  technology_stack:
+    languages:
+    - R
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Installation: To use CNTK with R you''ll need to have the appropriate Python wheel for your system already'
+  - 'Installation: for help setting up CNTK''s Python wheel on your system.'
+  - 'Installation: Then run the following to install CNTK''s R package:'
+  - 'Installation: devtools::install_github("Microsoft/CNTK-R")'
+  - 'Installation: You can also take a look at our article on setting up CNTK and CNTK-R on your machine.'
+  - 'Usage: Documentation is still a work in progress, but the R package closely follows the'
+  - 'Usage: CNTK Python interface where possible (Python docs). Here''s the basic rundown of the differences:'
+  - 'Usage: 1. Properties are the same as in Python, and are accessed using the dollar sign'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/CNTK-R/blob/master/README.md
+  path: README.md
+  blob_sha: a4d16c33f26cf331d01a936202dcb8a5ae4e26a0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    R: 214569
+    Jupyter Notebook: 9942
+- type: Git tree
+  status: captured
+  sha: 956f493986a2e4836cd7d5565fb23be636645a24
+  truncated: false

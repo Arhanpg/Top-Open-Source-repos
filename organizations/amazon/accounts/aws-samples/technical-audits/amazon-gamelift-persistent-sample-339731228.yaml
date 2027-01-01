@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:37:36+00:00'
+evidence_fingerprint: 5f8c9709eb6bff8f779bd4774cd9a0667cb6ddc9212aea9f966f2cae9a1c3338
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-gamelift-persistent-sample
+  repository_id: 339731228
+  url: https://github.com/aws-samples/amazon-gamelift-persistent-sample
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-06-21T06:48:39Z'
+  stars: 18
+  readme_url: https://github.com/aws-samples/amazon-gamelift-persistent-sample/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 56439aa168ba855306633a0f94a2185f8a7afb41
+  manifest_paths: []
+  source_files_inspected:
+  - Assets/Scripts/GameLift/GameLiftServer.cs
+  - Assets/Scripts/GameLogic/Boss.cs
+  - Assets/Scripts/GameLogic/Colour.cs
+  - Assets/Scripts/GameLogic/Player.cs
+  repository_tree:
+    status: captured
+    sha: 52b37bc04a316b92e141120b71e7406dca503da9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This sample includes how to implement persistent game server based on Amazon GameLift.
+  why_used: This sample includes how to implement persistent game server based on Amazon GameLift.
+  core_features:
+  - name: Design multiple queues and fleets for each world servers. (Scalable!)
+    description: Design multiple queues and fleets for each world servers. (Scalable!)
+    evidence:
+    - README.md#GameLift Architecture Features
+  - name: Implement poll-based patterns for matching scalable users.
+    description: Implement poll-based patterns for matching scalable users.
+    evidence:
+    - README.md#GameLift Architecture Features
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Assets/Scripts/GameLift/GameLiftServer.cs,
+    Assets/Scripts/GameLogic/Boss.cs, Assets/Scripts/GameLogic/Colour.cs, Assets/Scripts/GameLogic/Player.cs'
+  setup_and_usage:
+  - 'Installation: - Clone this Repository'
+  - 'Installation: To start this repository, you can Run this command for this repository to clone.'
+  - 'Installation: Or you are able to follow Instructions from our Workshop Material'
+  - 'Installation: - Install Unity MLAPI'
+  - 'Installation: Unity MLAPI is an open source framework that simplifies building networked games in Unity.'
+  - 'Installation: As this library joins the Unity ecosystem, this project includes MLAPI as its Networking Library.
+    (Official Blog)'
+  - 'Installation: In order to run this sample, you need to import MLAPI source code / DLL in this repository.'
+  - 'Installation: * Please Note : MLAPI is continuously updated for next generation of Unity Network Engine. The
+    workshop will be updated continuously, but MLAPI compatibility issues may arise. If you are interested in using
+    this sample code directly, I strongly recommand you to check the latest update of MLAPI.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-gamelift-persistent-sample/blob/main/README.md
+  path: README.md
+  blob_sha: 56439aa168ba855306633a0f94a2185f8a7afb41
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 37671
+- type: Git tree
+  status: captured
+  sha: 52b37bc04a316b92e141120b71e7406dca503da9
+  truncated: false
+- type: source_file
+  path: Assets/Scripts/GameLift/GameLiftServer.cs
+  blob_sha: 277291faeed7e13f8e808588f26120f6e461ecd3
+  retrieved: true
+- type: source_file
+  path: Assets/Scripts/GameLogic/Boss.cs
+  blob_sha: fde2a25cc336a6cfb2bf6d9b801bea443013710a
+  retrieved: true
+- type: source_file
+  path: Assets/Scripts/GameLogic/Colour.cs
+  blob_sha: 07d82089ddb27cdc9144ab9712fc007efc971bec
+  retrieved: true
+- type: source_file
+  path: Assets/Scripts/GameLogic/Player.cs
+  blob_sha: f32bf3cfc947823cea3d08de79c22c796210f714
+  retrieved: true

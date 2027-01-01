@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:44:48+00:00'
+evidence_fingerprint: faea4c412a22fb979a47e92f07533468c739f21010a0a9756503ec68eb67414a
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/porting-assistant-dotnet-datastore
+  repository_id: 275270110
+  url: https://github.com/aws/porting-assistant-dotnet-datastore
+  description: The 'Porting Assistant for .NET' is a standalone compatibility analyzer that helps customers to port
+    their .NET Framework (“.NET”) applications to .NET Core on Linux.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-09T16:43:12Z'
+  stars: 59
+  readme_url: https://github.com/aws/porting-assistant-dotnet-datastore/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 1483663d48c656457a42d44631acc1a21bf6b227
+  manifest_paths:
+  - Templates/kerberosSideCar/Dockerfile
+  source_files_inspected:
+  - RecommendationTools/RecommendationBatchUpdater/Loader.cs
+  - RecommendationTools/RecommendationBatchUpdater/Program.cs
+  - RecommendationTools/RecommendationBatchUpdater/Saver.cs
+  - RecommendationTools/RecommendationBatchUpdater/Updater.cs
+  repository_tree:
+    status: captured
+    sha: 2da6edd4612d51e44faf0c96bd32c69e126439d3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Porting Assistant for .NET is an analysis tool that scans .NET Framework applications and generates a
+    .NET Core compatibility assessment, helping customers port their applications to Linux faster.
+  why_used: The 'Porting Assistant for .NET' is a standalone compatibility analyzer that helps customers to port
+    their .NET Framework (“.NET”) applications to .NET Core on Linux.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Python
+    - Visual Basic .NET
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: RecommendationTools/RecommendationBatchUpdater/Loader.cs,
+    RecommendationTools/RecommendationBatchUpdater/Program.cs, RecommendationTools/RecommendationBatchUpdater/Saver.cs,
+    RecommendationTools/RecommendationBatchUpdater/Updater.cs'
+  setup_and_usage: []
+  limitations:
+  - 'Security: * See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/porting-assistant-dotnet-datastore/blob/master/README.md
+  path: README.md
+  blob_sha: 1483663d48c656457a42d44631acc1a21bf6b227
+  retrieved: true
+- type: manifest
+  path: Templates/kerberosSideCar/Dockerfile
+  blob_sha: 1e4d04f57baa56b12b2b1713ae8a3882c6aafdd7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 42835
+    Python: 18360
+    Visual Basic .NET: 2355
+    Dockerfile: 1583
+    Shell: 182
+- type: Git tree
+  status: captured
+  sha: 2da6edd4612d51e44faf0c96bd32c69e126439d3
+  truncated: false
+- type: source_file
+  path: RecommendationTools/RecommendationBatchUpdater/Loader.cs
+  blob_sha: 4764df6dbe0cd23ccef406756b431ea6f39f28d0
+  retrieved: true
+- type: source_file
+  path: RecommendationTools/RecommendationBatchUpdater/Program.cs
+  blob_sha: 28112f6387b56b7105265337d04acaefd7d4d6e6
+  retrieved: true
+- type: source_file
+  path: RecommendationTools/RecommendationBatchUpdater/Saver.cs
+  blob_sha: 9bbf30818c2c87370f51742b8e1f515a098efea9
+  retrieved: true
+- type: source_file
+  path: RecommendationTools/RecommendationBatchUpdater/Updater.cs
+  blob_sha: efa474a30b8860519e6c706b43d7c139241e414c
+  retrieved: true

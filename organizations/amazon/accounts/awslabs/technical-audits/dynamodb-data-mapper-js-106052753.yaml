@@ -1,0 +1,143 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:34:33+00:00'
+evidence_fingerprint: 5b4d0a7e607725e6e53fd0b5e69ff641e6c15786c21fccb53a84f558de09d5de
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/dynamodb-data-mapper-js
+  repository_id: 106052753
+  url: https://github.com/awslabs/dynamodb-data-mapper-js
+  description: 'A schema-based data mapper for Amazon DynamoDB. '
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-02-16T19:41:27Z'
+  stars: 807
+  readme_url: https://github.com/awslabs/dynamodb-data-mapper-js/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 7776af8ffb333069dd5e64adbb2396e5bf0c03ff
+  manifest_paths:
+  - package.json
+  - packages/dynamodb-auto-marshaller/package.json
+  - packages/dynamodb-batch-iterator/package.json
+  - packages/dynamodb-data-mapper-annotations/package.json
+  - packages/dynamodb-data-mapper/package.json
+  - packages/dynamodb-data-marshaller/package.json
+  source_files_inspected:
+  - packages/dynamodb-auto-marshaller/src/index.ts
+  - packages/dynamodb-batch-iterator/src/index.ts
+  - packages/dynamodb-data-mapper-annotations/src/index.ts
+  - packages/dynamodb-data-mapper/src/index.ts
+  repository_tree:
+    status: captured
+    sha: 17aaf92b188210f098e5d2ed5c6e410a77fca1fc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository hosts several packages that collectively make up an object to document mapper for JavaScript
+    applications using Amazon DynamoDB.
+  why_used: A schema-based data mapper for Amazon DynamoDB.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws/dynamodb-auto-marshaller'
+    - '@aws/dynamodb-batch-iterator'
+    - '@aws/dynamodb-data-mapper'
+    - '@aws/dynamodb-data-marshaller'
+    - '@aws/dynamodb-expressions'
+    - '@aws/dynamodb-query-iterator'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/uuid'
+    - aws-sdk
+    - jest
+    - lerna
+    - reflect-metadata
+    - tslib
+    - typedoc
+    - typescript
+    - utf8-bytes
+    - uuid
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/dynamodb-auto-marshaller/src/index.ts,
+    packages/dynamodb-batch-iterator/src/index.ts, packages/dynamodb-data-mapper-annotations/src/index.ts, packages/dynamodb-data-mapper/src/index.ts'
+  setup_and_usage:
+  - 'Getting started: The @aws/dynamodb-data-mapper package provides'
+  - 'Getting started: a simple way to persist and load an application''s domain objects to and from'
+  - 'Getting started: Amazon DynamoDB. When used together with the decorators provided by [the'
+  - 'Getting started: @aws/dynamodb-data-mapper-annotations package](packages/dynamodb-data-mapper-annotations),'
+  - 'Getting started: you can describe the relationship between a class and its representation in'
+  - 'Getting started: DynamoDB by adding a few decorators:'
+  - 'Getting started: } from ''@aws/dynamodb-data-mapper-annotations'';'
+  - 'Getting started: class MyDomainObject {'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/dynamodb-data-mapper-js/blob/master/README.md
+  path: README.md
+  blob_sha: 7776af8ffb333069dd5e64adbb2396e5bf0c03ff
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: fda23a812c800eba15296395882db32788d9242d
+  retrieved: true
+- type: manifest
+  path: packages/dynamodb-auto-marshaller/package.json
+  blob_sha: 62bad35303f25a9744a78e4f495b547e7061a02d
+  retrieved: true
+- type: manifest
+  path: packages/dynamodb-batch-iterator/package.json
+  blob_sha: 9f3ed62b6f811f83a6838078d7a7fe33973d91b2
+  retrieved: true
+- type: manifest
+  path: packages/dynamodb-data-mapper-annotations/package.json
+  blob_sha: d91aacd1bdb9b608c4caeef13d7acec600a64afd
+  retrieved: true
+- type: manifest
+  path: packages/dynamodb-data-mapper/package.json
+  blob_sha: bd940e57f03c49dcbccce6c10e278f6503213324
+  retrieved: true
+- type: manifest
+  path: packages/dynamodb-data-marshaller/package.json
+  blob_sha: 548833b01e6a8e2559a950cf370826b3da584619
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 684030
+    JavaScript: 101
+- type: Git tree
+  status: captured
+  sha: 17aaf92b188210f098e5d2ed5c6e410a77fca1fc
+  truncated: false
+- type: source_file
+  path: packages/dynamodb-auto-marshaller/src/index.ts
+  blob_sha: 62a6f2f434c8a275496d9dbaacbf66d5ca5ece0f
+  retrieved: true
+- type: source_file
+  path: packages/dynamodb-batch-iterator/src/index.ts
+  blob_sha: f067865d3fe59f213dc21a7e9f537977bb5c5232
+  retrieved: true
+- type: source_file
+  path: packages/dynamodb-data-mapper-annotations/src/index.ts
+  blob_sha: 05111709a13c405f64ba296830f3a0bd38235578
+  retrieved: true
+- type: source_file
+  path: packages/dynamodb-data-mapper/src/index.ts
+  blob_sha: c9ed14e02323a00e0212d2acfa8d04d80e85a631
+  retrieved: true

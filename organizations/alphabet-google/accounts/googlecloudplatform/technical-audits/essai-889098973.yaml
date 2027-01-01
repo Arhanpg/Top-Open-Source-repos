@@ -1,0 +1,186 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:36:17+00:00'
+evidence_fingerprint: c20fa6dc0aaae64336b8a60096ae097d7288122a8ade4da57faaca0c54a4cd2f
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/essai
+  repository_id: 889098973
+  url: https://github.com/GoogleCloudPlatform/essai
+  description: EssAI is an open-source project (experiment/demo) designed to showcase how organizations can easily
+    and quickly do essay grading for educators. Leveraging the power of Google Gemini, EssAI automates the essay
+    evaluation process, comparing student submissions against personalized rubrics.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T01:49:22Z'
+  stars: 8
+  readme_url: https://github.com/GoogleCloudPlatform/essai/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 40efcbf431b421b609ae1511130d4c4156380c91
+  manifest_paths:
+  - Backend/Dockerfile
+  - Backend/Makefile
+  - Backend/pyproject.toml
+  - Backend/requirements.txt
+  - Frontend/requirements.txt
+  - Frontend/corretor_gemini/requirements.txt
+  source_files_inspected:
+  - Backend/src/app/main.py
+  - Agent/ADK/api/main.py
+  - Frontend/main.py
+  - IAC/temp/function-source/main.py
+  repository_tree:
+    status: captured
+    sha: 500ff5e5792a99aad9f58be95311eeab43264e0e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: _Please note that correction's results is currently presented in pt-BR by default. However, you can always
+    translate it to your language of preference by following these instructions._
+  why_used: EssAI is an open-source project (experiment/demo) designed to showcase how organizations can easily
+    and quickly do essay grading for educators. Leveraging the power of Google Gemini, EssAI automates the essay
+    evaluation process, comparing student submissions against personalized rubrics.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jinja
+    - HCL
+    - Dockerfile
+    - Makefile
+    - Shell
+    - Procfile
+    frameworks_and_libraries: []
+    dependencies:
+    - annotated-types
+    - anyio
+    - bcrypt
+    - certifi
+    - click
+    - cloud-sql-python-connector
+    - dnspython
+    - email-validator
+    - fastapi
+    - fastapi-cli
+    - google-cloud-aiplatform
+    - google-cloud-pubsub
+    - google-generativeai
+    - h11
+    - httpcore
+    - httptools
+    - httpx
+    - idna
+    - ipykernel
+    - jinja2
+    - markdown-it-py
+    - markupsafe
+    - matplotlib
+    - mdurl
+    - numpy
+    - pandas
+    - pandas-gbq
+    - passlib
+    - promptweaver
+    - psycopg2-binary
+    - pydantic
+    - pydantic-core
+    - pydantic-settings
+    - pygments
+    - pyjwt
+    - python-dotenv
+    - python-multipart
+    - pyyaml
+    - rich
+    - scikit-learn
+    - seaborn
+    - shellingham
+    - sniffio
+    - sqlmodel
+    - starlette
+    - streamlit
+    - tqdm
+    - typer
+    - typing-extensions
+    - uvicorn
+    - uvloop
+    - watchfiles
+    - websockets
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Backend/src/app/main.py,
+    Agent/ADK/api/main.py, Frontend/main.py, IAC/temp/function-source/main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/essai/blob/main/README.md
+  path: README.md
+  blob_sha: 40efcbf431b421b609ae1511130d4c4156380c91
+  retrieved: true
+- type: manifest
+  path: Backend/Dockerfile
+  blob_sha: 5e45191ced55be5cb33fa9bd4381ff3c7616fd25
+  retrieved: true
+- type: manifest
+  path: Backend/Makefile
+  blob_sha: c12e79b16eff337ac620b1d9d3cd3aca49c2b451
+  retrieved: true
+- type: manifest
+  path: Backend/pyproject.toml
+  blob_sha: fc4a3494319704100b15c938cea87381077ffdc0
+  retrieved: true
+- type: manifest
+  path: Backend/requirements.txt
+  blob_sha: 4faee21bf2f96253cce16a3762a2f0509fd84183
+  retrieved: true
+- type: manifest
+  path: Frontend/requirements.txt
+  blob_sha: 818f6817fe9128e71fcfcbb8a65cdfb997034517
+  retrieved: true
+- type: manifest
+  path: Frontend/corretor_gemini/requirements.txt
+  blob_sha: a3ac9a12e40cc65fbe5bbad7971325eb196eff1c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 208113
+    Jinja: 67837
+    HCL: 61061
+    Dockerfile: 1292
+    Makefile: 757
+    Shell: 530
+    Procfile: 203
+- type: Git tree
+  status: captured
+  sha: 500ff5e5792a99aad9f58be95311eeab43264e0e
+  truncated: false
+- type: source_file
+  path: Backend/src/app/main.py
+  blob_sha: 2304ddb562c0018b468166018909c01a0d71e903
+  retrieved: true
+- type: source_file
+  path: Agent/ADK/api/main.py
+  blob_sha: 07beb74b2674d9e3c600506f33d8287b5a0728c8
+  retrieved: true
+- type: source_file
+  path: Frontend/main.py
+  blob_sha: 4535632e81b16c11864761d6406fd0934407e66f
+  retrieved: true
+- type: source_file
+  path: IAC/temp/function-source/main.py
+  blob_sha: abd4db5ce7decc27ed71be11b2722dfe2cacfa4c
+  retrieved: true

@@ -1,0 +1,132 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:46:09+00:00'
+evidence_fingerprint: 6ad4cc4fa836c461d1542ea59d13e6dafacf01d60b8ea360af4142c41238e38a
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/ec2-spot-labs
+  repository_id: 40509314
+  url: https://github.com/awslabs/ec2-spot-labs
+  description: Collection of tools and code examples to demonstrate best practices in using Amazon EC2 Spot Instances.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-07T05:36:25Z'
+  stars: 983
+  readme_url: https://github.com/awslabs/ec2-spot-labs/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e2905673af3fdeaf29bb5e25de1c013d32f023e4
+  manifest_paths:
+  - ec2-spot-aws-batch/Dockerfile
+  - ecs-spot-agent/Dockerfile
+  - ec2-asg-dynamic-target-tracking/asg-target-setter/requirements.txt
+  - ec2-asg-dynamic-target-tracking/message-producer/requirements.txt
+  - ec2-asg-dynamic-target-tracking/scaling-metric-publisher/requirements.txt
+  - ec2-spot-asg-handling-interruptions/cdk/requirements.txt
+  source_files_inspected:
+  - ec2-asg-dynamic-target-tracking/asg-target-setter/app.py
+  - ec2-asg-dynamic-target-tracking/message-producer/app.py
+  - ec2-asg-dynamic-target-tracking/scaling-metric-publisher/app.py
+  - ec2-spot-asg-handling-interruptions/cdk/app.py
+  repository_tree:
+    status: captured
+    sha: f51540f369d733a5c974ca2b43817a8c4ca9dd7c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ec2-spot-labs =============
+  why_used: Collection of tools and code examples to demonstrate best practices in using Amazon EC2 Spot Instances.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Shell
+    - HCL
+    - Dockerfile
+    - Java
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-cdk.aws-autoscaling
+    - aws-cdk.aws-ec2
+    - aws-cdk.aws-iam
+    - aws-cdk.core
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ec2-asg-dynamic-target-tracking/asg-target-setter/app.py,
+    ec2-asg-dynamic-target-tracking/message-producer/app.py, ec2-asg-dynamic-target-tracking/scaling-metric-publisher/app.py,
+    ec2-spot-asg-handling-interruptions/cdk/app.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/ec2-spot-labs/blob/master/README.md
+  path: README.md
+  blob_sha: e2905673af3fdeaf29bb5e25de1c013d32f023e4
+  retrieved: true
+- type: manifest
+  path: ec2-spot-aws-batch/Dockerfile
+  blob_sha: 505f40e5c6c7bae94551834f3851236366900ca4
+  retrieved: true
+- type: manifest
+  path: ecs-spot-agent/Dockerfile
+  blob_sha: 1eebc9cf757eabed4693423eef9f84517b13bcf6
+  retrieved: true
+- type: manifest
+  path: ec2-asg-dynamic-target-tracking/asg-target-setter/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: ec2-asg-dynamic-target-tracking/message-producer/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: ec2-asg-dynamic-target-tracking/scaling-metric-publisher/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: ec2-spot-asg-handling-interruptions/cdk/requirements.txt
+  blob_sha: d7221694f947ba7277eeea021c52965404ae828b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 1096164
+    Python: 108028
+    Shell: 33550
+    HCL: 6266
+    Dockerfile: 2553
+    Java: 2177
+    Batchfile: 434
+- type: Git tree
+  status: captured
+  sha: f51540f369d733a5c974ca2b43817a8c4ca9dd7c
+  truncated: false
+- type: source_file
+  path: ec2-asg-dynamic-target-tracking/asg-target-setter/app.py
+  blob_sha: 936b02892adbc1bf85c7e88dc9ca5680e22beb1a
+  retrieved: true
+- type: source_file
+  path: ec2-asg-dynamic-target-tracking/message-producer/app.py
+  blob_sha: f9ade94354dd0d419ed9c11fcce9c84801a62492
+  retrieved: true
+- type: source_file
+  path: ec2-asg-dynamic-target-tracking/scaling-metric-publisher/app.py
+  blob_sha: 4cee05442537d0e01df598348885b9f583dc2362
+  retrieved: true
+- type: source_file
+  path: ec2-spot-asg-handling-interruptions/cdk/app.py
+  blob_sha: 432a302fcdbbbd87863353fc11a25ed9995a4bde
+  retrieved: true

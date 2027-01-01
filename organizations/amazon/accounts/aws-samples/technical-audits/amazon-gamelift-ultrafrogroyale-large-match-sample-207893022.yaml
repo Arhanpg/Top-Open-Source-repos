@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:40:44+00:00'
+evidence_fingerprint: 68452bd240cac7264a1060388a0487a79f3cabf56514ad7716c33a2c279d4b69
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-gamelift-ultrafrogroyale-large-match-sample
+  repository_id: 207893022
+  url: https://github.com/aws-samples/amazon-gamelift-ultrafrogroyale-large-match-sample
+  description: A small sample game that demonstrates how to use GameLift FlexMatch new large match features.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-08-09T23:44:59Z'
+  stars: 22
+  readme_url: https://github.com/aws-samples/amazon-gamelift-ultrafrogroyale-large-match-sample/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 7605f186c69cd023460ba53dee41c163542152d3
+  manifest_paths: []
+  source_files_inspected:
+  - AWS/ConnectUltraFrogRoyaleClient_Lambda.js
+  - UltraFrogRoyale/Assets/GameManager.cs
+  - UltraFrogRoyale/Assets/GameNetworkManager.cs
+  - UltraFrogRoyale/Assets/GamePlayerController.cs
+  repository_tree:
+    status: captured
+    sha: 0294af70ce754c13c70100933597b7a529547fb6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A small game built with Unity to demonstrate how to use the new Amazon GameLift large match features.
+  why_used: A small sample game that demonstrates how to use GameLift FlexMatch new large match features.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: AWS/ConnectUltraFrogRoyaleClient_Lambda.js,
+    UltraFrogRoyale/Assets/GameManager.cs, UltraFrogRoyale/Assets/GameNetworkManager.cs, UltraFrogRoyale/Assets/GamePlayerController.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-gamelift-ultrafrogroyale-large-match-sample/blob/master/README.md
+  path: README.md
+  blob_sha: 7605f186c69cd023460ba53dee41c163542152d3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 21731
+    JavaScript: 3362
+- type: Git tree
+  status: captured
+  sha: 0294af70ce754c13c70100933597b7a529547fb6
+  truncated: false
+- type: source_file
+  path: AWS/ConnectUltraFrogRoyaleClient_Lambda.js
+  blob_sha: 826602f1a7bbde5085fb297280e5aee7bcf380f2
+  retrieved: true
+- type: source_file
+  path: UltraFrogRoyale/Assets/GameManager.cs
+  blob_sha: f793ebfd06ccc84eeca3d36e6d895d20143c8bb1
+  retrieved: true
+- type: source_file
+  path: UltraFrogRoyale/Assets/GameNetworkManager.cs
+  blob_sha: 0c3f4ce62eb788e7abdf3d2c73ed6fecc559094a
+  retrieved: true
+- type: source_file
+  path: UltraFrogRoyale/Assets/GamePlayerController.cs
+  blob_sha: e30e5c0ae8b045922dfba683e7fc7704eefafa5e
+  retrieved: true

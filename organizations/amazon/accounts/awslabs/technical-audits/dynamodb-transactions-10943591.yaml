@@ -1,0 +1,160 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:38:44+00:00'
+evidence_fingerprint: b88fac89a6c927d58f394164d448ebd204b520cf0b6469f237281c2afbb65041
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/dynamodb-transactions
+  repository_id: 10943591
+  url: https://github.com/awslabs/dynamodb-transactions
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-03-03T03:28:56Z'
+  stars: 357
+  readme_url: https://github.com/awslabs/dynamodb-transactions/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 3579f5c04a7c2d5ed707b9a460a1b71b7c654753
+  manifest_paths:
+  - pom.xml
+  - examples/pom.xml
+  - integration/pom.xml
+  source_files_inspected:
+  - src/main/java/com/amazonaws/services/dynamodbv2/transactions/exceptions/DuplicateRequestException.java
+  - src/main/java/com/amazonaws/services/dynamodbv2/transactions/exceptions/InvalidRequestException.java
+  - src/main/java/com/amazonaws/services/dynamodbv2/transactions/exceptions/ItemNotLockedException.java
+  - src/main/java/com/amazonaws/services/dynamodbv2/transactions/exceptions/TransactionAssertionException.java
+  repository_tree:
+    status: captured
+    sha: 8f0656ea097a63e1fc330cbcdfc28a02107c08e2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**_[IMPORTANT]_ Since November 2018, DynamoDB offers transactional APIs, simplifying the developer experience
+    of making coordinated, all-or-nothing changes to multiple items both within and across tables. DynamoDB Transactions
+    provide atomicity, consistency, isolation, and durability (ACID) in DynamoDB, enabling you to maintain data
+    correctness in your applications more easily. We strongly recommend all developers to use DynamoDB’s built-in,
+    servers-side transactions instead of this client-side library. To learn more about DynamoDB Transactions, see
+    https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/transactions.html.**'
+  why_used: '**_[IMPORTANT]_ Since November 2018, DynamoDB offers transactional APIs, simplifying the developer
+    experience of making coordinated, all-or-nothing changes to multiple items both within and across tables. DynamoDB
+    Transactions provide atomicity, consistency, isolation, and durability (ACID) in DynamoDB, enabling you to maintain
+    data correctness in your applications more easily. We strongly recommend all developers to use DynamoDB’s built-in,
+    servers-side transactions instead of this client-side library. To learn more about DynamoDB Transactions, see
+    https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/transactions.html.**'
+  core_features:
+  - name: '**Atomic writes:** Write operations to multiple items are either all go through, or none go through.'
+    description: '**Atomic writes:** Write operations to multiple items are either all go through, or none go through.'
+    evidence:
+    - README.md#Features
+  - name: '**Isolated reads:** Read operations to multiple items are not interfered with by other transactions.'
+    description: '**Isolated reads:** Read operations to multiple items are not interfered with by other transactions.'
+    evidence:
+    - README.md#Features
+  - name: '**Sweepers:** In-flight transaction state is stored in a separate table, and convenience methods are
+      provided to "sweep" this table for "stuck" transactions.'
+    description: '**Sweepers:** In-flight transaction state is stored in a separate table, and convenience methods
+      are provided to "sweep" this table for "stuck" transactions.'
+    evidence:
+    - README.md#Features
+  - name: '**Easy to use:** Mimics the Amazon DynamoDB API by using the request and response objects from the low-level
+      APIs, including PutItem, UpdateItem, DeleteItem, an'
+    description: '**Easy to use:** Mimics the Amazon DynamoDB API by using the request and response objects from
+      the low-level APIs, including PutItem, UpdateItem, DeleteItem, and GetItem.'
+    evidence:
+    - README.md#Features
+  - name: '**Table helpers:** Includes useful methods for creating tables such as and waiting for them to become
+      ACTIVE.'
+    description: '**Table helpers:** Includes useful methods for creating tables such as and waiting for them to
+      become ACTIVE.'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - amazon-dynamodb-transactions
+    - amazon-dynamodb-transactions-examples
+    - amazon-dynamodb-transactions-integration
+    - aws-java-sdk
+    - junit
+    - maven-compiler-plugin
+    - mockito-core
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/amazonaws/services/dynamodbv2/transactions/exceptions/DuplicateRequestException.java,
+    src/main/java/com/amazonaws/services/dynamodbv2/transactions/exceptions/InvalidRequestException.java, src/main/java/com/amazonaws/services/dynamodbv2/transactions/exceptions/ItemNotLockedException.java,
+    src/main/java/com/amazonaws/services/dynamodbv2/transactions/exceptions/TransactionAssertionException.java'
+  setup_and_usage:
+  - 'Getting Started: 1. **Sign up for AWS** - Before you begin, you need an AWS account. Please see the [AWS Account
+    and Credentials][docs-signup] section of the developer guide for information about how to create an AWS account
+    and retrieve your AWS credentials.'
+  - 'Getting Started: 1. **Minimum requirements** - To run the SDK you will need **Java 1.6+**. For more information
+    about the requirements and optimum settings for the SDK, please see the [Java Development Environment][docs-signup]
+    section of the developer guide.'
+  - 'Getting Started: 1. **Install the Amazon DynamoDB Transactions Library** - Using ***Maven*** is the recommended
+    way to install the Amazon DynamoDB Transactions Library and its dependencies, including the AWS SDK for Java.
+    To download the code from GitHub, simply clone the repository by typing: git clone https://github.com/awslabs/dynamodb-transactions,
+    and run the '
+  - 'Getting Started: 1. **Run the examples** - The included *TransactionExamples* automatically creates the necessary
+    transactions tables, an example table for data and executes several operations with transactions. You can run
+    the examples using Maven by:'
+  - 'Getting Started: 1. Ensure you have already built the library using Maven (see "Building From Source" below)'
+  - 'Getting Started: 2. Change into the *examples* directory of the project'
+  - 'Getting Started: 2. Add your AWS Credentials to the file: *src/main/resources/com/amazonaws/services/dynamodbv2/transactions/examples/AwsCredentials.properties*'
+  - 'Getting Started: 3. Compile the subproject by typing: mvn clean install'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/dynamodb-transactions/blob/master/README.md
+  path: README.md
+  blob_sha: 3579f5c04a7c2d5ed707b9a460a1b71b7c654753
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 2245b0543d40bf222102f5bda4174ee0056e5c87
+  retrieved: true
+- type: manifest
+  path: examples/pom.xml
+  blob_sha: 3b2ccd30aa58022420db3265c8dd468f64eb0360
+  retrieved: true
+- type: manifest
+  path: integration/pom.xml
+  blob_sha: f2a674283b6c9ef42bc88061dfc8b3f14cfcee3d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 392978
+- type: Git tree
+  status: captured
+  sha: 8f0656ea097a63e1fc330cbcdfc28a02107c08e2
+  truncated: false
+- type: source_file
+  path: src/main/java/com/amazonaws/services/dynamodbv2/transactions/exceptions/DuplicateRequestException.java
+  blob_sha: 1ac154227568f41b434b087f4741e2e031e3ac97
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/services/dynamodbv2/transactions/exceptions/InvalidRequestException.java
+  blob_sha: 7a159b5ef37d12b11db2c53e5608c54bf99035ba
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/services/dynamodbv2/transactions/exceptions/ItemNotLockedException.java
+  blob_sha: 5ad11a48bb9071ce8cb719bc1b3bd3ff67bfcb36
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/services/dynamodbv2/transactions/exceptions/TransactionAssertionException.java
+  blob_sha: 2cb791ab0101400ea1caad41401d3429ff0d32bd
+  retrieved: true

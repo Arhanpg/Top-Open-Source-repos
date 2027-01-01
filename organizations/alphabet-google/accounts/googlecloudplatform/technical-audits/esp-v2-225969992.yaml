@@ -1,0 +1,266 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:35:13+00:00'
+evidence_fingerprint: c1430b56b8507627a6fec433a8dd54bbb9b845fa396a407b272241df06207c48
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/esp-v2
+  repository_id: 225969992
+  url: https://github.com/GoogleCloudPlatform/esp-v2
+  description: A service proxy that provides API management capabilities using Google Service Infrastructure.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T22:04:10Z'
+  stars: 313
+  readme_url: https://github.com/GoogleCloudPlatform/esp-v2/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ca71eded72846da2f15671a7d28a242ba32e2596
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - package.json
+  - tests/endpoints/bookstore/package.json
+  - tests/endpoints/bookstore_grpc/Dockerfile
+  - tests/endpoints/echo/Dockerfile
+  source_files_inspected:
+  - src/go/bootstrap/ads/main/main.go
+  - src/go/startproxy/main/main.go
+  - src/api_proxy/path_matcher/http_template.cc
+  - src/api_proxy/path_matcher/http_template.h
+  repository_tree:
+    status: captured
+    sha: 131d59fb7260a5cbaba746cabc3024bab8171ee2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Google Cloud Platform ESPv2 is a general-purpose L7 service proxy that enables API management capabilities
+    for JSON/REST or gRPC API services. ESPv2 integrates with Google Service Infrastructure to provide policy checks
+    and telemetry reports.
+  why_used: A service proxy that provides API management capabilities using Google Service Infrastructure.
+  core_features:
+  - name: 'Multiple Authentication Methods:'
+    description: 'Multiple Authentication Methods:'
+    evidence:
+    - README.md#Features
+  - name: 'Quotas and Rate Limiting:'
+    description: 'Quotas and Rate Limiting:'
+    evidence:
+    - README.md#Features
+  - name: 'gRPC Transcoding:'
+    description: 'gRPC Transcoding:'
+    evidence:
+    - README.md#Features
+  - name: 'API Telemetry:'
+    description: 'API Telemetry:'
+    evidence:
+    - README.md#Features
+  - name: 'Application Observability:'
+    description: 'Application Observability:'
+    evidence:
+    - README.md#Features
+  - name: 'Multi Transport Protocols: ESPv2 supports HTTP/1.1, HTTP/2, web sockets, gRPC and gRPC-web.'
+    description: 'Multi Transport Protocols: ESPv2 supports HTTP/1.1, HTTP/2, web sockets, gRPC and gRPC-web.'
+    evidence:
+    - README.md#Features
+  - name: 'Security: ESPv2 supports TLS for downstream and upstream, also mTLS for upstream connections, for both
+      HTTP and gRPC.'
+    description: 'Security: ESPv2 supports TLS for downstream and upstream, also mTLS for upstream connections,
+      for both HTTP and gRPC.'
+    evidence:
+    - README.md#Features
+  - name: 'Dynamic Routing: When deployed on non-serverless platforms (GCE, GKE, K8S) as a sidecar, ESPv2 routes
+      all traffic'
+    description: 'Dynamic Routing: When deployed on non-serverless platforms (GCE, GKE, K8S) as a sidecar, ESPv2
+      routes all traffic'
+    evidence:
+    - README.md#Features
+  - name: 'Health Checks: ESPv2 can actively monitor your services.'
+    description: 'Health Checks: ESPv2 can actively monitor your services.'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Go
+    - C++
+    - Shell
+    - Python
+    - Starlark
+    - Makefile
+    - JavaScript
+    - Go Template
+    - Lua
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@google-cloud/opentelemetry-cloud-trace-exporter'
+    - '@opentelemetry/api'
+    - '@opentelemetry/core'
+    - '@opentelemetry/node'
+    - '@opentelemetry/plugin-express'
+    - '@opentelemetry/plugin-http'
+    - '@opentelemetry/plugin-https'
+    - '@opentelemetry/tracing'
+    - body-parser
+    - bookstore
+    - cel.dev/expr
+    - cloud.google.com/go
+    - cloud.google.com/go/auth
+    - cloud.google.com/go/auth/oauth2adapt
+    - cloud.google.com/go/compute/metadata
+    - cloud.google.com/go/iam
+    - cloud.google.com/go/longrunning
+    - cloud.google.com/go/monitoring
+    - cloud.google.com/go/servicecontrol
+    - cloud.google.com/go/servicemanagement
+    - cloud.google.com/go/storage
+    - express
+    - github.com/GoogleCloudPlatform/opentelemetry-operations-go/detectors/gcp
+    - github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric
+    - github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping
+    - github.com/cenkalti/backoff
+    - github.com/cespare/xxhash/v2
+    - github.com/cncf/xds/go
+    - github.com/envoyproxy/go-control-plane
+    - github.com/envoyproxy/go-control-plane/envoy
+    - github.com/envoyproxy/go-control-plane/ratelimit
+    - github.com/envoyproxy/protoc-gen-validate
+    - github.com/felixge/httpsnoop
+    - github.com/go-jose/go-jose/v4
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/golang/glog
+    - github.com/golang/protobuf
+    - github.com/google/brotli/go/cbrotli
+    - github.com/google/go-cmp
+    - github.com/google/s2a-go
+    - github.com/google/uuid
+    - github.com/googleapis/enterprise-certificate-proxy
+    - github.com/googleapis/gax-go/v2
+    - github.com/gorilla/mux
+    - github.com/gorilla/websocket
+    - github.com/grpc-ecosystem/grpc-gateway/v2
+    - github.com/imdario/mergo
+    - github.com/miekg/dns
+    - github.com/planetscale/vtprotobuf
+    - github.com/spiffe/go-spiffe/v2
+    - go.opentelemetry.io/auto/sdk
+    - go.opentelemetry.io/contrib/detectors/gcp
+    - go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc
+    - go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/sdk
+    - go.opentelemetry.io/otel/sdk/metric
+    - go.opentelemetry.io/otel/trace
+    - go.opentelemetry.io/proto/otlp
+    - golang.org/x/crypto
+    - golang.org/x/mod
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/text
+    - golang.org/x/time
+    - golang.org/x/tools
+    - google.golang.org/api
+    - google.golang.org/genproto
+    - google.golang.org/genproto/googleapis/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - swagger-tools
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/go/bootstrap/ads/main/main.go,
+    src/go/startproxy/main/main.go, src/api_proxy/path_matcher/http_template.cc, src/api_proxy/path_matcher/http_template.h'
+  setup_and_usage:
+  - 'Getting Started: The official Google Cloud Endpoints documentation contains tutorials and detailed documentation'
+  - 'Getting Started: on deploying ESPv2 and managing API traffic.'
+  - 'Getting Started: Getting started with Extensible Service Proxy V2(ESPv2) tutorials:'
+  - 'Getting Started: * Cloud Endpoints for OpenAPI'
+  - 'Getting Started: * Cloud Endpoints for gRPC'
+  - 'Getting Started: * ESPv2 Startup Options'
+  limitations:
+  - 'Google Cloud Platform ESPv2: Google Cloud Platform ESPv2 is a general-purpose L7 service proxy that enables
+    API management'
+  - 'Google Cloud Platform ESPv2: capabilities for JSON/REST or gRPC API services. ESPv2 integrates with Google
+    Service'
+  - 'Google Cloud Platform ESPv2: Infrastructure to provide policy checks and telemetry reports.'
+  - 'Google Cloud Platform ESPv2: ESPv2 is the next iteration of ESP.'
+  - 'Google Cloud Platform ESPv2: The current implementation of ESPv2 uses Envoy as a service proxy.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/esp-v2/blob/master/README.md
+  path: README.md
+  blob_sha: ca71eded72846da2f15671a7d28a242ba32e2596
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 89c25dbc19dcbd979cf8e8c84e284b756d5a4bab
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 881b1bb0894329eb2241ea8acda3003e39badc2b
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 44f82a497ce4b83a90f94925ac4a232f14dde2fe
+  retrieved: true
+- type: manifest
+  path: tests/endpoints/bookstore/package.json
+  blob_sha: 486b15ea19c975441a4cddaca97a14db23d31cdd
+  retrieved: true
+- type: manifest
+  path: tests/endpoints/bookstore_grpc/Dockerfile
+  blob_sha: 14ecda02721d52d49d4fcdc78e897b956b94ab4f
+  retrieved: true
+- type: manifest
+  path: tests/endpoints/echo/Dockerfile
+  blob_sha: 87b476ff798bce80c23eb650fd0d73c0ce7250ef
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 2804474
+    C++: 793370
+    Shell: 155835
+    Python: 124981
+    Starlark: 65437
+    Makefile: 16196
+    JavaScript: 12263
+    Go Template: 3606
+    Lua: 2759
+    Dockerfile: 2691
+- type: Git tree
+  status: captured
+  sha: 131d59fb7260a5cbaba746cabc3024bab8171ee2
+  truncated: false
+- type: source_file
+  path: src/go/bootstrap/ads/main/main.go
+  blob_sha: b5bec98a0aeb67334cd58cd87ce5846fbeb52364
+  retrieved: true
+- type: source_file
+  path: src/go/startproxy/main/main.go
+  blob_sha: 9609e8091e0e3e3841e9906006bd5b3eb43469d9
+  retrieved: true
+- type: source_file
+  path: src/api_proxy/path_matcher/http_template.cc
+  blob_sha: 5634239332bd28084d8b2ab574b8139d07131f7c
+  retrieved: true
+- type: source_file
+  path: src/api_proxy/path_matcher/http_template.h
+  blob_sha: 334657891b9b69792cddf10f0b032d085e2c2d1a
+  retrieved: true

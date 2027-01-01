@@ -1,0 +1,144 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:44:00+00:00'
+evidence_fingerprint: 0ca91c1ce10d0bd6a48a7a146761b5f0ccfe3f3fb9ba2876e0298e342bcc840e
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/ec2-spot-fleet-bamboo-plugin
+  repository_id: 99280178
+  url: https://github.com/awslabs/ec2-spot-fleet-bamboo-plugin
+  description: Plugin for Atlassian Bamboo, a continuous integration (CI) tool. The plugin allows users to associate
+    an EC2 Spot Fleet with Bamboo to complete tasks as a part of the CI process.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-01-23T16:24:54Z'
+  stars: 7
+  readme_url: https://github.com/awslabs/ec2-spot-fleet-bamboo-plugin/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 045c4c041bf04e2f44de9eadc16111f55631b643
+  manifest_paths:
+  - pom.xml
+  - target/classes/META-INF/maven/com.atlassian.plugin/atlassian-spring-scanner-annotation/pom.xml
+  - target/classes/META-INF/maven/com.atlassian.plugin/atlassian-spring-scanner-runtime/pom.xml
+  source_files_inspected:
+  - src/main/java/AwsSpotFleetBambooPlugin/SpotFleetConfigurator.java
+  - src/main/java/AwsSpotFleetBambooPlugin/SpotFleetTaskExecution.java
+  - src/main/java/AwsSpotFleetBambooPlugin/StringConstants.java
+  repository_tree:
+    status: captured
+    sha: b599d1e0af70a7f9934dedb53f87d7c70bb68e51
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: While using Spot Fleet, it is possible that you will be outbid and your instances will be terminated.
+    Any builds running on terminated instances will not be completed.
+  why_used: Plugin for Atlassian Bamboo, a continuous integration (CI) tool. The plugin allows users to associate
+    an EC2 Spot Fleet with Bamboo to complete tasks as a part of the CI process.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Fluent
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - AwsSpotFleetBambooPlugin
+    - atlassian-bamboo-api
+    - atlassian-bamboo-web
+    - atlassian-fisheye-api
+    - atlassian-plugins-osgi
+    - atlassian-plugins-osgi-testrunner
+    - atlassian-spring-scanner-annotation
+    - atlassian-spring-scanner-external-jar
+    - atlassian-spring-scanner-maven-plugin
+    - atlassian-spring-scanner-parent
+    - atlassian-spring-scanner-runtime
+    - bitbucket-api
+    - clover-maven-plugin
+    - commons-httpclient
+    - commons-lang
+    - confluence
+    - gson
+    - guava
+    - javax.inject
+    - jira-core
+    - jsr311-api
+    - junit
+    - maven-bamboo-plugin
+    - maven-compiler-plugin
+    - mockito-all
+    - org.eclipse.gemini.blueprint.core
+    - powermock-api-mockito
+    - powermock-module-junit4
+    - powermock-module-junit4-common
+    - powermock-reflect
+    - spring
+    - spring-core
+    - spring-osgi-core
+    - stash-api
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/AwsSpotFleetBambooPlugin/SpotFleetConfigurator.java,
+    src/main/java/AwsSpotFleetBambooPlugin/SpotFleetTaskExecution.java, src/main/java/AwsSpotFleetBambooPlugin/StringConstants.java'
+  setup_and_usage: []
+  limitations:
+  - 'Create a security group with the necessary ports opened: Your security group must exist in the same region
+    that you plan on running Fleet'
+  - 'Create a security group with the necessary ports opened: The plugin supports these regions:'
+  - 'Create a security group with the necessary ports opened: * "us-east-1 (N. Virginia)"'
+  - 'Create a security group with the necessary ports opened: * "us-west-1 (N. California)"'
+  - 'Create a security group with the necessary ports opened: * "us-west-2 (Oregon)"'
+  - 'Create a security group with the necessary ports opened: * "eu-west-1 (Ireland)'
+  - 'Create a security group with the necessary ports opened: * "eu-central-1 (Frankfurt)"'
+  - 'Create a security group with the necessary ports opened: * "ap-southeast-1 (Singapore)"'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/ec2-spot-fleet-bamboo-plugin/blob/master/README.md
+  path: README.md
+  blob_sha: 045c4c041bf04e2f44de9eadc16111f55631b643
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 870216250f987881ae7f0f3a033f5b1263fb1e0f
+  retrieved: true
+- type: manifest
+  path: target/classes/META-INF/maven/com.atlassian.plugin/atlassian-spring-scanner-annotation/pom.xml
+  blob_sha: 1d37c020a4f94aa75707e6fcfdd357f2036a820b
+  retrieved: true
+- type: manifest
+  path: target/classes/META-INF/maven/com.atlassian.plugin/atlassian-spring-scanner-runtime/pom.xml
+  blob_sha: b3212391006d43759c5cb33adf2966d5eec512a0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 107853
+    Fluent: 2614
+    Shell: 770
+- type: Git tree
+  status: captured
+  sha: b599d1e0af70a7f9934dedb53f87d7c70bb68e51
+  truncated: false
+- type: source_file
+  path: src/main/java/AwsSpotFleetBambooPlugin/SpotFleetConfigurator.java
+  blob_sha: a59c650ef3e9b6e082fed95daa52234dac500822
+  retrieved: true
+- type: source_file
+  path: src/main/java/AwsSpotFleetBambooPlugin/SpotFleetTaskExecution.java
+  blob_sha: ddf348c550ee5cd307e454265fb5cf07833cd67a
+  retrieved: true
+- type: source_file
+  path: src/main/java/AwsSpotFleetBambooPlugin/StringConstants.java
+  blob_sha: b6684038209e26a5a258eebf0ab7243b5a887281
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — aws
 
-Updated: 2027-01-01T10:26:00+00:00
+Updated: 2027-01-01T21:52:26+00:00
 
 ## Status counts
 
-- evidence_only: 480
+- evidence_only: 505
 - insufficient_evidence: 1
 - manual_reviewed: 12
 
@@ -501,7 +501,32 @@ Updated: 2027-01-01T10:26:00+00:00
 | neptune-gremlin-client-629940286 | evidence_only | [neptune-gremlin-client-629940286.md](neptune-gremlin-client-629940286.md) | [neptune-gremlin-client-629940286.yaml](neptune-gremlin-client-629940286.yaml) |
 | neptune-memory-1437692252 | evidence_only | [neptune-memory-1437692252.md](neptune-memory-1437692252.md) | [neptune-memory-1437692252.yaml](neptune-memory-1437692252.yaml) |
 | network-flow-monitor-agent-895093169 | evidence_only | [network-flow-monitor-agent-895093169.md](network-flow-monitor-agent-895093169.md) | [network-flow-monitor-agent-895093169.yaml](network-flow-monitor-agent-895093169.yaml) |
+| nitrotpm-attestation-samples-1062476066 | evidence_only | [nitrotpm-attestation-samples-1062476066.md](nitrotpm-attestation-samples-1062476066.md) | [nitrotpm-attestation-samples-1062476066.yaml](nitrotpm-attestation-samples-1062476066.yaml) |
 | nitrotpm-tools-1046414684 | evidence_only | [nitrotpm-tools-1046414684.md](nitrotpm-tools-1046414684.md) | [nitrotpm-tools-1046414684.yaml](nitrotpm-tools-1046414684.yaml) |
+| nova-act-946281616 | evidence_only | [nova-act-946281616.md](nova-act-946281616.md) | [nova-act-946281616.yaml](nova-act-946281616.yaml) |
+| nova-act-extension-1058333721 | evidence_only | [nova-act-extension-1058333721.md](nova-act-extension-1058333721.md) | [nova-act-extension-1058333721.yaml](nova-act-extension-1058333721.yaml) |
+| nova-forge-sdk-1089094632 | evidence_only | [nova-forge-sdk-1089094632.md](nova-forge-sdk-1089094632.md) | [nova-forge-sdk-1089094632.yaml](nova-forge-sdk-1089094632.yaml) |
+| nova-prompt-optimizer-1008631029 | evidence_only | [nova-prompt-optimizer-1008631029.md](nova-prompt-optimizer-1008631029.md) | [nova-prompt-optimizer-1008631029.yaml](nova-prompt-optimizer-1008631029.yaml) |
+| o3de-repo-903015138 | evidence_only | [o3de-repo-903015138.md](o3de-repo-903015138.md) | [o3de-repo-903015138.yaml](o3de-repo-903015138.yaml) |
+| obs-cdi-396987841 | evidence_only | [obs-cdi-396987841.md](obs-cdi-396987841.md) | [obs-cdi-396987841.yaml](obs-cdi-396987841.yaml) |
+| opensearch-java-aws-1356822943 | evidence_only | [opensearch-java-aws-1356822943.md](opensearch-java-aws-1356822943.md) | [opensearch-java-aws-1356822943.yaml](opensearch-java-aws-1356822943.yaml) |
+| opsworks-cookbooks-8270619 | evidence_only | [opsworks-cookbooks-8270619.md](opsworks-cookbooks-8270619.md) | [opsworks-cookbooks-8270619.yaml](opsworks-cookbooks-8270619.yaml) |
+| ota-for-aws-iot-embedded-sdk-291781587 | evidence_only | [ota-for-aws-iot-embedded-sdk-291781587.md](ota-for-aws-iot-embedded-sdk-291781587.md) | [ota-for-aws-iot-embedded-sdk-291781587.yaml](ota-for-aws-iot-embedded-sdk-291781587.yaml) |
+| personalize-kafka-connector-625043478 | evidence_only | [personalize-kafka-connector-625043478.md](personalize-kafka-connector-625043478.md) | [personalize-kafka-connector-625043478.yaml](personalize-kafka-connector-625043478.yaml) |
+| pg-tle-467580471 | evidence_only | [pg-tle-467580471.md](pg-tle-467580471.md) | [pg-tle-467580471.yaml](pg-tle-467580471.yaml) |
+| pgactive-623729642 | evidence_only | [pgactive-623729642.md](pgactive-623729642.md) | [pgactive-623729642.yaml](pgactive-623729642.yaml) |
+| pgcollection-883897861 | evidence_only | [pgcollection-883897861.md](pgcollection-883897861.md) | [pgcollection-883897861.yaml](pgcollection-883897861.yaml) |
+| policy-visualizer-1465304280 | evidence_only | [policy-visualizer-1465304280.md](policy-visualizer-1465304280.md) | [policy-visualizer-1465304280.yaml](policy-visualizer-1465304280.yaml) |
+| porting-advisor-for-graviton-588337096 | evidence_only | [porting-advisor-for-graviton-588337096.md](porting-advisor-for-graviton-588337096.md) | [porting-advisor-for-graviton-588337096.yaml](porting-advisor-for-graviton-588337096.yaml) |
+| porting-assistant-dotnet-client-294246265 | evidence_only | [porting-assistant-dotnet-client-294246265.md](porting-assistant-dotnet-client-294246265.md) | [porting-assistant-dotnet-client-294246265.yaml](porting-assistant-dotnet-client-294246265.yaml) |
+| porting-assistant-dotnet-datastore-275270110 | evidence_only | [porting-assistant-dotnet-datastore-275270110.md](porting-assistant-dotnet-datastore-275270110.md) | [porting-assistant-dotnet-datastore-275270110.yaml](porting-assistant-dotnet-datastore-275270110.yaml) |
+| porting-assistant-dotnet-ui-325113551 | evidence_only | [porting-assistant-dotnet-ui-325113551.md](porting-assistant-dotnet-ui-325113551.md) | [porting-assistant-dotnet-ui-325113551.yaml](porting-assistant-dotnet-ui-325113551.yaml) |
+| porting-assistant-dotnet-visual-studio-ide-extension-350599558 | evidence_only | [porting-assistant-dotnet-visual-studio-ide-extension-350599558.md](porting-assistant-dotnet-visual-studio-ide-extension-350599558.md) | [porting-assistant-dotnet-visual-studio-ide-extension-350599558.yaml](porting-assistant-dotnet-visual-studio-ide-extension-350599558.yaml) |
+| postgresql-logfdw-537179458 | evidence_only | [postgresql-logfdw-537179458.md](postgresql-logfdw-537179458.md) | [postgresql-logfdw-537179458.yaml](postgresql-logfdw-537179458.yaml) |
+| public-suffix-list-436373435 | evidence_only | [public-suffix-list-436373435.md](public-suffix-list-436373435.md) | [public-suffix-list-436373435.yaml](public-suffix-list-436373435.yaml) |
+| pytest-html-nova-act-995744257 | evidence_only | [pytest-html-nova-act-995744257.md](pytest-html-nova-act-995744257.md) | [pytest-html-nova-act-995744257.yaml](pytest-html-nova-act-995744257.yaml) |
+| q-command-line-discussions-720269251 | evidence_only | [q-command-line-discussions-720269251.md](q-command-line-discussions-720269251.md) | [q-command-line-discussions-720269251.yaml](q-command-line-discussions-720269251.yaml) |
+| random-cut-forest-by-aws-221992547 | evidence_only | [random-cut-forest-by-aws-221992547.md](random-cut-forest-by-aws-221992547.md) | [random-cut-forest-by-aws-221992547.yaml](random-cut-forest-by-aws-221992547.yaml) |
 | sigv4-for-aws-iot-embedded-sdk-335474684 | evidence_only | [sigv4-for-aws-iot-embedded-sdk-335474684.md](sigv4-for-aws-iot-embedded-sdk-335474684.md) | [sigv4-for-aws-iot-embedded-sdk-335474684.yaml](sigv4-for-aws-iot-embedded-sdk-335474684.yaml) |
 | trusted-advisor-tools-74612383 | evidence_only | [trusted-advisor-tools-74612383.md](trusted-advisor-tools-74612383.md) | [trusted-advisor-tools-74612383.yaml](trusted-advisor-tools-74612383.yaml) |
 | unified-studio-for-amazon-sagemaker-889315774 | evidence_only | [unified-studio-for-amazon-sagemaker-889315774.md](unified-studio-for-amazon-sagemaker-889315774.md) | [unified-studio-for-amazon-sagemaker-889315774.yaml](unified-studio-for-amazon-sagemaker-889315774.yaml) |

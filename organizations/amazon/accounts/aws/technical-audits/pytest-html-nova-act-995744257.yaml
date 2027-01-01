@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:50:08+00:00'
+evidence_fingerprint: 27b998585fa09f4aff3ba8bf945ecdf10a96559c14f5af842ea48a1b1ea78dfe
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/pytest-html-nova-act
+  repository_id: 995744257
+  url: https://github.com/aws/pytest-html-nova-act
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-12T14:30:11Z'
+  stars: 2
+  readme_url: https://github.com/aws/pytest-html-nova-act/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 26c4943de0029f877fa4b6262311f2ae9a846897
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - src/pytest_html_nova_act/__init__.py
+  - src/pytest_html_nova_act/plugin.py
+  - src/pytest_html_nova_act/static/nova_act_accordion.js
+  repository_tree:
+    status: captured
+    sha: a4fa53273490f0741f74887809efdbcd423463e2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: pytest-html-nova-act is a pytest plugin that integrates HTML test reporting with Amazon Nova Act SDK
+    capabilities. This plugin enhances pytest-html reports by adding Nova Act-specific features and metadata.
+  why_used: pytest-html-nova-act is a pytest plugin that integrates HTML test reporting with Amazon Nova Act SDK
+    capabilities. This plugin enhances pytest-html reports by adding Nova Act-specific features and metadata.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - JavaScript
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/pytest_html_nova_act/__init__.py,
+    src/pytest_html_nova_act/plugin.py, src/pytest_html_nova_act/static/nova_act_accordion.js'
+  setup_and_usage:
+  - 'Installation: pip install nova-act pytest pytest-html pytest-html-nova-act'
+  - 'Usage: Running the pytest command in a valid pytest project and using the pytest configuration and sample code
+    mentioned above will result in:'
+  - 'Usage: 1. Run tests using Nova Act'
+  - 'Usage: 2. Embed Nova Act SDK logs and screenshots in the pytest-html report file in reports/report.html'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/pytest-html-nova-act/blob/main/README.md
+  path: README.md
+  blob_sha: 26c4943de0029f877fa4b6262311f2ae9a846897
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: e2e19ffaf3d3e6ceb22edba8f85d5d965bd3f745
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 8153
+    JavaScript: 1944
+    CSS: 1102
+    HTML: 285
+- type: Git tree
+  status: captured
+  sha: a4fa53273490f0741f74887809efdbcd423463e2
+  truncated: false
+- type: source_file
+  path: src/pytest_html_nova_act/__init__.py
+  blob_sha: 99faa99284df7929e3d0ee517f385f370eeeed87
+  retrieved: true
+- type: source_file
+  path: src/pytest_html_nova_act/plugin.py
+  blob_sha: 373d835582ec3a4324efcb12a8388cc9c92e2bf6
+  retrieved: true
+- type: source_file
+  path: src/pytest_html_nova_act/static/nova_act_accordion.js
+  blob_sha: a6be929b94bb38e3021a520593e4281807c45b2f
+  retrieved: true

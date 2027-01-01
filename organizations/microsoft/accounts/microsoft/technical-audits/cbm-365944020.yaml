@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:28:00+00:00'
+evidence_fingerprint: 561476aa10dfa761e46c2110301cb9ef5b99b8331cbfe89793a9b7258149b8dc
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/CBM
+  repository_id: 365944020
+  url: https://github.com/microsoft/CBM
+  description: Cyclic Boosting Machines - an explainable supervised machine learning algorithm
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-02T03:48:17Z'
+  stars: 64
+  readme_url: https://github.com/microsoft/CBM/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1f3f45b37271e4259c6639cfc01ec9287b23dd04
+  manifest_paths:
+  - pyproject.toml
+  - setup.py
+  source_files_inspected:
+  - src/cbm.cpp
+  - src/cbm.h
+  - src/pycbm.cpp
+  - src/pycbm.h
+  repository_tree:
+    status: captured
+    sha: c497bf2f6b6f0ac72355c2a23b46d88637e6f036
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is an efficient and Scikit-learn compatible implementation of the machine learning algorithm Cyclic
+    Boosting -- an explainable supervised machine learning algorithm, specifically for predicting count-data, such
+    as sales and demand.
+  why_used: Cyclic Boosting Machines - an explainable supervised machine learning algorithm
+  core_features:
+  - name: Optimized for categorical features
+    description: Optimized for categorical features
+    evidence:
+    - README.md#Features
+  - name: Continuous features are discretized using pandas.qcut.
+    description: Continuous features are discretized using pandas.qcut.
+    evidence:
+    - README.md#Features
+  - name: Date auto-expansion (weekday + month).
+    description: Date auto-expansion (weekday + month).
+    evidence:
+    - README.md#Features
+  - name: 'Feature importance plots: categorical, continuous and interactions.'
+    description: 'Feature importance plots: categorical, continuous and interactions.'
+    evidence:
+    - README.md#Features
+  - name: 'Metrics to stop training: RMSE, L1, SMAPE.'
+    description: 'Metrics to stop training: RMSE, L1, SMAPE.'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - C++
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/cbm.cpp, src/cbm.h,
+    src/pycbm.cpp, src/pycbm.h'
+  setup_and_usage:
+  - 'Usage: The CBM model predicts by multiplying the global mean with each weight estimate for each bin and feature.
+    Thus the weights can be interpreted as % increase or decrease from the global mean. e.g. a weight of 1.2 for
+    the bin _Monday_ of the feature _Day-of-Week_ can be interpreted as a 20% increase of the target.'
+  - 'Usage: from sklearn.metrics import mean_squared_error'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/CBM/blob/main/README.md
+  path: README.md
+  blob_sha: 1f3f45b37271e4259c6639cfc01ec9287b23dd04
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 99c354b5546c8ced5cebf5a9734850ad8a4e08ec
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 9c283d7fc5de820d7cdd21330d3d98b667f83c03
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 711342
+    Python: 26487
+    C++: 23518
+- type: Git tree
+  status: captured
+  sha: c497bf2f6b6f0ac72355c2a23b46d88637e6f036
+  truncated: false
+- type: source_file
+  path: src/cbm.cpp
+  blob_sha: befd6b98786ed3af733d9c90f48589007e87da6a
+  retrieved: true
+- type: source_file
+  path: src/cbm.h
+  blob_sha: 7c870907dce071903db3f23a6de00c58a67b58a3
+  retrieved: true
+- type: source_file
+  path: src/pycbm.cpp
+  blob_sha: 08e7798bda70317a1df948f17dc5ea2b840aa940
+  retrieved: true
+- type: source_file
+  path: src/pycbm.h
+  blob_sha: 26cfed83a5c2ac25ba069321ce1867343c2f3b7b
+  retrieved: true

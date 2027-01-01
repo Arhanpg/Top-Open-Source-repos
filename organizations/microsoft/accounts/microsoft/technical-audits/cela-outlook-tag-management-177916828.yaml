@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:37:56+00:00'
+evidence_fingerprint: 6556f6be39c2ab98ac5960bfe2ac91eb07e86afb95657e044676b8c84cbffbc5
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/CELA-Outlook-Tag-Management
+  repository_id: 177916828
+  url: https://github.com/microsoft/CELA-Outlook-Tag-Management
+  description: A sample that demonstrates how an Outlook add-in can help end users manage a curated set of text
+    tags that will be added to email contents. Cross reference https://github.com/microsoft/cela-tag-processing-service
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-05-31T18:51:29Z'
+  stars: 14
+  readme_url: https://github.com/microsoft/CELA-Outlook-Tag-Management/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 29f7ebd64c35c4b4ae4a9350deba1f4d35b4daad
+  manifest_paths: []
+  source_files_inspected:
+  - CELA-Email_Tags_Outlook_Plugin/CELA Custom Ribbon.Designer.cs
+  - CELA-Email_Tags_Outlook_Plugin/CustomTagRibbon.cs
+  - CELA-Email_Tags_Outlook_Plugin/CustomTagRibbon.Designer.cs
+  - CELA-Email_Tags_Outlook_Plugin/MailProcessingUtilities.cs
+  repository_tree:
+    status: captured
+    sha: b01135a28e2051a6ada198dcd545681445d831ca
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.microsoft.com.
+  why_used: A sample that demonstrates how an Outlook add-in can help end users manage a curated set of text tags
+    that will be added to email contents. Cross reference https://github.com/microsoft/cela-tag-processing-service
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - HTML
+    - JavaScript
+    - CSS
+    - ASP.NET
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: CELA-Email_Tags_Outlook_Plugin/CELA
+    Custom Ribbon.Designer.cs, CELA-Email_Tags_Outlook_Plugin/CustomTagRibbon.cs, CELA-Email_Tags_Outlook_Plugin/CustomTagRibbon.Designer.cs,
+    CELA-Email_Tags_Outlook_Plugin/MailProcessingUtilities.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/CELA-Outlook-Tag-Management/blob/master/README.md
+  path: README.md
+  blob_sha: 29f7ebd64c35c4b4ae4a9350deba1f4d35b4daad
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 161742
+    HTML: 14852
+    JavaScript: 10318
+    CSS: 2626
+    ASP.NET: 111
+- type: Git tree
+  status: captured
+  sha: b01135a28e2051a6ada198dcd545681445d831ca
+  truncated: false
+- type: source_file
+  path: CELA-Email_Tags_Outlook_Plugin/CELA Custom Ribbon.Designer.cs
+  blob_sha: 9ed5565a06a13d94662060e2fef8be3d327d8c9b
+  retrieved: true
+- type: source_file
+  path: CELA-Email_Tags_Outlook_Plugin/CustomTagRibbon.cs
+  blob_sha: a35df69f637259859d1bc276677795bf5bece512
+  retrieved: true
+- type: source_file
+  path: CELA-Email_Tags_Outlook_Plugin/CustomTagRibbon.Designer.cs
+  blob_sha: 860c3e16a467d5733d99cc79d446d4370b858cd6
+  retrieved: true
+- type: source_file
+  path: CELA-Email_Tags_Outlook_Plugin/MailProcessingUtilities.cs
+  blob_sha: ab7dabe7582c6ced2defcbac140654fa69dfc868
+  retrieved: true

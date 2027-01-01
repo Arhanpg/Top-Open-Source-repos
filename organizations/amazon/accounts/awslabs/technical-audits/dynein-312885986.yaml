@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:39:48+00:00'
+evidence_fingerprint: bc669ac08872075a325fea15f3b387e3abd0bae6fed55b94842db67d15f2185b
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/dynein
+  repository_id: 312885986
+  url: https://github.com/awslabs/dynein
+  description: DynamoDB CLI written in Rust.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-10T04:42:42Z'
+  stars: 402
+  readme_url: https://github.com/awslabs/dynein/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5363d317bcf4694d582b5a9cf801bbc5f9adb660
+  manifest_paths:
+  - Cargo.toml
+  source_files_inspected:
+  - src/ddb/mod.rs
+  - src/main.rs
+  - src/app.rs
+  - src/batch.rs
+  repository_tree:
+    status: captured
+    sha: a3c98dfa4efef06f71bdd1b1b76786499845dbb0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: dynein - DynamoDB CLI ========================================
+  why_used: DynamoDB CLI written in Rust.
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    frameworks_and_libraries: []
+    dependencies:
+    - assert_cmd
+    - aws-config
+    - aws-sdk-dynamodb
+    - aws-sdk-ec2
+    - aws-smithy-runtime-api
+    - aws-smithy-types
+    - base64
+    - brotli
+    - bytes
+    - clap
+    - console
+    - dialoguer
+    - env_logger
+    - futures
+    - home
+    - itertools
+    - jiff
+    - log
+    - once_cell
+    - pest
+    - pest_derive
+    - predicates
+    - rand
+    - regex
+    - serde
+    - serde_json
+    - tabwriter
+    - tempfile
+    - termcolor
+    - thiserror
+    - tokio
+    - trycmd
+    - yaml_serde
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/ddb/mod.rs, src/main.rs,
+    src/app.rs, src/batch.rs'
+  setup_and_usage:
+  - 'Quick Start: - Bootstrap command enables you to launch sample table with sample data sets.'
+  - 'Quick Start: - Supports DynamoDB Local and you can test DyanmoDB at no charge.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/dynein/blob/main/README.md
+  path: README.md
+  blob_sha: 5363d317bcf4694d582b5a9cf801bbc5f9adb660
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: 8d93ce0c48a0a3ee46442c7cb1e72e8ec7cdcc8f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 486096
+- type: Git tree
+  status: captured
+  sha: a3c98dfa4efef06f71bdd1b1b76786499845dbb0
+  truncated: false
+- type: source_file
+  path: src/ddb/mod.rs
+  blob_sha: 9880958a7bbdbd1897158fb549a090c054c5efc5
+  retrieved: true
+- type: source_file
+  path: src/main.rs
+  blob_sha: 5d449dabc4ad3a43cbcf79f4fab7a33e32e8ba44
+  retrieved: true
+- type: source_file
+  path: src/app.rs
+  blob_sha: f7a246023e319798b52df17e8c2f6d36ac8de25d
+  retrieved: true
+- type: source_file
+  path: src/batch.rs
+  blob_sha: 4b6d64603985ec2d72636fe2bc349e8ec3e35ce4
+  retrieved: true

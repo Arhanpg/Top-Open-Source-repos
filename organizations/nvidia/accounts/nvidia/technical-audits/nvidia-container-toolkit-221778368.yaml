@@ -1,0 +1,177 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:41:17+00:00'
+evidence_fingerprint: 8c36237a18ade4f97922545322ce1a294f1978d1a8425d5d6853d672cc386d8f
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nvidia-container-toolkit
+  repository_id: 221778368
+  url: https://github.com/NVIDIA/nvidia-container-toolkit
+  description: Build and run containers leveraging NVIDIA GPUs
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-23T17:18:18Z'
+  stars: 4689
+  readme_url: https://github.com/NVIDIA/nvidia-container-toolkit/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 28f495e38d1c3ad5dfa6d5ab13cd319eb23bf92e
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - testdata/go.mod
+  - tests/go.mod
+  - deployments/container/Dockerfile
+  - deployments/container/Makefile
+  source_files_inspected:
+  - cmd/nvidia-cdi-hook/main.go
+  - cmd/nvidia-container-runtime-hook/main.go
+  - cmd/nvidia-container-runtime.cdi/main.go
+  - cmd/nvidia-container-runtime.legacy/main.go
+  repository_tree:
+    status: captured
+    sha: a7f481e6b911995b39c3beef13e2bdcffdc7d3ba
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The NVIDIA Container Toolkit allows users to build and run GPU-accelerated containers. The toolkit includes
+    a container runtime library and utilities to automatically configure containers to leverage NVIDIA GPUs.
+  why_used: Build and run containers leveraging NVIDIA GPUs
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - C
+    - Makefile
+    - Dockerfile
+    - SmPL
+    frameworks_and_libraries: []
+    dependencies:
+    - cyphar.com/go-pathrs
+    - github.com/Masterminds/semver/v3
+    - github.com/NVIDIA/go-nvlib
+    - github.com/NVIDIA/go-nvml
+    - github.com/containerd/log
+    - github.com/containerd/nri
+    - github.com/containerd/ttrpc
+    - github.com/cyphar/filepath-securejoin
+    - github.com/fsnotify/fsnotify
+    - github.com/go-logr/logr
+    - github.com/go-task/slim-sprig/v3
+    - github.com/google/go-cmp
+    - github.com/google/pprof
+    - github.com/google/uuid
+    - github.com/knqyf263/go-plugin
+    - github.com/moby/sys/devices
+    - github.com/moby/sys/mountinfo
+    - github.com/moby/sys/reexec
+    - github.com/moby/sys/symlink
+    - github.com/onsi/ginkgo/v2
+    - github.com/onsi/gomega
+    - github.com/opencontainers/cgroups
+    - github.com/opencontainers/runc
+    - github.com/opencontainers/runtime-spec
+    - github.com/pelletier/go-toml
+    - github.com/prometheus/procfs
+    - github.com/sirupsen/logrus
+    - github.com/stretchr/testify
+    - github.com/tetratelabs/wazero
+    - github.com/urfave/cli-altsrc/v3
+    - github.com/urfave/cli/v3
+    - go.yaml.in/yaml/v3
+    - golang.org/x/crypto
+    - golang.org/x/mod
+    - golang.org/x/net
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/text
+    - golang.org/x/tools
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - tags.cncf.io/container-device-interface
+    - tags.cncf.io/container-device-interface/specs-go
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/nvidia-cdi-hook/main.go,
+    cmd/nvidia-container-runtime-hook/main.go, cmd/nvidia-container-runtime.cdi/main.go, cmd/nvidia-container-runtime.legacy/main.go'
+  setup_and_usage:
+  - 'Getting Started: **Make sure you have installed the NVIDIA driver for your Linux Distribution**'
+  - 'Getting Started: **Note that you do not need to install the CUDA Toolkit on the host system, but the NVIDIA
+    driver needs to be installed**'
+  - 'Getting Started: For instructions on getting started with the NVIDIA Container Toolkit, refer to the installation
+    guide.'
+  - 'Usage: The user guide provides information on the configuration and command line options available when running
+    GPU containers with Docker.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nvidia-container-toolkit/blob/main/README.md
+  path: README.md
+  blob_sha: 28f495e38d1c3ad5dfa6d5ab13cd319eb23bf92e
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: e7c02f88ae5d936b3b8edf08d310122f6e7e61d2
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: f5781ca090abfc36abe419f863f0a38f2b42ca02
+  retrieved: true
+- type: manifest
+  path: testdata/go.mod
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: tests/go.mod
+  blob_sha: 71b5cd6b0968c06321bc3e913a858704155d9d8e
+  retrieved: true
+- type: manifest
+  path: deployments/container/Dockerfile
+  blob_sha: 8cdc98cbfe09df1a279c41dc234d718367c1d6dc
+  retrieved: true
+- type: manifest
+  path: deployments/container/Makefile
+  blob_sha: 18deae4f3652f75408486438f1b81b311163ae05
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 1737975
+    Shell: 97406
+    C: 46057
+    Makefile: 24328
+    Dockerfile: 12260
+    SmPL: 1531
+- type: Git tree
+  status: captured
+  sha: a7f481e6b911995b39c3beef13e2bdcffdc7d3ba
+  truncated: false
+- type: source_file
+  path: cmd/nvidia-cdi-hook/main.go
+  blob_sha: 02529068605274e2318189cf73651bee37ec0e81
+  retrieved: true
+- type: source_file
+  path: cmd/nvidia-container-runtime-hook/main.go
+  blob_sha: 24e963f8a7952d1fad19f27631a3e519a4eddf82
+  retrieved: true
+- type: source_file
+  path: cmd/nvidia-container-runtime.cdi/main.go
+  blob_sha: f5a125a129ea601cab8c6a323a4eb7daf4d20721
+  retrieved: true
+- type: source_file
+  path: cmd/nvidia-container-runtime.legacy/main.go
+  blob_sha: 7ea71de25dcc7ef2deec371cf40ca507fe6059fa
+  retrieved: true

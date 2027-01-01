@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:39:56+00:00'
+evidence_fingerprint: 153bf567f64b2e0b47ccc1e50166d7cec6d3c2335f72a3d0025ff159ca211445
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/ahds-reference-architecture
+  repository_id: 656564528
+  url: https://github.com/Azure/ahds-reference-architecture
+  description: This repo is for building Azure Health Data Services reference architecture and to integrate with
+    various Azure Services.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-08-21T22:30:54Z'
+  stars: 12
+  readme_url: https://github.com/Azure/ahds-reference-architecture/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 33fc2f4f67ecb6dd7f01ab112599b5ae30674d78
+  manifest_paths: []
+  source_files_inspected:
+  - Scenarios/Baseline/bicep/cleanup.sh
+  - Scenarios/Baseline/bicep/deployment.sh
+  repository_tree:
+    status: captured
+    sha: 1fc18d476198c7cdf471ee4efa8ff52ccfd6c22f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo provides sample architecture and sample implementation on how to deploy Azure Health Data Services
+    securely on Azure and integrate with various Azure services.
+  why_used: This repo is for building Azure Health Data Services reference architecture and to integrate with various
+    Azure Services.
+  core_features: []
+  technology_stack:
+    languages:
+    - Bicep
+    - PowerShell
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Scenarios/Baseline/bicep/cleanup.sh,
+    Scenarios/Baseline/bicep/deployment.sh'
+  setup_and_usage:
+  - 'Getting Started: - There is an accompanying AHDS architecture guide under Azure Architecture Center. Please
+    review the same before proceeding with the deployment.'
+  - 'Getting Started: git clone https://github.com/Azure/ahds-reference-architecture'
+  - 'Getting Started: - Optionally open the cloned repo folder in Visual Studio Code to review all the "parameters-\*"
+    files under three folders (01-Network-Hub, 02-Network-LZ & 03-AHDS) to review the values and change as needed
+    per your environment.'
+  - 'Getting Started: - For example under 01-Network-Hub folder you have following three "parameters-\*" files,
+    make sure to review and update them as needed.'
+  - 'Getting Started: - parameters-deploy-vm.json'
+  - 'Getting Started: - parameters-main.json'
+  - 'Getting Started: - parameters-updateUDR.json'
+  - 'Getting Started: - By default the script will auto generate a self-signed certificate for the domain name and
+    will upload it to KeyVault. If you already have a certificate, you can upload it to folder 03-ADHS/modules/vnet/certs/
+    with the name appgw.pfx and update the parameter appGatewayCertType to _custom_ at 03-ADHS/parameters-main.json
+    accordingly.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/ahds-reference-architecture/blob/main/README.md
+  path: README.md
+  blob_sha: 33fc2f4f67ecb6dd7f01ab112599b5ae30674d78
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Bicep: 136415
+    PowerShell: 7904
+    Shell: 5308
+- type: Git tree
+  status: captured
+  sha: 1fc18d476198c7cdf471ee4efa8ff52ccfd6c22f
+  truncated: false
+- type: source_file
+  path: Scenarios/Baseline/bicep/cleanup.sh
+  blob_sha: 9f978b7b47af3be15bb17e75bc3e302af1c8ae55
+  retrieved: true
+- type: source_file
+  path: Scenarios/Baseline/bicep/deployment.sh
+  blob_sha: 5447af189b94265cf04a3ff2b25ae0c061d8ecf5
+  retrieved: true

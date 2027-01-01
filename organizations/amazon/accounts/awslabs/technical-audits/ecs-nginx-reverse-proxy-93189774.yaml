@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:51:28+00:00'
+evidence_fingerprint: daae7a741ce214d553fbd664382cd99ed8fbb594e25c52786d2f6b259dafaafd
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/ecs-nginx-reverse-proxy
+  repository_id: 93189774
+  url: https://github.com/awslabs/ecs-nginx-reverse-proxy
+  description: Reference architecture for deploying Nginx on ECS, both as a basic static resource server, and as
+    a reverse proxy in front of a dynamic application server.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-11-08T17:14:33Z'
+  stars: 332
+  readme_url: https://github.com/awslabs/ecs-nginx-reverse-proxy/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c66ba9fc6fe970a77c509f87a24c327480675fd7
+  manifest_paths:
+  - static-host/Dockerfile
+  - reverse-proxy/app/Dockerfile
+  - reverse-proxy/app/package.json
+  - reverse-proxy/nginx/Dockerfile
+  source_files_inspected:
+  - reverse-proxy/app/server.js
+  repository_tree:
+    status: captured
+    sha: 9e757ca266b5c4539dea9e2e2cb2a717a2e3534f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '__Note: There is an updated version of this reference available at: "NGINX reverse proxy sidecar for
+    a web container hosted with Amazon ECS and AWS Fargate"__'
+  why_used: Reference architecture for deploying Nginx on ECS, both as a basic static resource server, and as a
+    reverse proxy in front of a dynamic application server.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Dockerfile
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - koa
+    - koa-router
+    - lorem-ipsum
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: reverse-proxy/app/server.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/ecs-nginx-reverse-proxy/blob/master/README.md
+  path: README.md
+  blob_sha: c66ba9fc6fe970a77c509f87a24c327480675fd7
+  retrieved: true
+- type: manifest
+  path: static-host/Dockerfile
+  blob_sha: 1999265707fdb8f85b109a7072adccec44bf2f88
+  retrieved: true
+- type: manifest
+  path: reverse-proxy/app/Dockerfile
+  blob_sha: 2ea05aefdd1f334858f0082d31d1a056568415a5
+  retrieved: true
+- type: manifest
+  path: reverse-proxy/app/package.json
+  blob_sha: 50f0300814b006a14b35efe8b744c7b930a814aa
+  retrieved: true
+- type: manifest
+  path: reverse-proxy/nginx/Dockerfile
+  blob_sha: 01bad77c488c85a10a29a66a1be048b70fc7e146
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 626
+    Dockerfile: 219
+    HTML: 78
+- type: Git tree
+  status: captured
+  sha: 9e757ca266b5c4539dea9e2e2cb2a717a2e3534f
+  truncated: false
+- type: source_file
+  path: reverse-proxy/app/server.js
+  blob_sha: a91ef5e3c3c98ab80d8fa0777a6298d777fa5f0b
+  retrieved: true

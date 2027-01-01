@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:41:48+00:00'
+evidence_fingerprint: 70b891e2e2dd7259992714f3c7cd2da47dfb8a30006c87f962804675dc399590
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-gamelift-unity
+  repository_id: 154228932
+  url: https://github.com/aws-samples/amazon-gamelift-unity
+  description: A multi-player game sample (server and client), developed with the Unity game engine, illustrating
+    basic integration with Amazon GameLift. View the sample source code or build the project and experiment with
+    game server deployment on the Amazon GameLift service.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-05-11T12:09:17Z'
+  stars: 80
+  readme_url: https://github.com/aws-samples/amazon-gamelift-unity/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 0068a591bd1ec2735329d1a446e3d9a082d4aed2
+  manifest_paths: []
+  source_files_inspected:
+  - Assets/Scripts/Credentials.cs
+  - Assets/Scripts/GameLift.cs
+  - Assets/Scripts/GameLogic.cs
+  - DeployTool/Program.cs
+  repository_tree:
+    status: captured
+    sha: 482aafe57ecada980bcd4dbb5a51ed87b3dd4973
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Copyright 2018 Amazon
+  why_used: A multi-player game sample (server and client), developed with the Unity game engine, illustrating basic
+    integration with Amazon GameLift. View the sample source code or build the project and experiment with game
+    server deployment on the Amazon GameLift service.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Assets/Scripts/Credentials.cs,
+    Assets/Scripts/GameLift.cs, Assets/Scripts/GameLogic.cs, DeployTool/Program.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-gamelift-unity/blob/master/README.md
+  path: README.md
+  blob_sha: 0068a591bd1ec2735329d1a446e3d9a082d4aed2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 83449
+    Batchfile: 38560
+- type: Git tree
+  status: captured
+  sha: 482aafe57ecada980bcd4dbb5a51ed87b3dd4973
+  truncated: false
+- type: source_file
+  path: Assets/Scripts/Credentials.cs
+  blob_sha: 074f2c88677fe926ecd1456bd898b664216a8076
+  retrieved: true
+- type: source_file
+  path: Assets/Scripts/GameLift.cs
+  blob_sha: dd20ce79b9452603f5d71986c18f9aa296b751dc
+  retrieved: true
+- type: source_file
+  path: Assets/Scripts/GameLogic.cs
+  blob_sha: 8ceb9e6b3acd9f1d30b586e0df3871f1eb6c786e
+  retrieved: true
+- type: source_file
+  path: DeployTool/Program.cs
+  blob_sha: 57af8a6c34ec306ac1b3393fd314730054ebbc17
+  retrieved: true

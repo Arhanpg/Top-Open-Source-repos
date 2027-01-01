@@ -1,0 +1,179 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:35:29+00:00'
+evidence_fingerprint: 0ef6c92a812118f90bf9189df59b7a8b7f96e7a9e014e93957aadabc49fc33a0
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-gamelift-anywhere-sample
+  repository_id: 685804597
+  url: https://github.com/aws-samples/amazon-gamelift-anywhere-sample
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-12-30T06:21:22Z'
+  stars: 5
+  readme_url: https://github.com/aws-samples/amazon-gamelift-anywhere-sample/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 242621077dd3bfa15625bf6c62b0aabc512f2988
+  manifest_paths:
+  - gomoku-game-server/Dockerfile
+  - gomoku-game-server/go.mod
+  - gamelift-anywhere-with-autoscaling-group/cdk-aga/go.mod
+  - gamelift-anywhere-with-autoscaling-group/cdk-typescript/package.json
+  - gamelift-anywhere-with-autoscaling-group/cdk/go.mod
+  source_files_inspected:
+  - gamelift-anywhere-with-autoscaling-group/cdk-typescript/lib/ecr-stack.ts
+  - gamelift-anywhere-with-autoscaling-group/cdk-typescript/lib/ecs-fargate-fleet.ts
+  - gamelift-anywhere-with-autoscaling-group/cdk-typescript/lib/gamelift-anywhere-stack.ts
+  - gamelift-anywhere-with-autoscaling-group/cdk-typescript/lib/serverless-backend-stack.ts
+  repository_tree:
+    status: captured
+    sha: a2b9dbc6e8124833efcc93886539a6346d21ac79
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon GameLift Anywhere extends your game server compute choices for GameLift fleet from GameLift managed
+    instances while still leveraing key GameLift features like matchmaking and game session placement queue. You
+    can create a GameLift Anywhere fleet and add your on-premises servers to leverage your exsiting on-premises
+    investment, EC2 instances or ECS tasks in your AWS account to have more control over the management, or your
+    development machines to the fleet for easier game server development and debugging.
+  why_used: Amazon GameLift Anywhere extends your game server compute choices for GameLift fleet from GameLift managed
+    instances while still leveraing key GameLift features like matchmaking and game session placement queue. You
+    can create a GameLift Anywhere fleet and add your on-premises servers to leverage your exsiting on-premises
+    investment, EC2 instances or ECS tasks in your AWS account to have more control over the management, or your
+    development machines to the fleet for easier game server development and debugging.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Python
+    - TypeScript
+    - Shell
+    - Smarty
+    - JavaScript
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-dynamodb'
+    - '@aws-sdk/client-gamelift'
+    - '@types/aws-lambda'
+    - '@types/jest'
+    - '@types/node'
+    - aws-cdk
+    - aws-cdk-lib
+    - aws/amazon-gamelift-go-sdk
+    - constructs
+    - esbuild
+    - github.com/Masterminds/semver/v3
+    - github.com/aws/aws-cdk-go/awscdk/v2
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/ini
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/sqs
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/ssooidc
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/constructs-go/constructs/v10
+    - github.com/aws/jsii-runtime-go
+    - github.com/aws/smithy-go
+    - github.com/cdklabs/awscdk-asset-awscli-go/awscliv1/v2
+    - github.com/cdklabs/awscdk-asset-kubectl-go/kubectlv20/v2
+    - github.com/cdklabs/awscdk-asset-node-proxy-agent-go/nodeproxyagentv5/v2
+    - github.com/google/uuid
+    - github.com/gorilla/websocket
+    - github.com/mattn/go-isatty
+    - github.com/sethvargo/go-retry
+    - github.com/yuin/goldmark
+    - golang.org/x/lint
+    - golang.org/x/mod
+    - golang.org/x/net
+    - golang.org/x/sys
+    - golang.org/x/tools
+    - jest
+    - redis
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: gamelift-anywhere-with-autoscaling-group/cdk-typescript/lib/ecr-stack.ts,
+    gamelift-anywhere-with-autoscaling-group/cdk-typescript/lib/ecs-fargate-fleet.ts, gamelift-anywhere-with-autoscaling-group/cdk-typescript/lib/gamelift-anywhere-stack.ts,
+    gamelift-anywhere-with-autoscaling-group/cdk-typescript/lib/serverless-backend-stack.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-gamelift-anywhere-sample/blob/main/README.md
+  path: README.md
+  blob_sha: 242621077dd3bfa15625bf6c62b0aabc512f2988
+  retrieved: true
+- type: manifest
+  path: gomoku-game-server/Dockerfile
+  blob_sha: a39ed356b2878c6ba13b7e467a8c6fd99be87f8c
+  retrieved: true
+- type: manifest
+  path: gomoku-game-server/go.mod
+  blob_sha: 574e450cf5ff5faa7aa4c457813bcc69ee8c6849
+  retrieved: true
+- type: manifest
+  path: gamelift-anywhere-with-autoscaling-group/cdk-aga/go.mod
+  blob_sha: eae7aaaafc7ea13b3a40b01dd2e5d3df36d9b9ab
+  retrieved: true
+- type: manifest
+  path: gamelift-anywhere-with-autoscaling-group/cdk-typescript/package.json
+  blob_sha: 2c4241abf1236da0d8df8e4ef849e8800d96facd
+  retrieved: true
+- type: manifest
+  path: gamelift-anywhere-with-autoscaling-group/cdk/go.mod
+  blob_sha: eae7aaaafc7ea13b3a40b01dd2e5d3df36d9b9ab
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 70207
+    Python: 56818
+    TypeScript: 31430
+    Shell: 8175
+    Smarty: 3345
+    JavaScript: 1680
+    Dockerfile: 752
+- type: Git tree
+  status: captured
+  sha: a2b9dbc6e8124833efcc93886539a6346d21ac79
+  truncated: false
+- type: source_file
+  path: gamelift-anywhere-with-autoscaling-group/cdk-typescript/lib/ecr-stack.ts
+  blob_sha: c9c95b8a415fe7fa9552b68743132b9a77ca4409
+  retrieved: true
+- type: source_file
+  path: gamelift-anywhere-with-autoscaling-group/cdk-typescript/lib/ecs-fargate-fleet.ts
+  blob_sha: 9d3807dfd0e013911593ec264db2d8c7d78d1105
+  retrieved: true
+- type: source_file
+  path: gamelift-anywhere-with-autoscaling-group/cdk-typescript/lib/gamelift-anywhere-stack.ts
+  blob_sha: c0371fb20a0f12cfc6c0ac01868c1762a5c90b8c
+  retrieved: true
+- type: source_file
+  path: gamelift-anywhere-with-autoscaling-group/cdk-typescript/lib/serverless-backend-stack.ts
+  blob_sha: 64be6676df9aff300294719fbd2110214c3a0b38
+  retrieved: true

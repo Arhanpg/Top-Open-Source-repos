@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:40:04+00:00'
+evidence_fingerprint: e015518802a86d871e34f2386da8b6a234bfe2233dc721bc442a8a231e379ad1
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/CFU
+  repository_id: 152269820
+  url: https://github.com/microsoft/CFU
+  description: Component Firmware Update
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-02T22:18:27Z'
+  stars: 69
+  readme_url: https://github.com/microsoft/CFU/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 353e194a4f499b12ce848b9f9bf377a1cc238274
+  manifest_paths: []
+  source_files_inspected:
+  - Tools/ComponentFirmwareUpdateStandAloneToolSample/main.cpp
+  - Firmware/ComponentFwUpdate.c
+  - Firmware/ComponentFwUpdate.h
+  - Firmware/coretypes.h
+  repository_tree:
+    status: captured
+    sha: 5444746eb1ca82813e1d157d2f34a1481f5da1d3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Component Firmware Update (CFU) is a mechanism developed by the Microsoft Devices team which allows Original
+    Equipment Manufacturers (OEM’s) and Independent Hardware Vendors (IHV’s) a reliable, robust against power interruptions
+    and authenticated mechanism for updating firmware for devices that have shipped to customers. This release contains
+    a reference device driver for delivering the firmware payload to a target device, and reference firmware for
+    receiving the firmware payload and associated documentation.
+  why_used: Component Firmware Update
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - C++
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Tools/ComponentFirmwareUpdateStandAloneToolSample/main.cpp,
+    Firmware/ComponentFwUpdate.c, Firmware/ComponentFwUpdate.h, Firmware/coretypes.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/CFU/blob/master/README.md
+  path: README.md
+  blob_sha: 353e194a4f499b12ce848b9f9bf377a1cc238274
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 156760
+    C++: 71650
+- type: Git tree
+  status: captured
+  sha: 5444746eb1ca82813e1d157d2f34a1481f5da1d3
+  truncated: false
+- type: source_file
+  path: Tools/ComponentFirmwareUpdateStandAloneToolSample/main.cpp
+  blob_sha: 5acebf54ecb86d6f387f3de76a20471507aa1c94
+  retrieved: true
+- type: source_file
+  path: Firmware/ComponentFwUpdate.c
+  blob_sha: 2611be494a67b405a47a4fd315cc7bfbaae09210
+  retrieved: true
+- type: source_file
+  path: Firmware/ComponentFwUpdate.h
+  blob_sha: 7d7facb69e26ae0d13ac48d56cfa3293eb3d6878
+  retrieved: true
+- type: source_file
+  path: Firmware/coretypes.h
+  blob_sha: e58758e00d6bb4f489d7cf8367fb81914acd6c10
+  retrieved: true

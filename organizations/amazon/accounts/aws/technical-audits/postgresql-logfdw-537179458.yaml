@@ -1,0 +1,81 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T21:48:00+00:00'
+evidence_fingerprint: 89826a57431ff4d6f80cc41b8719fd89273af87159958460c775055057e91493
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/postgresql-logfdw
+  repository_id: 537179458
+  url: https://github.com/aws/postgresql-logfdw
+  description: A PostgreSQL extension that adds a foreign data wrapper around the PostgreSQL logs
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-07T20:12:10Z'
+  stars: 26
+  readme_url: https://github.com/aws/postgresql-logfdw/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ea830a36c6327a272ed351dd8e602ffe41def627
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - log_fdw.c
+  repository_tree:
+    status: captured
+    sha: 200ba63ed704ece4a98c1e203cff6a9f4436af65
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a PostgreSQL extension built using Foreign-Data Wrapper facility to enable reading log files
+    via SQL. It basically provides SQL interface to create foreign tables for each PostgreSQL log file through which
+    the file contents can be read and analyzed. Only superusers are allowed to create this extension.
+  why_used: A PostgreSQL extension that adds a foreign data wrapper around the PostgreSQL logs
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - PLpgSQL
+    - Meson
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: log_fdw.c'
+  setup_and_usage: []
+  limitations:
+  - 'Compatibility with PostgreSQL: This extension currently works well with PostgreSQL version 14, 15 and 16devel.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/postgresql-logfdw/blob/main/README.md
+  path: README.md
+  blob_sha: ea830a36c6327a272ed351dd8e602ffe41def627
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 0b6bfd1dd263aa5ea112e0b45ffce2b02d7ed44e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 33569
+    PLpgSQL: 10037
+    Meson: 3801
+    Makefile: 1939
+- type: Git tree
+  status: captured
+  sha: 200ba63ed704ece4a98c1e203cff6a9f4436af65
+  truncated: false
+- type: source_file
+  path: log_fdw.c
+  blob_sha: 28a04847e07c8e4b93feb8c68037454eb108d3d2
+  retrieved: true
