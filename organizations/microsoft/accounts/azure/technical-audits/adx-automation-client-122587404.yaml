@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:20:11+00:00'
+evidence_fingerprint: 30b9e59d546823aea686a2e43f6835c10280fad5775704468f3618da57c2eeb8
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/adx-automation-client
+  repository_id: 122587404
+  url: https://github.com/Azure/adx-automation-client
+  description: The client program for ADX team's automation system
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-10-27T21:21:54Z'
+  stars: 3
+  readme_url: https://github.com/Azure/adx-automation-client/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 2c25809043a760f9c678f1e3341a84d998c6f424
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - src/a01/__main__.py
+  - src/a01/__init__.py
+  - src/a01/auth.py
+  - src/a01/cli/__init__.py
+  repository_tree:
+    status: captured
+    sha: fdee4fc6129407fe81203b7d34f119d311915ca6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: bash
+  why_used: The client program for ADX team's automation system
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/a01/__main__.py,
+    src/a01/__init__.py, src/a01/auth.py, src/a01/cli/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/adx-automation-client/blob/master/README.md
+  path: README.md
+  blob_sha: 2c25809043a760f9c678f1e3341a84d998c6f424
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 55d480e2f0911fd63a95f5420d32542161ca2bec
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 55151
+    Shell: 562
+- type: Git tree
+  status: captured
+  sha: fdee4fc6129407fe81203b7d34f119d311915ca6
+  truncated: false
+- type: source_file
+  path: src/a01/__main__.py
+  blob_sha: de75eba5ecaf2675e11dbd8d353bbb83d49f8d05
+  retrieved: true
+- type: source_file
+  path: src/a01/__init__.py
+  blob_sha: 6af95d8344deb88b39f8e6702424e24926bf1387
+  retrieved: true
+- type: source_file
+  path: src/a01/auth.py
+  blob_sha: c3f1203a7a6b1dd5c000b1feff17ae6d9080a99e
+  retrieved: true
+- type: source_file
+  path: src/a01/cli/__init__.py
+  blob_sha: 8de28064aa35358d6af93d551dd1bc7adfe2b2e5
+  retrieved: true

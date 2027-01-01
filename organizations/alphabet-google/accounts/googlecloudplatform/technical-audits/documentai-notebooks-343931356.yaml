@@ -1,0 +1,76 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T09:59:18+00:00'
+evidence_fingerprint: 911579d185da03ad7bd698d3c23a235c3b6e58b6f082463d33af552865bc4189
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/documentai-notebooks
+  repository_id: 343931356
+  url: https://github.com/GoogleCloudPlatform/documentai-notebooks
+  description: 'A centralized repository for AI Platform notebooks using the Google Cloud Document AI API. '
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-06-24T21:09:42Z'
+  stars: 84
+  readme_url: https://github.com/GoogleCloudPlatform/documentai-notebooks/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 6f5ded37cf23db4b2bc2cbd4ad2bba7ad95e784a
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: ee8e320042719115402def12659d5ea7b6db9bfa
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains several [Jupyter notebooks][notebooks] to be used with the Cloud [Document AI
+    Platform][docai]. Use the general notebooks to process any form type or the specialized notebooks for any of
+    the solutions such as [Procurement DocAI][pdai] or [Lending DocAI][ldai]. These notebooks help you get started
+    with extracting data from your documents whether you're bring your own form types or using one of our specialized
+    parsers for invoices, receipts, tax forms and more.
+  why_used: A centralized repository for AI Platform notebooks using the Google Cloud Document AI API.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies:
+    - google-cloud-core
+    - google-cloud-documentai
+    - google-cloud-storage
+    - simplejson
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/documentai-notebooks/blob/master/README.md
+  path: README.md
+  blob_sha: 6f5ded37cf23db4b2bc2cbd4ad2bba7ad95e784a
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 269e21f896bc8291ba0a7ba399d8bc44e6d3d6f5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 40543
+- type: Git tree
+  status: captured
+  sha: ee8e320042719115402def12659d5ea7b6db9bfa
+  truncated: false

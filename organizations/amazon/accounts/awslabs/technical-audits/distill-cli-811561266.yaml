@@ -1,0 +1,118 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:16:27+00:00'
+evidence_fingerprint: 505efb2a141be5e0b99b456ef8df58d07515d2e9d11896748d46753dc321c93c
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/distill-cli
+  repository_id: 811561266
+  url: https://github.com/awslabs/distill-cli
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-09T15:10:40Z'
+  stars: 227
+  readme_url: https://github.com/awslabs/distill-cli/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 900838ee5717fd5678aec1aa118143e875d1a2df
+  manifest_paths:
+  - Cargo.toml
+  source_files_inspected:
+  - src/main.rs
+  - src/summarize.rs
+  - src/transcribe.rs
+  repository_tree:
+    status: captured
+    sha: bce333e893eff7d41c2fcfc24c56a474da7e8dbb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'The Distill CLI uses Amazon Transcribe and Amazon Bedrock to create summaries of your audio recordings
+    (e.g., meetings, podcasts, etc.) directly from the command line. It is based on the open source tool: Amazon
+    Bedrock Audio Summarizer.'
+  why_used: 'The Distill CLI uses Amazon Transcribe and Amazon Bedrock to create summaries of your audio recordings
+    (e.g., meetings, podcasts, etc.) directly from the command line. It is based on the open source tool: Amazon
+    Bedrock Audio Summarizer.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    frameworks_and_libraries: []
+    dependencies:
+    - anyhow
+    - aws-config
+    - aws-sdk-bedrockruntime
+    - aws-sdk-s3
+    - aws-sdk-transcribe
+    - aws-types
+    - clap
+    - config
+    - console
+    - dialoguer
+    - docx-rs
+    - env_logger
+    - infer
+    - log
+    - reqwest
+    - serde_json
+    - shellexpand
+    - spinoff
+    - tokio
+    - uuid
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main.rs, src/summarize.rs,
+    src/transcribe.rs'
+  setup_and_usage:
+  - 'Usage: Once installed, it''s easy to use the Distill CLI. Each operation starts with:'
+  - 'Usage: ./target/release/distill-cli [arguments]'
+  - 'Usage: Here''s a simple example. By default, the Distill CLI will print the summary to terminal unless otherwise
+    specified:'
+  - 'Usage: ./target/release/distill-cli -i meeting.m4a'
+  - 'Usage: You''ll see something similar to the following:'
+  - 'Usage: $ ./target/release/distill-cli -i meeting.m4a'
+  - 'Usage: 🧙 Welcome to Distill CLI'
+  - 'Usage: ✔ Choose a destination S3 bucket for your audio file · mys3bucket'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/distill-cli/blob/main/README.md
+  path: README.md
+  blob_sha: 900838ee5717fd5678aec1aa118143e875d1a2df
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: 280b2075de56bd8632b655f84162367bfb309310
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 26132
+- type: Git tree
+  status: captured
+  sha: bce333e893eff7d41c2fcfc24c56a474da7e8dbb
+  truncated: false
+- type: source_file
+  path: src/main.rs
+  blob_sha: ec27b7123e1300b9ffbcf3a1acb3aa5bdd6fc5c3
+  retrieved: true
+- type: source_file
+  path: src/summarize.rs
+  blob_sha: e386c1ba6a964061e89580c4a3d8dbfaa49f60b8
+  retrieved: true
+- type: source_file
+  path: src/transcribe.rs
+  blob_sha: f406b5ce058aa7be468f94bbd4ef1e42d4c882d8
+  retrieved: true

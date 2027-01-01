@@ -1,0 +1,118 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:11:36+00:00'
+evidence_fingerprint: 3ff3f17798aefcfa67b3e89b70f14462c15d7e8a4db1dccbf255a6125f5cc163
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-forecast-continuous-training-demo
+  repository_id: 267251003
+  url: https://github.com/aws-samples/amazon-forecast-continuous-training-demo
+  description: A demo of using Amazon Forecast AI service to continuously training model and generating forecast
+    as new data comes in. It will be easy to setup in any AWS account, run through the whole forecast cycle.
+  default_branch: master
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-05-27T09:17:35Z'
+  stars: 13
+  readme_url: https://github.com/aws-samples/amazon-forecast-continuous-training-demo/blob/master/README.md
+  readme_path: README.md
+  readme_sha: b864a0422e186bf81aa4f4f001344b181c338b05
+  manifest_paths:
+  - createForecastDataSetGroup/requirements.txt
+  - deleteExpiredForecast/requirements.txt
+  - forecastMetrics/requirements.txt
+  - generateDefaultForecast/requirements.txt
+  - generateForecastExport/requirements.txt
+  - rawdataprocessor/requirements.txt
+  source_files_inspected:
+  - createForecastDataSetGroup/createForecastDataSetGroup.py
+  - deleteExpiredForecast/deleteExpiredForecast.py
+  - forecastMetrics/forecastMetrics.py
+  - forecastMetrics/vars.py
+  repository_tree:
+    status: captured
+    sha: 3c248edc23c51d1e8346b927ded1ccb9c0e54c83
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This demo will use Amazon Forecast AI service to continuously training forecast model as new data comes
+    in. It can be easily deployed into your own AWS account. Once deployed, the demo will trigger the forecast model
+    training everyday, followed by other automated tasks to cover the full life cycle of your model,
+  why_used: A demo of using Amazon Forecast AI service to continuously training model and generating forecast as
+    new data comes in. It will be easy to setup in any AWS account, run through the whole forecast cycle.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: createForecastDataSetGroup/createForecastDataSetGroup.py,
+    deleteExpiredForecast/deleteExpiredForecast.py, forecastMetrics/forecastMetrics.py, forecastMetrics/vars.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-forecast-continuous-training-demo/blob/master/README.md
+  path: README.md
+  blob_sha: b864a0422e186bf81aa4f4f001344b181c338b05
+  retrieved: true
+- type: manifest
+  path: createForecastDataSetGroup/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: deleteExpiredForecast/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: forecastMetrics/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: generateDefaultForecast/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: generateForecastExport/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: rawdataprocessor/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: GitHub Languages API
+  values:
+    Python: 38366
+- type: Git tree
+  status: captured
+  sha: 3c248edc23c51d1e8346b927ded1ccb9c0e54c83
+  truncated: false
+- type: source_file
+  path: createForecastDataSetGroup/createForecastDataSetGroup.py
+  blob_sha: 921eb70837cf093c6651d498a324fe6760f662e1
+  retrieved: true
+- type: source_file
+  path: deleteExpiredForecast/deleteExpiredForecast.py
+  blob_sha: 6acf35cd6c301959dbe2ce86d7ee98a73382f95c
+  retrieved: true
+- type: source_file
+  path: forecastMetrics/forecastMetrics.py
+  blob_sha: ec838a801236fa28724d3d3c9870016e2cd32673
+  retrieved: true
+- type: source_file
+  path: forecastMetrics/vars.py
+  blob_sha: d22a0df2dcfd387d032e56f20d2b54e3dea0bd81
+  retrieved: true

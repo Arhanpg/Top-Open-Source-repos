@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:22:27+00:00'
+evidence_fingerprint: 99753f5cda9d523407794d91db7cc0d2f5df401bd0b3faec3360999edee8ed45
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/dsql-fallback-replicator
+  repository_id: 1498532802
+  url: https://github.com/awslabs/dsql-fallback-replicator
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-25T07:27:38Z'
+  stars: 1
+  readme_url: https://github.com/awslabs/dsql-fallback-replicator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3ec272a0429c92c49e94c7ca4298b84865ff809d
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - src/dsql_fallback_replicator/target/server.py
+  - src/dsql_fallback_replicator/__init__.py
+  - src/dsql_fallback_replicator/activity.py
+  - src/dsql_fallback_replicator/apply/__init__.py
+  repository_tree:
+    status: captured
+    sha: 8b0dfdb530d570eb3d8cb479827b932cc410d398
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'dsql-fallback-replicator (dfr): continuous one-way replication from **Aurora DSQL** to **Aurora MySQL**
+    or **Aurora PostgreSQL** (or RDS for MySQL / PostgreSQL), driven by DSQL''s change data capture (CDC) stream.'
+  why_used: 'dsql-fallback-replicator (dfr): continuous one-way replication from **Aurora DSQL** to **Aurora MySQL**
+    or **Aurora PostgreSQL** (or RDS for MySQL / PostgreSQL), driven by DSQL''s change data capture (CDC) stream.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - aurora-dsql-python-connector
+    - boto3
+    - google-crc32c
+    - mysql-connector-python
+    - psycopg
+    - pydantic
+    - pyyaml
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/dsql_fallback_replicator/target/server.py,
+    src/dsql_fallback_replicator/__init__.py, src/dsql_fallback_replicator/activity.py, src/dsql_fallback_replicator/apply/__init__.py'
+  setup_and_usage:
+  - 'Getting started: On the host, clone the repository:'
+  - 'Getting started: sudo dnf install -y git'
+  - 'Getting started: git clone https://github.com/awslabs/dsql-fallback-replicator.git ~/dfr'
+  - 'Getting started: Then install (for an Aurora MySQL target, add --with-mysql-client for the MariaDB client):'
+  - 'Getting started: sudo sh ~/dfr/deploy/install.sh'
+  - 'Getting started: It ends with the next step, dfr configure. From there, follow'
+  - 'Getting started: **docs/getting-started.md**'
+  - 'Getting started: (한국어): the configuration from a few questions, the AWS'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/dsql-fallback-replicator/blob/main/README.md
+  path: README.md
+  blob_sha: 3ec272a0429c92c49e94c7ca4298b84865ff809d
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 347e3e066b52eac47de769c86e851614f14e6cac
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 10856949
+    Shell: 102613
+- type: Git tree
+  status: captured
+  sha: 8b0dfdb530d570eb3d8cb479827b932cc410d398
+  truncated: false
+- type: source_file
+  path: src/dsql_fallback_replicator/target/server.py
+  blob_sha: 465edd2e594d6afeca251e874d67484034ade6f8
+  retrieved: true
+- type: source_file
+  path: src/dsql_fallback_replicator/__init__.py
+  blob_sha: 699a9b695f73de18ff4ac293ceee28fee73756af
+  retrieved: true
+- type: source_file
+  path: src/dsql_fallback_replicator/activity.py
+  blob_sha: 41f22420f72eb9f6acb39a599e4d121a5de078d2
+  retrieved: true
+- type: source_file
+  path: src/dsql_fallback_replicator/apply/__init__.py
+  blob_sha: 04f8b7b7668285eb867a67ab787dd82a55cf1625
+  retrieved: true

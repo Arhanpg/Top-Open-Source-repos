@@ -1,0 +1,147 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:12:32+00:00'
+evidence_fingerprint: 2bc1418452b7bdd20587bb5e3745df5f3fee9b2e48bbef77a3c3a05b88d2bce0
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/education-data-platform
+  repository_id: 591343376
+  url: https://github.com/GoogleCloudPlatform/education-data-platform
+  description: Education Data Platform (EDP) is a reference architecture followed by end-to-end blueprints, scripts
+    and a suite of Terraform modules for Google Cloud Platform (GCP), designed to automate the creation, governance
+    and observability of a modern and robust data repository for educational institutions, looking into becoming
+    a data-driven organization.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-24T12:24:58Z'
+  stars: 51
+  readme_url: https://github.com/GoogleCloudPlatform/education-data-platform/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ebf761cff65ed51fbcc09b422b2ee9a2c1cb28b2
+  manifest_paths:
+  - 3-connector-rest-apis/gcp_api/requirements.txt
+  - modules/cloud-config-container/squid/docker/Dockerfile
+  - modules/cloud-config-container/__need_fixing/onprem/docker-images/strongswan/Dockerfile
+  - modules/cloud-config-container/__need_fixing/onprem/docker-images/toolbox/Dockerfile
+  source_files_inspected:
+  - 3-connector-rest-apis/gcp_api/main.py
+  - 1-foundations/demo/data/customers_udf.js
+  - 1-foundations/demo/data/purchases_udf.js
+  - 1-foundations/demo/datapipeline.py
+  repository_tree:
+    status: captured
+    sha: 97bc91946f5b61f36660cf3f86033834fff1b647
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository provides a reference architecture followed by **end-to-end blueprints**, scripts and
+    a **suite of Terraform modules** for Google Cloud Platform (GCP), designed to automate the creation, governance
+    and observability of a modern and robust data repository for educational institutions, looking into becoming
+    a data-driven organization and so adhering digital education.
+  why_used: Education Data Platform (EDP) is a reference architecture followed by end-to-end blueprints, scripts
+    and a suite of Terraform modules for Google Cloud Platform (GCP), designed to automate the creation, governance
+    and observability of a modern and robust data repository for educational institutions, looking into becoming
+    a data-driven organization.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Python
+    - Shell
+    - Dockerfile
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - google-api-core
+    - google-api-python-client
+    - google-auth
+    - google-auth-httplib2
+    - google-auth-oauthlib
+    - google-cloud-storage
+    - requests
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: 3-connector-rest-apis/gcp_api/main.py,
+    1-foundations/demo/data/customers_udf.js, 1-foundations/demo/data/purchases_udf.js, 1-foundations/demo/datapipeline.py'
+  setup_and_usage: []
+  limitations:
+  - 'Education Data Platform (EDP): This repository provides a reference architecture followed by **end-to-end blueprints**,
+    scripts and a **suite of Terraform modules** for Google Cloud Platform (GCP), designed to automate the creation,
+    governance and observability of a modern and robust data repository for educational institutions, looking into
+    becoming a data-driven organization a'
+  - 'Education Data Platform (EDP): Some key differentiators of this approach are:'
+  - 'Education Data Platform (EDP): - Organization-wide landing zone used to bootstrap the deployment of data foundations,
+    the actual infrastructure (BigQuery-based) in which the whole organization''s data (structured and unstructured)
+    will be sitting.'
+  - 'Education Data Platform (EDP): - Acceleration and automation of data ingestion through built-in connectors
+    (Composer pipelines) to some of the most popular educational tools in the market, with Moodle being one of them.'
+  - 'Education Data Platform (EDP): - Acceleration and automation of data ingestion from Restful Open APIs via built-in
+    connectors (Cloud Functions).'
+  - 'Education Data Platform (EDP): - Easily customizable via lean Terraform modules.'
+  - 'Education Data Platform (EDP): - Ran in a scenario where only pieces of it would be suitable? No problem. You
+    can pick and choose whatever bits work best for you.'
+  - 'Education Data Platform (EDP): > **Important:** The whole repository is meant to be cloned as a single unit
+    to seed production usage.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/education-data-platform/blob/main/README.md
+  path: README.md
+  blob_sha: ebf761cff65ed51fbcc09b422b2ee9a2c1cb28b2
+  retrieved: true
+- type: manifest
+  path: 3-connector-rest-apis/gcp_api/requirements.txt
+  blob_sha: e6f91f6c4a96f2ccebfbf66869dc5b1fecd76408
+  retrieved: true
+- type: manifest
+  path: modules/cloud-config-container/squid/docker/Dockerfile
+  blob_sha: 2ae03a4fdcfa57f62b083f49cd6745b219cdc900
+  retrieved: true
+- type: manifest
+  path: modules/cloud-config-container/__need_fixing/onprem/docker-images/strongswan/Dockerfile
+  blob_sha: 8bb6165bac542642b9f5ed14adad765bc4b19580
+  retrieved: true
+- type: manifest
+  path: modules/cloud-config-container/__need_fixing/onprem/docker-images/toolbox/Dockerfile
+  blob_sha: dfc8f6ec393aa30dca023e7c1135329faf9ff38a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 822025
+    Python: 50016
+    Shell: 21584
+    Dockerfile: 3500
+    JavaScript: 530
+- type: Git tree
+  status: captured
+  sha: 97bc91946f5b61f36660cf3f86033834fff1b647
+  truncated: false
+- type: source_file
+  path: 3-connector-rest-apis/gcp_api/main.py
+  blob_sha: e1737a8ca34471c35145720e20abe0728a39ee57
+  retrieved: true
+- type: source_file
+  path: 1-foundations/demo/data/customers_udf.js
+  blob_sha: 11e1cfe4bc212b8d0e77cc0c538a4218df6e7e7f
+  retrieved: true
+- type: source_file
+  path: 1-foundations/demo/data/purchases_udf.js
+  blob_sha: d6ffde53c3c89fb3d7cd5f36efc54c008aa16551
+  retrieved: true
+- type: source_file
+  path: 1-foundations/demo/datapipeline.py
+  blob_sha: a682d346a054049f394d2a07c8b3b5bf4988b329
+  retrieved: true

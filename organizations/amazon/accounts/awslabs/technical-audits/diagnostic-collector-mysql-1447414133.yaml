@@ -1,0 +1,166 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:06:55+00:00'
+evidence_fingerprint: e180c39069ebf48907e62b9745020ede00a29392e96285060ad78455eeb79f1d
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/diagnostic-collector-mysql
+  repository_id: 1447414133
+  url: https://github.com/awslabs/diagnostic-collector-mysql
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-18T18:23:48Z'
+  stars: 1
+  readme_url: https://github.com/awslabs/diagnostic-collector-mysql/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cb933a8c520bdc8cd45eafd688ddfc239f56f3a9
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - diagnostic_collector_mysql/__main__.py
+  - diagnostic_collector_mysql/cli.py
+  - diagnostic_collector_mysql/core/__init__.py
+  - diagnostic_collector_mysql/core/connection_manager.py
+  repository_tree:
+    status: captured
+    sha: b4d05aae899a0b22ed2da965d2a619461da9dbc2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A Python-based database health check and reporting tool for MySQL, Aurora MySQL, and MariaDB databases.
+  why_used: A Python-based database health check and reporting tool for MySQL, Aurora MySQL, and MariaDB databases.
+  core_features:
+  - name: '**Multi-Engine Support**: MySQL 8.0+, Aurora MySQL 8.0+, MariaDB 11.4+'
+    description: '**Multi-Engine Support**: MySQL 8.0+, Aurora MySQL 8.0+, MariaDB 11.4+'
+    evidence:
+    - README.md#Features
+  - name: '**Comprehensive Diagnostics**: Server info, replication, performance, memory, storage, tables, indexes,
+      security, connections, locks, I/O, and more'
+    description: '**Comprehensive Diagnostics**: Server info, replication, performance, memory, storage, tables,
+      indexes, security, connections, locks, I/O, and more'
+    evidence:
+    - README.md#Features
+  - name: '**Multiple Output Formats**: HTML, JSON, Markdown, Plain Text'
+    description: '**Multiple Output Formats**: HTML, JSON, Markdown, Plain Text'
+    evidence:
+    - README.md#Features
+  - name: '**Health Overview Dashboard**: At-a-glance health status with critical issues, warnings, and OK indicators'
+    description: '**Health Overview Dashboard**: At-a-glance health status with critical issues, warnings, and OK
+      indicators'
+    evidence:
+    - README.md#Features
+  - name: '**Section Filtering**: Run specific diagnostic sections or all sections'
+    description: '**Section Filtering**: Run specific diagnostic sections or all sections'
+    evidence:
+    - README.md#Features
+  - name: '**Back-Off Protection**: Automatically backs off when database is under heavy load'
+    description: '**Back-Off Protection**: Automatically backs off when database is under heavy load'
+    evidence:
+    - README.md#Features
+  - name: '**Graceful Interruption**:'
+    description: '**Graceful Interruption**:'
+    evidence:
+    - README.md#Features
+  - name: The first Ctrl-C asks the server to cancel the running statement with KILL QUERY, the way the mysql client
+      does.
+    description: The first Ctrl-C asks the server to cancel the running statement with KILL QUERY, the way the mysql
+      client does.
+    evidence:
+    - README.md#Features
+  - name: The collection then stops, and a partial report is written if any results were collected.
+    description: The collection then stops, and a partial report is written if any results were collected.
+    evidence:
+    - README.md#Features
+  - name: A second Ctrl-C exits immediately, without waiting for the running statement.
+    description: A second Ctrl-C exits immediately, without waiting for the running statement.
+    evidence:
+    - README.md#Features
+  - name: '**Dry-Run Mode**: Validate configuration without connecting to database'
+    description: '**Dry-Run Mode**: Validate configuration without connecting to database'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - mysql-connector-python
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: diagnostic_collector_mysql/__main__.py,
+    diagnostic_collector_mysql/cli.py, diagnostic_collector_mysql/core/__init__.py, diagnostic_collector_mysql/core/connection_manager.py'
+  setup_and_usage:
+  - '5. Memory Configuration & Usage (15 subsections): Comprehensive memory analysis and troubleshooting.'
+  - '5. Memory Configuration & Usage (15 subsections): | Subsection | Description |'
+  - '5. Memory Configuration & Usage (15 subsections): |------------|-------------|'
+  - '5. Memory Configuration & Usage (15 subsections): | Global Memory Buffers | InnoDB buffer pool, key buffer,
+    query cache sizes |'
+  - '5. Memory Configuration & Usage (15 subsections): | Per-Connection Memory Buffers | sort_buffer, join_buffer,
+    read_buffer with max connections estimate |'
+  - '5. Memory Configuration & Usage (15 subsections): | Global Memory Usage - Top Components | Actual memory by
+    MySQL component from Performance Schema |'
+  - '5. Memory Configuration & Usage (15 subsections): | Memory Usage by Thread | Memory consumption per connection/background
+    thread |'
+  - '5. Memory Configuration & Usage (15 subsections): | Memory Usage by User Account | Memory grouped by database
+    user |'
+  limitations:
+  - '9. Security Configuration (14 subsections): Security audit and vulnerability identification.'
+  - '9. Security Configuration (14 subsections): | Subsection | Description |'
+  - '9. Security Configuration (14 subsections): |------------|-------------|'
+  - '9. Security Configuration (14 subsections): | Locked Accounts | Accounts that are locked |'
+  - '9. Security Configuration (14 subsections): | Accounts with Expired Passwords | Accounts requiring password
+    reset |'
+  - '9. Security Configuration (14 subsections): | Accounts with Empty Passwords | Critical: accounts without passwords
+    |'
+  - '9. Security Configuration (14 subsections): | Accounts with Wildcard Hosts | Accounts allowing connections
+    from any IP |'
+  - '9. Security Configuration (14 subsections): | Users with Elevated Privileges | Users with SUPER, ALL, or admin
+    privileges |'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/diagnostic-collector-mysql/blob/main/README.md
+  path: README.md
+  blob_sha: cb933a8c520bdc8cd45eafd688ddfc239f56f3a9
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: e0e62dae6498f6540f83441dbbce832152a90107
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1800493
+    Shell: 2799
+- type: Git tree
+  status: captured
+  sha: b4d05aae899a0b22ed2da965d2a619461da9dbc2
+  truncated: false
+- type: source_file
+  path: diagnostic_collector_mysql/__main__.py
+  blob_sha: d014a4d5d4062227c596da549978732179c6f57a
+  retrieved: true
+- type: source_file
+  path: diagnostic_collector_mysql/cli.py
+  blob_sha: 6ebb31881580dad7feb6c965cc972db4e6eb1c75
+  retrieved: true
+- type: source_file
+  path: diagnostic_collector_mysql/core/__init__.py
+  blob_sha: dab1bc5471e0c3faa77ebc39014ac372d7bf0062
+  retrieved: true
+- type: source_file
+  path: diagnostic_collector_mysql/core/connection_manager.py
+  blob_sha: 69cac0d3468751e0d2ba86e3c180a4b09e2f6b85
+  retrieved: true

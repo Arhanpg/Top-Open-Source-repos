@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:20:03+00:00'
+evidence_fingerprint: 2b5e88ba313bbf0953491cf269df764a649ef02d82fc09483c9c1bd92e05c117
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/dotnet-nativeaot-labs
+  repository_id: 479555795
+  url: https://github.com/awslabs/dotnet-nativeaot-labs
+  description: A place to learn about and experiment with .NET NativeAOT on AWS.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-03-20T18:17:48Z'
+  stars: 134
+  readme_url: https://github.com/awslabs/dotnet-nativeaot-labs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9b904a679c4b0e896cf8f5a3c93dc74334051e0b
+  manifest_paths: []
+  source_files_inspected:
+  - Tools/src/LambdaToNativeAotConverter/Constants.cs
+  - Tools/src/LambdaToNativeAotConverter/InputOutputHelpers.cs
+  - Tools/src/LambdaToNativeAotConverter/Program.cs
+  - Tools/src/LambdaToNativeAotConverter/ProjectModificationHelpers.cs
+  repository_tree:
+    status: captured
+    sha: d8f8e64bc7006a735616499f9461154afe81abfc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Please check out the links below for more updated information:'
+  why_used: A place to learn about and experiment with .NET NativeAOT on AWS.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Tools/src/LambdaToNativeAotConverter/Constants.cs,
+    Tools/src/LambdaToNativeAotConverter/InputOutputHelpers.cs, Tools/src/LambdaToNativeAotConverter/Program.cs,
+    Tools/src/LambdaToNativeAotConverter/ProjectModificationHelpers.cs'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See Security issue notifications for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/dotnet-nativeaot-labs/blob/main/README.md
+  path: README.md
+  blob_sha: 9b904a679c4b0e896cf8f5a3c93dc74334051e0b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 30082
+- type: Git tree
+  status: captured
+  sha: d8f8e64bc7006a735616499f9461154afe81abfc
+  truncated: false
+- type: source_file
+  path: Tools/src/LambdaToNativeAotConverter/Constants.cs
+  blob_sha: b39e947b14760b7c536c5c0bea1d44c148eac557
+  retrieved: true
+- type: source_file
+  path: Tools/src/LambdaToNativeAotConverter/InputOutputHelpers.cs
+  blob_sha: 6f15095ef7c00a5ea12930075a4452c51716fd74
+  retrieved: true
+- type: source_file
+  path: Tools/src/LambdaToNativeAotConverter/Program.cs
+  blob_sha: 5e174b4c17aae488f4c066ae422793ff560f0d0b
+  retrieved: true
+- type: source_file
+  path: Tools/src/LambdaToNativeAotConverter/ProjectModificationHelpers.cs
+  blob_sha: 6281fb7db10a23b4cea3323d22582035952ed4ce
+  retrieved: true

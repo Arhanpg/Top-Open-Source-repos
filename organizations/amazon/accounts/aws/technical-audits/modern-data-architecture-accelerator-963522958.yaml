@@ -1,0 +1,224 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:18:36+00:00'
+evidence_fingerprint: bf6918dee72cde207af76d17c58731edbbdce876afc8f3ff0d24fc7900846675
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/modern-data-architecture-accelerator
+  repository_id: 963522958
+  url: https://github.com/aws/modern-data-architecture-accelerator
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-09T18:04:04Z'
+  stars: 96
+  readme_url: https://github.com/aws/modern-data-architecture-accelerator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b4e62c9df226ca1503e1b457417e1cd75b89199c
+  manifest_paths:
+  - package.json
+  - .pipeline/Dockerfile
+  - schemas/package.json
+  - starter_kits/package.json
+  - packages/cli/package.json
+  - packages/cli/requirements.txt
+  source_files_inspected:
+  - packages/apps/ai/bedrock-agentcore-policy-app/lib/index.ts
+  - packages/apps/ai/bedrock-agentcore-runtime-app/lib/index.ts
+  - packages/apps/ai/bedrock-builder-app/lib/index.ts
+  - packages/apps/ai/bedrock-settings-app/lib/index.ts
+  repository_tree:
+    status: captured
+    sha: e7d26e2880867a2f6846a57b22be5e50d9ac4f7c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: _Formerly the Modern Data Architecture Accelerator (MDAA)_
+  why_used: _Formerly the Modern Data Architecture Accelerator (MDAA)_
+  core_features:
+  - name: '**Built for AI workloads**: Deploy Amazon Bedrock AgentCore Runtime, Gateway, and Harness, Bedrock Knowledge
+      Bases, and Bedrock Guardrails. Agents run inside yo'
+    description: '**Built for AI workloads**: Deploy Amazon Bedrock AgentCore Runtime, Gateway, and Harness, Bedrock
+      Knowledge Bases, and Bedrock Guardrails. Agents run inside your VPC, every endpoint requires IAM or JWT authentication,
+      and the Bedrock Settings module adds model invocation logging.'
+    evidence:
+    - README.md#Key Features
+  - name: '**Deploy in minutes, not months**: Starter kits go from zero to a working environment in 15–45 minutes.
+      No custom code required.'
+    description: '**Deploy in minutes, not months**: Starter kits go from zero to a working environment in 15–45
+      minutes. No custom code required.'
+    evidence:
+    - README.md#Key Features
+  - name: '**Security and compliance built in**: All modules enforce encryption, least-privilege IAM, and audit
+      logging. Validated against AWS Solutions, NIST 800-53, HIPA'
+    description: '**Security and compliance built in**: All modules enforce encryption, least-privilege IAM, and
+      audit logging. Validated against AWS Solutions, NIST 800-53, HIPAA, and PCI-DSS rulesets.'
+    evidence:
+    - README.md#Key Features
+  - name: '**Configuration-driven**: Define your environment in YAML files. Change what you need, leave the rest
+      as secure defaults.'
+    description: '**Configuration-driven**: Define your environment in YAML files. Change what you need, leave the
+      rest as secure defaults.'
+    evidence:
+    - README.md#Key Features
+  - name: '**Extend as you grow**: Start with a kit, then add modules for analytics, AI, governance, or data pipelines
+      as your needs evolve.'
+    description: '**Extend as you grow**: Start with a kit, then add modules for analytics, AI, governance, or data
+      pipelines as your needs evolve.'
+    evidence:
+    - README.md#Key Features
+  - name: '**Multi-account and multi-region**: Deploy across accounts and regions with built-in cross-account trust.'
+    description: '**Multi-account and multi-region**: Deploy across accounts and regions with built-in cross-account
+      trust.'
+    evidence:
+    - README.md#Key Features
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    - Shell
+    - JavaScript
+    - Scala
+    - Cedar
+    - Jupyter Notebook
+    - Dockerfile
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-mdaa/config'
+    - '@aws-mdaa/devops'
+    - '@aws-mdaa/init-assets'
+    - '@aws-mdaa/schemas'
+    - '@aws-mdaa/starter-kits'
+    - '@aws-mdaa/testing'
+    - '@nx/nx-darwin-arm64'
+    - '@nx/nx-darwin-x64'
+    - '@nx/nx-freebsd-x64'
+    - '@nx/nx-linux-arm-gnueabihf'
+    - '@nx/nx-linux-arm64-gnu'
+    - '@nx/nx-linux-arm64-musl'
+    - '@nx/nx-linux-x64-gnu'
+    - '@nx/nx-linux-x64-musl'
+    - '@nx/nx-win32-arm64-msvc'
+    - '@nx/nx-win32-x64-msvc'
+    - '@types/jest'
+    - '@types/js-yaml'
+    - '@types/node'
+    - '@types/prettier'
+    - '@types/prompts'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - ajv
+    - asteval
+    - aws-cdk
+    - checkov
+    - command-exists
+    - command-line-args
+    - core-js-pure
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-jest
+    - eslint-plugin-prettier
+    - husky
+    - jest
+    - js-yaml
+    - jsii
+    - jsii-config
+    - jsii-pacmak
+    - jsii-rosetta
+    - lint-staged
+    - lodash
+    - nx
+    - prettier
+    - prompts
+    - semver
+    - ts-jest
+    - ts-node
+    - typedoc
+    - typescript
+    - typescript-json-schema
+    - yaml
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/apps/ai/bedrock-agentcore-policy-app/lib/index.ts,
+    packages/apps/ai/bedrock-agentcore-runtime-app/lib/index.ts, packages/apps/ai/bedrock-builder-app/lib/index.ts,
+    packages/apps/ai/bedrock-settings-app/lib/index.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See SECURITY.md for details on the security design principles and compliance approach.'
+  - 'Security: See CONTRIBUTING.md for information on reporting security issues.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/modern-data-architecture-accelerator/blob/main/README.md
+  path: README.md
+  blob_sha: b4e62c9df226ca1503e1b457417e1cd75b89199c
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 2e2a9bbebf1376f90d0ec00d95c61e6a9e932fdf
+  retrieved: true
+- type: manifest
+  path: .pipeline/Dockerfile
+  blob_sha: ecc6c019f9f3549264b444c1e4d632ea859e8c18
+  retrieved: true
+- type: manifest
+  path: schemas/package.json
+  blob_sha: 42483ef51360c02eca4e694b6b27c0aacc01e07b
+  retrieved: true
+- type: manifest
+  path: starter_kits/package.json
+  blob_sha: 13bbb231efd887943631f60d24bb8e9bcb0dfc42
+  retrieved: true
+- type: manifest
+  path: packages/cli/package.json
+  blob_sha: be8098bd831d9c9f71774036ffb6c57153f6d66c
+  retrieved: true
+- type: manifest
+  path: packages/cli/requirements.txt
+  blob_sha: 0d4db6066ca5f8e7555b15deca724d759703b124
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 11717649
+    Python: 2024069
+    Shell: 195660
+    JavaScript: 36932
+    Scala: 5738
+    Cedar: 4945
+    Jupyter Notebook: 4702
+    Dockerfile: 4316
+    PowerShell: 88
+- type: Git tree
+  status: captured
+  sha: e7d26e2880867a2f6846a57b22be5e50d9ac4f7c
+  truncated: false
+- type: source_file
+  path: packages/apps/ai/bedrock-agentcore-policy-app/lib/index.ts
+  blob_sha: 17a7a7e40fb1661266cbd193410b5e63a5446a0e
+  retrieved: true
+- type: source_file
+  path: packages/apps/ai/bedrock-agentcore-runtime-app/lib/index.ts
+  blob_sha: 936d6ef9e95aa99837fda141de4400e6c8e663da
+  retrieved: true
+- type: source_file
+  path: packages/apps/ai/bedrock-builder-app/lib/index.ts
+  blob_sha: de5be62fc6d6db6d77903e2e0ff75e902c0aae18
+  retrieved: true
+- type: source_file
+  path: packages/apps/ai/bedrock-settings-app/lib/index.ts
+  blob_sha: 79850970ff586603b095c09396ac034371e354b5
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-31T21:27:50+00:00
+Updated: 2027-01-01T10:25:56+00:00
 
 ## Status counts
 
-- evidence_only: 654
+- evidence_only: 676
 - insufficient_evidence: 22
 
 ## Repository dossiers
@@ -684,6 +684,28 @@ Updated: 2026-12-31T21:27:50+00:00
 | vsts-rest-api-specs-68042887 | evidence_only | [vsts-rest-api-specs-68042887.md](vsts-rest-api-specs-68042887.md) | [vsts-rest-api-specs-68042887.yaml](vsts-rest-api-specs-68042887.yaml) |
 | vue-docs-image-recognition-271393983 | evidence_only | [vue-docs-image-recognition-271393983.md](vue-docs-image-recognition-271393983.md) | [vue-docs-image-recognition-271393983.yaml](vue-docs-image-recognition-271393983.yaml) |
 | wdac-toolkit-222558613 | evidence_only | [wdac-toolkit-222558613.md](wdac-toolkit-222558613.md) | [wdac-toolkit-222558613.yaml](wdac-toolkit-222558613.yaml) |
+| webview2-win32-reference-300699380 | evidence_only | [webview2-win32-reference-300699380.md](webview2-win32-reference-300699380.md) | [webview2-win32-reference-300699380.yaml](webview2-win32-reference-300699380.yaml) |
+| webview2-winrt-reference-392123227 | evidence_only | [webview2-winrt-reference-392123227.md](webview2-winrt-reference-392123227.md) | [webview2-winrt-reference-392123227.yaml](webview2-winrt-reference-392123227.yaml) |
+| win32-202618333 | evidence_only | [win32-202618333.md](win32-202618333.md) | [win32-202618333.yaml](win32-202618333.yaml) |
+| winapps-win32-api-518661872 | evidence_only | [winapps-win32-api-518661872.md](winapps-win32-api-518661872.md) | [winapps-win32-api-518661872.yaml](winapps-win32-api-518661872.yaml) |
+| winapps-winrt-api-511694869 | evidence_only | [winapps-winrt-api-511694869.md](winapps-winrt-api-511694869.md) | [winapps-winrt-api-511694869.yaml](winapps-winrt-api-511694869.yaml) |
+| windows-ai-docs-188276672 | evidence_only | [windows-ai-docs-188276672.md](windows-ai-docs-188276672.md) | [windows-ai-docs-188276672.yaml](windows-ai-docs-188276672.yaml) |
+| windows-dev-docs-78895763 | evidence_only | [windows-dev-docs-78895763.md](windows-dev-docs-78895763.md) | [windows-dev-docs-78895763.yaml](windows-dev-docs-78895763.yaml) |
+| windows-devdocs-team-362318888 | evidence_only | [windows-devdocs-team-362318888.md](windows-devdocs-team-362318888.md) | [windows-devdocs-team-362318888.yaml](windows-devdocs-team-362318888.yaml) |
+| windows-driver-docs-45125402 | evidence_only | [windows-driver-docs-45125402.md](windows-driver-docs-45125402.md) | [windows-driver-docs-45125402.yaml](windows-driver-docs-45125402.yaml) |
+| windows-driver-docs-ddi-117297871 | evidence_only | [windows-driver-docs-ddi-117297871.md](windows-driver-docs-ddi-117297871.md) | [windows-driver-docs-ddi-117297871.yaml](windows-driver-docs-ddi-117297871.yaml) |
+| windows-iot-public-407241521 | evidence_only | [windows-iot-public-407241521.md](windows-iot-public-407241521.md) | [windows-iot-public-407241521.yaml](windows-iot-public-407241521.yaml) |
+| windows-iotcore-docs-99377501 | evidence_only | [windows-iotcore-docs-99377501.md](windows-iotcore-docs-99377501.md) | [windows-iotcore-docs-99377501.yaml](windows-iotcore-docs-99377501.yaml) |
+| windows-powershell-docs-82252346 | evidence_only | [windows-powershell-docs-82252346.md](windows-powershell-docs-82252346.md) | [windows-powershell-docs-82252346.yaml](windows-powershell-docs-82252346.yaml) |
+| windows-topic-specific-samples-85870903 | evidence_only | [windows-topic-specific-samples-85870903.md](windows-topic-specific-samples-85870903.md) | [windows-topic-specific-samples-85870903.yaml](windows-topic-specific-samples-85870903.yaml) |
+| windowsserverdocs-88898610 | evidence_only | [windowsserverdocs-88898610.md](windowsserverdocs-88898610.md) | [windowsserverdocs-88898610.yaml](windowsserverdocs-88898610.yaml) |
+| winncancelbuildtest0226-122903014 | evidence_only | [winncancelbuildtest0226-122903014.md](winncancelbuildtest0226-122903014.md) | [winncancelbuildtest0226-122903014.yaml](winncancelbuildtest0226-122903014.yaml) |
+| winncancelbuildtest0226-es-es-131280098 | evidence_only | [winncancelbuildtest0226-es-es-131280098.md](winncancelbuildtest0226-es-es-131280098.md) | [winncancelbuildtest0226-es-es-131280098.yaml](winncancelbuildtest0226-es-es-131280098.yaml) |
+| winncancelbuildtest0226-eu-es-131280084 | evidence_only | [winncancelbuildtest0226-eu-es-131280084.md](winncancelbuildtest0226-eu-es-131280084.md) | [winncancelbuildtest0226-eu-es-131280084.yaml](winncancelbuildtest0226-eu-es-131280084.yaml) |
+| winncancelbuildtest0226-fr-be-131280107 | evidence_only | [winncancelbuildtest0226-fr-be-131280107.md](winncancelbuildtest0226-fr-be-131280107.md) | [winncancelbuildtest0226-fr-be-131280107.yaml](winncancelbuildtest0226-fr-be-131280107.yaml) |
+| winnerrortest516-129699525 | evidence_only | [winnerrortest516-129699525.md](winnerrortest516-129699525.md) | [winnerrortest516-129699525.yaml](winnerrortest516-129699525.yaml) |
+| winrt-api-79375310 | evidence_only | [winrt-api-79375310.md](winrt-api-79375310.md) | [winrt-api-79375310.yaml](winrt-api-79375310.yaml) |
+| winrt-related-79375879 | evidence_only | [winrt-related-79375879.md](winrt-related-79375879.md) | [winrt-related-79375879.yaml](winrt-related-79375879.yaml) |
 | wsl-54581275 | evidence_only | [wsl-54581275.md](wsl-54581275.md) | [wsl-54581275.yaml](wsl-54581275.yaml) |
 | xandr-docs-959369406 | evidence_only | [xandr-docs-959369406.md](xandr-docs-959369406.md) | [xandr-docs-959369406.yaml](xandr-docs-959369406.yaml) |
 | xboxlive-api-92339726 | evidence_only | [xboxlive-api-92339726.md](xboxlive-api-92339726.md) | [xboxlive-api-92339726.yaml](xboxlive-api-92339726.yaml) |

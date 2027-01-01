@@ -1,0 +1,175 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:17:39+00:00'
+evidence_fingerprint: d9988234f1c9be60121f30ca99b604f399210072aa8a7ea5c9ee4acf5270e0b4
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/distributed-multi-agent-collaboration
+  repository_id: 935643679
+  url: https://github.com/awslabs/distributed-multi-agent-collaboration
+  description: null
+  default_branch: nightly
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-15T07:53:49Z'
+  stars: 13
+  readme_url: https://github.com/awslabs/distributed-multi-agent-collaboration/blob/nightly/README.md
+  readme_path: README.md
+  readme_sha: 789669e1e73bfa84d176d6f34275928a40f61f09
+  manifest_paths:
+  - pyproject.toml
+  - docs/package.json
+  source_files_inspected:
+  - src/chorus/cli.py
+  - src/chorus/agents/__init__.py
+  - src/chorus/agents/base.py
+  repository_tree:
+    status: captured
+    sha: 83beec9105210308788892b699ab0fbd6381eed3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A easy-to-use framework for building scalable solutions with LLM-driven multi-agent collaboration
+  why_used: A easy-to-use framework for building scalable solutions with LLM-driven multi-agent collaboration
+  core_features:
+  - name: Agent support
+    description: Agent support
+    evidence:
+    - README.md#Key Features
+  - name: Chat-only agent, Tool-chat agent, Synchronized Meta Agent, Asynchroized Meta Agent
+    description: Chat-only agent, Tool-chat agent, Synchronized Meta Agent, Asynchroized Meta Agent
+    evidence:
+    - README.md#Key Features
+  - name: Action Agents and Agent Triggers
+    description: Action Agents and Agent Triggers
+    evidence:
+    - README.md#Key Features
+  - name: Inter-communication
+    description: Inter-communication
+    evidence:
+    - README.md#Key Features
+  - name: Message-based communication organized by channels,
+    description: Message-based communication organized by channels,
+    evidence:
+    - README.md#Key Features
+  - name: Shared storage between agents
+    description: Shared storage between agents
+    evidence:
+    - README.md#Key Features
+  - name: Multi-agent planners
+    description: Multi-agent planners
+    evidence:
+    - README.md#Key Features
+  - name: Static plan (pre-defined plan), Dynamic goal planning
+    description: Static plan (pre-defined plan), Dynamic goal planning
+    evidence:
+    - README.md#Key Features
+  - name: Asynchronized planning, Structured/Symbolic planning
+    description: Asynchronized planning, Structured/Symbolic planning
+    evidence:
+    - README.md#Key Features
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - '@algolia/autocomplete-core'
+    - '@headlessui/react'
+    - '@markdoc/markdoc'
+    - '@markdoc/next.js'
+    - '@sindresorhus/slugify'
+    - '@tailwindcss/typography'
+    - PyYAML
+    - arxiv
+    - autoprefixer
+    - beautifulsoup4
+    - boto3
+    - clsx
+    - duckduckgo_search
+    - eslint
+    - eslint-config-next
+    - fast-glob
+    - flask
+    - flexsearch
+    - jinja2
+    - js-yaml
+    - jsonpath-ng
+    - jsonref
+    - jupyter_core
+    - next
+    - next-themes
+    - openapi-spec-validator
+    - prettier
+    - prettier-plugin-tailwindcss
+    - prism-react-renderer
+    - pydantic
+    - python-dotenv
+    - pyzmq
+    - react
+    - react-dom
+    - react-highlight-words
+    - sharp
+    - simple-functional-loader
+    - tailwindcss
+    - tenacity
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/chorus/cli.py,
+    src/chorus/__init__.py, src/chorus/agents/__init__.py, src/chorus/agents/base.py'
+  setup_and_usage:
+  - 'Installation: To get started, clone the repository and install the package.'
+  - 'Installation: git clone ssh://git.amazon.com/pkg/AWSDMAC'
+  - 'Installation: Export AWS credentials to use models on Bedrock or SageMaker.'
+  - 'Installation: export AWS_ACCESS_KEY_ID=...'
+  - 'Installation: export AWS_SECRET_ACCESS_KEY=...'
+  - 'Installation: export AWS_SESSION_TOKEN=...'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/distributed-multi-agent-collaboration/blob/nightly/README.md
+  path: README.md
+  blob_sha: 789669e1e73bfa84d176d6f34275928a40f61f09
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: a83e17bce919596c7e87db43bdf86d87ae37ae2b
+  retrieved: true
+- type: manifest
+  path: docs/package.json
+  blob_sha: 9edb273540af7a76c23f24e534babf395802dc87
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 699354
+- type: Git tree
+  status: captured
+  sha: 83beec9105210308788892b699ab0fbd6381eed3
+  truncated: false
+- type: source_file
+  path: src/chorus/cli.py
+  blob_sha: c3df05c8bd3ddd8107d6fc706b3590769cf0f3ba
+  retrieved: true
+- type: source_file
+  path: src/chorus/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/chorus/agents/__init__.py
+  blob_sha: 82a989980277c38bc95995208abae5bcd1dadc79
+  retrieved: true
+- type: source_file
+  path: src/chorus/agents/base.py
+  blob_sha: 65f391374a60b9fd37f4180418bbd0fdd8b57b96
+  retrieved: true

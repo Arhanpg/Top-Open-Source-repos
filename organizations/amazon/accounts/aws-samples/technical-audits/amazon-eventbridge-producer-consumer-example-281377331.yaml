@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:03:11+00:00'
+evidence_fingerprint: 1f3e8de841b8512a7ae33c627840b0471d36212ddbafabe995cf2806d45bb0e7
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-eventbridge-producer-consumer-example
+  repository_id: 281377331
+  url: https://github.com/aws-samples/amazon-eventbridge-producer-consumer-example
+  description: A simple producer/consumer example for Amazon EventBridge. Questions? @jbesw.
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-12-14T14:29:13Z'
+  stars: 74
+  readme_url: https://github.com/aws-samples/amazon-eventbridge-producer-consumer-example/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 560d3d4226aeddf60039695502348c46ee6e59e6
+  manifest_paths:
+  - atmProducer/package.json
+  source_files_inspected:
+  - atmConsumer/handler.js
+  - atmProducer/events.js
+  - atmProducer/handler.js
+  - atmProducer/localTest.js
+  repository_tree:
+    status: captured
+    sha: 105b6ea00d8bd2fd449ffc188d658adebc6fadc9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This example application creates two AWS Lambda functions - a producer and a consumer. The SAM template
+    deploys these functions, together with an EventBridge rule that determines which events are routed to the consumer.
+  why_used: A simple producer/consumer example for Amazon EventBridge. Questions? @jbesw.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-sdk
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: atmConsumer/handler.js,
+    atmProducer/events.js, atmProducer/handler.js, atmProducer/localTest.js'
+  setup_and_usage:
+  - 'Installation Instructions: 1. Create an AWS account if you do not already have one and login.'
+  - 'Installation Instructions: 1. Install Git and install the AWS Serverless Application Model CLI on your local
+    machine.'
+  - 'Installation Instructions: 1. Create a new directory, navigate to that directory in a terminal and enter https://github.com/aws-samples/amazon-eventbridge-producer-consumer-example.'
+  - 'Installation Instructions: 1. From the command line, run:'
+  - 'Installation Instructions: cd ./amazon-eventbridge-producer-consumer-example'
+  - 'Installation Instructions: Choose a stack name, select the desired AWS Region, and allow SAM to create roles
+    with the required permissions. Once you have run guided mode once, you can use sam deploy in future to use these
+    defaults.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-eventbridge-producer-consumer-example/blob/master/README.md
+  path: README.md
+  blob_sha: 560d3d4226aeddf60039695502348c46ee6e59e6
+  retrieved: true
+- type: manifest
+  path: atmProducer/package.json
+  blob_sha: 9b81bef3e16fadd989943b293e48e152ab052130
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 6406
+- type: Git tree
+  status: captured
+  sha: 105b6ea00d8bd2fd449ffc188d658adebc6fadc9
+  truncated: false
+- type: source_file
+  path: atmConsumer/handler.js
+  blob_sha: 784dade069b47ba16e7a4bdb0184a5fba1e2690a
+  retrieved: true
+- type: source_file
+  path: atmProducer/events.js
+  blob_sha: 8ae0cbfe97f1506ec80477c5c830c74ff62e1755
+  retrieved: true
+- type: source_file
+  path: atmProducer/handler.js
+  blob_sha: 94d3946168bd3d317db8ad1165ef49a1a2d0207c
+  retrieved: true
+- type: source_file
+  path: atmProducer/localTest.js
+  blob_sha: c5b334f417c8d318c6280dee6caff198601ccd40
+  retrieved: true

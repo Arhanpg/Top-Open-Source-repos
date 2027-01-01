@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:11:27+00:00'
+evidence_fingerprint: 463e8d4ae224e7a60dac1bbbaebb130b66bda2be0199fe50f52388dcbdeaa62f
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/llm-eval-kit
+  repository_id: 1063918596
+  url: https://github.com/aws/llm-eval-kit
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-14T01:53:42Z'
+  stars: 6
+  readme_url: https://github.com/aws/llm-eval-kit/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f030b53292c402cecc55487d296c94d488107908
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  source_files_inspected:
+  - src/llm_eval_kit/lambda_handler.py
+  - src/llm_eval_kit/model/models.py
+  - src/llm_eval_kit/processors/decorators.py
+  repository_tree:
+    status: captured
+    sha: 23d792781840e276c1b68be7974d8b7d92567a8c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A Python SDK for creating custom evaluation metrics for LLM model evaluation on Sagemaker Training Job
+    with built-in Pydantic validation. For the official integration with AWS Sagemaker training job, please view
+    in the Official AWS Sagemaker Documentation.
+  why_used: A Python SDK for creating custom evaluation metrics for LLM model evaluation on Sagemaker Training Job
+    with built-in Pydantic validation. For the official integration with AWS Sagemaker training job, please view
+    in the Official AWS Sagemaker Documentation.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - annotated-types
+    - iniconfig
+    - mypy
+    - mypy-extensions
+    - packaging
+    - pathspec
+    - pluggy
+    - pydantic
+    - pydantic-core
+    - pygments
+    - pytest
+    - typing-extensions
+    - typing-inspection
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/llm_eval_kit/__init__.py,
+    src/llm_eval_kit/lambda_handler.py, src/llm_eval_kit/model/models.py, src/llm_eval_kit/processors/decorators.py'
+  setup_and_usage:
+  - 'Installation: git clone https://github.com/aws/llm-eval-kit.git'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/llm-eval-kit/blob/main/README.md
+  path: README.md
+  blob_sha: f030b53292c402cecc55487d296c94d488107908
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: d34cbc71540570aeffd3c2dddbc9b4822f29a672
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 040d1231a2b352ed5d88be3cf02be9c1ea67256e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 37711
+- type: Git tree
+  status: captured
+  sha: 23d792781840e276c1b68be7974d8b7d92567a8c
+  truncated: false
+- type: source_file
+  path: src/llm_eval_kit/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/llm_eval_kit/lambda_handler.py
+  blob_sha: df301485f213cff17ffc5ba8243631dddb2ffba9
+  retrieved: true
+- type: source_file
+  path: src/llm_eval_kit/model/models.py
+  blob_sha: f5ef3cc5ee559a1e9cb31d76b6ed2e1f98bf8892
+  retrieved: true
+- type: source_file
+  path: src/llm_eval_kit/processors/decorators.py
+  blob_sha: d85acefe3bb57ce63604b80c9d7586189d227b23
+  retrieved: true

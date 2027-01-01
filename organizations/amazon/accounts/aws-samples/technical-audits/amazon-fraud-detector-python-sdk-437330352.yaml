@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:18:43+00:00'
+evidence_fingerprint: 473b66038336db07361b485dc5ef193b864a5d709828a07aaa80b8f1c36cc49d
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-fraud-detector-python-sdk
+  repository_id: 437330352
+  url: https://github.com/aws-samples/amazon-fraud-detector-python-sdk
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-02-25T18:55:05Z'
+  stars: 6
+  readme_url: https://github.com/aws-samples/amazon-fraud-detector-python-sdk/blob/main/README.md
+  readme_path: README.md
+  readme_sha: aee26bb08b0675ae48fcde85191e66a29152bd10
+  manifest_paths:
+  - pyproject.toml
+  - setup.py
+  source_files_inspected:
+  - frauddetector/frauddetector.py
+  - frauddetector/metrics.py
+  - frauddetector/profiler.py
+  repository_tree:
+    status: captured
+    sha: 2d0ea9ab66fb3c9c6a07a9c6d2eed83d0f6d5ed4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Amazon Fraud Detector Python SDK is an open-source library that allows data scientists and software
+    developers to easily build, train and deploy fraud detection models using Amazon Fraud Detector. The primary
+    function of this utility is to simplify using the *Amazon Fraud Detector* product in a Python environment.
+  why_used: The Amazon Fraud Detector Python SDK is an open-source library that allows data scientists and software
+    developers to easily build, train and deploy fraud detection models using Amazon Fraud Detector. The primary
+    function of this utility is to simplify using the *Amazon Fraud Detector* product in a Python environment.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: frauddetector/__init__.py,
+    frauddetector/frauddetector.py, frauddetector/metrics.py, frauddetector/profiler.py'
+  setup_and_usage:
+  - 'Installation: The Amazon Fraud Detector Python SDK is available on PyPI and can be installed with'
+  - 'Installation: pip install frauddetector'
+  - 'Installation: Alternatively, you can install from source by cloning this repository and running a pip install'
+  - 'Installation: command in the root directory of the repository:'
+  - 'Installation: git clone https://github.com/aws/amazon-fraud-detector-python-sdk.git'
+  - 'Installation: cd amazon-fraud-detector-python-sdk'
+  - 'Installation: **Supported Operating Systems**'
+  - 'Installation: The Amazon Fraud Detector Python SDK supports Unix/Linux and Mac.'
+  limitations:
+  - 'Security: See https://github.com/aws-samples/amazon-fraud-detector-python-sdk/blob/main/CONTRIBUTING.md#security-issue-notifications
+    for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-fraud-detector-python-sdk/blob/main/README.md
+  path: README.md
+  blob_sha: aee26bb08b0675ae48fcde85191e66a29152bd10
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 0842ee9db2a32bf15a25e20cc904832475ed12c8
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 4a6c6584bf03dc49c46ebc374633da192c86850f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 72554
+    Jupyter Notebook: 14700
+- type: Git tree
+  status: captured
+  sha: 2d0ea9ab66fb3c9c6a07a9c6d2eed83d0f6d5ed4
+  truncated: false
+- type: source_file
+  path: frauddetector/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: frauddetector/frauddetector.py
+  blob_sha: 1808de40a0566eb4497be04d02f5fc61e9a7889f
+  retrieved: true
+- type: source_file
+  path: frauddetector/metrics.py
+  blob_sha: da0c870c94dfd1af456e1ae5c2f9d2eb85aea3f9
+  retrieved: true
+- type: source_file
+  path: frauddetector/profiler.py
+  blob_sha: 4dd79bdb18c1c4b04e9aaca5b613e083d67676ab
+  retrieved: true

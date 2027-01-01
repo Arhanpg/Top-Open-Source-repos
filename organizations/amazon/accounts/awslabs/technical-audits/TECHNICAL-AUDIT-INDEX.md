@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-31T21:27:38+00:00
+Updated: 2027-01-01T10:25:50+00:00
 
 ## Status counts
 
-- evidence_only: 609
+- evidence_only: 631
 
 ## Repository dossiers
 
@@ -592,8 +592,30 @@ Updated: 2026-12-31T21:27:38+00:00
 | deeplearning-benchmark-74739201 | evidence_only | [deeplearning-benchmark-74739201.md](deeplearning-benchmark-74739201.md) | [deeplearning-benchmark-74739201.yaml](deeplearning-benchmark-74739201.yaml) |
 | deeplearning-cfn-82850296 | evidence_only | [deeplearning-cfn-82850296.md](deeplearning-cfn-82850296.md) | [deeplearning-cfn-82850296.yaml](deeplearning-cfn-82850296.yaml) |
 | deeplearning-emr-103973856 | evidence_only | [deeplearning-emr-103973856.md](deeplearning-emr-103973856.md) | [deeplearning-emr-103973856.yaml](deeplearning-emr-103973856.yaml) |
+| deequ-143925946 | evidence_only | [deequ-143925946.md](deequ-143925946.md) | [deequ-143925946.yaml](deequ-143925946.yaml) |
 | defectdetectionapplication-1025286809 | evidence_only | [defectdetectionapplication-1025286809.md](defectdetectionapplication-1025286809.md) | [defectdetectionapplication-1025286809.yaml](defectdetectionapplication-1025286809.yaml) |
+| deploying-embedding-model-on-sagemaker-endpoint-741319517 | evidence_only | [deploying-embedding-model-on-sagemaker-endpoint-741319517.md](deploying-embedding-model-on-sagemaker-endpoint-741319517.md) | [deploying-embedding-model-on-sagemaker-endpoint-741319517.yaml](deploying-embedding-model-on-sagemaker-endpoint-741319517.yaml) |
+| device-monitor-1076680000 | evidence_only | [device-monitor-1076680000.md](device-monitor-1076680000.md) | [device-monitor-1076680000.yaml](device-monitor-1076680000.yaml) |
+| devsecops-pre-commit-and-cicd-template-1145480660 | evidence_only | [devsecops-pre-commit-and-cicd-template-1145480660.md](devsecops-pre-commit-and-cicd-template-1145480660.md) | [devsecops-pre-commit-and-cicd-template-1145480660.yaml](devsecops-pre-commit-and-cicd-template-1145480660.yaml) |
+| dgl-ke-244506767 | evidence_only | [dgl-ke-244506767.md](dgl-ke-244506767.md) | [dgl-ke-244506767.yaml](dgl-ke-244506767.yaml) |
+| dgl-lifesci-258124207 | evidence_only | [dgl-lifesci-258124207.md](dgl-lifesci-258124207.md) | [dgl-lifesci-258124207.yaml](dgl-lifesci-258124207.yaml) |
+| diagnostic-collector-mysql-1447414133 | evidence_only | [diagnostic-collector-mysql-1447414133.md](diagnostic-collector-mysql-1447414133.md) | [diagnostic-collector-mysql-1447414133.yaml](diagnostic-collector-mysql-1447414133.yaml) |
+| diagnostic-robustness-text-to-sql-591037743 | evidence_only | [diagnostic-robustness-text-to-sql-591037743.md](diagnostic-robustness-text-to-sql-591037743.md) | [diagnostic-robustness-text-to-sql-591037743.yaml](diagnostic-robustness-text-to-sql-591037743.yaml) |
+| diagram-as-code-760955460 | evidence_only | [diagram-as-code-760955460.md](diagram-as-code-760955460.md) | [diagram-as-code-760955460.yaml](diagram-as-code-760955460.yaml) |
+| diagram-maker-291806291 | evidence_only | [diagram-maker-291806291.md](diagram-maker-291806291.md) | [diagram-maker-291806291.yaml](diagram-maker-291806291.yaml) |
+| diagram-maker-plugin-minimap-292922135 | evidence_only | [diagram-maker-plugin-minimap-292922135.md](diagram-maker-plugin-minimap-292922135.md) | [diagram-maker-plugin-minimap-292922135.yaml](diagram-maker-plugin-minimap-292922135.yaml) |
+| digital-user-engagement-events-database-258267483 | evidence_only | [digital-user-engagement-events-database-258267483.md](digital-user-engagement-events-database-258267483.md) | [digital-user-engagement-events-database-258267483.yaml](digital-user-engagement-events-database-258267483.yaml) |
+| disaster-recovery-for-aws-iot-353833067 | evidence_only | [disaster-recovery-for-aws-iot-353833067.md](disaster-recovery-for-aws-iot-353833067.md) | [disaster-recovery-for-aws-iot-353833067.yaml](disaster-recovery-for-aws-iot-353833067.yaml) |
+| disco-208317627 | evidence_only | [disco-208317627.md](disco-208317627.md) | [disco-208317627.yaml](disco-208317627.yaml) |
+| distill-cli-811561266 | evidence_only | [distill-cli-811561266.md](distill-cli-811561266.md) | [distill-cli-811561266.yaml](distill-cli-811561266.yaml) |
+| distributed-multi-agent-collaboration-935643679 | evidence_only | [distributed-multi-agent-collaboration-935643679.md](distributed-multi-agent-collaboration-935643679.md) | [distributed-multi-agent-collaboration-935643679.yaml](distributed-multi-agent-collaboration-935643679.yaml) |
+| do-agent-aws-1470968716 | evidence_only | [do-agent-aws-1470968716.md](do-agent-aws-1470968716.md) | [do-agent-aws-1470968716.yaml](do-agent-aws-1470968716.yaml) |
+| dotnet-nativeaot-labs-479555795 | evidence_only | [dotnet-nativeaot-labs-479555795.md](dotnet-nativeaot-labs-479555795.md) | [dotnet-nativeaot-labs-479555795.yaml](dotnet-nativeaot-labs-479555795.yaml) |
+| dqdl-687530539 | evidence_only | [dqdl-687530539.md](dqdl-687530539.md) | [dqdl-687530539.yaml](dqdl-687530539.yaml) |
 | drs-settings-tool-905286602 | evidence_only | [drs-settings-tool-905286602.md](drs-settings-tool-905286602.md) | [drs-settings-tool-905286602.yaml](drs-settings-tool-905286602.yaml) |
+| dsql-fallback-replicator-1498532802 | evidence_only | [dsql-fallback-replicator-1498532802.md](dsql-fallback-replicator-1498532802.md) | [dsql-fallback-replicator-1498532802.yaml](dsql-fallback-replicator-1498532802.yaml) |
+| dsql-migration-toolkit-1337772698 | evidence_only | [dsql-migration-toolkit-1337772698.md](dsql-migration-toolkit-1337772698.md) | [dsql-migration-toolkit-1337772698.yaml](dsql-migration-toolkit-1337772698.yaml) |
+| dti-protein-language-models-608399358 | evidence_only | [dti-protein-language-models-608399358.md](dti-protein-language-models-608399358.md) | [dti-protein-language-models-608399358.yaml](dti-protein-language-models-608399358.yaml) |
 | eventwinnower-1199870788 | evidence_only | [eventwinnower-1199870788.md](eventwinnower-1199870788.md) | [eventwinnower-1199870788.yaml](eventwinnower-1199870788.yaml) |
 | fastthaig2p-1332692074 | evidence_only | [fastthaig2p-1332692074.md](fastthaig2p-1332692074.md) | [fastthaig2p-1332692074.yaml](fastthaig2p-1332692074.yaml) |
 | git-llm-pick-1013131524 | evidence_only | [git-llm-pick-1013131524.md](git-llm-pick-1013131524.md) | [git-llm-pick-1013131524.yaml](git-llm-pick-1013131524.yaml) |

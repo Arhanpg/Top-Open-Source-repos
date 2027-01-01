@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:17:23+00:00'
+evidence_fingerprint: 19cc71fe9c9320dcc22ebd73e4b9f09294902fe0527feefb66de5639f3fb3aa7
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/model-hosting-container-standards
+  repository_id: 1080154621
+  url: https://github.com/aws/model-hosting-container-standards
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-10T20:44:06Z'
+  stars: 7
+  readme_url: https://github.com/aws/model-hosting-container-standards/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 078f48bfc38113a03a35fea24eeaa0dac8526d0f
+  manifest_paths:
+  - python/Makefile
+  - python/pyproject.toml
+  source_files_inspected:
+  - python/model_hosting_container_standards/__init__.py
+  - python/model_hosting_container_standards/common/__init__.py
+  - python/model_hosting_container_standards/common/custom_code_ref_resolver/__init__.py
+  - python/model_hosting_container_standards/common/custom_code_ref_resolver/file_loader.py
+  repository_tree:
+    status: captured
+    sha: 52770c3d1519b9b4ad79da4781e41afec86ddf36
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Python toolkit for standardized model hosting container implementations with Amazon SageMaker integration.
+  why_used: Python toolkit for standardized model hosting container implementations with Amazon SageMaker integration.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - fastapi
+    - httpx
+    - jmespath
+    - pydantic
+    - setuptools
+    - starlette
+    - supervisor
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: python/model_hosting_container_standards/__init__.py,
+    python/model_hosting_container_standards/common/__init__.py, python/model_hosting_container_standards/common/custom_code_ref_resolver/__init__.py,
+    python/model_hosting_container_standards/common/custom_code_ref_resolver/file_loader.py'
+  setup_and_usage:
+  - 'Quick Start: See the Python README for detailed usage instructions, examples, and development workflow.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/model-hosting-container-standards/blob/main/README.md
+  path: README.md
+  blob_sha: 078f48bfc38113a03a35fea24eeaa0dac8526d0f
+  retrieved: true
+- type: manifest
+  path: python/Makefile
+  blob_sha: b239e7405485f0b8e6b889edddef3346741fdd52
+  retrieved: true
+- type: manifest
+  path: python/pyproject.toml
+  blob_sha: 92d4dd9e11b5813c64dc45861e53d824dbecd47d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 913214
+    Makefile: 1166
+- type: Git tree
+  status: captured
+  sha: 52770c3d1519b9b4ad79da4781e41afec86ddf36
+  truncated: false
+- type: source_file
+  path: python/model_hosting_container_standards/__init__.py
+  blob_sha: 86db57e6d0349733f16725849013a0626163856c
+  retrieved: true
+- type: source_file
+  path: python/model_hosting_container_standards/common/__init__.py
+  blob_sha: 3b88957dc0f5f249d5121db6c6903b95f9d695e8
+  retrieved: true
+- type: source_file
+  path: python/model_hosting_container_standards/common/custom_code_ref_resolver/__init__.py
+  blob_sha: 421de9df5e4c4c2de206cfcdab2bc719125b6829
+  retrieved: true
+- type: source_file
+  path: python/model_hosting_container_standards/common/custom_code_ref_resolver/file_loader.py
+  blob_sha: b7c534525cba5523fe48937504336022aa4039a8
+  retrieved: true

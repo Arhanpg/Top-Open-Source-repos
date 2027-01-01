@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:17:31+00:00'
+evidence_fingerprint: e75a2ab715844650e4a0ac260b2ef4da127a4603fbc21be22bc555ee0237f082
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-fraud-detector-end-to-end
+  repository_id: 378249210
+  url: https://github.com/aws-samples/amazon-fraud-detector-end-to-end
+  description: Sample datasets and code for operationalizing Amazon Fraud Detector using SageMaker DataWrangler,
+    Feature Store, and Pipelines.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-12-01T00:04:58Z'
+  stars: 18
+  readme_url: https://github.com/aws-samples/amazon-fraud-detector-end-to-end/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f45f75bb35ee6eaabe258bca3149e1158ff8b200
+  manifest_paths:
+  - Dockerfile
+  source_files_inspected:
+  - data_profiler.py
+  - scripts/activate_afd.py
+  - scripts/create_dataset.py
+  - scripts/setup_detector.py
+  repository_tree:
+    status: captured
+    sha: 10716a922f1f8d2de5dcea9335062214c16e6b3f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon Fraud Detector is a fully managed service that makes it easy to identify potentially fraudulent
+    online activities such as online payment fraud and the creation of fake accounts. This repository contains a
+    collection of example Jupyter notebooks that interact with the Amazon Fraud Detector APIs and makes use of Amazon
+    SageMaker Data Wrangler, Amazon Sagemaker Feature Store, and Amazon SageMaker Pipelines to-
+  why_used: Sample datasets and code for operationalizing Amazon Fraud Detector using SageMaker DataWrangler, Feature
+    Store, and Pipelines.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: data_profiler.py,
+    scripts/activate_afd.py, scripts/create_dataset.py, scripts/setup_detector.py'
+  setup_and_usage:
+  - 'Getting Started: In order to be able to execute all the Jupyter Notebooks in this sample, we will first need
+    to create a SageMaker Studio domain. The CloudFormation template to create the SageMaker Studio domain and all
+    the related resources, such as IAM Roles, S3 Bucket etc. is included under the /dist directory. Follow the steps
+    below to create the CloudFormation'
+  - 'Getting Started: > :warning: Your AWS account **must have a default VPC** for this CloudFormation template
+    to work.'
+  - 'Getting Started: > Your AWS account may also incur some nominal charges for SageMaker Studio domain. Amazon
+    SageMaker is free to try as part of AWS Free Tier. For pricing details of SageMaker Studio refer the Amazon
+    SageMaker pricing page. Your AWS account may will also incur Amazon Fraud Detector charges. Amazon Fraud Detector
+    is free to use for the first 2 months'
+  - 'Getting Started: * Navigate to AWS Console'
+  - 'Getting Started: * Search for CloudFormation in the "Services" search bar'
+  - 'Getting Started: * Once in the CloudFormation console, click on the "Create Stack" button (use the "With new
+    resources option")'
+  - 'Getting Started: * In the "Create Stack" wizard, chose "Template is ready", then select "Upload a template
+    file"'
+  - 'Getting Started: * Upload the provided yaml file, click "Next"'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-fraud-detector-end-to-end/blob/main/README.md
+  path: README.md
+  blob_sha: f45f75bb35ee6eaabe258bca3149e1158ff8b200
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 47655959684ff084b1d153406b883a2a9ebe9f34
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 240146
+    Python: 27216
+    Dockerfile: 139
+- type: Git tree
+  status: captured
+  sha: 10716a922f1f8d2de5dcea9335062214c16e6b3f
+  truncated: false
+- type: source_file
+  path: data_profiler.py
+  blob_sha: 84ff016f502b5cfdcebcedce8e94bebbfbe5e163
+  retrieved: true
+- type: source_file
+  path: scripts/activate_afd.py
+  blob_sha: 3487f8fb1142c21c9c3b67dc737ac38121d05199
+  retrieved: true
+- type: source_file
+  path: scripts/create_dataset.py
+  blob_sha: 113b8b800c4708b6f9d4027646d332fbae92df7c
+  retrieved: true
+- type: source_file
+  path: scripts/setup_detector.py
+  blob_sha: 98814ce2d921f1d0ff717c6e72c1d0ede4b8d22d
+  retrieved: true

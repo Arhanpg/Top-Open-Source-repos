@@ -1,0 +1,73 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:24:27+00:00'
+evidence_fingerprint: 16f9879d6bbdd33ab0d55405073e5eedcaf6dfd5f479df70fb9803eb51b15f24
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/endpoints-grpcrest-python
+  repository_id: 127254556
+  url: https://github.com/GoogleCloudPlatform/endpoints-grpcrest-python
+  description: Exposing gRPC services as REST APIs using Cloud Endpoints
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-05-17T10:15:40Z'
+  stars: 3
+  readme_url: null
+  readme_path: null
+  readme_sha: null
+  manifest_paths:
+  - Dockerfile
+  source_files_inspected:
+  - guestbook.py
+  repository_tree:
+    status: captured
+    sha: 92b921f806c90c37afccd64596172bab4f2f23d7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Exposing gRPC services as REST APIs using Cloud Endpoints
+  why_used: Exposing gRPC services as REST APIs using Cloud Endpoints
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: guestbook.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: low
+evidence_sources:
+- type: README
+  url: null
+  path: null
+  blob_sha: null
+  retrieved: false
+- type: manifest
+  path: Dockerfile
+  blob_sha: 010f7b785114a6696c4c1d68104789ebee0ec147
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 3600
+- type: Git tree
+  status: captured
+  sha: 92b921f806c90c37afccd64596172bab4f2f23d7
+  truncated: false
+- type: source_file
+  path: guestbook.py
+  blob_sha: 93cf969240854fbaa2d82c67d0b87d30d78d37bd
+  retrieved: true

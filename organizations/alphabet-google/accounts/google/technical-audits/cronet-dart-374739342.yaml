@@ -1,0 +1,144 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:25:28+00:00'
+evidence_fingerprint: 6d7991eddf33eb24d34f72d47ddbfe5387076ce1db889c5d2bd69c76d73950bb
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/cronet.dart
+  repository_id: 374739342
+  url: https://github.com/google/cronet.dart
+  description: This package binds to Cronet's native API to expose them in Dart.
+  default_branch: main
+  license_spdx: BSD-3-Clause
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-08-04T02:14:52Z'
+  stars: 120
+  readme_url: https://github.com/google/cronet.dart/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3a482db5debed253039922287e9f93b10b129ed1
+  manifest_paths:
+  - android/build.gradle
+  - linux/CMakeLists.txt
+  - src/CMakeLists.txt
+  - windows/CMakeLists.txt
+  - third_party/cronet_sample/CMakeLists.txt
+  - example/flutter/android/build.gradle
+  source_files_inspected:
+  - benchmark/test_servers/flask/app.py
+  - example/flutter/windows/runner/main.cpp
+  - android/src/main/kotlin/dev/google/cronet/CronetPlugin.kt
+  - example/flutter/android/app/src/main/kotlin/dev/google/cronet_example/MainActivity.kt
+  repository_tree:
+    status: captured
+    sha: a0acc2cae62b3fb7ea94d236f01184444b40fd3e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ⚠️ This project has been superseeded by https://pub.dev/packages/cronet_http.
+  why_used: This package binds to Cronet's native API to expose them in Dart.
+  core_features: []
+  technology_stack:
+    languages:
+    - Dart
+    - C++
+    - CMake
+    - C
+    - Python
+    - Ruby
+    - Kotlin
+    - HTML
+    - Objective-C
+    - Objective-C++
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: benchmark/test_servers/flask/app.py,
+    example/flutter/windows/runner/main.cpp, android/src/main/kotlin/dev/google/cronet/CronetPlugin.kt, example/flutter/android/app/src/main/kotlin/dev/google/cronet_example/MainActivity.kt'
+  setup_and_usage:
+  - 'Usage: 1. Add package as a dependency in your pubspec.yaml.'
+  - 'Usage: 2. Run this from the root of your project.'
+  - 'Usage: flutter pub run cronet:setup # Downloads the cronet binaries.'
+  - 'Usage: We need to use flutter pub even if we want to use it with Dart CLI. See for further details.'
+  - 'Usage: **Note for Android:** Remember to Add the following permissions in AndroidManifest.xml file.'
+  - 'Usage: Optionally, enable cleartext traffic by adding android:usesCleartextTraffic="true" to AndroidManifest.xml
+    file.'
+  - 'Usage: import ''package:cronet/cronet.dart'';'
+  - 'Usage: **Note:** Internet connection is required to download cronet binaries.'
+  limitations:
+  - 'Supported Platforms: Currently, Mobile and Desktop Platforms (Linux, Windows and MacOS \* ) are supported.'
+  - 'Supported Platforms: \* MacOS is supported in Dart CLI platform only. Flutter compatible version coming soon.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/cronet.dart/blob/main/README.md
+  path: README.md
+  blob_sha: 3a482db5debed253039922287e9f93b10b129ed1
+  retrieved: true
+- type: manifest
+  path: android/build.gradle
+  blob_sha: e3bdcc1a3959f3e91a8da6b37a3f88a3d1bcc0b5
+  retrieved: true
+- type: manifest
+  path: linux/CMakeLists.txt
+  blob_sha: 852294ad4353b40a2e0e1e71e59b23371d027c05
+  retrieved: true
+- type: manifest
+  path: src/CMakeLists.txt
+  blob_sha: cf2eb25c925143b6324566c8182830d9742f216d
+  retrieved: true
+- type: manifest
+  path: windows/CMakeLists.txt
+  blob_sha: 7bc570a9f3b12aba7857aa8553fc2a4e4081a959
+  retrieved: true
+- type: manifest
+  path: third_party/cronet_sample/CMakeLists.txt
+  blob_sha: 1c99002140aa9610582e4a3b481f769d132c2006
+  retrieved: true
+- type: manifest
+  path: example/flutter/android/build.gradle
+  blob_sha: c505a8635265e70591a0ef5546d84e1ce44b91ad
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Dart: 117752
+    C++: 46110
+    CMake: 18445
+    C: 8105
+    Python: 3713
+    Ruby: 2775
+    Kotlin: 1701
+    HTML: 1244
+    Objective-C: 835
+    Objective-C++: 756
+- type: Git tree
+  status: captured
+  sha: a0acc2cae62b3fb7ea94d236f01184444b40fd3e
+  truncated: false
+- type: source_file
+  path: benchmark/test_servers/flask/app.py
+  blob_sha: 25f3f6615f1bede415dcc06f31538940fc2070b3
+  retrieved: true
+- type: source_file
+  path: example/flutter/windows/runner/main.cpp
+  blob_sha: d7975a1fbe3c3f745fbf13dc5d83622067a0b32f
+  retrieved: true
+- type: source_file
+  path: android/src/main/kotlin/dev/google/cronet/CronetPlugin.kt
+  blob_sha: 7f46e44b1f05b2beb7e9f6a91e3301156cd5e271
+  retrieved: true
+- type: source_file
+  path: example/flutter/android/app/src/main/kotlin/dev/google/cronet_example/MainActivity.kt
+  blob_sha: e50b8b7981742a127f513abee02652e6a180b9c2
+  retrieved: true

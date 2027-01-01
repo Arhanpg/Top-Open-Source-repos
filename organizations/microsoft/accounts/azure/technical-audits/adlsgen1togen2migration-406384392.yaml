@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:16:35+00:00'
+evidence_fingerprint: e34cfe4130a17692793f1b34ad0ae1f25e13e1b8b2fa82e541160a6571e724eb
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/adlsgen1togen2migration
+  repository_id: 406384392
+  url: https://github.com/Azure/adlsgen1togen2migration
+  description: ADLS Gen1 to Gen2 Migration Guidance Repo
+  default_branch: main
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-11-09T13:52:16Z'
+  stars: 6
+  readme_url: https://github.com/Azure/adlsgen1togen2migration/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6e3a2fd55b2c6d9b534ffdeddb1f0e22c2b02253
+  manifest_paths: []
+  source_files_inspected:
+  - 3-Migrate/Incremental/Application/IncrementSampleLoad.py
+  - 3-Migrate/Incremental/Application/MountConfiguration.py
+  - 3-Migrate/Lift and Shift/Application/IncrementSampleLoad.py
+  - 3-Migrate/Lift and Shift/Application/MountConfiguration.py
+  repository_tree:
+    status: captured
+    sha: c22482372d8048a33d7eb08870482af8cf9bb609
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Azure Data Lake Storage (ADLS) Gen 1 is being replaced by Gen 2. The end of life for Gen 1 is Feb 2024
+    (Retirement Announcement. We are running a Program with the Customer Support Unit (CSU), FastTrack for Azure
+    Team and Azure Storage Product Group to ensure our customer base can successfully migrate from ADLS Gen 1 to
+    ADLS Gen 2 in the timeframe noted above. This readiness github repo is meant to serve as insight into the options
+    for migrating, as well as how to complete a migration as efficiently and accurately as possible.
+  why_used: ADLS Gen1 to Gen2 Migration Guidance Repo
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: 3-Migrate/Incremental/Application/IncrementSampleLoad.py,
+    3-Migrate/Incremental/Application/MountConfiguration.py, 3-Migrate/Lift and Shift/Application/IncrementSampleLoad.py,
+    3-Migrate/Lift and Shift/Application/MountConfiguration.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/adlsgen1togen2migration/blob/main/README.md
+  path: README.md
+  blob_sha: 6e3a2fd55b2c6d9b534ffdeddb1f0e22c2b02253
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 95414
+    Python: 10230
+- type: Git tree
+  status: captured
+  sha: c22482372d8048a33d7eb08870482af8cf9bb609
+  truncated: false
+- type: source_file
+  path: 3-Migrate/Incremental/Application/IncrementSampleLoad.py
+  blob_sha: 49c05ad6185791a8bf642680deaa465f0312a80c
+  retrieved: true
+- type: source_file
+  path: 3-Migrate/Incremental/Application/MountConfiguration.py
+  blob_sha: 8faecace6fad514bf7523550683f02dd7ddd8359
+  retrieved: true
+- type: source_file
+  path: 3-Migrate/Lift and Shift/Application/IncrementSampleLoad.py
+  blob_sha: 49c05ad6185791a8bf642680deaa465f0312a80c
+  retrieved: true
+- type: source_file
+  path: 3-Migrate/Lift and Shift/Application/MountConfiguration.py
+  blob_sha: 8faecace6fad514bf7523550683f02dd7ddd8359
+  retrieved: true

@@ -1,0 +1,139 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:05:12+00:00'
+evidence_fingerprint: 52419f29b726c1b6b324a7e9781c498f532894d4e27fad44b61ae9c61e4e820e
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/cpu_features
+  repository_id: 119692633
+  url: https://github.com/google/cpu_features
+  description: A cross platform C99 library to get cpu features at runtime.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-20T12:46:59Z'
+  stars: 2620
+  readme_url: https://github.com/google/cpu_features/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ddaa53592fe7cb0b2334a4178dbc93b16a6d5959
+  manifest_paths:
+  - CMakeLists.txt
+  - ndk_compat/CMakeLists.txt
+  - test/CMakeLists.txt
+  - .github/workflows/Dockerfile
+  - bazel/ci/Makefile
+  - cmake/ci/Makefile
+  source_files_inspected:
+  - cmake/ci/sample/main.cpp
+  - src/filesystem.c
+  - src/hwcaps.c
+  - src/hwcaps_freebsd_or_openbsd.c
+  repository_tree:
+    status: captured
+    sha: c2a0da8a79096ecf5416b9d015c420e0c46772a9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A cross-platform C library to retrieve CPU features (such as available instructions) at runtime.
+  why_used: A cross platform C99 library to get cpu features at runtime.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - CMake
+    - Shell
+    - Makefile
+    - Starlark
+    - Zig
+    - D
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmake/ci/sample/main.cpp,
+    src/filesystem.c, src/hwcaps.c, src/hwcaps_freebsd_or_openbsd.c'
+  setup_and_usage:
+  - 'Quickstart: - Run list_cpu_features'
+  - 'Quickstart: cmake -S. -Bbuild -DBUILD_TESTING=OFF -DCMAKE_BUILD_TYPE=Release'
+  - 'Quickstart: cmake --build build --config Release -j'
+  - 'Quickstart: ./build/list_cpu_features --json'
+  - 'Quickstart: _Note_: Use --target ALL_BUILD on the second line for Visual Studio and XCode.'
+  - 'Quickstart: cmake -S. -Bbuild -DBUILD_TESTING=ON -DCMAKE_BUILD_TYPE=Debug'
+  - 'Quickstart: cmake --build build --config Debug -j'
+  - 'Quickstart: cmake --build build --config Debug --target test'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/cpu_features/blob/main/README.md
+  path: README.md
+  blob_sha: ddaa53592fe7cb0b2334a4178dbc93b16a6d5959
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: a5d86eeaa6b3ae9b9e7f66ff6f0f0ad2e640f3ee
+  retrieved: true
+- type: manifest
+  path: ndk_compat/CMakeLists.txt
+  blob_sha: 37b386639992d794d356b637e262b235b264037f
+  retrieved: true
+- type: manifest
+  path: test/CMakeLists.txt
+  blob_sha: 3e8db269db8c159dd16cca1faa0ca24434020c52
+  retrieved: true
+- type: manifest
+  path: .github/workflows/Dockerfile
+  blob_sha: 28371cb5b043adca6ec6abac897c23d0e653ee56
+  retrieved: true
+- type: manifest
+  path: bazel/ci/Makefile
+  blob_sha: 1967213b4f8e259796b673ba3069372266ce45e6
+  retrieved: true
+- type: manifest
+  path: cmake/ci/Makefile
+  blob_sha: 966226fcb2196ede423f885f2d4a647249c01dae
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 271823
+    C: 180258
+    CMake: 20656
+    Shell: 19222
+    Makefile: 12565
+    Starlark: 11778
+    Zig: 8889
+    D: 5555
+    Dockerfile: 3046
+- type: Git tree
+  status: captured
+  sha: c2a0da8a79096ecf5416b9d015c420e0c46772a9
+  truncated: false
+- type: source_file
+  path: cmake/ci/sample/main.cpp
+  blob_sha: 45ec651b800815e67f6b9af5b75a57fb76cd949b
+  retrieved: true
+- type: source_file
+  path: src/filesystem.c
+  blob_sha: 46c99066922c8eee41b2ac80e8ae654b270d4636
+  retrieved: true
+- type: source_file
+  path: src/hwcaps.c
+  blob_sha: 39caae1cfb330abd6aae3fee9cbb24b99796ea92
+  retrieved: true
+- type: source_file
+  path: src/hwcaps_freebsd_or_openbsd.c
+  blob_sha: e44cc255ee305abfcdaa04dda5f6d20d5aa85b69
+  retrieved: true

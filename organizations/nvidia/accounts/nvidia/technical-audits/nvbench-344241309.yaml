@@ -1,0 +1,131 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:21:48+00:00'
+evidence_fingerprint: edf07cc3bf5cc6c3c2ee62842d77d1dfba8fc14cb1a4f74cbc2cd4510175d7fe
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nvbench
+  repository_id: 344241309
+  url: https://github.com/NVIDIA/nvbench
+  description: CUDA Kernel Benchmarking Library
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T20:26:26Z'
+  stars: 963
+  readme_url: https://github.com/NVIDIA/nvbench/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 70ca04d1eb21339517e3cda360a0b34cff0753e1
+  manifest_paths:
+  - CMakeLists.txt
+  - pyproject.toml
+  - requirements.txt
+  - examples/CMakeLists.txt
+  - exec/CMakeLists.txt
+  - nvbench/CMakeLists.txt
+  source_files_inspected:
+  - python/src/py_nvbench.cpp
+  - .devcontainer/docker-entrypoint.sh
+  - .devcontainer/launch.sh
+  - .devcontainer/make_devcontainers.sh
+  repository_tree:
+    status: captured
+    sha: 2bb66cb6330e0051dcc085402e9f43e5b1d66d90
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project is a work-in-progress. Everything is subject to change.
+  why_used: CUDA Kernel Benchmarking Library
+  core_features: []
+  technology_stack:
+    languages:
+    - Cuda
+    - Python
+    - C++
+    - CMake
+    - Shell
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies:
+    - matplotlib
+    - numpy
+    - pandas
+    - seaborn
+    - tabulate
+    build_and_package_tools:
+    - CMake configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: python/src/py_nvbench.cpp,
+    .devcontainer/docker-entrypoint.sh, .devcontainer/launch.sh, .devcontainer/make_devcontainers.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nvbench/blob/main/README.md
+  path: README.md
+  blob_sha: 70ca04d1eb21339517e3cda360a0b34cff0753e1
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: c0afe74cb7deb9e3f9613d95b03a49eebaca451a
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 51c3cb46b94a1dd434557cf177a20a9842cf1304
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: d5c094036ea130d55a8237501c28b09dbf3e6641
+  retrieved: true
+- type: manifest
+  path: examples/CMakeLists.txt
+  blob_sha: 2abe3c7d0585d0adc2acc6a2105b793f7d704c6b
+  retrieved: true
+- type: manifest
+  path: exec/CMakeLists.txt
+  blob_sha: 7a9e88ec3809c8db8feb4cd067ac4992f5db32e6
+  retrieved: true
+- type: manifest
+  path: nvbench/CMakeLists.txt
+  blob_sha: eec4a152539ab5b1ec37718161323672f4d20653
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Cuda: 773225
+    Python: 636400
+    C++: 190746
+    CMake: 82530
+    Shell: 70482
+    PowerShell: 22453
+- type: Git tree
+  status: captured
+  sha: 2bb66cb6330e0051dcc085402e9f43e5b1d66d90
+  truncated: false
+- type: source_file
+  path: python/src/py_nvbench.cpp
+  blob_sha: 5d138b15b07c11183ba90fe5ed02fedd58848c5a
+  retrieved: true
+- type: source_file
+  path: .devcontainer/docker-entrypoint.sh
+  blob_sha: 0fd94876b18a6b5dfe21cd9ca822825301b4709b
+  retrieved: true
+- type: source_file
+  path: .devcontainer/launch.sh
+  blob_sha: dab634044c912fa27f1d8cb55b51c68b09cdbc83
+  retrieved: true
+- type: source_file
+  path: .devcontainer/make_devcontainers.sh
+  blob_sha: 17295f5c216aabd99bd0c09575a6679e8d803a77
+  retrieved: true

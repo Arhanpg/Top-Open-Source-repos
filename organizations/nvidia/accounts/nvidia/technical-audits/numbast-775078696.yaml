@@ -1,0 +1,139 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:01:28+00:00'
+evidence_fingerprint: 130eb30dc20fd51deb41394572fbbbebdb748af74adfeb10242d42fa71f3e323
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/numbast
+  repository_id: 775078696
+  url: https://github.com/NVIDIA/numbast
+  description: Numbast is a tool to build an automated pipeline that converts CUDA APIs into Numba bindings.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T22:03:20Z'
+  stars: 65
+  readme_url: https://github.com/NVIDIA/numbast/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ec8bd072f1337d8f54c7a713abfdb6541bca6c9e
+  manifest_paths:
+  - pyproject.toml
+  - ast_canopy/CMakeLists.txt
+  - ast_canopy/pyproject.toml
+  - docs/Makefile
+  - numbast/pyproject.toml
+  - numbast_extensions/pyproject.toml
+  source_files_inspected:
+  - numbast/src/numbast/__main__.py
+  - numbast/src/numbast/cli.py
+  - ast_canopy/cpp/src/ast_canopy.cpp
+  - ast_canopy/cpp/src/class_template.cpp
+  repository_tree:
+    status: captured
+    sha: 410e67a04db1895c3924961320cf08ffed9f7881
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: An automated pipeline to parse CUDA C++ headers and generate Numba-compatible Python bindings.
+  why_used: Numbast is a tool to build an automated pipeline that converts CUDA APIs into Numba bindings.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C
+    - C++
+    - Cuda
+    - Shell
+    - LLVM TableGen
+    - CMake
+    - Jinja
+    - Go Template
+    frameworks_and_libraries: []
+    dependencies:
+    - ast_canopy
+    - click
+    - cuda-pathfinder
+    - jinja2
+    - numba-cuda
+    - numbast
+    - numpy
+    - pyyaml
+    build_and_package_tools:
+    - CMake configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: numbast/src/numbast/__main__.py,
+    numbast/src/numbast/cli.py, ast_canopy/cpp/src/ast_canopy.cpp, ast_canopy/cpp/src/class_template.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/numbast/blob/main/README.md
+  path: README.md
+  blob_sha: ec8bd072f1337d8f54c7a713abfdb6541bca6c9e
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: f6933601cfdf6357dd2d04ee794aba2838f017be
+  retrieved: true
+- type: manifest
+  path: ast_canopy/CMakeLists.txt
+  blob_sha: 25e974e40cda66319f23ae92f211a06dbc84135c
+  retrieved: true
+- type: manifest
+  path: ast_canopy/pyproject.toml
+  blob_sha: 509824d4aeb13857d04a66363acf87c14ad7b88d
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 918a6dc80bf0e37f8856f6405a73fc75f495a0db
+  retrieved: true
+- type: manifest
+  path: numbast/pyproject.toml
+  blob_sha: 3a70c993654f1748192e6697bef03ebf7ed9e711
+  retrieved: true
+- type: manifest
+  path: numbast_extensions/pyproject.toml
+  blob_sha: 841754830b18e64bbda12a8ab3888315f7ea6f20
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1446281
+    C: 1186023
+    C++: 104026
+    Cuda: 77256
+    Shell: 22040
+    LLVM TableGen: 8936
+    CMake: 8820
+    Jinja: 7308
+    Go Template: 138
+- type: Git tree
+  status: captured
+  sha: 410e67a04db1895c3924961320cf08ffed9f7881
+  truncated: false
+- type: source_file
+  path: numbast/src/numbast/__main__.py
+  blob_sha: 343821bef1526a2816bc697bd77b669328de36d2
+  retrieved: true
+- type: source_file
+  path: numbast/src/numbast/cli.py
+  blob_sha: c54db20cfd09f4f2dc22bf6416ff2c46c9e40348
+  retrieved: true
+- type: source_file
+  path: ast_canopy/cpp/src/ast_canopy.cpp
+  blob_sha: f893b6c1684e753195ef52eae7c7e4db6d1e3ce4
+  retrieved: true
+- type: source_file
+  path: ast_canopy/cpp/src/class_template.cpp
+  blob_sha: e9978c3c2330b2a99249521791ccfa08adf27af3
+  retrieved: true

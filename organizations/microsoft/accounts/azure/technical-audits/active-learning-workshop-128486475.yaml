@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:13:03+00:00'
+evidence_fingerprint: becc70f0eaa215de3219cfce795f54e52bd4ac4b79ad2d421a6eaebc541027cf
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/active-learning-workshop
+  repository_id: 128486475
+  url: https://github.com/Azure/active-learning-workshop
+  description: Active Learning Workshop Materials
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-03-15T15:54:47Z'
+  stars: 121
+  readme_url: https://github.com/Azure/active-learning-workshop/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 83de14e08fbba8fa2ce46c1c9fdd38fd229e8627
+  manifest_paths: []
+  source_files_inspected:
+  - deployment/fit_and_store_model.py
+  - deployment/fit_and_store_pipeline.py
+  - deployment/pipeline_parts.py
+  - featurize_images/featurize_images.py
+  repository_tree:
+    status: captured
+    sha: a38f1332f139f5a2c7f3df20669343de02b84d7c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Provision an Ubuntu Linux Data Science Virtual Machine; the size "Standard_DS12_v2" works well (**Note:
+    at the start of the tutorial, credentials for pre-provisioned VMs will be handed out)**: https://azuremarketplace.microsoft.com/en-us/marketplace/apps/microsoft-ads.linux-data-science-vm-ubuntu'
+  why_used: Active Learning Workshop Materials
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - HTML
+    - JavaScript
+    - R
+    - Python
+    - CSS
+    - PowerShell
+    - Shell
+    - Rebol
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: deployment/fit_and_store_model.py,
+    deployment/fit_and_store_pipeline.py, deployment/pipeline_parts.py, featurize_images/featurize_images.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/active-learning-workshop/blob/master/README.md
+  path: README.md
+  blob_sha: 83de14e08fbba8fa2ce46c1c9fdd38fd229e8627
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 1137471
+    HTML: 494438
+    JavaScript: 59174
+    R: 34931
+    Python: 30579
+    CSS: 8511
+    PowerShell: 5214
+    Shell: 749
+    Rebol: 104
+- type: Git tree
+  status: captured
+  sha: a38f1332f139f5a2c7f3df20669343de02b84d7c
+  truncated: false
+- type: source_file
+  path: deployment/fit_and_store_model.py
+  blob_sha: 509e4066e4632c36a052cf84215a566580618f05
+  retrieved: true
+- type: source_file
+  path: deployment/fit_and_store_pipeline.py
+  blob_sha: e2fc1f115eb9a8a9066514bff5a4515cbc8f5d3d
+  retrieved: true
+- type: source_file
+  path: deployment/pipeline_parts.py
+  blob_sha: 99976ef49c67eb573c0e5fb7d17af72dc3fccb62
+  retrieved: true
+- type: source_file
+  path: featurize_images/featurize_images.py
+  blob_sha: 76570cc76d4fd6409fc7e9d63be775b39a1c1cf1
+  retrieved: true

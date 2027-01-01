@@ -1,0 +1,144 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:23:56+00:00'
+evidence_fingerprint: 43f06f8bb7e664d23925dc66aa892e3742ce2a8be11db6d26b72c02d61d2e9b5
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/CAVEAT
+  repository_id: 1264481347
+  url: https://github.com/microsoft/CAVEAT
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T03:21:49Z'
+  stars: 4
+  readme_url: https://github.com/microsoft/CAVEAT/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1458a65ca1ea0277d4d6036998049ce7dc183178
+  manifest_paths:
+  - pyproject.toml
+  - caveat/envs/caveat_grocery/server/frontend/package.json
+  - caveat/envs/caveat_shop/server/frontend/package.json
+  - caveat/envs/caveat_stay/server/frontend/package.json
+  source_files_inspected:
+  - caveat/envs/caveat_craft/server/backend/app.py
+  - caveat/envs/caveat_food/server/backend/app.py
+  - caveat/envs/caveat_grocery/server/backend/app.py
+  - caveat/envs/caveat_kicks/server/backend/app.py
+  repository_tree:
+    status: captured
+    sha: 6c904c85f191124a3c9a54a2140836f43f079c28
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: CAVEAT evaluates whether a web agent follows a user's stated preferences and ultimately makes an optimal
+    selection. It ships nine high-fidelity local environments, two benchmark tiers, the BrowserUse baseline, and
+    CAVEAT-Harness.
+  why_used: CAVEAT evaluates whether a web agent follows a user's stated preferences and ultimately makes an optimal
+    selection. It ships nine high-fidelity local environments, two benchmark tiers, the BrowserUse baseline, and
+    CAVEAT-Harness.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Python
+    - HTML
+    - TypeScript
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/react'
+    - '@types/react-dom'
+    - '@vitejs/plugin-react'
+    - autoprefixer
+    - date-fns
+    - fastapi
+    - lucide-react
+    - openai
+    - passlib
+    - pillow
+    - playwright
+    - postcss
+    - python-jose
+    - python-multipart
+    - pyyaml
+    - react
+    - react-dom
+    - react-icons
+    - react-router-dom
+    - requests
+    - sqlmodel
+    - tailwindcss
+    - typescript
+    - uvicorn
+    - vite
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: caveat/envs/caveat_craft/server/backend/app.py,
+    caveat/envs/caveat_food/server/backend/app.py, caveat/envs/caveat_grocery/server/backend/app.py, caveat/envs/caveat_kicks/server/backend/app.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security and privacy: Report security vulnerabilities using SECURITY.md, not a public'
+  - 'Security and privacy: issue. See PRIVACY.md for data collection and telemetry'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/CAVEAT/blob/main/README.md
+  path: README.md
+  blob_sha: 1458a65ca1ea0277d4d6036998049ce7dc183178
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: e671195fd9151b982b7b6321df642a55cd68fbd8
+  retrieved: true
+- type: manifest
+  path: caveat/envs/caveat_grocery/server/frontend/package.json
+  blob_sha: 2d67fd7bfb73432381d6a59ac4b3b3ddde657302
+  retrieved: true
+- type: manifest
+  path: caveat/envs/caveat_shop/server/frontend/package.json
+  blob_sha: 371b633c0d82a35314266cd69fd5ce9360fb7dda
+  retrieved: true
+- type: manifest
+  path: caveat/envs/caveat_stay/server/frontend/package.json
+  blob_sha: abddd6acc24fae1dabf929f7087c42f624b71d67
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 2039784
+    Python: 1844523
+    HTML: 1104024
+    TypeScript: 777915
+    CSS: 108885
+- type: Git tree
+  status: captured
+  sha: 6c904c85f191124a3c9a54a2140836f43f079c28
+  truncated: false
+- type: source_file
+  path: caveat/envs/caveat_craft/server/backend/app.py
+  blob_sha: 05db2da3740179ac6c70cba86faf35326e266cf4
+  retrieved: true
+- type: source_file
+  path: caveat/envs/caveat_food/server/backend/app.py
+  blob_sha: 8d18c7bd0177954fce318876889e0a43ce9aca47
+  retrieved: true
+- type: source_file
+  path: caveat/envs/caveat_grocery/server/backend/app.py
+  blob_sha: 143d8e2116c88834e0613b6a591b1b776193d566
+  retrieved: true
+- type: source_file
+  path: caveat/envs/caveat_kicks/server/backend/app.py
+  blob_sha: 49e668a1701d4595a31b47cdfa6dbb81ce4cc970
+  retrieved: true

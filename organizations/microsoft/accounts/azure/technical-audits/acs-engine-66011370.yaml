@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:04:39+00:00'
+evidence_fingerprint: 43d32cb80c851787e8073d23b03356677b7a2a5b0ff762b0116dc17d6a1b8dee
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/acs-engine
+  repository_id: 66011370
+  url: https://github.com/Azure/acs-engine
+  description: 'WE HAVE MOVED: Please join us at Azure/aks-engine!'
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-03-22T11:31:11Z'
+  stars: 1016
+  readme_url: https://github.com/Azure/acs-engine/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 532d01afedc3f66da3652a6d4e49417de802e695
+  manifest_paths:
+  - Dockerfile
+  - Makefile
+  - .prowci/Makefile
+  - windows/Dockerfile
+  source_files_inspected:
+  - main.go
+  - cmd/cmd_suite_test.go
+  - cmd/dcos-upgrade.go
+  - cmd/dcos-upgrade_test.go
+  repository_tree:
+    status: captured
+    sha: 8d0cdd0bd3f4d94e0c2974a8033176591f8dbbd1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This codebase has been deprecated in favor of aks-engine, the natural evolution from acs-engine:'
+  why_used: 'WE HAVE MOVED: Please join us at Azure/aks-engine!'
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Perl 6
+    - Shell
+    - PowerShell
+    - Perl
+    - Groovy
+    - Makefile
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.go, cmd/cmd_suite_test.go,
+    cmd/dcos-upgrade.go, cmd/dcos-upgrade_test.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/acs-engine/blob/master/README.md
+  path: README.md
+  blob_sha: 532d01afedc3f66da3652a6d4e49417de802e695
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: ad00cb90f5ad51c326e33a5a43350d1d5b2a1b36
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 3ef6e46b9c3694cdd05d1c6cc12d86cf91c76247
+  retrieved: true
+- type: manifest
+  path: .prowci/Makefile
+  blob_sha: f777b6f15bb93e21f7315e683ea50e4f4573e25a
+  retrieved: true
+- type: manifest
+  path: windows/Dockerfile
+  blob_sha: b80c40fde95558c2e3974f8cde28509b18612fa8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 2020509
+    Perl 6: 349727
+    Shell: 193843
+    PowerShell: 83639
+    Perl: 68823
+    Groovy: 24761
+    Makefile: 7425
+    Python: 4993
+    Dockerfile: 2201
+- type: Git tree
+  status: captured
+  sha: 8d0cdd0bd3f4d94e0c2974a8033176591f8dbbd1
+  truncated: false
+- type: source_file
+  path: main.go
+  blob_sha: d555e101c0a80b3df04509034682e843f8e7a2c9
+  retrieved: true
+- type: source_file
+  path: cmd/cmd_suite_test.go
+  blob_sha: aee462aeaa5f7c55ca9d63a0513cfca4173a20a4
+  retrieved: true
+- type: source_file
+  path: cmd/dcos-upgrade.go
+  blob_sha: f8ecf6b65ec6cd703f232d55a75fa53be69ebb71
+  retrieved: true
+- type: source_file
+  path: cmd/dcos-upgrade_test.go
+  blob_sha: 610ee8d6d5742b401446e2f7434b2f90390ac24b
+  retrieved: true

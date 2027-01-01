@@ -1,0 +1,156 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:22:11+00:00'
+evidence_fingerprint: fbc8bb9ca55f410d8408a62861bd7ba21c2fe37e7c15a53778e0acc3205fd45b
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/neptune-gremlin-client
+  repository_id: 629940286
+  url: https://github.com/aws/neptune-gremlin-client
+  description: A Java Gremlin client for Amazon Neptune that allows you to change the endpoints used by the client
+    as it is running.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T17:40:35Z'
+  stars: 6
+  readme_url: https://github.com/aws/neptune-gremlin-client/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7a24f3adeed3badc3be42c1ac1078d20bf55d39e
+  manifest_paths:
+  - pom.xml
+  - gremlin-client-demo/pom.xml
+  - gremlin-client/pom.xml
+  - neptune-endpoints-info-lambda/pom.xml
+  source_files_inspected:
+  - gremlin-client-demo/src/main/java/software/amazon/lambda/NeptuneGremlinClientExampleLambda.java
+  - gremlin-client-demo/src/main/java/software/amazon/neptune/ApplicationRunner.java
+  - gremlin-client-demo/src/main/java/software/amazon/neptune/ContinuousReadDemo.java
+  - gremlin-client-demo/src/main/java/software/amazon/neptune/CustomSelectorsDemo.java
+  repository_tree:
+    status: captured
+    sha: b36bf9b839969559b218f934f94161973166377d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A Java Gremlin client for Amazon Neptune that allows you to change the endpoints used by the client as
+    it is running. Includes an endpoint refresh agent that can get cluster topology details, and update the client
+    on a periodic basis. You can supply your own custom endpoint selectors to configure the client for a subset
+    of instances in your cluster based on tags, instance types, instance IDs, Availability Zones, etc.
+  why_used: A Java Gremlin client for Amazon Neptune that allows you to change the endpoints used by the client
+    as it is running.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - airline
+    - amazon-neptune-sigv4-signer
+    - aws-core
+    - aws-lambda-java-core
+    - central-publishing-maven-plugin
+    - git-commit-id-maven-plugin
+    - gremlin-client
+    - gremlin-client-demo
+    - gremlin-driver
+    - jackson-databind
+    - junit-jupiter
+    - lambda
+    - maven-assembly-plugin
+    - maven-clean-plugin
+    - maven-compiler-plugin
+    - maven-dependency-plugin
+    - maven-deploy-plugin
+    - maven-gpg-plugin
+    - maven-install-plugin
+    - maven-jar-plugin
+    - maven-javadoc-plugin
+    - maven-resources-plugin
+    - maven-shade-plugin
+    - maven-site-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - mockito-core
+    - neptune
+    - neptune-endpoints-info-lambda
+    - neptune-gremlin-client
+    - neptunedata
+    - retry4j
+    - sdk-core
+    - slf4j-simple
+    - utils
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: gremlin-client-demo/src/main/java/software/amazon/lambda/NeptuneGremlinClientExampleLambda.java,
+    gremlin-client-demo/src/main/java/software/amazon/neptune/ApplicationRunner.java, gremlin-client-demo/src/main/java/software/amazon/neptune/ContinuousReadDemo.java,
+    gremlin-client-demo/src/main/java/software/amazon/neptune/CustomSelectorsDemo.java'
+  setup_and_usage: []
+  limitations:
+  - 'Apache TinkerPop compatibility: The major version of the Neptune Gremlin Client tracks the Apache TinkerPop
+    gremlin-driver minor version it is built against:'
+  - 'Apache TinkerPop compatibility: | Neptune Gremlin Client | Apache TinkerPop gremlin-driver |'
+  - 'Apache TinkerPop compatibility: These lines are maintained on separate branches: 4.x-dev (4.x / TinkerPop 3.7.x)
+    and main (5.x / TinkerPop 3.8.x). Choose the client major version whose TinkerPop line matches your application''s
+    gremlin-driver version.'
+  - 'Limitations: The solution presented here uses a fixed set of target groups, one per database instance endpoint.
+    If your database cluster topology changes, you may need to remove some of those target groups and add others.
+    If you don''t keep the target groups up-to-date with the cluster topology, topology changes that trigger a refresh
+    of the connection pools and'
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/neptune-gremlin-client/blob/main/README.md
+  path: README.md
+  blob_sha: 7a24f3adeed3badc3be42c1ac1078d20bf55d39e
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 2451b5326c803c3fc6e5948cb09afdc8a68356a0
+  retrieved: true
+- type: manifest
+  path: gremlin-client-demo/pom.xml
+  blob_sha: 24606b5c2020a2bfbc5f9ac1b23105b23222478e
+  retrieved: true
+- type: manifest
+  path: gremlin-client/pom.xml
+  blob_sha: a68321fccef93121a0d14ef3f434142103b8ce4f
+  retrieved: true
+- type: manifest
+  path: neptune-endpoints-info-lambda/pom.xml
+  blob_sha: 6bd8c483de48a9865827ed923096e1583a3fbd74
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 421784
+- type: Git tree
+  status: captured
+  sha: b36bf9b839969559b218f934f94161973166377d
+  truncated: false
+- type: source_file
+  path: gremlin-client-demo/src/main/java/software/amazon/lambda/NeptuneGremlinClientExampleLambda.java
+  blob_sha: 5e11c2be73b1829f8bdb07ee9f52aaedd3c2fd1b
+  retrieved: true
+- type: source_file
+  path: gremlin-client-demo/src/main/java/software/amazon/neptune/ApplicationRunner.java
+  blob_sha: cbf860b8bc69f4d41d3e7e17d85548429d969968
+  retrieved: true
+- type: source_file
+  path: gremlin-client-demo/src/main/java/software/amazon/neptune/ContinuousReadDemo.java
+  blob_sha: 6aac75d1962d30bfcd2ff9f4e7058b74e967a291
+  retrieved: true
+- type: source_file
+  path: gremlin-client-demo/src/main/java/software/amazon/neptune/CustomSelectorsDemo.java
+  blob_sha: d33fd3dc1ad9d3c7091a40d498435ccdd0106a79
+  retrieved: true

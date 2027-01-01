@@ -1,0 +1,135 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:09:51+00:00'
+evidence_fingerprint: 32dde3d94ab68b737664764a9cdab87a6a8e17b6dfd24b9164b065b64c4f9744
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nv-sflow
+  repository_id: 1171268919
+  url: https://github.com/NVIDIA/nv-sflow
+  description: 'A declarative workflow orchestrator for massive GPU clusters of any kind, including slurm, K8S and
+    docker. Topology-aware node and GPU placement, multi-node replicas and sweeps, readiness/failure probes, and
+    batch submission — so one descriptor drives hundreds of GPUs instead of a pile of hand-written bash. '
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-26T02:53:12Z'
+  stars: 49
+  readme_url: https://github.com/NVIDIA/nv-sflow/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 36c2dc7a914ffaf2785944dccc0c16707e984253
+  manifest_paths:
+  - pyproject.toml
+  - docs-site/package.json
+  source_files_inspected:
+  - docs-site/src/pages/index.js
+  - src/sflow/__main__.py
+  - docs-site/src/clientModules/frameEscape.client.js
+  - docs-site/src/clientModules/hashScroll.client.js
+  repository_tree:
+    status: captured
+    sha: 708f2787906fe8623a4bb13d0da965e6074d82e2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Using an AI coding agent?** Paste this into Claude Code, Codex, Cursor or any other coding agent.
+    It installs sflow, checks that it runs, and installs the sflow skills for that agent:'
+  why_used: A declarative workflow orchestrator for massive GPU clusters of any kind, including slurm, K8S and docker.
+    Topology-aware node and GPU placement, multi-node replicas and sweeps, readiness/failure probes, and batch submission
+    — so one descriptor drives hundreds of GPUs instead of a pile of hand-written bash.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    - Shell
+    - JavaScript
+    - CSS
+    - MDX
+    frameworks_and_libraries: []
+    dependencies:
+    - '@cmfcmf/docusaurus-search-local'
+    - '@docusaurus/core'
+    - '@docusaurus/plugin-client-redirects'
+    - '@docusaurus/preset-classic'
+    - '@docusaurus/theme-mermaid'
+    - '@mdx-js/react'
+    - jinja2
+    - js-yaml
+    - mermaid-py
+    - parse
+    - pydantic
+    - pyyaml
+    - react
+    - react-dom
+    - rich
+    - textual
+    - typer
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: docs-site/src/pages/index.js,
+    src/sflow/__main__.py, docs-site/src/clientModules/frameEscape.client.js, docs-site/src/clientModules/hashScroll.client.js'
+  setup_and_usage:
+  - 'Quickstart: Validate the workflow engine locally (no Slurm required):'
+  - 'Quickstart: sflow run --file examples/local_hello_world.yaml --tui'
+  - 'Quickstart: description: "who to greet"'
+  - 'Quickstart: - echo "Hello ${WHO}"'
+  - 'Quickstart: Run a modular multi-file workflow on Slurm:'
+  - 'Quickstart: -f slurm_config.yaml -f common_workflow.yaml \'
+  - 'Quickstart: -f sglang/prefill.yaml -f sglang/decode.yaml -f benchmark_aiperf.yaml \'
+  - 'Quickstart: --missable-tasks agg_server --tui'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nv-sflow/blob/main/README.md
+  path: README.md
+  blob_sha: 36c2dc7a914ffaf2785944dccc0c16707e984253
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 526512870329d6c77627ec6fc08060fa9bc5b891
+  retrieved: true
+- type: manifest
+  path: docs-site/package.json
+  blob_sha: bf64a38e1aebbe1d7408a77e12a345caa70e018e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 4867913
+    HTML: 433105
+    Shell: 300674
+    JavaScript: 149591
+    CSS: 11710
+    MDX: 8978
+- type: Git tree
+  status: captured
+  sha: 708f2787906fe8623a4bb13d0da965e6074d82e2
+  truncated: false
+- type: source_file
+  path: docs-site/src/pages/index.js
+  blob_sha: 6453d0da29338bf28abed72b31396af90ce7e97a
+  retrieved: true
+- type: source_file
+  path: src/sflow/__main__.py
+  blob_sha: 1c77cfc1ffa2be31d78c3d27d34e06d0abb4c37c
+  retrieved: true
+- type: source_file
+  path: docs-site/src/clientModules/frameEscape.client.js
+  blob_sha: 5dcd2f808844da7e9af9ae830b4c76fb993950af
+  retrieved: true
+- type: source_file
+  path: docs-site/src/clientModules/hashScroll.client.js
+  blob_sha: 6f0fd1bf8ee800f69806f0e24312e9694b95732b
+  retrieved: true

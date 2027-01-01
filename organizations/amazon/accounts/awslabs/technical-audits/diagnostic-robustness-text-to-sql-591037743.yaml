@@ -1,0 +1,76 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:08:06+00:00'
+evidence_fingerprint: c662bc44e571f3149143359919d17eb3c8f03b56dad6b5db0dd96844a940fb25
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/diagnostic-robustness-text-to-sql
+  repository_id: 591037743
+  url: https://github.com/awslabs/diagnostic-robustness-text-to-sql
+  description: 'Data for paper "Dr.Spider: A Diagnostic Evaluation Benchmark towards Text-to-SQL Robustness"'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-05-03T20:35:05Z'
+  stars: 35
+  readme_url: https://github.com/awslabs/diagnostic-robustness-text-to-sql/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 54f00f8fa3bf031c4c2905690534fab92b5a6e57
+  manifest_paths: []
+  source_files_inspected:
+  - copy_pre_perturbation_predictions.py
+  - data_preprocess.py
+  repository_tree:
+    status: captured
+    sha: f941ee44b4e5c65a138d2e1b82eb2c7d67b99599
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repo contains a diagnostic evaluation benchmark toward the robustness of text-to-SQL models, which
+    contains 17 perturbation test sets to measure the robustness of models from different angles. It is released
+    along with our ICLR 2023 paper: Dr.Spider: A Diagnostic Evaluation Benchmark towards Text-to-SQL Robustness.
+    The details can be found in our paper.'
+  why_used: 'Data for paper "Dr.Spider: A Diagnostic Evaluation Benchmark towards Text-to-SQL Robustness"'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: copy_pre_perturbation_predictions.py,
+    data_preprocess.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/diagnostic-robustness-text-to-sql/blob/main/README.md
+  path: README.md
+  blob_sha: 54f00f8fa3bf031c4c2905690534fab92b5a6e57
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 2806
+- type: Git tree
+  status: captured
+  sha: f941ee44b4e5c65a138d2e1b82eb2c7d67b99599
+  truncated: false
+- type: source_file
+  path: copy_pre_perturbation_predictions.py
+  blob_sha: 59c8354a7f26f46f8877c633efd51a49a37f209e
+  retrieved: true
+- type: source_file
+  path: data_preprocess.py
+  blob_sha: 2f924093988f93783ddcbdbe716cc17ec55d7f30
+  retrieved: true

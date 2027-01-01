@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:08:55+00:00'
+evidence_fingerprint: d8b49e6a26c122eb4620a72bb906551e479830c3e53e6c74a7713e20edf61801
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/earthengine-bigquery-automation-demo
+  repository_id: 543339367
+  url: https://github.com/GoogleCloudPlatform/earthengine-bigquery-automation-demo
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-09-30T16:54:37Z'
+  stars: 15
+  readme_url: https://github.com/GoogleCloudPlatform/earthengine-bigquery-automation-demo/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 60f29de540745ea3f08a9e35d510b95b80431286
+  manifest_paths:
+  - src/bq_export/requirements.txt
+  - src/ee_upload/requirements.txt
+  source_files_inspected:
+  - src/bq_export/main.py
+  - src/ee_upload/main.py
+  - ee_advanceAnalytics.js
+  - ee_app.js
+  repository_tree:
+    status: captured
+    sha: b5032f9fd1c037a5894b3057c252f9f73d53a649
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Sign up with the project owner/admin email account
+  why_used: Sign up with the project owner/admin email account
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HCL
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - datetime
+    - earthengine-api
+    - google-cloud
+    - google-cloud-bigquery
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/bq_export/main.py,
+    src/ee_upload/main.py, ee_advanceAnalytics.js, ee_app.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/earthengine-bigquery-automation-demo/blob/main/README.md
+  path: README.md
+  blob_sha: 60f29de540745ea3f08a9e35d510b95b80431286
+  retrieved: true
+- type: manifest
+  path: src/bq_export/requirements.txt
+  blob_sha: a38b50f9b0507c5420bc7887b32f8e762db0e747
+  retrieved: true
+- type: manifest
+  path: src/ee_upload/requirements.txt
+  blob_sha: 4ff2219e5a7b75908b8f0978becdd5f0758c228d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 14538
+    HCL: 14235
+    Python: 3288
+    Shell: 736
+- type: Git tree
+  status: captured
+  sha: b5032f9fd1c037a5894b3057c252f9f73d53a649
+  truncated: false
+- type: source_file
+  path: src/bq_export/main.py
+  blob_sha: ec5ef71f9402228d1a396e0f6ea25db5d2b417a7
+  retrieved: true
+- type: source_file
+  path: src/ee_upload/main.py
+  blob_sha: d3623ca2f425985952236fc48ffec3cb810aa529
+  retrieved: true
+- type: source_file
+  path: ee_advanceAnalytics.js
+  blob_sha: 9d49afdab9424fa322c0906c7d17d3bc05517f8e
+  retrieved: true
+- type: source_file
+  path: ee_app.js
+  blob_sha: 6ac2be9105d051ce79bece4feda3be30d561ca60
+  retrieved: true

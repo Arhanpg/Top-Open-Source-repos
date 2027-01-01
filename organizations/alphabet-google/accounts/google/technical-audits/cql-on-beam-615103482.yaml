@@ -1,0 +1,132 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:08:47+00:00'
+evidence_fingerprint: 8aea752315bc153ca67aab73a245ac34c5ecd8d9dcff1295eab0b43a50aa33c9
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/cql-on-beam
+  repository_id: 615103482
+  url: https://github.com/google/cql-on-beam
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-08T14:54:29Z'
+  stars: 12
+  readme_url: https://github.com/google/cql-on-beam/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e44f24f90534dc4135584d36b7486dc8734bc08b
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/google/fhir/cql/beam/CachingModelResolver.java
+  - src/main/java/com/google/fhir/cql/beam/EvaluateCql.java
+  - src/main/java/com/google/fhir/cql/beam/EvaluateCqlForContextFn.java
+  - src/main/java/com/google/fhir/cql/beam/FileLoader.java
+  repository_tree:
+    status: captured
+    sha: c762e46d111266ce9d00c181e9d6e4355327d78e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project contains code to evaluate CQL (Clinical Quality Language) over large datasets by leveraging
+    Apache Beam.
+  why_used: This project contains code to evaluate CQL (Clinical Quality Language) over large datasets by leveraging
+    Apache Beam.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - avro
+    - beam-runners-direct-java
+    - beam-runners-google-cloud-dataflow-java
+    - beam-runners-portability-java
+    - beam-sdks-java-core
+    - beam-sdks-java-extensions-avro
+    - beam-sdks-java-io-google-cloud-platform
+    - cql-beam
+    - cql-to-elm
+    - engine
+    - engine-fhir
+    - engine-jackson
+    - error_prone_core
+    - evaluator
+    - evaluator.fhir
+    - exec-maven-plugin
+    - google-cloud-bigquery
+    - google-cloud-nio
+    - gson
+    - guava
+    - guava-testlib
+    - hapi-fhir-structures-r4
+    - junit
+    - libraries-bom
+    - maven-compiler-plugin
+    - maven-jar-plugin
+    - maven-shade-plugin
+    - maven-surefire-plugin
+    - model-jackson
+    - plexus-compiler-javac-errorprone
+    - surefire-junit47
+    - truth
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/google/fhir/cql/beam/CachingModelResolver.java,
+    src/main/java/com/google/fhir/cql/beam/EvaluateCql.java, src/main/java/com/google/fhir/cql/beam/EvaluateCqlForContextFn.java,
+    src/main/java/com/google/fhir/cql/beam/FileLoader.java'
+  setup_and_usage:
+  - 'Getting started: To get the pipeline up and running you will need:'
+  - 'Getting started: - A collection of R4 FHIR stored as NDJSON (new-line deliminted JSON). Sources'
+  - 'Getting started: - The output of a bulk-data export operation as defined in the'
+  - 'Getting started: [Bulk Data Access IG].'
+  - 'Getting started: - The output of invoking [fhirStores.export] on a Google Cloud'
+  - 'Getting started: Healthcare API''s FHIR store. See also [Exporting FHIR resources].'
+  - 'Getting started: - Generated synthetic data from [Synthea].'
+  - 'Getting started: - The pipeline also supports reading FHIR data directly from BigQuery.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/cql-on-beam/blob/main/README.md
+  path: README.md
+  blob_sha: e44f24f90534dc4135584d36b7486dc8734bc08b
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: fc7c250a9b8f41d25348e700dd226e8d30b23c1f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 148531
+- type: Git tree
+  status: captured
+  sha: c762e46d111266ce9d00c181e9d6e4355327d78e
+  truncated: false
+- type: source_file
+  path: src/main/java/com/google/fhir/cql/beam/CachingModelResolver.java
+  blob_sha: 1b928b95d4aa47738d6a098f3b4a32fda204947c
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/fhir/cql/beam/EvaluateCql.java
+  blob_sha: 27ba2d8526ef76d5b8bac9cd30e950f6f236cbbb
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/fhir/cql/beam/EvaluateCqlForContextFn.java
+  blob_sha: 62ad7aa04ba90e519abd8705a9df0695616392b3
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/fhir/cql/beam/FileLoader.java
+  blob_sha: c1b0d4afb18d6c9971c9de6cc964c06c1ad133ac
+  retrieved: true

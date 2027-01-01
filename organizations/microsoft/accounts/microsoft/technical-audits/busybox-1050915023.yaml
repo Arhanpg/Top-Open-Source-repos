@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:15:31+00:00'
+evidence_fingerprint: 0e46b1fe9f567c1d57126fd46661726b29455562ea3a94ac3550e600961e21b4
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BusyBox
+  repository_id: 1050915023
+  url: https://github.com/microsoft/BusyBox
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-21T01:05:05Z'
+  stars: 24
+  readme_url: https://github.com/microsoft/BusyBox/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 231f1886f5c187be740495f80b4eb1563249b939
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - devices/build_all.sh
+  - devices/include/alive_beacon.h
+  - devices/pi_sw/mqtt_bridge.py
+  - devices/pi_sw/test_aggregation.py
+  repository_tree:
+    status: captured
+    sha: c97ce1d0771c986dce1d78e62dfbf27737fdff02
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: BusyBox is a physical 3D-printable device for benchmarking affordance generalization in robot foundation
+    models.
+  why_used: BusyBox is a physical 3D-printable device for benchmarking affordance generalization in robot foundation
+    models.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - C++
+    - C
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - paho-mqtt
+    - pyserial
+    - pyyaml
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: devices/build_all.sh,
+    devices/include/alive_beacon.h, devices/pi_sw/mqtt_bridge.py, devices/pi_sw/test_aggregation.py'
+  setup_and_usage:
+  - 'Quick Start: pip install -r requirements.txt'
+  - 'Quick Start: python robots/aloha/record_busybox_episodes.py'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BusyBox/blob/main/README.md
+  path: README.md
+  blob_sha: 231f1886f5c187be740495f80b4eb1563249b939
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: f58050788b961c06347ccb75e50709ca3d555bca
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 258857
+    Python: 158624
+    C++: 28533
+    C: 2162
+    Shell: 1730
+- type: Git tree
+  status: captured
+  sha: c97ce1d0771c986dce1d78e62dfbf27737fdff02
+  truncated: false
+- type: source_file
+  path: devices/build_all.sh
+  blob_sha: 217923dacc6aef4c8345a9e93e38e80139ba4b5c
+  retrieved: true
+- type: source_file
+  path: devices/include/alive_beacon.h
+  blob_sha: 794c10fc2073f057e467fe305de9aeb5c7120372
+  retrieved: true
+- type: source_file
+  path: devices/pi_sw/mqtt_bridge.py
+  blob_sha: 2e894e13e1b71e7678351382c47a8456e4d36d6a
+  retrieved: true
+- type: source_file
+  path: devices/pi_sw/test_aggregation.py
+  blob_sha: bcfe03a3848c9f88dd02e21a2a3edf56dfb9019a
+  retrieved: true

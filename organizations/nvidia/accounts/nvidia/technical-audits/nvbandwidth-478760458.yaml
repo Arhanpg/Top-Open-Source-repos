@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:20:35+00:00'
+evidence_fingerprint: ac8edff56da3c3ca38421faa678247b6a3c5db58ab24365c3115b6150f60b8b5
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nvbandwidth
+  repository_id: 478760458
+  url: https://github.com/NVIDIA/nvbandwidth
+  description: A tool for bandwidth measurements on NVIDIA GPUs.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-03T04:35:30Z'
+  stars: 824
+  readme_url: https://github.com/NVIDIA/nvbandwidth/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8b3b5442d58dbb071f39fe3730cf543d6895aad7
+  manifest_paths:
+  - CMakeLists.txt
+  source_files_inspected:
+  - common.h
+  - cuda_version_check.cpp
+  - cuda_version_check.h
+  - debian_install.sh
+  repository_tree:
+    status: captured
+    sha: 8ae940c7c0a5c531670457f6c2d936be282be913
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A tool for bandwidth measurements on NVIDIA GPUs.
+  why_used: A tool for bandwidth measurements on NVIDIA GPUs.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Cuda
+    - CMake
+    - C
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: common.h, cuda_version_check.cpp,
+    cuda_version_check.h, debian_install.sh'
+  setup_and_usage:
+  - 'Usage:: Usage: nvbandwidth [options]'
+  - 'Usage:: A tool for bandwidth measurements on NVIDIA GPUs.'
+  - 'Usage:: -h, --help shows help message and exits'
+  - 'Usage:: --version Print nvbandwidth release version and exit'
+  - 'Usage:: -b, --bufferSize SIZE Memcpy buffer size in MiB [default: 512]'
+  - 'Usage:: -l, --list List available testcases'
+  - 'Usage:: -t, --testcase TEST Testcase(s) to run (by name or index)'
+  - 'Usage:: -p, --testcasePrefixes PREFIX Testcase(s) to run (by prefix)'
+  limitations:
+  - '1. Invalid latency measurements on confidential computing platforms: On platforms with NVIDIA Confidential
+    Computing enabled in a mode which uses bounce buffers for CPU GPU communication, the latency measurements reported
+    by nvbandwidth'
+  - '1. Invalid latency measurements on confidential computing platforms: may be negative or otherwise invalid since
+    cudaEventElapsedTime is unreliable in these modes.'
+  - '1. Invalid latency measurements on confidential computing platforms: This will be addressed with a future CUDA
+    driver update.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nvbandwidth/blob/main/README.md
+  path: README.md
+  blob_sha: 8b3b5442d58dbb071f39fe3730cf543d6895aad7
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 5db67e36cd1714e3d3d355f35a139158bb37b162
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 783862
+    Cuda: 138850
+    CMake: 14247
+    C: 1080
+    Shell: 354
+- type: Git tree
+  status: captured
+  sha: 8ae940c7c0a5c531670457f6c2d936be282be913
+  truncated: false
+- type: source_file
+  path: common.h
+  blob_sha: 66109b9cd90e1b382ae259ccb13d35f9325f8a4b
+  retrieved: true
+- type: source_file
+  path: cuda_version_check.cpp
+  blob_sha: 76876767fc2e00cb85f704a916f370d12becd50a
+  retrieved: true
+- type: source_file
+  path: cuda_version_check.h
+  blob_sha: 3d5e6729c744151c4079b2aedc8ace4440bafd0c
+  retrieved: true
+- type: source_file
+  path: debian_install.sh
+  blob_sha: 9e63d40237075076e65f87482d2558eb90cdc984
+  retrieved: true

@@ -1,0 +1,162 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:15:00+00:00'
+evidence_fingerprint: 6d76b278cbeb5355831cf9d6c42cee918b0be2236a03f068e8dc0178d0083f1a
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/mcp-proxy-for-aws
+  repository_id: 1063391017
+  url: https://github.com/aws/mcp-proxy-for-aws
+  description: AWS MCP Proxy Server
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-24T11:28:18Z'
+  stars: 383
+  readme_url: https://github.com/aws/mcp-proxy-for-aws/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 48ba4cbc669cd139ca32fc9f362f339e3492f87d
+  manifest_paths:
+  - Dockerfile
+  - pyproject.toml
+  - packages/proxy/pyproject.toml
+  - examples/mcp-client/agent-framework/pyproject.toml
+  - examples/mcp-client/langchain/pyproject.toml
+  - examples/mcp-client/llamaindex/pyproject.toml
+  source_files_inspected:
+  - mcp_proxy_for_aws/cli.py
+  - mcp_proxy_for_aws/server.py
+  - docker-healthcheck.sh
+  - mcp_proxy_for_aws/__init__.py
+  repository_tree:
+    status: captured
+    sha: 7462c586c84a16158f342bc762634d4220d0c70f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'The **MCP Proxy for AWS** package provides two ways to connect AI applications to MCP servers on AWS:'
+  why_used: AWS MCP Proxy Server
+  core_features:
+  - name: Connect MCP clients like Claude Desktop or Kiro CLI to MCP servers on AWS with IAM credentials
+    description: Connect MCP clients like Claude Desktop or Kiro CLI to MCP servers on AWS with IAM credentials
+    evidence:
+    - README.md#Which Feature Should I Use?
+  - name: Add MCP servers on AWS to your AI assistant's configuration
+    description: Add MCP servers on AWS to your AI assistant's configuration
+    evidence:
+    - README.md#Which Feature Should I Use?
+  - name: Use a command-line tool that runs as a bridge between your MCP client and AWS
+    description: Use a command-line tool that runs as a bridge between your MCP client and AWS
+    evidence:
+    - README.md#Which Feature Should I Use?
+  - name: Build AI agents programmatically using popular frameworks like LangChain, Strands Agents, or LlamaIndex
+    description: Build AI agents programmatically using popular frameworks like LangChain, Strands Agents, or LlamaIndex
+    evidence:
+    - README.md#Which Feature Should I Use?
+  - name: Integrate AWS IAM-secured MCP servers directly into your Python applications
+    description: Integrate AWS IAM-secured MCP servers directly into your Python applications
+    evidence:
+    - README.md#Which Feature Should I Use?
+  - name: Have fine-grained control over the MCP session lifecycle in your code
+    description: Have fine-grained control over the MCP session lifecycle in your code
+    evidence:
+    - README.md#Which Feature Should I Use?
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - agent-framework
+    - boto3
+    - botocore
+    - fastmcp
+    - httpx2
+    - langchain
+    - langchain-aws
+    - langchain-mcp-adapters
+    - llama-index
+    - llama-index-llms-openai
+    - llama-index-tools-mcp
+    - mcp-proxy-for-aws
+    - python-dotenv
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: mcp_proxy_for_aws/cli.py,
+    mcp_proxy_for_aws/server.py, docker-healthcheck.sh, mcp_proxy_for_aws/__init__.py'
+  setup_and_usage:
+  - 'Installation: For programmatic/library use, install **mcp-proxy-for-aws** — the distribution with loose, co-resolvable
+    dependency ranges. (For CLI/uvx use, install mcp-proxy-for-aws-cli instead, which pins the whole dependency
+    tree — see MCP Proxy.)'
+  - 'Installation: The client library is included when you install the package:'
+  - 'Installation: pip install mcp-proxy-for-aws'
+  - 'Installation: git clone https://github.com/aws/mcp-proxy-for-aws.git'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/mcp-proxy-for-aws/blob/main/README.md
+  path: README.md
+  blob_sha: 48ba4cbc669cd139ca32fc9f362f339e3492f87d
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: b79c58bdd56eef4f0ebc57b18cc677a20a03ad3a
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 1fc7adc42ac5d3d0264e0d5049ff854bcc53209e
+  retrieved: true
+- type: manifest
+  path: packages/proxy/pyproject.toml
+  blob_sha: 0f915a194ec08de9ed3989d34562f25ce9b1cc25
+  retrieved: true
+- type: manifest
+  path: examples/mcp-client/agent-framework/pyproject.toml
+  blob_sha: 0b632a384eaab38fac2ad9795504dd4f0eb57210
+  retrieved: true
+- type: manifest
+  path: examples/mcp-client/langchain/pyproject.toml
+  blob_sha: a6a5e7584584af12813fbd8d3129eaec5c16389e
+  retrieved: true
+- type: manifest
+  path: examples/mcp-client/llamaindex/pyproject.toml
+  blob_sha: f7e925705c1acc3a7189f57b6e7b65b72a71f16d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 450633
+    Shell: 3888
+    Dockerfile: 1598
+- type: Git tree
+  status: captured
+  sha: 7462c586c84a16158f342bc762634d4220d0c70f
+  truncated: false
+- type: source_file
+  path: mcp_proxy_for_aws/cli.py
+  blob_sha: 8fff26a2b3bbac71db9fc39ad14e4ac7af5ef10f
+  retrieved: true
+- type: source_file
+  path: mcp_proxy_for_aws/server.py
+  blob_sha: 26b7a70c0b236d5ddc5311a9da5d29eef1ba6aa9
+  retrieved: true
+- type: source_file
+  path: docker-healthcheck.sh
+  blob_sha: 44099b4181f4d4511c83fdf06bc10b52460f71f9
+  retrieved: true
+- type: source_file
+  path: mcp_proxy_for_aws/__init__.py
+  blob_sha: 7d42d23090873417276349e5cd64a2a5a55bfa09
+  retrieved: true

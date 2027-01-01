@@ -1,0 +1,119 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:11:51+00:00'
+evidence_fingerprint: 6451bdead4a080e40507da05ad59e6b8d77b4e7613632e160b33b31ab9aca024
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/activate-genai
+  repository_id: 701231130
+  url: https://github.com/Azure/activate-genai
+  description: Activate GenAI with Azure
+  default_branch: aihub
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-26T23:44:07Z'
+  stars: 23
+  readme_url: https://github.com/Azure/activate-genai/blob/aihub/README.md
+  readme_path: README.md
+  readme_sha: c2fcd19107ca4af51225e7b3f44edf3fd3875c6e
+  manifest_paths:
+  - .devcontainer/Dockerfile
+  - docs/go.mod
+  - docs/package.json
+  - scripts/Dockerfile
+  - scripts/requirements.txt
+  source_files_inspected:
+  - scripts/prepdocs.py
+  - scripts/prepdocs.sh
+  repository_tree:
+    status: captured
+    sha: cbf20d9ea7d43b64c27396ebb64a0f999210449b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This delivery guide will help you build a ChatGPT-like experiences over your Enterprise data using the
+    Retrieval Augmented Generation pattern.
+  why_used: Activate GenAI with Azure
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - autoprefixer
+    - azure-ai-formrecognizer
+    - azure-identity
+    - azure-search-documents
+    - azure-storage-blob
+    - github.com/FortAwesome/Font-Awesome
+    - github.com/google/docsy
+    - github.com/twbs/bootstrap
+    - hugo-extended
+    - openai
+    - postcss-cli
+    - pypdf
+    - tenacity
+    - tiktoken
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/prepdocs.py,
+    scripts/prepdocs.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/activate-genai/blob/aihub/README.md
+  path: README.md
+  blob_sha: c2fcd19107ca4af51225e7b3f44edf3fd3875c6e
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: badfe1e9f8d87dfc4dda0908bac8038dc1dbcc85
+  retrieved: true
+- type: manifest
+  path: docs/go.mod
+  blob_sha: ec0974f56141d86c7874475df72dfa1e595a0a31
+  retrieved: true
+- type: manifest
+  path: docs/package.json
+  blob_sha: 49c9e38bacd18467e6d95703f656dab4cfc5dcc6
+  retrieved: true
+- type: manifest
+  path: scripts/Dockerfile
+  blob_sha: 48ca9682e28b5e09beeba9ef10d4ecbb4fc62adc
+  retrieved: true
+- type: manifest
+  path: scripts/requirements.txt
+  blob_sha: 2d22cfc14859e3d15f059a848adbec2ae560bab1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 44090
+    Dockerfile: 931
+- type: Git tree
+  status: captured
+  sha: cbf20d9ea7d43b64c27396ebb64a0f999210449b
+  truncated: false
+- type: source_file
+  path: scripts/prepdocs.py
+  blob_sha: ad76beb12488a94890823642b2ba31e111d676d6
+  retrieved: true
+- type: source_file
+  path: scripts/prepdocs.sh
+  blob_sha: d937b0860f700d5cfb7124008f410a9593d14709
+  retrieved: true

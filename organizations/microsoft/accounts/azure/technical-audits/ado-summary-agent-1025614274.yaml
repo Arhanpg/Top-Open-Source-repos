@@ -1,0 +1,148 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:17:47+00:00'
+evidence_fingerprint: c33675db89d150172ac94979f9ae75cf92cc41407bdacfd0c08c9850f745b679
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/ado-summary-agent
+  repository_id: 1025614274
+  url: https://github.com/Azure/ado-summary-agent
+  description: null
+  default_branch: main
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-24T14:41:27Z'
+  stars: 0
+  readme_url: https://github.com/Azure/ado-summary-agent/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ec27ea9c5655676c2e9d6ae3596697b4e2118e31
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - src/main.py
+  - src/ado_client.py
+  - src/agent.py
+  repository_tree:
+    status: captured
+    sha: 098f15ac1e1317ce3111711085283229cdffe985
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: An intelligent Azure DevOps work item analysis system that generates deterministic, fact-based executive
+    summaries using AI with comprehensive 3-month history integration.
+  why_used: An intelligent Azure DevOps work item analysis system that generates deterministic, fact-based executive
+    summaries using AI with comprehensive 3-month history integration.
+  core_features:
+  - name: '**Air-Gapped AI**: Work item descriptions, comments, and sensitive project data processed entirely offline'
+    description: '**Air-Gapped AI**: Work item descriptions, comments, and sensitive project data processed entirely
+      offline'
+    evidence:
+    - README.md#Data Protection Features
+  - name: '**Credential Security**: PAT tokens stored in environment variables, never hardcoded'
+    description: '**Credential Security**: PAT tokens stored in environment variables, never hardcoded'
+    evidence:
+    - README.md#Data Protection Features
+  - name: '**Local File Output**: Summaries saved to local files, no cloud storage required'
+    description: '**Local File Output**: Summaries saved to local files, no cloud storage required'
+    evidence:
+    - README.md#Data Protection Features
+  - name: '**Minimal Attack Surface**: Command-line tool with no network listeners or exposed services'
+    description: '**Minimal Attack Surface**: Command-line tool with no network listeners or exposed services'
+    evidence:
+    - README.md#Data Protection Features
+  - name: '**Microsoft Compliance**: Uses only Microsoft-approved Azure DevOps APIs'
+    description: '**Microsoft Compliance**: Uses only Microsoft-approved Azure DevOps APIs'
+    evidence:
+    - README.md#Data Protection Features
+  - name: '**Deterministic Output**: 0% hallucination rate with strict prompting'
+    description: '**Deterministic Output**: 0% hallucination rate with strict prompting'
+    evidence:
+    - README.md#✅ Capabilities
+  - name: '**Rich Context**: 120k character window with 3-month history'
+    description: '**Rich Context**: 120k character window with 3-month history'
+    evidence:
+    - README.md#✅ Capabilities
+  - name: '**Comprehensive Analysis**: Work items, relationships, team activity'
+    description: '**Comprehensive Analysis**: Work items, relationships, team activity'
+    evidence:
+    - README.md#✅ Capabilities
+  - name: '**Professional Format**: Clean markdown with structured insights'
+    description: '**Professional Format**: Clean markdown with structured insights'
+    evidence:
+    - README.md#✅ Capabilities
+  - name: '**Reliable Processing**: 100% AI-generated summaries with retry logic'
+    description: '**Reliable Processing**: 100% AI-generated summaries with retry logic'
+    evidence:
+    - README.md#✅ Capabilities
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - azure-devops
+    - ollama
+    - pytest
+    - python-dotenv
+    - requests
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main.py, src/__init__.py,
+    src/ado_client.py, src/agent.py'
+  setup_and_usage: []
+  limitations:
+  - 'Enterprise-Grade Security Design: - **Zero Cloud AI Exposure**: All AI processing runs locally using Ollama
+    + Phi-3.5 model'
+  - 'Enterprise-Grade Security Design: - **No Internet Ports**: No web servers or external API endpoints that could
+    expose data'
+  - 'Enterprise-Grade Security Design: - **Local CPU Processing**: Sensitive work item data never leaves your machine'
+  - 'Enterprise-Grade Security Design: - **Direct ADO Integration**: Uses standard Azure DevOps REST API with your
+    existing credentials'
+  - 'Enterprise-Grade Security Design: - **No Third-Party AI Services**: Eliminates data sharing with OpenAI, Azure
+    OpenAI, or other cloud providers'
+  - '⚠️ Limitations: - **Model Dependency**: Requires Ollama with Phi-3.5 model'
+  - '⚠️ Limitations: - **Processing Time**: ~90 seconds per work item (with full context)'
+  - '⚠️ Limitations: - **Azure DevOps Only**: Designed specifically for ADO work items'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/ado-summary-agent/blob/main/README.md
+  path: README.md
+  blob_sha: ec27ea9c5655676c2e9d6ae3596697b4e2118e31
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 594c83d4ab6137fd35271f7634642993465cdd34
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 48272
+- type: Git tree
+  status: captured
+  sha: 098f15ac1e1317ce3111711085283229cdffe985
+  truncated: false
+- type: source_file
+  path: src/main.py
+  blob_sha: aac382a0df2a167949784b7d236d7a2579e0fa05
+  retrieved: true
+- type: source_file
+  path: src/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/ado_client.py
+  blob_sha: 4110c35ad69de07bba6825ce01a50241c6e4707a
+  retrieved: true
+- type: source_file
+  path: src/agent.py
+  blob_sha: b8d15ff112391bf85adae737817bd6b7bce7e238
+  retrieved: true

@@ -1,0 +1,144 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:03:28+00:00'
+evidence_fingerprint: 9d179df2ecbabe1a194dc77f3ffa19c478d63b694f4caabec0da75d2f07042a4
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/acs-demos
+  repository_id: 81616771
+  url: https://github.com/Azure/acs-demos
+  description: Demo's for Azure Container Service.
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-10-16T16:03:09Z'
+  stars: 37
+  readme_url: https://github.com/Azure/acs-demos/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9a8499a9a2735bc38d785ad6cd21a593278b3ce8
+  manifest_paths:
+  - BigLittleChallenge/pom.xml
+  - BigLittleChallenge/core/Dockerfile
+  - BigLittleChallenge/core/pom.xml
+  - BigLittleChallenge/test/pom.xml
+  - BigLittleChallenge/trials-ai/pom.xml
+  - BigLittleChallenge/trials-engine-dashboard/Dockerfile
+  source_files_inspected:
+  - BigLittleChallenge/trials-engine-dashboard/src/server.py
+  - incubator/storage_demo/app/index.js
+  - BigLittleChallenge/core/src/main/java/org/gardler/biglittlechallenge/core/AbstractGame.java
+  - BigLittleChallenge/core/src/main/java/org/gardler/biglittlechallenge/core/AbstractPlayerEngine.java
+  repository_tree:
+    status: captured
+    sha: 9e517dea2019c5680094e7d5f52aece6279a1bd0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Demos for Azure Container Service. These demos are designed to be run using the SimDem tool, although
+    they are just markdown files so you can read through them and run them manually if you prefer.
+  why_used: Demo's for Azure Container Service.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    - Groovy
+    - JavaScript
+    - HTML
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - core
+    - geronimo-json_1.0_spec
+    - jackson-annotations
+    - javax.ws.rs-api
+    - jersey-bom
+    - jersey-container-grizzly2-http
+    - junit
+    - maven-jar-plugin
+    - maven-shade-plugin
+    - parent
+    - slf4j-api
+    - slf4j-log4j12
+    - test
+    - trials-ai
+    - trials-engine
+    - trials-model
+    - trials-player
+    build_and_package_tools:
+    - Docker build configuration
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: BigLittleChallenge/trials-engine-dashboard/src/server.py,
+    incubator/storage_demo/app/index.js, BigLittleChallenge/core/src/main/java/org/gardler/biglittlechallenge/core/AbstractGame.java,
+    BigLittleChallenge/core/src/main/java/org/gardler/biglittlechallenge/core/AbstractPlayerEngine.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/acs-demos/blob/master/README.md
+  path: README.md
+  blob_sha: 9a8499a9a2735bc38d785ad6cd21a593278b3ce8
+  retrieved: true
+- type: manifest
+  path: BigLittleChallenge/pom.xml
+  blob_sha: 607e1290fde6529eba95b13e9066f9aeef8bde79
+  retrieved: true
+- type: manifest
+  path: BigLittleChallenge/core/Dockerfile
+  blob_sha: 3cb2683ecdd7d48d4594ac756e2d0e3b47064eb2
+  retrieved: true
+- type: manifest
+  path: BigLittleChallenge/core/pom.xml
+  blob_sha: d4684c336c1369d319b9163a29cd0e7044dd7545
+  retrieved: true
+- type: manifest
+  path: BigLittleChallenge/test/pom.xml
+  blob_sha: f21caa0cc8a6cd8ccc56361a5b3c4787a976434d
+  retrieved: true
+- type: manifest
+  path: BigLittleChallenge/trials-ai/pom.xml
+  blob_sha: e02266e2456a6ed78a7bc99c02676cb60baa3f01
+  retrieved: true
+- type: manifest
+  path: BigLittleChallenge/trials-engine-dashboard/Dockerfile
+  blob_sha: 81318fd50707a64784f823612d538c6320f2dc8a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 87129
+    Shell: 7580
+    Groovy: 4501
+    JavaScript: 4318
+    HTML: 2096
+    Python: 1886
+- type: Git tree
+  status: captured
+  sha: 9e517dea2019c5680094e7d5f52aece6279a1bd0
+  truncated: false
+- type: source_file
+  path: BigLittleChallenge/trials-engine-dashboard/src/server.py
+  blob_sha: 2cf401a67630f41535e2ec7d7d022885835e894d
+  retrieved: true
+- type: source_file
+  path: incubator/storage_demo/app/index.js
+  blob_sha: 587963492d81e5ae331093a2f0d045a3ea0ffccb
+  retrieved: true
+- type: source_file
+  path: BigLittleChallenge/core/src/main/java/org/gardler/biglittlechallenge/core/AbstractGame.java
+  blob_sha: 85c3d186657f63e932acafa37806623f3c83c7e3
+  retrieved: true
+- type: source_file
+  path: BigLittleChallenge/core/src/main/java/org/gardler/biglittlechallenge/core/AbstractPlayerEngine.java
+  blob_sha: b39eb6b18a9eabec15dde4de9ee51004c01552b3
+  retrieved: true

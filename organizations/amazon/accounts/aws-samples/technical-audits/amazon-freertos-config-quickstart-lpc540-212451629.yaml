@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:23:31+00:00'
+evidence_fingerprint: 0806451708c98a77482d4153a442868f5a52cf3c567229d4b4340c90affc933f
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-freertos-config-quickstart-lpc540
+  repository_id: 212451629
+  url: https://github.com/aws-samples/amazon-freertos-config-quickstart-lpc540
+  description: Configuration tools for using Amazon FreeRTOS in NXP SDK Samples
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-10-07T18:16:51Z'
+  stars: 1
+  readme_url: https://github.com/aws-samples/amazon-freertos-config-quickstart-lpc540/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 7fd46fa21b37faa8b543904966afc554a8b4f2bb
+  manifest_paths: []
+  source_files_inspected:
+  - aws_config_quick_start/certs.py
+  - aws_config_quick_start/misc.py
+  - aws_config_quick_start/policy.py
+  - aws_config_quick_start/SetupAWS.py
+  repository_tree:
+    status: captured
+    sha: ee1f71ab8cff32f98bada5a307b49d8807eae93f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The NXP LPC54018 Iot Module SDKs version 2.5 and 2.6 have slightly divergent and older embedded versions
+    of Amazon FreeRTOS. Missing from this implementation is the aws_config_quick_start tool that automates the creation
+    of Thing Registry entry, policy, certificate, and the installation of the wifi and certificates into the device
+    firmware source.
+  why_used: Configuration tools for using Amazon FreeRTOS in NXP SDK Samples
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: aws_config_quick_start/certs.py,
+    aws_config_quick_start/misc.py, aws_config_quick_start/policy.py, aws_config_quick_start/SetupAWS.py'
+  setup_and_usage:
+  - 'Amazon FreeRTOS Configuration Quickstart for NXP LPC540 Series Projects: The NXP LPC54018 Iot Module SDKs version
+    2.5 and 2.6 have slightly divergent and older embedded versions of Amazon FreeRTOS. Missing from this implementation
+    is the aws_config_quick_start tool that automates the creation of Thing Registry entry, policy, certificate,
+    and the installation of the wifi and certificates into the device firmware source.'
+  - 'Amazon FreeRTOS Configuration Quickstart for NXP LPC540 Series Projects: The tool in the Amazon FreeRTOS 201906.00_Major
+    release is incompatible with the NXP SDK software.'
+  - 'Amazon FreeRTOS Configuration Quickstart for NXP LPC540 Series Projects: This project holds a modified version
+    of the aws_config_quick_start tool that is compatible with SDK versions 2.5 and 2.6.'
+  - 'Amazon FreeRTOS Configuration Quickstart for NXP LPC540 Series Projects: After installing the NXP SDK in MCUXpresso
+    and importing an Amazon FreeRTOS based sample, open a terminal window and clone this repo inside the amazon-freertos
+    directory with'
+  - 'Amazon FreeRTOS Configuration Quickstart for NXP LPC540 Series Projects: *NB-* the above commands put the repo
+    in a tools directory and not a default git repo named directory.'
+  - 'Usage: Consult the README.md file in the subfolder.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-freertos-config-quickstart-lpc540/blob/master/README.md
+  path: README.md
+  blob_sha: 7fd46fa21b37faa8b543904966afc554a8b4f2bb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 17607
+- type: Git tree
+  status: captured
+  sha: ee1f71ab8cff32f98bada5a307b49d8807eae93f
+  truncated: false
+- type: source_file
+  path: aws_config_quick_start/certs.py
+  blob_sha: ee33b370dfd69a5c0510a3e31ccbb32f24161ecd
+  retrieved: true
+- type: source_file
+  path: aws_config_quick_start/misc.py
+  blob_sha: 2f023749e9afcd0682d17b1414f2ceccfc924bb7
+  retrieved: true
+- type: source_file
+  path: aws_config_quick_start/policy.py
+  blob_sha: 641be7ec57a5e3549d84accfdb6ce6be7a422175
+  retrieved: true
+- type: source_file
+  path: aws_config_quick_start/SetupAWS.py
+  blob_sha: e4e4b8e7a6ac83dc856bd1c3cce47678a4cf9940
+  retrieved: true

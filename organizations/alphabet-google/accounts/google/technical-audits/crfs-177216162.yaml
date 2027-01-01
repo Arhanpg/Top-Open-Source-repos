@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:20:43+00:00'
+evidence_fingerprint: 4cd1147cf2753caa5224b499fe95c4366ce5162b3531a39e22c7dbd10a987230
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/crfs
+  repository_id: 177216162
+  url: https://github.com/google/crfs
+  description: 'CRFS: Container Registry Filesystem'
+  default_branch: master
+  license_spdx: BSD-3-Clause
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-09T18:52:42Z'
+  stars: 1405
+  readme_url: https://github.com/google/crfs/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f42246741d04b49fa2a75551fdf5eb4a69494a6e
+  manifest_paths:
+  - go.mod
+  source_files_inspected:
+  - crfs.go
+  - crfs_test.go
+  - stargz/stargz.go
+  - stargz/stargz_test.go
+  repository_tree:
+    status: captured
+    sha: 7532b6d2fd062f41b9f7572bc3b8230ac7b42c8b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Discussion: https://github.com/golang/go/issues/30829'
+  why_used: 'CRFS: Container Registry Filesystem'
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    frameworks_and_libraries: []
+    dependencies:
+    - bazil.org/fuse
+    - cloud.google.com/go
+    - github.com/google/go-containerregistry
+    - golang.org/x/sys
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: crfs.go, crfs_test.go,
+    stargz/stargz.go, stargz/stargz_test.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/crfs/blob/master/README.md
+  path: README.md
+  blob_sha: f42246741d04b49fa2a75551fdf5eb4a69494a6e
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: f34043dd687773312e72d445c0d85070ff2a5f9e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 96080
+- type: Git tree
+  status: captured
+  sha: 7532b6d2fd062f41b9f7572bc3b8230ac7b42c8b
+  truncated: false
+- type: source_file
+  path: crfs.go
+  blob_sha: a5f5953acd219f4a0564ee3226f86c1574d51ee2
+  retrieved: true
+- type: source_file
+  path: crfs_test.go
+  blob_sha: 19ca680afd111e53afadecee359a70ede11bf228
+  retrieved: true
+- type: source_file
+  path: stargz/stargz.go
+  blob_sha: a01876a8fd9906c5f23d24778184f8729438df2f
+  retrieved: true
+- type: source_file
+  path: stargz/stargz_test.go
+  blob_sha: fcddc7b1513b2355cce3cbb19383f7035fa8f0a3
+  retrieved: true

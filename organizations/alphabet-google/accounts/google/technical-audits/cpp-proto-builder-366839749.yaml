@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:00:23+00:00'
+evidence_fingerprint: 4fabd12a2a1af2712ab42ebe87d61ad824b96243550c4a2bfe2e77036ebd11a4
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/cpp-proto-builder
+  repository_id: 366839749
+  url: https://github.com/google/cpp-proto-builder
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-08-03T15:48:27Z'
+  stars: 4
+  readme_url: https://github.com/google/cpp-proto-builder/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4a6817a156e6a7dada72e02fd04f283c0d2aae7a
+  manifest_paths: []
+  source_files_inspected:
+  - proto_builder/builder_writer.cc
+  - proto_builder/builder_writer.h
+  - proto_builder/builder_writer_test.cc
+  - proto_builder/descriptor_util.cc
+  repository_tree:
+    status: captured
+    sha: d5b3aa3938f53526e5d1afd31bae845430f94581
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ProtoBuilder is a highly configurable code generator that takes a proto2 protocol Descriptor (or name)
+    and produces a C++ Builder pattern (aka Speaking or Fluent API) for the identified protocol message type.
+  why_used: ProtoBuilder is a highly configurable code generator that takes a proto2 protocol Descriptor (or name)
+    and produces a C++ Builder pattern (aka Speaking or Fluent API) for the identified protocol message type.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Starlark
+    - Smarty
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: proto_builder/builder_writer.cc,
+    proto_builder/builder_writer.h, proto_builder/builder_writer_test.cc, proto_builder/descriptor_util.cc'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/cpp-proto-builder/blob/main/README.md
+  path: README.md
+  blob_sha: 4a6817a156e6a7dada72e02fd04f283c0d2aae7a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 418390
+    Starlark: 108111
+    Smarty: 8299
+    C: 1065
+- type: Git tree
+  status: captured
+  sha: d5b3aa3938f53526e5d1afd31bae845430f94581
+  truncated: false
+- type: source_file
+  path: proto_builder/builder_writer.cc
+  blob_sha: 05249b4cf0307e1cdedba9810e09094fc60a52d9
+  retrieved: true
+- type: source_file
+  path: proto_builder/builder_writer.h
+  blob_sha: 83f6b0afb67a0e2a01c58ce48532720ba6081050
+  retrieved: true
+- type: source_file
+  path: proto_builder/builder_writer_test.cc
+  blob_sha: 53d72525d8e69dd81e15ad421306d7236f89be29
+  retrieved: true
+- type: source_file
+  path: proto_builder/descriptor_util.cc
+  blob_sha: bd1089239d4505ebed8ccdc25904cb79dcdef691
+  retrieved: true

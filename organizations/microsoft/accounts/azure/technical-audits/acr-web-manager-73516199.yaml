@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:02:15+00:00'
+evidence_fingerprint: 6031fc85a06ca73d584f828459001b5889723fb7214b909b6683ffefc6688e7f
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/acr-web-manager
+  repository_id: 73516199
+  url: https://github.com/Azure/acr-web-manager
+  description: Azure Container Registry Web Management Portal
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-10-18T21:36:08Z'
+  stars: 20
+  readme_url: https://github.com/Azure/acr-web-manager/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 86a6d01dd83914bef92aee0f1d6f108f789a7b88
+  manifest_paths:
+  - src/WebManager/Dockerfile
+  - src/WebManager/app/package.json
+  source_files_inspected:
+  - src/WebManager/app/src/components/application.tsx
+  - src/WebManager/app/src/components/auth-banner.tsx
+  - src/WebManager/app/src/components/catalog.tsx
+  - src/WebManager/app/src/components/history.ts
+  repository_tree:
+    status: captured
+    sha: 5b3e7ba7d0e15f39ad16ea034cef9ff8bdcba24e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The ACR Web Manager enables you to view metadata about your respositories and tags stored in your Azure
+    Container Registry. You can find out more information about Azure Container Registry here.
+  why_used: Azure Container Registry Web Management Portal
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - C#
+    - CSS
+    - HTML
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/axios'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/react-router'
+    - '@types/react-router-dom'
+    - ajv
+    - axios
+    - bootstrap
+    - cross-env
+    - es6-promise
+    - jquery
+    - office-ui-fabric-react
+    - react
+    - react-dom
+    - react-router-bootstrap
+    - react-router-dom
+    - react-scripts
+    - reactstrap
+    - rimraf
+    - typescript
+    - typescript-eslint
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/WebManager/app/src/components/application.tsx,
+    src/WebManager/app/src/components/auth-banner.tsx, src/WebManager/app/src/components/catalog.tsx, src/WebManager/app/src/components/history.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/acr-web-manager/blob/master/README.md
+  path: README.md
+  blob_sha: 86a6d01dd83914bef92aee0f1d6f108f789a7b88
+  retrieved: true
+- type: manifest
+  path: src/WebManager/Dockerfile
+  blob_sha: 7532fb4d0747b573f6e05c20d3da9139bcea1162
+  retrieved: true
+- type: manifest
+  path: src/WebManager/app/package.json
+  blob_sha: 4a24de8407e388473cb2fb3174dea0c62f0d149c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 45714
+    C#: 14678
+    CSS: 3478
+    HTML: 1913
+    Dockerfile: 764
+- type: Git tree
+  status: captured
+  sha: 5b3e7ba7d0e15f39ad16ea034cef9ff8bdcba24e
+  truncated: false
+- type: source_file
+  path: src/WebManager/app/src/components/application.tsx
+  blob_sha: dc2afa630caf654321cdf40596b8e1084f7f3c48
+  retrieved: true
+- type: source_file
+  path: src/WebManager/app/src/components/auth-banner.tsx
+  blob_sha: 2dfdba3e9305ebfd5dbf5e50d281284558fe8b9e
+  retrieved: true
+- type: source_file
+  path: src/WebManager/app/src/components/catalog.tsx
+  blob_sha: f5855bb351eb61c176f78e702a292583481fe5bf
+  retrieved: true
+- type: source_file
+  path: src/WebManager/app/src/components/history.ts
+  blob_sha: 9ef570c5de89e71dc2d0cb3774eef45b34ca00a2
+  retrieved: true

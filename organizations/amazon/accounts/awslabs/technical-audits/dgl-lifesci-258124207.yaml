@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:05:43+00:00'
+evidence_fingerprint: a89934a2b0094b9cba075579accb81cb9a94c7fc2b94d08d0b471ae6ac9e8ad0
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/dgl-lifesci
+  repository_id: 258124207
+  url: https://github.com/awslabs/dgl-lifesci
+  description: Python package for graph neural networks in chemistry and biology
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-11-01T19:32:07Z'
+  stars: 813
+  readme_url: https://github.com/awslabs/dgl-lifesci/blob/master/README.md
+  readme_path: README.md
+  readme_sha: edc9e9cea1d669c604141fc11cb30a1aaa74ab54
+  manifest_paths:
+  - docs/Makefile
+  - python/setup.py
+  source_files_inspected:
+  - conda/dgllife/build.sh
+  - docker/install/ubuntu_install_build.sh
+  - docker/install/ubuntu_install_conda.sh
+  - docker/install/ubuntu_install_core.sh
+  repository_tree:
+    status: captured
+    sha: d6939c44249ca838488e7cf47065890ad34d0a45
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Documentation | Discussion Forum
+  why_used: Python package for graph neural networks in chemistry and biology
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: conda/dgllife/build.sh,
+    docker/install/ubuntu_install_build.sh, docker/install/ubuntu_install_conda.sh, docker/install/ubuntu_install_core.sh'
+  setup_and_usage:
+  - 'Installation from source: If you want to try experimental features, you can install from source as follows:'
+  - 'Installation from source: git clone https://github.com/awslabs/dgl-lifesci.git'
+  - 'Installation from source: cd dgl-lifesci/python'
+  - 'Installation from source: python setup.py install'
+  - 'Verifying successful installation: Once you have installed the package, you can verify the success of installation
+    with'
+  - 'Verifying successful installation: print(dgllife.__version__)'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/dgl-lifesci/blob/master/README.md
+  path: README.md
+  blob_sha: edc9e9cea1d669c604141fc11cb30a1aaa74ab54
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 5a096cbcd713446518c88a77155573f6e1037527
+  retrieved: true
+- type: manifest
+  path: python/setup.py
+  blob_sha: e56d22352321d240d7a7154d702fd66a15ebc491
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1059357
+    Shell: 3027
+- type: Git tree
+  status: captured
+  sha: d6939c44249ca838488e7cf47065890ad34d0a45
+  truncated: false
+- type: source_file
+  path: conda/dgllife/build.sh
+  blob_sha: 74ecb4d0708af76598e5c2cfd65f1aa0fdd7047c
+  retrieved: true
+- type: source_file
+  path: docker/install/ubuntu_install_build.sh
+  blob_sha: 343f04dd8a3560d6916a79476aa4b2c4278ab909
+  retrieved: true
+- type: source_file
+  path: docker/install/ubuntu_install_conda.sh
+  blob_sha: b58dd99ea9b9627951975f6e4d9af48f50a8f6ba
+  retrieved: true
+- type: source_file
+  path: docker/install/ubuntu_install_core.sh
+  blob_sha: d487d74aee9a4eda3107692123dbf25871a4a05e
+  retrieved: true

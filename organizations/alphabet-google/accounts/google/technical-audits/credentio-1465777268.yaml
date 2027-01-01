@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:18:19+00:00'
+evidence_fingerprint: 58b359d111faafc58753dbbe3722fe1effaab8219ce410864fa9d2ba46a411cc
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/credentio
+  repository_id: 1465777268
+  url: https://github.com/google/credentio
+  description: C++ libraries to support validation and generation of C2PA Content Credentials (https://c2pa.org/)
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-21T15:16:32Z'
+  stars: 3
+  readme_url: https://github.com/google/credentio/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a14514000bb7b71be0021488ac070b3c1c86e114
+  manifest_paths: []
+  source_files_inspected:
+  - assertion/actions_assertion_validator.cc
+  - assertion/actions_assertion_validator.h
+  - assertion/actions_assertion_validator_test.cc
+  - assertion/assertion_cbor_encoder.cc
+  repository_tree:
+    status: captured
+    sha: 57915adef8fb7e0e7471a8d5217d4da55bc90f3f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: C++ libraries to support validation and generation of C2PA Content Credentials (https://c2pa.org/).
+  why_used: C++ libraries to support validation and generation of C2PA Content Credentials (https://c2pa.org/)
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Starlark
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: assertion/actions_assertion_validator.cc,
+    assertion/actions_assertion_validator.h, assertion/actions_assertion_validator_test.cc, assertion/assertion_cbor_encoder.cc'
+  setup_and_usage:
+  - 'Quickstart: Credentio includes fast standalone command-line tools for inspecting, verifying,'
+  - 'Quickstart: and writing C2PA metadata embedded in media assets.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/credentio/blob/main/README.md
+  path: README.md
+  blob_sha: a14514000bb7b71be0021488ac070b3c1c86e114
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 4822593
+    Starlark: 290352
+    Shell: 12096
+- type: Git tree
+  status: captured
+  sha: 57915adef8fb7e0e7471a8d5217d4da55bc90f3f
+  truncated: false
+- type: source_file
+  path: assertion/actions_assertion_validator.cc
+  blob_sha: 97d627d57d7393aaa64e76da8abf40e0065cb41d
+  retrieved: true
+- type: source_file
+  path: assertion/actions_assertion_validator.h
+  blob_sha: 5e57523df194bce06885a6b77f961075f40ec60d
+  retrieved: true
+- type: source_file
+  path: assertion/actions_assertion_validator_test.cc
+  blob_sha: 3bd1bc28b0254612f65a5c131aed11d7ffed5975
+  retrieved: true
+- type: source_file
+  path: assertion/assertion_cbor_encoder.cc
+  blob_sha: d36b710b2be35d9a8e77d169d9312e5b2d0509f6
+  retrieved: true

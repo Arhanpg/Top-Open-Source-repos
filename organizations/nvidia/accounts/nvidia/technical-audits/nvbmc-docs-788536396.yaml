@@ -1,0 +1,79 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:24:10+00:00'
+evidence_fingerprint: 8811df6aaf9e59fd5cfb01b626139ba17a10bff2bc6eafd4eb1320d90080dbf5
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nvbmc-docs
+  repository_id: 788536396
+  url: https://github.com/NVIDIA/nvbmc-docs
+  description: Documentation for Nvidia OpenBMC stack
+  default_branch: develop
+  license_spdx: CC-BY-4.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-05T11:35:16Z'
+  stars: 54
+  readme_url: https://github.com/NVIDIA/nvbmc-docs/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: ed81cbc21b10a918d7fc5d5bbf823e8f9ca516ee
+  manifest_paths:
+  - Makefile
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 5e33910b421af549c056d2f5090ad203d93c34ac
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The OpenBMC project is a Linux Foundation project whose goal is to produce a customizable, open-source
+    firmware stack for Baseboard Management Controllers (BMCs). This repository contains documentation for OpenBMC
+    as a whole. There may be component-specific documentation in the repository for each component.
+  why_used: Documentation for Nvidia OpenBMC stack
+  core_features: []
+  technology_stack:
+    languages:
+    - TeX
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'OpenBMC Usage: These documents describe how to use OpenBMC, including using the programmatic'
+  - 'OpenBMC Usage: interfaces to an OpenBMC system.'
+  - 'OpenBMC Usage: - code-update: Updating OpenBMC and host platform firmware'
+  - 'OpenBMC Usage: - console.md: Using the host console'
+  - 'OpenBMC Usage: - host-management.md: Performing host management tasks'
+  - 'OpenBMC Usage: - rest-api.md: Introduction to using the OpenBMC REST API'
+  - 'OpenBMC Usage: - REDFISH-cheatsheet.md: Quick reference for some'
+  - 'OpenBMC Usage: common OpenBMC Redfish commands'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nvbmc-docs/blob/develop/README.md
+  path: README.md
+  blob_sha: ed81cbc21b10a918d7fc5d5bbf823e8f9ca516ee
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: bd88ef662faa9d2850994f8002d698436f775fd7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TeX: 703
+    Makefile: 477
+- type: Git tree
+  status: captured
+  sha: 5e33910b421af549c056d2f5090ad203d93c34ac
+  truncated: false

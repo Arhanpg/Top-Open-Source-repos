@@ -1,0 +1,153 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:02:24+00:00'
+evidence_fingerprint: a7502d5530db04c9b556df4792f798c8779c5dd0e84fafb59d9f8e346f953781
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BuildXL
+  repository_id: 152813045
+  url: https://github.com/microsoft/BuildXL
+  description: Microsoft Build Accelerator
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-23T00:47:26Z'
+  stars: 1035
+  readme_url: https://github.com/microsoft/BuildXL/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 05f1f7b758747ee7d40fcf75e69d34625299948a
+  manifest_paths:
+  - Examples/CMakeNinjaHelloWorld/CMakeLists.txt
+  - Private/ML/pyproject.toml
+  - Examples/CloudTest/1JS/package.json
+  - Examples/CloudTest/BasicExample/package.json
+  - third_party/detours/src/Makefile
+  - Examples/CloudTest/1JS/packages/a-package/package.json
+  source_files_inspected:
+  - Public/Src/Engine/UnitTests/Processes.TestPrograms/RemoteApi/Main.cpp
+  - Public/Src/Sandbox/Linux/UnitTests/TestProcesses/StaticLinkingTestProcess/main.cpp
+  - Public/Src/Sandbox/Linux/UnitTests/TestProcesses/TestProcess/main.cpp
+  - Public/Src/Sandbox/Windows/Arm64DetoursTests/Main.cpp
+  repository_tree:
+    status: captured
+    sha: 8f1ed5a530c530ed7cd61d828975e9a1c347d6d9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: BuildXL (Microsoft Build Accelerator) is a build engine originally developed for large internal teams
+    at Microsoft. Internally at Microsoft, BuildXL runs 150,000+ builds per day on monorepo codebases up to a half-terabyte
+    in size with a half-million process executions per build. It leverages distribution to thousands of data center
+    machines and petabytes of source code, package, and build output caching. Thousands of developers use BuildXL
+    on their desktops for faster builds.
+  why_used: Microsoft Build Accelerator
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - C
+    - TypeScript
+    - C++
+    - DenizenScript
+    - PowerShell
+    - Python
+    - Batchfile
+    - Shell
+    - Bicep
+    - JavaScript
+    - ANTLR
+    - Gnuplot
+    frameworks_and_libraries: []
+    dependencies:
+    - azure-identity
+    - azure-kusto-data
+    - bayesian-optimization
+    - lage
+    - lightgbm
+    - numpy
+    - pandas
+    - typescript
+    build_and_package_tools:
+    - CMake configuration
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Public/Src/Engine/UnitTests/Processes.TestPrograms/RemoteApi/Main.cpp,
+    Public/Src/Sandbox/Linux/UnitTests/TestProcesses/StaticLinkingTestProcess/main.cpp, Public/Src/Sandbox/Linux/UnitTests/TestProcesses/TestProcess/main.cpp,
+    Public/Src/Sandbox/Windows/Arm64DetoursTests/Main.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BuildXL/blob/main/README.md
+  path: README.md
+  blob_sha: 05f1f7b758747ee7d40fcf75e69d34625299948a
+  retrieved: true
+- type: manifest
+  path: Examples/CMakeNinjaHelloWorld/CMakeLists.txt
+  blob_sha: 910a41ec0ae2bc623c9e08428b122d64537d6d1d
+  retrieved: true
+- type: manifest
+  path: Private/ML/pyproject.toml
+  blob_sha: 0aa8f911c0611f5e4d0e765322d93657b49550a1
+  retrieved: true
+- type: manifest
+  path: Examples/CloudTest/1JS/package.json
+  blob_sha: ad6e50c76c5925682e0ce23bf735b3bc2771486e
+  retrieved: true
+- type: manifest
+  path: Examples/CloudTest/BasicExample/package.json
+  blob_sha: f4ed3ab82e178ae0f20a663a250616bab7d0982f
+  retrieved: true
+- type: manifest
+  path: third_party/detours/src/Makefile
+  blob_sha: b003c31b587632361d4357733c02cb9230fa57f8
+  retrieved: true
+- type: manifest
+  path: Examples/CloudTest/1JS/packages/a-package/package.json
+  blob_sha: 91022ed3b300f11b4989258cea19fb273b4b6d83
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 50673405
+    C: 3483534
+    TypeScript: 3216340
+    C++: 2161167
+    DenizenScript: 824763
+    PowerShell: 137778
+    Python: 110842
+    Batchfile: 89617
+    Shell: 57597
+    Bicep: 20699
+    JavaScript: 7033
+    ANTLR: 3705
+    Gnuplot: 458
+- type: Git tree
+  status: captured
+  sha: 8f1ed5a530c530ed7cd61d828975e9a1c347d6d9
+  truncated: false
+- type: source_file
+  path: Public/Src/Engine/UnitTests/Processes.TestPrograms/RemoteApi/Main.cpp
+  blob_sha: 3a0f15a21a053e6df5ccec58c069551cd866efb1
+  retrieved: true
+- type: source_file
+  path: Public/Src/Sandbox/Linux/UnitTests/TestProcesses/StaticLinkingTestProcess/main.cpp
+  blob_sha: 6fe367ad3b0bee0e3f0f0e890c208d7bfad5b756
+  retrieved: true
+- type: source_file
+  path: Public/Src/Sandbox/Linux/UnitTests/TestProcesses/TestProcess/main.cpp
+  blob_sha: 93cf52c6334ce5e08e86f657880e7d213c325f11
+  retrieved: true
+- type: source_file
+  path: Public/Src/Sandbox/Windows/Arm64DetoursTests/Main.cpp
+  blob_sha: 5b3ca8944a2647089c31b9534a94910971b654f9
+  retrieved: true

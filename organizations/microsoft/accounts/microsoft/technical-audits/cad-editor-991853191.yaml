@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:17:55+00:00'
+evidence_fingerprint: 48e57d0742d09adb788b67653c8f5be873f347cc4c2a8aea8f0dcf7f9c9bed4e
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/CAD-Editor
+  repository_id: 991853191
+  url: https://github.com/microsoft/CAD-Editor
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-11-03T07:55:05Z'
+  stars: 58
+  readme_url: https://github.com/microsoft/CAD-Editor/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 55e2677dcc20392e33934bc6faa2af10743bc945
+  manifest_paths: []
+  source_files_inspected:
+  - data/caption_image.py
+  - data/caption_sequence.py
+  - data/filter_sequence.py
+  - data/merge.py
+  repository_tree:
+    status: captured
+    sha: a84f7118f4565faa19340ec1aa673880f89427d8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Official implementation of **[ICML 2025] CAD-Editor: A Locate-then-Infill Framework with Automated Training
+    Data Synthesis for Text-Based CAD Editing** by *Yu Yuan, Shizhao Sun, Qi Liu, Jiang Bian*.'
+  why_used: 'Official implementation of **[ICML 2025] CAD-Editor: A Locate-then-Infill Framework with Automated
+    Training Data Synthesis for Text-Based CAD Editing** by *Yu Yuan, Shizhao Sun, Qi Liu, Jiang Bian*.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: data/caption_image.py,
+    data/caption_sequence.py, data/filter_sequence.py, data/merge.py'
+  setup_and_usage:
+  - 'Installation: conda env create -f environment.yaml'
+  - 'Installation: conda activate cad-editor'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/CAD-Editor/blob/main/README.md
+  path: README.md
+  blob_sha: 55e2677dcc20392e33934bc6faa2af10743bc945
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 193807
+- type: Git tree
+  status: captured
+  sha: a84f7118f4565faa19340ec1aa673880f89427d8
+  truncated: false
+- type: source_file
+  path: data/caption_image.py
+  blob_sha: 2cea70376fc7ecffadeb1d01ccaad680da138285
+  retrieved: true
+- type: source_file
+  path: data/caption_sequence.py
+  blob_sha: 1c58e7a9668cfbaa6451c3e0451216cf7c257177
+  retrieved: true
+- type: source_file
+  path: data/filter_sequence.py
+  blob_sha: d25833c2357d9c38ad6ef40745168bc2acd59e02
+  retrieved: true
+- type: source_file
+  path: data/merge.py
+  blob_sha: b5d27e6a0b46c618404dfcf4d5ab84889ac63e08
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — aws
 
-Updated: 2026-12-31T21:28:08+00:00
+Updated: 2027-01-01T10:26:00+00:00
 
 ## Status counts
 
-- evidence_only: 458
+- evidence_only: 480
 - insufficient_evidence: 1
 - manual_reviewed: 12
 
@@ -479,6 +479,28 @@ Updated: 2026-12-31T21:28:08+00:00
 | jsii-105802846 | evidence_only | [jsii-105802846.md](jsii-105802846.md) | [jsii-105802846.yaml](jsii-105802846.yaml) |
 | jsii-assembly-tools-1478595046 | evidence_only | [jsii-assembly-tools-1478595046.md](jsii-assembly-tools-1478595046.md) | [jsii-assembly-tools-1478595046.yaml](jsii-assembly-tools-1478595046.yaml) |
 | jsii-compiler-598507649 | evidence_only | [jsii-compiler-598507649.md](jsii-compiler-598507649.md) | [jsii-compiler-598507649.yaml](jsii-compiler-598507649.yaml) |
+| jsii-rosetta-598711841 | evidence_only | [jsii-rosetta-598711841.md](jsii-rosetta-598711841.md) | [jsii-rosetta-598711841.yaml](jsii-rosetta-598711841.yaml) |
+| jsii-runtime-go-317339850 | evidence_only | [jsii-runtime-go-317339850.md](jsii-runtime-go-317339850.md) | [jsii-runtime-go-317339850.yaml](jsii-runtime-go-317339850.yaml) |
+| jsii-superchain-887426432 | evidence_only | [jsii-superchain-887426432.md](jsii-superchain-887426432.md) | [jsii-superchain-887426432.yaml](jsii-superchain-887426432.yaml) |
+| karpenter-provider-aws-278480393 | evidence_only | [karpenter-provider-aws-278480393.md](karpenter-provider-aws-278480393.md) | [karpenter-provider-aws-278480393.yaml](karpenter-provider-aws-278480393.yaml) |
+| keyspaces-streams-kinesis-adapter-1001701517 | evidence_only | [keyspaces-streams-kinesis-adapter-1001701517.md](keyspaces-streams-kinesis-adapter-1001701517.md) | [keyspaces-streams-kinesis-adapter-1001701517.yaml](keyspaces-streams-kinesis-adapter-1001701517.yaml) |
+| lex-helper-1045158055 | evidence_only | [lex-helper-1045158055.md](lex-helper-1045158055.md) | [lex-helper-1045158055.yaml](lex-helper-1045158055.yaml) |
+| libfabric-160593486 | evidence_only | [libfabric-160593486.md](libfabric-160593486.md) | [libfabric-160593486.yaml](libfabric-160593486.yaml) |
+| lightsail-setup-instance-https-725286176 | evidence_only | [lightsail-setup-instance-https-725286176.md](lightsail-setup-instance-https-725286176.md) | [lightsail-setup-instance-https-725286176.yaml](lightsail-setup-instance-https-725286176.yaml) |
+| lightsailctl-331152076 | evidence_only | [lightsailctl-331152076.md](lightsailctl-331152076.md) | [lightsailctl-331152076.yaml](lightsailctl-331152076.yaml) |
+| limitless-compatibility-assessment-tool-866158776 | evidence_only | [limitless-compatibility-assessment-tool-866158776.md](limitless-compatibility-assessment-tool-866158776.md) | [limitless-compatibility-assessment-tool-866158776.yaml](limitless-compatibility-assessment-tool-866158776.yaml) |
+| llm-eval-kit-1063918596 | evidence_only | [llm-eval-kit-1063918596.md](llm-eval-kit-1063918596.md) | [llm-eval-kit-1063918596.yaml](llm-eval-kit-1063918596.yaml) |
+| lumberyard-95851346 | evidence_only | [lumberyard-95851346.md](lumberyard-95851346.md) | [lumberyard-95851346.yaml](lumberyard-95851346.yaml) |
+| lza-universal-configuration-1049870265 | evidence_only | [lza-universal-configuration-1049870265.md](lza-universal-configuration-1049870265.md) | [lza-universal-configuration-1049870265.yaml](lza-universal-configuration-1049870265.yaml) |
+| mcp-proxy-for-aws-1063391017 | evidence_only | [mcp-proxy-for-aws-1063391017.md](mcp-proxy-for-aws-1063391017.md) | [mcp-proxy-for-aws-1063391017.yaml](mcp-proxy-for-aws-1063391017.yaml) |
+| mit-0-127175475 | evidence_only | [mit-0-127175475.md](mit-0-127175475.md) | [mit-0-127175475.yaml](mit-0-127175475.yaml) |
+| model-hosting-container-standards-1080154621 | evidence_only | [model-hosting-container-standards-1080154621.md](model-hosting-container-standards-1080154621.md) | [model-hosting-container-standards-1080154621.yaml](model-hosting-container-standards-1080154621.yaml) |
+| modern-data-architecture-accelerator-963522958 | evidence_only | [modern-data-architecture-accelerator-963522958.md](modern-data-architecture-accelerator-963522958.md) | [modern-data-architecture-accelerator-963522958.yaml](modern-data-architecture-accelerator-963522958.yaml) |
+| n8n-nodes-agentcore-1232392775 | evidence_only | [n8n-nodes-agentcore-1232392775.md](n8n-nodes-agentcore-1232392775.md) | [n8n-nodes-agentcore-1232392775.yaml](n8n-nodes-agentcore-1232392775.yaml) |
+| neptune-export-597202547 | evidence_only | [neptune-export-597202547.md](neptune-export-597202547.md) | [neptune-export-597202547.yaml](neptune-export-597202547.yaml) |
+| neptune-gremlin-client-629940286 | evidence_only | [neptune-gremlin-client-629940286.md](neptune-gremlin-client-629940286.md) | [neptune-gremlin-client-629940286.yaml](neptune-gremlin-client-629940286.yaml) |
+| neptune-memory-1437692252 | evidence_only | [neptune-memory-1437692252.md](neptune-memory-1437692252.md) | [neptune-memory-1437692252.yaml](neptune-memory-1437692252.yaml) |
+| network-flow-monitor-agent-895093169 | evidence_only | [network-flow-monitor-agent-895093169.md](network-flow-monitor-agent-895093169.md) | [network-flow-monitor-agent-895093169.yaml](network-flow-monitor-agent-895093169.yaml) |
 | nitrotpm-tools-1046414684 | evidence_only | [nitrotpm-tools-1046414684.md](nitrotpm-tools-1046414684.md) | [nitrotpm-tools-1046414684.yaml](nitrotpm-tools-1046414684.yaml) |
 | sigv4-for-aws-iot-embedded-sdk-335474684 | evidence_only | [sigv4-for-aws-iot-embedded-sdk-335474684.md](sigv4-for-aws-iot-embedded-sdk-335474684.md) | [sigv4-for-aws-iot-embedded-sdk-335474684.yaml](sigv4-for-aws-iot-embedded-sdk-335474684.yaml) |
 | trusted-advisor-tools-74612383 | evidence_only | [trusted-advisor-tools-74612383.md](trusted-advisor-tools-74612383.md) | [trusted-advisor-tools-74612383.yaml](trusted-advisor-tools-74612383.yaml) |

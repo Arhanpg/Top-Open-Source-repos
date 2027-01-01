@@ -1,0 +1,165 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:16:59+00:00'
+evidence_fingerprint: ff6ee982ac0e62d88920c8920bafbafcedfc31533df107666298ee9de6be4885
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nvalchemi-toolkit
+  repository_id: 1167966684
+  url: https://github.com/NVIDIA/nvalchemi-toolkit
+  description: ALCHEMI Toolkit is a developer toolkit for accelerating training and inference for AI in chemistry
+    and material science.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-22T17:52:53Z'
+  stars: 296
+  readme_url: https://github.com/NVIDIA/nvalchemi-toolkit/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 38d117dc7a464388459938ed1ef5cad2d0a059e4
+  manifest_paths:
+  - Makefile
+  - pyproject.toml
+  - docs/Makefile
+  source_files_inspected:
+  - nvalchemi/training/cli.py
+  - .licenses/generate_licenses.sh
+  - .licenses/inventory.py
+  - .licenses/test_inventory.py
+  repository_tree:
+    status: captured
+    sha: dbe86a68103b890731acfc58b242b631c97a0be0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NVIDIA ALCHEMI Toolkit is a GPU-first Python framework for AI atomic simulations. Run batched molecular
+    dynamics (MD) and relaxation, train or fine-tune machine-learned interatomic potentials (MLIPs), and scale the
+    same composable workflows from one GPU to multi-GPU systems.
+  why_used: ALCHEMI Toolkit is a developer toolkit for accelerating training and inference for AI in chemistry and
+    material science.
+  core_features:
+  - name: '**Batched GPU simulation**: run many MD or geometry relaxation jobs in one'
+    description: '**Batched GPU simulation**: run many MD or geometry relaxation jobs in one'
+    evidence:
+    - README.md#Key Features
+  - name: '**Bring your own model**: use MACE, AIMNet2 or UMA, or wrap another MLIP with'
+    description: '**Bring your own model**: use MACE, AIMNet2 or UMA, or wrap another MLIP with'
+    evidence:
+    - README.md#Key Features
+  - name: '**Training, fine-tuning and distillation**: combine energy, force and stress objectives'
+    description: '**Training, fine-tuning and distillation**: combine energy, force and stress objectives'
+    evidence:
+    - README.md#Key Features
+  - name: '**Generative workflows**: use a model-agnostic API for batched structure'
+    description: '**Generative workflows**: use a model-agnostic API for batched structure'
+    evidence:
+    - README.md#Key Features
+  - name: '**Molecular crystal structure prediction (CSP) primitives**: generate random'
+    description: '**Molecular crystal structure prediction (CSP) primitives**: generate random'
+    evidence:
+    - README.md#Key Features
+  - name: '**Energy landscape exploration**: find minimum-energy paths with batched'
+    description: '**Energy landscape exploration**: find minimum-energy paths with batched'
+    evidence:
+    - README.md#Key Features
+  - name: '**Multi-GPU scaling**: split one large atomic system across GPUs with spatial'
+    description: '**Multi-GPU scaling**: split one large atomic system across GPUs with spatial'
+    evidence:
+    - README.md#Key Features
+  - name: '**Data at scale**: use GPU-resident AtomicData and Batch, Zarr storage,'
+    description: '**Data at scale**: use GPU-resident AtomicData and Batch, Zarr storage,'
+    evidence:
+    - README.md#Key Features
+  - name: '**Composable dynamics and hooks**: create custom integrators, chain simulation'
+    description: '**Composable dynamics and hooks**: create custom integrators, chain simulation'
+    evidence:
+    - README.md#Key Features
+  - name: '**Agent-ready guidance**: an agent skill and AGENTS.md teach coding'
+    description: '**Agent-ready guidance**: an agent skill and AGENTS.md teach coding'
+    evidence:
+    - README.md#Key Features
+  technology_stack:
+    languages:
+    - Python
+    - Standard ML
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - click
+    - jaxtyping
+    - loguru
+    - numpy
+    - nvalchemi-toolkit-ops
+    - nvidia-physicsnemo
+    - periodictable
+    - plotext
+    - plum-dispatch
+    - pydantic
+    - rich
+    - tensordict
+    - torch
+    - zarr
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: nvalchemi/training/cli.py,
+    .licenses/generate_licenses.sh, .licenses/inventory.py, .licenses/test_inventory.py'
+  setup_and_usage:
+  - 'Installation: Create a virtual environment with uv venv, then choose an install command'
+  - 'Installation: for your CUDA version.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nvalchemi-toolkit/blob/main/README.md
+  path: README.md
+  blob_sha: 38d117dc7a464388459938ed1ef5cad2d0a059e4
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 9b448ce9582cbb80156d2643f0e5f69c469856a2
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: f739c2d878ab923efdb03e7ee7e9b44895d2b602
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: d4bb2cbb9eddb1bb1b4f366623044af8e4830919
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 13572631
+    Standard ML: 15021
+    Shell: 10739
+    Makefile: 7984
+- type: Git tree
+  status: captured
+  sha: dbe86a68103b890731acfc58b242b631c97a0be0
+  truncated: false
+- type: source_file
+  path: nvalchemi/training/cli.py
+  blob_sha: e1c15283332f207173c210685c52bd77cc48052f
+  retrieved: true
+- type: source_file
+  path: .licenses/generate_licenses.sh
+  blob_sha: aa9ade5bcb67de15f63fb7da7ec0d1c3d4227665
+  retrieved: true
+- type: source_file
+  path: .licenses/inventory.py
+  blob_sha: b47ff4575e0633a42e8af2f5504f837df4dc3189
+  retrieved: true
+- type: source_file
+  path: .licenses/test_inventory.py
+  blob_sha: f84b3271561fdcb026a630b21dccfe248ff53f4e
+  retrieved: true

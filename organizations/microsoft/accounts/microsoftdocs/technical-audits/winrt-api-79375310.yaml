@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:24:05+00:00'
+evidence_fingerprint: b7f9cbe52de171c07c6f06a02db2a3f9ba4437aa86e721c952077cb242466cb4
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/winrt-api
+  repository_id: 79375310
+  url: https://github.com/MicrosoftDocs/winrt-api
+  description: WinRT reference content for developing Microsoft Universal Windows Platform (UWP) apps
+  default_branch: docs
+  license_spdx: CC-BY-4.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-02T19:18:11Z'
+  stars: 268
+  readme_url: https://github.com/MicrosoftDocs/winrt-api/blob/docs/README.md
+  readme_path: README.md
+  readme_sha: e83226dd8ce342b0da974a97601ef8e324e77c64
+  manifest_paths: []
+  source_files_inspected:
+  - windows.applicationmodel.calls.provider/code/CallProvider/cs/Scenario1.xaml.cs
+  - windows.applicationmodel.calls/code/ApplicationModel.Calls/cs/Scenario1.cs
+  - windows.applicationmodel.contacts.provider/code/ContactsMain/javascript/js/contactpicker.js
+  - windows.applicationmodel.contacts.provider/code/ContactsMain/javascript/js/contacts.js
+  repository_tree:
+    status: captured
+    sha: 4ffee043b15df60244b045c96cdee6c2cc1b6455
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Microsoft and any contributors grant you a license to the Microsoft documentation and other content in
+    this repository under the Creative Commons Attribution 4.0 International Public License, see the LICENSE file,
+    and grant you a license to any code in the repository under the MIT License, see the LICENSE-CODE file.
+  why_used: WinRT reference content for developing Microsoft Universal Windows Platform (UWP) apps
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - C#
+    - Visual Basic .NET
+    - C++
+    - CSS
+    - HTML
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: windows.applicationmodel.calls.provider/code/CallProvider/cs/Scenario1.xaml.cs,
+    windows.applicationmodel.calls/code/ApplicationModel.Calls/cs/Scenario1.cs, windows.applicationmodel.contacts.provider/code/ContactsMain/javascript/js/contactpicker.js,
+    windows.applicationmodel.contacts.provider/code/ContactsMain/javascript/js/contacts.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/winrt-api/blob/docs/README.md
+  path: README.md
+  blob_sha: e83226dd8ce342b0da974a97601ef8e324e77c64
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 3480787
+    C#: 2288714
+    Visual Basic .NET: 1110895
+    C++: 925298
+    CSS: 278942
+    HTML: 103989
+    C: 5713
+- type: Git tree
+  status: captured
+  sha: 4ffee043b15df60244b045c96cdee6c2cc1b6455
+  truncated: false
+- type: source_file
+  path: windows.applicationmodel.calls.provider/code/CallProvider/cs/Scenario1.xaml.cs
+  blob_sha: 407153ad32c9e5315e2b8f337c53e3c2db1e6c9c
+  retrieved: true
+- type: source_file
+  path: windows.applicationmodel.calls/code/ApplicationModel.Calls/cs/Scenario1.cs
+  blob_sha: a0f35afaa0dc630c2a64654914fed5199a035167
+  retrieved: true
+- type: source_file
+  path: windows.applicationmodel.contacts.provider/code/ContactsMain/javascript/js/contactpicker.js
+  blob_sha: 14745b3d14ae18dafe2150f7076b5c22ffb751af
+  retrieved: true
+- type: source_file
+  path: windows.applicationmodel.contacts.provider/code/ContactsMain/javascript/js/contacts.js
+  blob_sha: e05f821a86ca842ca60de0fb9d304332c772cddc
+  retrieved: true

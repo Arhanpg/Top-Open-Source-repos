@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:00:39+00:00'
+evidence_fingerprint: 9be3814875b8ef1510435a7ef0fb09fae3cd76b75114c8899832115a6c7c82cb
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/jsii-runtime-go
+  repository_id: 317339850
+  url: https://github.com/aws/jsii-runtime-go
+  description: The jsii runtime for go
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-21T17:52:35Z'
+  stars: 24
+  readme_url: https://github.com/aws/jsii-runtime-go/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 27cfe612e7311a2123a50e4bb7b31f432e330f45
+  manifest_paths:
+  - go.mod
+  source_files_inspected:
+  - cast.go
+  - cast_test.go
+  - deprecated.go
+  - deprecationwarning.go
+  repository_tree:
+    status: captured
+    sha: ef3d72ee33d8331c6017d0fa63c3aaa06c6ab151
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the [jsii] runtime for go. This repository is used only for publishing the go module. The source
+    code is managed in [the main JSII repository][jsii]. Refer to the [go-runtime readme there][readme] for details
+    on building and testing the module.
+  why_used: The jsii runtime for go
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/Masterminds/semver/v3
+    - github.com/fatih/color
+    - github.com/mattn/go-colorable
+    - github.com/mattn/go-isatty
+    - github.com/stretchr/testify
+    - github.com/yuin/goldmark
+    - go.yaml.in/yaml/v3
+    - golang.org/x/lint
+    - golang.org/x/mod
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/telemetry
+    - golang.org/x/tools
+    - golang.org/x/tools/cmd/godoc
+    - golang.org/x/tools/godoc
+    - retract
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cast.go, cast_test.go,
+    deprecated.go, deprecationwarning.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/jsii-runtime-go/blob/main/README.md
+  path: README.md
+  blob_sha: 27cfe612e7311a2123a50e4bb7b31f432e330f45
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 03a93f6625a3f48f83f80b44a2447c18ce84470b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 128804
+    JavaScript: 1008
+- type: Git tree
+  status: captured
+  sha: ef3d72ee33d8331c6017d0fa63c3aaa06c6ab151
+  truncated: false
+- type: source_file
+  path: cast.go
+  blob_sha: f53ea34640a053a102aef60dd18c4a2bf9cd0c0e
+  retrieved: true
+- type: source_file
+  path: cast_test.go
+  blob_sha: 09ff1ffeef6b6d591cca7048216a0c2d10cdc7af
+  retrieved: true
+- type: source_file
+  path: deprecated.go
+  blob_sha: cb31d3d699462568d46ef2e966e94782ee09d2dc
+  retrieved: true
+- type: source_file
+  path: deprecationwarning.go
+  blob_sha: bc23ca17674949022b68ecd32f414085bd8f332e
+  retrieved: true

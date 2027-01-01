@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:21:23+00:00'
+evidence_fingerprint: 584f56d054c2784e2fc027d8031faf3d2f36a2aa43d00306caf74a4b883b5f5f
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/adx-automation-monitor
+  repository_id: 122708608
+  url: https://github.com/Azure/adx-automation-monitor
+  description: The monitoring service for ADX team's automation system
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-09-04T16:40:32Z'
+  stars: 1
+  readme_url: https://github.com/Azure/adx-automation-monitor/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 72f1506a93b5de771514c8f36d70a9b7e4a95561
+  manifest_paths:
+  - Dockerfile
+  - requirements.txt
+  - app/requirements.txt
+  source_files_inspected:
+  - app/app/main.py
+  - app/app/auth/__init__.py
+  - app/app/models/__init__.py
+  repository_tree:
+    status: captured
+    sha: aa661728bb2b0c197e40258f684ea9fdb8b59535
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.microsoft.com.
+  why_used: The monitoring service for ADX team's automation system
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - Python
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - adal
+    - flask
+    - flask-login
+    - flask-sqlalchemy
+    - pip
+    - psycopg2-binary
+    - pylint
+    - requests
+    - wheel
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/app/main.py, app/app/__init__.py,
+    app/app/auth/__init__.py, app/app/models/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/adx-automation-monitor/blob/master/README.md
+  path: README.md
+  blob_sha: 72f1506a93b5de771514c8f36d70a9b7e4a95561
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: f4f5431b9a635f2ef89675f88948d102bed903a0
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 5daa766b7e358148a6ab8f21a59f392d33d1cd4a
+  retrieved: true
+- type: manifest
+  path: app/requirements.txt
+  blob_sha: 7dab0749f46900128dcc96216dd02c799e020a10
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 12082
+    Python: 10653
+    CSS: 386
+- type: Git tree
+  status: captured
+  sha: aa661728bb2b0c197e40258f684ea9fdb8b59535
+  truncated: false
+- type: source_file
+  path: app/app/main.py
+  blob_sha: 2fdc58e40df7240d6f00cdc709b721e19f0f0355
+  retrieved: true
+- type: source_file
+  path: app/app/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: app/app/auth/__init__.py
+  blob_sha: a6e003413ea589ce3ae3a7feab88090f9237d88f
+  retrieved: true
+- type: source_file
+  path: app/app/models/__init__.py
+  blob_sha: 4d5fe8f4f8708bac1d97476741e465b637ae0a3b
+  retrieved: true

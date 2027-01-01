@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:01:11+00:00'
+evidence_fingerprint: 361e467d3e241b63b84884de875476f365aeb4e18cb36f113fa2eec6cffd89af
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BuildUpToDateChecker
+  repository_id: 221805112
+  url: https://github.com/microsoft/BuildUpToDateChecker
+  description: Performs a fast check of MSBuild projects to see if they are up to date or if they require a rebuild.
+    This helps locate overbuilding scenarios.
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-02-19T17:54:15Z'
+  stars: 17
+  readme_url: https://github.com/microsoft/BuildUpToDateChecker/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 3c98de4dd082dfe27c20cbc5989afc9107e8a79c
+  manifest_paths: []
+  source_files_inspected:
+  - src/BuildChecks/BuildCheckProvider.cs
+  - src/BuildChecks/CheckAlwaysCopyToOutput.cs
+  - src/BuildChecks/CheckAreCopyToOutputDirectoryFilesValid.cs
+  - src/BuildChecks/CheckCopyUpToDateMarkersValid.cs
+  repository_tree:
+    status: captured
+    sha: 59f4f7a43349030cd95b94b57dbb81086a1762d9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'The BuildUpToDateChecker is a tool that will help catch common incremental build problems. The tool
+    will run against an MSBuild project (or project tree) and analyze it. Currently, it looks for five common issues:
+    1. Items with CopyToOutputDirectory set to ''Always''. 2. Items with CopyToOutputDirectory set to ''PreserveNewest''
+    where the source file is newer (based on file timestamp) than the copied output file. 3. Reference items that
+    are newer than the generated CopyUpToDateMarker (*.copycomplete) file. 4. Any input files that are newer than
+    the newest output file. 5. Any output files that do not exist.'
+  why_used: Performs a fast check of MSBuild projects to see if they are up to date or if they require a rebuild.
+    This helps locate overbuilding scenarios.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/BuildChecks/BuildCheckProvider.cs,
+    src/BuildChecks/CheckAlwaysCopyToOutput.cs, src/BuildChecks/CheckAreCopyToOutputDirectoryFilesValid.cs, src/BuildChecks/CheckCopyUpToDateMarkersValid.cs'
+  setup_and_usage:
+  - 'Usage: NOTE: The BuildUpToDateChecker tool uses a feature (project graph generation) requiring MSBuild 16.4
+    which is currently in preview. You can download this preview here. If you have multiple installations (or aren''t
+    using a Visual Studio Command Prompt), be sure to use the --msbuild argument to point to this version.'
+  - 'Usage: In order for the BuildUpToDateChecker tool to be accurate, the first step is to do a full build with
+    MSBuild:'
+  - 'Usage: msbuild my_root_project.proj'
+  - 'Usage: Once built, use this tool as follows:'
+  - 'Usage: .\BuildUpToDateChecker.exe my_root_project.proj'
+  - 'Usage: Output will be generated to the console.'
+  - 'Usage: Project results will (by default) be output to file ".\project-results.json".'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BuildUpToDateChecker/blob/master/README.md
+  path: README.md
+  blob_sha: 3c98de4dd082dfe27c20cbc5989afc9107e8a79c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 90665
+- type: Git tree
+  status: captured
+  sha: 59f4f7a43349030cd95b94b57dbb81086a1762d9
+  truncated: false
+- type: source_file
+  path: src/BuildChecks/BuildCheckProvider.cs
+  blob_sha: 4fbbf97b295bc1b5c75f70f3f62dc938cf0d3b30
+  retrieved: true
+- type: source_file
+  path: src/BuildChecks/CheckAlwaysCopyToOutput.cs
+  blob_sha: e4de1fd6170c00537a8c1fb0d053baf997eb9d86
+  retrieved: true
+- type: source_file
+  path: src/BuildChecks/CheckAreCopyToOutputDirectoryFilesValid.cs
+  blob_sha: a6cdaa7ad3e0035fc543507e1f8fb1fbdb099ac4
+  retrieved: true
+- type: source_file
+  path: src/BuildChecks/CheckCopyUpToDateMarkersValid.cs
+  blob_sha: ab8d1b20e82e5237c4cfb09b88306db8176c9d4f
+  retrieved: true

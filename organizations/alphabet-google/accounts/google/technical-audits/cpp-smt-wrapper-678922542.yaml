@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:01:35+00:00'
+evidence_fingerprint: c9a639d4ac914046df382ad171a9ac12935e0c55ca44dcadbcf843215490c6a5
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/cpp-smt-wrapper
+  repository_id: 678922542
+  url: https://github.com/google/cpp-smt-wrapper
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-08-15T17:56:16Z'
+  stars: 4
+  readme_url: https://github.com/google/cpp-smt-wrapper/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7c75f9506b8a3f5be1e0475d7aa313718e1a84ca
+  manifest_paths: []
+  source_files_inspected:
+  - src/base/source_location.h
+  - src/base/source_location_test.cc
+  - src/base/status_builder.cc
+  - src/base/status_builder.h
+  repository_tree:
+    status: captured
+    sha: d2e2a50484cd0cc00713fe14e58dfed6ab2b7e93
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Please Note: This is not an officially supported Google product.'
+  why_used: 'Please Note: This is not an officially supported Google product.'
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Starlark
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/base/source_location.h,
+    src/base/source_location_test.cc, src/base/status_builder.cc, src/base/status_builder.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/cpp-smt-wrapper/blob/main/README.md
+  path: README.md
+  blob_sha: 7c75f9506b8a3f5be1e0475d7aa313718e1a84ca
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 348413
+    Starlark: 12771
+- type: Git tree
+  status: captured
+  sha: d2e2a50484cd0cc00713fe14e58dfed6ab2b7e93
+  truncated: false
+- type: source_file
+  path: src/base/source_location.h
+  blob_sha: 70ba52b78b4d6163b91a16844e796134c6dd75e4
+  retrieved: true
+- type: source_file
+  path: src/base/source_location_test.cc
+  blob_sha: 7f5bd067b0403f73eb43a7ad274a71714144eccc
+  retrieved: true
+- type: source_file
+  path: src/base/status_builder.cc
+  blob_sha: 29ddcdbfab3fb64ac7b162a28a70b0ea4dee0381
+  retrieved: true
+- type: source_file
+  path: src/base/status_builder.h
+  blob_sha: 0e3c53a5c5c52d1f69a8b65fe34f5c15f1fba7bf
+  retrieved: true

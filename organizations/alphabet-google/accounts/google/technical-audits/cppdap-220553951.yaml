@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:02:47+00:00'
+evidence_fingerprint: ec066ac35f4b72a55f9194961af2488e58e3511ef58fc88d1616e4b918743d9b
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/cppdap
+  repository_id: 220553951
+  url: https://github.com/google/cppdap
+  description: C++ library for the Debug Adapter Protocol
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-02-22T22:18:35Z'
+  stars: 192
+  readme_url: https://github.com/google/cppdap/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cd45bed78b365da78cb3f60495cf5271606b022a
+  manifest_paths:
+  - CMakeLists.txt
+  - examples/vscode/package.json
+  source_files_inspected:
+  - src/any_test.cpp
+  - src/chan.h
+  - src/chan_test.cpp
+  - src/content_stream.cpp
+  repository_tree:
+    status: captured
+    sha: af0419487d18687e0ca4cef2618ff94bae65dcb4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: cppdap is a C++11 library ("SDK") implementation of the Debug Adapter Protocol, providing an API for
+    implementing a DAP client or server.
+  why_used: C++ library for the Debug Adapter Protocol
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Go
+    - CMake
+    - Shell
+    - C
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/any_test.cpp,
+    src/chan.h, src/chan_test.cpp, src/content_stream.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/cppdap/blob/main/README.md
+  path: README.md
+  blob_sha: cd45bed78b365da78cb3f60495cf5271606b022a
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: d56bce0ed55117c5a0933381027ffb4e1b8a5f1e
+  retrieved: true
+- type: manifest
+  path: examples/vscode/package.json
+  blob_sha: 9a524131d104777f2d2e494f04adfc03712aec58
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 419426
+    Go: 27816
+    CMake: 16340
+    Shell: 6215
+    C: 4772
+    Batchfile: 1410
+- type: Git tree
+  status: captured
+  sha: af0419487d18687e0ca4cef2618ff94bae65dcb4
+  truncated: false
+- type: source_file
+  path: src/any_test.cpp
+  blob_sha: 7dfb73ce86f1e24d8fe0392bf2baa3d9645749ca
+  retrieved: true
+- type: source_file
+  path: src/chan.h
+  blob_sha: f2345e968908ad9683e7b174f63cc8fff5ba919f
+  retrieved: true
+- type: source_file
+  path: src/chan_test.cpp
+  blob_sha: 4d7e0a43aee7efbca7f5880c6ff18d1ddf46100d
+  retrieved: true
+- type: source_file
+  path: src/content_stream.cpp
+  blob_sha: c5264aad1f4d6c3bcd28284a840d35854c551a85
+  retrieved: true

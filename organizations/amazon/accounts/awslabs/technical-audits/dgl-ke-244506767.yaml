@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:04:31+00:00'
+evidence_fingerprint: 1141f944758c0049013750b51aaa75c1fe0df655dc781247af5d4982cc1695b8
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/dgl-ke
+  repository_id: 244506767
+  url: https://github.com/awslabs/dgl-ke
+  description: High performance, easy-to-use, and scalable package for learning large-scale knowledge graph embeddings.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-06T18:22:51Z'
+  stars: 1338
+  readme_url: https://github.com/awslabs/dgl-ke/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 668e3ab5453ee49e09adfeb7f900f6f7f8af1939
+  manifest_paths:
+  - docs/Makefile
+  - python/setup.py
+  source_files_inspected:
+  - python/dglke/__init__.py
+  - python/dglke/convert.py
+  - python/dglke/dataloader/__init__.py
+  - python/dglke/dataloader/KGDataset.py
+  repository_tree:
+    status: captured
+    sha: 9f56ad509a46ccac0e6a50d8f30173ecd52077bb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Documentation
+  why_used: High performance, easy-to-use, and scalable package for learning large-scale knowledge graph embeddings.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: python/dglke/__init__.py,
+    python/dglke/convert.py, python/dglke/dataloader/__init__.py, python/dglke/dataloader/KGDataset.py'
+  setup_and_usage:
+  - 'A Quick Start: To install the latest version of DGL-KE run:'
+  - 'A Quick Start: sudo pip3 install dgl'
+  - 'A Quick Start: sudo pip3 install dglke'
+  - 'A Quick Start: Train a transE model on FB15k dataset by running the following command:'
+  - 'A Quick Start: DGLBACKEND=pytorch dglke_train --model_name TransE_l2 --dataset FB15k --batch_size 1000 \'
+  - 'A Quick Start: --neg_sample_size 200 --hidden_dim 400 --gamma 19.9 --lr 0.25 --max_step 500 --log_interval
+    100 \'
+  - 'A Quick Start: --batch_size_eval 16 -adv --regularization_coef 1.00E-09 --test --num_thread 1 --num_proc 8'
+  - 'A Quick Start: This command will download the FB15k dataset, train the transE model and save the trained embeddings
+    into the file.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/dgl-ke/blob/master/README.md
+  path: README.md
+  blob_sha: 668e3ab5453ee49e09adfeb7f900f6f7f8af1939
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 69fe55ecfa9aade66e1412aef0ee7d04a9bcde86
+  retrieved: true
+- type: manifest
+  path: python/setup.py
+  blob_sha: 08a796d95893ac982d1ac3324a9988f8f649abcf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 435452
+    Jupyter Notebook: 41134
+    Shell: 18196
+- type: Git tree
+  status: captured
+  sha: 9f56ad509a46ccac0e6a50d8f30173ecd52077bb
+  truncated: false
+- type: source_file
+  path: python/dglke/__init__.py
+  blob_sha: 8f2ab5025619bfc74f5b30bdf589106a2678c5a3
+  retrieved: true
+- type: source_file
+  path: python/dglke/convert.py
+  blob_sha: dadae7e926bc0052e61b860a22fda3b0ec0f0195
+  retrieved: true
+- type: source_file
+  path: python/dglke/dataloader/__init__.py
+  blob_sha: b859b5c7605cf7dcb87ad828f9b4c1b7b83fa4e2
+  retrieved: true
+- type: source_file
+  path: python/dglke/dataloader/KGDataset.py
+  blob_sha: 57e881af2b962cc3190b605a67abe2378a9e0c2c
+  retrieved: true

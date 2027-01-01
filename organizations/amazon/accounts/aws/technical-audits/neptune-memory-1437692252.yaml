@@ -1,0 +1,118 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:23:24+00:00'
+evidence_fingerprint: 03b9753a519d2a441bf3a76570b85ab2ebec59198aa35242421115b467442843
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/neptune-memory
+  repository_id: 1437692252
+  url: https://github.com/aws/neptune-memory
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-24T21:50:44Z'
+  stars: 164
+  readme_url: https://github.com/aws/neptune-memory/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4e9fb0f5ae5beffa31b3d9bf9562c26a8f1176f8
+  manifest_paths:
+  - Makefile
+  - pyproject.toml
+  - setup.py
+  source_files_inspected:
+  - integrations/showcase/app.py
+  - neptune_memory/backfill/cli.py
+  - neptune_memory/control/cli.py
+  - neptune_memory/episode_index/__main__.py
+  repository_tree:
+    status: captured
+    sha: 91753827449fdbad3fcee8f03012aa3d279b13a9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Persistent context graph memory for AI agents, backed by Amazon Neptune Analytics.
+  why_used: Persistent context graph memory for AI agents, backed by Amazon Neptune Analytics.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - HTML
+    - Makefile
+    - Vim Snippet
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - certifi
+    - detect-secrets
+    - mcp
+    - opentelemetry-api
+    - opentelemetry-sdk
+    - pyyaml
+    - starlette
+    - strands-agents
+    - tantivy
+    - uvicorn
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: integrations/showcase/app.py,
+    neptune_memory/backfill/cli.py, neptune_memory/control/cli.py, neptune_memory/episode_index/__main__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/neptune-memory/blob/main/README.md
+  path: README.md
+  blob_sha: 4e9fb0f5ae5beffa31b3d9bf9562c26a8f1176f8
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 98d507cd3d075c9db40d90377da471324123bdd5
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 834ff00d405a6346fa57bfbe1a385a0691ca9e66
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 5b23431c9ab7c826f60655d0212d4cc9c3616c83
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 16043373
+    Shell: 687028
+    HTML: 195451
+    Makefile: 4382
+    Vim Snippet: 3322
+- type: Git tree
+  status: captured
+  sha: 91753827449fdbad3fcee8f03012aa3d279b13a9
+  truncated: false
+- type: source_file
+  path: integrations/showcase/app.py
+  blob_sha: 5e26992fe1c10132424f60106064bb22145eb20d
+  retrieved: true
+- type: source_file
+  path: neptune_memory/backfill/cli.py
+  blob_sha: 7adca5e09f5d0280b1b988a3a5c99a65196e0425
+  retrieved: true
+- type: source_file
+  path: neptune_memory/control/cli.py
+  blob_sha: f536bc2be45483ddbda8f6faf6c901174af9f653
+  retrieved: true
+- type: source_file
+  path: neptune_memory/episode_index/__main__.py
+  blob_sha: ed2ed61d005d762522400263ac5a98ee360813bf
+  retrieved: true

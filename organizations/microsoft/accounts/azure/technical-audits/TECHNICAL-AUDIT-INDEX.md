@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-12-31T21:28:12+00:00
+Updated: 2027-01-01T10:26:03+00:00
 
 ## Status counts
 
-- evidence_only: 605
+- evidence_only: 627
 - insufficient_evidence: 4
 
 ## Repository dossiers
@@ -45,16 +45,38 @@ Updated: 2026-12-31T21:28:12+00:00
 | acr-build-308560424 | evidence_only | [acr-build-308560424.md](acr-build-308560424.md) | [acr-build-308560424.yaml](acr-build-308560424.yaml) |
 | acr-builder-98698223 | evidence_only | [acr-builder-98698223.md](acr-builder-98698223.md) | [acr-builder-98698223.yaml](acr-builder-98698223.yaml) |
 | acr-cli-193805272 | evidence_only | [acr-cli-193805272.md](acr-cli-193805272.md) | [acr-cli-193805272.yaml](acr-cli-193805272.yaml) |
+| acr-docker-credential-helper-93002125 | evidence_only | [acr-docker-credential-helper-93002125.md](acr-docker-credential-helper-93002125.md) | [acr-docker-credential-helper-93002125.yaml](acr-docker-credential-helper-93002125.yaml) |
+| acr-task-commands-190519329 | evidence_only | [acr-task-commands-190519329.md](acr-task-commands-190519329.md) | [acr-task-commands-190519329.yaml](acr-task-commands-190519329.yaml) |
+| acr-web-manager-73516199 | evidence_only | [acr-web-manager-73516199.md](acr-web-manager-73516199.md) | [acr-web-manager-73516199.yaml](acr-web-manager-73516199.yaml) |
 | acs-78799422 | evidence_only | [acs-78799422.md](acs-78799422.md) | [acs-78799422.yaml](acs-78799422.yaml) |
+| acs-demos-81616771 | evidence_only | [acs-demos-81616771.md](acs-demos-81616771.md) | [acs-demos-81616771.yaml](acs-demos-81616771.yaml) |
 | acs-deployment-tutorial-88418799 | evidence_only | [acs-deployment-tutorial-88418799.md](acs-deployment-tutorial-88418799.md) | [acs-deployment-tutorial-88418799.yaml](acs-deployment-tutorial-88418799.yaml) |
+| acs-engine-66011370 | evidence_only | [acs-engine-66011370.md](acs-engine-66011370.md) | [acs-engine-66011370.yaml](acs-engine-66011370.yaml) |
 | acss-preview-481264489 | evidence_only | [acss-preview-481264489.md](acss-preview-481264489.md) | [acss-preview-481264489.yaml](acss-preview-481264489.yaml) |
+| action-release-workflows-712101065 | evidence_only | [action-release-workflows-712101065.md](action-release-workflows-712101065.md) | [action-release-workflows-712101065.yaml](action-release-workflows-712101065.yaml) |
+| actions-199838560 | evidence_only | [actions-199838560.md](actions-199838560.md) | [actions-199838560.yaml](actions-199838560.yaml) |
+| actions-toolkit-337497418 | evidence_only | [actions-toolkit-337497418.md](actions-toolkit-337497418.md) | [actions-toolkit-337497418.yaml](actions-toolkit-337497418.yaml) |
+| actions-workflow-samples-202136150 | evidence_only | [actions-workflow-samples-202136150.md](actions-workflow-samples-202136150.md) | [actions-workflow-samples-202136150.yaml](actions-workflow-samples-202136150.yaml) |
+| actions-workflow-templates-235465037 | evidence_only | [actions-workflow-templates-235465037.md](actions-workflow-templates-235465037.md) | [actions-workflow-templates-235465037.yaml](actions-workflow-templates-235465037.yaml) |
+| activate-genai-701231130 | evidence_only | [activate-genai-701231130.md](activate-genai-701231130.md) | [activate-genai-701231130.yaml](activate-genai-701231130.yaml) |
+| active-learning-workshop-128486475 | evidence_only | [active-learning-workshop-128486475.md](active-learning-workshop-128486475.md) | [active-learning-workshop-128486475.yaml](active-learning-workshop-128486475.yaml) |
 | adaw-426782252 | evidence_only | [adaw-426782252.md](adaw-426782252.md) | [adaw-426782252.yaml](adaw-426782252.yaml) |
+| ade-extensibility-model-terraform-790889518 | evidence_only | [ade-extensibility-model-terraform-790889518.md](ade-extensibility-model-terraform-790889518.md) | [ade-extensibility-model-terraform-790889518.yaml](ade-extensibility-model-terraform-790889518.yaml) |
 | adlawithr-gettingstarted-101329988 | evidence_only | [adlawithr-gettingstarted-101329988.md](adlawithr-gettingstarted-101329988.md) | [adlawithr-gettingstarted-101329988.yaml](adlawithr-gettingstarted-101329988.yaml) |
+| adls-lakehouse-demo-1243188848 | evidence_only | [adls-lakehouse-demo-1243188848.md](adls-lakehouse-demo-1243188848.md) | [adls-lakehouse-demo-1243188848.yaml](adls-lakehouse-demo-1243188848.yaml) |
+| adlsgen1togen2migration-406384392 | evidence_only | [adlsgen1togen2migration-406384392.md](adlsgen1togen2migration-406384392.md) | [adlsgen1togen2migration-406384392.yaml](adlsgen1togen2migration-406384392.yaml) |
 | adme-solution-accelerators-852393757 | evidence_only | [adme-solution-accelerators-852393757.md](adme-solution-accelerators-852393757.md) | [adme-solution-accelerators-852393757.yaml](adme-solution-accelerators-852393757.yaml) |
+| ado-summary-agent-1025614274 | evidence_only | [ado-summary-agent-1025614274.md](ado-summary-agent-1025614274.md) | [ado-summary-agent-1025614274.yaml](ado-summary-agent-1025614274.yaml) |
+| adx-automation-agent-122587678 | evidence_only | [adx-automation-agent-122587678.md](adx-automation-agent-122587678.md) | [adx-automation-agent-122587678.yaml](adx-automation-agent-122587678.yaml) |
+| adx-automation-client-122587404 | evidence_only | [adx-automation-client-122587404.md](adx-automation-client-122587404.md) | [adx-automation-client-122587404.yaml](adx-automation-client-122587404.yaml) |
+| adx-automation-monitor-122708608 | evidence_only | [adx-automation-monitor-122708608.md](adx-automation-monitor-122708608.md) | [adx-automation-monitor-122708608.yaml](adx-automation-monitor-122708608.yaml) |
+| adx-automation-services-122587541 | evidence_only | [adx-automation-services-122587541.md](adx-automation-services-122587541.md) | [adx-automation-services-122587541.yaml](adx-automation-services-122587541.yaml) |
 | adx-in-a-day-544712932 | evidence_only | [adx-in-a-day-544712932.md](adx-in-a-day-544712932.md) | [adx-in-a-day-544712932.yaml](adx-in-a-day-544712932.yaml) |
 | adx-in-a-day-lab1-548753392 | evidence_only | [adx-in-a-day-lab1-548753392.md](adx-in-a-day-lab1-548753392.md) | [adx-in-a-day-lab1-548753392.yaml](adx-in-a-day-lab1-548753392.yaml) |
 | adx-in-a-day-lab2-548756529 | evidence_only | [adx-in-a-day-lab2-548756529.md](adx-in-a-day-lab2-548756529.md) | [adx-in-a-day-lab2-548756529.yaml](adx-in-a-day-lab2-548756529.yaml) |
+| adx-mon-586116083 | evidence_only | [adx-mon-586116083.md](adx-mon-586116083.md) | [adx-mon-586116083.yaml](adx-mon-586116083.yaml) |
 | adxiotanalytics-458194255 | evidence_only | [adxiotanalytics-458194255.md](adxiotanalytics-458194255.md) | [adxiotanalytics-458194255.yaml](adxiotanalytics-458194255.yaml) |
+| aed-oobe-327101901 | evidence_only | [aed-oobe-327101901.md](aed-oobe-327101901.md) | [aed-oobe-327101901.yaml](aed-oobe-327101901.yaml) |
 | agentbaker-239001792 | evidence_only | [agentbaker-239001792.md](agentbaker-239001792.md) | [agentbaker-239001792.yaml](agentbaker-239001792.yaml) |
 | agenticaha-1126283141 | evidence_only | [agenticaha-1126283141.md](agenticaha-1126283141.md) | [agenticaha-1126283141.yaml](agenticaha-1126283141.yaml) |
 | agentverse-1224524691 | evidence_only | [agentverse-1224524691.md](agentverse-1224524691.md) | [agentverse-1224524691.yaml](agentverse-1224524691.yaml) |

@@ -1,0 +1,69 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:05:50+00:00'
+evidence_fingerprint: 4865cb9395181492641b4a89df7103f7905e09565ee28e74aac14b11cc788c06
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/action-release-workflows
+  repository_id: 712101065
+  url: https://github.com/Azure/action-release-workflows
+  description: github action release workflows
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-21T09:06:07Z'
+  stars: 1
+  readme_url: https://github.com/Azure/action-release-workflows/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1bfa55b4c74ecbb2d7c211a8b664de61bf25d1fe
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: b482b3914c83bff9c3190ba2e2fb613b53631c39
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Reusable GitHub Actions workflows for automated releases. Includes AI-powered version classification,
+    signed commits, changelog generation, and release PR creation.
+  why_used: github action release workflows
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Usage: Manual Dispatch: Trigger from the Actions tab or via CLI:'
+  - 'Usage: Reusable Workflow: Call from your repository''s workflow:'
+  - 'Usage: Reusable Workflow: name: Release Proposal'
+  - 'Usage: Reusable Workflow: description: ''Version bump type'''
+  - 'Usage: Reusable Workflow: description: ''Path to CHANGELOG.md'''
+  - 'Usage: Reusable Workflow: default: ''./CHANGELOG.md'''
+  - 'Usage: Reusable Workflow: uses: Azure/action-release-workflows/.github/workflows/release-proposal.yaml@main'
+  - 'Usage: Reusable Workflow: version_type: ${{ inputs.version_type || '''' }}'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/action-release-workflows/blob/main/README.md
+  path: README.md
+  blob_sha: 1bfa55b4c74ecbb2d7c211a8b664de61bf25d1fe
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: b482b3914c83bff9c3190ba2e2fb613b53631c39
+  truncated: false

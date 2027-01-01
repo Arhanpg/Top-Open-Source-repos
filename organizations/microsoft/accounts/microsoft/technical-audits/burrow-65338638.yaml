@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:11:59+00:00'
+evidence_fingerprint: 7c33018638771b34ceb32c016dfeb572a7b55c0cc5cd31c7c08eb876b3e0c277
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Burrow
+  repository_id: 65338638
+  url: https://github.com/microsoft/Burrow
+  description: Kafka Consumer Lag Checking
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2023-06-12T20:53:08Z'
+  stars: 4
+  readme_url: https://github.com/microsoft/Burrow/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 99bfe31f7ada7cb1b3667a627ad931486053cd10
+  manifest_paths:
+  - Dockerfile
+  source_files_inspected:
+  - main.go
+  - config.go
+  - debug.go
+  - http_server.go
+  repository_tree:
+    status: captured
+    sha: 8ee0cc2ccdd16a817d8c3dc41e0d321f6da34c69
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Burrow is a monitoring companion for Apache Kafka that provides consumer lag checking as a service without
+    the need for specifying thresholds. It monitors committed offsets for all consumers and calculates the status
+    of those consumers on demand. An HTTP endpoint is provided to request status on demand, as well as provide other
+    Kafka cluster information. There are also configurable notifiers that can send status out via email or HTTP
+    calls to another service.
+  why_used: Kafka Consumer Lag Checking
+  core_features:
+  - name: NO THRESHOLDS! Groups are evaluated over a sliding window.
+    description: NO THRESHOLDS! Groups are evaluated over a sliding window.
+    evidence:
+    - README.md#Features
+  - name: Multiple Kafka Cluster support
+    description: Multiple Kafka Cluster support
+    evidence:
+    - README.md#Features
+  - name: Automatically monitors all consumers using Kafka-committed offsets
+    description: Automatically monitors all consumers using Kafka-committed offsets
+    evidence:
+    - README.md#Features
+  - name: Configurable support for Zookeeper-committed offsets
+    description: Configurable support for Zookeeper-committed offsets
+    evidence:
+    - README.md#Features
+  - name: Configurable support for Storm-committed offsets
+    description: Configurable support for Storm-committed offsets
+    evidence:
+    - README.md#Features
+  - name: HTTP endpoint for consumer group status, as well as broker and consumer information
+    description: HTTP endpoint for consumer group status, as well as broker and consumer information
+    evidence:
+    - README.md#Features
+  - name: Configurable emailer for sending alerts for specific groups
+    description: Configurable emailer for sending alerts for specific groups
+    evidence:
+    - README.md#Features
+  - name: Configurable HTTP client for sending alerts to another system for all groups
+    description: Configurable HTTP client for sending alerts to another system for all groups
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Go
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.go, config.go,
+    debug.go, http_server.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Burrow/blob/master/README.md
+  path: README.md
+  blob_sha: 99bfe31f7ada7cb1b3667a627ad931486053cd10
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 03cc605f9886be5217e82a09635d793d7b3f1420
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 119331
+    Dockerfile: 504
+- type: Git tree
+  status: captured
+  sha: 8ee0cc2ccdd16a817d8c3dc41e0d321f6da34c69
+  truncated: false
+- type: source_file
+  path: main.go
+  blob_sha: 5cdb191ebeb6344eedc88665340065cd65918057
+  retrieved: true
+- type: source_file
+  path: config.go
+  blob_sha: e1c217277d21dc52a1f33c455a09cb95da605839
+  retrieved: true
+- type: source_file
+  path: debug.go
+  blob_sha: 953de3feec2533b4963639bf7f2448710e80203c
+  retrieved: true
+- type: source_file
+  path: http_server.go
+  blob_sha: 63e6f0dd48aab36da0764c5affa221ee8c463dbb
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-31T21:27:47+00:00
+Updated: 2027-01-01T10:26:06+00:00
 
 ## Status counts
 
-- evidence_only: 606
+- evidence_only: 629
 - insufficient_evidence: 6
 
 ## Repository dossiers
@@ -607,6 +607,29 @@ Updated: 2026-12-31T21:27:47+00:00
 | document-analytics-on-bigquery-954201436 | evidence_only | [document-analytics-on-bigquery-954201436.md](document-analytics-on-bigquery-954201436.md) | [document-analytics-on-bigquery-954201436.yaml](document-analytics-on-bigquery-954201436.yaml) |
 | document-intake-accelerator-532043924 | evidence_only | [document-intake-accelerator-532043924.md](document-intake-accelerator-532043924.md) | [document-intake-accelerator-532043924.yaml](document-intake-accelerator-532043924.yaml) |
 | documentai-fraud-detection-demo-350429510 | evidence_only | [documentai-fraud-detection-demo-350429510.md](documentai-fraud-detection-demo-350429510.md) | [documentai-fraud-detection-demo-350429510.yaml](documentai-fraud-detection-demo-350429510.yaml) |
+| documentai-notebooks-343931356 | evidence_only | [documentai-notebooks-343931356.md](documentai-notebooks-343931356.md) | [documentai-notebooks-343931356.yaml](documentai-notebooks-343931356.yaml) |
+| documentai-sheets-plugin-553266985 | evidence_only | [documentai-sheets-plugin-553266985.md](documentai-sheets-plugin-553266985.md) | [documentai-sheets-plugin-553266985.yaml](documentai-sheets-plugin-553266985.yaml) |
+| dotnet-docs-samples-43513481 | evidence_only | [dotnet-docs-samples-43513481.md](dotnet-docs-samples-43513481.md) | [dotnet-docs-samples-43513481.yaml](dotnet-docs-samples-43513481.yaml) |
+| dotnet-migration-sample-373486469 | evidence_only | [dotnet-migration-sample-373486469.md](dotnet-migration-sample-373486469.md) | [dotnet-migration-sample-373486469.yaml](dotnet-migration-sample-373486469.yaml) |
+| dpi-accelerator-beckn-onix-1059877887 | evidence_only | [dpi-accelerator-beckn-onix-1059877887.md](dpi-accelerator-beckn-onix-1059877887.md) | [dpi-accelerator-beckn-onix-1059877887.yaml](dpi-accelerator-beckn-onix-1059877887.yaml) |
+| drupal-docker-223016735 | evidence_only | [drupal-docker-223016735.md](drupal-docker-223016735.md) | [drupal-docker-223016735.yaml](drupal-docker-223016735.yaml) |
+| dynamodb-spanner-migration-161715453 | evidence_only | [dynamodb-spanner-migration-161715453.md](dynamodb-spanner-migration-161715453.md) | [dynamodb-spanner-migration-161715453.yaml](dynamodb-spanner-migration-161715453.yaml) |
+| earth-ml-171539952 | evidence_only | [earth-ml-171539952.md](earth-ml-171539952.md) | [earth-ml-171539952.yaml](earth-ml-171539952.yaml) |
+| earthengine-bigquery-automation-demo-543339367 | evidence_only | [earthengine-bigquery-automation-demo-543339367.md](earthengine-bigquery-automation-demo-543339367.md) | [earthengine-bigquery-automation-demo-543339367.yaml](earthengine-bigquery-automation-demo-543339367.yaml) |
+| eda-examples-321475455 | evidence_only | [eda-examples-321475455.md](eda-examples-321475455.md) | [eda-examples-321475455.yaml](eda-examples-321475455.yaml) |
+| edu-resources-188590628 | evidence_only | [edu-resources-188590628.md](edu-resources-188590628.md) | [edu-resources-188590628.yaml](edu-resources-188590628.yaml) |
+| education-data-platform-591343376 | evidence_only | [education-data-platform-591343376.md](education-data-platform-591343376.md) | [education-data-platform-591343376.yaml](education-data-platform-591343376.yaml) |
+| elasticsearch-docker-216917299 | evidence_only | [elasticsearch-docker-216917299.md](elasticsearch-docker-216917299.md) | [elasticsearch-docker-216917299.yaml](elasticsearch-docker-216917299.yaml) |
+| elcarro-oracle-operator-366936468 | evidence_only | [elcarro-oracle-operator-366936468.md](elcarro-oracle-operator-366936468.md) | [elcarro-oracle-operator-366936468.yaml](elcarro-oracle-operator-366936468.yaml) |
+| elixir-runtime-101318311 | evidence_only | [elixir-runtime-101318311.md](elixir-runtime-101318311.md) | [elixir-runtime-101318311.yaml](elixir-runtime-101318311.yaml) |
+| elixir-samples-101318881 | evidence_only | [elixir-samples-101318881.md](elixir-samples-101318881.md) | [elixir-samples-101318881.yaml](elixir-samples-101318881.yaml) |
+| emblem-367420635 | evidence_only | [emblem-367420635.md](emblem-367420635.md) | [emblem-367420635.yaml](emblem-367420635.yaml) |
+| endpoints-codelab-android-19830343 | evidence_only | [endpoints-codelab-android-19830343.md](endpoints-codelab-android-19830343.md) | [endpoints-codelab-android-19830343.yaml](endpoints-codelab-android-19830343.yaml) |
+| endpoints-developer-portal-sample-content-132795316 | evidence_only | [endpoints-developer-portal-sample-content-132795316.md](endpoints-developer-portal-sample-content-132795316.md) | [endpoints-developer-portal-sample-content-132795316.yaml](endpoints-developer-portal-sample-content-132795316.yaml) |
+| endpoints-framework-gradle-plugin-69406311 | evidence_only | [endpoints-framework-gradle-plugin-69406311.md](endpoints-framework-gradle-plugin-69406311.md) | [endpoints-framework-gradle-plugin-69406311.yaml](endpoints-framework-gradle-plugin-69406311.yaml) |
+| endpoints-framework-maven-plugin-69406496 | evidence_only | [endpoints-framework-maven-plugin-69406496.md](endpoints-framework-maven-plugin-69406496.md) | [endpoints-framework-maven-plugin-69406496.yaml](endpoints-framework-maven-plugin-69406496.yaml) |
+| endpoints-grpcrest-python-127254556 | evidence_only | [endpoints-grpcrest-python-127254556.md](endpoints-grpcrest-python-127254556.md) | [endpoints-grpcrest-python-127254556.yaml](endpoints-grpcrest-python-127254556.yaml) |
+| endpoints-proto-datastore-9479136 | evidence_only | [endpoints-proto-datastore-9479136.md](endpoints-proto-datastore-9479136.md) | [endpoints-proto-datastore-9479136.yaml](endpoints-proto-datastore-9479136.yaml) |
 | ez-wsi-dicomweb-607867551 | evidence_only | [ez-wsi-dicomweb-607867551.md](ez-wsi-dicomweb-607867551.md) | [ez-wsi-dicomweb-607867551.yaml](ez-wsi-dicomweb-607867551.yaml) |
 | filestore-snapshot-scheduler-527922435 | evidence_only | [filestore-snapshot-scheduler-527922435.md](filestore-snapshot-scheduler-527922435.md) | [filestore-snapshot-scheduler-527922435.yaml](filestore-snapshot-scheduler-527922435.yaml) |
 | github-557646489 | insufficient_evidence | [github-557646489.md](github-557646489.md) | [github-557646489.yaml](github-557646489.yaml) |

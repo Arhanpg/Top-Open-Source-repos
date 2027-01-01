@@ -1,0 +1,135 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:22:19+00:00'
+evidence_fingerprint: bc40bdcc5b8d29392791b6afb6125e9b3f5d3a17fc91dda616498452ad3bbc36
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-frauddetector-mlops-multiaccount-cdk
+  repository_id: 330509403
+  url: https://github.com/aws-samples/amazon-frauddetector-mlops-multiaccount-cdk
+  description: This MLOPS solution uses code pipeline to deploy Amazon Fraud Detector into multiple accounts using
+    CDK
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-05-12T03:42:13Z'
+  stars: 6
+  readme_url: https://github.com/aws-samples/amazon-frauddetector-mlops-multiaccount-cdk/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ae8d2f1d2d82229ef1a2f76e6bac0837c11310f6
+  manifest_paths:
+  - build/requirements.txt
+  - src/requirements.txt
+  - tests/requirements.txt
+  - infra/src/requirements.txt
+  source_files_inspected:
+  - infra/src/app.py
+  - infra/src/__init__.py
+  - infra/src/app_config_parser.py
+  - infra/src/app_deploy_config.py
+  repository_tree:
+    status: captured
+    sha: 660328cb139ce1f90da70dbe640df62bf79bcc61
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Lets get **AWS Fraud detector** up and running in a single account first using a Notebook!
+  why_used: This MLOPS solution uses code pipeline to deploy Amazon Fraud Detector into multiple accounts using
+    CDK
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-cdk.assets
+    - aws-cdk.aws-cloudformation
+    - aws-cdk.aws-codebuild
+    - aws-cdk.aws-codecommit
+    - aws-cdk.aws-codedeploy
+    - aws-cdk.aws-codepipeline
+    - aws-cdk.aws-codepipeline-actions
+    - aws-cdk.aws-iam
+    - aws-cdk.aws-kms
+    - aws-cdk.aws-lambda
+    - aws-cdk.aws-s3
+    - aws-cdk.aws-s3-assets
+    - aws-cdk.aws-sns
+    - aws-cdk.aws-sns-subscriptions
+    - aws-cdk.aws-stepfunctions
+    - aws-cdk.aws_codestarconnections
+    - aws-cdk.core
+    - boto3
+    - ddt
+    - pandas
+    - pyflakes
+    - pytest
+    - s3fs
+    - sklearn
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: infra/src/app.py,
+    infra/src/__init__.py, infra/src/app_config_parser.py, infra/src/app_deploy_config.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-frauddetector-mlops-multiaccount-cdk/blob/main/README.md
+  path: README.md
+  blob_sha: ae8d2f1d2d82229ef1a2f76e6bac0837c11310f6
+  retrieved: true
+- type: manifest
+  path: build/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: src/requirements.txt
+  blob_sha: fae7af0c4cc628a4193965c2ea3a059b95279195
+  retrieved: true
+- type: manifest
+  path: tests/requirements.txt
+  blob_sha: 24234b2fc5ad88a35f00e580738d2574ceae0ea9
+  retrieved: true
+- type: manifest
+  path: infra/src/requirements.txt
+  blob_sha: 0c9c78a4d89dc30bccabfc8b11367fcedac33c50
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 200746
+    Jupyter Notebook: 15531
+    Shell: 3883
+- type: Git tree
+  status: captured
+  sha: 660328cb139ce1f90da70dbe640df62bf79bcc61
+  truncated: false
+- type: source_file
+  path: infra/src/app.py
+  blob_sha: 6a79750b7a76e8240a4ffb8ca792f67577f7f680
+  retrieved: true
+- type: source_file
+  path: infra/src/__init__.py
+  blob_sha: 5c0f9fcd2af38c37b9a3f4981ca90c20dbbd2bdf
+  retrieved: true
+- type: source_file
+  path: infra/src/app_config_parser.py
+  blob_sha: a28fbf883ae878d4a1f1f7b9b01ab5b2df4c9ca3
+  retrieved: true
+- type: source_file
+  path: infra/src/app_deploy_config.py
+  blob_sha: ffc8dda99d3bb62c2e1a5d09ac5360048f1cbd7a
+  retrieved: true

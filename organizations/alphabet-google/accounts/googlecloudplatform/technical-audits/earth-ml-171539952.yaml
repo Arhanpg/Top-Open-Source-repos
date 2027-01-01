@@ -1,0 +1,174 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:07:44+00:00'
+evidence_fingerprint: 85fb837f81839b57013623f8523eb6c096d21ce1cb1afe61bfaa58b40cf279b2
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/earth-ml
+  repository_id: 171539952
+  url: https://github.com/GoogleCloudPlatform/earth-ml
+  description: Use a TensorFlow model to do land cover classification using Earth Engine datasets.
+  default_branch: master
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-21T20:05:54Z'
+  stars: 20
+  readme_url: https://github.com/GoogleCloudPlatform/earth-ml/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c92e4465c91a281c6ce78ab57bb85c0d2361f032
+  manifest_paths:
+  - dispatch/requirements.txt
+  - server/requirements.txt
+  - webapp/package.json
+  - worker/Dockerfile
+  - worker/requirements.txt
+  - prediction/serving/Dockerfile
+  source_files_inspected:
+  - server/main.py
+  - dispatch/main.py
+  - worker/main.py
+  - server/config.py
+  repository_tree:
+    status: captured
+    sha: 58133c23f1270cda7bbb88c806f645aafef4ef56
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> * Results in Image Collection projects/project-earth/landcover > * Visualize in Earth Engine'
+  why_used: Use a TensorFlow model to do land cover classification using Earth Engine datasets.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - HTML
+    - Shell
+    - Dockerfile
+    - JavaScript
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@agm/core'
+    - '@angular-devkit/build-angular'
+    - '@angular/animations'
+    - '@angular/cdk'
+    - '@angular/cli'
+    - '@angular/common'
+    - '@angular/compiler'
+    - '@angular/compiler-cli'
+    - '@angular/core'
+    - '@angular/forms'
+    - '@angular/language-service'
+    - '@angular/material'
+    - '@angular/platform-browser'
+    - '@angular/platform-browser-dynamic'
+    - '@angular/router'
+    - '@types/googlemaps'
+    - '@types/jasmine'
+    - '@types/jasminewd2'
+    - '@types/node'
+    - Flask
+    - Flask-Caching
+    - codelyzer
+    - core-js
+    - earthengine-api
+    - google-api-python-client
+    - google-cloud-pubsub
+    - google-cloud-storage
+    - hammerjs
+    - jasmine-core
+    - jasmine-spec-reporter
+    - karma
+    - karma-chrome-launcher
+    - karma-coverage-istanbul-reporter
+    - karma-jasmine
+    - karma-jasmine-html-reporter
+    - mercantile
+    - oauth2client
+    - protractor
+    - requests
+    - rxjs
+    - tensorflow
+    - ts-node
+    - tslib
+    - tslint
+    - typescript
+    - zone.js
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: server/main.py, dispatch/main.py,
+    worker/main.py, server/config.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/earth-ml/blob/master/README.md
+  path: README.md
+  blob_sha: c92e4465c91a281c6ce78ab57bb85c0d2361f032
+  retrieved: true
+- type: manifest
+  path: dispatch/requirements.txt
+  blob_sha: 9ef15955532ae803a9966995bda38936c2a795d0
+  retrieved: true
+- type: manifest
+  path: server/requirements.txt
+  blob_sha: 5cf7b0f5177124adf192871a9e3b1bda2601c488
+  retrieved: true
+- type: manifest
+  path: webapp/package.json
+  blob_sha: 712188c3351286d0c0330357101854a4561bb9f6
+  retrieved: true
+- type: manifest
+  path: worker/Dockerfile
+  blob_sha: 88cc4da1c7dc9846cd724e8208b5a9f55f10ed09
+  retrieved: true
+- type: manifest
+  path: worker/requirements.txt
+  blob_sha: d276515b7045cb3957ef103a3f684bd1d93ec29a
+  retrieved: true
+- type: manifest
+  path: prediction/serving/Dockerfile
+  blob_sha: ff5048eb088942d4d22d48b6643bc7b09d1f57de
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 47692
+    TypeScript: 21123
+    HTML: 8235
+    Shell: 5105
+    Dockerfile: 2087
+    JavaScript: 1732
+    CSS: 1528
+- type: Git tree
+  status: captured
+  sha: 58133c23f1270cda7bbb88c806f645aafef4ef56
+  truncated: false
+- type: source_file
+  path: server/main.py
+  blob_sha: a51455a0e4d986bf89e31df9d802185a6623a56b
+  retrieved: true
+- type: source_file
+  path: dispatch/main.py
+  blob_sha: 9000a39280543341f7adfab2e644ede4f8733910
+  retrieved: true
+- type: source_file
+  path: worker/main.py
+  blob_sha: 1740d9cea41f725c76bda56d71e7106fea03094f
+  retrieved: true
+- type: source_file
+  path: server/config.py
+  blob_sha: 49b2b3dbfdd6ae95cc6adfc3594f8e9ca94aa3a1
+  retrieved: true

@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:16:19+00:00'
+evidence_fingerprint: bb1a439408655dc6a45a24f5c40c4e3b117cd0cd1b39a8f73d889c187d4cc488
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-fraud-detector-bot-detection-demo
+  repository_id: 333390186
+  url: https://github.com/aws-samples/amazon-fraud-detector-bot-detection-demo
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-07-21T00:09:41Z'
+  stars: 7
+  readme_url: https://github.com/aws-samples/amazon-fraud-detector-bot-detection-demo/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 63d8fa865e83b16f5c8e16643b7099492f528f95
+  manifest_paths:
+  - src/react-app/package.json
+  source_files_inspected:
+  - src/react-app/src/App.js
+  - src/react-app/src/index.js
+  - src/apigw-lambda/lambda.py
+  - src/python/bot.py
+  repository_tree:
+    status: captured
+    sha: a3245b6fdc37d846f1ce7cd12086e9f09d7b161f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Examples, notebooks, and resources on how to use Amazon Fraud Detector (AFD) to detect fake account registrations
+    via bots.
+  why_used: Examples, notebooks, and resources on how to use Amazon Fraud Detector (AFD) to detect fake account
+    registrations via bots.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Less
+    - Python
+    - HTML
+    - JavaScript
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@craco/craco'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - antd
+    - axios
+    - craco-less
+    - react
+    - react-dom
+    - react-router-dom
+    - react-scripts
+    - universal-cookie
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/react-app/src/App.js,
+    src/react-app/src/index.js, src/apigw-lambda/lambda.py, src/python/bot.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-fraud-detector-bot-detection-demo/blob/main/README.md
+  path: README.md
+  blob_sha: 63d8fa865e83b16f5c8e16643b7099492f528f95
+  retrieved: true
+- type: manifest
+  path: src/react-app/package.json
+  blob_sha: 28162dd3b2db44b99c59fe31e3d8c87b21bbf489
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 23259
+    Less: 2760
+    Python: 2648
+    HTML: 1419
+    JavaScript: 609
+    CSS: 392
+- type: Git tree
+  status: captured
+  sha: a3245b6fdc37d846f1ce7cd12086e9f09d7b161f
+  truncated: false
+- type: source_file
+  path: src/react-app/src/App.js
+  blob_sha: c17ed3fa19e08239ec80c3cd8bccdce106ba3989
+  retrieved: true
+- type: source_file
+  path: src/react-app/src/index.js
+  blob_sha: f5185c1ec7a5dccf30b55a8e3f89afc3eca764a1
+  retrieved: true
+- type: source_file
+  path: src/apigw-lambda/lambda.py
+  blob_sha: e11f71db1944f80368a1e5e631ee94937753a036
+  retrieved: true
+- type: source_file
+  path: src/python/bot.py
+  blob_sha: 3b4b445cf0376a71b2c18159f57b8fa0d065628d
+  retrieved: true

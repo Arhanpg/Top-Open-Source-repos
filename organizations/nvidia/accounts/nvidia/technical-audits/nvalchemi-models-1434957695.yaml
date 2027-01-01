@@ -1,0 +1,139 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:15:48+00:00'
+evidence_fingerprint: 33cbf4e2c4ae8d334a70db57c3f6b83b152c2b3cf83f68c2f520d6f2b2e64acb
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nvalchemi-models
+  repository_id: 1434957695
+  url: https://github.com/NVIDIA/nvalchemi-models
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-22T18:58:05Z'
+  stars: 11
+  readme_url: https://github.com/NVIDIA/nvalchemi-models/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f7ece32fd165657f7f19d9ed8a51ccbb6ec453fa
+  manifest_paths:
+  - Makefile
+  - pyproject.toml
+  - tools/upstream_envs/aimnet2/pyproject.toml
+  - tools/upstream_envs/mace/pyproject.toml
+  - tools/upstream_envs/sevennet/pyproject.toml
+  - tools/upstream_envs/uma/pyproject.toml
+  source_files_inspected:
+  - .licenses/generate_licenses.sh
+  - nvalchemi_models/__init__.py
+  - nvalchemi_models/_kernels/__init__.py
+  - nvalchemi_models/_kernels/fastf32/__init__.py
+  repository_tree:
+    status: captured
+    sha: 670d9b6b04bfc957c2342b19581be95fbec233ab
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ALCHEMI Models provides reimplementations of atomistic models, with support for checkpoint conversion,
+    differentiable calculations and compiled execution.
+  why_used: ALCHEMI Models provides reimplementations of atomistic models, with support for checkpoint conversion,
+    differentiable calculations and compiled execution.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - aimnet
+    - apache-tvm-ffi
+    - cuequivariance
+    - cuequivariance-torch
+    - e3nn
+    - fairchem-core
+    - filelock
+    - mace-torch
+    - numpy
+    - nvalchemi-toolkit-ops
+    - nvidia-cutlass-dsl
+    - opt-einsum-fx
+    - platformdirs
+    - pydantic
+    - safetensors
+    - sevenn
+    - sympy
+    - torch
+    - warp-lang
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .licenses/generate_licenses.sh,
+    nvalchemi_models/__init__.py, nvalchemi_models/_kernels/__init__.py, nvalchemi_models/_kernels/fastf32/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nvalchemi-models/blob/main/README.md
+  path: README.md
+  blob_sha: f7ece32fd165657f7f19d9ed8a51ccbb6ec453fa
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: cc800b8237f8d81bab338dc33233380509a1c699
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 5207dd7519942d08221dc070412981d6ed0379d9
+  retrieved: true
+- type: manifest
+  path: tools/upstream_envs/aimnet2/pyproject.toml
+  blob_sha: 39bb4458540ec1475d9b31be6e3a3c4939a069a0
+  retrieved: true
+- type: manifest
+  path: tools/upstream_envs/mace/pyproject.toml
+  blob_sha: 14905cbc674377442811888a90e1581e1c0663fa
+  retrieved: true
+- type: manifest
+  path: tools/upstream_envs/sevennet/pyproject.toml
+  blob_sha: 53d62763831803ab1ab4009380a1170763fb5c2f
+  retrieved: true
+- type: manifest
+  path: tools/upstream_envs/uma/pyproject.toml
+  blob_sha: fd21cb4744601f97d6c98259174d9c15c01f5d9b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 8048264
+    Shell: 28532
+    Makefile: 1096
+- type: Git tree
+  status: captured
+  sha: 670d9b6b04bfc957c2342b19581be95fbec233ab
+  truncated: false
+- type: source_file
+  path: .licenses/generate_licenses.sh
+  blob_sha: be5a003be99567b0dad29dab9b47efc64aac34ef
+  retrieved: true
+- type: source_file
+  path: nvalchemi_models/__init__.py
+  blob_sha: 728b3206c88622e473e65d238de986c876139f18
+  retrieved: true
+- type: source_file
+  path: nvalchemi_models/_kernels/__init__.py
+  blob_sha: f2e866be3c4d95c699f6bbc60e481dff10692db9
+  retrieved: true
+- type: source_file
+  path: nvalchemi_models/_kernels/fastf32/__init__.py
+  blob_sha: 3ad8ac4a8d5217057916f2eb630b3e60124a30be
+  retrieved: true

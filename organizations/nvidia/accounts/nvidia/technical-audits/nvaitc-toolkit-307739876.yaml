@@ -1,0 +1,72 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:14:34+00:00'
+evidence_fingerprint: 715dbfa5d4df8246866b06fae0dba49f8420dc9c072bcd03d807a6f3a3dd3e14
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nvaitc-toolkit
+  repository_id: 307739876
+  url: https://github.com/NVIDIA/nvaitc-toolkit
+  description: Open source code base to showcase interoperability of CUDA-X AI software stack in multi-GPU environments
+    and thus provide researchers a reference framework to build new projects on.
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-21T13:27:36Z'
+  stars: 17
+  readme_url: https://github.com/NVIDIA/nvaitc-toolkit/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1edc5e6ee4be6702001af60ff65c7972775dd077
+  manifest_paths:
+  - Dockerfile
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: adda42ac7d553af692ab88f8debedf5add501721
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**NVIDIA AI Technology Centre (NVAITC)** ==============='
+  why_used: Open source code base to showcase interoperability of CUDA-X AI software stack in multi-GPU environments
+    and thus provide researchers a reference framework to build new projects on.
+  core_features: []
+  technology_stack:
+    languages:
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Getting Started: Please find details and installation instructions in README.md.'
+  - 'Getting Started: Please find details and installation instructions in README.md.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nvaitc-toolkit/blob/main/README.md
+  path: README.md
+  blob_sha: 1edc5e6ee4be6702001af60ff65c7972775dd077
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 076f46798e2d46a2daa2f26d912200c9f981e22e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Dockerfile: 1924
+- type: Git tree
+  status: captured
+  sha: adda42ac7d553af692ab88f8debedf5add501721
+  truncated: false

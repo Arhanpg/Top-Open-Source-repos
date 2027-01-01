@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:18:59+00:00'
+evidence_fingerprint: 1ed9f69e59c40e6505898bf3ee8411a308804176fea2e19602fb5262d321da50
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/adx-automation-agent
+  repository_id: 122587678
+  url: https://github.com/Azure/adx-automation-agent
+  description: The agent program loaded in the test docker container for ADX team's automation system
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-11-29T18:10:01Z'
+  stars: 1
+  readme_url: https://github.com/Azure/adx-automation-agent/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ee23534069138a2c80c3e5cc84d013389edd0d8b
+  manifest_paths:
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - agents/dispatcher/main.go
+  - agents/droid/main.go
+  - sdk/common/data.go
+  - sdk/common/envs.go
+  repository_tree:
+    status: captured
+    sha: 934e1f0af4e4d477ae65a29677bd325914ebce1e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.microsoft.com.
+  why_used: The agent program loaded in the test docker container for ADX team's automation system
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/ghodss/yaml
+    - github.com/gogo/protobuf
+    - github.com/golang/glog
+    - github.com/google/btree
+    - github.com/google/gofuzz
+    - github.com/googleapis/gnostic
+    - github.com/gregjones/httpcache
+    - github.com/imdario/mergo
+    - github.com/json-iterator/go
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/peterbourgon/diskv
+    - github.com/sirupsen/logrus
+    - github.com/spf13/pflag
+    - github.com/streadway/amqp
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/time
+    - google.golang.org/appengine
+    - gopkg.in/inf.v0
+    - gopkg.in/yaml.v2
+    - k8s.io/api
+    - k8s.io/apimachinery
+    - k8s.io/client-go
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: agents/dispatcher/main.go,
+    agents/droid/main.go, sdk/common/data.go, sdk/common/envs.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/adx-automation-agent/blob/master/README.md
+  path: README.md
+  blob_sha: ee23534069138a2c80c3e5cc84d013389edd0d8b
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: eb1c1179c562e83c8308d9ae253bf5b65f39c68b
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 3d2c586c296f60cb742f281df56646d7a84557aa
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 43453
+    Shell: 1574
+    Makefile: 849
+- type: Git tree
+  status: captured
+  sha: 934e1f0af4e4d477ae65a29677bd325914ebce1e
+  truncated: false
+- type: source_file
+  path: agents/dispatcher/main.go
+  blob_sha: 619f97b84ae97cfd231294ea33bfc389f68fab9f
+  retrieved: true
+- type: source_file
+  path: agents/droid/main.go
+  blob_sha: 3eb176ad2b93fdedf402c3e1d3cca8d98eb6c895
+  retrieved: true
+- type: source_file
+  path: sdk/common/data.go
+  blob_sha: b6181d92f08a94c667d9ef2855d5dbf41ae2d6c4
+  retrieved: true
+- type: source_file
+  path: sdk/common/envs.go
+  blob_sha: df672ee5296e1cc602d362e7dcbc56ceb29a3681
+  retrieved: true

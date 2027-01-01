@@ -1,0 +1,72 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:22:58+00:00'
+evidence_fingerprint: 16b18cd02f159064b4da9ff102e888e3f234e3f602f4577450adc2a66fc26e42
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nvbench_demo
+  repository_id: 344263703
+  url: https://github.com/NVIDIA/nvbench_demo
+  description: Simple starter CMake project that uses NVBench.
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-05-06T13:35:23Z'
+  stars: 15
+  readme_url: https://github.com/NVIDIA/nvbench_demo/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d29bf70040d5b1f841b96255f8d8bcbabf48540b
+  manifest_paths:
+  - CMakeLists.txt
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: bf056ed04b20bdd7296d91eb45941b9f4c1ab1d8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: git clone https://github.com/NVIDIA/nvbench_demo.git
+  why_used: Simple starter CMake project that uses NVBench.
+  core_features: []
+  technology_stack:
+    languages:
+    - CMake
+    - Cuda
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Quick Start: git clone https://github.com/NVIDIA/nvbench_demo.git'
+  - 'Quick Start: cmake -DCMAKE_CUDA_ARCHITECTURES=native .'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nvbench_demo/blob/main/README.md
+  path: README.md
+  blob_sha: d29bf70040d5b1f841b96255f8d8bcbabf48540b
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 49b46e55c58773dd94ed8aee1b070f7fa0f5d398
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    CMake: 1385
+    Cuda: 829
+- type: Git tree
+  status: captured
+  sha: bf056ed04b20bdd7296d91eb45941b9f4c1ab1d8
+  truncated: false

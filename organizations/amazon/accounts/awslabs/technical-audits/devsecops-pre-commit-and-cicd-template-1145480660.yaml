@@ -1,0 +1,128 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:03:18+00:00'
+evidence_fingerprint: a2c249e268f2c6fcb7e51a3ca02fc34c500b4f84a0c8c4e000d8ec952b4f9b44
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/devsecops-pre-commit-and-cicd-template
+  repository_id: 1145480660
+  url: https://github.com/awslabs/devsecops-pre-commit-and-cicd-template
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-18T23:18:04Z'
+  stars: 11
+  readme_url: https://github.com/awslabs/devsecops-pre-commit-and-cicd-template/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f87e1f6aec6284fe806a499cfbc2c8e3b752abe0
+  manifest_paths: []
+  source_files_inspected:
+  - setup.sh
+  repository_tree:
+    status: captured
+    sha: 35aba993510ff787ac73cea9573094fde41a4719
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository provides pre-commit hooks and CI/CD pipeline configurations for GitHub Actions, GitLab
+    CI, and Azure DevOps to automatically run security, code quality, and formatting checks before each commit and
+    in your CI/CD pipeline.
+  why_used: This repository provides pre-commit hooks and CI/CD pipeline configurations for GitHub Actions, GitLab
+    CI, and Azure DevOps to automatically run security, code quality, and formatting checks before each commit and
+    in your CI/CD pipeline.
+  core_features:
+  - name: '**ASH Security Scanning**: Comprehensive security scanning with Bandit, Semgrep, detect-secrets, Checkov,
+      and more'
+    description: '**ASH Security Scanning**: Comprehensive security scanning with Bandit, Semgrep, detect-secrets,
+      Checkov, and more'
+    evidence:
+    - README.md#Pipeline Features
+  - name: '**Ferret Scan**: Specialized PII and sensitive data detection'
+    description: '**Ferret Scan**: Specialized PII and sensitive data detection'
+    evidence:
+    - README.md#Pipeline Features
+  - name: '**GitLab Security Dashboard Integration**: Findings appear in GitLab''s Vulnerability Report'
+    description: '**GitLab Security Dashboard Integration**: Findings appear in GitLab''s Vulnerability Report'
+    evidence:
+    - README.md#Pipeline Features
+  - name: '**Merge Request Widgets**: Security findings displayed in MR overview'
+    description: '**Merge Request Widgets**: Security findings displayed in MR overview'
+    evidence:
+    - README.md#Pipeline Features
+  - name: '**SARIF/SAST Report Format**: Compatible with GitLab''s security features'
+    description: '**SARIF/SAST Report Format**: Compatible with GitLab''s security features'
+    evidence:
+    - README.md#Pipeline Features
+  - name: '**Linting Checks**: Ruff linting runs before security scans'
+    description: '**Linting Checks**: Ruff linting runs before security scans'
+    evidence:
+    - README.md#Pipeline Features
+  - name: '**License Compliance**: Automated license checking'
+    description: '**License Compliance**: Automated license checking'
+    evidence:
+    - README.md#Pipeline Features
+  - name: '**Python 3.13**: Uses latest stable Python version'
+    description: '**Python 3.13**: Uses latest stable Python version'
+    evidence:
+    - README.md#Pipeline Features
+  - name: '**Pip Caching**: Faster builds with dependency caching'
+    description: '**Pip Caching**: Faster builds with dependency caching'
+    evidence:
+    - README.md#Pipeline Features
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: setup.sh'
+  setup_and_usage:
+  - 'Hook fails with installation errors: - Ensure you have Python 3.7+ installed'
+  - 'Hook fails with installation errors: - All hooks run in isolated Python virtual environments'
+  - 'Hook fails with installation errors: - Check individual hook documentation for specific requirements'
+  - 'Usage Examples: **Quick run (one-liner):**'
+  - 'Usage Examples: TEMP_SETUP="$(mktemp -d)" && git clone https://github.com/awslabs/devsecops-pre-commit-and-cicd-template.git
+    "$TEMP_SETUP/repo" && bash "$TEMP_SETUP/repo/setup.sh" && rm -rf "$TEMP_SETUP"'
+  - 'Usage Examples: **Step-by-step (review before running):**'
+  - 'Usage Examples: Create secure temp directory:'
+  - 'Usage Examples: TEMP_SETUP="$(mktemp -d)"'
+  limitations:
+  - '1. Security Only (.pre-commit-config-security.yaml): **What it includes:**'
+  - '1. Security Only (.pre-commit-config-security.yaml): - ✅ Security scanning (ASH, Ferret Scan)'
+  - '1. Security Only (.pre-commit-config-security.yaml): - ✅ License compliance checking'
+  - '1. Security Only (.pre-commit-config-security.yaml): - ✅ Basic code quality checks (JSON/YAML validation, private
+    key detection)'
+  - '1. Security Only (.pre-commit-config-security.yaml): - ✅ Infrastructure security (CloudFormation + Terraform
+    validation)'
+  - '1. Security Only (.pre-commit-config-security.yaml): - ✅ Python dependency vulnerability scanning'
+  - '1. Security Only (.pre-commit-config-security.yaml): **What it does NOT include:**'
+  - '1. Security Only (.pre-commit-config-security.yaml): - ❌ No automatic code formatting'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/devsecops-pre-commit-and-cicd-template/blob/main/README.md
+  path: README.md
+  blob_sha: f87e1f6aec6284fe806a499cfbc2c8e3b752abe0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 23981
+- type: Git tree
+  status: captured
+  sha: 35aba993510ff787ac73cea9573094fde41a4719
+  truncated: false
+- type: source_file
+  path: setup.sh
+  blob_sha: 53975945d8a43e8e29cc4b6c21c9764b834981a9
+  retrieved: true

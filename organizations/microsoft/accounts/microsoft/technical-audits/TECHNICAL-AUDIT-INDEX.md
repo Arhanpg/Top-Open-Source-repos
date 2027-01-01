@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-31T21:27:54+00:00
+Updated: 2027-01-01T10:25:54+00:00
 
 ## Status counts
 
-- evidence_only: 611
+- evidence_only: 633
 - insufficient_evidence: 1
 - manual_reviewed: 3
 
@@ -624,6 +624,28 @@ Updated: 2026-12-31T21:27:54+00:00
 | build26-od858-1251775949 | evidence_only | [build26-od858-1251775949.md](build26-od858-1251775949.md) | [build26-od858-1251775949.yaml](build26-od858-1251775949.yaml) |
 | buildanintelligentbot-140357120 | evidence_only | [buildanintelligentbot-140357120.md](buildanintelligentbot-140357120.md) | [buildanintelligentbot-140357120.yaml](buildanintelligentbot-140357120.yaml) |
 | buildcast-90911620 | evidence_only | [buildcast-90911620.md](buildcast-90911620.md) | [buildcast-90911620.yaml](buildcast-90911620.yaml) |
+| building-agentic-solutions-with-copilot-studio-1235609951 | evidence_only | [building-agentic-solutions-with-copilot-studio-1235609951.md](building-agentic-solutions-with-copilot-studio-1235609951.md) | [building-agentic-solutions-with-copilot-studio-1235609951.yaml](building-agentic-solutions-with-copilot-studio-1235609951.yaml) |
+| building-ai-agents-from-zero-to-production-1103795208 | evidence_only | [building-ai-agents-from-zero-to-production-1103795208.md](building-ai-agents-from-zero-to-production-1103795208.md) | [building-ai-agents-from-zero-to-production-1103795208.yaml](building-ai-agents-from-zero-to-production-1103795208.yaml) |
+| building-collaborative-agents-in-microsoft-teams-with-teams-ai-library-1235609990 | evidence_only | [building-collaborative-agents-in-microsoft-teams-with-teams-ai-library-1235609990.md](building-collaborative-agents-in-microsoft-teams-with-teams-ai-library-1235609990.md) | [building-collaborative-agents-in-microsoft-teams-with-teams-ai-library-1235609990.yaml](building-collaborative-agents-in-microsoft-teams-with-teams-ai-library-1235609990.yaml) |
+| building-connected-agents-in-copilot-studio-end-to-end-lab-1235610033 | evidence_only | [building-connected-agents-in-copilot-studio-end-to-end-lab-1235610033.md](building-connected-agents-in-copilot-studio-end-to-end-lab-1235610033.md) | [building-connected-agents-in-copilot-studio-end-to-end-lab-1235610033.yaml](building-connected-agents-in-copilot-studio-end-to-end-lab-1235610033.yaml) |
+| building-declarative-agents-with-typesec-and-microsoft-365-agents-toolkit-1235610114 | evidence_only | [building-declarative-agents-with-typesec-and-microsoft-365-agents-toolkit-1235610114.md](building-declarative-agents-with-typesec-and-microsoft-365-agents-toolkit-1235610114.md) | [building-declarative-agents-with-typesec-and-microsoft-365-agents-toolkit-1235610114.yaml](building-declarative-agents-with-typesec-and-microsoft-365-agents-toolkit-1235610114.yaml) |
+| building-intelligent-multi-agent-apps-with-github-and-agent-framework-1235610160 | evidence_only | [building-intelligent-multi-agent-apps-with-github-and-agent-framework-1235610160.md](building-intelligent-multi-agent-apps-with-github-and-agent-framework-1235610160.md) | [building-intelligent-multi-agent-apps-with-github-and-agent-framework-1235610160.yaml](building-intelligent-multi-agent-apps-with-github-and-agent-framework-1235610160.yaml) |
+| building-powerful-agents-with-microsoft-365-agent-sdk-1235610205 | evidence_only | [building-powerful-agents-with-microsoft-365-agent-sdk-1235610205.md](building-powerful-agents-with-microsoft-365-agent-sdk-1235610205.md) | [building-powerful-agents-with-microsoft-365-agent-sdk-1235610205.yaml](building-powerful-agents-with-microsoft-365-agent-sdk-1235610205.yaml) |
+| buildtourhack-89288040 | evidence_only | [buildtourhack-89288040.md](buildtourhack-89288040.md) | [buildtourhack-89288040.yaml](buildtourhack-89288040.yaml) |
+| builduptodatechecker-221805112 | evidence_only | [builduptodatechecker-221805112.md](builduptodatechecker-221805112.md) | [builduptodatechecker-221805112.yaml](builduptodatechecker-221805112.yaml) |
+| buildxl-152813045 | evidence_only | [buildxl-152813045.md](buildxl-152813045.md) | [buildxl-152813045.yaml](buildxl-152813045.yaml) |
+| burrow-65338638 | evidence_only | [burrow-65338638.md](burrow-65338638.md) | [burrow-65338638.yaml](burrow-65338638.yaml) |
+| businessassist-samples-668016792 | evidence_only | [businessassist-samples-668016792.md](businessassist-samples-668016792.md) | [businessassist-samples-668016792.yaml](businessassist-samples-668016792.yaml) |
+| businesscentralbankimportformat-208060469 | evidence_only | [businesscentralbankimportformat-208060469.md](businesscentralbankimportformat-208060469.md) | [businesscentralbankimportformat-208060469.yaml](businesscentralbankimportformat-208060469.yaml) |
+| busybox-1050915023 | evidence_only | [busybox-1050915023.md](busybox-1050915023.md) | [busybox-1050915023.yaml](busybox-1050915023.yaml) |
+| cabra-1346762587 | evidence_only | [cabra-1346762587.md](cabra-1346762587.md) | [cabra-1346762587.yaml](cabra-1346762587.yaml) |
+| cad-editor-991853191 | evidence_only | [cad-editor-991853191.md](cad-editor-991853191.md) | [cad-editor-991853191.yaml](cad-editor-991853191.yaml) |
+| cadfusion-927499499 | evidence_only | [cadfusion-927499499.md](cadfusion-927499499.md) | [cadfusion-927499499.yaml](cadfusion-927499499.yaml) |
+| caira-1028630660 | evidence_only | [caira-1028630660.md](caira-1028630660.md) | [caira-1028630660.yaml](caira-1028630660.yaml) |
+| caspr-561408962 | evidence_only | [caspr-561408962.md](caspr-561408962.md) | [caspr-561408962.yaml](caspr-561408962.yaml) |
+| catbootcampfeedback-1149477756 | evidence_only | [catbootcampfeedback-1149477756.md](catbootcampfeedback-1149477756.md) | [catbootcampfeedback-1149477756.yaml](catbootcampfeedback-1149477756.yaml) |
+| caveat-1264481347 | evidence_only | [caveat-1264481347.md](caveat-1264481347.md) | [caveat-1264481347.yaml](caveat-1264481347.yaml) |
+| cbl-mariner-linux-kernel-338173144 | evidence_only | [cbl-mariner-linux-kernel-338173144.md](cbl-mariner-linux-kernel-338173144.md) | [cbl-mariner-linux-kernel-338173144.yaml](cbl-mariner-linux-kernel-338173144.yaml) |
 | github-194898737 | evidence_only | [github-194898737.md](github-194898737.md) | [github-194898737.yaml](github-194898737.yaml) |
 | net-interactive-kernels-ads-342423762 | evidence_only | [net-interactive-kernels-ads-342423762.md](net-interactive-kernels-ads-342423762.md) | [net-interactive-kernels-ads-342423762.yaml](net-interactive-kernels-ads-342423762.yaml) |
 | net-modernization-in-a-day-255536764 | evidence_only | [net-modernization-in-a-day-255536764.md](net-modernization-in-a-day-255536764.md) | [net-modernization-in-a-day-255536764.yaml](net-modernization-in-a-day-255536764.yaml) |

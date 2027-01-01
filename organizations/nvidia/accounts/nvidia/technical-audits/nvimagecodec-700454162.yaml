@@ -1,0 +1,142 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:12:16+00:00'
+evidence_fingerprint: 92260720537e17adc7f373b3bbd9a36d110569bb44a7f12a2ab7c39be1ea061d
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nvImageCodec
+  repository_id: 700454162
+  url: https://github.com/NVIDIA/nvImageCodec
+  description: A nvImageCodec library of GPU- and CPU- accelerated codecs featuring a unified interface
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-19T07:44:21Z'
+  stars: 167
+  readme_url: https://github.com/NVIDIA/nvImageCodec/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5c8d7d7de37f5b8b87d235a2b1f1cc0cc1387294
+  manifest_paths:
+  - CMakeLists.txt
+  - example/CMakeLists.txt
+  - extensions/CMakeLists.txt
+  - external/CMakeLists.txt
+  - python/CMakeLists.txt
+  - src/CMakeLists.txt
+  source_files_inspected:
+  - example/nvimproc/main.cpp
+  - example/nvimtrans/main.cpp
+  - python/main.cpp
+  - src/builtin_modules.cpp
+  repository_tree:
+    status: captured
+    sha: 9ca8315a2debc3164624d0ec1a12b3595b1ed7a9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The nvImageCodec is an open-source library of accelerated codecs with unified interface. It is designed
+    as a framework for extension modules which delivers codec plugins.
+  why_used: A nvImageCodec library of GPU- and CPU- accelerated codecs featuring a unified interface
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - C++
+    - Python
+    - CMake
+    - C
+    - Shell
+    - Cuda
+    - Batchfile
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: example/nvimproc/main.cpp,
+    example/nvimtrans/main.cpp, python/main.cpp, src/builtin_modules.cpp'
+  setup_and_usage:
+  - 'Manual installation of nvJPEG library: If you do not have CUDA Toolkit installed, or you would like install
+    nvJPEG library independently, you can install it manually as a Python package'
+  - 'Manual installation of nvJPEG library: | CUDA version | Instructions |'
+  - 'Manual installation of nvJPEG library: | ------------ | -------------------------------- |'
+  - 'Manual installation of nvJPEG library: | CUDA 12.x | pip install nvidia-nvjpeg-cu12 |'
+  - 'Manual installation of nvJPEG library: | CUDA 13.x | pip install nvidia-nvjpeg-cu13 |'
+  - 'Manual installation of nvJPEG2000 library: nvJPEG2000 library can be installed in the system, or installed
+    as a Python package. For the latter, follow the instructions below.'
+  - 'Manual installation of nvJPEG2000 library: | CUDA version | Instructions |'
+  - 'Manual installation of nvJPEG2000 library: | --------------------------- | ----------------------------------------
+    |'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nvImageCodec/blob/main/README.md
+  path: README.md
+  blob_sha: 5c8d7d7de37f5b8b87d235a2b1f1cc0cc1387294
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: ad198b4275773f2833ecdd4391fb91bb26208d65
+  retrieved: true
+- type: manifest
+  path: example/CMakeLists.txt
+  blob_sha: d5548b0031af5ca62f8829f8f0ceabf67c3a08df
+  retrieved: true
+- type: manifest
+  path: extensions/CMakeLists.txt
+  blob_sha: fa1218e80c5bcc3875caaeb849dfacd14d787722
+  retrieved: true
+- type: manifest
+  path: external/CMakeLists.txt
+  blob_sha: 7f1762df99e63c85d017c6f1adfb8c7d3861639d
+  retrieved: true
+- type: manifest
+  path: python/CMakeLists.txt
+  blob_sha: 66350769eb0a29841c2511ce5d3365d8b9f790b9
+  retrieved: true
+- type: manifest
+  path: src/CMakeLists.txt
+  blob_sha: 839a38d2d49643d36fa03b845803ff6249957090
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 18955620
+    C++: 3372534
+    Python: 930163
+    CMake: 174119
+    C: 151442
+    Shell: 86260
+    Cuda: 45323
+    Batchfile: 17118
+    Ruby: 10355
+- type: Git tree
+  status: captured
+  sha: 9ca8315a2debc3164624d0ec1a12b3595b1ed7a9
+  truncated: false
+- type: source_file
+  path: example/nvimproc/main.cpp
+  blob_sha: fe4c86cdc47d8be95e589bfebff2419901bce0fa
+  retrieved: true
+- type: source_file
+  path: example/nvimtrans/main.cpp
+  blob_sha: d834720cccdcadeb7c16ff31dd926dae34fad3b3
+  retrieved: true
+- type: source_file
+  path: python/main.cpp
+  blob_sha: 7f3e5e94059bb23881cccdb4a8de688b29667254
+  retrieved: true
+- type: source_file
+  path: src/builtin_modules.cpp
+  blob_sha: 468adcffe9ebd32479291b67217c999d446dfc1c
+  retrieved: true

@@ -1,0 +1,149 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:00:16+00:00'
+evidence_fingerprint: 3ada45277b0f0d18d00d43c195cfd334cab2f622c9726338c7723e9dc788297d
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/numba-cuda-mlir
+  repository_id: 1211684778
+  url: https://github.com/NVIDIA/numba-cuda-mlir
+  description: repo for Numba-CUDA-MLIR
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T17:22:31Z'
+  stars: 82
+  readme_url: https://github.com/NVIDIA/numba-cuda-mlir/blob/main/README.md
+  readme_path: README.md
+  readme_sha: dffba50778395b514ae5b7113c3508d3ddbc7e02
+  manifest_paths:
+  - CMakeLists.txt
+  - pyproject.toml
+  - setup.py
+  - cext/CMakeLists.txt
+  - docs/Makefile
+  - cext/helperlib/CMakeLists.txt
+  source_files_inspected:
+  - cext/mlir-llvm70/lib/CAPI.cpp
+  - cext/mlir-llvm70/lib/Dialect/LLVM70Dialect.cpp
+  - cext/mlir-llvm70/lib/LibNVVMCompiler.cpp
+  - cext/mlir-llvm70/lib/LLVM70IRBuilder.cpp
+  repository_tree:
+    status: captured
+    sha: c7cdf6cdeccc61cc3640ff326a5ec5f519c660b5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Numba-CUDA-MLIR provides a programming model similar to CUDA C++ in Python. It is evolved from Numba-CUDA,
+    and is intended to be compatible with Numba-CUDA kernels.
+  why_used: repo for Numba-CUDA-MLIR
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - C
+    - MLIR
+    - Shell
+    - CMake
+    - Cuda
+    - Makefile
+    - PowerShell
+    - HTML
+    - LLVM TableGen
+    frameworks_and_libraries: []
+    dependencies:
+    - cuda-bindings
+    - cuda-core
+    - cuda-pathfinder
+    - numpy
+    - typing-extensions
+    build_and_package_tools:
+    - CMake configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cext/mlir-llvm70/lib/CAPI.cpp,
+    cext/mlir-llvm70/lib/Dialect/LLVM70Dialect.cpp, cext/mlir-llvm70/lib/LibNVVMCompiler.cpp, cext/mlir-llvm70/lib/LLVM70IRBuilder.cpp'
+  setup_and_usage:
+  - 'Quick Start: pip install numba-cuda-mlir[cu13] # or [cu12] if using CUDA 12'
+  - 'Quick Start: Writing and executing a simple vector add kernel:'
+  - 'Quick Start: from numba_cuda_mlir import cuda'
+  - 'Quick Start: def vector_add(a, b, out):'
+  - 'Quick Start: a = np.ones(n, dtype=np.float32)'
+  - 'Quick Start: b = np.ones(n, dtype=np.float32)'
+  - 'Quick Start: out = np.zeros(n, dtype=np.float32)'
+  - 'Quick Start: threads_per_block = 256'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/numba-cuda-mlir/blob/main/README.md
+  path: README.md
+  blob_sha: dffba50778395b514ae5b7113c3508d3ddbc7e02
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 514c6de78216e5da7642051f4a3136e6c4cd450f
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 039b95f68c4c4eb3dfcc70bc5748a5d1ccf610a3
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: b9e44c6d26bfa5d269c0ce84545a8c132b6d4540
+  retrieved: true
+- type: manifest
+  path: cext/CMakeLists.txt
+  blob_sha: 3f4263452ee488ab7b420c9105851fd018f02bb5
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 4c2c0d0f4dce8652417b445c6822ee94f71627dd
+  retrieved: true
+- type: manifest
+  path: cext/helperlib/CMakeLists.txt
+  blob_sha: 846b923e399d12556d7f0b2fc0715a6438b1a737
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 8542887
+    C++: 1199761
+    C: 831022
+    MLIR: 141087
+    Shell: 81771
+    CMake: 24856
+    Cuda: 13872
+    Makefile: 4382
+    PowerShell: 3518
+    HTML: 3462
+    LLVM TableGen: 3254
+- type: Git tree
+  status: captured
+  sha: c7cdf6cdeccc61cc3640ff326a5ec5f519c660b5
+  truncated: false
+- type: source_file
+  path: cext/mlir-llvm70/lib/CAPI.cpp
+  blob_sha: ebe673386d3d0734002b3939a58a9868fab216e7
+  retrieved: true
+- type: source_file
+  path: cext/mlir-llvm70/lib/Dialect/LLVM70Dialect.cpp
+  blob_sha: 8b6224473ca3b7ff6d896b2476f62eaea4ffcff5
+  retrieved: true
+- type: source_file
+  path: cext/mlir-llvm70/lib/LibNVVMCompiler.cpp
+  blob_sha: 98acdfe9d7d778d7813e7eff0c96ae35f90fad9b
+  retrieved: true
+- type: source_file
+  path: cext/mlir-llvm70/lib/LLVM70IRBuilder.cpp
+  blob_sha: 00079017cafb6f1d977f1836854901cd26a0da75
+  retrieved: true

@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:13:43+00:00'
+evidence_fingerprint: b08ead0be072e11de9e50fba73f74cd1f9d0ace0af53be4f8570330f9bccb9d8
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/elasticsearch-docker
+  repository_id: 216917299
+  url: https://github.com/GoogleCloudPlatform/elasticsearch-docker
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-01-17T17:55:01Z'
+  stars: 16
+  readme_url: https://github.com/GoogleCloudPlatform/elasticsearch-docker/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 150bab563b576d38ffee5120dbf61eff414142a8
+  manifest_paths:
+  - 6/debian9/6.8/Dockerfile
+  - 7/debian9/7.10/Dockerfile
+  source_files_inspected:
+  - 6/debian9/6.8/docker-entrypoint.sh
+  - 7/debian9/7.10/docker-entrypoint.sh
+  - templates/docker-entrypoint.sh
+  repository_tree:
+    status: captured
+    sha: 45861e6c1e6c15defbdb39356e13f634f553c491
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: elasticsearch-docker ============
+  why_used: elasticsearch-docker ============
+  core_features: []
+  technology_stack:
+    languages:
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: 6/debian9/6.8/docker-entrypoint.sh,
+    7/debian9/7.10/docker-entrypoint.sh, templates/docker-entrypoint.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/elasticsearch-docker/blob/master/README.md
+  path: README.md
+  blob_sha: 150bab563b576d38ffee5120dbf61eff414142a8
+  retrieved: true
+- type: manifest
+  path: 6/debian9/6.8/Dockerfile
+  blob_sha: 187a0d9882eef10edb20142254a01502baedd3a7
+  retrieved: true
+- type: manifest
+  path: 7/debian9/7.10/Dockerfile
+  blob_sha: 316600c73fa905543bceaabff9ce71d6376d00b8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Dockerfile: 13812
+    Shell: 4458
+- type: Git tree
+  status: captured
+  sha: 45861e6c1e6c15defbdb39356e13f634f553c491
+  truncated: false
+- type: source_file
+  path: 6/debian9/6.8/docker-entrypoint.sh
+  blob_sha: 900f7e2b26cbf9fd85e9f7445413cd0fb8c037a7
+  retrieved: true
+- type: source_file
+  path: 7/debian9/7.10/docker-entrypoint.sh
+  blob_sha: 900f7e2b26cbf9fd85e9f7445413cd0fb8c037a7
+  retrieved: true
+- type: source_file
+  path: templates/docker-entrypoint.sh
+  blob_sha: 900f7e2b26cbf9fd85e9f7445413cd0fb8c037a7
+  retrieved: true

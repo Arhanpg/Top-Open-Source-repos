@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:13:59+00:00'
+evidence_fingerprint: 47543a788e5e6e0e95cd27c8aa94051b86c927a97e5e57ec90b62765791eb8a4
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-forecast-sagemaker-mlops-immersionday
+  repository_id: 593696958
+  url: https://github.com/aws-samples/amazon-forecast-sagemaker-mlops-immersionday
+  description: This repo contains the necessary scripts to follow the SageMaker Amazon Forecast MLOps Integration
+    Immersion Day
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-02-09T12:07:55Z'
+  stars: 6
+  readme_url: https://github.com/aws-samples/amazon-forecast-sagemaker-mlops-immersionday/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 532d3692defc2ae84e7c935f621f452482ca4fd4
+  manifest_paths: []
+  source_files_inspected:
+  - conditional_delete.py
+  - pipeline.py
+  - preprocess.py
+  - train.py
+  repository_tree:
+    status: captured
+    sha: 7023674191957d91fefb3fefa7c1a1c4e927ce1e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: SageMaker Projects help organizations set up and standardize developer environments for data scientists
+    and CI/CD systems for MLOps engineers. Projects also help organizations set up dependency management, code repository
+    management, build reproducibility, and artifact sharing.
+  why_used: This repo contains the necessary scripts to follow the SageMaker Amazon Forecast MLOps Integration Immersion
+    Day
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: conditional_delete.py,
+    pipeline.py, preprocess.py, train.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-forecast-sagemaker-mlops-immersionday/blob/main/README.md
+  path: README.md
+  blob_sha: 532d3692defc2ae84e7c935f621f452482ca4fd4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 25854
+- type: Git tree
+  status: captured
+  sha: 7023674191957d91fefb3fefa7c1a1c4e927ce1e
+  truncated: false
+- type: source_file
+  path: conditional_delete.py
+  blob_sha: 6d115068b52686cdacbccdb7ff6d3e04b2754bc8
+  retrieved: true
+- type: source_file
+  path: pipeline.py
+  blob_sha: e22369d6f3b91cd99a5e63f23b7ba4dbcde341fa
+  retrieved: true
+- type: source_file
+  path: preprocess.py
+  blob_sha: 83a0f041d1499d8c5f61a08c3a383565f538cd5e
+  retrieved: true
+- type: source_file
+  path: train.py
+  blob_sha: 09a555d6a2be6ac8f6129e5c07dbfb87ef6e0a30
+  retrieved: true

@@ -1,0 +1,189 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:12:42+00:00'
+evidence_fingerprint: 4962667b763bdce6b922d09b4702c4260f0e61085dbed57c4e82af532c0e9fed
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/lumberyard
+  repository_id: 95851346
+  url: https://github.com/aws/lumberyard
+  description: Amazon Lumberyard is a free AAA game engine deeply integrated with AWS and Twitch – with full source.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-09-29T16:48:54Z'
+  stars: 2138
+  readme_url: https://github.com/aws/lumberyard/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 1b452041723416ff3a3fdd20ab23c5bd558f2004
+  manifest_paths:
+  - dev/Tools/Python/3.7.10/requirements.txt
+  - dev/Gems/AssetMemoryAnalyzer/External/tabulator-master/package.json
+  - dev/Gems/EditorPythonBindings/3rdParty/pybind11/setup.py
+  - dev/Code/Tools/CryXML/XML/Expat/Makefile
+  - dev/Gems/Blast/Editor/Scripts/external/setup.py
+  - dev/Gems/CloudGemInGameSurvey/AWS/cgp-resource-code/src/package.json
+  source_files_inspected:
+  - dev/Code/Tools/AzTestScanner/runners/src/main.cpp
+  - dev/Gems/CloudGemComputeFarm/v1/AWS/cgp-resource-code/src/index.ts
+  - dev/Gems/CloudGemDefectReporter/v1/AWS/cgp-resource-code/src/index.ts
+  - dev/Gems/CloudGemDefectReporter/v1/AWS/common-code/Lib/certifi/__main__.py
+  repository_tree:
+    status: captured
+    sha: 265e66db714634ed717d0c4dda6923d93c33f71f
+    truncated: true
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '------------'
+  why_used: Amazon Lumberyard is a free AAA game engine deeply integrated with AWS and Twitch – with full source.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - C
+    - Tcl
+    - MAXScript
+    - TypeScript
+    - Lua
+    - HTML
+    - C#
+    - QML
+    - Objective-C++
+    - Makefile
+    - Java
+    - Batchfile
+    - Shell
+    - JavaScript
+    - SCSS
+    - Objective-C
+    - QMake
+    - VBScript
+    frameworks_and_libraries: []
+    dependencies:
+    - babel-preset-env
+    - babel-preset-es2015
+    - babel-preset-stage-2
+    - boto3
+    - botocore
+    - certifi
+    - chardet
+    - colorama
+    - del
+    - gulp
+    - gulp-autoprefixer
+    - gulp-babel
+    - gulp-cache
+    - gulp-concat
+    - gulp-cssnano
+    - gulp-imagemin
+    - gulp-include
+    - gulp-insert
+    - gulp-jshint
+    - gulp-livereload
+    - gulp-notify
+    - gulp-plumber
+    - gulp-rename
+    - gulp-sass
+    - gulp-sourcemaps
+    - gulp-uglify
+    - gulp-util
+    - idna
+    - jmespath
+    - jshint
+    - python-dateutil
+    - requests
+    - s3transfer
+    - six
+    - urllib3
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dev/Code/Tools/AzTestScanner/runners/src/main.cpp,
+    dev/Gems/CloudGemComputeFarm/v1/AWS/cgp-resource-code/src/index.ts, dev/Gems/CloudGemDefectReporter/v1/AWS/cgp-resource-code/src/index.ts,
+    dev/Gems/CloudGemDefectReporter/v1/AWS/common-code/Lib/certifi/__main__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/lumberyard/blob/master/README.md
+  path: README.md
+  blob_sha: 1b452041723416ff3a3fdd20ab23c5bd558f2004
+  retrieved: true
+- type: manifest
+  path: dev/Tools/Python/3.7.10/requirements.txt
+  blob_sha: e5b0b58cb2e2f8415fe623790df1bbd828869c59
+  retrieved: true
+- type: manifest
+  path: dev/Gems/AssetMemoryAnalyzer/External/tabulator-master/package.json
+  blob_sha: 23a56135d18ea05b1479a0a431dcb2df9563eb28
+  retrieved: true
+- type: manifest
+  path: dev/Gems/EditorPythonBindings/3rdParty/pybind11/setup.py
+  blob_sha: f677f2af4a6f7c3060265e0ced760e1da6da6566
+  retrieved: true
+- type: manifest
+  path: dev/Code/Tools/CryXML/XML/Expat/Makefile
+  blob_sha: 91c355af7d0b9b9f52158bb4b810a11a59d2dc18
+  retrieved: true
+- type: manifest
+  path: dev/Gems/Blast/Editor/Scripts/external/setup.py
+  blob_sha: a3497d65782a76208cd72f43f722e8948e9a434e
+  retrieved: true
+- type: manifest
+  path: dev/Gems/CloudGemInGameSurvey/AWS/cgp-resource-code/src/package.json
+  blob_sha: a62fd8d5e5d56b48840263780a78f9bd86b3e096
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 172154315
+    Python: 165171025
+    C: 7960003
+    Tcl: 3264362
+    MAXScript: 2723892
+    TypeScript: 1538007
+    Lua: 1385810
+    HTML: 867402
+    C#: 449983
+    QML: 373667
+    Objective-C++: 312871
+    Makefile: 153854
+    Java: 90592
+    Batchfile: 77524
+    Shell: 58563
+    JavaScript: 32247
+    SCSS: 23889
+    Objective-C: 9767
+    QMake: 896
+    VBScript: 70
+- type: Git tree
+  status: captured
+  sha: 265e66db714634ed717d0c4dda6923d93c33f71f
+  truncated: true
+- type: source_file
+  path: dev/Code/Tools/AzTestScanner/runners/src/main.cpp
+  blob_sha: 67508ada2c97db6009f49e55c51822d334a7897b
+  retrieved: true
+- type: source_file
+  path: dev/Gems/CloudGemComputeFarm/v1/AWS/cgp-resource-code/src/index.ts
+  blob_sha: 31cd88a518d429d62f958712441ec50e8028e98f
+  retrieved: true
+- type: source_file
+  path: dev/Gems/CloudGemDefectReporter/v1/AWS/cgp-resource-code/src/index.ts
+  blob_sha: 9af5066074f060edd6a826eec9017e80a3f31f0b
+  retrieved: true
+- type: source_file
+  path: dev/Gems/CloudGemDefectReporter/v1/AWS/common-code/Lib/certifi/__main__.py
+  blob_sha: 5f1da0dd0c201e8aedc1552ef82a1780eb37276d
+  retrieved: true

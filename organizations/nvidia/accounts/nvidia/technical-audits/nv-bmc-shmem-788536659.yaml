@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:05:03+00:00'
+evidence_fingerprint: d1c5d4a86f47c56c50653ba40da2355cbb5a6069797f1345ec1f45a253a3e865
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nv-bmc-shmem
+  repository_id: 788536659
+  url: https://github.com/NVIDIA/nv-bmc-shmem
+  description: Shared memory IPC on BMC
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T10:32:52Z'
+  stars: 15
+  readme_url: https://github.com/NVIDIA/nv-bmc-shmem/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: 0f35cb53c21689ff2617361cc1414ebc855834b7
+  manifest_paths: []
+  source_files_inspected:
+  - lib/config_json_reader.cpp
+  - lib/error_logger.cpp
+  - lib/impl/config_json_reader.hpp
+  - lib/impl/error_logger.hpp
+  repository_tree:
+    status: captured
+    sha: d52b6a907af39124764ed19311477c03dc7fc501
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Author: Chinmay Shripad Hegde Rohit Pai'
+  why_used: Shared memory IPC on BMC
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Meson
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/config_json_reader.cpp,
+    lib/error_logger.cpp, lib/impl/config_json_reader.hpp, lib/impl/error_logger.hpp'
+  setup_and_usage: []
+  limitations:
+  - 'Add platform specific shared memory mapping file: FILESEXTRAPATHS:prepend := "${THISDIR}/files:"'
+  - 'Add platform specific shared memory mapping file: SRC_URI:append = " file://shm_mapping.json"'
+  - 'Add platform specific shared memory mapping file: do_install:append() {'
+  - 'Add platform specific shared memory mapping file: install -m 0644 ${WORKDIR}/shm_mapping.json ${D}${datadir}/nvshmem'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nv-bmc-shmem/blob/develop/README.md
+  path: README.md
+  blob_sha: 0f35cb53c21689ff2617361cc1414ebc855834b7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 350412
+    Meson: 10410
+- type: Git tree
+  status: captured
+  sha: d52b6a907af39124764ed19311477c03dc7fc501
+  truncated: false
+- type: source_file
+  path: lib/config_json_reader.cpp
+  blob_sha: cfd967be4ec099e5bff575bca250409b5d2da74d
+  retrieved: true
+- type: source_file
+  path: lib/error_logger.cpp
+  blob_sha: 715fe60dc29d3f081e549f8dbb617b9cfcfe0a93
+  retrieved: true
+- type: source_file
+  path: lib/impl/config_json_reader.hpp
+  blob_sha: a2bfd8db68de4580afab916251a35eb5878d4901
+  retrieved: true
+- type: source_file
+  path: lib/impl/error_logger.hpp
+  blob_sha: b159cdd67b4bb63838821d4977055de9ddd9ca39
+  retrieved: true

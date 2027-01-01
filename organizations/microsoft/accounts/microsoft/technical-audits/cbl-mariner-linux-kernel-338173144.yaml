@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:25:02+00:00'
+evidence_fingerprint: 683b18049dbc389aaeaeddadf721f53be9ff056f91e6b0ae3fcb6af2cbdada07
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/CBL-Mariner-Linux-Kernel
+  repository_id: 338173144
+  url: https://github.com/microsoft/CBL-Mariner-Linux-Kernel
+  description: The source for the Linux kernel used in CBL-Mariner
+  default_branch: docs
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-24T22:17:05Z'
+  stars: 50
+  readme_url: https://github.com/microsoft/CBL-Mariner-Linux-Kernel/blob/docs/README.md
+  readme_path: README.md
+  readme_sha: 997d8da177ae62be615c09bceeaf1124922ff7d2
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 1a25846b18f3a7e221b068e8d13d83f1abb34d31
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Welcome to the documentation branch of the CBL-Mariner-Linux-Kernel repository! This branch is dedicated
+    to providing comprehensive resources for understanding and working with the customized Linux kernel developed
+    by Microsoft for AzureLinux (formerly known as CBL-Mariner).
+  why_used: The source for the Linux kernel used in CBL-Mariner
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Assembly
+    - Shell
+    - Makefile
+    - Python
+    - Perl
+    - C++
+    - Roff
+    - SmPL
+    - Yacc
+    - Lex
+    - Awk
+    - UnrealScript
+    - Gherkin
+    - Raku
+    - M4
+    - Clojure
+    - XS
+    - sed
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Tag Usage: > When accessing specific versions of the kernel source, **you must check out tags rather than branches**
+    to ensure you are working with the correct version.'
+  - 'Tag Usage: To see the list of features added to each tag, see the MSFT-Merge/log file.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/CBL-Mariner-Linux-Kernel/blob/docs/README.md
+  path: README.md
+  blob_sha: 997d8da177ae62be615c09bceeaf1124922ff7d2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 976744533
+    Assembly: 9389934
+    Shell: 3152955
+    Makefile: 2229841
+    Python: 1195458
+    Perl: 1179570
+    C++: 283625
+    Roff: 174677
+    SmPL: 159177
+    Yacc: 121264
+    Lex: 62676
+    Awk: 46312
+    UnrealScript: 17732
+    Gherkin: 8658
+    Raku: 3859
+    M4: 3325
+    Clojure: 1805
+    XS: 1239
+    sed: 379
+- type: Git tree
+  status: captured
+  sha: 1a25846b18f3a7e221b068e8d13d83f1abb34d31
+  truncated: false

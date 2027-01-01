@@ -1,0 +1,78 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:01:58+00:00'
+evidence_fingerprint: 2a30ba9b295fcb3827563aa2c34f3f573d2550c98fcc93ff10281ec932999f66
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-eventbridge-pipes-dynamodb-stream-transactional-outbox
+  repository_id: 662467989
+  url: https://github.com/aws-samples/amazon-eventbridge-pipes-dynamodb-stream-transactional-outbox
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-06T03:08:39Z'
+  stars: 3
+  readme_url: https://github.com/aws-samples/amazon-eventbridge-pipes-dynamodb-stream-transactional-outbox/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4e32d71427faedb3f0bb15b38500906a56c87eab
+  manifest_paths: []
+  source_files_inspected:
+  - src/order_created_publisher_one.py
+  - src/order_created_publisher_two.py
+  repository_tree:
+    status: captured
+    sha: 81d6587020593bb5d1d0b3af062507a807b1f2b6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Transaction Outbox pattern is a popular approach for ensuring reliable and consistent message delivery
+    in distributed systems. In the context of AWS serverless services, you can implement the Transaction Outbox
+    pattern using various AWS services.
+  why_used: The Transaction Outbox pattern is a popular approach for ensuring reliable and consistent message delivery
+    in distributed systems. In the context of AWS serverless services, you can implement the Transaction Outbox
+    pattern using various AWS services.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/order_created_publisher_one.py,
+    src/order_created_publisher_two.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-eventbridge-pipes-dynamodb-stream-transactional-outbox/blob/main/README.md
+  path: README.md
+  blob_sha: 4e32d71427faedb3f0bb15b38500906a56c87eab
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 488
+- type: Git tree
+  status: captured
+  sha: 81d6587020593bb5d1d0b3af062507a807b1f2b6
+  truncated: false
+- type: source_file
+  path: src/order_created_publisher_one.py
+  blob_sha: d0cef57df40ec26acf585e46dad95c33a6d689b0
+  retrieved: true
+- type: source_file
+  path: src/order_created_publisher_two.py
+  blob_sha: d0cef57df40ec26acf585e46dad95c33a6d689b0
+  retrieved: true

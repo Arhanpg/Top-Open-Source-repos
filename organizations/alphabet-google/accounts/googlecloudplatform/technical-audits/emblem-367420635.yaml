@@ -1,0 +1,218 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:18:28+00:00'
+evidence_fingerprint: 496a951fbd4d98868e4e5eb035c99994351e0fbbe1f2b82a6d55f938464f9cd6
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/emblem
+  repository_id: 367420635
+  url: https://github.com/GoogleCloudPlatform/emblem
+  description: 'Archived: Emblem Giving is a sample application that demonstrates a serverless architecture with
+    continuous delivery, and trouble recovery.  :diamond_shape_with_a_dot_inside:'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-25T02:43:20Z'
+  stars: 240
+  readme_url: https://github.com/GoogleCloudPlatform/emblem/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5ff7c47aca56a9c31c8cc4b15ac4cf7da1a9eb98
+  manifest_paths:
+  - pyproject.toml
+  - client-app/Dockerfile
+  - client-app/package.json
+  - content-api/Dockerfile
+  - content-api/requirements.txt
+  - website/Dockerfile
+  source_files_inspected:
+  - client-app/server/src/index.js
+  - content-api/main.py
+  - website/app.py
+  - client-app/server/src/config.js
+  repository_tree:
+    status: captured
+    sha: 3e26dc5d474d7227a9a5d4bd2b6dcbd8b7e33369
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**This repository has been archived.**'
+  why_used: 'Archived: Emblem Giving is a sample application that demonstrates a serverless architecture with continuous
+    delivery, and trouble recovery.  :diamond_shape_with_a_dot_inside:'
+  core_features:
+  - name: 2-tier web application architecture with Cloud Run
+    description: 2-tier web application architecture with Cloud Run
+    evidence:
+    - README.md#Features
+  - name: continuous delivery with Cloud Build
+    description: continuous delivery with Cloud Build
+    evidence:
+    - README.md#Features
+  - name: Terraform deployment
+    description: Terraform deployment
+    evidence:
+    - README.md#Features
+  - name: 'Example configuration and usage of the following Google services and apis:'
+    description: 'Example configuration and usage of the following Google services and apis:'
+    evidence:
+    - README.md#Features
+  - name: Secret Manager
+    description: Secret Manager
+    evidence:
+    - README.md#Features
+  - name: Cloud Storage
+    description: Cloud Storage
+    evidence:
+    - README.md#Features
+  - name: Cloud Firestore
+    description: Cloud Firestore
+    evidence:
+    - README.md#Features
+  - name: Artifact Registry
+    description: Artifact Registry
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Python
+    - JavaScript
+    - Shell
+    - HCL
+    - HTML
+    - Dockerfile
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@material/mwc-button'
+    - '@material/mwc-icon-button'
+    - '@material/mwc-tab'
+    - '@material/mwc-tab-bar'
+    - '@material/mwc-textfield'
+    - '@material/mwc-top-app-bar'
+    - '@open-wc/eslint-config'
+    - '@open-wc/testing'
+    - '@reduxjs/toolkit'
+    - '@rollup/plugin-commonjs'
+    - '@rollup/plugin-image'
+    - '@rollup/plugin-node-resolve'
+    - '@rollup/plugin-replace'
+    - '@vaadin/router'
+    - '@web/dev-server'
+    - '@web/dev-server-rollup'
+    - '@web/rollup-plugin-copy'
+    - '@web/rollup-plugin-html'
+    - Flask-Cors
+    - cors
+    - eslint
+    - eslint-config-prettier
+    - express
+    - flask
+    - google-auth
+    - google-cloud-firestore
+    - gunicorn
+    - http-proxy-middleware
+    - husky
+    - lint-staged
+    - lit
+    - lite-form
+    - morgan
+    - opentelemetry-api
+    - opentelemetry-distro
+    - opentelemetry-exporter-gcp-trace
+    - opentelemetry-instrumentation
+    - opentelemetry-instrumentation-flask
+    - opentelemetry-propagator-gcp
+    - opentelemetry-resourcedetector-gcp
+    - opentelemetry-sdk
+    - opentelemetry-semantic-conventions
+    - prettier
+    - pwa-helpers
+    - pytest-is-running
+    - requests
+    - rimraf
+    - rollup
+    - stylelint
+    - stylelint-config-recommended
+    - stylelint-config-styled-components
+    - stylelint-processor-styled-components
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: client-app/server/src/index.js,
+    content-api/main.py, website/app.py, client-app/server/src/config.js'
+  setup_and_usage:
+  - 'Getting Started: Emblem is made of a combination of resources created and managed by Terraform and resources
+    created via the Google Cloud CLI or Google Cloud Console. You may deploy Emblem by running setup.sh (see streamlined
+    setup instructions).'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/emblem/blob/main/README.md
+  path: README.md
+  blob_sha: 5ff7c47aca56a9c31c8cc4b15ac4cf7da1a9eb98
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: ca7245bfdfbeb2829106d33fae001ab074a38c54
+  retrieved: true
+- type: manifest
+  path: client-app/Dockerfile
+  blob_sha: 6cb905a2089f533c3c67491798a11e267dd4f2f7
+  retrieved: true
+- type: manifest
+  path: client-app/package.json
+  blob_sha: 19c7ef7cc7981c78ccb0e0113019478056abc095
+  retrieved: true
+- type: manifest
+  path: content-api/Dockerfile
+  blob_sha: cb2f13cf9c5b7290f62691eabaa3943c9ec823a0
+  retrieved: true
+- type: manifest
+  path: content-api/requirements.txt
+  blob_sha: d22e426cad2447defffbc1b8ef4ae799feba1c43
+  retrieved: true
+- type: manifest
+  path: website/Dockerfile
+  blob_sha: 61749f88da572bd901eedd638a7db60b67e72d6b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 93044
+    JavaScript: 57915
+    Shell: 49341
+    HCL: 46294
+    HTML: 33127
+    Dockerfile: 5273
+    CSS: 4990
+- type: Git tree
+  status: captured
+  sha: 3e26dc5d474d7227a9a5d4bd2b6dcbd8b7e33369
+  truncated: false
+- type: source_file
+  path: client-app/server/src/index.js
+  blob_sha: a3c3afc7fe76e249b7b15ed6749312431c28f250
+  retrieved: true
+- type: source_file
+  path: content-api/main.py
+  blob_sha: b0a7d0c34d36060243dcfac09b21e66cfdde89b9
+  retrieved: true
+- type: source_file
+  path: website/app.py
+  blob_sha: 1d522047471e5515109e49eaf5aa642303922164
+  retrieved: true
+- type: source_file
+  path: client-app/server/src/config.js
+  blob_sha: 0a026e1ba70f353532f47dcf240fc17789d7b2ab
+  retrieved: true

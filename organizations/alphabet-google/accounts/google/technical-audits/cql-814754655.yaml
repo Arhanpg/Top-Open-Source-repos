@@ -1,0 +1,226 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:07:35+00:00'
+evidence_fingerprint: 98a4a0fba2bef2c273dcebc84aafe39dbb9d2bdba1a6b58563b5d87e7d6734a3
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/cql
+  repository_id: 814754655
+  url: https://github.com/google/cql
+  description: An experimental Clinical Quality Language execution engine for analyzing FHIR healthcare data at
+    scale.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-14T18:44:26Z'
+  stars: 116
+  readme_url: https://github.com/google/cql/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7fda753bc860aba932d9f7489bc6e2411c11262f
+  manifest_paths:
+  - go.mod
+  source_files_inspected:
+  - cmd/cqlplay/main.go
+  - beam/main.go
+  - cmd/cli/cli.go
+  - cmd/cli/cli_test.go
+  repository_tree:
+    status: captured
+    sha: b7ef04c5a889971ff8a083c287f6db7bf011590a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: scale
+  why_used: An experimental Clinical Quality Language execution engine for analyzing FHIR healthcare data at scale.
+  core_features:
+  - name: Built in explainability - for each CQL expression definition we produce a tree
+    description: Built in explainability - for each CQL expression definition we produce a tree
+    evidence:
+    - README.md#Features
+  - name: Built in custom CQL parser, reducing project dependencies and allowing
+    description: Built in custom CQL parser, reducing project dependencies and allowing
+    evidence:
+    - README.md#Features
+  - name: Benchmarked and optimized to be fast and memory efficient
+    description: Benchmarked and optimized to be fast and memory efficient
+    evidence:
+    - README.md#Features
+  - name: A scalable Beam job for running CQL over large patient populations
+    description: A scalable Beam job for running CQL over large patient populations
+    evidence:
+    - README.md#Features
+  - name: A CLI for easy configuration
+    description: A CLI for easy configuration
+    evidence:
+    - README.md#Features
+  - name: Integration into Google Cloud Storage
+    description: Integration into Google Cloud Storage
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Go
+    - JavaScript
+    - HTML
+    - Shell
+    - CQL
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - bitbucket.org/creachadair/stringset
+    - cel.dev/expr
+    - cloud.google.com/go
+    - cloud.google.com/go/auth
+    - cloud.google.com/go/auth/oauth2adapt
+    - cloud.google.com/go/compute/metadata
+    - cloud.google.com/go/iam
+    - cloud.google.com/go/logging
+    - cloud.google.com/go/longrunning
+    - cloud.google.com/go/monitoring
+    - cloud.google.com/go/profiler
+    - cloud.google.com/go/storage
+    - github.com/GoogleCloudPlatform/opentelemetry-operations-go/detectors/gcp
+    - github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric
+    - github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping
+    - github.com/Microsoft/go-winio
+    - github.com/antlr4-go/antlr/v4
+    - github.com/apache/beam/sdks/v2
+    - github.com/avast/retry-go/v4
+    - github.com/cespare/xxhash/v2
+    - github.com/cncf/xds/go
+    - github.com/containerd/errdefs
+    - github.com/containerd/errdefs/pkg
+    - github.com/distribution/reference
+    - github.com/docker/go-connections
+    - github.com/docker/go-units
+    - github.com/dustin/go-humanize
+    - github.com/envoyproxy/go-control-plane/envoy
+    - github.com/envoyproxy/protoc-gen-validate
+    - github.com/felixge/httpsnoop
+    - github.com/go-jose/go-jose/v4
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/golang-cz/devslog
+    - github.com/golang/glog
+    - github.com/golang/protobuf
+    - github.com/google/bulk_fhir_tools
+    - github.com/google/fhir/go
+    - github.com/google/fhir/go/protopath
+    - github.com/google/go-cmp
+    - github.com/google/pprof
+    - github.com/google/s2a-go
+    - github.com/google/uuid
+    - github.com/googleapis/enterprise-certificate-proxy
+    - github.com/googleapis/gax-go/v2
+    - github.com/gyuho/goraph
+    - github.com/json-iterator/go
+    - github.com/kylelemons/godebug
+    - github.com/lithammer/dedent
+    - github.com/moby/docker-image-spec
+    - github.com/moby/moby/api
+    - github.com/moby/moby/client
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/nxadm/tail
+    - github.com/opencontainers/go-digest
+    - github.com/opencontainers/image-spec
+    - github.com/pborman/uuid
+    - github.com/pkg/errors
+    - github.com/planetscale/vtprotobuf
+    - github.com/serenize/snaker
+    - github.com/spiffe/go-spiffe/v2
+    - go.opentelemetry.io/auto/sdk
+    - go.opentelemetry.io/contrib/detectors/gcp
+    - go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc
+    - go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/sdk
+    - go.opentelemetry.io/otel/sdk/metric
+    - go.opentelemetry.io/otel/trace
+    - golang.org/x/crypto
+    - golang.org/x/exp
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/text
+    - golang.org/x/time
+    - google.golang.org/api
+    - google.golang.org/genproto
+    - google.golang.org/genproto/googleapis/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - gopkg.in/gyuho/goraph.v2
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/cqlplay/main.go,
+    beam/main.go, cmd/cli/cli.go, cmd/cli/cli_test.go'
+  setup_and_usage:
+  - 'Getting Started: There are several different ways to use this CQL engine, and get up and running quickly.'
+  - 'Getting Started: Click on the links below for details:'
+  - 'Getting Started: * __Web Playground__: A local interactive web playground'
+  - 'Getting Started: in the browser, to quickly experiment with our CQL engine. Includes CQL syntax'
+  - 'Getting Started: highlighting and a basic FHIR editor.'
+  - 'Getting Started: * __CLI__: A command-line interface to run this CQL engine'
+  - 'Getting Started: over small populations or for quick experimentation.'
+  - 'Getting Started: * __Apache Beam__: The Beam pipeline is recommended when running CQL over'
+  limitations:
+  - 'Limitations: This CQL Engine is **experimental** and not an officially supported Google'
+  - 'Limitations: Product. The API to call the engine and the format of the results returned are'
+  - 'Limitations: subject to change. There is limited support of certain parts of the CQL'
+  - 'Limitations: - Only the FHIR version 4.0.1 data model is supported'
+  - 'Limitations: - Only the Patient Context is supported'
+  - 'Limitations: - Not all system operators are supported'
+  - 'Limitations: - No support for Interval/List Promotion and Demotion'
+  - 'Limitations: - No support for related context retrieves'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/cql/blob/main/README.md
+  path: README.md
+  blob_sha: 7fda753bc860aba932d9f7489bc6e2411c11262f
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 9c184dd6469cdee933c1171cdfaffd0a70b0b1c8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 2187924
+    JavaScript: 14627
+    HTML: 2433
+    Shell: 1767
+    CQL: 1705
+    CSS: 1526
+- type: Git tree
+  status: captured
+  sha: b7ef04c5a889971ff8a083c287f6db7bf011590a
+  truncated: false
+- type: source_file
+  path: cmd/cqlplay/main.go
+  blob_sha: 306f6f69a7699014676b37bb8871f8227deec397
+  retrieved: true
+- type: source_file
+  path: beam/main.go
+  blob_sha: 6231030fb220ea2a9d822af7381bc77df7e6af75
+  retrieved: true
+- type: source_file
+  path: cmd/cli/cli.go
+  blob_sha: 35ce9a1c7384d40a54d722dbeb4e645466eb709e
+  retrieved: true
+- type: source_file
+  path: cmd/cli/cli_test.go
+  blob_sha: 2a7216963c3d31edae8524e4677f509e3b54dde0
+  retrieved: true

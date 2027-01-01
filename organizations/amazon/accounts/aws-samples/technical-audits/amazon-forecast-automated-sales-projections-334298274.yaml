@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:09:12+00:00'
+evidence_fingerprint: 09b2e052cd3f201d485e38e73c42f943569682f50a8b91c6ef53cccefe2562a9
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-forecast-automated-sales-projections
+  repository_id: 334298274
+  url: https://github.com/aws-samples/amazon-forecast-automated-sales-projections
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-10-10T08:38:22Z'
+  stars: 4
+  readme_url: https://github.com/aws-samples/amazon-forecast-automated-sales-projections/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ff7290e5f6511676fde429fdfe89c19a3676fdb6
+  manifest_paths:
+  - lambdas/createdataset/requirements.txt
+  - lambdas/createdatasetgroup/requirements.txt
+  - lambdas/createdatasetimport/requirements.txt
+  - lambdas/createforecast/requirements.txt
+  - lambdas/createforecastexportjob/requirements.txt
+  - lambdas/createpredictor/requirements.txt
+  source_files_inspected:
+  - blog/deploy.sh
+  - lambdas/createdataset/createdataset.py
+  - lambdas/createdatasetgroup/createdatasetgroup.py
+  - lambdas/createdatasetimport/createdatasetimport.py
+  repository_tree:
+    status: captured
+    sha: 286a62ed6f8424f16d393ebc674dc249d360b4c2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: In this workshop, we will build a forecasting pipeline with Amazon Forecast using Step Functions. After
+    building the pipeline, we store the retail data in S3, which automatically performs data import, training, and
+    forecasting for Amazon Forecast and stores the results in S3. The results can be visualized in Amazon QuickSight,
+    but for this workshop, we'll simply graph the results in a notebook.
+  why_used: In this workshop, we will build a forecasting pipeline with Amazon Forecast using Step Functions. After
+    building the pipeline, we store the retail data in S3, which automatically performs data import, training, and
+    forecasting for Amazon Forecast and stores the results in S3. The results can be visualized in Amazon QuickSight,
+    but for this workshop, we'll simply graph the results in a notebook.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: blog/deploy.sh, lambdas/createdataset/createdataset.py,
+    lambdas/createdatasetgroup/createdatasetgroup.py, lambdas/createdatasetimport/createdatasetimport.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-forecast-automated-sales-projections/blob/main/README.md
+  path: README.md
+  blob_sha: ff7290e5f6511676fde429fdfe89c19a3676fdb6
+  retrieved: true
+- type: manifest
+  path: lambdas/createdataset/requirements.txt
+  blob_sha: 62f044c8fe1c5d9a52e5be381a2c7f31bb144009
+  retrieved: true
+- type: manifest
+  path: lambdas/createdatasetgroup/requirements.txt
+  blob_sha: 62f044c8fe1c5d9a52e5be381a2c7f31bb144009
+  retrieved: true
+- type: manifest
+  path: lambdas/createdatasetimport/requirements.txt
+  blob_sha: 62f044c8fe1c5d9a52e5be381a2c7f31bb144009
+  retrieved: true
+- type: manifest
+  path: lambdas/createforecast/requirements.txt
+  blob_sha: 62f044c8fe1c5d9a52e5be381a2c7f31bb144009
+  retrieved: true
+- type: manifest
+  path: lambdas/createforecastexportjob/requirements.txt
+  blob_sha: 62f044c8fe1c5d9a52e5be381a2c7f31bb144009
+  retrieved: true
+- type: manifest
+  path: lambdas/createpredictor/requirements.txt
+  blob_sha: 62f044c8fe1c5d9a52e5be381a2c7f31bb144009
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 93198
+    Python: 6585
+    Shell: 2178
+- type: Git tree
+  status: captured
+  sha: 286a62ed6f8424f16d393ebc674dc249d360b4c2
+  truncated: false
+- type: source_file
+  path: blog/deploy.sh
+  blob_sha: 3de24f8452a814e6a699a248616c1f038cdab600
+  retrieved: true
+- type: source_file
+  path: lambdas/createdataset/createdataset.py
+  blob_sha: c44637e10e15477c1a25daca84e724bc57ffe4e7
+  retrieved: true
+- type: source_file
+  path: lambdas/createdatasetgroup/createdatasetgroup.py
+  blob_sha: 66c52008dca049b811d7a8a598cb15774f49dbfb
+  retrieved: true
+- type: source_file
+  path: lambdas/createdatasetimport/createdatasetimport.py
+  blob_sha: 1ec0b21a853f0a5b490acb84ba7c517c72a34bb2
+  retrieved: true

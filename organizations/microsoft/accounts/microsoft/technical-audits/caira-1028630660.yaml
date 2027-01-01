@@ -1,0 +1,147 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:20:20+00:00'
+evidence_fingerprint: 152121115fef71c975df950a12be76cad7a72b8187a96249a1fa686201d27973
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/CAIRA
+  repository_id: 1028630660
+  url: https://github.com/microsoft/CAIRA
+  description: Composable AI Reference Architectures (CAIRA)
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-22T19:55:19Z'
+  stars: 230
+  readme_url: https://github.com/microsoft/CAIRA/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d0a5c6746b769b97e6de8ef45ec8a47136a1dff8
+  manifest_paths:
+  - reference-architectures/app/api/csharp/microsoft-agent-framework/Dockerfile
+  - reference-architectures/app/api/typescript/foundry-agent-service/Dockerfile
+  - reference-architectures/app/api/typescript/foundry-agent-service/package.json
+  - reference-architectures/app/api/typescript/openai-agents-sdk/Dockerfile
+  - reference-architectures/app/api/typescript/openai-agents-sdk/package.json
+  - reference-architectures/app/frontend/typescript/react/Dockerfile
+  source_files_inspected:
+  - reference-architectures/app/api/typescript/foundry-agent-service/src/app.ts
+  - reference-architectures/app/api/typescript/foundry-agent-service/src/server.ts
+  - reference-architectures/app/api/typescript/openai-agents-sdk/src/app.ts
+  - reference-architectures/app/api/typescript/openai-agents-sdk/src/server.ts
+  repository_tree:
+    status: captured
+    sha: 64f0e971faf63dbffe7295aefaf378b154b23f66
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'CAIRA (Composable AI Reference Architectures) is a small reference library for agents building Azure
+    AI solutions. The primary entrypoint is the CAIRA skill: install the skill, let your coding agent inspect this
+    repository, and have it copy or adapt only the reference pieces that fit your scenario.'
+  why_used: Composable AI Reference Architectures (CAIRA)
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - C#
+    - Shell
+    - HCL
+    - Dockerfile
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@azure/ai-projects'
+    - '@azure/identity'
+    - '@microsoft/opentelemetry'
+    - '@openai/agents'
+    - '@opentelemetry/api'
+    - '@types/node'
+    - fastify
+    - jose
+    - openai
+    - typescript
+    - zod
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: reference-architectures/app/api/typescript/foundry-agent-service/src/app.ts,
+    reference-architectures/app/api/typescript/foundry-agent-service/src/server.ts, reference-architectures/app/api/typescript/openai-agents-sdk/src/app.ts,
+    reference-architectures/app/api/typescript/openai-agents-sdk/src/server.ts'
+  setup_and_usage:
+  - 'Quickstart: Install the skill from your project directory:'
+  - 'Quickstart: bunx skills add github.com/microsoft/CAIRA/skills'
+  - 'Quickstart: npx skills add github.com/microsoft/CAIRA/skills'
+  - 'Quickstart: Then ask your agent to use CAIRA for your scenario, for example:'
+  - 'Quickstart: Create an agentic monitoring system to detect security-related issues in a configured GitHub repository
+    using Foundry, an API, and a React frontend with a dashboard.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/CAIRA/blob/main/README.md
+  path: README.md
+  blob_sha: d0a5c6746b769b97e6de8ef45ec8a47136a1dff8
+  retrieved: true
+- type: manifest
+  path: reference-architectures/app/api/csharp/microsoft-agent-framework/Dockerfile
+  blob_sha: 8960ec08c3628c65dd0f2888cc2cd9b7806f95b6
+  retrieved: true
+- type: manifest
+  path: reference-architectures/app/api/typescript/foundry-agent-service/Dockerfile
+  blob_sha: cf1c8be582f39bc88b71f2d73d779dd2dc8a8301
+  retrieved: true
+- type: manifest
+  path: reference-architectures/app/api/typescript/foundry-agent-service/package.json
+  blob_sha: 0040539e81d9b6c4e3b2fca1c371840a26cb9250
+  retrieved: true
+- type: manifest
+  path: reference-architectures/app/api/typescript/openai-agents-sdk/Dockerfile
+  blob_sha: cf1c8be582f39bc88b71f2d73d779dd2dc8a8301
+  retrieved: true
+- type: manifest
+  path: reference-architectures/app/api/typescript/openai-agents-sdk/package.json
+  blob_sha: 10cf9ac5750c9e8bdbdd27f395feca4ebe429fea
+  retrieved: true
+- type: manifest
+  path: reference-architectures/app/frontend/typescript/react/Dockerfile
+  blob_sha: 1117faaa33437979aceda244414710335b07c5dc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 262613
+    C#: 85684
+    Shell: 14841
+    HCL: 13375
+    Dockerfile: 3686
+    CSS: 324
+    HTML: 309
+- type: Git tree
+  status: captured
+  sha: 64f0e971faf63dbffe7295aefaf378b154b23f66
+  truncated: false
+- type: source_file
+  path: reference-architectures/app/api/typescript/foundry-agent-service/src/app.ts
+  blob_sha: 0cabd5a4c3e044562bf925d77aacebf7cc37751d
+  retrieved: true
+- type: source_file
+  path: reference-architectures/app/api/typescript/foundry-agent-service/src/server.ts
+  blob_sha: db124989ba956fe0d29f7652f4e709173c17807e
+  retrieved: true
+- type: source_file
+  path: reference-architectures/app/api/typescript/openai-agents-sdk/src/app.ts
+  blob_sha: a5538463e5e5c608360bb54d3b2ca3e83e8d7456
+  retrieved: true
+- type: source_file
+  path: reference-architectures/app/api/typescript/openai-agents-sdk/src/server.ts
+  blob_sha: ef77be0f49694e71bbdee3ba34866557e5594a1b
+  retrieved: true

@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:24:43+00:00'
+evidence_fingerprint: b229032d69e69a48570608749127c1bd182ecf17b4abfb31ca6124088c6843ca
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-freertos-iot-conveyor-belt
+  repository_id: 156792541
+  url: https://github.com/aws-samples/amazon-freertos-iot-conveyor-belt
+  description: A 3D Printed Conveyor belt that runs Amazon FreeRTOS to control conveyor direction and report conveyor
+    telemetry data using Amazon's IoT service.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-02-13T21:08:15Z'
+  stars: 21
+  readme_url: https://github.com/aws-samples/amazon-freertos-iot-conveyor-belt/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d9246ddea3f821ccc7defb965b83ec365b4b95c0
+  manifest_paths: []
+  source_files_inspected:
+  - conveyor-src/conveyor_code/main.c
+  - conveyor-src/config/configure.sh
+  - conveyor-src/conveyor_code/aws_conveyor_shadow.c
+  - conveyor-src/conveyor_code/aws_conveyor_telemetry.c
+  repository_tree:
+    status: captured
+    sha: 3f426ce77a8a5b6e6f6ea7884268fa3747a4c40e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A 3D Printed Conveyor belt that runs Amazon FreeRTOS to control conveyor direction and report conveyor
+    telemetry data using Amazon's IoT service.
+  why_used: A 3D Printed Conveyor belt that runs Amazon FreeRTOS to control conveyor direction and report conveyor
+    telemetry data using Amazon's IoT service.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Shell
+    - C++
+    - OpenSCAD
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: conveyor-src/conveyor_code/main.c,
+    conveyor-src/config/configure.sh, conveyor-src/conveyor_code/aws_conveyor_shadow.c, conveyor-src/conveyor_code/aws_conveyor_telemetry.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-freertos-iot-conveyor-belt/blob/master/README.md
+  path: README.md
+  blob_sha: d9246ddea3f821ccc7defb965b83ec365b4b95c0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 87091
+    Shell: 4847
+    C++: 2333
+    OpenSCAD: 1216
+- type: Git tree
+  status: captured
+  sha: 3f426ce77a8a5b6e6f6ea7884268fa3747a4c40e
+  truncated: false
+- type: source_file
+  path: conveyor-src/conveyor_code/main.c
+  blob_sha: f5475f6206c94584ae3bfc8909bf729db0cd7a74
+  retrieved: true
+- type: source_file
+  path: conveyor-src/config/configure.sh
+  blob_sha: 63f0c93658c61ae9462e5f7ccb48f32a16848a55
+  retrieved: true
+- type: source_file
+  path: conveyor-src/conveyor_code/aws_conveyor_shadow.c
+  blob_sha: 76e65819e3ba21f25334ecf2336b3b2e6ec33ae9
+  retrieved: true
+- type: source_file
+  path: conveyor-src/conveyor_code/aws_conveyor_telemetry.c
+  blob_sha: 1754f5211ad180bb277ad33580b5b2db1bb9a732
+  retrieved: true

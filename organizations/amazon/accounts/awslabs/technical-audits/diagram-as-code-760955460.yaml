@@ -1,0 +1,176 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:09:19+00:00'
+evidence_fingerprint: 056f0e273447bdb4359f8970b452bcc45ef7616eee24ee67104bf7d343aba1ea
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/diagram-as-code
+  repository_id: 760955460
+  url: https://github.com/awslabs/diagram-as-code
+  description: Diagram-as-code for AWS architecture.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T04:04:26Z'
+  stars: 1602
+  readme_url: https://github.com/awslabs/diagram-as-code/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 121feec402f8963e26e719c24bdd0a3e66fa342d
+  manifest_paths:
+  - go.mod
+  - tools/mapcheck/go.mod
+  source_files_inspected:
+  - cmd/awsdac-mcp-server/main.go
+  - cmd/awsdac/main.go
+  - tools/mapcheck/main.go
+  - cmd/awsdac-mcp-server/main_test.go
+  repository_tree:
+    status: captured
+    sha: a3507f5c33b581fde120dd9dea26740760e3a9f4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This command line interface (CLI) tool enables drawing infrastructure diagrams for Amazon Web Services
+    through YAML code. It facilitates diagram-as-code without relying on image libraries.
+  why_used: Diagram-as-code for AWS architecture.
+  core_features:
+  - name: '**Compliant with AWS architecture guidelines**'
+    description: '**Compliant with AWS architecture guidelines**'
+    evidence:
+    - README.md#Features
+  - name: '**Lightweight & CI/CD-friendly**'
+    description: '**Lightweight & CI/CD-friendly**'
+    evidence:
+    - README.md#Features
+  - name: '**Integrate with your Infrastructure as Code**'
+    description: '**Integrate with your Infrastructure as Code**'
+    evidence:
+    - README.md#Features
+  - name: '**As a drawing library**'
+    description: '**As a drawing library**'
+    evidence:
+    - README.md#Features
+  - name: '**Extensible**'
+    description: '**Extensible**'
+    evidence:
+    - README.md#Features
+  - name: '**Resource Types** - Available AWS resources and diagram elements'
+    description: '**Resource Types** - Available AWS resources and diagram elements'
+    evidence:
+    - README.md#Core Features
+  - name: '**Links** - Connecting resources with arrows and lines'
+    description: '**Links** - Connecting resources with arrows and lines'
+    evidence:
+    - README.md#Core Features
+  - name: '**Templates** - Using Go templates for dynamic diagrams'
+    description: '**Templates** - Using Go templates for dynamic diagrams'
+    evidence:
+    - README.md#Advanced Features
+  - name: '**UnorderedChildren** - Automatic child reordering for optimal layouts'
+    description: '**UnorderedChildren** - Automatic child reordering for optimal layouts'
+    evidence:
+    - README.md#Advanced Features
+  - name: '**Auto-positioning** - Smart link positioning'
+    description: '**Auto-positioning** - Smart link positioning'
+    evidence:
+    - README.md#Advanced Features
+  - name: '**Link Grouping Offset** - Prevent link overlap'
+    description: '**Link Grouping Offset** - Prevent link overlap'
+    evidence:
+    - README.md#Advanced Features
+  - name: '**BorderChildren** - Place resources on borders'
+    description: '**BorderChildren** - Place resources on borders'
+    evidence:
+    - README.md#Advanced Features
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/aws-cloudformation/rain
+    - github.com/chzyer/readline
+    - github.com/golang/freetype
+    - github.com/google/uuid
+    - github.com/gookit/color
+    - github.com/inconshreveable/mousetrap
+    - github.com/mark3labs/mcp-go
+    - github.com/nathan-fiscaletti/consolesize-go
+    - github.com/sirupsen/logrus
+    - github.com/spf13/cast
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/xo/terminfo
+    - github.com/yosida95/uritemplate/v3
+    - golang.org/x/exp
+    - golang.org/x/image
+    - golang.org/x/mod
+    - golang.org/x/net
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/term
+    - gopkg.in/yaml.v3
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/awsdac-mcp-server/main.go,
+    cmd/awsdac/main.go, tools/mapcheck/main.go, cmd/awsdac-mcp-server/main_test.go'
+  setup_and_usage:
+  - 'Usage: -c, --cfn-template [beta] Create diagram from CloudFormation template'
+  - 'Usage: -d, --dac-file [beta] Generate YAML file in dac (diagram-as-code) format from CloudFormation template'
+  - 'Usage: --embed-yaml Embed the input YAML (including comments) in the output PNG metadata'
+  - 'Usage: -h, --help help for awsdac'
+  - 'Usage: -o, --output string Output file name (default "output.png")'
+  - 'Usage: --override-def-file string For testing purpose, override DefinitionFiles to another url/local file'
+  - 'Usage: -t, --template Processes the input file as a template according to text/template.'
+  - 'Usage: -v, --verbose Enable verbose logging'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/diagram-as-code/blob/main/README.md
+  path: README.md
+  blob_sha: 121feec402f8963e26e719c24bdd0a3e66fa342d
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 656b722a7857a1c2a0300007c01df9f30d92ba6d
+  retrieved: true
+- type: manifest
+  path: tools/mapcheck/go.mod
+  blob_sha: 528b42ace5817e12b7426c111b7c3af47a6209e3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 483994
+    Shell: 2362
+- type: Git tree
+  status: captured
+  sha: a3507f5c33b581fde120dd9dea26740760e3a9f4
+  truncated: false
+- type: source_file
+  path: cmd/awsdac-mcp-server/main.go
+  blob_sha: 372024b09ff221356fbc0901fb233ec4c6484140
+  retrieved: true
+- type: source_file
+  path: cmd/awsdac/main.go
+  blob_sha: acd3642327f38e4671c7e7bdf7da957170760dc8
+  retrieved: true
+- type: source_file
+  path: tools/mapcheck/main.go
+  blob_sha: e3d1d30f92412519fc493aafdd5c304d994301e4
+  retrieved: true
+- type: source_file
+  path: cmd/awsdac-mcp-server/main_test.go
+  blob_sha: 537e291fb4cea2d1e98cf3701f72fa012fec4e5a
+  retrieved: true

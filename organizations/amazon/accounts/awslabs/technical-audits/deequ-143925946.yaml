@@ -1,0 +1,141 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T09:59:43+00:00'
+evidence_fingerprint: deb4c8e2a2b6bf28f19789034a5b2d40a6a94b80967ea8cead7ea19550ceb774
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/deequ
+  repository_id: 143925946
+  url: https://github.com/awslabs/deequ
+  description: Deequ is a library built on top of Apache Spark for defining "unit tests for data", which measure
+    data quality in large datasets.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-24T17:56:16Z'
+  stars: 3671
+  readme_url: https://github.com/awslabs/deequ/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a52d8bbeea86b9c57f8c85d9cbe2d8784dccaff0
+  manifest_paths:
+  - Makefile
+  - pom.xml
+  source_files_inspected:
+  - src/main/scala/com/amazon/deequ/analyzers/Analysis.scala
+  - src/main/scala/com/amazon/deequ/analyzers/Analyzer.scala
+  - src/main/scala/com/amazon/deequ/analyzers/applicability/Applicability.scala
+  - src/main/scala/com/amazon/deequ/analyzers/ApproxCountDistinct.scala
+  repository_tree:
+    status: captured
+    sha: aea98aa579260b294df58064dd0cb7ca523fae52
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Deequ is a library built on top of Apache Spark for defining "unit tests for data", which measure data
+    quality in large datasets. We are happy to receive feedback and contributions.
+  why_used: Deequ is a library built on top of Apache Spark for defining "unit tests for data", which measure data
+    quality in large datasets.
+  core_features: []
+  technology_stack:
+    languages:
+    - Scala
+    - Python
+    - Java
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - apache-rat-plugin
+    - breeze_${scala.major.version}
+    - central-publishing-maven-plugin
+    - datasketches-java
+    - deequ
+    - dqdl
+    - iceberg-spark-runtime-3.3_2.12
+    - jmh-core
+    - jmh-generator-annprocess
+    - maven-gpg-plugin
+    - maven-jar-plugin
+    - maven-javadoc-plugin
+    - maven-resources-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - mockito-core
+    - scala-compiler
+    - scala-library
+    - scala-maven-plugin
+    - scala-reflect
+    - scalamock_${scala.major.version}
+    - scalastyle-maven-plugin
+    - scalatest-maven-plugin
+    - scalatest_${scala.major.version}
+    - scoverage-maven-plugin
+    - spark-core_${scala.major.version}
+    - spark-mllib_${scala.major.version}
+    - spark-sql_${scala.major.version}
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/scala/com/amazon/deequ/analyzers/Analysis.scala,
+    src/main/scala/com/amazon/deequ/analyzers/Analyzer.scala, src/main/scala/com/amazon/deequ/analyzers/applicability/Applicability.scala,
+    src/main/scala/com/amazon/deequ/analyzers/ApproxCountDistinct.scala'
+  setup_and_usage:
+  - 'Requirements and Installation: __Deequ__ 2.1.0 and later require Java 11; earlier 2.0.x releases require Java
+    8.'
+  - 'Requirements and Installation: Deequ releases are built for specific Apache Spark versions. Select a Deequ'
+  - 'Requirements and Installation: artifact whose version suffix matches the Spark version used by your application.'
+  - 'Requirements and Installation: | Apache Spark version | Compatible Deequ release | Artifact suffix |'
+  - 'Requirements and Installation: |----------------------|--------------------------|-----------------|'
+  - 'Requirements and Installation: | Spark 3.1.x | Deequ 2.x | -spark-3.1 |'
+  - 'Requirements and Installation: | Spark 3.2.x | Deequ 2.x | -spark-3.2 |'
+  - 'Requirements and Installation: | Spark 3.3.x | Deequ 2.x | -spark-3.3 |'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/deequ/blob/master/README.md
+  path: README.md
+  blob_sha: a52d8bbeea86b9c57f8c85d9cbe2d8784dccaff0
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: dc71ab989176a4b0176d75ed8d4248a8491bbf53
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 79de1d453b483fd510478917c62c9d85dc152f76
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Scala: 2213736
+    Python: 11423
+    Java: 9175
+    Makefile: 53
+- type: Git tree
+  status: captured
+  sha: aea98aa579260b294df58064dd0cb7ca523fae52
+  truncated: false
+- type: source_file
+  path: src/main/scala/com/amazon/deequ/analyzers/Analysis.scala
+  blob_sha: 7ac7131af48ecf5304f1ca1b062b1d5d8b3845d5
+  retrieved: true
+- type: source_file
+  path: src/main/scala/com/amazon/deequ/analyzers/Analyzer.scala
+  blob_sha: 8a658da709c0c22b5a2b396123d17dc1af99d0c9
+  retrieved: true
+- type: source_file
+  path: src/main/scala/com/amazon/deequ/analyzers/applicability/Applicability.scala
+  blob_sha: e2c282c14177e345b0468c10453a3b90241fa695
+  retrieved: true
+- type: source_file
+  path: src/main/scala/com/amazon/deequ/analyzers/ApproxCountDistinct.scala
+  blob_sha: a644172ad3c179df508cc391c58a5cab2d9ad16d
+  retrieved: true

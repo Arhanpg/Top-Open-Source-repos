@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:14:43+00:00'
+evidence_fingerprint: b0eca33a90c7a8e7ac81e6217c070b20f5bd9ea4608a556871809d2bd4f1e6bc
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/creatine-ads-inspector
+  repository_id: 272908715
+  url: https://github.com/google/creatine-ads-inspector
+  description: Creatine is an open-source and scalable solution that runs on Google Cloud Platform, that can be
+    used to store daily snapshots of a Google Ads account hierarchy and eventually monitor Ads disapproval over
+    time.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-10-05T00:00:54Z'
+  stars: 10
+  readme_url: https://github.com/google/creatine-ads-inspector/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f40c11bcbbf401f7447c76e91c4016647f71eaf8
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/google/cse/creatine/api/RetrieveAd.java
+  - src/main/java/com/google/cse/creatine/api/RetrieveAdGroup.java
+  - src/main/java/com/google/cse/creatine/api/RetrieveCampaign.java
+  - src/main/java/com/google/cse/creatine/api/RetrieveCustomer.java
+  repository_tree:
+    status: captured
+    sha: 947cafe7e7bd23f215e436ef94330bbc7924f332
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**This is not an officially supported Google product.**'
+  why_used: Creatine is an open-source and scalable solution that runs on Google Cloud Platform, that can be used
+    to store daily snapshots of a Google Ads account hierarchy and eventually monitor Ads disapproval over time.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - appengine-api-1.0-sdk
+    - appengine-maven-plugin
+    - creatine
+    - google-ads
+    - google-cloud-bigquery
+    - google-cloud-datastore
+    - google-cloud-storage
+    - javax.servlet-api
+    - log4j-core
+    - log4j-slf4j-impl
+    - maven-war-plugin
+    - powermock-api-mockito2
+    - powermock-module-junit4
+    - protobuf-java
+    - spring-boot-maven-plugin
+    - spring-boot-starter
+    - spring-boot-starter-logging
+    - spring-boot-starter-parent
+    - spring-boot-starter-tomcat
+    - spring-boot-starter-web
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/google/cse/creatine/api/RetrieveAd.java,
+    src/main/java/com/google/cse/creatine/api/RetrieveAdGroup.java, src/main/java/com/google/cse/creatine/api/RetrieveCampaign.java,
+    src/main/java/com/google/cse/creatine/api/RetrieveCustomer.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/creatine-ads-inspector/blob/master/README.md
+  path: README.md
+  blob_sha: f40c11bcbbf401f7447c76e91c4016647f71eaf8
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 75524eba70e34869791a5ba0c4af30619085e96d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 57937
+- type: Git tree
+  status: captured
+  sha: 947cafe7e7bd23f215e436ef94330bbc7924f332
+  truncated: false
+- type: source_file
+  path: src/main/java/com/google/cse/creatine/api/RetrieveAd.java
+  blob_sha: 5cb3ae92b8ce15ccb473b35426925a64f396670a
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/cse/creatine/api/RetrieveAdGroup.java
+  blob_sha: 96d79d36ba713fbc1bdc4cfe196d8ad0bc0eec71
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/cse/creatine/api/RetrieveCampaign.java
+  blob_sha: 114edc0940539bc575b41f3e0ede7ac55c927edd
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/cse/creatine/api/RetrieveCustomer.java
+  blob_sha: 6f2e4216bce6cfe8e8b4767b41454b428764a9cb
+  retrieved: true

@@ -1,0 +1,285 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:23:48+00:00'
+evidence_fingerprint: 2c35dddfac568fe8153436de748fbf3cbc8f16171a66f796b51f614dd89b0cfc
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/adx-mon
+  repository_id: 586116083
+  url: https://github.com/Azure/adx-mon
+  description: ADX-Mon - Azure Data Explorer based observability platform
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-22T10:23:14Z'
+  stars: 30
+  readme_url: https://github.com/Azure/adx-mon/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7783b64e74579744a216eb275809a790aada3043
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - tools/crdgen/Dockerfile
+  - docs/examples/python-trace-to-log/Makefile
+  - docs/examples/python-trace-to-log/requirements.txt
+  - vendor/go.opentelemetry.io/otel/Makefile
+  source_files_inspected:
+  - cmd/adxexporter/main.go
+  - cmd/alerter/main.go
+  - cmd/collector/main.go
+  - cmd/ingestor/main.go
+  repository_tree:
+    status: captured
+    sha: ab401198b7fe8ab89b38854ae2a323e555d56f9e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ADX-Mon is a comprehensive observability platform that seamlessly integrates metrics, logs, traces, continuous
+    profile and any telemetry into a unified platform. It addresses the traditional challenges of data being siloed
+    and difficult to correlate, as well as the cardinality and scale issues found in existing metrics solutions,
+    streamlining the collection and analysis of observability data.
+  why_used: ADX-Mon - Azure Data Explorer based observability platform
+  core_features:
+  - name: '**Unlimited Cardinality, Retention, and Granularity**: No restrictions on data dimensions, storage duration,
+      or detail level.'
+    description: '**Unlimited Cardinality, Retention, and Granularity**: No restrictions on data dimensions, storage
+      duration, or detail level.'
+    evidence:
+    - README.md#Features
+  - name: '**Low Latency Ingestion and Lightweight Collection**: Ensures rapid data processing with minimal resource
+      overhead.'
+    description: '**Low Latency Ingestion and Lightweight Collection**: Ensures rapid data processing with minimal
+      resource overhead.'
+    evidence:
+    - README.md#Features
+  - name: '**Unified Alerting**: Simplified alerting mechanisms for metrics, logs, and traces.'
+    description: '**Unified Alerting**: Simplified alerting mechanisms for metrics, logs, and traces.'
+    evidence:
+    - README.md#Features
+  - name: '**Granular Conditional Execution**: Unified criteria + CEL criteriaExpression gating across AlertRule,
+      SummaryRule, and MetricsExporter CRDs for fine-grained de'
+    description: '**Granular Conditional Execution**: Unified criteria + CEL criteriaExpression gating across AlertRule,
+      SummaryRule, and MetricsExporter CRDs for fine-grained deployment scoping.'
+    evidence:
+    - README.md#Features
+  - name: '**Powered by Azure Data Explorer (ADX)**: Built on the robust and scalable ADX platform with the powerful
+      Kusto Query Language (KQL) unifying access to all tele'
+    description: '**Powered by Azure Data Explorer (ADX)**: Built on the robust and scalable ADX platform with the
+      powerful Kusto Query Language (KQL) unifying access to all telemetry.'
+    evidence:
+    - README.md#Features
+  - name: '**Flexible and Standards-Based Interfaces**: Supports OTEL, Prometheus, and other industry standards
+      ingestion protocols.'
+    description: '**Flexible and Standards-Based Interfaces**: Supports OTEL, Prometheus, and other industry standards
+      ingestion protocols.'
+    evidence:
+    - README.md#Features
+  - name: '**Optimized for Kubernetes and Cloud-Native Environments**: Designed to thrive in modern, dynamic infrastructures.'
+    description: '**Optimized for Kubernetes and Cloud-Native Environments**: Designed to thrive in modern, dynamic
+      infrastructures.'
+    evidence:
+    - README.md#Features
+  - name: '**Pluggable Alerting Provider API**: Customizable alerting integrations.'
+    description: '**Pluggable Alerting Provider API**: Customizable alerting integrations.'
+    evidence:
+    - README.md#Features
+  - name: '**Broad Compatibility**: Works seamlessly with Grafana, ADX Dashboards, PowerBI, and any ADX-compatible
+      products.'
+    description: '**Broad Compatibility**: Works seamlessly with Grafana, ADX Dashboards, PowerBI, and any ADX-compatible
+      products.'
+    evidence:
+    - README.md#Features
+  - name: '**Turnkey, Scalable, and Reliable**: A ready-to-use observability platform that scales from hobby projects
+      to enterprise-level deployments.'
+    description: '**Turnkey, Scalable, and Reliable**: A ready-to-use observability platform that scales from hobby
+      projects to enterprise-level deployments.'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Go
+    - Python
+    - Shell
+    - Makefile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - buf.build/gen/go/opentelemetry/opentelemetry/bufbuild/connect-go
+    - buf.build/gen/go/opentelemetry/opentelemetry/protocolbuffers/go
+    - cel.dev/expr
+    - dario.cat/mergo
+    - github.com/Azure/azure-kusto-go/azkustodata
+    - github.com/Azure/azure-kusto-go/azkustoingest
+    - github.com/Azure/azure-sdk-for-go/sdk/azcore
+    - github.com/Azure/azure-sdk-for-go/sdk/azidentity
+    - github.com/Azure/azure-sdk-for-go/sdk/data/aztables
+    - github.com/Azure/azure-sdk-for-go/sdk/internal
+    - github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/kusto/armkusto
+    - github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/resources/armresources
+    - github.com/Azure/azure-sdk-for-go/sdk/storage/azblob
+    - github.com/Azure/azure-sdk-for-go/sdk/storage/azqueue
+    - github.com/Azure/go-ansiterm
+    - github.com/AzureAD/microsoft-authentication-library-for-go
+    - github.com/ClickHouse/ch-go
+    - github.com/ClickHouse/clickhouse-go/v2
+    - github.com/Microsoft/go-winio
+    - github.com/OneOfOne/xxhash
+    - github.com/VictoriaMetrics/easyproto
+    - github.com/andybalholm/brotli
+    - github.com/antlr4-go/antlr/v4
+    - github.com/beorn7/perks
+    - github.com/bufbuild/connect-go
+    - github.com/cenkalti/backoff/v4
+    - github.com/cespare/xxhash
+    - github.com/cespare/xxhash/v2
+    - github.com/containerd/errdefs
+    - github.com/containerd/errdefs/pkg
+    - github.com/containerd/log
+    - github.com/containerd/platforms
+    - github.com/coreos/go-systemd
+    - github.com/cpuguy83/dockercfg
+    - github.com/cpuguy83/go-md2man/v2
+    - github.com/davecgh/go-spew
+    - github.com/davidnarayan/go-flake
+    - github.com/distribution/reference
+    - github.com/docker/go-connections
+    - github.com/docker/go-units
+    - github.com/ebitengine/purego
+    - github.com/emicklei/go-restful/v3
+    - github.com/evanphx/json-patch/v5
+    - github.com/felixge/httpsnoop
+    - github.com/fsnotify/fsnotify
+    - github.com/fxamacker/cbor/v2
+    - github.com/go-faster/city
+    - github.com/go-faster/errors
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/go-ole/go-ole
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/go-openapi/swag/cmdutils
+    - github.com/go-openapi/swag/conv
+    - github.com/go-openapi/swag/fileutils
+    - github.com/go-openapi/swag/jsonutils
+    - github.com/go-openapi/swag/loading
+    - github.com/go-openapi/swag/mangling
+    - github.com/go-openapi/swag/netutils
+    - github.com/go-openapi/swag/pools
+    - github.com/go-openapi/swag/stringutils
+    - github.com/go-openapi/swag/typeutils
+    - github.com/go-openapi/swag/yamlutils
+    - github.com/gofrs/uuid
+    - github.com/golang-jwt/jwt/v5
+    - github.com/golang/snappy
+    - github.com/google/cel-go
+    - github.com/google/gnostic-models
+    - github.com/google/uuid
+    - github.com/gorilla/websocket
+    - github.com/jpillora/backoff
+    - github.com/json-iterator/go
+    - github.com/klauspost/compress
+    - github.com/klauspost/pgzip
+    - github.com/kylelemons/godebug
+    - github.com/libp2p/go-buffer-pool
+    - github.com/lmittmann/tint
+    - github.com/lufia/plan9stats
+    - github.com/magiconair/properties
+    - github.com/mattn/go-isatty
+    - github.com/moby/docker-image-spec
+    - github.com/moby/go-archive
+    - github.com/moby/moby/api
+    - github.com/moby/moby/client
+    - github.com/moby/patternmatcher
+    - github.com/moby/spdystream
+    - github.com/moby/sys/sequential
+    - github.com/moby/sys/user
+    - github.com/moby/sys/userns
+    - github.com/moby/term
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/munnerz/goautoneg
+    - github.com/mwitkow/go-conntrack
+    - github.com/opencontainers/go-digest
+    - github.com/opencontainers/image-spec
+    - github.com/pandatix/go-abnf
+    - github.com/paulmach/orb
+    - opentelemetry-api
+    - opentelemetry-exporter-otlp-proto-http
+    - opentelemetry-sdk
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/adxexporter/main.go,
+    cmd/alerter/main.go, cmd/collector/main.go, cmd/ingestor/main.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/adx-mon/blob/main/README.md
+  path: README.md
+  blob_sha: 7783b64e74579744a216eb275809a790aada3043
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: e3071c3c3b0c8e8665950e69803672470b2a82ac
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 53e9f0e29019c3fdb29be54d8ae9e36fbf0a3e44
+  retrieved: true
+- type: manifest
+  path: tools/crdgen/Dockerfile
+  blob_sha: ab63fabbddceddf4d6de6aad5e13b9ab38137a9c
+  retrieved: true
+- type: manifest
+  path: docs/examples/python-trace-to-log/Makefile
+  blob_sha: aceaf820581622d1d464c7354b93b846d99ab11a
+  retrieved: true
+- type: manifest
+  path: docs/examples/python-trace-to-log/requirements.txt
+  blob_sha: a86dbb677767745eeafd9e9f5c1e80e363e40d01
+  retrieved: true
+- type: manifest
+  path: vendor/go.opentelemetry.io/otel/Makefile
+  blob_sha: c674ef8a177863411be9db88cde995ef04d3b95b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 3913269
+    Python: 133825
+    Shell: 77525
+    Makefile: 4618
+    Dockerfile: 3836
+- type: Git tree
+  status: captured
+  sha: ab401198b7fe8ab89b38854ae2a323e555d56f9e
+  truncated: false
+- type: source_file
+  path: cmd/adxexporter/main.go
+  blob_sha: 3dca0b8787b416707c5bef474b01e8a06d0f4fae
+  retrieved: true
+- type: source_file
+  path: cmd/alerter/main.go
+  blob_sha: 6e9aab3b9e7824aa7b68104da137c1144dc17f2f
+  retrieved: true
+- type: source_file
+  path: cmd/collector/main.go
+  blob_sha: 34c90b6fecec7b5e6b3b17623c520c0f2be28861
+  retrieved: true
+- type: source_file
+  path: cmd/ingestor/main.go
+  blob_sha: 88c4b31d31e88cabda6ba1605943d152f9c53d5c
+  retrieved: true

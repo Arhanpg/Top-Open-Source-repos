@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-31T21:28:00+00:00
+Updated: 2027-01-01T10:25:43+00:00
 
 ## Status counts
 
-- evidence_only: 505
+- evidence_only: 527
 - manual_reviewed: 38
 
 ## Repository dossiers
@@ -484,13 +484,35 @@ Updated: 2026-12-31T21:28:00+00:00
 | nsightsystemsplugins-1149770146 | evidence_only | [nsightsystemsplugins-1149770146.md](nsightsystemsplugins-1149770146.md) | [nsightsystemsplugins-1149770146.yaml](nsightsystemsplugins-1149770146.yaml) |
 | nsmd-832820106 | evidence_only | [nsmd-832820106.md](nsmd-832820106.md) | [nsmd-832820106.yaml](nsmd-832820106.yaml) |
 | numba-cuda-803332719 | evidence_only | [numba-cuda-803332719.md](numba-cuda-803332719.md) | [numba-cuda-803332719.yaml](numba-cuda-803332719.yaml) |
+| numba-cuda-mlir-1211684778 | evidence_only | [numba-cuda-mlir-1211684778.md](numba-cuda-mlir-1211684778.md) | [numba-cuda-mlir-1211684778.yaml](numba-cuda-mlir-1211684778.yaml) |
+| numbast-775078696 | evidence_only | [numbast-775078696.md](numbast-775078696.md) | [numbast-775078696.yaml](numbast-775078696.yaml) |
 | nurec-1396422519 | evidence_only | [nurec-1396422519.md](nurec-1396422519.md) | [nurec-1396422519.yaml](nurec-1396422519.yaml) |
+| nurec-skills-1244934024 | evidence_only | [nurec-skills-1244934024.md](nurec-skills-1244934024.md) | [nurec-skills-1244934024.yaml](nurec-skills-1244934024.yaml) |
+| nv-air-sdk-1135822246 | evidence_only | [nv-air-sdk-1135822246.md](nv-air-sdk-1135822246.md) | [nv-air-sdk-1135822246.yaml](nv-air-sdk-1135822246.yaml) |
+| nv-bmc-shmem-788536659 | evidence_only | [nv-bmc-shmem-788536659.md](nv-bmc-shmem-788536659.md) | [nv-bmc-shmem-788536659.yaml](nv-bmc-shmem-788536659.yaml) |
+| nv-cloud-function-helpers-744182788 | evidence_only | [nv-cloud-function-helpers-744182788.md](nv-cloud-function-helpers-744182788.md) | [nv-cloud-function-helpers-744182788.yaml](nv-cloud-function-helpers-744182788.yaml) |
+| nv-embedding-cache-1138482454 | evidence_only | [nv-embedding-cache-1138482454.md](nv-embedding-cache-1138482454.md) | [nv-embedding-cache-1138482454.yaml](nv-embedding-cache-1138482454.yaml) |
 | nv-kernels-772692705 | evidence_only | [nv-kernels-772692705.md](nv-kernels-772692705.md) | [nv-kernels-772692705.yaml](nv-kernels-772692705.yaml) |
+| nv-one-logger-1000380521 | evidence_only | [nv-one-logger-1000380521.md](nv-one-logger-1000380521.md) | [nv-one-logger-1000380521.yaml](nv-one-logger-1000380521.yaml) |
+| nv-sflow-1171268919 | evidence_only | [nv-sflow-1171268919.md](nv-sflow-1171268919.md) | [nv-sflow-1171268919.yaml](nv-sflow-1171268919.yaml) |
+| nv-wavenet-126247356 | evidence_only | [nv-wavenet-126247356.md](nv-wavenet-126247356.md) | [nv-wavenet-126247356.yaml](nv-wavenet-126247356.yaml) |
+| nvaitc-aps-project-demos-1038438804 | evidence_only | [nvaitc-aps-project-demos-1038438804.md](nvaitc-aps-project-demos-1038438804.md) | [nvaitc-aps-project-demos-1038438804.yaml](nvaitc-aps-project-demos-1038438804.yaml) |
+| nvaitc-toolkit-307739876 | evidence_only | [nvaitc-toolkit-307739876.md](nvaitc-toolkit-307739876.md) | [nvaitc-toolkit-307739876.yaml](nvaitc-toolkit-307739876.yaml) |
+| nvalchemi-models-1434957695 | evidence_only | [nvalchemi-models-1434957695.md](nvalchemi-models-1434957695.md) | [nvalchemi-models-1434957695.yaml](nvalchemi-models-1434957695.yaml) |
+| nvalchemi-toolkit-1167966684 | evidence_only | [nvalchemi-toolkit-1167966684.md](nvalchemi-toolkit-1167966684.md) | [nvalchemi-toolkit-1167966684.yaml](nvalchemi-toolkit-1167966684.yaml) |
+| nvalchemi-toolkit-ops-1107888653 | evidence_only | [nvalchemi-toolkit-ops-1107888653.md](nvalchemi-toolkit-ops-1107888653.md) | [nvalchemi-toolkit-ops-1107888653.yaml](nvalchemi-toolkit-ops-1107888653.yaml) |
+| nvapi-681243813 | evidence_only | [nvapi-681243813.md](nvapi-681243813.md) | [nvapi-681243813.yaml](nvapi-681243813.yaml) |
+| nvbandwidth-478760458 | evidence_only | [nvbandwidth-478760458.md](nvbandwidth-478760458.md) | [nvbandwidth-478760458.yaml](nvbandwidth-478760458.yaml) |
+| nvbench-344241309 | evidence_only | [nvbench-344241309.md](nvbench-344241309.md) | [nvbench-344241309.yaml](nvbench-344241309.yaml) |
+| nvbench-demo-344263703 | evidence_only | [nvbench-demo-344263703.md](nvbench-demo-344263703.md) | [nvbench-demo-344263703.yaml](nvbench-demo-344263703.yaml) |
+| nvbmc-docs-788536396 | evidence_only | [nvbmc-docs-788536396.md](nvbmc-docs-788536396.md) | [nvbmc-docs-788536396.yaml](nvbmc-docs-788536396.yaml) |
+| nvcf-byoo-otel-collector-1165150639 | evidence_only | [nvcf-byoo-otel-collector-1165150639.md](nvcf-byoo-otel-collector-1165150639.md) | [nvcf-byoo-otel-collector-1165150639.yaml](nvcf-byoo-otel-collector-1165150639.yaml) |
 | nvflare-388876833 | evidence_only | [nvflare-388876833.md](nvflare-388876833.md) | [nvflare-388876833.yaml](nvflare-388876833.yaml) |
 | nvidia-ai-enterprise-azureml-639108663 | evidence_only | [nvidia-ai-enterprise-azureml-639108663.md](nvidia-ai-enterprise-azureml-639108663.md) | [nvidia-ai-enterprise-azureml-639108663.yaml](nvidia-ai-enterprise-azureml-639108663.yaml) |
 | nvidia-comms-perf-suite-1059593972 | evidence_only | [nvidia-comms-perf-suite-1059593972.md](nvidia-comms-perf-suite-1059593972.md) | [nvidia-comms-perf-suite-1059593972.yaml](nvidia-comms-perf-suite-1059593972.yaml) |
 | nvidia-genai-creator-toolkit-1203177756 | evidence_only | [nvidia-genai-creator-toolkit-1203177756.md](nvidia-genai-creator-toolkit-1203177756.md) | [nvidia-genai-creator-toolkit-1203177756.yaml](nvidia-genai-creator-toolkit-1203177756.yaml) |
 | nvidiaopticalflowsdk-186455511 | evidence_only | [nvidiaopticalflowsdk-186455511.md](nvidiaopticalflowsdk-186455511.md) | [nvidiaopticalflowsdk-186455511.yaml](nvidiaopticalflowsdk-186455511.yaml) |
+| nvimagecodec-700454162 | evidence_only | [nvimagecodec-700454162.md](nvimagecodec-700454162.md) | [nvimagecodec-700454162.yaml](nvimagecodec-700454162.yaml) |
 | nvpipe-78773103 | manual_reviewed | [nvpipe-78773103.md](nvpipe-78773103.md) | [nvpipe-78773103.yaml](nvpipe-78773103.yaml) |
 | nvplsamples-719181722 | evidence_only | [nvplsamples-719181722.md](nvplsamples-719181722.md) | [nvplsamples-719181722.yaml](nvplsamples-719181722.yaml) |
 | nvsentinel-1057960049 | evidence_only | [nvsentinel-1057960049.md](nvsentinel-1057960049.md) | [nvsentinel-1057960049.yaml](nvsentinel-1057960049.yaml) |

@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T09:59:34+00:00'
+evidence_fingerprint: a11d4ef25464dd8be3dfb37908778ccfd2226721e71d4473a1e1cd72b4a2eeba
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-eventbridge-partnerevent-example
+  repository_id: 323689083
+  url: https://github.com/aws-samples/amazon-eventbridge-partnerevent-example
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-12-22T18:03:29Z'
+  stars: 13
+  readme_url: https://github.com/aws-samples/amazon-eventbridge-partnerevent-example/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 693013f45ea1de20b788cf15e06fff6d772a8b0a
+  manifest_paths: []
+  source_files_inspected:
+  - eventLambda/index.js
+  repository_tree:
+    status: captured
+    sha: 77f07761888eab6c98d80326a1b6b557afa303e1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This example application creates an Amazon EventBridge event bus, an associated event rule, and a Lambda
+    function. The SAM template accepts the external partner event source name as a parameter and creates these components.
+    When the partner event source receives an event from a linked MongoDB database trigger, it triggers the rule
+    and invokes a Lambda function that logs the payload into Amazon CloudWatch.
+  why_used: This example application creates an Amazon EventBridge event bus, an associated event rule, and a Lambda
+    function. The SAM template accepts the external partner event source name as a parameter and creates these components.
+    When the partner event source receives an event from a linked MongoDB database trigger, it triggers the rule
+    and invokes a Lambda function that logs the payload into Amazon CloudWatch.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: eventLambda/index.js'
+  setup_and_usage:
+  - 'Installation Instructions: 1. Create an AWS account if you do not already have one and login.'
+  - 'Installation Instructions: 2. Install Git and install the AWS Serverless Application Model CLI on your local
+    machine.'
+  - 'Installation Instructions: 3. Create partner event source by linking AWS with EventBridge partner (e.g. using
+    MongoDB Atlas DB Trigger integration with EventBridge).'
+  - 'Installation Instructions: 4. Create a new directory, navigate to that directory in a terminal and using command
+    line clone the repository: git clone https://github.com/gogitkrish/amazon-eventbridge-partnerevent-example.'
+  - 'Installation Instructions: 5. From the command line, run:'
+  - 'Installation Instructions: cd ./amazon-eventbridge-partnerevent-example'
+  - 'Installation Instructions: Choose a stack name, input the paratner event source name, and allow SAM to create
+    the event bus, rule, and Lambda function.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-eventbridge-partnerevent-example/blob/main/README.md
+  path: README.md
+  blob_sha: 693013f45ea1de20b788cf15e06fff6d772a8b0a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 196
+- type: Git tree
+  status: captured
+  sha: 77f07761888eab6c98d80326a1b6b557afa303e1
+  truncated: false
+- type: source_file
+  path: eventLambda/index.js
+  blob_sha: 02bebf36e5ee9fc95f1d6b23d07e8fff07beff78
+  retrieved: true

@@ -1,0 +1,164 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:18:11+00:00'
+evidence_fingerprint: a98e7a32dee544f6dca752bf29094c9d6b96291ba1e56ea02a3ef5702000aa58
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nvalchemi-toolkit-ops
+  repository_id: 1107888653
+  url: https://github.com/NVIDIA/nvalchemi-toolkit-ops
+  description: ALCHEMI Toolkit-Ops is a collection of optimized batch kernels to accelerate computational chemistry
+    and material science workflows.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-05T00:00:41Z'
+  stars: 261
+  readme_url: https://github.com/NVIDIA/nvalchemi-toolkit-ops/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1f289e8e13a63220823faba8376e8069d865d0ff
+  manifest_paths:
+  - Makefile
+  - pyproject.toml
+  - docs/Makefile
+  source_files_inspected:
+  - .github/scripts/prune-caches.sh
+  - benchmarks/__init__.py
+  - benchmarks/benchmark_suite.py
+  - benchmarks/config.py
+  repository_tree:
+    status: captured
+    sha: 952575ab9c3624386fa35111f13c548688789ead
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NVIDIA ALCHEMI Toolkit-Ops is a collection of **GPU-optimized**, **batched** primitives for accelerating
+    atomistic simulations. High performance compute kernels are written in NVIDIA warp-lang.
+  why_used: ALCHEMI Toolkit-Ops is a collection of optimized batch kernels to accelerate computational chemistry
+    and material science workflows.
+  core_features:
+  - name: '**Neighbor lists**'
+    description: '**Neighbor lists**'
+    evidence:
+    - README.md#Key Features
+  - name: Naive, cell-list, and tiled cluster-pair methods
+    description: Naive, cell-list, and tiled cluster-pair methods
+    evidence:
+    - README.md#Key Features
+  - name: Matrix and COO formats
+    description: Matrix and COO formats
+    evidence:
+    - README.md#Key Features
+  - name: Automatic method selection and custom pair functions
+    description: Automatic method selection and custom pair functions
+    evidence:
+    - README.md#Key Features
+  - name: '**Molecular dynamics**'
+    description: '**Molecular dynamics**'
+    evidence:
+    - README.md#Key Features
+  - name: NVE, NVT, NPT, and NPH ensembles
+    description: NVE, NVT, NPT, and NPH ensembles
+    evidence:
+    - README.md#Key Features
+  - name: Langevin, Nosé-Hoover Chain, CSVR, and velocity-rescaling thermostats
+    description: Langevin, Nosé-Hoover Chain, CSVR, and velocity-rescaling thermostats
+    evidence:
+    - README.md#Key Features
+  - name: '**Geometry optimization with FIRE2 and L-BFGS**, supporting coordinate and'
+    description: '**Geometry optimization with FIRE2 and L-BFGS**, supporting coordinate and'
+    evidence:
+    - README.md#Key Features
+  - name: '**Interatomic interactions**'
+    description: '**Interatomic interactions**'
+    evidence:
+    - README.md#Key Features
+  - name: Standard and periodic Fourier DFT-D3(BJ) dispersion
+    description: Standard and periodic Fourier DFT-D3(BJ) dispersion
+    evidence:
+    - README.md#Key Features
+  - name: DSF, Ewald, and PME electrostatics
+    description: DSF, Ewald, and PME electrostatics
+    evidence:
+    - README.md#Key Features
+  - name: Ewald and PME for charges and multipoles (Warp/PyTorch)
+    description: Ewald and PME for charges and multipoles (Warp/PyTorch)
+    evidence:
+    - README.md#Key Features
+  - name: '**Differentiable electrostatics for PyTorch training**, with automatic'
+    description: '**Differentiable electrostatics for PyTorch training**, with automatic'
+    evidence:
+    - README.md#Key Features
+  - name: '**Core kernels written in warp-lang** with PyTorch and JAX bindings'
+    description: '**Core kernels written in warp-lang** with PyTorch and JAX bindings'
+    evidence:
+    - README.md#Key Features
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - numpy
+    - warp-lang
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/scripts/prune-caches.sh,
+    benchmarks/__init__.py, benchmarks/benchmark_suite.py, benchmarks/config.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nvalchemi-toolkit-ops/blob/main/README.md
+  path: README.md
+  blob_sha: 1f289e8e13a63220823faba8376e8069d865d0ff
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 7b013679fa66f8646b22c6be94d2961b050d8dab
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 753ffa7856f780cc361df99ebb9a27d2f738e89e
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 9707ab438016c74ddb768929673b6a96772ed79e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 18842531
+    Shell: 47798
+    Makefile: 22038
+- type: Git tree
+  status: captured
+  sha: 952575ab9c3624386fa35111f13c548688789ead
+  truncated: false
+- type: source_file
+  path: .github/scripts/prune-caches.sh
+  blob_sha: 7eb4f9d15e1f875390e93833d781bfefd9d78a7a
+  retrieved: true
+- type: source_file
+  path: benchmarks/__init__.py
+  blob_sha: 0ca762dc8c957d21ab2d81ece4fd44210f2d2002
+  retrieved: true
+- type: source_file
+  path: benchmarks/benchmark_suite.py
+  blob_sha: f0294f1576df3663654e65941b5e0621afb7a21f
+  retrieved: true
+- type: source_file
+  path: benchmarks/config.py
+  blob_sha: 2b07c80070c49c3fe5fd82c91589fd6d28a2e921
+  retrieved: true

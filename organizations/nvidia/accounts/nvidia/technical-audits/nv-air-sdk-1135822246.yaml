@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:03:51+00:00'
+evidence_fingerprint: 3b636ca6758baf95d9584706c5ed0e182adb310c8a20cc82c6ebf77c40ffe70f
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nv-air-sdk
+  repository_id: 1135822246
+  url: https://github.com/NVIDIA/nv-air-sdk
+  description: NVIDIA Air Platform SDK
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-15T15:34:44Z'
+  stars: 6
+  readme_url: https://github.com/NVIDIA/nv-air-sdk/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f13d79c1e886e920727846cfa1b0a6df9c285216
+  manifest_paths:
+  - Makefile
+  - pyproject.toml
+  source_files_inspected:
+  - src/air_sdk/__init__.py
+  - src/air_sdk/air_json_encoder.py
+  - src/air_sdk/air_model.py
+  - src/air_sdk/bc/__init__.py
+  repository_tree:
+    status: captured
+    sha: 2dce83f271f4fc6d93b2b99039e8bb664d29d0c1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project provides a Python SDK for interacting with the NVIDIA DSX Air API.
+  why_used: NVIDIA Air Platform SDK
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - python-dateutil
+    - python-dotenv
+    - requests
+    - urllib3
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/air_sdk/__init__.py,
+    src/air_sdk/air_json_encoder.py, src/air_sdk/air_model.py, src/air_sdk/bc/__init__.py'
+  setup_and_usage:
+  - 'Installation: pip install nv-air-sdk'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nv-air-sdk/blob/main/README.md
+  path: README.md
+  blob_sha: f13d79c1e886e920727846cfa1b0a6df9c285216
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 0088126a9677009bccfb835995e60d84e3073a56
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 94af47e2e39f82e05b15dee0dfdfae55c94174bf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 833219
+    Makefile: 1034
+- type: Git tree
+  status: captured
+  sha: 2dce83f271f4fc6d93b2b99039e8bb664d29d0c1
+  truncated: false
+- type: source_file
+  path: src/air_sdk/__init__.py
+  blob_sha: 35feeb46f5a9c7c4990f3106563826d958f34f18
+  retrieved: true
+- type: source_file
+  path: src/air_sdk/air_json_encoder.py
+  blob_sha: c7d8023a0a9a7a8206ca494e0e868d80af157b7f
+  retrieved: true
+- type: source_file
+  path: src/air_sdk/air_model.py
+  blob_sha: 6edc0bf03502a8518956792ebe6ac00690f21fab
+  retrieved: true
+- type: source_file
+  path: src/air_sdk/bc/__init__.py
+  blob_sha: d80d820a7e5733f5d20d6e778cdcd6beaf9a1a5a
+  retrieved: true

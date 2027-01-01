@@ -1,0 +1,118 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:00:31+00:00'
+evidence_fingerprint: c88c76b0bd5f490feb695a400943af03f5d7bf6c2a9fda6da6895ed641f883db
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/documentai-sheets-plugin
+  repository_id: 553266985
+  url: https://github.com/GoogleCloudPlatform/documentai-sheets-plugin
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-24T03:47:56Z'
+  stars: 28
+  readme_url: https://github.com/GoogleCloudPlatform/documentai-sheets-plugin/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 89144b85c734a2756bf9e7acb94e3bba2d239bd6
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/common/metrics.js
+  - src/common/status.js
+  - src/connectors/connector.js
+  - src/connectors/sheets-connector.js
+  repository_tree:
+    status: captured
+    sha: c8b6b0e00403541ee6f3f7d52723785624ac380a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> A demo for Google Spreadsheet to run Document AI to extract documents and add entities to the sheet.
+    This demo is a proof-of-concept to showcase the capability of Document AI technology.'
+  why_used: '> A demo for Google Spreadsheet to run Document AI to extract documents and add entities to the sheet.
+    This demo is a proof-of-concept to showcase the capability of Document AI technology.'
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/core'
+    - '@google-cloud/bigquery'
+    - '@rollup/plugin-node-resolve'
+    - '@rollup/plugin-replace'
+    - csv-parse
+    - dayjs
+    - fs
+    - fs-extra
+    - google-spreadsheet
+    - jest
+    - jsonexport
+    - minimist
+    - path
+    - request
+    - request-promise
+    - rollup
+    - rollup-plugin-babel
+    - rollup-plugin-banner
+    - rollup-plugin-commonjs
+    - rollup-plugin-insert
+    - rollup-plugin-replace
+    - rollup-plugin-visualizer
+    - sync-request
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/common/metrics.js,
+    src/common/status.js, src/connectors/connector.js, src/connectors/sheets-connector.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/documentai-sheets-plugin/blob/main/README.md
+  path: README.md
+  blob_sha: 89144b85c734a2756bf9e7acb94e3bba2d239bd6
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 198322a1091d5260de0089b7402c0b187c5c915a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 138667
+    HTML: 7979
+    Shell: 5024
+- type: Git tree
+  status: captured
+  sha: c8b6b0e00403541ee6f3f7d52723785624ac380a
+  truncated: false
+- type: source_file
+  path: src/common/metrics.js
+  blob_sha: b00666d1f871ea89559d96e00804dfb808e3278d
+  retrieved: true
+- type: source_file
+  path: src/common/status.js
+  blob_sha: bfac2d9b1bd6b7e68f20f5e22957b94f72ea08bd
+  retrieved: true
+- type: source_file
+  path: src/connectors/connector.js
+  blob_sha: a0224016c419d03fe8e335a036a1cca8f273da4e
+  retrieved: true
+- type: source_file
+  path: src/connectors/sheets-connector.js
+  blob_sha: 5a5ab1f5c571b18227f976a3d35a9551a01aa903
+  retrieved: true

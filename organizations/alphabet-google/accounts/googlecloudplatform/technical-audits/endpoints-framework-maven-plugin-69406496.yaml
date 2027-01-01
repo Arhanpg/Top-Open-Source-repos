@@ -1,0 +1,139 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:23:15+00:00'
+evidence_fingerprint: db227466558890554a8d5e307026fe244f3371b1f0d87f58461793519d6f6b60
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/endpoints-framework-maven-plugin
+  repository_id: 69406496
+  url: https://github.com/GoogleCloudPlatform/endpoints-framework-maven-plugin
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-02-17T00:25:45Z'
+  stars: 5
+  readme_url: https://github.com/GoogleCloudPlatform/endpoints-framework-maven-plugin/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ebb0ba9554f7ac5a70316b3d8e6403cf2bc434c8
+  manifest_paths:
+  - pom.xml
+  - src/test/resources/projects/client/pom.xml
+  - src/test/resources/projects/server/pom.xml
+  source_files_inspected:
+  - src/main/java/com/google/cloud/tools/maven/endpoints/framework/AbstractEndpointsWebAppMojo.java
+  - src/main/java/com/google/cloud/tools/maven/endpoints/framework/ClientLibsMojo.java
+  - src/main/java/com/google/cloud/tools/maven/endpoints/framework/DiscoveryDocsMojo.java
+  - src/main/java/com/google/cloud/tools/maven/endpoints/framework/EndpointsGenSrcMojo.java
+  repository_tree:
+    status: captured
+    sha: 7e518485186c5d68f66bdd7469667910d9da9c89
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This Maven plugin provides goals and configurations to build Endpoints Framework projects.
+  why_used: This Maven plugin provides goals and configurations to build Endpoints Framework projects.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - 1-standard
+    - appengine-api-1.0-sdk
+    - appengine-maven-plugin
+    - checkstyle
+    - endpoints-framework
+    - endpoints-framework-maven-plugin
+    - endpoints-framework-tools
+    - fmt-maven-plugin
+    - google-api-client
+    - google-java-format
+    - guava
+    - javax.inject
+    - javax.servlet-api
+    - junit
+    - maven-checkstyle-plugin
+    - maven-compiler-plugin
+    - maven-core
+    - maven-jar-plugin
+    - maven-javadoc-plugin
+    - maven-model
+    - maven-plugin-annotations
+    - maven-plugin-api
+    - maven-plugin-plugin
+    - maven-source-plugin
+    - maven-verifier
+    - maven-war-plugin
+    - plexus-utils
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/google/cloud/tools/maven/endpoints/framework/AbstractEndpointsWebAppMojo.java,
+    src/main/java/com/google/cloud/tools/maven/endpoints/framework/ClientLibsMojo.java, src/main/java/com/google/cloud/tools/maven/endpoints/framework/DiscoveryDocsMojo.java,
+    src/main/java/com/google/cloud/tools/maven/endpoints/framework/EndpointsGenSrcMojo.java'
+  setup_and_usage:
+  - 'Usage: Make sure your web.xml is configured to expose your endpoints correctly.'
+  - 'Usage: No configuration parameters are required to run with default values'
+  - 'Usage: mvn compile endpoints-framework:clientLibs'
+  - 'Usage: mvn compile endpoints-framework:discoveryDocs'
+  - 'Usage: Client consuming endpoints using the client plugin need to configure the location'
+  - 'Usage: of source discovery documents and for best results configure the generateSrc task'
+  - 'Usage: in the default generate sources phase.'
+  - 'Usage: com.google.cloud.tools'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/endpoints-framework-maven-plugin/blob/master/README.md
+  path: README.md
+  blob_sha: ebb0ba9554f7ac5a70316b3d8e6403cf2bc434c8
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: f89a2f08e2960c8968262b83f07d9847b76649aa
+  retrieved: true
+- type: manifest
+  path: src/test/resources/projects/client/pom.xml
+  blob_sha: b14c4780c0743fce4f12efc329adb49d97f59d4f
+  retrieved: true
+- type: manifest
+  path: src/test/resources/projects/server/pom.xml
+  blob_sha: 86bff37305d64dfa67b905085dd216de4e8d913a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 39673
+    Shell: 2704
+    Batchfile: 251
+- type: Git tree
+  status: captured
+  sha: 7e518485186c5d68f66bdd7469667910d9da9c89
+  truncated: false
+- type: source_file
+  path: src/main/java/com/google/cloud/tools/maven/endpoints/framework/AbstractEndpointsWebAppMojo.java
+  blob_sha: 30f7be7b8ab3d027ac0147ab33a63963f20592d6
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/cloud/tools/maven/endpoints/framework/ClientLibsMojo.java
+  blob_sha: 70ad1dee368ac9fd2be5f7a8240a089161e45ff3
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/cloud/tools/maven/endpoints/framework/DiscoveryDocsMojo.java
+  blob_sha: 2a998d0a0f2dfc2407622772f222de39f21c82c5
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/cloud/tools/maven/endpoints/framework/EndpointsGenSrcMojo.java
+  blob_sha: 4bfe701edebf85adf5b0367dafd43d0d6f87c9c1
+  retrieved: true

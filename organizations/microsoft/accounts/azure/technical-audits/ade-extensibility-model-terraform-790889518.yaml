@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:14:15+00:00'
+evidence_fingerprint: d9777e044664e46b63f6bb18cdbf32550d39edb58af29317c0e6b7e2a9552418
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/ade-extensibility-model-terraform
+  repository_id: 790889518
+  url: https://github.com/Azure/ade-extensibility-model-terraform
+  description: Utilize ADE's Extensibility Model with Terraform IaC Templates
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-17T01:10:24Z'
+  stars: 4
+  readme_url: https://github.com/Azure/ade-extensibility-model-terraform/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f8193eba5f1e8df2f30d03779d21ce1e8422fdd6
+  manifest_paths:
+  - Dockerfile
+  source_files_inspected:
+  - scripts/delete.sh
+  - scripts/deploy.sh
+  repository_tree:
+    status: captured
+    sha: 57a72269a70e6331f88e311adffe3d3603a3e50c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the components of an ADE-compatible sample image (a Dockerfile and shell scripts
+    for deployment and deletion) to deploy and delete environments based off of Terraform Infrastructure-as-Code
+    (IaC) templates.
+  why_used: Utilize ADE's Extensibility Model with Terraform IaC Templates
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - PowerShell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/delete.sh,
+    scripts/deploy.sh'
+  setup_and_usage:
+  - 'Using the Quickstart Powershell Script: To use the quickstart script to quickly build and push this sample
+    image to an Azure Container Registry, you will need to:'
+  - 'Using the Quickstart Powershell Script: - Fork this repository into your personal account'
+  - 'Using the Quickstart Powershell Script: - Ensure the Azure CLI and the Docker Desktop application are installed
+    on your computer and within your PATH variables'
+  - 'Using the Quickstart Powershell Script: - Ensure you have permissions to push images to your selected Azure
+    Container Registry'
+  - 'Using the Quickstart Powershell Script: To push the sample image to your registry with the ACR image link "{YOUR_REGISTRY_NAME}/ade:latest",
+    run the following command:'
+  - 'Using the Quickstart Powershell Script: .\quickstart-image.build.ps1 -Registry ''YOUR_REGISTRY'''
+  - 'Using the Quickstart Powershell Script: To push the sample image to your registry with a specific repository
+    and tag name, you can run:'
+  - 'Using the Quickstart Powershell Script: .\quickstart-image-build.ps1 -Registry ''YOUR_REGISTRY'' -Repository
+    ''YOUR_REPOSITORY'' -Tag ''YOUR_TAG'''
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/ade-extensibility-model-terraform/blob/main/README.md
+  path: README.md
+  blob_sha: f8193eba5f1e8df2f30d03779d21ce1e8422fdd6
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 0188e59f71d92a24690e0a035b2d3af9d69e8a4d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 3976
+    PowerShell: 1144
+    Dockerfile: 792
+- type: Git tree
+  status: captured
+  sha: 57a72269a70e6331f88e311adffe3d3603a3e50c
+  truncated: false
+- type: source_file
+  path: scripts/delete.sh
+  blob_sha: ddb018454fa32a4906b776fe761520901c9357c3
+  retrieved: true
+- type: source_file
+  path: scripts/deploy.sh
+  blob_sha: 4ae9a16f53b55d879a3eba3e6553cec1ddc883c7
+  retrieved: true

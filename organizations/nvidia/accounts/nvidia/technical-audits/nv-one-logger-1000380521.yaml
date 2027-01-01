@@ -1,0 +1,131 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:08:40+00:00'
+evidence_fingerprint: fe59d9d58d3aee4126ca203d6810872fac707428c68fb22ad90f0ef1d1433656
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nv-one-logger
+  repository_id: 1000380521
+  url: https://github.com/NVIDIA/nv-one-logger
+  description: nv-one-logger enables tracking of GPU application progress over time and can help to identify overhead
+    from workload and cluster inefficiencies to provide efficiency metrics.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-11-06T19:36:15Z'
+  stars: 26
+  readme_url: https://github.com/NVIDIA/nv-one-logger/blob/main/README.md
+  readme_path: README.md
+  readme_sha: eccb1cda570286e40fe2fbf5a6db640cc2c54cc1
+  manifest_paths:
+  - nv_one_logger/one_logger_core/Makefile
+  - nv_one_logger/one_logger_core/pyproject.toml
+  - nv_one_logger/one_logger_otel/Makefile
+  - nv_one_logger/one_logger_otel/pyproject.toml
+  - nv_one_logger/one_logger_pytorch_lightning_integration/Makefile
+  - nv_one_logger/one_logger_pytorch_lightning_integration/pyproject.toml
+  source_files_inspected:
+  - nv_one_logger/one_logger_core/src/nv_one_logger/api/__init__.py
+  - nv_one_logger/one_logger_core/src/nv_one_logger/api/config.py
+  - nv_one_logger/one_logger_core/src/nv_one_logger/api/one_logger_provider.py
+  - nv_one_logger/one_logger_core/src/nv_one_logger/api/recorder.py
+  repository_tree:
+    status: captured
+    sha: d8c217aaab957d1f8ce4f8edf428a118c2bf9b0d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo is designed as a mono-repo for various nv-one-logger projects. Each project is independent
+    (has its own CI/CD rules, is published as a separate docker image, etc).
+  why_used: nv-one-logger enables tracking of GPU application progress over time and can help to identify overhead
+    from workload and cluster inefficiencies to provide efficiency metrics.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - StrEnum
+    - lightning
+    - nv-one-logger-core
+    - nv-one-logger-training-telemetry
+    - opentelemetry-api
+    - opentelemetry-sdk
+    - overrides
+    - pydantic
+    - setuptools
+    - toml
+    - typing-extensions
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: nv_one_logger/one_logger_core/src/nv_one_logger/api/__init__.py,
+    nv_one_logger/one_logger_core/src/nv_one_logger/api/config.py, nv_one_logger/one_logger_core/src/nv_one_logger/api/one_logger_provider.py,
+    nv_one_logger/one_logger_core/src/nv_one_logger/api/recorder.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nv-one-logger/blob/main/README.md
+  path: README.md
+  blob_sha: eccb1cda570286e40fe2fbf5a6db640cc2c54cc1
+  retrieved: true
+- type: manifest
+  path: nv_one_logger/one_logger_core/Makefile
+  blob_sha: c21e5716b83e4ccbf0cf1027445d5ab7500d6c9e
+  retrieved: true
+- type: manifest
+  path: nv_one_logger/one_logger_core/pyproject.toml
+  blob_sha: ef78c5231f7da43c84db353b52e49c9ed15479f1
+  retrieved: true
+- type: manifest
+  path: nv_one_logger/one_logger_otel/Makefile
+  blob_sha: 70af94b8b9043370630cc9084e13928c533386b5
+  retrieved: true
+- type: manifest
+  path: nv_one_logger/one_logger_otel/pyproject.toml
+  blob_sha: ebfe1523d3127f259087e39df3fbf7b8f9d1b811
+  retrieved: true
+- type: manifest
+  path: nv_one_logger/one_logger_pytorch_lightning_integration/Makefile
+  blob_sha: b23a3ebcf54fa9548c441e79335ea2f07085f2c0
+  retrieved: true
+- type: manifest
+  path: nv_one_logger/one_logger_pytorch_lightning_integration/pyproject.toml
+  blob_sha: fdf4071b408b880317a4d0b80f6bc6f7df780517
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1032204
+    Makefile: 20550
+- type: Git tree
+  status: captured
+  sha: d8c217aaab957d1f8ce4f8edf428a118c2bf9b0d
+  truncated: false
+- type: source_file
+  path: nv_one_logger/one_logger_core/src/nv_one_logger/api/__init__.py
+  blob_sha: 8897f12b27f16b22b7124c1871068b033922de2f
+  retrieved: true
+- type: source_file
+  path: nv_one_logger/one_logger_core/src/nv_one_logger/api/config.py
+  blob_sha: 0427b171e3b1719d38c6901f2c656373f0c95b35
+  retrieved: true
+- type: source_file
+  path: nv_one_logger/one_logger_core/src/nv_one_logger/api/one_logger_provider.py
+  blob_sha: 270d4f3a9e5d7b1e4b962f4985bfa4e61f2a62f8
+  retrieved: true
+- type: source_file
+  path: nv_one_logger/one_logger_core/src/nv_one_logger/api/recorder.py
+  blob_sha: bc2520b70f70776a07ee039d5dae5ef3cd8c862b
+  retrieved: true

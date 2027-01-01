@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:01:51+00:00'
+evidence_fingerprint: 387ed0e436f10e721c90cf97007036d03305b1a4f3189e874278c7dbb8315989
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/jsii-superchain
+  repository_id: 887426432
+  url: https://github.com/aws/jsii-superchain
+  description: A debian-based Docker image bundling all the SDKs and tools required in order to package jsii projects
+    in all supported languages.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-21T05:08:27Z'
+  stars: 1
+  readme_url: https://github.com/aws/jsii-superchain/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0fef06b42cc6b0bef96f747bf504044fea4a0d97
+  manifest_paths:
+  - superchain/Dockerfile
+  source_files_inspected:
+  - build-local.sh
+  - scripts/check-key-expiry.sh
+  repository_tree:
+    status: captured
+    sha: 68348a94b33b4f8a8a1dfd47cb1654d0b22f84f0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A [debian][debian]-based Docker image bundling all the SDKs and tools required in order to package [jsii]
+    projects in all supported languages.
+  why_used: A debian-based Docker image bundling all the SDKs and tools required in order to package jsii projects
+    in all supported languages.
+  core_features: []
+  technology_stack:
+    languages:
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: build-local.sh, scripts/check-key-expiry.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Support policy: Generally only actively versions that are actively supported by upstream projects are maintained
+    in superchain.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/jsii-superchain/blob/main/README.md
+  path: README.md
+  blob_sha: 0fef06b42cc6b0bef96f747bf504044fea4a0d97
+  retrieved: true
+- type: manifest
+  path: superchain/Dockerfile
+  blob_sha: 1967b1c5653d192b129450a2cd9900b60762888f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Dockerfile: 36006
+    Shell: 2606
+- type: Git tree
+  status: captured
+  sha: 68348a94b33b4f8a8a1dfd47cb1654d0b22f84f0
+  truncated: false
+- type: source_file
+  path: build-local.sh
+  blob_sha: aa1ff1ac0a9ab8ebe474b4e61fa12b718a9da9d7
+  retrieved: true
+- type: source_file
+  path: scripts/check-key-expiry.sh
+  blob_sha: 655d2c6fdec7b15bfdfa0160d6e5f9dd3ba2da0b
+  retrieved: true

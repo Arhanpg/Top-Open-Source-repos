@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:10:23+00:00'
+evidence_fingerprint: 25c936275f56a0b6889ffbe084d0b460e9c9cc3a5ac4773aa1bf67c5627432d3
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-forecast-automation
+  repository_id: 244481089
+  url: https://github.com/aws-samples/amazon-forecast-automation
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-07-29T20:46:32Z'
+  stars: 16
+  readme_url: https://github.com/aws-samples/amazon-forecast-automation/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a92e2b6f08c1415cd602f21ef5a7d02f544d5a35
+  manifest_paths: []
+  source_files_inspected:
+  - WorkflowJobs/checkExportJob.py
+  - WorkflowJobs/checkForecastJob.py
+  - WorkflowJobs/checkImportJob.py
+  - WorkflowJobs/checkPredictorJob.py
+  repository_tree:
+    status: captured
+    sha: 71bbca4d9cc28487e4f3521d39fe49dcbc9b4963
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: An end to end inventory forecasting demo using AWS Lake Formation for data lake and Amazon Forecast for
+    generating AI driven inventory forecasts.
+  why_used: An end to end inventory forecasting demo using AWS Lake Formation for data lake and Amazon Forecast
+    for generating AI driven inventory forecasts.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: WorkflowJobs/checkExportJob.py,
+    WorkflowJobs/checkForecastJob.py, WorkflowJobs/checkImportJob.py, WorkflowJobs/checkPredictorJob.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-forecast-automation/blob/master/README.md
+  path: README.md
+  blob_sha: a92e2b6f08c1415cd602f21ef5a7d02f544d5a35
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 19528
+- type: Git tree
+  status: captured
+  sha: 71bbca4d9cc28487e4f3521d39fe49dcbc9b4963
+  truncated: false
+- type: source_file
+  path: WorkflowJobs/checkExportJob.py
+  blob_sha: 8470fe4374e32432d74ec2dc615466c6211d5429
+  retrieved: true
+- type: source_file
+  path: WorkflowJobs/checkForecastJob.py
+  blob_sha: 581e24f055de51ff84a5df1ea16842d4ae1a7cf8
+  retrieved: true
+- type: source_file
+  path: WorkflowJobs/checkImportJob.py
+  blob_sha: dee04bbcb796d954222bf1b9575d79d6f2ffa3de
+  retrieved: true
+- type: source_file
+  path: WorkflowJobs/checkPredictorJob.py
+  blob_sha: 6e7e0ec1ad1493d5c49161ca6de0b2a962ae8f97
+  retrieved: true

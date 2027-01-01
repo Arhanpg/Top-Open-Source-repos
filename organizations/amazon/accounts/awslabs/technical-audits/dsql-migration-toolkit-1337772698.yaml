@@ -1,0 +1,151 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:23:40+00:00'
+evidence_fingerprint: 4555ac3e7fbdad57a66f3a36d1195ce7f24be01661f4a89e0471b2dfcc2ec5ed
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/dsql-migration-toolkit
+  repository_id: 1337772698
+  url: https://github.com/awslabs/dsql-migration-toolkit
+  description: Guided, web-based toolkit for migrating Amazon RDS / Aurora MySQL to Amazon Aurora DSQL — assess,
+    convert schema, bulk-load,   optionally stream changes with CDC, and validate. Optional AI assistance via Amazon
+    Bedrock
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-25T06:59:07Z'
+  stars: 1
+  readme_url: https://github.com/awslabs/dsql-migration-toolkit/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 49aa24fd52a2c87ff894959e5bdd57acaa5119ae
+  manifest_paths:
+  - pyproject.toml
+  - deploy/Dockerfile
+  - connectors/dsql-sink/pom.xml
+  - connectors/source-converters/pom.xml
+  source_files_inspected:
+  - src/dsql_migrator/cli/main.py
+  - src/dsql_migrator/ui/app.py
+  - connectors/dsql-sink/src/main/java/dev/dsqlmigrator/connect/AwsDsqlTokenSource.java
+  - connectors/dsql-sink/src/main/java/dev/dsqlmigrator/connect/Batches.java
+  repository_tree:
+    status: captured
+    sha: fb1617492c0f9ee2d23f8e24aefe83d3083d288b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '_Language: **English** | 한국어 | 日本語_'
+  why_used: Guided, web-based toolkit for migrating Amazon RDS / Aurora MySQL to Amazon Aurora DSQL — assess, convert
+    schema, bulk-load,   optionally stream changes with CDC, and validate. Optional AI assistance via Amazon Bedrock
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Java
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - certifi
+    - cloudwatch
+    - connect-api
+    - debezium-api
+    - debezium-connector-mysql
+    - debezium-connector-postgres
+    - debezium-core
+    - dsql
+    - dsql-sink-connector
+    - dsql-source-converters
+    - junit-jupiter
+    - kafka-clients
+    - maven-shade-plugin
+    - maven-surefire-plugin
+    - mysql-connector-j
+    - nicegui
+    - postgresql
+    - psycopg
+    - pydantic
+    - pymysql
+    - pyyaml
+    - slf4j-api
+    - sqlalchemy
+    - sqlglot
+    - tomli
+    build_and_package_tools:
+    - Docker build configuration
+    - Maven project manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/dsql_migrator/cli/main.py,
+    src/dsql_migrator/ui/app.py, connectors/dsql-sink/src/main/java/dev/dsqlmigrator/connect/AwsDsqlTokenSource.java,
+    connectors/dsql-sink/src/main/java/dev/dsqlmigrator/connect/Batches.java'
+  setup_and_usage:
+  - 'Quick start: | | **Local** | **ECS Fargate** | **EC2 (from source)** |'
+  - 'Quick start: | Best for | Evaluation, small migrations | Real / large-scale migrations | No VPN and no domain,
+    or no containers/ECR allowed |'
+  - 'Quick start: | Setup | uv sync + run | One command, no image build | One command, no image |'
+  - 'Quick start: | Data path | Through your machine | Stays in AWS | Stays in AWS |'
+  - 'Quick start: | Guide | below | Deploy on ECS Fargate | Run on a single EC2 host |'
+  - 'Quick start: To run it locally, with AWS credentials in your shell and network access to both databases:'
+  - 'Quick start: git clone https://github.com/awslabs/dsql-migration-toolkit.git'
+  - 'Quick start: cd dsql-migration-toolkit'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/dsql-migration-toolkit/blob/main/README.md
+  path: README.md
+  blob_sha: 49aa24fd52a2c87ff894959e5bdd57acaa5119ae
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 87fa855bc58c1c645b61358f1d036789f9c903cb
+  retrieved: true
+- type: manifest
+  path: deploy/Dockerfile
+  blob_sha: 6a2edb11d455962a09d0d88b71c839743fd093a6
+  retrieved: true
+- type: manifest
+  path: connectors/dsql-sink/pom.xml
+  blob_sha: b42b20321abb16e1f9d10d9dd8b84e4875d72548
+  retrieved: true
+- type: manifest
+  path: connectors/source-converters/pom.xml
+  blob_sha: f6da09092e4fbad57116f728af01acedf1c20639
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 25410421
+    Java: 1024896
+    Shell: 34438
+    Dockerfile: 7425
+- type: Git tree
+  status: captured
+  sha: fb1617492c0f9ee2d23f8e24aefe83d3083d288b
+  truncated: false
+- type: source_file
+  path: src/dsql_migrator/cli/main.py
+  blob_sha: b48cad0f302d35f7a072413208ab5f6d4540dd5a
+  retrieved: true
+- type: source_file
+  path: src/dsql_migrator/ui/app.py
+  blob_sha: eb107e3e413a01aadb443c30978f94048be1b731
+  retrieved: true
+- type: source_file
+  path: connectors/dsql-sink/src/main/java/dev/dsqlmigrator/connect/AwsDsqlTokenSource.java
+  blob_sha: 5c0a590a56f2e8c636b2aa0a5f97cb0e411185ca
+  retrieved: true
+- type: source_file
+  path: connectors/dsql-sink/src/main/java/dev/dsqlmigrator/connect/Batches.java
+  blob_sha: 9b7288bc5e4c923fe27482bfab98d12937dfb419
+  retrieved: true

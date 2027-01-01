@@ -1,0 +1,158 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:11:43+00:00'
+evidence_fingerprint: 3789b615482ff84e659e792b0667c48c33ed40bd55588aad7646d8fe4cc4ceae
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/diagram-maker-plugin-minimap
+  repository_id: 292922135
+  url: https://github.com/awslabs/diagram-maker-plugin-minimap
+  description: A minimap plugin package for Diagram Maker.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-22T00:34:07Z'
+  stars: 28
+  readme_url: https://github.com/awslabs/diagram-maker-plugin-minimap/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 74692f38fe239d1b8a871611effc8a355786f79d
+  manifest_paths:
+  - package.json
+  - docs/Gemfile
+  source_files_inspected:
+  - src/component/index.ts
+  - src/index.ts
+  - src/service/index.ts
+  - src/state/index.ts
+  repository_tree:
+    status: captured
+    sha: 0f71a9b98bdd0e30db67160d9c10a2d84cf32ef7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Diagram Maker Minimap Plugin is a plugin to display a minimap for Diagram Maker to help in navigating
+    large workspaces with lots of nodes & edges. Minimap is a smaller scale rendering of your entire canvas. This
+    is most useful when the canvas is much larger than the container or the screeen that Diagram maker is rendering
+    in and traversing the full canvas requires scrolling it several times. In such a case, minimap provides an overview
+    of the full canvas along with all the nodes present in it. Furthermore, users can jump to parts of the canvas
+    they're interested in by clicking on that area in the minimap in a single click rather than by scrolling several
+    times.
+  why_used: A minimap plugin package for Diagram Maker.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - SCSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@cypress/code-coverage'
+    - '@types/classnames'
+    - '@types/jest'
+    - '@types/lodash-es'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/react-test-renderer'
+    - '@types/webpack'
+    - '@types/webpack-env'
+    - autoprefixer
+    - classnames
+    - css-loader
+    - css-minimizer-webpack-plugin
+    - cypress
+    - diagram-maker
+    - dts-bundle-generator
+    - es6-shim
+    - fork-ts-checker-webpack-plugin
+    - glob-parent
+    - html-webpack-plugin
+    - istanbul-instrumenter-loader
+    - istanbul-lib-coverage
+    - jest
+    - jest-snapshot
+    - lodash-es
+    - mini-css-extract-plugin
+    - node-sass
+    - nyc
+    - postcss
+    - postcss-import
+    - postcss-loader
+    - postcss-scss
+    - react
+    - react-dom
+    - react-test-renderer
+    - redux
+    - sass-loader
+    - ts-jest
+    - ts-loader
+    - tslint
+    - tslint-config-airbnb
+    - tslint-eslint-rules
+    - tslint-react
+    - typescript
+    - webpack
+    - webpack-cli
+    - webpack-dev-server
+    - webpack-merge
+    build_and_package_tools:
+    - Bundler manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/component/index.ts,
+    src/index.ts, src/service/index.ts, src/state/index.ts'
+  setup_and_usage:
+  - 'Installation: Check out our installation guide here.'
+  - 'Usage: Check out our usage guide here.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/diagram-maker-plugin-minimap/blob/master/README.md
+  path: README.md
+  blob_sha: 74692f38fe239d1b8a871611effc8a355786f79d
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 41fbfdc10fd8fbcc485ac7d9a6cea195f525bbc3
+  retrieved: true
+- type: manifest
+  path: docs/Gemfile
+  blob_sha: 362a06e3ea348d05be347d3b38e3e8a7f9628297
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 64708
+    JavaScript: 7478
+    SCSS: 3018
+    HTML: 262
+- type: Git tree
+  status: captured
+  sha: 0f71a9b98bdd0e30db67160d9c10a2d84cf32ef7
+  truncated: false
+- type: source_file
+  path: src/component/index.ts
+  blob_sha: ede481dcc350dd467d496534d6a67ead1c200889
+  retrieved: true
+- type: source_file
+  path: src/index.ts
+  blob_sha: a6c07b34ce3d1727e1cddc18a221a1a16c4707cb
+  retrieved: true
+- type: source_file
+  path: src/service/index.ts
+  blob_sha: ff90cbc71297bd2ece384018d33e03ea906c5bad
+  retrieved: true
+- type: source_file
+  path: src/state/index.ts
+  blob_sha: d63d29e07479d9a4ff1d4e6b3a528b526615ee1f
+  retrieved: true

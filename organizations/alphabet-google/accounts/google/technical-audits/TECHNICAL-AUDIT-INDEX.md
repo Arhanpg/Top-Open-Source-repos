@@ -1,10 +1,10 @@
 # Technical audits — google
 
-Updated: 2026-12-31T21:28:05+00:00
+Updated: 2027-01-01T10:25:46+00:00
 
 ## Status counts
 
-- evidence_only: 629
+- evidence_only: 652
 - insufficient_evidence: 19
 - manual_reviewed: 8
 
@@ -593,6 +593,29 @@ Updated: 2026-12-31T21:28:05+00:00
 | cpp-async-rpc-189489848 | evidence_only | [cpp-async-rpc-189489848.md](cpp-async-rpc-189489848.md) | [cpp-async-rpc-189489848.yaml](cpp-async-rpc-189489848.yaml) |
 | cpp-from-the-sky-down-144897672 | evidence_only | [cpp-from-the-sky-down-144897672.md](cpp-from-the-sky-down-144897672.md) | [cpp-from-the-sky-down-144897672.yaml](cpp-from-the-sky-down-144897672.yaml) |
 | cpp-frp-78839282 | evidence_only | [cpp-frp-78839282.md](cpp-frp-78839282.md) | [cpp-frp-78839282.yaml](cpp-frp-78839282.yaml) |
+| cpp-netlib-7776515 | evidence_only | [cpp-netlib-7776515.md](cpp-netlib-7776515.md) | [cpp-netlib-7776515.yaml](cpp-netlib-7776515.yaml) |
+| cpp-proto-builder-366839749 | evidence_only | [cpp-proto-builder-366839749.md](cpp-proto-builder-366839749.md) | [cpp-proto-builder-366839749.yaml](cpp-proto-builder-366839749.yaml) |
+| cpp-smt-wrapper-678922542 | evidence_only | [cpp-smt-wrapper-678922542.md](cpp-smt-wrapper-678922542.md) | [cpp-smt-wrapper-678922542.yaml](cpp-smt-wrapper-678922542.yaml) |
+| cppdap-220553951 | evidence_only | [cppdap-220553951.md](cppdap-220553951.md) | [cppdap-220553951.yaml](cppdap-220553951.yaml) |
+| cpu-check-263209370 | evidence_only | [cpu-check-263209370.md](cpu-check-263209370.md) | [cpu-check-263209370.yaml](cpu-check-263209370.yaml) |
+| cpu-features-119692633 | evidence_only | [cpu-features-119692633.md](cpu-features-119692633.md) | [cpu-features-119692633.yaml](cpu-features-119692633.yaml) |
+| cpython-pt-22476507 | evidence_only | [cpython-pt-22476507.md](cpython-pt-22476507.md) | [cpython-pt-22476507.yaml](cpython-pt-22476507.yaml) |
+| cql-814754655 | evidence_only | [cql-814754655.md](cql-814754655.md) | [cql-814754655.yaml](cql-814754655.yaml) |
+| cql-on-beam-615103482 | evidence_only | [cql-on-beam-615103482.md](cql-on-beam-615103482.md) | [cql-on-beam-615103482.yaml](cql-on-beam-615103482.yaml) |
+| crc32c-99364599 | evidence_only | [crc32c-99364599.md](crc32c-99364599.md) | [crc32c-99364599.yaml](crc32c-99364599.yaml) |
+| crclib-dart-90675675 | evidence_only | [crclib-dart-90675675.md](crclib-dart-90675675.md) | [crclib-dart-90675675.yaml](crclib-dart-90675675.yaml) |
+| create-framework-245307658 | evidence_only | [create-framework-245307658.md](create-framework-245307658.md) | [create-framework-245307658.yaml](create-framework-245307658.yaml) |
+| create-service-account-309247342 | evidence_only | [create-service-account-309247342.md](create-service-account-309247342.md) | [create-service-account-309247342.yaml](create-service-account-309247342.yaml) |
+| creatine-ads-inspector-272908715 | evidence_only | [creatine-ads-inspector-272908715.md](creatine-ads-inspector-272908715.md) | [creatine-ads-inspector-272908715.yaml](creatine-ads-inspector-272908715.yaml) |
+| creatism-95735811 | evidence_only | [creatism-95735811.md](creatism-95735811.md) | [creatism-95735811.yaml](creatism-95735811.yaml) |
+| creative-screenshots-203530612 | evidence_only | [creative-screenshots-203530612.md](creative-screenshots-203530612.md) | [creative-screenshots-203530612.yaml](creative-screenshots-203530612.yaml) |
+| credentio-1465777268 | evidence_only | [credentio-1465777268.md](credentio-1465777268.md) | [credentio-1465777268.yaml](credentio-1465777268.yaml) |
+| credstore-92324732 | evidence_only | [credstore-92324732.md](credstore-92324732.md) | [credstore-92324732.yaml](credstore-92324732.yaml) |
+| crfs-177216162 | evidence_only | [crfs-177216162.md](crfs-177216162.md) | [crfs-177216162.yaml](crfs-177216162.yaml) |
+| crisis-info-hub-44612455 | evidence_only | [crisis-info-hub-44612455.md](crisis-info-hub-44612455.md) | [crisis-info-hub-44612455.yaml](crisis-info-hub-44612455.yaml) |
+| cro3-639789528 | evidence_only | [cro3-639789528.md](cro3-639789528.md) | [cro3-639789528.yaml](cro3-639789528.yaml) |
+| cronet-dart-374739342 | evidence_only | [cronet-dart-374739342.md](cronet-dart-374739342.md) | [cronet-dart-374739342.yaml](cronet-dart-374739342.yaml) |
+| cronet-transport-for-okhttp-468410237 | evidence_only | [cronet-transport-for-okhttp-468410237.md](cronet-transport-for-okhttp-468410237.md) | [cronet-transport-for-okhttp-468410237.yaml](cronet-transport-for-okhttp-468410237.yaml) |
 | csp-validator-5815969 | evidence_only | [csp-validator-5815969.md](csp-validator-5815969.md) | [csp-validator-5815969.yaml](csp-validator-5815969.yaml) |
 | ctap2-test-tool-261977210 | evidence_only | [ctap2-test-tool-261977210.md](ctap2-test-tool-261977210.md) | [ctap2-test-tool-261977210.yaml](ctap2-test-tool-261977210.yaml) |
 | ctap2-test-tool-corpus-311733589 | evidence_only | [ctap2-test-tool-corpus-311733589.md](ctap2-test-tool-corpus-311733589.md) | [ctap2-test-tool-corpus-311733589.yaml](ctap2-test-tool-corpus-311733589.yaml) |

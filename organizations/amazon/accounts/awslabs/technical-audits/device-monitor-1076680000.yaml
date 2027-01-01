@@ -1,0 +1,256 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:02:08+00:00'
+evidence_fingerprint: 64a12c02a74e982d2a66fc53dc307ae76bca342c14b3abc46e78091a0796752b
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/device-monitor
+  repository_id: 1076680000
+  url: https://github.com/awslabs/device-monitor
+  description: Device monitor for AWS IoT core devices (alternative to IoT FleetHub)
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-11T18:07:35Z'
+  stars: 5
+  readme_url: https://github.com/awslabs/device-monitor/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c75246ebc038b3521a874fb33da5d9d6dc7899a0
+  manifest_paths:
+  - package.json
+  - backend/package.json
+  - device-simulator/requirements.txt
+  - shared/package.json
+  - web-app/package.json
+  - backend/custom-resources/defender-profile/requirements.txt
+  source_files_inspected:
+  - shared/src/appsync/index.ts
+  - shared/src/index.ts
+  - backend/app.ts
+  - backend/config/index.ts
+  repository_tree:
+    status: captured
+    sha: 9cda074403b144fc3edfe8a79943ccc48b994b87
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Licensed to the Apache Software Foundation (ASF) under one or more contributor license agreements. See
+    the NOTICE file distributed with this work for additional information regarding copyright ownership. The ASF
+    licenses this file to you under the Apache License, Version 2.0 (the "License"); you may not use this file except
+    in compliance with the License. You may obtain a copy of the License at
+  why_used: Device monitor for AWS IoT core devices (alternative to IoT FleetHub)
+  core_features:
+  - name: '**Device Monitoring**: Track connection status, metrics, and health of all devices'
+    description: '**Device Monitoring**: Track connection status, metrics, and health of all devices'
+    evidence:
+    - README.md#Features
+  - name: '**Device Shadow Management**: Manage device state through AWS IoT Device Shadows'
+    description: '**Device Shadow Management**: Manage device state through AWS IoT Device Shadows'
+    evidence:
+    - README.md#Features
+  - name: '**Advanced Filtering**: Search and filter devices based on multiple criteria, including date-time ranges'
+    description: '**Advanced Filtering**: Search and filter devices based on multiple criteria, including date-time
+      ranges'
+    evidence:
+    - README.md#Features
+  - name: '**User Preferences**: Store and retrieve user view preferences, including favorite devices and filters'
+    description: '**User Preferences**: Store and retrieve user view preferences, including favorite devices and
+      filters'
+    evidence:
+    - README.md#Features
+  - name: '**Customizable Dashboards**: Create and configure personalized dashboards for monitoring'
+    description: '**Customizable Dashboards**: Create and configure personalized dashboards for monitoring'
+    evidence:
+    - README.md#Features
+  - name: '**Device Scheduling**: Configure and manage device schedules'
+    description: '**Device Scheduling**: Configure and manage device schedules'
+    evidence:
+    - README.md#Features
+  - name: '**Firmware Management**: Track device firmware jobs'
+    description: '**Firmware Management**: Track device firmware jobs'
+    evidence:
+    - README.md#Features
+  - name: '**Analytics Dashboard**: Visualize fleet statistics and metrics'
+    description: '**Analytics Dashboard**: Visualize fleet statistics and metrics'
+    evidence:
+    - README.md#Features
+  - name: '**Device Simulation**: Test with simulated devices for development and testing'
+    description: '**Device Simulation**: Test with simulated devices for development and testing'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    - JavaScript
+    - CSS
+    - SCSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-amplify/api-graphql'
+    - '@aws-amplify/ui-react'
+    - '@aws-lambda-powertools/commons'
+    - '@aws-lambda-powertools/logger'
+    - '@aws-lambda-powertools/metrics'
+    - '@aws-lambda-powertools/tracer'
+    - '@aws-sdk/client-cloudfront'
+    - '@aws-sdk/client-cloudwatch'
+    - '@aws-sdk/client-dynamodb'
+    - '@aws-sdk/client-iot'
+    - '@aws-sdk/client-iot-data-plane'
+    - '@aws-sdk/client-lambda'
+    - '@aws-sdk/client-ssm'
+    - '@aws-sdk/lib-dynamodb'
+    - '@aws-sdk/util-dynamodb'
+    - '@babel/plugin-transform-class-properties'
+    - '@babel/plugin-transform-object-rest-spread'
+    - '@bfw/shared'
+    - '@cloudscape-design/code-view'
+    - '@cloudscape-design/collection-hooks'
+    - '@cloudscape-design/components'
+    - '@cloudscape-design/design-tokens'
+    - '@cloudscape-design/global-styles'
+    - '@eslint/js'
+    - '@graphql-codegen/cli'
+    - '@graphql-codegen/typed-document-node'
+    - '@graphql-codegen/typescript'
+    - '@graphql-codegen/typescript-operations'
+    - '@jest/globals'
+    - '@swc/core'
+    - '@swc/jest'
+    - '@types/aws-lambda'
+    - '@types/git-branch'
+    - '@types/lodash'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/semver'
+    - '@typescript-eslint/parser'
+    - '@vitejs/plugin-react-swc'
+    - amplify-codegen
+    - aws-amplify
+    - aws-cdk
+    - aws-cdk-lib
+    - aws-lambda
+    - aws-sdk-client-mock
+    - aws-sdk-client-mock-jest
+    - awscrt
+    - awsiot
+    - awsiotsdk
+    - axios
+    - boto3
+    - botocore
+    - cdk-nag
+    - constructs
+    - core-js
+    - esbuild
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-prettier
+    - eslint-plugin-react
+    - eslint-plugin-react-hooks
+    - eslint-plugin-react-refresh
+    - git-branch
+    - glob
+    - globals
+    - graphql
+    - graphql-config
+    - jest
+    - jest-junit
+    - lodash
+    - prettier
+    - pyyaml
+    - react
+    - react-dom
+    - react-router-dom
+    - requests
+    - retry-as-promised
+    - rimraf
+    - rxjs
+    - sass-embedded
+    - semver
+    - tsx
+    - typescript
+    - typescript-eslint
+    - vite
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: shared/src/appsync/index.ts,
+    shared/src/index.ts, backend/app.ts, backend/config/index.ts'
+  setup_and_usage:
+  - 'Installation: 1. Clone the repository:'
+  - 'Installation: git clone https://github.com/awslabs/device-monitor'
+  - 'Installation: 2. Install dependencies:'
+  - 'Installation: 2. Run the device simulator:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/device-monitor/blob/main/README.md
+  path: README.md
+  blob_sha: c75246ebc038b3521a874fb33da5d9d6dc7899a0
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: b8f258c72ae4b5bdae6ac710a0c31661f8291f7c
+  retrieved: true
+- type: manifest
+  path: backend/package.json
+  blob_sha: c49c96e870094c9cd78a94ab601a57703a36c25f
+  retrieved: true
+- type: manifest
+  path: device-simulator/requirements.txt
+  blob_sha: cecb711f3bbf5808557bcaf26732933b45b89a1d
+  retrieved: true
+- type: manifest
+  path: shared/package.json
+  blob_sha: f7127a9dfff92aee8d4d30c7d8511d8132975fc3
+  retrieved: true
+- type: manifest
+  path: web-app/package.json
+  blob_sha: da9866be729c2424d744f4cc2bc1907ebc8de1e9
+  retrieved: true
+- type: manifest
+  path: backend/custom-resources/defender-profile/requirements.txt
+  blob_sha: 67ebc8fbd97b11c3d678d2109cb701d0f0ea40d7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 584609
+    Python: 232258
+    JavaScript: 9368
+    CSS: 6966
+    SCSS: 1787
+    HTML: 1117
+- type: Git tree
+  status: captured
+  sha: 9cda074403b144fc3edfe8a79943ccc48b994b87
+  truncated: false
+- type: source_file
+  path: shared/src/appsync/index.ts
+  blob_sha: 6acfde6a0cdd5f700ee36a75a39b4c4bc9a959d0
+  retrieved: true
+- type: source_file
+  path: shared/src/index.ts
+  blob_sha: ac62686fe005484127d622dd218ab00a3791d8d6
+  retrieved: true
+- type: source_file
+  path: backend/app.ts
+  blob_sha: 0f304895061626cd3662b3826ba890425e5081b5
+  retrieved: true
+- type: source_file
+  path: backend/config/index.ts
+  blob_sha: 8b0efab64c70863e6ef6150d390c67e2b28d58f0
+  retrieved: true

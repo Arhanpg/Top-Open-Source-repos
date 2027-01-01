@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:02:55+00:00'
+evidence_fingerprint: f3b5172e9ad7ceebe3b40cf8e3c5126615d43798b40dd4d44f78cd627b7f811f
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/dotnet-migration-sample
+  repository_id: 373486469
+  url: https://github.com/GoogleCloudPlatform/dotnet-migration-sample
+  description: null
+  default_branch: main
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-04T05:52:51Z'
+  stars: 7
+  readme_url: https://github.com/GoogleCloudPlatform/dotnet-migration-sample/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9629b50b36a6f52dc537bcc61e29a5843c45be54
+  manifest_paths:
+  - Dockerfile
+  source_files_inspected:
+  - ContosoUniversity/Controllers/CourseController.cs
+  - ContosoUniversity/Controllers/DepartmentController.cs
+  - ContosoUniversity/Controllers/HomeController.cs
+  - ContosoUniversity/Controllers/InstructorController.cs
+  repository_tree:
+    status: captured
+    sha: 713230328caebbc86a55473d9f8c284c14aa4a74
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This tutorial shows you how to migrate Contoso University, a traditional Microsoft ASP.NET Framework
+    MVC + Entity Framework sample that was built with .NET Framework 4.5 and EntityFramework 6. In this tutorial,
+    you migrate the Contoso University application to .NET 6 and run it in a Linux container on Google Cloud Run,
+    a fully serverless environment. You also use Cloud SQL for SQL Server, a managed Microsoft SQL Server 2022 database
+    in Google Cloud. The migrated Contoso University application uses Cloud Logging for ASP.NET Core as well as
+    Google Secret Manager. This tutorial also and demonstrates how you can use Cloud Build to build the container
+    and automatically deploy it to Cloud Run.
+  why_used: This tutorial shows you how to migrate Contoso University, a traditional Microsoft ASP.NET Framework
+    MVC + Entity Framework sample that was built with .NET Framework 4.5 and EntityFramework 6. In this tutorial,
+    you migrate the Contoso University application to .NET 6 and run it in a Linux container on Google Cloud Run,
+    a fully serverless environment. You also use Cloud SQL for SQL Server, a managed Microsoft SQL Server 2022 database
+    in Google Cloud. The migrated Contoso University application uses Cloud Logging for ASP.NET Core as well as
+    Google Secret Manager. This tutorial also and demonstrates how you can use Cloud Build to build the container
+    and automatically deploy it to Cloud Run.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - HTML
+    - JavaScript
+    - CSS
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ContosoUniversity/Controllers/CourseController.cs,
+    ContosoUniversity/Controllers/DepartmentController.cs, ContosoUniversity/Controllers/HomeController.cs, ContosoUniversity/Controllers/InstructorController.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/dotnet-migration-sample/blob/main/README.md
+  path: README.md
+  blob_sha: 9629b50b36a6f52dc537bcc61e29a5843c45be54
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 11664463eb30a2611e65d6d1a38439a040dd0553
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 85398
+    HTML: 48140
+    JavaScript: 10714
+    CSS: 3547
+    Dockerfile: 609
+- type: Git tree
+  status: captured
+  sha: 713230328caebbc86a55473d9f8c284c14aa4a74
+  truncated: false
+- type: source_file
+  path: ContosoUniversity/Controllers/CourseController.cs
+  blob_sha: fa1c0c14e8b983b6f76042ea4428809a91ea67af
+  retrieved: true
+- type: source_file
+  path: ContosoUniversity/Controllers/DepartmentController.cs
+  blob_sha: f0facf541f04aa695101a9e37b4e30a75fd0cbfa
+  retrieved: true
+- type: source_file
+  path: ContosoUniversity/Controllers/HomeController.cs
+  blob_sha: f2c7a2efeaf98afd880cef2d2e129c998331bd0d
+  retrieved: true
+- type: source_file
+  path: ContosoUniversity/Controllers/InstructorController.cs
+  blob_sha: ed4b5452aecf7ec8466df19d8cb98f6fd50cc02d
+  retrieved: true

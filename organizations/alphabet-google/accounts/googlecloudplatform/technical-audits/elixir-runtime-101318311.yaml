@@ -1,0 +1,132 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:16:04+00:00'
+evidence_fingerprint: d07360c798608018ad77ab8a9543d7585fa57de97b636b2534c2b389c0f5690f
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/elixir-runtime
+  repository_id: 101318311
+  url: https://github.com/GoogleCloudPlatform/elixir-runtime
+  description: The community-supported runtime for Elixir on Google App Engine.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-22T11:22:31Z'
+  stars: 184
+  readme_url: https://github.com/GoogleCloudPlatform/elixir-runtime/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9cc72859cb40200189ec4f59ff8b0935433ffcf7
+  manifest_paths:
+  - elixir-asdf/Dockerfile
+  - elixir-builder/Dockerfile
+  - elixir-debian8/Dockerfile
+  - elixir-generate-dockerfile/Dockerfile
+  - elixir-prebuilt-erlang/Dockerfile
+  - elixir-ubuntu16/Dockerfile
+  source_files_inspected:
+  - elixir-generate-dockerfile/app/generate_dockerfile.sh
+  - erlang-build.sh
+  - erlang-release.sh
+  - runtime-build.sh
+  repository_tree:
+    status: captured
+    sha: a16520789750c5c3c9c735163525d00aecccd598
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the source for the Elixir Runtime for the Google App Engine Flexible Environment.
+    It can also be used to run Elixir applications in Google Kubernetes Engine and other Docker-based hosting environments.
+  why_used: The community-supported runtime for Elixir on Google App Engine.
+  core_features: []
+  technology_stack:
+    languages:
+    - Elixir
+    - Shell
+    - Dockerfile
+    - JavaScript
+    - CSS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: elixir-generate-dockerfile/app/generate_dockerfile.sh,
+    erlang-build.sh, erlang-release.sh, runtime-build.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Elixir Runtime for Google Cloud Platform: [](https://travis-ci.org/GoogleCloudPlatform/elixir-runtime/)'
+  - 'Elixir Runtime for Google Cloud Platform: This repository contains the source for the Elixir Runtime for the'
+  - 'Elixir Runtime for Google Cloud Platform: Google App Engine Flexible Environment.'
+  - 'Elixir Runtime for Google Cloud Platform: It can also be used to run Elixir applications in'
+  - 'Elixir Runtime for Google Cloud Platform: Google Kubernetes Engine and'
+  - 'Elixir Runtime for Google Cloud Platform: other Docker-based hosting environments.'
+  - 'Elixir Runtime for Google Cloud Platform: This runtime is maintained by Google, but is experimental and not
+    covered by'
+  - 'Elixir Runtime for Google Cloud Platform: any SLA or deprecation policy. It may change at any time.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/elixir-runtime/blob/main/README.md
+  path: README.md
+  blob_sha: 9cc72859cb40200189ec4f59ff8b0935433ffcf7
+  retrieved: true
+- type: manifest
+  path: elixir-asdf/Dockerfile
+  blob_sha: ab6168eba95d723bfe59be4b730d4553259ae766
+  retrieved: true
+- type: manifest
+  path: elixir-builder/Dockerfile
+  blob_sha: 97ca112eafb0a62621178e5af78ea5f826f753a2
+  retrieved: true
+- type: manifest
+  path: elixir-debian8/Dockerfile
+  blob_sha: 7faf0a98cc787a37d960db8c4e5373974561ed2c
+  retrieved: true
+- type: manifest
+  path: elixir-generate-dockerfile/Dockerfile
+  blob_sha: 88e9b2780b031e95382e02e97250309a8046cf48
+  retrieved: true
+- type: manifest
+  path: elixir-prebuilt-erlang/Dockerfile
+  blob_sha: f935ffa262c426eda0e536a3dfb1d1e675438843
+  retrieved: true
+- type: manifest
+  path: elixir-ubuntu16/Dockerfile
+  blob_sha: 8a6b0d5f5902036fec3dfafa490674e715250456
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Elixir: 120751
+    Shell: 22231
+    Dockerfile: 10345
+    JavaScript: 8043
+    CSS: 99
+- type: Git tree
+  status: captured
+  sha: a16520789750c5c3c9c735163525d00aecccd598
+  truncated: false
+- type: source_file
+  path: elixir-generate-dockerfile/app/generate_dockerfile.sh
+  blob_sha: aacc9e3ee3f349d68ef9859ebf5160dc09d4b233
+  retrieved: true
+- type: source_file
+  path: erlang-build.sh
+  blob_sha: 2df07facb68295029cde295e42c70f9f23c4d230
+  retrieved: true
+- type: source_file
+  path: erlang-release.sh
+  blob_sha: bfb47a4490fc4b60726055e78c64867be1ecf550
+  retrieved: true
+- type: source_file
+  path: runtime-build.sh
+  blob_sha: 73e86a6ba7a9027cee98ee462084f6e1daa3c993
+  retrieved: true

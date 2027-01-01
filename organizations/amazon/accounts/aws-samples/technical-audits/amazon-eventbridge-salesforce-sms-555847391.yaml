@@ -1,0 +1,68 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:05:34+00:00'
+evidence_fingerprint: 64abee117e78632a1d3fcddc22165cd634f33d59bbfa7decd2e6bb38d38b9b1d
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-eventbridge-salesforce-sms
+  repository_id: 555847391
+  url: https://github.com/aws-samples/amazon-eventbridge-salesforce-sms
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-11-13T16:11:15Z'
+  stars: 1
+  readme_url: https://github.com/aws-samples/amazon-eventbridge-salesforce-sms/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 67a11215465e80286605d651e01b305b8f9d6cc8
+  manifest_paths: []
+  source_files_inspected:
+  - src/SMSResponseProcessLambda/app.py
+  repository_tree:
+    status: captured
+    sha: c71bbdd573230086bb4d1b6bd576d88fd0244e6a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: See CONTRIBUTING for more information.
+  why_used: See CONTRIBUTING for more information.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/SMSResponseProcessLambda/app.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-eventbridge-salesforce-sms/blob/main/README.md
+  path: README.md
+  blob_sha: 67a11215465e80286605d651e01b305b8f9d6cc8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 656
+- type: Git tree
+  status: captured
+  sha: c71bbdd573230086bb4d1b6bd576d88fd0244e6a
+  truncated: false
+- type: source_file
+  path: src/SMSResponseProcessLambda/app.py
+  blob_sha: b136d5c947872da1d983ed1cbb2a8ca41ebc4a99
+  retrieved: true

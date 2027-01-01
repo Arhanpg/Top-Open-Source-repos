@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:12:47+00:00'
+evidence_fingerprint: 3414901df6918db55ac5a742222340ed3bfe0fe95cd91e9ea44240d801f8de68
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-forecast-mlops-pipeline-cdk
+  repository_id: 512661065
+  url: https://github.com/aws-samples/amazon-forecast-mlops-pipeline-cdk
+  description: MLOps Pipeline for Amazon Forecast written in AWS CDK
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-04-10T02:05:59Z'
+  stars: 11
+  readme_url: https://github.com/aws-samples/amazon-forecast-mlops-pipeline-cdk/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b91e2a0d8afb7f34349e13cda061616923d2ac89
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - lib/construct/glue.ts
+  - lib/construct/lambda.ts
+  - lib/construct/state-machine.ts
+  - lib/construct/trigger.ts
+  repository_tree:
+    status: captured
+    sha: a195b0fadf6eb14339d3259bd5b4998d58d72bc1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> This CDK implementation demonstrates how Amazon Forecast workflow can be automated with AWS Serverless
+    Services.'
+  why_used: MLOps Pipeline for Amazon Forecast written in AWS CDK
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/aws-glue-alpha'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/prettier'
+    - aws-cdk
+    - aws-cdk-lib
+    - constructs
+    - jest
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/construct/glue.ts,
+    lib/construct/lambda.ts, lib/construct/state-machine.ts, lib/construct/trigger.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-forecast-mlops-pipeline-cdk/blob/main/README.md
+  path: README.md
+  blob_sha: b91e2a0d8afb7f34349e13cda061616923d2ac89
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 2436bbbb8c5f7745a82db8508ae85b5ab9ddbcce
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 16116
+    TypeScript: 14543
+    JavaScript: 466
+- type: Git tree
+  status: captured
+  sha: a195b0fadf6eb14339d3259bd5b4998d58d72bc1
+  truncated: false
+- type: source_file
+  path: lib/construct/glue.ts
+  blob_sha: 567111ceca98817d4640583bdde402d2abe245b8
+  retrieved: true
+- type: source_file
+  path: lib/construct/lambda.ts
+  blob_sha: a9b01eef1d39d7071dff4b4af38fc3f6f707d7cd
+  retrieved: true
+- type: source_file
+  path: lib/construct/state-machine.ts
+  blob_sha: cc01a87ea1878c6c9df62cd0b7abc8d0de397ceb
+  retrieved: true
+- type: source_file
+  path: lib/construct/trigger.ts
+  blob_sha: f9f674b2e7555407fe035b0ae555e2a9589683b7
+  retrieved: true

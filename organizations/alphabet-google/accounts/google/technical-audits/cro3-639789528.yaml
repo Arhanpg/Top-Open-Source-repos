@@ -1,0 +1,156 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:23:07+00:00'
+evidence_fingerprint: b2c90e0662272776d073b0b821c05ce3db77d77e4cb03c66580b2223798c6657
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/cro3
+  repository_id: 639789528
+  url: https://github.com/google/cro3
+  description: Abstraction Layer of ChromiumOS development
+  default_branch: main
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-19T11:25:07Z'
+  stars: 51
+  readme_url: https://github.com/google/cro3/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e6741397bc8e5f4867b57c3b03a847b2e704c9c2
+  manifest_paths:
+  - Cargo.toml
+  - Makefile
+  - docs/servo_power_monitor/package.json
+  - docs/servo_power_test/package.json
+  source_files_inspected:
+  - src/lib.rs
+  - src/main.rs
+  - src/arc.rs
+  - src/cache.rs
+  repository_tree:
+    status: captured
+    sha: 2503dabf8f8251926257343713731b412356d99e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: cro3 is an extremely user-friendly tool for ChromiumOS developers.
+  why_used: Abstraction Layer of ChromiumOS development
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/d3'
+    - '@types/dygraphs'
+    - '@types/node'
+    - '@types/w3c-web-serial'
+    - '@types/w3c-web-usb'
+    - anyhow
+    - argh
+    - async-process
+    - base64
+    - chrono
+    - d3
+    - dirs
+    - dygraphs
+    - eslint
+    - eslint-webpack-plugin
+    - futures
+    - glob
+    - gts
+    - indicatif
+    - lazy_static
+    - macaddr
+    - moment
+    - nix
+    - num_cpus
+    - once_cell
+    - pretty_assertions
+    - rand
+    - rayon
+    - regex
+    - regex-macro
+    - retry
+    - serde
+    - serde_json
+    - signal-hook
+    - strip-ansi-escapes
+    - strum
+    - strum_macros
+    - tempdir
+    - termion
+    - tracing
+    - tracing-subscriber
+    - ts-loader
+    - typescript
+    - url
+    - wait-timeout
+    - webpack-cli
+    - whoami
+    build_and_package_tools:
+    - Cargo manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/lib.rs, src/main.rs,
+    src/arc.rs, src/cache.rs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/cro3/blob/main/README.md
+  path: README.md
+  blob_sha: e6741397bc8e5f4867b57c3b03a847b2e704c9c2
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: 326af5523b6ff6424081c886d662a6b44a561eab
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 8f851d9a9ffa4bc506e77f2d406995915f292084
+  retrieved: true
+- type: manifest
+  path: docs/servo_power_monitor/package.json
+  blob_sha: 3e16c7bec39b136e55df487fa533243c6f0b77df
+  retrieved: true
+- type: manifest
+  path: docs/servo_power_test/package.json
+  blob_sha: 6ac45a088d4486de28d1273ac1f6ebdced93acc0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 224730
+    Shell: 10082
+    Makefile: 2423
+- type: Git tree
+  status: captured
+  sha: 2503dabf8f8251926257343713731b412356d99e
+  truncated: false
+- type: source_file
+  path: src/lib.rs
+  blob_sha: 9380559c90acce16949b96f99a0fce1b539044ce
+  retrieved: true
+- type: source_file
+  path: src/main.rs
+  blob_sha: 0f145906df46e177587ec80696376543660be932
+  retrieved: true
+- type: source_file
+  path: src/arc.rs
+  blob_sha: 095e834960f04a797a2777be87f3de1bbe74999a
+  retrieved: true
+- type: source_file
+  path: src/cache.rs
+  blob_sha: 06172f8f9867312fd96ef0521d250d6af67d8ecd
+  retrieved: true

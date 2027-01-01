@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:21:31+00:00'
+evidence_fingerprint: dfba2fa3d7a121020b3e7acfab44480be81d4d973ef943020eef0d830edc7845
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/CASPR
+  repository_id: 561408962
+  url: https://github.com/microsoft/CASPR
+  description: CASPR is a deep learning framework applying transformer architecture to learn and predict from tabular
+    data at scale.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-02-09T21:51:46Z'
+  stars: 40
+  readme_url: https://github.com/microsoft/CASPR/blob/main/README.md
+  readme_path: README.md
+  readme_sha: fbcd9c11a61318b02e1e7958f000097a60c3cb0c
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - caspr/__init__.py
+  - caspr/data/__init__.py
+  - caspr/data/common_dataset.py
+  - caspr/data/load.py
+  repository_tree:
+    status: captured
+    sha: c5c47279d4498c60d2aaf033760991139c99a842
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**CASPR is a transformer-based framework for deep learning from sequential data in tabular format, most
+    common in business applications.**'
+  why_used: CASPR is a deep learning framework applying transformer architecture to learn and predict from tabular
+    data at scale.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: caspr/__init__.py,
+    caspr/data/__init__.py, caspr/data/common_dataset.py, caspr/data/load.py'
+  setup_and_usage:
+  - 'Getting Started & Resources: * **CASPR: Customer Activity Sequence-based Prediction and Representation** (NeurIPS
+    2022, New Orleans: Tabular Representation Learning)'
+  - 'Getting Started & Resources: - pre-requisites: python==3.9, setuptools'
+  - 'Getting Started & Resources: - building the wheel: python setup.py build bdist_wheel'
+  - 'Getting Started & Resources: pip install .\dist\AI.Models.CASPR- .whl[ ]'
+  - 'Getting Started & Resources: pip install AI.Models.CASPR[ ]'
+  - 'Getting Started & Resources: use any of below modifiers, to customize the installation for target system /
+    usecase:'
+  - 'Getting Started & Resources: horovod - for distributed training and inference on Horovod'
+  - 'Getting Started & Resources: databricks - for distributed training and inference on Databricks'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/CASPR/blob/main/README.md
+  path: README.md
+  blob_sha: fbcd9c11a61318b02e1e7958f000097a60c3cb0c
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: c74d61892bad17cdf9962ab8763c872c6bf4f9c8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 257694
+- type: Git tree
+  status: captured
+  sha: c5c47279d4498c60d2aaf033760991139c99a842
+  truncated: false
+- type: source_file
+  path: caspr/__init__.py
+  blob_sha: 4fb5b82d1547cc6e31d1b1fe0245f68f4e8eb59f
+  retrieved: true
+- type: source_file
+  path: caspr/data/__init__.py
+  blob_sha: c7c3d555aaae52733dc01a0b30172985b29861d0
+  retrieved: true
+- type: source_file
+  path: caspr/data/common_dataset.py
+  blob_sha: 28b74aedd89fcd05a208e577826265bb0309a506
+  retrieved: true
+- type: source_file
+  path: caspr/data/load.py
+  blob_sha: 5f1900d51e63078f8ecac637341206c25e4b6918
+  retrieved: true

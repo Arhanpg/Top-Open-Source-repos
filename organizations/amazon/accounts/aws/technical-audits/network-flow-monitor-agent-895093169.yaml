@@ -1,0 +1,186 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-01T10:24:36+00:00'
+evidence_fingerprint: 2cf9d37276249804ba7b88477a2db1aa52b4433b01c07fcc387f49965f81eac9
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/network-flow-monitor-agent
+  repository_id: 895093169
+  url: https://github.com/aws/network-flow-monitor-agent
+  description: Amazon CloudWatch Network Monitoring - Network Flow Monitor agent repository
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-21T15:17:45Z'
+  stars: 32
+  readme_url: https://github.com/aws/network-flow-monitor-agent/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 334e02db28f11a3d22170ea4078443a9bc2faf62
+  manifest_paths:
+  - Cargo.toml
+  - nfm-bpf/Cargo.toml
+  - nfm-common/Cargo.toml
+  - nfm-controller/Cargo.toml
+  - charts/amazon-network-flow-monitor-agent/Makefile
+  - packaging/linux/Dockerfile
+  source_files_inspected:
+  - .ci/load-tests/tcp-tester-bpf/src/main.rs
+  - .ci/load-tests/tcp-tester-common/src/lib.rs
+  - .ci/load-tests/tcp-tester/src/bin/tcp-tester/main.rs
+  - .ci/load-tests/tcp-tester/src/lib.rs
+  repository_tree:
+    status: captured
+    sha: e02dfbff357c113534a3d36e4ba07fe30ebf1aff
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is an on-host agent that passively collects performance statistics related to various communication
+    protocols of interest, beginning with TCP. The statistics can be published in an OpenTelemetry format to an
+    ingestion endpoint.
+  why_used: Amazon CloudWatch Network Monitoring - Network Flow Monitor agent repository
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - Shell
+    - Python
+    - HTML
+    - Makefile
+    - Go Template
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - anyhow
+    - aws-config
+    - aws-credential-types
+    - aws-sign-v4
+    - aya
+    - aya-ebpf
+    - aya-obj
+    - bitflags
+    - caps
+    - cargo_metadata
+    - chrono
+    - clap
+    - dhat
+    - flate2
+    - futures
+    - getifaddrs
+    - hashbrown
+    - hex
+    - hyper
+    - hyper-util
+    - k8s-openapi
+    - kube
+    - libc
+    - log
+    - lru
+    - netlink-packet-core
+    - netlink-packet-netfilter
+    - netlink-packet-utils
+    - netlink-sys
+    - nfm-common
+    - opentelemetry-proto
+    - procfs
+    - prometheus
+    - prost
+    - rand
+    - regex
+    - reqwest
+    - rustls
+    - serde
+    - serde_json
+    - shadow-rs
+    - signal-hook
+    - snap
+    - structured-logger
+    - sys-info
+    - tempfile
+    - tokio
+    - tokio-stream
+    - tokio-util
+    - tonic
+    - tonic-prost
+    - tower
+    - url
+    - which
+    build_and_package_tools:
+    - Cargo manifest
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .ci/load-tests/tcp-tester-bpf/src/main.rs,
+    .ci/load-tests/tcp-tester-common/src/lib.rs, .ci/load-tests/tcp-tester/src/bin/tcp-tester/main.rs, .ci/load-tests/tcp-tester/src/lib.rs'
+  setup_and_usage:
+  - 'Installation: > available](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch-NetworkFlowMonitor-agents.html)'
+  - 'Installation: > to deploy across a fleet of EC2 instances or EKS clusters and integrate with'
+  - 'Installation: > Amazon CloudWatch Network Flow Monitor.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/network-flow-monitor-agent/blob/main/README.md
+  path: README.md
+  blob_sha: 334e02db28f11a3d22170ea4078443a9bc2faf62
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: 6b698c8a6c833c4fb06b384ea711da14c76d5e63
+  retrieved: true
+- type: manifest
+  path: nfm-bpf/Cargo.toml
+  blob_sha: d26abd27c5c5aaa5b307e2d54afc456a9dd44de5
+  retrieved: true
+- type: manifest
+  path: nfm-common/Cargo.toml
+  blob_sha: c42513b610c0b604b1c9134d7375c671d0019b30
+  retrieved: true
+- type: manifest
+  path: nfm-controller/Cargo.toml
+  blob_sha: b2289541bb13b265a075bb1dcab803c04a7a14b6
+  retrieved: true
+- type: manifest
+  path: charts/amazon-network-flow-monitor-agent/Makefile
+  blob_sha: 7113e1386dc969f90843a6a885e9fd6ab7f7a951
+  retrieved: true
+- type: manifest
+  path: packaging/linux/Dockerfile
+  blob_sha: 54f16ae32751c519d20d158164e67d94cc06489e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 1005463
+    Shell: 135486
+    Python: 69830
+    HTML: 2557
+    Makefile: 1732
+    Go Template: 1555
+    Dockerfile: 406
+- type: Git tree
+  status: captured
+  sha: e02dfbff357c113534a3d36e4ba07fe30ebf1aff
+  truncated: false
+- type: source_file
+  path: .ci/load-tests/tcp-tester-bpf/src/main.rs
+  blob_sha: a0caaed272f73105cefb58d1eb08dfb9a448bfca
+  retrieved: true
+- type: source_file
+  path: .ci/load-tests/tcp-tester-common/src/lib.rs
+  blob_sha: b588406253f41ce78beb19f485319a29f91e9c65
+  retrieved: true
+- type: source_file
+  path: .ci/load-tests/tcp-tester/src/bin/tcp-tester/main.rs
+  blob_sha: 9aa10db821350cf8dbcff6247d23a36c1a7628f0
+  retrieved: true
+- type: source_file
+  path: .ci/load-tests/tcp-tester/src/lib.rs
+  blob_sha: 406ea47594c666279972ad744331189a562a9cc5
+  retrieved: true
