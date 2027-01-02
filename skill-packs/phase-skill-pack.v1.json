@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "pack_id": "top-open-source-repos.phase-skills",
-  "pack_version": "1.0.0",
+  "pack_version": "1.1.0",
   "display_name": "Top-Open-Source-repos Phase Skill Pack",
   "owner_repository": "Arhanpg/Top-Open-Source-repos",
   "activation": {
@@ -76,6 +76,20 @@
       "requirement": "RECOMMENDED",
       "precedence": 80,
       "reason": "Apply when the phase changes the related boundary or deliverable."
+    },
+    {
+      "skill_id": "security.skill-supply-chain-review",
+      "version_range": "^0.1.0",
+      "requirement": "REQUIRED",
+      "precedence": 100,
+      "reason": "Use for source publisher, commit/package provenance, license, dependency, integrity and maintenance assessment before an adoption recommendation."
+    },
+    {
+      "skill_id": "market-research.permissioned-web-intelligence",
+      "version_range": "^0.1.0",
+      "requirement": "RECOMMENDED",
+      "precedence": 80,
+      "reason": "Use for source observation provenance, date/coverage limitations and access-policy-compliant public evidence collection."
     }
   ],
   "conflict_policy": "BLOCK_AND_ESCALATE",
