@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:47:52+00:00'
+evidence_fingerprint: a5116ef80093cf21c669f7587bc2e80cc644952b113c6b9d8474b6e7528944e7
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nvloom
+  repository_id: 950135941
+  url: https://github.com/NVIDIA/nvloom
+  description: nvloom is a set of tools designed to scalably test MNNVL fabrics.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-15T21:37:40Z'
+  stars: 69
+  readme_url: https://github.com/NVIDIA/nvloom/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 700d8dc33335746f4b771b5bbcf039948ebe70bb
+  manifest_paths:
+  - CMakeLists.txt
+  - Dockerfile
+  - library/CMakeLists.txt
+  source_files_inspected:
+  - cli/csv_testcase.cpp
+  - cli/csv_testcase.h
+  - cli/nvloom_cli.cpp
+  - cli/plot_heatmaps.py
+  repository_tree:
+    status: captured
+    sha: 0dd37b8285ad4ad8d8e6d0f6af633d2bde380b7e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Nvloom is a set of tools designed to scalably test MNNVL fabrics. It consists of a library and command-line
+    tool.
+  why_used: nvloom is a set of tools designed to scalably test MNNVL fabrics.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Cuda
+    - Python
+    - CMake
+    - C
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cli/csv_testcase.cpp,
+    cli/csv_testcase.h, cli/nvloom_cli.cpp, cli/plot_heatmaps.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nvloom/blob/main/README.md
+  path: README.md
+  blob_sha: 700d8dc33335746f4b771b5bbcf039948ebe70bb
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 50236a2bb49af5033f7a9904fa09cab9b50e3d5b
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 8f5dbafd3f308150d084569d008be3e19958b70a
+  retrieved: true
+- type: manifest
+  path: library/CMakeLists.txt
+  blob_sha: 5482d9c9742440c81de358a40ee9a585fef3862f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 246761
+    Cuda: 64358
+    Python: 18689
+    CMake: 3791
+    C: 2194
+    Dockerfile: 969
+- type: Git tree
+  status: captured
+  sha: 0dd37b8285ad4ad8d8e6d0f6af633d2bde380b7e
+  truncated: false
+- type: source_file
+  path: cli/csv_testcase.cpp
+  blob_sha: 6eddbb5058086757d8059183dc56f5ad3c35975a
+  retrieved: true
+- type: source_file
+  path: cli/csv_testcase.h
+  blob_sha: de632eb026564bb3eac12ce253f99d708b435837
+  retrieved: true
+- type: source_file
+  path: cli/nvloom_cli.cpp
+  blob_sha: a0c495b4c98258edbd480aa684452eeb5016c964
+  retrieved: true
+- type: source_file
+  path: cli/plot_heatmaps.py
+  blob_sha: 4bd6cfd87d439adcb68584464d15c3dc234a20ab
+  retrieved: true

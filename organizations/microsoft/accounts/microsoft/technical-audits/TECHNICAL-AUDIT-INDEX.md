@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2027-01-01T21:52:43+00:00
+Updated: 2027-01-02T09:51:31+00:00
 
 ## Status counts
 
-- evidence_only: 657
+- evidence_only: 682
 - insufficient_evidence: 1
 - manual_reviewed: 3
 
@@ -670,6 +670,31 @@ Updated: 2027-01-01T21:52:43+00:00
 | cntk-docker-49525913 | evidence_only | [cntk-docker-49525913.md](cntk-docker-49525913.md) | [cntk-docker-49525913.yaml](cntk-docker-49525913.yaml) |
 | cntk-fastrcnndetector-84566311 | evidence_only | [cntk-fastrcnndetector-84566311.md](cntk-fastrcnndetector-84566311.md) | [cntk-fastrcnndetector-84566311.yaml](cntk-fastrcnndetector-84566311.yaml) |
 | cntk-r-99622501 | evidence_only | [cntk-r-99622501.md](cntk-r-99622501.md) | [cntk-r-99622501.yaml](cntk-r-99622501.yaml) |
+| coco-lm-419896641 | evidence_only | [coco-lm-419896641.md](coco-lm-419896641.md) | [coco-lm-419896641.yaml](coco-lm-419896641.yaml) |
+| compass-460442444 | evidence_only | [compass-460442444.md](compass-460442444.md) | [compass-460442444.yaml](compass-460442444.yaml) |
+| coremsri-763951451 | evidence_only | [coremsri-763951451.md](coremsri-763951451.md) | [coremsri-763951451.yaml](coremsri-763951451.yaml) |
+| covid-19-analytics-with-adx-278674937 | evidence_only | [covid-19-analytics-with-adx-278674937.md](covid-19-analytics-with-adx-278674937.md) | [covid-19-analytics-with-adx-278674937.yaml](covid-19-analytics-with-adx-278674937.yaml) |
+| covid-19-test-registration-251698152 | evidence_only | [covid-19-test-registration-251698152.md](covid-19-test-registration-251698152.md) | [covid-19-test-registration-251698152.yaml](covid-19-test-registration-251698152.yaml) |
+| covid-19-widget-256604964 | evidence_only | [covid-19-widget-256604964.md](covid-19-widget-256604964.md) | [covid-19-widget-256604964.yaml](covid-19-widget-256604964.yaml) |
+| covid19-ct-segmentation-445350238 | evidence_only | [covid19-ct-segmentation-445350238.md](covid19-ct-segmentation-445350238.md) | [covid19-ct-segmentation-445350238.yaml](covid19-ct-segmentation-445350238.yaml) |
+| cpc-customization-1357564935 | evidence_only | [cpc-customization-1357564935.md](cpc-customization-1357564935.md) | [cpc-customization-1357564935.yaml](cpc-customization-1357564935.yaml) |
+| cps-tools-88770622 | evidence_only | [cps-tools-88770622.md](cps-tools-88770622.md) | [cps-tools-88770622.yaml](cps-tools-88770622.yaml) |
+| cqd-bm-to-ecdn-subnet-mapping-688472997 | evidence_only | [cqd-bm-to-ecdn-subnet-mapping-688472997.md](cqd-bm-to-ecdn-subnet-mapping-688472997.md) | [cqd-bm-to-ecdn-subnet-mapping-688472997.yaml](cqd-bm-to-ecdn-subnet-mapping-688472997.yaml) |
+| cqrs-mediatr-lite-356264398 | evidence_only | [cqrs-mediatr-lite-356264398.md](cqrs-mediatr-lite-356264398.md) | [cqrs-mediatr-lite-356264398.yaml](cqrs-mediatr-lite-356264398.yaml) |
+| crm-performance-toolkit-43094773 | evidence_only | [crm-performance-toolkit-43094773.md](crm-performance-toolkit-43094773.md) | [crm-performance-toolkit-43094773.yaml](crm-performance-toolkit-43094773.yaml) |
+| csa-273272910 | evidence_only | [csa-273272910.md](csa-273272910.md) | [csa-273272910.yaml](csa-273272910.yaml) |
+| csa-aks-info-299722418 | evidence_only | [csa-aks-info-299722418.md](csa-aks-info-299722418.md) | [csa-aks-info-299722418.yaml](csa-aks-info-299722418.yaml) |
+| csaaksdeployments-297176523 | evidence_only | [csaaksdeployments-297176523.md](csaaksdeployments-297176523.md) | [csaaksdeployments-297176523.yaml](csaaksdeployments-297176523.yaml) |
+| csaappservicedeployments-297740899 | evidence_only | [csaappservicedeployments-297740899.md](csaappservicedeployments-297740899.md) | [csaappservicedeployments-297740899.yaml](csaappservicedeployments-297740899.yaml) |
+| csaazuresqldemo-297191380 | evidence_only | [csaazuresqldemo-297191380.md](csaazuresqldemo-297191380.md) | [csaazuresqldemo-297191380.yaml](csaazuresqldemo-297191380.yaml) |
+| csacostanomalies-298443924 | evidence_only | [csacostanomalies-298443924.md](csacostanomalies-298443924.md) | [csacostanomalies-298443924.yaml](csacostanomalies-298443924.yaml) |
+| csanestedtemplates-297108693 | evidence_only | [csanestedtemplates-297108693.md](csanestedtemplates-297108693.md) | [csanestedtemplates-297108693.yaml](csanestedtemplates-297108693.yaml) |
+| cse-readiness-124433399 | evidence_only | [cse-readiness-124433399.md](cse-readiness-124433399.md) | [cse-readiness-124433399.yaml](cse-readiness-124433399.yaml) |
+| cse-telehealth-samples-107320559 | evidence_only | [cse-telehealth-samples-107320559.md](cse-telehealth-samples-107320559.md) | [cse-telehealth-samples-107320559.yaml](cse-telehealth-samples-107320559.yaml) |
+| csedevops-210685756 | evidence_only | [csedevops-210685756.md](csedevops-210685756.md) | [csedevops-210685756.yaml](csedevops-210685756.yaml) |
+| csp-license-based-offers-powerbi-261670661 | evidence_only | [csp-license-based-offers-powerbi-261670661.md](csp-license-based-offers-powerbi-261670661.md) | [csp-license-based-offers-powerbi-261670661.yaml](csp-license-based-offers-powerbi-261670661.yaml) |
+| csparmpricingcalculator-80407205 | evidence_only | [csparmpricingcalculator-80407205.md](csparmpricingcalculator-80407205.md) | [csparmpricingcalculator-80407205.yaml](csparmpricingcalculator-80407205.yaml) |
+| cspo-1192459909 | evidence_only | [cspo-1192459909.md](cspo-1192459909.md) | [cspo-1192459909.yaml](cspo-1192459909.yaml) |
 | github-194898737 | evidence_only | [github-194898737.md](github-194898737.md) | [github-194898737.yaml](github-194898737.yaml) |
 | net-interactive-kernels-ads-342423762 | evidence_only | [net-interactive-kernels-ads-342423762.md](net-interactive-kernels-ads-342423762.md) | [net-interactive-kernels-ads-342423762.yaml](net-interactive-kernels-ads-342423762.yaml) |
 | net-modernization-in-a-day-255536764 | evidence_only | [net-modernization-in-a-day-255536764.md](net-modernization-in-a-day-255536764.md) | [net-modernization-in-a-day-255536764.yaml](net-modernization-in-a-day-255536764.yaml) |

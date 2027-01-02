@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:36:16+00:00'
+evidence_fingerprint: f6c7f67cd809908fa5393a96a9902d1d9102bd0a2e1010158daf51bf2a2fe37d
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/dart-gl
+  repository_id: 41054945
+  url: https://github.com/google/dart-gl
+  description: OpenGL ES 2.0 Dart Native Extension
+  default_branch: master
+  license_spdx: BSD-3-Clause
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-01-22T23:12:22Z'
+  stars: 90
+  readme_url: https://github.com/google/dart-gl/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d48424b46c6c27558ebe329683bd48a1e331a66f
+  manifest_paths:
+  - lib/Makefile
+  source_files_inspected:
+  - lib/src/gl_extension.cc
+  - lib/src/gl_extension.h
+  - lib/src/gl_extension_info.cc
+  - lib/src/gl_extension_info.h
+  repository_tree:
+    status: captured
+    sha: 1a40bcdf4ad787383dcede59b4edf06f44934598
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Supports Linux and Windows. OSX is not supported due to inherent incompatibilites in the OSX UI threading
+    model, as well as Apple announcing the discontinuing of support of OpenGL on OSX (https://goo.gl/qQdeQ5).
+  why_used: OpenGL ES 2.0 Dart Native Extension
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Dart
+    - C
+    - Objective-C
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/src/gl_extension.cc,
+    lib/src/gl_extension.h, lib/src/gl_extension_info.cc, lib/src/gl_extension_info.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/dart-gl/blob/master/README.md
+  path: README.md
+  blob_sha: d48424b46c6c27558ebe329683bd48a1e331a66f
+  retrieved: true
+- type: manifest
+  path: lib/Makefile
+  blob_sha: cef400571c35ad1391ee21629a6c00b9b2a782fc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 347990
+    Dart: 156837
+    C: 51891
+    Objective-C: 27430
+    Makefile: 1276
+- type: Git tree
+  status: captured
+  sha: 1a40bcdf4ad787383dcede59b4edf06f44934598
+  truncated: false
+- type: source_file
+  path: lib/src/gl_extension.cc
+  blob_sha: f3bff5d520d1fa0e163a9f421e44494d0bfdc5da
+  retrieved: true
+- type: source_file
+  path: lib/src/gl_extension.h
+  blob_sha: bf968cb2dcdf44c3476b5237cbf53892b152877d
+  retrieved: true
+- type: source_file
+  path: lib/src/gl_extension_info.cc
+  blob_sha: d9ef8d3ede3fbd46ca5197baa0382a2fe4e7adea
+  retrieved: true
+- type: source_file
+  path: lib/src/gl_extension_info.h
+  blob_sha: 2b3ebdbeaf9544d0246140406613a716391d12cb
+  retrieved: true

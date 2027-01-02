@@ -1,0 +1,125 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:33:28+00:00'
+evidence_fingerprint: 350b3ac8ac93587476e6f8a29ec2d9655f6c56c02efb6f53ca1a15ee17a73205
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-honeycode-connect-integration-sample
+  repository_id: 348876641
+  url: https://github.com/aws-samples/amazon-honeycode-connect-integration-sample
+  description: This repo contains the code and instructions needed to setup a Amazon Honeycode + Amazon Connect
+    integration. You will be able to manage the IVR messages in Honeycode and push them live automatically, thus
+    giving non technical business users the ability to manage the content of the contact flow - easily, securely,
+    and quickly.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-24T22:11:37Z'
+  stars: 3
+  readme_url: https://github.com/aws-samples/amazon-honeycode-connect-integration-sample/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b63f411ce833cf927a142e828c4cec791316cfac
+  manifest_paths:
+  - package.json
+  - lambda/ConnectPullPromptsFromDynamoDB/package.json
+  - lambda/SavePromptsToDynamoDB/package.json
+  - lambda/SavePromptsToS3/package.json
+  source_files_inspected:
+  - lambda/ConnectPullPromptsFromDynamoDB/index.js
+  - lambda/SavePromptsToDynamoDB/index.js
+  - lambda/SavePromptsToS3/index.js
+  - lib/honeycode_connect_lab-stack.js
+  repository_tree:
+    status: captured
+    sha: e7b8c78958459cc0d7f3cc99ddef797328074c28
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This sample implementation shows how to create and approve Amazon Connect IVR messages in Amazon Honeycode,
+    and have them pushed live automatically. Imagine this scenario: an earthquake strikes at midnight, and you''d
+    like your night supervisor to turn on the Earthquake emergency message in your IVR. But IT does not allow just
+    anybody to change the contact flow, or there is a danger of accidental change if one edits the flow directly,
+    or you don''t have anybody oncall to edit the flow at midnight. All these and more are use cases where Honeycode
+    can help you manage your Amazon Connect instance, safely, consistently, and quickly.'
+  why_used: This repo contains the code and instructions needed to setup a Amazon Honeycode + Amazon Connect integration.
+    You will be able to manage the IVR messages in Honeycode and push them live automatically, thus giving non technical
+    business users the ability to manage the content of the contact flow - easily, securely, and quickly.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/assert'
+    - '@aws-cdk/aws-dynamodb'
+    - '@aws-cdk/aws-events-targets'
+    - '@aws-cdk/aws-lambda'
+    - '@aws-cdk/core'
+    - '@aws-sdk/client-dynamodb'
+    - aws-cdk
+    - aws-sdk
+    - csv-stringify
+    - jest
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lambda/ConnectPullPromptsFromDynamoDB/index.js,
+    lambda/SavePromptsToDynamoDB/index.js, lambda/SavePromptsToS3/index.js, lib/honeycode_connect_lab-stack.js'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-honeycode-connect-integration-sample/blob/main/README.md
+  path: README.md
+  blob_sha: b63f411ce833cf927a142e828c4cec791316cfac
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 8e517d49177346248450b54f19f8c55026832507
+  retrieved: true
+- type: manifest
+  path: lambda/ConnectPullPromptsFromDynamoDB/package.json
+  blob_sha: cd37f72517cb007c8f3ad763413d3f8873bd2247
+  retrieved: true
+- type: manifest
+  path: lambda/SavePromptsToDynamoDB/package.json
+  blob_sha: 76033e40a6cba7e68c339e0625215e90a4ebd776
+  retrieved: true
+- type: manifest
+  path: lambda/SavePromptsToS3/package.json
+  blob_sha: 510c680e8cf10d612f8c7d85de9ce0141653c40e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 30622
+- type: Git tree
+  status: captured
+  sha: e7b8c78958459cc0d7f3cc99ddef797328074c28
+  truncated: false
+- type: source_file
+  path: lambda/ConnectPullPromptsFromDynamoDB/index.js
+  blob_sha: 57b5ea7d9ac8d24c9aeebe6b527d7fd731647fc4
+  retrieved: true
+- type: source_file
+  path: lambda/SavePromptsToDynamoDB/index.js
+  blob_sha: db44511e1ab9512fafd3b8a061f3897ab9f436a9
+  retrieved: true
+- type: source_file
+  path: lambda/SavePromptsToS3/index.js
+  blob_sha: d2360b0669d6a9418f767c3e47dac8c2e10737c6
+  retrieved: true
+- type: source_file
+  path: lib/honeycode_connect_lab-stack.js
+  blob_sha: a80094736fe57d8568753f1e29801f46d230e8b7
+  retrieved: true

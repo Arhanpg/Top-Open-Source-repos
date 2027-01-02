@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:45:44+00:00'
+evidence_fingerprint: c47b7c85bbd775a860a268144180fdf2a3e13da761124e801c625d5efd952979
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nvindex-cloud
+  repository_id: 232365735
+  url: https://github.com/NVIDIA/nvindex-cloud
+  description: NVIDIA IndeX cloud utilities
+  default_branch: master
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-10-30T13:57:03Z'
+  stars: 13
+  readme_url: https://github.com/NVIDIA/nvindex-cloud/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 57427b5903f709c5b299ff08d124c43d5fb78bb6
+  manifest_paths: []
+  source_files_inspected:
+  - notebooks/nvindex_util.py
+  - provision/eks.sh
+  - provision/gke/finalize.py
+  repository_tree:
+    status: captured
+    sha: c6976f31cd751e4e3c56d59216c43ca9474c6e3f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NVIDIA IndeX is a 3D volumetric, interactive visualization SDK. Scientists and researchers use NVIDIA
+    IndeX to visualize and interact with massive data sets, make real-time modifications, and navigate to the most
+    pertinent parts of the data, all in real-time, making it possible to gather better insights faster. IndeX leverages
+    GPU-accelerated clusters for scalable, real-time, visualization and computing of multi-valued, volumetric data
+    together with embedded geometry data.
+  why_used: NVIDIA IndeX cloud utilities
+  core_features: []
+  technology_stack:
+    languages:
+    - Cuda
+    - Jupyter Notebook
+    - HCL
+    - Shell
+    - Python
+    - Smarty
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: notebooks/nvindex_util.py,
+    provision/eks.sh, provision/gke/finalize.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nvindex-cloud/blob/master/README.md
+  path: README.md
+  blob_sha: 57427b5903f709c5b299ff08d124c43d5fb78bb6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Cuda: 51633
+    Jupyter Notebook: 19568
+    HCL: 5289
+    Shell: 5225
+    Python: 4515
+    Smarty: 2665
+- type: Git tree
+  status: captured
+  sha: c6976f31cd751e4e3c56d59216c43ca9474c6e3f
+  truncated: false
+- type: source_file
+  path: notebooks/nvindex_util.py
+  blob_sha: 50f63cb879fbd63d5208d4e0524402c0a537d362
+  retrieved: true
+- type: source_file
+  path: provision/eks.sh
+  blob_sha: 58e233bde10b161e5fd6412ea699786d561c37a0
+  retrieved: true
+- type: source_file
+  path: provision/gke/finalize.py
+  blob_sha: 38d2fb70bd8ee3d8b60b112d26a5b1fd2b0c114a
+  retrieved: true

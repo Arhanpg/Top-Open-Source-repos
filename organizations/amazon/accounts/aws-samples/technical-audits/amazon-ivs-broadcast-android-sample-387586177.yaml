@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:44:08+00:00'
+evidence_fingerprint: 381e4c137e6ac9b98229494ec0f386595e8fcdbb3548265c4f790ac3d8e5f83f
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-ivs-broadcast-android-sample
+  repository_id: 387586177
+  url: https://github.com/aws-samples/amazon-ivs-broadcast-android-sample
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T19:18:41Z'
+  stars: 13
+  readme_url: https://github.com/aws-samples/amazon-ivs-broadcast-android-sample/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7a3c3ade69c97be0fc486d065fc69216edfebd65
+  manifest_paths:
+  - build.gradle
+  - app/build.gradle
+  source_files_inspected:
+  - app/src/main/java/com/amazonaws/ivs/basicbroadcast/activities/CustomSourceActivity.kt
+  - app/src/main/java/com/amazonaws/ivs/basicbroadcast/activities/MainActivity.kt
+  - app/src/main/java/com/amazonaws/ivs/basicbroadcast/activities/MenuActivity.kt
+  - app/src/main/java/com/amazonaws/ivs/basicbroadcast/activities/MixerActivity.kt
+  repository_tree:
+    status: captured
+    sha: c1997f2379adc3548a7390829228af98f809850c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains a sample app which use the IVS Broadcast Android SDK.
+  why_used: This repository contains a sample app which use the IVS Broadcast Android SDK.
+  core_features: []
+  technology_stack:
+    languages:
+    - Kotlin
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/src/main/java/com/amazonaws/ivs/basicbroadcast/activities/CustomSourceActivity.kt,
+    app/src/main/java/com/amazonaws/ivs/basicbroadcast/activities/MainActivity.kt, app/src/main/java/com/amazonaws/ivs/basicbroadcast/activities/MenuActivity.kt,
+    app/src/main/java/com/amazonaws/ivs/basicbroadcast/activities/MixerActivity.kt'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-ivs-broadcast-android-sample/blob/main/README.md
+  path: README.md
+  blob_sha: 7a3c3ade69c97be0fc486d065fc69216edfebd65
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: bb92848aa37b532f2886335561385bd8f9cebdbc
+  retrieved: true
+- type: manifest
+  path: app/build.gradle
+  blob_sha: 965a9d00b9100965a0eb2e7491e63905aa57a09c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Kotlin: 139988
+- type: Git tree
+  status: captured
+  sha: c1997f2379adc3548a7390829228af98f809850c
+  truncated: false
+- type: source_file
+  path: app/src/main/java/com/amazonaws/ivs/basicbroadcast/activities/CustomSourceActivity.kt
+  blob_sha: d0ac4b3c09ca2030560b8ee4ba3f8fee2e6fe8cc
+  retrieved: true
+- type: source_file
+  path: app/src/main/java/com/amazonaws/ivs/basicbroadcast/activities/MainActivity.kt
+  blob_sha: 64ea4bedea93cd4a16cb75bf23ac34748433f9c7
+  retrieved: true
+- type: source_file
+  path: app/src/main/java/com/amazonaws/ivs/basicbroadcast/activities/MenuActivity.kt
+  blob_sha: 80b1f6548a625ec666565aced0064fe8160f5a3a
+  retrieved: true
+- type: source_file
+  path: app/src/main/java/com/amazonaws/ivs/basicbroadcast/activities/MixerActivity.kt
+  blob_sha: 473873e4b2b5c52c04d82062c524aec742d8047e
+  retrieved: true

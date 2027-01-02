@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:42:08+00:00'
+evidence_fingerprint: 21209814fd12e9b98973ae31237f39d3ffce0446af4637ff9fbe5bb3c953e1db
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/export-for-vcenter
+  repository_id: 995018665
+  url: https://github.com/awslabs/export-for-vcenter
+  description: An RVTools alternative for use with AWS Transform for VMware and AWS Assessments.
+  default_branch: development
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-09-12T14:36:54Z'
+  stars: 9
+  readme_url: https://github.com/awslabs/export-for-vcenter/blob/development/README.md
+  readme_path: README.md
+  readme_sha: 45a9ef19800879e86f5bbd3a483e37e6a2084630
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - src/__init__.py
+  - src/collectors/__init__.py
+  - src/collectors/host_collector.py
+  - src/collectors/network_collector.py
+  repository_tree:
+    status: captured
+    sha: 37dbcfef2efb34982ddf97d99b7262e8c998a896
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Export for vCenter is a Python script designed to collect inventory data from VMware vCenter. It retrieves
+    only data that is required as inputs for AWS Transform for VMware and AWS Transform Assessments. Data is written
+    out with filenames and column headers that match the RVTools CSV format. This is not a replacement for RVTools
+    as it retrieves only the data required by AWS Transform.
+  why_used: An RVTools alternative for use with AWS Transform for VMware and AWS Assessments.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - pytest
+    - pytest-cov
+    - pyvmomi
+    - six
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/__init__.py, src/collectors/__init__.py,
+    src/collectors/host_collector.py, src/collectors/network_collector.py'
+  setup_and_usage:
+  - 'Getting started: Why might you want to use Export for vCenter instead of RVTools?'
+  - 'Getting started: - You do not want to install a Windows executable to retrieve vCenter inventory.'
+  - 'Getting started: - Your Application Security group has already approved Python, and you do not want to wait
+    for RVTools aproval.'
+  - 'Getting started: - You want to see exactly which API calls are being made against your vCenter Server.'
+  - 'Getting started: - You are a Mac or Linux user and do not want to use Windows to retrieve vCenter inventory.'
+  - 'Getting started: - You want control over which VMs get exported.'
+  - 'Getting started: - You need to ensure only the minimum required information is exported from vCenter'
+  - 'Basic Usage: The main script is located in the src/ directory. Run it from the project root:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/export-for-vcenter/blob/development/README.md
+  path: README.md
+  blob_sha: 45a9ef19800879e86f5bbd3a483e37e6a2084630
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: e425ccffaa962e6cfc020252b4510cf01b17fa3d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 314203
+- type: Git tree
+  status: captured
+  sha: 37dbcfef2efb34982ddf97d99b7262e8c998a896
+  truncated: false
+- type: source_file
+  path: src/__init__.py
+  blob_sha: 38fce45ecb6ca28fb13d5dbda31d7f634b22cbfd
+  retrieved: true
+- type: source_file
+  path: src/collectors/__init__.py
+  blob_sha: 7c0987eaae589e1b40319e4164c2bebed58704eb
+  retrieved: true
+- type: source_file
+  path: src/collectors/host_collector.py
+  blob_sha: 93f9edfd74f7c86eaaa731eb34538942129d62d7
+  retrieved: true
+- type: source_file
+  path: src/collectors/network_collector.py
+  blob_sha: 99d41e49f4037c7e29f54e61156bb7fc39e747eb
+  retrieved: true

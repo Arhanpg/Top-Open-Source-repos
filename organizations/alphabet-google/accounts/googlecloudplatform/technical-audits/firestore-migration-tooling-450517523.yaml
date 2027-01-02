@@ -1,0 +1,125 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:30:00+00:00'
+evidence_fingerprint: 4c96ad0d1becedc1ae389728b9de4a6b8f5e2e6a5ef9f1df9b7b67f894930f8a
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/firestore-migration-tooling
+  repository_id: 450517523
+  url: https://github.com/GoogleCloudPlatform/firestore-migration-tooling
+  description: This repo has tools and sample code to help you start migrating from other databases to FireStore.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-03T14:24:32Z'
+  stars: 8
+  readme_url: https://github.com/GoogleCloudPlatform/firestore-migration-tooling/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 06cfbc99ab5ed6b0249fc0322b07c429a15adef4
+  manifest_paths:
+  - dynamodb-firestore/copy-data/requirements.txt
+  - dynamodb-firestore/examples/requirements.txt
+  - dynamodb-firestore/streaming-replication/cdk/requirements.txt
+  - dynamodb-firestore/streaming-replication/lambda-func-datastore/Dockerfile
+  - dynamodb-firestore/streaming-replication/lambda-func-datastore/requirements.txt
+  - dynamodb-firestore/streaming-replication/lambda-func-firestore/Dockerfile
+  source_files_inspected:
+  - dynamodb-firestore/streaming-replication/cdk/app.py
+  - dynamodb-firestore/copy-data/cp_ddb_datastore.py
+  - dynamodb-firestore/copy-data/cp_ddb_firestore.py
+  - dynamodb-firestore/copy-data/cp_s3_export_datastore.py
+  repository_tree:
+    status: captured
+    sha: 9aa81515e3293bbbdccafadf828c3edb7a44838f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo has tools and sample code to help you start migrating from other databases to FireStore.
+  why_used: This repo has tools and sample code to help you start migrating from other databases to FireStore.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-cdk-lib
+    - boto3
+    - constructs
+    - google-cloud-datastore
+    - google-cloud-firestore
+    - google-cloud-storage
+    - more-itertools
+    - smart-open
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dynamodb-firestore/streaming-replication/cdk/app.py,
+    dynamodb-firestore/copy-data/cp_ddb_datastore.py, dynamodb-firestore/copy-data/cp_ddb_firestore.py, dynamodb-firestore/copy-data/cp_s3_export_datastore.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/firestore-migration-tooling/blob/main/README.md
+  path: README.md
+  blob_sha: 06cfbc99ab5ed6b0249fc0322b07c429a15adef4
+  retrieved: true
+- type: manifest
+  path: dynamodb-firestore/copy-data/requirements.txt
+  blob_sha: 2b57a6202578369a48fca7380c2b6986702107a5
+  retrieved: true
+- type: manifest
+  path: dynamodb-firestore/examples/requirements.txt
+  blob_sha: 38e2cf1d620a383b5ac0092a6f575102a928dee4
+  retrieved: true
+- type: manifest
+  path: dynamodb-firestore/streaming-replication/cdk/requirements.txt
+  blob_sha: 7a1ed2426651784f6102f528e52d36fbb32f87e7
+  retrieved: true
+- type: manifest
+  path: dynamodb-firestore/streaming-replication/lambda-func-datastore/Dockerfile
+  blob_sha: 6e8f05110db77c981f3b34a8398dbe558abc7558
+  retrieved: true
+- type: manifest
+  path: dynamodb-firestore/streaming-replication/lambda-func-datastore/requirements.txt
+  blob_sha: 00e3ce5c25601e01c8f3b7a879e0ac543cc96904
+  retrieved: true
+- type: manifest
+  path: dynamodb-firestore/streaming-replication/lambda-func-firestore/Dockerfile
+  blob_sha: 6e8f05110db77c981f3b34a8398dbe558abc7558
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 43407
+    Dockerfile: 832
+- type: Git tree
+  status: captured
+  sha: 9aa81515e3293bbbdccafadf828c3edb7a44838f
+  truncated: false
+- type: source_file
+  path: dynamodb-firestore/streaming-replication/cdk/app.py
+  blob_sha: 10cf67086e47388ff36bfb19d0899a71ec25baab
+  retrieved: true
+- type: source_file
+  path: dynamodb-firestore/copy-data/cp_ddb_datastore.py
+  blob_sha: b3fbacb8fa4065b13b4b073545c2602a0cf22d95
+  retrieved: true
+- type: source_file
+  path: dynamodb-firestore/copy-data/cp_ddb_firestore.py
+  blob_sha: f20d9018fc3049c0e450d947c6e0fb55cab4a909
+  retrieved: true
+- type: source_file
+  path: dynamodb-firestore/copy-data/cp_s3_export_datastore.py
+  blob_sha: 9ff65393b75d65179372f573b7d0b66de6a24e80
+  retrieved: true

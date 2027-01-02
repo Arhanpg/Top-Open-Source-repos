@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:28:56+00:00'
+evidence_fingerprint: d2373113dc00808aab43a1b3d4ac9d7aa42d0558daa284e17ae363fda031ca2e
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/firestore-gorilla-sessions
+  repository_id: 207298440
+  url: https://github.com/GoogleCloudPlatform/firestore-gorilla-sessions
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-09-21T16:29:33Z'
+  stars: 10
+  readme_url: https://github.com/GoogleCloudPlatform/firestore-gorilla-sessions/blob/master/README.md
+  readme_path: README.md
+  readme_sha: bce87d3517cd7448b28553b2a39e00fd1aa4e9bc
+  manifest_paths:
+  - go.mod
+  source_files_inspected:
+  - store.go
+  - store_test.go
+  repository_tree:
+    status: captured
+    sha: cb3a2944243e4359b48148b170d82e51dc25bd65
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project contains a gorilla/sessions.Store implementation backed by Firestore.
+  why_used: This project contains a gorilla/sessions.Store implementation backed by Firestore.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    frameworks_and_libraries: []
+    dependencies:
+    - cloud.google.com/go
+    - github.com/google/go-cmp
+    - github.com/gorilla/sessions
+    - google.golang.org/api
+    - google.golang.org/grpc
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: store.go, store_test.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/firestore-gorilla-sessions/blob/master/README.md
+  path: README.md
+  blob_sha: bce87d3517cd7448b28553b2a39e00fd1aa4e9bc
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 458814dc4aafbddb3cf2a6576201b83e57b99f96
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 9953
+- type: Git tree
+  status: captured
+  sha: cb3a2944243e4359b48148b170d82e51dc25bd65
+  truncated: false
+- type: source_file
+  path: store.go
+  blob_sha: fa7bf813c202650cafb472a9a7fb6faa4103a0b4
+  retrieved: true
+- type: source_file
+  path: store_test.go
+  blob_sha: c21979aeead2298ba5f52ff9f9e935c92abdf997
+  retrieved: true

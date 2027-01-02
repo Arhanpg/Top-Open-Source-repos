@@ -1,0 +1,126 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:44:00+00:00'
+evidence_fingerprint: 48d50b92584a15b7becf72882d14ceae4d6373d1d2043f7bca49e05c117d100c
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/sagemaker-hyperpod-cluster-setup
+  repository_id: 1019749091
+  url: https://github.com/aws/sagemaker-hyperpod-cluster-setup
+  description: This repository provides setup assets to create Amazon SageMaker HyperPod clusters orchestrated with
+    either Slurm or Amazon EKS. These clusters help you quickly scale model development tasks such as training,
+    fine-tuning, or inference across a cluster of hundreds or thousands of AI accelerators.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-23T17:09:38Z'
+  stars: 14
+  readme_url: https://github.com/aws/sagemaker-hyperpod-cluster-setup/blob/main/README.md
+  readme_path: README.md
+  readme_sha: eb1899cea6a85361f291e803716e90357cc14fdc
+  manifest_paths:
+  - eks/cloudformation/resources/cert-manager-installer/Dockerfile
+  - eks/cloudformation/resources/common-eks-addon-installer/Dockerfile
+  - eks/cloudformation/resources/data-scientist-setup/Dockerfile
+  - eks/cloudformation/resources/eks-oidc-provider/Dockerfile
+  - eks/cloudformation/resources/fsx-for-lustre/Dockerfile
+  - eks/cloudformation/resources/helm-chart-injector/Dockerfile
+  source_files_inspected:
+  - eks/cloudformation/resources/artifacts/generate-all-artifacts.sh
+  - eks/cloudformation/resources/cert-manager-installer/build-layer.sh
+  - eks/cloudformation/resources/cert-manager-installer/generate-cert-manager-lambda-func.sh
+  - eks/cloudformation/resources/cert-manager-installer/generate-cert-manager-lambda-layer.sh
+  repository_tree:
+    status: captured
+    sha: dc74ee34d140c2fdc20a3d8f4e42dc7ff088a7b0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the setup assets required to create Amazon SageMaker HyperPod clusters using
+    either Slurm or Amazon EKS for orchestration. You can create all the resources needed for large-scale AI/ML
+    workloads—including networking, storage, compute, and IAM permissions.
+  why_used: This repository provides setup assets to create Amazon SageMaker HyperPod clusters orchestrated with
+    either Slurm or Amazon EKS. These clusters help you quickly scale model development tasks such as training,
+    fine-tuning, or inference across a cluster of hundreds or thousands of AI accelerators.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: eks/cloudformation/resources/artifacts/generate-all-artifacts.sh,
+    eks/cloudformation/resources/cert-manager-installer/build-layer.sh, eks/cloudformation/resources/cert-manager-installer/generate-cert-manager-lambda-func.sh,
+    eks/cloudformation/resources/cert-manager-installer/generate-cert-manager-lambda-layer.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/sagemaker-hyperpod-cluster-setup/blob/main/README.md
+  path: README.md
+  blob_sha: eb1899cea6a85361f291e803716e90357cc14fdc
+  retrieved: true
+- type: manifest
+  path: eks/cloudformation/resources/cert-manager-installer/Dockerfile
+  blob_sha: b3ae39c995ee0b61b27f6a464f327686d8891455
+  retrieved: true
+- type: manifest
+  path: eks/cloudformation/resources/common-eks-addon-installer/Dockerfile
+  blob_sha: b3ae39c995ee0b61b27f6a464f327686d8891455
+  retrieved: true
+- type: manifest
+  path: eks/cloudformation/resources/data-scientist-setup/Dockerfile
+  blob_sha: b3ae39c995ee0b61b27f6a464f327686d8891455
+  retrieved: true
+- type: manifest
+  path: eks/cloudformation/resources/eks-oidc-provider/Dockerfile
+  blob_sha: d1349fe8766e3572dfe35e208709389cedc07959
+  retrieved: true
+- type: manifest
+  path: eks/cloudformation/resources/fsx-for-lustre/Dockerfile
+  blob_sha: 1e3eb6ab829b083fbf870e61a10eb79b0c568c45
+  retrieved: true
+- type: manifest
+  path: eks/cloudformation/resources/helm-chart-injector/Dockerfile
+  blob_sha: 55efbc5c49a5e103610c55d754dac90ce8bff6e8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 958336
+    Shell: 57292
+    Dockerfile: 2573
+- type: Git tree
+  status: captured
+  sha: dc74ee34d140c2fdc20a3d8f4e42dc7ff088a7b0
+  truncated: false
+- type: source_file
+  path: eks/cloudformation/resources/artifacts/generate-all-artifacts.sh
+  blob_sha: 1bbbc75dfd9c152b1e429fdd2d02fa9983ebb08c
+  retrieved: true
+- type: source_file
+  path: eks/cloudformation/resources/cert-manager-installer/build-layer.sh
+  blob_sha: 624fbd03ba875412905600bb18887f654aeb5b7c
+  retrieved: true
+- type: source_file
+  path: eks/cloudformation/resources/cert-manager-installer/generate-cert-manager-lambda-func.sh
+  blob_sha: 30f6ca91c7b4067aa48e4a93011cb45b1f771658
+  retrieved: true
+- type: source_file
+  path: eks/cloudformation/resources/cert-manager-installer/generate-cert-manager-lambda-layer.sh
+  blob_sha: 8437f8ec775ea84f334c62e4dc4e9f35f389528c
+  retrieved: true

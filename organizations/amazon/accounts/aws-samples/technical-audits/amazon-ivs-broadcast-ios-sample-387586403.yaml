@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:47:20+00:00'
+evidence_fingerprint: 97c03fed5d528b353228cd3d83270691d820618faa797d261b599c1921b0d0d1
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-ivs-broadcast-ios-sample
+  repository_id: 387586403
+  url: https://github.com/aws-samples/amazon-ivs-broadcast-ios-sample
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T19:19:14Z'
+  stars: 24
+  readme_url: https://github.com/aws-samples/amazon-ivs-broadcast-ios-sample/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9dd384c1fced9fed5744efd7f8fb22cef822e9f8
+  manifest_paths: []
+  source_files_inspected:
+  - AmazonIVSBroadcast/Package.swift
+  - BasicBroadcast/AppDelegate.swift
+  - BasicBroadcast/Filter/ColorFilterRenderer.swift
+  - BasicBroadcast/Filter/FilterHelper.swift
+  repository_tree:
+    status: captured
+    sha: dd7eda49b6aa607c075e95e072597d56105f3721
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains sample apps which use the Amazon IVS Broadcast iOS SDK.
+  why_used: This repository contains sample apps which use the Amazon IVS Broadcast iOS SDK.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: AmazonIVSBroadcast/Package.swift,
+    BasicBroadcast/AppDelegate.swift, BasicBroadcast/Filter/ColorFilterRenderer.swift, BasicBroadcast/Filter/FilterHelper.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-ivs-broadcast-ios-sample/blob/main/README.md
+  path: README.md
+  blob_sha: 9dd384c1fced9fed5744efd7f8fb22cef822e9f8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 115718
+- type: Git tree
+  status: captured
+  sha: dd7eda49b6aa607c075e95e072597d56105f3721
+  truncated: false
+- type: source_file
+  path: AmazonIVSBroadcast/Package.swift
+  blob_sha: a4e6b0a049663ff2ccffb7115976fedc4a0478b8
+  retrieved: true
+- type: source_file
+  path: BasicBroadcast/AppDelegate.swift
+  blob_sha: 318911658afbb26adc172ba18e692afbe1d5e408
+  retrieved: true
+- type: source_file
+  path: BasicBroadcast/Filter/ColorFilterRenderer.swift
+  blob_sha: 704a1b45780fc343675e2b26719fe9c4f19caeba
+  retrieved: true
+- type: source_file
+  path: BasicBroadcast/Filter/FilterHelper.swift
+  blob_sha: 31837c6340c02afe36bd86541f4461a66e42b75e
+  retrieved: true

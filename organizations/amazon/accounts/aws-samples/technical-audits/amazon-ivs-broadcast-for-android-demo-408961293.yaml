@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:45:12+00:00'
+evidence_fingerprint: 60243bcb072502a1da5c2fc74936d14959ca73ddf3521ec4a56e93c497b4766e
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-ivs-broadcast-for-android-demo
+  repository_id: 408961293
+  url: https://github.com/aws-samples/amazon-ivs-broadcast-for-android-demo
+  description: This repository contains a broadcasting application for Android. The app is built on Amazon IVS and
+    uses the Amazon IVS Broadcast SDK to stream video from an Android device to an Amazon IVS channel.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-11-12T21:26:08Z'
+  stars: 14
+  readme_url: https://github.com/aws-samples/amazon-ivs-broadcast-for-android-demo/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ea03ce68038adbf898284b73f4bef86bb1095408
+  manifest_paths:
+  - build.gradle.kts
+  - app/build.gradle.kts
+  source_files_inspected:
+  - app/src/main/java/com/amazon/ivs/broadcast/App.kt
+  - app/src/main/java/com/amazon/ivs/broadcast/cache/PreferenceProvider.kt
+  - app/src/main/java/com/amazon/ivs/broadcast/common/broadcast/BroadcastExtensions.kt
+  - app/src/main/java/com/amazon/ivs/broadcast/common/broadcast/BroadcastManager.kt
+  repository_tree:
+    status: captured
+    sha: 5bfb43d3ab803492863c1574152694122dd3fe44
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains a demo app, which shows how to use the Amazon IVS mobile broadcasting SDK to
+    create a mobile streaming app on Android using Kotlin.
+  why_used: This repository contains a broadcasting application for Android. The app is built on Amazon IVS and
+    uses the Amazon IVS Broadcast SDK to stream video from an Android device to an Amazon IVS channel.
+  core_features: []
+  technology_stack:
+    languages:
+    - Kotlin
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/src/main/java/com/amazon/ivs/broadcast/App.kt,
+    app/src/main/java/com/amazon/ivs/broadcast/cache/PreferenceProvider.kt, app/src/main/java/com/amazon/ivs/broadcast/common/broadcast/BroadcastExtensions.kt,
+    app/src/main/java/com/amazon/ivs/broadcast/common/broadcast/BroadcastManager.kt'
+  setup_and_usage: []
+  limitations:
+  - 'Known Issues: - The app is currently locked to portrait orientation because of a potential issue on some devices.
+    A fix is being investigated.'
+  - 'Known Issues: - Screen sharing more than once during a broadcast session can lead to app instability and unexpected
+    behavior. A fix for this issue is being investigated.'
+  - 'Known Issues: - This app has only been tested on devices running API level 29 or later. While this app may
+    work on devices running older versions of Android, it has not been tested on them.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-ivs-broadcast-for-android-demo/blob/main/README.md
+  path: README.md
+  blob_sha: ea03ce68038adbf898284b73f4bef86bb1095408
+  retrieved: true
+- type: manifest
+  path: build.gradle.kts
+  blob_sha: 70ce36a496fbd287a967afd7b924e3c8490a4738
+  retrieved: true
+- type: manifest
+  path: app/build.gradle.kts
+  blob_sha: 696de9f03e28fc51db156dcc98db734901e610bc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Kotlin: 128079
+- type: Git tree
+  status: captured
+  sha: 5bfb43d3ab803492863c1574152694122dd3fe44
+  truncated: false
+- type: source_file
+  path: app/src/main/java/com/amazon/ivs/broadcast/App.kt
+  blob_sha: 6f2b2f8a9d7b21c45d51a5ef24d80b217a64d750
+  retrieved: true
+- type: source_file
+  path: app/src/main/java/com/amazon/ivs/broadcast/cache/PreferenceProvider.kt
+  blob_sha: 2175d6862fd9e656e63a31550b68051f723da0d5
+  retrieved: true
+- type: source_file
+  path: app/src/main/java/com/amazon/ivs/broadcast/common/broadcast/BroadcastExtensions.kt
+  blob_sha: e4f3da8acea4fbd6f354e5a086e8da36fdcb75af
+  retrieved: true
+- type: source_file
+  path: app/src/main/java/com/amazon/ivs/broadcast/common/broadcast/BroadcastManager.kt
+  blob_sha: c3694eaddca7ae2134decbc92e74131dc7e3713f
+  retrieved: true

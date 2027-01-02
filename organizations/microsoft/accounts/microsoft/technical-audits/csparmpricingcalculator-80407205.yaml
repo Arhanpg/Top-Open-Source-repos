@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:49:52+00:00'
+evidence_fingerprint: 3405dd72efd2d8b76091256029723dd9921d87ff9a4842e2034b0a9c0a56bcad
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/CSPARMPricingCalculator
+  repository_id: 80407205
+  url: https://github.com/microsoft/CSPARMPricingCalculator
+  description: 'This repository contains the source code of the tool: CSPARMPricingCalculator. The tool can be used
+    to estimate the cost of hosting the resources defined in an ARM template in an Azure CSP subscription. It has
+    been built as a sample and currently supports Virtual machines and its components including compute hours, storage,
+    network, public ip and software costs. The idea is to help CSP partners who are performing integration by providing
+    the tool and source code to assist them to incorporate this feature at their end.'
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-11-28T19:12:11Z'
+  stars: 22
+  readme_url: https://github.com/microsoft/CSPARMPricingCalculator/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 1bc3f80dc09ca1a8fda6f97ba001634f2fca3f07
+  manifest_paths: []
+  source_files_inspected:
+  - CSPARMPricingCal/CSPARMPricingCalOps/CSPARMPricingCalculator.cs
+  - CSPARMPricingCal/CSPARMPricingCalOps/DataModel/AADTokenDetails.cs
+  - CSPARMPricingCal/CSPARMPricingCalOps/DataModel/ARMParamValue.cs
+  - CSPARMPricingCal/CSPARMPricingCalOps/DataModel/ARMTemplate.cs
+  repository_tree:
+    status: captured
+    sha: 1d5349a74606ff8fd903eb4a7e027b38dd3da8ce
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The tool can be used to estimate the cost of hosting a solution in an Azure CSP subscription. It takes
+    the ARM Template as an input and gives the estimated costs as an output. It has been built as a sample and currently
+    estimates Virtual machine and its components including Compute hours, Storage, Network, Public IP and Software
+    costs.
+  why_used: 'This repository contains the source code of the tool: CSPARMPricingCalculator. The tool can be used
+    to estimate the cost of hosting the resources defined in an ARM template in an Azure CSP subscription. It has
+    been built as a sample and currently supports Virtual machines and its components including compute hours, storage,
+    network, public ip and software costs. The idea is to help CSP partners who are performing integration by providing
+    the tool and source code to assist them to incorporate this feature at their end.'
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: CSPARMPricingCal/CSPARMPricingCalOps/CSPARMPricingCalculator.cs,
+    CSPARMPricingCal/CSPARMPricingCalOps/DataModel/AADTokenDetails.cs, CSPARMPricingCal/CSPARMPricingCalOps/DataModel/ARMParamValue.cs,
+    CSPARMPricingCal/CSPARMPricingCalOps/DataModel/ARMTemplate.cs'
+  setup_and_usage: []
+  limitations:
+  - 'Limitations: It has been built as a sample and currently supports Virtual machine and its components including
+    compute hours, storage, network, public ip and software costs. The source code is provided to enable the CSP
+    Partners to understand the steps and logic involved and may choose to build their own.'
+  - 'Limitations: It does not support advanced scenarios of ARM templates like nested templates, copy index, etc.'
+  - 'Limitations: It shows the estimates based on CSP Partner Pricing and does not include pricing of hosting any
+    3rd party services or margins of the CSP Partner/reseller.'
+  - 'Limitations: The tool and source code is provided as a sample and no support is provided.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/CSPARMPricingCalculator/blob/master/README.md
+  path: README.md
+  blob_sha: 1bc3f80dc09ca1a8fda6f97ba001634f2fca3f07
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 203952
+- type: Git tree
+  status: captured
+  sha: 1d5349a74606ff8fd903eb4a7e027b38dd3da8ce
+  truncated: false
+- type: source_file
+  path: CSPARMPricingCal/CSPARMPricingCalOps/CSPARMPricingCalculator.cs
+  blob_sha: 9c757c3dd8630bf47c96dc02617563252768c0a3
+  retrieved: true
+- type: source_file
+  path: CSPARMPricingCal/CSPARMPricingCalOps/DataModel/AADTokenDetails.cs
+  blob_sha: d6aba9b959e031c4fe3868dafc38e697383a115b
+  retrieved: true
+- type: source_file
+  path: CSPARMPricingCal/CSPARMPricingCalOps/DataModel/ARMParamValue.cs
+  blob_sha: 9e2b21701ea06d101cf3bb2b4fe2b120274ff68c
+  retrieved: true
+- type: source_file
+  path: CSPARMPricingCal/CSPARMPricingCalOps/DataModel/ARMTemplate.cs
+  blob_sha: 14c19646bea89e9b31609e312c926b71bfb97bb0
+  retrieved: true

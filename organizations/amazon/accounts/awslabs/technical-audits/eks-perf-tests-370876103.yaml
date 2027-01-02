@@ -1,0 +1,79 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:33:36+00:00'
+evidence_fingerprint: e6cadc77be8b6c2e33bf26749ac590e7f96aca562d4d8e13aa57ff09ec6b3026
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/eks-perf-tests
+  repository_id: 370876103
+  url: https://github.com/awslabs/eks-perf-tests
+  description: null
+  default_branch: v2
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-23T21:50:32Z'
+  stars: 73
+  readme_url: https://github.com/awslabs/eks-perf-tests/blob/v2/README.md
+  readme_path: README.md
+  readme_sha: b76c80f3cd9ca73af453a48e92fbf7fcba7d338e
+  manifest_paths:
+  - tests/images/clusterloader2/Dockerfile
+  - tests/images/toolkit-base/Dockerfile
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 342e91dc7c780d7c09d42ca396e445c82f913b8c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the infrastructure, test definitions, and automation for running EKS scalability
+    and performance tests at scale.
+  why_used: This repository contains the infrastructure, test definitions, and automation for running EKS scalability
+    and performance tests at scale.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/eks-perf-tests/blob/v2/README.md
+  path: README.md
+  blob_sha: b76c80f3cd9ca73af453a48e92fbf7fcba7d338e
+  retrieved: true
+- type: manifest
+  path: tests/images/clusterloader2/Dockerfile
+  blob_sha: 1d7b361f997264ddc9368b869b679b8572744742
+  retrieved: true
+- type: manifest
+  path: tests/images/toolkit-base/Dockerfile
+  blob_sha: b3db62c35aa5ce05664db9c3669d65332d40b400
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 14099
+    Python: 9638
+    Dockerfile: 5209
+- type: Git tree
+  status: captured
+  sha: 342e91dc7c780d7c09d42ca396e445c82f913b8c
+  truncated: false

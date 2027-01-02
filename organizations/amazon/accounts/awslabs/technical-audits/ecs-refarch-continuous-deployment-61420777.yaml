@@ -1,0 +1,72 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:25:04+00:00'
+evidence_fingerprint: 27a32e8f5399444fa02f9910fb94ce4cacb1333fcca0574a900f8800b36b178f
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/ecs-refarch-continuous-deployment
+  repository_id: 61420777
+  url: https://github.com/awslabs/ecs-refarch-continuous-deployment
+  description: ECS Reference Architecture for creating a flexible and scalable deployment pipeline to Amazon ECS
+    using AWS CodePipeline
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-11-22T06:03:59Z'
+  stars: 849
+  readme_url: https://github.com/awslabs/ecs-refarch-continuous-deployment/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 5f5ab1417b65967d6b514acb427d48987730bb07
+  manifest_paths: []
+  source_files_inspected:
+  - bin/get_amis.sh
+  repository_tree:
+    status: captured
+    sha: 36113cb30f06f955f3f50f1b6acca71339c8c87e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The ECS Continuous Deployment reference architecture demonstrates how to achieve [continuous deployment][continuous-deployment]
+    of an application to Amazon Elastic Container Service (Amazon ECS) using AWS CodePipeline and AWS CodeBuild.
+    With continuous deployment, software revisions are deployed to a production environment automatically without
+    explicit approval from a developer, making the entire software release process automated.
+  why_used: ECS Reference Architecture for creating a flexible and scalable deployment pipeline to Amazon ECS using
+    AWS CodePipeline
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bin/get_amis.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/ecs-refarch-continuous-deployment/blob/master/README.md
+  path: README.md
+  blob_sha: 5f5ab1417b65967d6b514acb427d48987730bb07
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 1077
+- type: Git tree
+  status: captured
+  sha: 36113cb30f06f955f3f50f1b6acca71339c8c87e
+  truncated: false
+- type: source_file
+  path: bin/get_amis.sh
+  blob_sha: ff0f817fe22aeb377b4c1891219ac21c6d98fd8e
+  retrieved: true

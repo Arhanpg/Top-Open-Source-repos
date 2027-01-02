@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:26:24+00:00'
+evidence_fingerprint: dca7584fb4111e978259d9e489018b04a316b1cf3a76d6a355a285bd43daae3b
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/COMPASS
+  repository_id: 460442444
+  url: https://github.com/microsoft/COMPASS
+  description: COntrastive Multimodal Pretraining for AutonomouS Systems
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-08-29T22:44:12Z'
+  stars: 56
+  readme_url: https://github.com/microsoft/COMPASS/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ab0b4b0837db041978f3c09ba580a2e483f823e9
+  manifest_paths: []
+  source_files_inspected:
+  - car-racing/data/datasets.py
+  - car-racing/data/transform.py
+  - car-racing/data/zipreader.py
+  - car-racing/main_steering.py
+  repository_tree:
+    status: captured
+    sha: 9a909b301571005729e460b1445db3719b7ba373
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the PyTorch implementation of the COMPASS model proposed in our paper
+  why_used: COntrastive Multimodal Pretraining for AutonomouS Systems
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: car-racing/data/datasets.py,
+    car-racing/data/transform.py, car-racing/data/zipreader.py, car-racing/main_steering.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/COMPASS/blob/main/README.md
+  path: README.md
+  blob_sha: ab0b4b0837db041978f3c09ba580a2e483f823e9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 524555
+- type: Git tree
+  status: captured
+  sha: 9a909b301571005729e460b1445db3719b7ba373
+  truncated: false
+- type: source_file
+  path: car-racing/data/datasets.py
+  blob_sha: d8e27d0b7b0a5359975d410dded6c56e8487f90c
+  retrieved: true
+- type: source_file
+  path: car-racing/data/transform.py
+  blob_sha: 6a8ee5c8ec28b65b58fc93bcfba898ae1999a70c
+  retrieved: true
+- type: source_file
+  path: car-racing/data/zipreader.py
+  blob_sha: 11ef142040caa52a149c5836ca5aef448309b42a
+  retrieved: true
+- type: source_file
+  path: car-racing/main_steering.py
+  blob_sha: 98a4655e57c8c94c9b3ae05210cb6ad9b594bf8e
+  retrieved: true

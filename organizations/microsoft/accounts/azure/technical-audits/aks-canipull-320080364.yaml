@@ -1,0 +1,185 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:44:24+00:00'
+evidence_fingerprint: 0074badaba9038eadc0494279548974006e1064b56136cd228cff2d60a634346
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/aks-canipull
+  repository_id: 320080364
+  url: https://github.com/Azure/aks-canipull
+  description: Diagnostic tool to perform health check on AKS for image pulls.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-28T13:57:27Z'
+  stars: 5
+  readme_url: https://github.com/Azure/aks-canipull/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 05616aa363c441c09d56ab63ec5fbbe09a1e5a99
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - main.go
+  - pkg/authorizer/interfaces.go
+  - pkg/authorizer/mock_authorizer/interfaces.go
+  - pkg/authorizer/suite_test.go
+  repository_tree:
+    status: captured
+    sha: 6744c462d378d56a288a62bd0edd395e3ebdb511
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Diagnostic tool to perform health check on AKS for image pulls.
+  why_used: Diagnostic tool to perform health check on AKS for image pulls.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Dockerfile
+    - Makefile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/Azure/azure-sdk-for-go
+    - github.com/Azure/go-autorest
+    - github.com/Azure/go-autorest/autorest
+    - github.com/Azure/go-autorest/autorest/adal
+    - github.com/Azure/go-autorest/autorest/date
+    - github.com/Azure/go-autorest/autorest/mocks
+    - github.com/Azure/go-autorest/autorest/to
+    - github.com/Azure/go-autorest/autorest/validation
+    - github.com/Azure/go-autorest/logger
+    - github.com/Azure/go-autorest/tracing
+    - github.com/Azure/msi-acrpull
+    - github.com/PuerkitoBio/purell
+    - github.com/PuerkitoBio/urlesc
+    - github.com/beorn7/perks
+    - github.com/blang/semver/v4
+    - github.com/cespare/xxhash/v2
+    - github.com/davecgh/go-spew
+    - github.com/dgrijalva/jwt-go
+    - github.com/emicklei/go-restful
+    - github.com/fatih/color
+    - github.com/fsnotify/fsnotify
+    - github.com/go-logr/logr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/gofrs/uuid
+    - github.com/gogo/protobuf
+    - github.com/golang-jwt/jwt/v4
+    - github.com/golang/groupcache
+    - github.com/golang/mock
+    - github.com/golang/protobuf
+    - github.com/google/gnostic
+    - github.com/google/go-cmp
+    - github.com/google/gofuzz
+    - github.com/google/uuid
+    - github.com/josharian/intern
+    - github.com/json-iterator/go
+    - github.com/mailru/easyjson
+    - github.com/mattn/go-colorable
+    - github.com/mattn/go-isatty
+    - github.com/matttproud/golang_protobuf_extensions
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/munnerz/goautoneg
+    - github.com/nxadm/tail
+    - github.com/onsi/ginkgo
+    - github.com/onsi/gomega
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/rubiojr/go-vhd
+    - github.com/spf13/pflag
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    - google.golang.org/appengine
+    - google.golang.org/protobuf
+    - gopkg.in/inf.v0
+    - gopkg.in/tomb.v1
+    - gopkg.in/yaml.v2
+    - gopkg.in/yaml.v3
+    - k8s.io/api
+    - k8s.io/apimachinery
+    - k8s.io/apiserver
+    - k8s.io/client-go
+    - k8s.io/cloud-provider
+    - k8s.io/component-base
+    - k8s.io/klog/v2
+    - k8s.io/kube-openapi
+    - k8s.io/legacy-cloud-providers
+    - k8s.io/utils
+    - sigs.k8s.io/json
+    - sigs.k8s.io/structured-merge-diff/v4
+    - sigs.k8s.io/yaml
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.go, pkg/authorizer/interfaces.go,
+    pkg/authorizer/mock_authorizer/interfaces.go, pkg/authorizer/suite_test.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/aks-canipull/blob/main/README.md
+  path: README.md
+  blob_sha: 05616aa363c441c09d56ab63ec5fbbe09a1e5a99
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 45d29068482bf13f7ceb7b064a74e4f68341cb43
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 92211d08825d85efb2285f2f9c7d36f78ef27de8
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 9e602429e09046fe19e5d6485f8e6f894efcc26e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 26224
+    Dockerfile: 568
+    Makefile: 563
+    Shell: 487
+- type: Git tree
+  status: captured
+  sha: 6744c462d378d56a288a62bd0edd395e3ebdb511
+  truncated: false
+- type: source_file
+  path: main.go
+  blob_sha: 478822940cdab077e14c4a20bdc2e29693d00680
+  retrieved: true
+- type: source_file
+  path: pkg/authorizer/interfaces.go
+  blob_sha: d868ab892c96585e5563722abd09d89d2659eb96
+  retrieved: true
+- type: source_file
+  path: pkg/authorizer/mock_authorizer/interfaces.go
+  blob_sha: 6bfc62a1f15493da14780bbde20c3bf186455028
+  retrieved: true
+- type: source_file
+  path: pkg/authorizer/suite_test.go
+  blob_sha: de5f1898f3238724e58e828f0bb88c3771054780
+  retrieved: true

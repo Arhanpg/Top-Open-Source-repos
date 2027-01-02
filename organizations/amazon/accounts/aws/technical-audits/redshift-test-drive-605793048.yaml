@@ -1,0 +1,146 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:24:48+00:00'
+evidence_fingerprint: 8f6d5e3aa8024ced9dc66656e8823408b20813e4d46c03f0f2730f5f2cbb6252
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/redshift-test-drive
+  repository_id: 605793048
+  url: https://github.com/aws/redshift-test-drive
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-08T02:05:15Z'
+  stars: 18
+  readme_url: https://github.com/aws/redshift-test-drive/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d99efcaf0804dc0bc2c37eb73b9fcf5eae946137
+  manifest_paths:
+  - Makefile
+  - requirements.txt
+  - tools/ReplayAnalysis/gui/package.json
+  source_files_inspected:
+  - tools/ReplayAnalysis/gui/src/App.js
+  - tools/ReplayAnalysis/gui/src/index.js
+  - tools/ReplayAnalysis/api/app.py
+  repository_tree:
+    status: captured
+    sha: 7748c860245e9dce4e40843edbd4271ccc6ba957
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Redshift Test Drive is an amalgamation of Redshift Replay and Node Config. The Redshift Replay consits
+    of Workload Replicator, Replay Analysis and External Object Replicator.
+  why_used: Redshift Test Drive is an amalgamation of Redshift Replay and Node Config. The Redshift Replay consits
+    of Workload Replicator, Replay Analysis and External Object Replicator.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - JavaScript
+    - Shell
+    - Makefile
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@awsui/collection-hooks'
+    - '@awsui/components-react'
+    - '@awsui/design-tokens'
+    - '@awsui/global-styles'
+    - '@awsui/test-utils-core'
+    - '@emotion/react'
+    - '@emotion/styled'
+    - '@mui/material'
+    - '@svgr/webpack'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - Flask
+    - PyYAML
+    - black
+    - boto3
+    - botocore
+    - coverage
+    - flake8
+    - matplotlib
+    - moto
+    - numpy
+    - pandas
+    - pre-commit
+    - pytest
+    - python-dateutil
+    - react
+    - react-dom
+    - react-router-dom
+    - react-scripts
+    - redshift-connector
+    - reportlab
+    - sqlparse
+    - tabulate
+    - tqdm
+    - web-vitals
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: tools/ReplayAnalysis/gui/src/App.js,
+    tools/ReplayAnalysis/gui/src/index.js, tools/ReplayAnalysis/api/app.py, core/__init__.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/redshift-test-drive/blob/main/README.md
+  path: README.md
+  blob_sha: d99efcaf0804dc0bc2c37eb73b9fcf5eae946137
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 683731438cd776fd597b94bfd7b38990cada02a1
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: bbb214d1d2ad32de81167f61767887cd70179c88
+  retrieved: true
+- type: manifest
+  path: tools/ReplayAnalysis/gui/package.json
+  blob_sha: 73c1f6d4ebb8ddadcba2bfde3b3da2ce6e6af1a6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 586534
+    JavaScript: 93746
+    Shell: 5614
+    Makefile: 2002
+    HTML: 1610
+- type: Git tree
+  status: captured
+  sha: 7748c860245e9dce4e40843edbd4271ccc6ba957
+  truncated: false
+- type: source_file
+  path: tools/ReplayAnalysis/gui/src/App.js
+  blob_sha: 0a6438ad6786fff31aa59a3e47b4b24492a2959a
+  retrieved: true
+- type: source_file
+  path: tools/ReplayAnalysis/gui/src/index.js
+  blob_sha: 5d4fdcfa86dd4f06b435f65883816cdc05623fba
+  retrieved: true
+- type: source_file
+  path: tools/ReplayAnalysis/api/app.py
+  blob_sha: 2cbaeba58124d85fecf77a534e911eea80eec7d3
+  retrieved: true
+- type: source_file
+  path: core/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

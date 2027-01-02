@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:43:04+00:00'
+evidence_fingerprint: f490406bad2071760fc38d70bfe4d624bdb0b312a0d2497a18bfa79a6aae0f07
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-ivs-basic-web-sample
+  repository_id: 282057397
+  url: https://github.com/aws-samples/amazon-ivs-basic-web-sample
+  description: This repository contains a collection of plain JavaScript code samples, covering several basic Amazon
+    IVS use cases.
+  default_branch: master
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-12-19T00:27:14Z'
+  stars: 37
+  readme_url: https://github.com/aws-samples/amazon-ivs-basic-web-sample/blob/master/README.md
+  readme_path: README.md
+  readme_sha: bf4fa75f7e29ab3a10679eb1635ac3e3101e7847
+  manifest_paths: []
+  source_files_inspected:
+  - ambiance-canvas/script.js
+  - basic-custom-stream/amazon-ivs-service-worker-loader.js
+  - basic-custom-stream/script.js
+  - custom-player-controls/script.js
+  repository_tree:
+    status: captured
+    sha: d0e936d305ba5d74c4eb41877fc0346d3f96167d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains a collection of plain JavaScript code samples, covering several basic Amazon
+    IVS use cases. **This project is intended for education purposes only and not for production usage.**
+  why_used: This repository contains a collection of plain JavaScript code samples, covering several basic Amazon
+    IVS use cases.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ambiance-canvas/script.js,
+    basic-custom-stream/amazon-ivs-service-worker-loader.js, basic-custom-stream/script.js, custom-player-controls/script.js'
+  setup_and_usage:
+  - 'Getting Started: * Open the index.html file of each folder in a modern web browser to test each demo.'
+  - 'Getting Started: * Open any demo''s script.js in your favorite code editor, and replace the value of PlaybackUrl
+    with your own Amazon IVS Playback URL to play your own stream.'
+  - 'Getting Started: * Some demos may require running a local server. Here are a few ways to start one:'
+  limitations:
+  - 'Known issues and limitations: * These code samples were written for demonstration purposes and not for production
+    use.'
+  - 'Known issues and limitations: * These code samples were only tested on recent Chrome and Firefox versions.'
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-ivs-basic-web-sample/blob/master/README.md
+  path: README.md
+  blob_sha: bf4fa75f7e29ab3a10679eb1635ac3e3101e7847
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 24004
+    HTML: 13899
+    CSS: 12331
+- type: Git tree
+  status: captured
+  sha: d0e936d305ba5d74c4eb41877fc0346d3f96167d
+  truncated: false
+- type: source_file
+  path: ambiance-canvas/script.js
+  blob_sha: 80403528631ca518e1018a46053c8c85a4358250
+  retrieved: true
+- type: source_file
+  path: basic-custom-stream/amazon-ivs-service-worker-loader.js
+  blob_sha: d4e6c9a5c87c38ae5181d8f8123e1c8867258cc6
+  retrieved: true
+- type: source_file
+  path: basic-custom-stream/script.js
+  blob_sha: e6cd6e39e72461b73e0414294311260a72451ec6
+  retrieved: true
+- type: source_file
+  path: custom-player-controls/script.js
+  blob_sha: 7940e800587087bdd3097b9609c0ce67c695c201
+  retrieved: true

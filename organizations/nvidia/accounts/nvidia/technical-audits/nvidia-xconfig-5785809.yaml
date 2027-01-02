@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:44:40+00:00'
+evidence_fingerprint: 9f1135ec5cc749bb638c698285688eb5da90d28a7c0f94f155229a4c1ad8b8c3
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nvidia-xconfig
+  repository_id: 5785809
+  url: https://github.com/NVIDIA/nvidia-xconfig
+  description: NVIDIA xorg.conf configurator
+  default_branch: main
+  license_spdx: GPL-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-01T17:13:10Z'
+  stars: 41
+  readme_url: null
+  readme_path: null
+  readme_sha: null
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - common-utils/common-utils.c
+  - common-utils/common-utils.h
+  - common-utils/gen-manpage-opts-helper.c
+  - common-utils/gen-manpage-opts-helper.h
+  repository_tree:
+    status: captured
+    sha: 25c0bab6eb193cf1afeedbdb1a5c354d5a931159
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NVIDIA xorg.conf configurator
+  why_used: NVIDIA xorg.conf configurator
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Makefile
+    - M4
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: common-utils/common-utils.c,
+    common-utils/common-utils.h, common-utils/gen-manpage-opts-helper.c, common-utils/gen-manpage-opts-helper.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: low
+evidence_sources:
+- type: README
+  url: null
+  path: null
+  blob_sha: null
+  retrieved: false
+- type: manifest
+  path: Makefile
+  blob_sha: f7c285f0dd7e239cb1897375b9e58a2b10f799eb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 649245
+    Makefile: 32595
+    M4: 4036
+- type: Git tree
+  status: captured
+  sha: 25c0bab6eb193cf1afeedbdb1a5c354d5a931159
+  truncated: false
+- type: source_file
+  path: common-utils/common-utils.c
+  blob_sha: 224103f569613b1eb2661f093d145c635a472e6c
+  retrieved: true
+- type: source_file
+  path: common-utils/common-utils.h
+  blob_sha: def13b6b268ad9a4b4c713f2428dcca2b5dc6d73
+  retrieved: true
+- type: source_file
+  path: common-utils/gen-manpage-opts-helper.c
+  blob_sha: 56ba7b34d8542fd1333e4e9c26fcff01ad91c5d3
+  retrieved: true
+- type: source_file
+  path: common-utils/gen-manpage-opts-helper.h
+  blob_sha: 97a2908dedf395494075c5c63f6c4ad620bd7f12
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2027-01-01T21:52:31+00:00
+Updated: 2027-01-02T09:51:13+00:00
 
 ## Status counts
 
-- evidence_only: 650
+- evidence_only: 675
 - insufficient_evidence: 5
 
 ## Repository dossiers
@@ -114,11 +114,36 @@ Updated: 2027-01-01T21:52:31+00:00
 | aigateway-1307068848 | evidence_only | [aigateway-1307068848.md](aigateway-1307068848.md) | [aigateway-1307068848.yaml](aigateway-1307068848.yaml) |
 | aihub-716016480 | evidence_only | [aihub-716016480.md](aihub-716016480.md) | [aihub-716016480.yaml](aihub-716016480.yaml) |
 | aimazure-298129435 | evidence_only | [aimazure-298129435.md](aimazure-298129435.md) | [aimazure-298129435.yaml](aimazure-298129435.yaml) |
+| aimbiztalk-298130326 | evidence_only | [aimbiztalk-298130326.md](aimbiztalk-298130326.md) | [aimbiztalk-298130326.yaml](aimbiztalk-298130326.yaml) |
+| aimcore-298127994 | evidence_only | [aimcore-298127994.md](aimcore-298127994.md) | [aimcore-298127994.yaml](aimcore-298127994.yaml) |
+| aimmodel-298129085 | evidence_only | [aimmodel-298129085.md](aimmodel-298129085.md) | [aimmodel-298129085.yaml](aimmodel-298129085.yaml) |
+| aimtool-298128583 | evidence_only | [aimtool-298128583.md](aimtool-298128583.md) | [aimtool-298128583.yaml](aimtool-298128583.yaml) |
+| airflow-provider-azure-machinelearning-587444181 | evidence_only | [airflow-provider-azure-machinelearning-587444181.md](airflow-provider-azure-machinelearning-587444181.md) | [airflow-provider-azure-machinelearning-587444181.yaml](airflow-provider-azure-machinelearning-587444181.yaml) |
 | airflowmeethyderabaddemo2023-730060680 | evidence_only | [airflowmeethyderabaddemo2023-730060680.md](airflowmeethyderabaddemo2023-730060680.md) | [airflowmeethyderabaddemo2023-730060680.yaml](airflowmeethyderabaddemo2023-730060680.yaml) |
+| airi-841481237 | evidence_only | [airi-841481237.md](airi-841481237.md) | [airi-841481237.yaml](airi-841481237.yaml) |
+| aistudio-copilot-sample-697926774 | evidence_only | [aistudio-copilot-sample-697926774.md](aistudio-copilot-sample-697926774.md) | [aistudio-copilot-sample-697926774.yaml](aistudio-copilot-sample-697926774.yaml) |
+| akri-703265814 | evidence_only | [akri-703265814.md](akri-703265814.md) | [akri-703265814.yaml](akri-703265814.yaml) |
 | aks-108296269 | evidence_only | [aks-108296269.md](aks-108296269.md) | [aks-108296269.yaml](aks-108296269.yaml) |
+| aks-advanced-autoscaling-454949355 | evidence_only | [aks-advanced-autoscaling-454949355.md](aks-advanced-autoscaling-454949355.md) | [aks-advanced-autoscaling-454949355.yaml](aks-advanced-autoscaling-454949355.yaml) |
+| aks-amlfs-tuner-1264855054 | evidence_only | [aks-amlfs-tuner-1264855054.md](aks-amlfs-tuner-1264855054.md) | [aks-amlfs-tuner-1264855054.yaml](aks-amlfs-tuner-1264855054.yaml) |
+| aks-app-473392593 | evidence_only | [aks-app-473392593.md](aks-app-473392593.md) | [aks-app-473392593.yaml](aks-app-473392593.yaml) |
+| aks-app-routing-operator-475550441 | evidence_only | [aks-app-routing-operator-475550441.md](aks-app-routing-operator-475550441.md) | [aks-app-routing-operator-475550441.yaml](aks-app-routing-operator-475550441.yaml) |
+| aks-async-805596918 | evidence_only | [aks-async-805596918.md](aks-async-805596918.md) | [aks-async-805596918.yaml](aks-async-805596918.yaml) |
+| aks-auditd-497894823 | evidence_only | [aks-auditd-497894823.md](aks-auditd-497894823.md) | [aks-auditd-497894823.yaml](aks-auditd-497894823.yaml) |
+| aks-baseline-278389771 | evidence_only | [aks-baseline-278389771.md](aks-baseline-278389771.md) | [aks-baseline-278389771.yaml](aks-baseline-278389771.yaml) |
+| aks-baseline-automation-439508790 | evidence_only | [aks-baseline-automation-439508790.md](aks-baseline-automation-439508790.md) | [aks-baseline-automation-439508790.yaml](aks-baseline-automation-439508790.yaml) |
+| aks-best-practices-237727309 | evidence_only | [aks-best-practices-237727309.md](aks-best-practices-237727309.md) | [aks-best-practices-237727309.yaml](aks-best-practices-237727309.yaml) |
+| aks-bestpractices-ignite19-217920403 | evidence_only | [aks-bestpractices-ignite19-217920403.md](aks-bestpractices-ignite19-217920403.md) | [aks-bestpractices-ignite19-217920403.yaml](aks-bestpractices-ignite19-217920403.yaml) |
 | aks-caf-solutionfactory-280221526 | evidence_only | [aks-caf-solutionfactory-280221526.md](aks-caf-solutionfactory-280221526.md) | [aks-caf-solutionfactory-280221526.yaml](aks-caf-solutionfactory-280221526.yaml) |
+| aks-canipull-320080364 | evidence_only | [aks-canipull-320080364.md](aks-canipull-320080364.md) | [aks-canipull-320080364.yaml](aks-canipull-320080364.yaml) |
 | aks-construction-379248577 | evidence_only | [aks-construction-379248577.md](aks-construction-379248577.md) | [aks-construction-379248577.yaml](aks-construction-379248577.yaml) |
+| aks-create-action-422361396 | evidence_only | [aks-create-action-422361396.md](aks-create-action-422361396.md) | [aks-create-action-422361396.yaml](aks-create-action-422361396.yaml) |
+| aks-ctf-873202914 | evidence_only | [aks-ctf-873202914.md](aks-ctf-873202914.md) | [aks-ctf-873202914.yaml](aks-ctf-873202914.yaml) |
+| aks-demo-173403545 | evidence_only | [aks-demo-173403545.md](aks-demo-173403545.md) | [aks-demo-173403545.yaml](aks-demo-173403545.yaml) |
+| aks-deployer-421525265 | evidence_only | [aks-deployer-421525265.md](aks-deployer-421525265.md) | [aks-deployer-421525265.yaml](aks-deployer-421525265.yaml) |
+| aks-desktop-1098474573 | evidence_only | [aks-desktop-1098474573.md](aks-desktop-1098474573.md) | [aks-desktop-1098474573.yaml](aks-desktop-1098474573.yaml) |
 | aks-devsecops-workshop-589711177 | evidence_only | [aks-devsecops-workshop-589711177.md](aks-devsecops-workshop-589711177.md) | [aks-devsecops-workshop-589711177.yaml](aks-devsecops-workshop-589711177.yaml) |
+| aks-devx-tools-516548855 | evidence_only | [aks-devx-tools-516548855.md](aks-devx-tools-516548855.md) | [aks-devx-tools-516548855.yaml](aks-devx-tools-516548855.yaml) |
 | aks-edge-567309389 | evidence_only | [aks-edge-567309389.md](aks-edge-567309389.md) | [aks-edge-567309389.yaml](aks-edge-567309389.yaml) |
 | aks-edge-labs-592751472 | evidence_only | [aks-edge-labs-592751472.md](aks-edge-labs-592751472.md) | [aks-edge-labs-592751472.yaml](aks-edge-labs-592751472.yaml) |
 | aks-health-signal-1145547918 | evidence_only | [aks-health-signal-1145547918.md](aks-health-signal-1145547918.md) | [aks-health-signal-1145547918.yaml](aks-health-signal-1145547918.yaml) |

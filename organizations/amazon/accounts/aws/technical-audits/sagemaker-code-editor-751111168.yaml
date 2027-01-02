@@ -1,0 +1,327 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:33:21+00:00'
+evidence_fingerprint: eab9f63c63de746b3bb11d9cc0758e4ad6a11e226427309eb26c6ac56de6bc8d
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/sagemaker-code-editor
+  repository_id: 751111168
+  url: https://github.com/aws/sagemaker-code-editor
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-07T22:21:21Z'
+  stars: 16
+  readme_url: https://github.com/aws/sagemaker-code-editor/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c9d2a463461d9cba5a1ea61a5c2c0ecb0e693eaf
+  manifest_paths:
+  - patched-vscode/package.json
+  - patched-vscode/.devcontainer/Dockerfile
+  - patched-vscode/build/package.json
+  - patched-vscode/cli/Cargo.toml
+  - patched-vscode/extensions/package.json
+  - patched-vscode/remote/package.json
+  source_files_inspected:
+  - patched-vscode/cli/src/bin/code/main.rs
+  - patched-vscode/cli/src/lib.rs
+  - patched-vscode/extensions/markdown-language-features/server/src/server.ts
+  - patched-vscode/extensions/markdown-language-features/src/commands/index.ts
+  repository_tree:
+    status: captured
+    sha: 88120c4113c6db3bf7397f956d1975296cc5bc1e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This is the repo for sagemaker-code-editor. For more information on Code Editor on SageMaker, please
+    refer to: https://docs.aws.amazon.com/sagemaker/latest/dg/code-editor.html'
+  why_used: 'This is the repo for sagemaker-code-editor. For more information on Code Editor on SageMaker, please
+    refer to: https://docs.aws.amazon.com/sagemaker/latest/dg/code-editor.html'
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - CSS
+    - Rust
+    - HTML
+    - Inno Setup
+    - Scilab
+    - Shell
+    - Batchfile
+    - PowerShell
+    - SCSS
+    - Groovy
+    - Cuda
+    - C++
+    - Makefile
+    - Python
+    - Perl
+    - Ruby
+    - TeX
+    - Objective-C
+    - Objective-C++
+    - Clojure
+    - Handlebars
+    - Less
+    - PHP
+    - Dockerfile
+    - Julia
+    - Jupyter Notebook
+    - Visual Basic .NET
+    - C#
+    - C
+    - Raku
+    - Pug
+    - Go
+    - F#
+    - Java
+    - CoffeeScript
+    - R
+    - Roff
+    - ShaderLab
+    - Dart
+    - Swift
+    - Lua
+    - HLSL
+    - Hack
+    frameworks_and_libraries: []
+    dependencies:
+    - '@azure/cosmos'
+    - '@azure/identity'
+    - '@azure/storage-blob'
+    - '@electron/get'
+    - '@microsoft/1ds-core-js'
+    - '@microsoft/1ds-post-js'
+    - '@parcel/watcher'
+    - '@playwright/test'
+    - '@swc/core'
+    - '@types/ansi-colors'
+    - '@types/byline'
+    - '@types/cookie'
+    - '@types/debounce'
+    - '@types/debug'
+    - '@types/fancy-log'
+    - '@types/fs-extra'
+    - '@types/glob'
+    - '@types/graceful-fs'
+    - '@types/gulp'
+    - '@types/gulp-concat'
+    - '@types/gulp-filter'
+    - '@types/gulp-gzip'
+    - '@types/gulp-json-editor'
+    - '@types/gulp-rename'
+    - '@types/gulp-sourcemaps'
+    - '@types/gulp-svgmin'
+    - '@types/http-proxy-agent'
+    - '@types/kerberos'
+    - '@types/mime'
+    - '@types/minimatch'
+    - '@types/minimist'
+    - '@types/mkdirp'
+    - '@types/mocha'
+    - '@types/node'
+    - '@types/pump'
+    - '@types/rimraf'
+    - '@types/sinon'
+    - '@types/sinon-test'
+    - '@types/through'
+    - '@types/through2'
+    - '@types/tmp'
+    - '@types/trusted-types'
+    - '@types/vscode-notebook-renderer'
+    - '@types/webpack'
+    - '@types/wicg-file-system-access'
+    - '@types/windows-foreground-love'
+    - '@types/winreg'
+    - '@types/workerpool'
+    - '@types/xml2js'
+    - '@types/yauzl'
+    - '@types/yazl'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/experimental-utils'
+    - '@typescript-eslint/parser'
+    - '@vscode/deviceid'
+    - '@vscode/gulp-electron'
+    - '@vscode/iconv-lite-umd'
+    - '@vscode/l10n-dev'
+    - '@vscode/policy-watcher'
+    - '@vscode/proxy-agent'
+    - '@vscode/ripgrep'
+    - '@vscode/spdlog'
+    - '@vscode/sqlite3'
+    - '@vscode/sudo-prompt'
+    - '@vscode/telemetry-extractor'
+    - '@vscode/test-cli'
+    - '@vscode/test-electron'
+    - '@vscode/test-web'
+    - '@vscode/v8-heap-parser'
+    - '@vscode/vsce'
+    - '@vscode/vscode-languagedetection'
+    - '@vscode/vscode-perf'
+    - '@vscode/windows-mutex'
+    - '@vscode/windows-process-tree'
+    - '@vscode/windows-registry'
+    - '@xterm/addon-image'
+    - '@xterm/addon-search'
+    - '@xterm/addon-serialize'
+    - '@xterm/addon-unicode11'
+    - '@xterm/addon-webgl'
+    - '@xterm/headless'
+    - '@xterm/xterm'
+    - ansi-colors
+    - asar
+    - async-trait
+    - base64
+    - byline
+    - bytes
+    - cfg-if
+    - chromium-pickle-js
+    - chrono
+    - clap
+    - clap_lex
+    - colors
+    - commander
+    - console
+    - const_format
+    - cookie
+    - copy-webpack-plugin
+    - css-loader
+    - cssnano
+    - debounce
+    - debug
+    - deemon
+    - dialoguer
+    - dirs
+    - electron
+    - electron-osx-sign
+    - esbuild
+    - eslint
+    - eslint-plugin-header
+    - eslint-plugin-jsdoc
+    - eslint-plugin-local
+    - event-stream
+    - extract-zip
+    - fancy-log
+    - file-loader
+    - flate2
+    - futures
+    - gethostname
+    build_and_package_tools:
+    - Cargo manifest
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: patched-vscode/cli/src/bin/code/main.rs,
+    patched-vscode/cli/src/lib.rs, patched-vscode/extensions/markdown-language-features/server/src/server.ts, patched-vscode/extensions/markdown-language-features/src/commands/index.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/sagemaker-code-editor/blob/main/README.md
+  path: README.md
+  blob_sha: c9d2a463461d9cba5a1ea61a5c2c0ecb0e693eaf
+  retrieved: true
+- type: manifest
+  path: patched-vscode/package.json
+  blob_sha: 804d8a602c0c5b6229e3dd8335c47b6cb94675c8
+  retrieved: true
+- type: manifest
+  path: patched-vscode/.devcontainer/Dockerfile
+  blob_sha: 31d67db5fac9f9a65063ab44f060d9f3d8cd079a
+  retrieved: true
+- type: manifest
+  path: patched-vscode/build/package.json
+  blob_sha: 2b89bbc1c99a2d61283f29f42cdd7c8bf94174a3
+  retrieved: true
+- type: manifest
+  path: patched-vscode/cli/Cargo.toml
+  blob_sha: b820ffcc50f3a70d55034a8e35945a3219c5835e
+  retrieved: true
+- type: manifest
+  path: patched-vscode/extensions/package.json
+  blob_sha: 2c83af40936a7606ce16db184da12ea9f096d72b
+  retrieved: true
+- type: manifest
+  path: patched-vscode/remote/package.json
+  blob_sha: b84f5136fb171f9799cdf394cd798079a48b1068
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 62881758
+    JavaScript: 1041177
+    CSS: 905516
+    Rust: 495411
+    HTML: 388081
+    Inno Setup: 310714
+    Scilab: 197909
+    Shell: 98612
+    Batchfile: 18595
+    PowerShell: 13195
+    SCSS: 6732
+    Groovy: 3928
+    Cuda: 3634
+    C++: 2745
+    Makefile: 2307
+    Python: 2171
+    Perl: 1922
+    Ruby: 1703
+    TeX: 1602
+    Objective-C: 1387
+    Objective-C++: 1387
+    Clojure: 1206
+    Handlebars: 1064
+    Less: 1029
+    PHP: 998
+    Dockerfile: 959
+    Julia: 940
+    Jupyter Notebook: 929
+    Visual Basic .NET: 893
+    C#: 864
+    C: 818
+    Raku: 761
+    Pug: 654
+    Go: 652
+    F#: 634
+    Java: 599
+    CoffeeScript: 590
+    R: 362
+    Roff: 351
+    ShaderLab: 330
+    Dart: 324
+    Swift: 284
+    Lua: 252
+    HLSL: 184
+    Hack: 16
+- type: Git tree
+  status: captured
+  sha: 88120c4113c6db3bf7397f956d1975296cc5bc1e
+  truncated: false
+- type: source_file
+  path: patched-vscode/cli/src/bin/code/main.rs
+  blob_sha: b104976b9ab391d7128c5814eb6a61ec93dcc866
+  retrieved: true
+- type: source_file
+  path: patched-vscode/cli/src/lib.rs
+  blob_sha: b2e23cb4d6994ef5dba768ee6647c40e9bd903be
+  retrieved: true
+- type: source_file
+  path: patched-vscode/extensions/markdown-language-features/server/src/server.ts
+  blob_sha: f1df5494f3b7c5030f1f386e6065f8b726da87fc
+  retrieved: true
+- type: source_file
+  path: patched-vscode/extensions/markdown-language-features/src/commands/index.ts
+  blob_sha: e1a4f2b41ffed743d276fbc6f8d2a8490991e896
+  retrieved: true

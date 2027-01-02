@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:25:52+00:00'
+evidence_fingerprint: 3570fe7ce353082aa00dca0a73c514159729a85c5c5f9df0a51c068f73d4ec58
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/repro-collection
+  repository_id: 917789367
+  url: https://github.com/aws/repro-collection
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-14T09:08:19Z'
+  stars: 5
+  readme_url: https://github.com/aws/repro-collection/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 317e0e2b6fb23411e38ceaee6d279fea2208c59b
+  manifest_paths: []
+  source_files_inspected:
+  - common/repromain.sh
+  - repro.sh
+  - repros/repro-mysql-EEVDF-regression/main.sh
+  - repros/repro-mysql-EEVDF-regression/report.py
+  repository_tree:
+    status: captured
+    sha: bb962042d4a9e1608210ff4449b20743a5814511
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A light framework for, and a loose collection of tests, workloads, and repro packages, to aid with community
+    discussions around detecting regressions.
+  why_used: A light framework for, and a loose collection of tests, workloads, and repro packages, to aid with community
+    discussions around detecting regressions.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Go Template
+    - Tcl
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: common/repromain.sh,
+    repro.sh, repros/repro-mysql-EEVDF-regression/main.sh, repros/repro-mysql-EEVDF-regression/report.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/repro-collection/blob/main/README.md
+  path: README.md
+  blob_sha: 317e0e2b6fb23411e38ceaee6d279fea2208c59b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 79699
+    Go Template: 4091
+    Tcl: 1582
+    Python: 1273
+- type: Git tree
+  status: captured
+  sha: bb962042d4a9e1608210ff4449b20743a5814511
+  truncated: false
+- type: source_file
+  path: common/repromain.sh
+  blob_sha: 1a428b8bfa2f7f6acacc0ccafecafa2917b7fd90
+  retrieved: true
+- type: source_file
+  path: repro.sh
+  blob_sha: 5aae479c802d74810cfc54134adc7edb94d07030
+  retrieved: true
+- type: source_file
+  path: repros/repro-mysql-EEVDF-regression/main.sh
+  blob_sha: 57d0dd43316ec246cc84db71089d9d35a9b4baf4
+  retrieved: true
+- type: source_file
+  path: repros/repro-mysql-EEVDF-regression/report.py
+  blob_sha: 5b794d5cdbd33fbb3619ef91f2ed55b5ef21516d
+  retrieved: true

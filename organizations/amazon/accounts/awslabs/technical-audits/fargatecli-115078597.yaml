@@ -1,0 +1,121 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:44:16+00:00'
+evidence_fingerprint: fbf9b43060f8efc9de0b1e8fed4c48c9dd23eb5d53f7ce691a9d364d742657da
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/fargatecli
+  repository_id: 115078597
+  url: https://github.com/awslabs/fargatecli
+  description: CLI for AWS Fargate
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-12-18T21:40:25Z'
+  stars: 891
+  readme_url: https://github.com/awslabs/fargatecli/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d789d18555df66c370c9d9b6bef21b65616f96ee
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - acm/main.go
+  - cloudwatchlogs/main.go
+  - console/main.go
+  - docker/main.go
+  repository_tree:
+    status: captured
+    sha: b415767d22a909aeb497db42856dc30967537dca
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ':exclamation: :exclamation: :exclamation: Please note that this project is no longer actively maintained.
+    A better option for new Fargate deployments on AWS is the AWS Copilot CLI, which is both more featureful, and
+    actively maintained by AWS. :exclamation: :exclamation: :exclamation:'
+  why_used: CLI for AWS Fargate
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/aws/aws-sdk-go
+    - github.com/go-ini/ini
+    - github.com/golang/mock
+    - github.com/hashicorp/golang-lru
+    - github.com/inconshreveable/mousetrap
+    - github.com/kyokomi/emoji
+    - github.com/mattn/go-colorable
+    - github.com/mattn/go-isatty
+    - github.com/mgutz/ansi
+    - github.com/smartystreets/goconvey
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - golang.org/x/crypto
+    - golang.org/x/time
+    - gopkg.in/ini.v1
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: acm/main.go, cloudwatchlogs/main.go,
+    console/main.go, docker/main.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/fargatecli/blob/master/README.md
+  path: README.md
+  blob_sha: d789d18555df66c370c9d9b6bef21b65616f96ee
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: ef7853347d8a3158c473d875a5994b7b0a7dad89
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: e3a9ad57c688d552edf04b7cf367b7090eebbe4e
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 4fcaad898b4c781af947ff85d9309271ddd48381
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 325425
+    Makefile: 1438
+    Dockerfile: 274
+- type: Git tree
+  status: captured
+  sha: b415767d22a909aeb497db42856dc30967537dca
+  truncated: false
+- type: source_file
+  path: acm/main.go
+  blob_sha: 23bf530643aa063c665f3ac2b8306b0b3547fc93
+  retrieved: true
+- type: source_file
+  path: cloudwatchlogs/main.go
+  blob_sha: 7767b925b8f303f0c5077440c465ea3f35deb5df
+  retrieved: true
+- type: source_file
+  path: console/main.go
+  blob_sha: f9264078dc703144e9e421c856b0b19312e55395
+  retrieved: true
+- type: source_file
+  path: docker/main.go
+  blob_sha: 6f6b055f0a2833d68d0df8b8eef97f3af86f8bb8
+  retrieved: true

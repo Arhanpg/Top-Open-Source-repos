@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:40:00+00:00'
+evidence_fingerprint: ee2547aadedd6b589682bd6f09d95b955b9794bceff1c9c8cafe8f3a272872a9
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/emr-notebooks-magics
+  repository_id: 419211122
+  url: https://github.com/awslabs/emr-notebooks-magics
+  description: Jupyter magics for EMR Notebooks.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-30T17:58:22Z'
+  stars: 4
+  readme_url: https://github.com/awslabs/emr-notebooks-magics/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cb6aeb428c6f1312c0ddc9f06ca5b75c4ddf87ea
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - emr_notebooks_magics/__init__.py
+  - emr_notebooks_magics/execute_emr_notebook.py
+  - emr_notebooks_magics/generate_s3_presigned_url.py
+  - emr_notebooks_magics/mount_workspace_dir.py
+  repository_tree:
+    status: captured
+    sha: 84572ad5fcaf9e6a6ec9d88dddc2ea739cfe614c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains iPython magics that can be used in Amazon EMR Notebooks.
+  why_used: Jupyter magics for EMR Notebooks.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: emr_notebooks_magics/__init__.py,
+    emr_notebooks_magics/execute_emr_notebook.py, emr_notebooks_magics/generate_s3_presigned_url.py, emr_notebooks_magics/mount_workspace_dir.py'
+  setup_and_usage:
+  - 'Usage: * %generate_s3_download_url magic generates presigned url for S3 objects so that it can be downloaded
+    from the Jupyter Notebook.'
+  - 'Usage: Refer %generate_s3_download_url? for help.'
+  - 'Usage: * Generate download url for a S3 object specifying full S3 path.'
+  - 'Usage: %generate_s3_download_url s3://my_bucket/path/to/s3/object'
+  - 'Usage: * Generate download url for a file in the Workspace specifying path relative to Workspace root.'
+  - 'Usage: %generate_s3_download_url relative/path/to/workspace/file'
+  - 'Usage: * %mount_workspace_dir magic mounts Workspace files on the EMR cluster instance using FUSE based filesystem.'
+  - 'Usage: Refer %mount_workspace_dir? for help.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/emr-notebooks-magics/blob/main/README.md
+  path: README.md
+  blob_sha: cb6aeb428c6f1312c0ddc9f06ca5b75c4ddf87ea
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 6e1a83e9be088a6a4aa7f37513f91adce03a0ff0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 24320
+- type: Git tree
+  status: captured
+  sha: 84572ad5fcaf9e6a6ec9d88dddc2ea739cfe614c
+  truncated: false
+- type: source_file
+  path: emr_notebooks_magics/__init__.py
+  blob_sha: 79cb2dc0c868806c08f7e33edbb1ac71c33028bb
+  retrieved: true
+- type: source_file
+  path: emr_notebooks_magics/execute_emr_notebook.py
+  blob_sha: 5408171514cfcfe8d3849fbdca993eff7b93922d
+  retrieved: true
+- type: source_file
+  path: emr_notebooks_magics/generate_s3_presigned_url.py
+  blob_sha: 8aa982e173915625809848d94afdc67e41105fd0
+  retrieved: true
+- type: source_file
+  path: emr_notebooks_magics/mount_workspace_dir.py
+  blob_sha: 77b25869cc2e3ccede1869c0e2ed061f2b0a6952
+  retrieved: true

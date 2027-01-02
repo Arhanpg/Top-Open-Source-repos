@@ -1,11 +1,11 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2027-01-01T21:52:39+00:00
+Updated: 2027-01-02T09:51:36+00:00
 
 ## Status counts
 
-- evidence_only: 654
-- insufficient_evidence: 6
+- evidence_only: 678
+- insufficient_evidence: 7
 
 ## Repository dossiers
 
@@ -657,6 +657,31 @@ Updated: 2027-01-01T21:52:39+00:00
 | field-solutions-arch-building-blocks-860042877 | evidence_only | [field-solutions-arch-building-blocks-860042877.md](field-solutions-arch-building-blocks-860042877.md) | [field-solutions-arch-building-blocks-860042877.yaml](field-solutions-arch-building-blocks-860042877.yaml) |
 | filestore-snapshot-scheduler-527922435 | evidence_only | [filestore-snapshot-scheduler-527922435.md](filestore-snapshot-scheduler-527922435.md) | [filestore-snapshot-scheduler-527922435.yaml](filestore-snapshot-scheduler-527922435.yaml) |
 | firebase-android-client-57232745 | evidence_only | [firebase-android-client-57232745.md](firebase-android-client-57232745.md) | [firebase-android-client-57232745.yaml](firebase-android-client-57232745.yaml) |
+| firebase-appengine-backend-57232698 | evidence_only | [firebase-appengine-backend-57232698.md](firebase-appengine-backend-57232698.md) | [firebase-appengine-backend-57232698.yaml](firebase-appengine-backend-57232698.yaml) |
+| firebase-extensions-372812497 | evidence_only | [firebase-extensions-372812497.md](firebase-extensions-372812497.md) | [firebase-extensions-372812497.yaml](firebase-extensions-372812497.yaml) |
+| firebase-ios-samples-69921417 | evidence_only | [firebase-ios-samples-69921417.md](firebase-ios-samples-69921417.md) | [firebase-ios-samples-69921417.yaml](firebase-ios-samples-69921417.yaml) |
+| firestore-ecosystem-1478379295 | evidence_only | [firestore-ecosystem-1478379295.md](firestore-ecosystem-1478379295.md) | [firestore-ecosystem-1478379295.yaml](firestore-ecosystem-1478379295.yaml) |
+| firestore-gorilla-sessions-207298440 | evidence_only | [firestore-gorilla-sessions-207298440.md](firestore-gorilla-sessions-207298440.md) | [firestore-gorilla-sessions-207298440.yaml](firestore-gorilla-sessions-207298440.yaml) |
+| firestore-migration-tooling-450517523 | evidence_only | [firestore-migration-tooling-450517523.md](firestore-migration-tooling-450517523.md) | [firestore-migration-tooling-450517523.yaml](firestore-migration-tooling-450517523.yaml) |
+| firestore-native-plugin-1055658281 | evidence_only | [firestore-native-plugin-1055658281.md](firestore-native-plugin-1055658281.md) | [firestore-native-plugin-1055658281.yaml](firestore-native-plugin-1055658281.yaml) |
+| firestore-securing-with-identity-platform-290129522 | insufficient_evidence | [firestore-securing-with-identity-platform-290129522.md](firestore-securing-with-identity-platform-290129522.md) | [firestore-securing-with-identity-platform-290129522.yaml](firestore-securing-with-identity-platform-290129522.yaml) |
+| flaky-service-266902034 | evidence_only | [flaky-service-266902034.md](flaky-service-266902034.md) | [flaky-service-266902034.yaml](flaky-service-266902034.yaml) |
+| flask-oauth-cors-184651513 | evidence_only | [flask-oauth-cors-184651513.md](flask-oauth-cors-184651513.md) | [flask-oauth-cors-184651513.yaml](flask-oauth-cors-184651513.yaml) |
+| flask-talisman-46087800 | evidence_only | [flask-talisman-46087800.md](flask-talisman-46087800.md) | [flask-talisman-46087800.yaml](flask-talisman-46087800.yaml) |
+| flink-on-k8s-operator-206647724 | evidence_only | [flink-on-k8s-operator-206647724.md](flink-on-k8s-operator-206647724.md) | [flink-on-k8s-operator-206647724.yaml](flink-on-k8s-operator-206647724.yaml) |
+| fluent-plugin-detect-exceptions-74015020 | evidence_only | [fluent-plugin-detect-exceptions-74015020.md](fluent-plugin-detect-exceptions-74015020.md) | [fluent-plugin-detect-exceptions-74015020.yaml](fluent-plugin-detect-exceptions-74015020.yaml) |
+| fluent-plugin-google-cloud-19799990 | evidence_only | [fluent-plugin-google-cloud-19799990.md](fluent-plugin-google-cloud-19799990.md) | [fluent-plugin-google-cloud-19799990.yaml](fluent-plugin-google-cloud-19799990.yaml) |
+| fluent-plugin-iis-94351952 | evidence_only | [fluent-plugin-iis-94351952.md](fluent-plugin-iis-94351952.md) | [fluent-plugin-iis-94351952.yaml](fluent-plugin-iis-94351952.yaml) |
+| fluentbit-bigquery-writeapi-sink-814799707 | evidence_only | [fluentbit-bigquery-writeapi-sink-814799707.md](fluentbit-bigquery-writeapi-sink-814799707.md) | [fluentbit-bigquery-writeapi-sink-814799707.yaml](fluentbit-bigquery-writeapi-sink-814799707.yaml) |
+| fluentd-catch-all-config-20117564 | evidence_only | [fluentd-catch-all-config-20117564.md](fluentd-catch-all-config-20117564.md) | [fluentd-catch-all-config-20117564.yaml](fluentd-catch-all-config-20117564.yaml) |
+| fluentd-docker-139690874 | evidence_only | [fluentd-docker-139690874.md](fluentd-docker-139690874.md) | [fluentd-docker-139690874.yaml](fluentd-docker-139690874.yaml) |
+| foodai-ordering-mobile-sdk-1281767623 | evidence_only | [foodai-ordering-mobile-sdk-1281767623.md](foodai-ordering-mobile-sdk-1281767623.md) | [foodai-ordering-mobile-sdk-1281767623.yaml](foodai-ordering-mobile-sdk-1281767623.yaml) |
+| fraudfinder-531472038 | evidence_only | [fraudfinder-531472038.md](fraudfinder-531472038.md) | [fraudfinder-531472038.yaml](fraudfinder-531472038.yaml) |
+| freshpod-114438309 | evidence_only | [freshpod-114438309.md](freshpod-114438309.md) | [freshpod-114438309.yaml](freshpod-114438309.yaml) |
+| friendly-cicd-helper-732043192 | evidence_only | [friendly-cicd-helper-732043192.md](friendly-cicd-helper-732043192.md) | [friendly-cicd-helper-732043192.yaml](friendly-cicd-helper-732043192.yaml) |
+| fsi-gecx-bundle-1267649481 | evidence_only | [fsi-gecx-bundle-1267649481.md](fsi-gecx-bundle-1267649481.md) | [fsi-gecx-bundle-1267649481.yaml](fsi-gecx-bundle-1267649481.yaml) |
+| functions-framework-203839709 | evidence_only | [functions-framework-203839709.md](functions-framework-203839709.md) | [functions-framework-203839709.yaml](functions-framework-203839709.yaml) |
+| functions-framework-conformance-272780332 | evidence_only | [functions-framework-conformance-272780332.md](functions-framework-conformance-272780332.md) | [functions-framework-conformance-272780332.yaml](functions-framework-conformance-272780332.yaml) |
 | github-557646489 | insufficient_evidence | [github-557646489.md](github-557646489.md) | [github-557646489.yaml](github-557646489.yaml) |
 | iot-icebreaker-61675003 | evidence_only | [iot-icebreaker-61675003.md](iot-icebreaker-61675003.md) | [iot-icebreaker-61675003.yaml](iot-icebreaker-61675003.yaml) |
 | kbatch-219865624 | evidence_only | [kbatch-219865624.md](kbatch-219865624.md) | [kbatch-219865624.yaml](kbatch-219865624.yaml) |

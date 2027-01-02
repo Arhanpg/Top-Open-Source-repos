@@ -1,0 +1,181 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:46:48+00:00'
+evidence_fingerprint: ef93ab3b27ecf61aa9488e04832d8ce76c3099a372c65f31eb68db7c879628ef
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nvkind
+  repository_id: 777970452
+  url: https://github.com/NVIDIA/nvkind
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T18:30:15Z'
+  stars: 213
+  readme_url: https://github.com/NVIDIA/nvkind/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 201f41b7198b3434cc832c70bebb3a6f0bdb75ae
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - deployments/devel/Dockerfile
+  - vendor/sigs.k8s.io/json/Makefile
+  - vendor/github.com/munnerz/goautoneg/Makefile
+  - vendor/github.com/pkg/errors/Makefile
+  source_files_inspected:
+  - cmd/nvkind/main.go
+  - cmd/nvkind/cluster.go
+  - cmd/nvkind/cluster_create.go
+  - cmd/nvkind/cluster_list.go
+  repository_tree:
+    status: captured
+    sha: 3088c60d497a04cc22792cc3fcc9eedcdf3cf20c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo provides a tool called nvkind to create and manage kind clusters with access to GPUs.
+  why_used: This repo provides a tool called nvkind to create and manage kind clusters with access to GPUs.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    - Go Template
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/Masterminds/goutils
+    - github.com/Masterminds/semver/v3
+    - github.com/Masterminds/sprig/v3
+    - github.com/NVIDIA/go-nvml
+    - github.com/cpuguy83/go-md2man/v2
+    - github.com/davecgh/go-spew
+    - github.com/emicklei/go-restful/v3
+    - github.com/go-logr/logr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/gogo/protobuf
+    - github.com/golang/protobuf
+    - github.com/google/gnostic-models
+    - github.com/google/gofuzz
+    - github.com/google/uuid
+    - github.com/huandu/xstrings
+    - github.com/imdario/mergo
+    - github.com/josharian/intern
+    - github.com/json-iterator/go
+    - github.com/mailru/easyjson
+    - github.com/mitchellh/copystructure
+    - github.com/mitchellh/reflectwalk
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/munnerz/goautoneg
+    - github.com/pkg/errors
+    - github.com/russross/blackfriday/v2
+    - github.com/shopspring/decimal
+    - github.com/spf13/cast
+    - github.com/spf13/pflag
+    - github.com/urfave/cli/v2
+    - github.com/xrash/smetrics
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    - google.golang.org/protobuf
+    - gopkg.in/inf.v0
+    - gopkg.in/yaml.v2
+    - gopkg.in/yaml.v3
+    - k8s.io/api
+    - k8s.io/apimachinery
+    - k8s.io/client-go
+    - k8s.io/klog/v2
+    - k8s.io/kube-openapi
+    - k8s.io/utils
+    - sigs.k8s.io/json
+    - sigs.k8s.io/kind
+    - sigs.k8s.io/structured-merge-diff/v4
+    - sigs.k8s.io/yaml
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/nvkind/main.go,
+    cmd/nvkind/cluster.go, cmd/nvkind/cluster_create.go, cmd/nvkind/cluster_list.go'
+  setup_and_usage:
+  - 'Quickstart: Assuming all of the prerequisites have been meet and [setup'
+  - 'Quickstart: steps](#setup) have been followed, the following set of commands can be used to'
+  - 'Quickstart: build nvkind, create a set of GPU enabled clusters with it, and then print'
+  - 'Quickstart: the set of GPUs available on all nodes of a given cluster.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nvkind/blob/main/README.md
+  path: README.md
+  blob_sha: 201f41b7198b3434cc832c70bebb3a6f0bdb75ae
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: e2ebd6e674a83fcdb1f3e9ead1ade08d70fc1e7d
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 1242bcde0e8d1d99bec325f35715bb4a16bd2053
+  retrieved: true
+- type: manifest
+  path: deployments/devel/Dockerfile
+  blob_sha: 5fc7332e6bcac343bdf9b5ab30a415b0555e07b5
+  retrieved: true
+- type: manifest
+  path: vendor/sigs.k8s.io/json/Makefile
+  blob_sha: 07b8bfa857f59df0bac90598470ff088c005158e
+  retrieved: true
+- type: manifest
+  path: vendor/github.com/munnerz/goautoneg/Makefile
+  blob_sha: e33ee17303671cec7644a623648642b4f08dc6bd
+  retrieved: true
+- type: manifest
+  path: vendor/github.com/pkg/errors/Makefile
+  blob_sha: ce9d7cded649a1d1c40da875136344d2130f6bff
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 37777
+    Makefile: 1992
+    Go Template: 1307
+    Shell: 840
+    Dockerfile: 788
+- type: Git tree
+  status: captured
+  sha: 3088c60d497a04cc22792cc3fcc9eedcdf3cf20c
+  truncated: false
+- type: source_file
+  path: cmd/nvkind/main.go
+  blob_sha: c253ede740882556d56b1589fcfa1d0900520c9d
+  retrieved: true
+- type: source_file
+  path: cmd/nvkind/cluster.go
+  blob_sha: a83bf612d41529f417a5335048c6d3cd4a392fe5
+  retrieved: true
+- type: source_file
+  path: cmd/nvkind/cluster_create.go
+  blob_sha: a2394cf55e3ffa71870b42e766a78f2d7fdfab22
+  retrieved: true
+- type: source_file
+  path: cmd/nvkind/cluster_list.go
+  blob_sha: e4bbd9e93a229144cf886fe7f0efe84aced3b568
+  retrieved: true

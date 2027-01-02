@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:25:36+00:00'
+evidence_fingerprint: c27152a45b63631f3e0f904c80d916adbdd815355f8103322641b57fbb62fd60
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/cyanobyte
+  repository_id: 175742133
+  url: https://github.com/google/cyanobyte
+  description: Machine-readable datasheets
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-08-16T00:20:13Z'
+  stars: 82
+  readme_url: https://github.com/google/cyanobyte/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f8a606e95875e1b256bf57c0fd18c7fe9b972e99
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - cyanobyte-spec/__init__.py
+  - cyanobyte-templates/__init__.py
+  - cyanobyte-templates/arduino.cpp
+  - cyanobyte-templates/arduino.h
+  repository_tree:
+    status: captured
+    sha: 6e85442e92a46f3d2f3e9f4e2016f365cf91a7f8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project is an example of how to describe peripherals with an intermediary layer (YAML files) which
+    can be used to generate library files for a peripheral.
+  why_used: Machine-readable datasheets
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C
+    - C++
+    - HTML
+    - JavaScript
+    - TeX
+    - Jinja
+    frameworks_and_libraries: []
+    dependencies:
+    - Jinja2
+    - click
+    - importlib_metadata
+    - importlib_resources
+    - jsonschema
+    - pathlib2
+    - pylint
+    - pyyaml
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cyanobyte-spec/__init__.py,
+    cyanobyte-templates/__init__.py, cyanobyte-templates/arduino.cpp, cyanobyte-templates/arduino.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/cyanobyte/blob/master/README.md
+  path: README.md
+  blob_sha: f8a606e95875e1b256bf57c0fd18c7fe9b972e99
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: a67bc4eefc779bc8ece53ba236d3bef23e8bb173
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 6a100bf2e92cb24a1328c5e420c8f8a7538f07ce
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 2189859
+    C: 186962
+    C++: 174983
+    HTML: 79176
+    JavaScript: 73687
+    TeX: 32485
+    Jinja: 20784
+- type: Git tree
+  status: captured
+  sha: 6e85442e92a46f3d2f3e9f4e2016f365cf91a7f8
+  truncated: false
+- type: source_file
+  path: cyanobyte-spec/__init__.py
+  blob_sha: c39c1138b561f0878b823b69245c6097a83470ce
+  retrieved: true
+- type: source_file
+  path: cyanobyte-templates/__init__.py
+  blob_sha: 434f1d17725afda1f001fb59a8716f6141923858
+  retrieved: true
+- type: source_file
+  path: cyanobyte-templates/arduino.cpp
+  blob_sha: d3a2a98547724c3e2a774f38d31ee645e3848fdf
+  retrieved: true
+- type: source_file
+  path: cyanobyte-templates/arduino.h
+  blob_sha: 67cdf47c7b8037afc0f29a744f2c7bb5e3e34fd6
+  retrieved: true

@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:43:36+00:00'
+evidence_fingerprint: ae788eb1a67a6e68e51b9190131c4cde7fa9ddfc19e7e941906926d3a917ef8c
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nvidia-virtual-packages
+  repository_id: 1075480123
+  url: https://github.com/NVIDIA/nvidia-virtual-packages
+  description: A conda plugin which creates NVIDIA-specific virtual packages
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-11-12T16:33:00Z'
+  stars: 7
+  readme_url: https://github.com/NVIDIA/nvidia-virtual-packages/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1f78403c13c7f7de0e82e58106f10187467ea93c
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - nvidia_virtual_packages/__init__.py
+  - nvidia_virtual_packages/cuda/arch.py
+  repository_tree:
+    status: captured
+    sha: 9218403c30ea82ab476e29a38977701a298cf326
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!NOTE] > Development for this virtual package has moved to the [conda-incubator]( > https://github.com/conda-incubator/nvidia-virtual-packages)
+    organization.'
+  why_used: A conda plugin which creates NVIDIA-specific virtual packages
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - conda
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: nvidia_virtual_packages/__init__.py,
+    nvidia_virtual_packages/cuda/arch.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nvidia-virtual-packages/blob/main/README.md
+  path: README.md
+  blob_sha: 1f78403c13c7f7de0e82e58106f10187467ea93c
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: dc7891872975f6d1291c71d25cdd9c39d072063d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 6178
+    Shell: 374
+- type: Git tree
+  status: captured
+  sha: 9218403c30ea82ab476e29a38977701a298cf326
+  truncated: false
+- type: source_file
+  path: nvidia_virtual_packages/__init__.py
+  blob_sha: d132c31b3586d842680cc855d99bfb5ca4606727
+  retrieved: true
+- type: source_file
+  path: nvidia_virtual_packages/cuda/arch.py
+  blob_sha: c84bb33a814231d3c06e990c38d7d31c53e2b4d2
+  retrieved: true

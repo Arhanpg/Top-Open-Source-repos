@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:40:08+00:00'
+evidence_fingerprint: 6d046ee6807d3fbe2f6c2d97db2fb2427373c75f0165b0e218056b99e245c180
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/aks-baseline
+  repository_id: 278389771
+  url: https://github.com/Azure/aks-baseline
+  description: This is the Azure Kubernetes Service (AKS) Baseline Cluster reference implementation as produced
+    by the Microsoft Azure Architecture Center.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-22T20:57:29Z'
+  stars: 752
+  readme_url: https://github.com/Azure/aks-baseline/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c916f1fb7f79a1b258f7dd26b198fea92da00e21
+  manifest_paths: []
+  source_files_inspected:
+  - saveenv.sh
+  repository_tree:
+    status: captured
+    sha: 263d87efdd19f61f3698cebb1d3187957cf21be6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This reference implementation demonstrates the *recommended starting (baseline) infrastructure architecture*
+    for a general purpose AKS cluster. This implementation and document is meant to guide an interdisciplinary team
+    or multiple distinct teams like networking, security and development through the process of getting this general
+    purpose baseline infrastructure deployed and understanding the components of it.
+  why_used: This is the Azure Kubernetes Service (AKS) Baseline Cluster reference implementation as produced by
+    the Microsoft Azure Architecture Center.
+  core_features:
+  - name: BYO Kubelet Identity
+    description: BYO Kubelet Identity
+    evidence:
+    - README.md#Preview and additional features
+  - name: Planned maintenance window
+    description: Planned maintenance window
+    evidence:
+    - README.md#Preview and additional features
+  - name: BYO CNI (--network-plugin none)
+    description: BYO CNI (--network-plugin none)
+    evidence:
+    - README.md#Preview and additional features
+  - name: Simplified application autoscaling with Kubernetes Event-driven Autoscaling (KEDA) add-on
+    description: Simplified application autoscaling with Kubernetes Event-driven Autoscaling (KEDA) add-on
+    evidence:
+    - README.md#Preview and additional features
+  technology_stack:
+    languages:
+    - Bicep
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: saveenv.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Azure platform: - System and user node pool separation'
+  - 'Azure platform: - AKS-managed Microsoft Entra ID integration'
+  - 'Azure platform: - Microsoft Entra ID-backed Kubernetes RBAC (*local user accounts disabled*)'
+  - 'Azure platform: - Azure Monitor for containers'
+  - 'Azure platform: - Azure virtual networks (hub-spoke)'
+  - 'Azure platform: - Azure Firewall managed egress'
+  - 'Azure platform: - Azure Application Gateway (WAF)'
+  - 'Azure platform: - AKS-managed internal load balancers'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/aks-baseline/blob/main/README.md
+  path: README.md
+  blob_sha: c916f1fb7f79a1b258f7dd26b198fea92da00e21
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Bicep: 183884
+    Shell: 448
+- type: Git tree
+  status: captured
+  sha: 263d87efdd19f61f3698cebb1d3187957cf21be6
+  truncated: false
+- type: source_file
+  path: saveenv.sh
+  blob_sha: 314ce99dbe65ffa93a77adce3748dc715340d0d5
+  retrieved: true

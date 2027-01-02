@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:34:00+00:00'
+evidence_fingerprint: 9d8807c3d5bb60b28ba7445b5991cef218fe9ef605cb12ba4838249321c98d93
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nvidia-persistenced
+  repository_id: 9816453
+  url: https://github.com/NVIDIA/nvidia-persistenced
+  description: NVIDIA driver persistence daemon
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-01T17:13:10Z'
+  stars: 68
+  readme_url: https://github.com/NVIDIA/nvidia-persistenced/blob/main/README
+  readme_path: README
+  readme_sha: 5c4b41b97ce8186f860994ab981527721f5ae32f
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - command_server.c
+  - common-utils/common-utils.c
+  - common-utils/common-utils.h
+  - common-utils/gen-manpage-opts-helper.c
+  repository_tree:
+    status: captured
+    sha: 98359d695dd45c9f283c5312337ff716fd4597a5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ______________________________________________________________________________
+  why_used: NVIDIA driver persistence daemon
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Makefile
+    - Shell
+    - C++
+    - M4
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: command_server.c,
+    common-utils/common-utils.c, common-utils/common-utils.h, common-utils/gen-manpage-opts-helper.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nvidia-persistenced/blob/main/README
+  path: README
+  blob_sha: 5c4b41b97ce8186f860994ab981527721f5ae32f
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 35bd605d5bc906e1d96efd897885f847e839eb64
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 233084
+    Makefile: 33883
+    Shell: 32055
+    C++: 31223
+    M4: 4267
+- type: Git tree
+  status: captured
+  sha: 98359d695dd45c9f283c5312337ff716fd4597a5
+  truncated: false
+- type: source_file
+  path: command_server.c
+  blob_sha: af11d75214f1b7f61011b1b0aeca83f33b377e53
+  retrieved: true
+- type: source_file
+  path: common-utils/common-utils.c
+  blob_sha: 224103f569613b1eb2661f093d145c635a472e6c
+  retrieved: true
+- type: source_file
+  path: common-utils/common-utils.h
+  blob_sha: def13b6b268ad9a4b4c713f2428dcca2b5dc6d73
+  retrieved: true
+- type: source_file
+  path: common-utils/gen-manpage-opts-helper.c
+  blob_sha: 56ba7b34d8542fd1333e4e9c26fcff01ad91c5d3
+  retrieved: true

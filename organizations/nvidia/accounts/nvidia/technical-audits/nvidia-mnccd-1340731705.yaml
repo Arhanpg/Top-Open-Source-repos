@@ -1,0 +1,125 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:27:36+00:00'
+evidence_fingerprint: f18b3b73556e7c10d5cfd8b2fea661589263f48d46f5f32bb0200e46702a41bf
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nvidia-mnccd
+  repository_id: 1340731705
+  url: https://github.com/NVIDIA/nvidia-mnccd
+  description: A usermode daemon responsible for key/iv management across nodes and multi-node discovery.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-07T04:47:40Z'
+  stars: 7
+  readme_url: https://github.com/NVIDIA/nvidia-mnccd/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3e2122f6f92b415e2a2cd51592341aab73308e28
+  manifest_paths:
+  - Cargo.toml
+  source_files_inspected:
+  - src/main.rs
+  - src/crypto.rs
+  - src/grpc_transport_psk.rs
+  - src/grpc_transport_tls.rs
+  repository_tree:
+    status: captured
+    sha: d0a3fedd8d098277edd350b1bcc60762678d98e0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Nvidia Multi-Node Confidential Compute Daemon (nvidia-mnccd) is an open source privileged usermode daemon
+    that is supposed to run either on baremental or inside a confidential VM (CVM). It is responsible for key/IV
+    management across nodes, multi-node discovery, multi-node attestation and ensuring that all the nodes are assigned
+    to the same tenant.
+  why_used: A usermode daemon responsible for key/iv management across nodes and multi-node discovery.
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - bindgen
+    - clap
+    - daemonize
+    - futures
+    - getrandom
+    - hkdf
+    - libc
+    - libloading
+    - local-ip-address
+    - once_cell
+    - openssl
+    - prost
+    - protox
+    - rcgen
+    - serde
+    - sha2
+    - thiserror
+    - tokio
+    - tokio-retry
+    - tokio-rustls
+    - tokio-stream
+    - toml
+    - tonic
+    - tonic-prost
+    - tonic-prost-build
+    - tonic-tls
+    - tracing
+    - tracing-journald
+    - tracing-subscriber
+    - x509-parser
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main.rs, src/crypto.rs,
+    src/grpc_transport_psk.rs, src/grpc_transport_tls.rs'
+  setup_and_usage:
+  - 'Usage summary: /path/to/nvidia-mnccd --help'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nvidia-mnccd/blob/main/README.md
+  path: README.md
+  blob_sha: 3e2122f6f92b415e2a2cd51592341aab73308e28
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: a0be346c2cbabfb46afaf6ce1569c36f9686288a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 331900
+    Shell: 9308
+- type: Git tree
+  status: captured
+  sha: d0a3fedd8d098277edd350b1bcc60762678d98e0
+  truncated: false
+- type: source_file
+  path: src/main.rs
+  blob_sha: 089e400622d65ff90ab7fc4d94968aad1bbd6863
+  retrieved: true
+- type: source_file
+  path: src/crypto.rs
+  blob_sha: 021e17db44afa913cbee489169dd0f1aa754fea1
+  retrieved: true
+- type: source_file
+  path: src/grpc_transport_psk.rs
+  blob_sha: 98238efe016612ea53715e6b4327fc7eacd30e75
+  retrieved: true
+- type: source_file
+  path: src/grpc_transport_tls.rs
+  blob_sha: 8d18e485dbc88ebca0960e6e6b949e2a523f4b02
+  retrieved: true

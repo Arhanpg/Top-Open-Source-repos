@@ -1,0 +1,129 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:48:40+00:00'
+evidence_fingerprint: 9e523d916f97a21a2b6313607496d422814d044a6bffecf23604dfb1d568f5be
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/aks-deployer
+  repository_id: 421525265
+  url: https://github.com/Azure/aks-deployer
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-09-18T21:23:30Z'
+  stars: 1
+  readme_url: https://github.com/Azure/aks-deployer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: aa34f3bcb509955ed08ed53fe8e4593fdd1a83fa
+  manifest_paths:
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - cmd/operator/main.go
+  - cmd/syncer/main.go
+  - pkg/api/v1/aksapp_types.go
+  - pkg/api/v1/groupversion_info.go
+  repository_tree:
+    status: captured
+    sha: a0d70878b1eee8f78214c9aa01cf3d06dd9baf1d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AKS Deployer can be used to help deploying applications to AKS managed clusters. It defines a custom
+    resource for app definition. A syncer can be used to continuously monitor a blob storage for yaml files that
+    contain all the applications that are needed in a cluster. Whenever those yaml files change, the deployer will
+    keep reconciling the state of the cluster to match those definition. It also contains code to help managing
+    secrets or managed identity using Azure Key Vault.
+  why_used: AKS Deployer can be used to help deploying applications to AKS managed clusters. It defines a custom
+    resource for app definition. A syncer can be used to continuously monitor a blob storage for yaml files that
+    contain all the applications that are needed in a cluster. Whenever those yaml files change, the deployer will
+    keep reconciling the state of the cluster to match those definition. It also contains code to help managing
+    secrets or managed identity using Azure Key Vault.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/Azure/azure-sdk-for-go
+    - github.com/Azure/go-autorest/autorest
+    - github.com/Azure/go-autorest/autorest/adal
+    - github.com/Azure/go-autorest/autorest/azure/auth
+    - github.com/Azure/go-autorest/autorest/to
+    - github.com/Azure/go-autorest/autorest/validation
+    - github.com/gofrs/uuid
+    - github.com/golang/mock
+    - github.com/gorilla/mux
+    - github.com/onsi/ginkgo
+    - github.com/onsi/gomega
+    - github.com/pkg/errors
+    - github.com/prometheus/client_golang
+    - github.com/satori/go.uuid
+    - github.com/sirupsen/logrus
+    - github.com/stretchr/testify
+    - go.opencensus.io
+    - golang.org/x/oauth2
+    - golang.org/x/time
+    - google.golang.org/grpc
+    - k8s.io/api
+    - k8s.io/apimachinery
+    - k8s.io/client-go
+    - k8s.io/klog
+    - sigs.k8s.io/controller-runtime
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/operator/main.go,
+    cmd/syncer/main.go, pkg/api/v1/aksapp_types.go, pkg/api/v1/groupversion_info.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/aks-deployer/blob/main/README.md
+  path: README.md
+  blob_sha: aa34f3bcb509955ed08ed53fe8e4593fdd1a83fa
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: dc4ae5fe88946a8dd55a97bf8123420dedac2781
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 16634468f43a4bfc41c3359dc0a4f71fdcd38425
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 830712
+    Makefile: 796
+- type: Git tree
+  status: captured
+  sha: a0d70878b1eee8f78214c9aa01cf3d06dd9baf1d
+  truncated: false
+- type: source_file
+  path: cmd/operator/main.go
+  blob_sha: 26f1aa2cb3946e90e6416670c1999f080c827cc9
+  retrieved: true
+- type: source_file
+  path: cmd/syncer/main.go
+  blob_sha: 36abc26d7f837790943d37220d4e0da6755b0cf9
+  retrieved: true
+- type: source_file
+  path: pkg/api/v1/aksapp_types.go
+  blob_sha: 74b70a9924f71776e29e18ec8230c27ce4f77a05
+  retrieved: true
+- type: source_file
+  path: pkg/api/v1/groupversion_info.go
+  blob_sha: d3817d7030fc86456fca2422b31cb701ab8207a1
+  retrieved: true

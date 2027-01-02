@@ -1,0 +1,71 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:34:55+00:00'
+evidence_fingerprint: 9f77a9099cde3b22a79efb450889431cace306982d5ffa7b8b00c749a6540d58
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/CQD-BM-to-eCDN-subnet-mapping
+  repository_id: 688472997
+  url: https://github.com/microsoft/CQD-BM-to-eCDN-subnet-mapping
+  description: Script that will convert Microsoft CQD building mapping to a Microsoft eCDN management console supported
+    subnet mapping format.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-09T19:52:01Z'
+  stars: 1
+  readme_url: https://github.com/microsoft/CQD-BM-to-eCDN-subnet-mapping/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e4f2bcc1d736c0dca926bf89c98dc59d5c6e73b7
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 150fa57f7ec042feccea1a94f0c2855c668e0569
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Use this script to convert a Microsoft CQD building mapping exported file (TSV, CSV, etc.) to a Microsoft
+    eCDN management console supported subnet mapping format.
+  why_used: Script that will convert Microsoft CQD building mapping to a Microsoft eCDN management console supported
+    subnet mapping format.
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Usage: .\Convert-BuildingMappingToEcdnSubnetMapping.ps1 .\cqd_file-original.tsv -CountryCodesMapping (.\country_codes.ps1)
+    -OutFilePath .\subnet-mapping.csv'
+  - 'Usage: Where cqd_file-original.tsv is your exported building mapping file, and subnet-mapping.csv is the Microsoft
+    eCDN compatible subnet mapping file.'
+  - 'Usage: The source BM file is read only. Omitting -OutFilePath returns objects to the PowerShell pipeline instead
+    of writing a CSV file. Use a different output path from the source file.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/CQD-BM-to-eCDN-subnet-mapping/blob/main/README.md
+  path: README.md
+  blob_sha: e4f2bcc1d736c0dca926bf89c98dc59d5c6e73b7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 19253
+- type: Git tree
+  status: captured
+  sha: 150fa57f7ec042feccea1a94f0c2855c668e0569
+  truncated: false

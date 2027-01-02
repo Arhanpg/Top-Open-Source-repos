@@ -1,0 +1,142 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:43:12+00:00'
+evidence_fingerprint: 00b61842c2f38b84f7ce2b26550d5b618deb8270389fb4b615d23cbff4080901
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/extending-the-context-length-of-open-source-llms
+  repository_id: 671262560
+  url: https://github.com/awslabs/extending-the-context-length-of-open-source-llms
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-06-26T03:20:13Z'
+  stars: 56
+  readme_url: https://github.com/awslabs/extending-the-context-length-of-open-source-llms/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3268fde45a4995ee3323d7c8ea4ec9b516670d6f
+  manifest_paths:
+  - falconlite2/Dockerfile
+  - falconlite/custom-tgi-ecr/Dockerfile
+  - falconlite/script/Dockerfile
+  - long-llava-qwen2-7b/local_demo/requirements.txt
+  - megabeam-mistral-7b/va/requirements.txt
+  - MistralLite/tgi-custom/Dockerfile
+  source_files_inspected:
+  - falconlite/custom-tgi-ecr/build.sh
+  - falconlite/custom-tgi-ecr/layers.py
+  - falconlite/custom-tgi-ecr/sagemaker-entrypoint.sh
+  - falconlite/script/docker_build.sh
+  repository_tree:
+    status: captured
+    sha: bd8e919ac54e2cb399865c092d73b05e69f1cd94
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains sample code to make it easier to extend the context length of the Falcon 40B
+    model. Please read the blog post for further instructions.
+  why_used: This repository contains sample code to make it easier to extend the context length of the Falcon 40B
+    model. Please read the blog post for further instructions.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Cuda
+    - Shell
+    - Dockerfile
+    - C++
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - bitsandbytes
+    - chainlit
+    - decord
+    - fastapi
+    - gradio
+    - huggingface_hub
+    - loguru
+    - openai
+    - pydub
+    - torch
+    - torchaudio
+    - transformers
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: falconlite/custom-tgi-ecr/build.sh,
+    falconlite/custom-tgi-ecr/layers.py, falconlite/custom-tgi-ecr/sagemaker-entrypoint.sh, falconlite/script/docker_build.sh'
+  setup_and_usage:
+  - 'Getting Started: See the medium blog post:'
+  - 'Getting Started: https://medium.com/@chenwuperth/extend-the-context-length-of-falcon40b-to-10k-85d81d32146f'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/extending-the-context-length-of-open-source-llms/blob/main/README.md
+  path: README.md
+  blob_sha: 3268fde45a4995ee3323d7c8ea4ec9b516670d6f
+  retrieved: true
+- type: manifest
+  path: falconlite2/Dockerfile
+  blob_sha: b6ec4c282449e50b4100f06a8abafdd76b807d41
+  retrieved: true
+- type: manifest
+  path: falconlite/custom-tgi-ecr/Dockerfile
+  blob_sha: 355997417bd5e6fd7a319c62af2b870ccda7fead
+  retrieved: true
+- type: manifest
+  path: falconlite/script/Dockerfile
+  blob_sha: b05e5d524d0cd72c1eaff838d3bc520c94659534
+  retrieved: true
+- type: manifest
+  path: long-llava-qwen2-7b/local_demo/requirements.txt
+  blob_sha: a01194bb6a6207926a4b2d63d63be0ef9daf4346
+  retrieved: true
+- type: manifest
+  path: megabeam-mistral-7b/va/requirements.txt
+  blob_sha: b83a900c8ed8bf5e1e1b079f6240982304294c23
+  retrieved: true
+- type: manifest
+  path: MistralLite/tgi-custom/Dockerfile
+  blob_sha: 491dc43b08c32389626109a80b9fa271b0470fcf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 163255
+    Jupyter Notebook: 118030
+    Cuda: 64388
+    Shell: 9977
+    Dockerfile: 6815
+    C++: 249
+- type: Git tree
+  status: captured
+  sha: bd8e919ac54e2cb399865c092d73b05e69f1cd94
+  truncated: false
+- type: source_file
+  path: falconlite/custom-tgi-ecr/build.sh
+  blob_sha: ee083b2d92b17bb8398b04540308a2b9cbc0c82d
+  retrieved: true
+- type: source_file
+  path: falconlite/custom-tgi-ecr/layers.py
+  blob_sha: 355130e41e6d1742bafea34273b9941793f8fb3c
+  retrieved: true
+- type: source_file
+  path: falconlite/custom-tgi-ecr/sagemaker-entrypoint.sh
+  blob_sha: 3a4857d1a7e6f498ac0c105c948e57a833baa234
+  retrieved: true
+- type: source_file
+  path: falconlite/script/docker_build.sh
+  blob_sha: d08111716a8e7892afbb8b9c5579065a452e14d8
+  retrieved: true

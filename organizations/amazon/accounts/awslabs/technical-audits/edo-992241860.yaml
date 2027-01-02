@@ -1,0 +1,204 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:30:24+00:00'
+evidence_fingerprint: 2aa25e4242d8b77135c71af35a3efde3ac445604d682db35c453f98aede9ca31
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/edo
+  repository_id: 992241860
+  url: https://github.com/awslabs/edo
+  description: A next-generation build tool with flexible environment control and reproducible builds.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T21:28:12Z'
+  stars: 9
+  readme_url: https://github.com/awslabs/edo/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 75e19e50ee4cf14e08ec033b58f57b28364c651c
+  manifest_paths:
+  - Cargo.toml
+  - crates/cli/Cargo.toml
+  - crates/core/Cargo.toml
+  - crates/edo/Cargo.toml
+  - crates/cli/tests/net_fixtures/go_src/go.mod
+  - crates/cli/tests/net_fixtures/rust_src/Cargo.toml
+  source_files_inspected:
+  - crates/cli/src/cmd/mod.rs
+  - crates/cli/src/main.rs
+  - crates/core/src/environment/mod.rs
+  - crates/core/src/lib.rs
+  repository_tree:
+    status: captured
+    sha: 075dec36a777dbc850d4c933a0a9feaa6c329829
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A next-generation build tool with flexible environment control and reproducible builds.
+  why_used: A next-generation build tool with flexible environment control and reproducible builds.
+  core_features:
+  - name: '**Flexible Build Environments**: Choose between local system, Docker containers, or custom environments'
+    description: '**Flexible Build Environments**: Choose between local system, Docker containers, or custom environments'
+    evidence:
+    - README.md#Features
+  - name: '**Powerful Caching**: Multi-level caching with content-addressed storage'
+    description: '**Powerful Caching**: Multi-level caching with content-addressed storage'
+    evidence:
+    - README.md#Features
+  - name: '**Dependency Resolution**: Sophisticated dependency management with version constraint satisfaction'
+    description: '**Dependency Resolution**: Sophisticated dependency management with version constraint satisfaction'
+    evidence:
+    - README.md#Features
+  - name: '**Parallel Execution**: Optimized parallel build execution based on dependency graph'
+    description: '**Parallel Execution**: Optimized parallel build execution based on dependency graph'
+    evidence:
+    - README.md#Features
+  - name: '**Declarative TOML Configuration**: Simple, deterministic project manifests (edo.toml) with a schema-version
+      envelope for forward compatibility'
+    description: '**Declarative TOML Configuration**: Simple, deterministic project manifests (edo.toml) with a
+      schema-version envelope for forward compatibility'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Rust
+    - Go
+    - C
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - aho-corasick
+    - arc-handle
+    - assert_cmd
+    - async-compression
+    - async-recursion
+    - async-trait
+    - async_zip
+    - aws-config
+    - aws-sdk-s3
+    - base16
+    - base64
+    - bimap
+    - blake3
+    - bon
+    - clap
+    - daggy
+    - dashmap
+    - dialoguer
+    - duct
+    - edo
+    - edo-core
+    - flume
+    - futures
+    - golang.org/x/text
+    - handlebars
+    - home
+    - indexmap
+    - indicatif
+    - jiff
+    - merkle_hash
+    - mockall
+    - names
+    - nutype
+    - ocilot
+    - os_pipe
+    - owo-colors
+    - parking_lot
+    - predicates
+    - regex
+    - reqwest
+    - resolvo
+    - rsc.io/sampler
+    - rustix
+    - semver
+    - serde
+    - serde_json
+    - serial_test
+    - sha2
+    - snafu
+    - tar
+    - tempfile
+    - tokio
+    - tokio-util
+    - toml
+    - tracing
+    - tracing-appender
+    - tracing-subscriber
+    - url
+    - uuid
+    - which
+    - zeroize
+    build_and_package_tools:
+    - Cargo manifest
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: crates/cli/src/cmd/mod.rs,
+    crates/cli/src/main.rs, crates/core/src/environment/mod.rs, crates/core/src/lib.rs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/edo/blob/main/README.md
+  path: README.md
+  blob_sha: 75e19e50ee4cf14e08ec033b58f57b28364c651c
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: db6a6d3b22c43636e3df610cb7b33dbb0a76e633
+  retrieved: true
+- type: manifest
+  path: crates/cli/Cargo.toml
+  blob_sha: ce8e9b580a25228c37d8edc0b5948dbaff629316
+  retrieved: true
+- type: manifest
+  path: crates/core/Cargo.toml
+  blob_sha: d027bac364245f95d3f65b30ad95169c4a93880c
+  retrieved: true
+- type: manifest
+  path: crates/edo/Cargo.toml
+  blob_sha: 7df2dc7436a7ee3235249e9ef60e932208037cec
+  retrieved: true
+- type: manifest
+  path: crates/cli/tests/net_fixtures/go_src/go.mod
+  blob_sha: 28f2b2ecc22eeec01b32a499f05ef0783dabb88b
+  retrieved: true
+- type: manifest
+  path: crates/cli/tests/net_fixtures/rust_src/Cargo.toml
+  blob_sha: 99ad2db605e148c8b225f04c61158de903d9c8bd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 936775
+    Go: 94
+    C: 78
+    Shell: 78
+- type: Git tree
+  status: captured
+  sha: 075dec36a777dbc850d4c933a0a9feaa6c329829
+  truncated: false
+- type: source_file
+  path: crates/cli/src/cmd/mod.rs
+  blob_sha: 9f53d496834602c90f163172829768d0faf610e8
+  retrieved: true
+- type: source_file
+  path: crates/cli/src/main.rs
+  blob_sha: ffb74ed7f20eebd7dfbcab3a03c25280f0de4fd0
+  retrieved: true
+- type: source_file
+  path: crates/core/src/environment/mod.rs
+  blob_sha: 9c272f9601497b0079ddc0b5aa816e433f1172fa
+  retrieved: true
+- type: source_file
+  path: crates/core/src/lib.rs
+  blob_sha: b967f02a351573b86b802703bf46910a71a289eb
+  retrieved: true

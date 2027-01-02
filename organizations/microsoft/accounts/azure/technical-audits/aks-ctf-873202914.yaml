@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:46:32+00:00'
+evidence_fingerprint: 95e06b41c119d1986c8cefa0e6362fd25900bc5fa9a6901f7d09e39762bd8173
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/aks-ctf
+  repository_id: 873202914
+  url: https://github.com/Azure/aks-ctf
+  description: 'Attacking and Defending AKS: A Guided Tour'
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-22T14:31:02Z'
+  stars: 10
+  readme_url: https://github.com/Azure/aks-ctf/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 951623600016e48cbe44acec5d33042d74c7653c
+  manifest_paths:
+  - workshop/insecure-app/Dockerfile
+  - workshop/insecure-app/requirements.txt
+  - workshop/scenario_1/Dockerfile
+  source_files_inspected:
+  - workshop/insecure-app/app.py
+  - workshop/scenario_1/attack-1-helper.sh
+  - workshop/scenario_2/attack-2-helper.sh
+  - workshop/scenario_3/inject-image.sh
+  repository_tree:
+    status: captured
+    sha: 7dcaed9ba0f5e61f5340d84fa3606d2e22db2815
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Visit https://azure.github.io/aks-ctf/
+  why_used: 'Attacking and Defending AKS: A Guided Tour'
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Bicep
+    - Python
+    - Dockerfile
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask-BasicAuth
+    - cryptography
+    - flask
+    - requests
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: workshop/insecure-app/app.py,
+    workshop/scenario_1/attack-1-helper.sh, workshop/scenario_2/attack-2-helper.sh, workshop/scenario_3/inject-image.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/aks-ctf/blob/main/README.md
+  path: README.md
+  blob_sha: 951623600016e48cbe44acec5d33042d74c7653c
+  retrieved: true
+- type: manifest
+  path: workshop/insecure-app/Dockerfile
+  blob_sha: 929428ad495b0b361f7ca93929d978518c07b77c
+  retrieved: true
+- type: manifest
+  path: workshop/insecure-app/requirements.txt
+  blob_sha: bf9cdbb582a02190079f0930e33d80d05cc5c131
+  retrieved: true
+- type: manifest
+  path: workshop/scenario_1/Dockerfile
+  blob_sha: 8e98201e6fce6eeb72de84579762f1a05bfffae2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 16066
+    Bicep: 5518
+    Python: 3284
+    Dockerfile: 879
+    HTML: 339
+- type: Git tree
+  status: captured
+  sha: 7dcaed9ba0f5e61f5340d84fa3606d2e22db2815
+  truncated: false
+- type: source_file
+  path: workshop/insecure-app/app.py
+  blob_sha: 02d7013815a72fc01e5ea2eaeffd104ebb990c2d
+  retrieved: true
+- type: source_file
+  path: workshop/scenario_1/attack-1-helper.sh
+  blob_sha: b254edde8e44c3c89982323dbfada47b85eede39
+  retrieved: true
+- type: source_file
+  path: workshop/scenario_2/attack-2-helper.sh
+  blob_sha: a20a7445fff95eec9654d668870f49760b5829bb
+  retrieved: true
+- type: source_file
+  path: workshop/scenario_3/inject-image.sh
+  blob_sha: cfb5ae2aac22ed5e913629a1abcf0d08ffbcbea5
+  retrieved: true

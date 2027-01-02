@@ -1,0 +1,146 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:31:36+00:00'
+evidence_fingerprint: bbf63a9b0a448ec940701dbf65b2fd9cfce88143db598c5fa1b5ac525771b315
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/aistudio-copilot-sample
+  repository_id: 697926774
+  url: https://github.com/Azure/aistudio-copilot-sample
+  description: Sample quickstart repo for getting started building an enterprise chat copilot in Azure AI Studio
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-21T19:21:24Z'
+  stars: 318
+  readme_url: https://github.com/Azure/aistudio-copilot-sample/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6a042a88ddea3c145a9fa986bb1b47330fedcd48
+  manifest_paths:
+  - requirements.txt
+  - .devcontainer/Dockerfile
+  - src/copilot_aisdk/requirements.txt
+  - src/copilot_langchain/requirements.txt
+  - src/copilot_promptflow/requirements.txt
+  source_files_inspected:
+  - src/api.py
+  - src/copilot_aisdk/chat.py
+  - src/copilot_langchain/chat.py
+  - src/copilot_langchain/utils.py
+  repository_tree:
+    status: captured
+    sha: 8bb0bdc159baf0d5864b44ea49f5a6cc4a0e4329
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Features used in this repository are in preview. Preview versions are provided without a service level
+    agreement, and they are not recommended for production workloads. Certain features might not be supported or
+    might have constrained capabilities. For more information, see Supplemental Terms of Use for Microsoft Azure
+    Previews.**'
+  why_used: Sample quickstart repo for getting started building an enterprise chat copilot in Azure AI Studio
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jinja
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - RUN
+    - azure-ai-generative
+    - azure-cosmos
+    - azure-identity
+    - azure-search-documents
+    - azure_ai_resources
+    - azureml-inference-server-http
+    - azureml-mlflow
+    - ipykernel
+    - jinja2
+    - keyring
+    - keyrings.alt
+    - langchain
+    - langchain-openai
+    - openai
+    - promptflow
+    - promptflow-tools
+    - pydantic
+    - pytest
+    - rtoml
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/api.py, src/copilot_aisdk/chat.py,
+    src/copilot_langchain/chat.py, src/copilot_langchain/utils.py'
+  setup_and_usage:
+  - 'Getting Started: This repository contains a copilot getting started sample that can be used with the the Azure
+    AI Studio preview.'
+  - 'Getting Started: The sample walks through creating a copilot enterprise chat API that uses custom Python code
+    to ground the copilot responses in your company data and APIs. The sample is meant to provide a starting point
+    that you can further customize to add additional intelligence or capabilities. Following the below steps in
+    the README, you will be able to: set u'
+  - 'Getting Started: NOTE: We do not guarantee the quality of responses produced by this sample copilot or its
+    suitability for use in your scenario, and responses will vary as development of this sample is ongoing. You
+    must perform your own validation the outputs of the copilot and its suitability for use within your company.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/aistudio-copilot-sample/blob/main/README.md
+  path: README.md
+  blob_sha: 6a042a88ddea3c145a9fa986bb1b47330fedcd48
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 8cf4fe8741fd953e6d575179f0d80b58e52c313a
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: a3e3a3174c921b07acace01e60d2e4c61cbae1ce
+  retrieved: true
+- type: manifest
+  path: src/copilot_aisdk/requirements.txt
+  blob_sha: a6c41e292df3a28812d0677d056084d3f0f6e7ca
+  retrieved: true
+- type: manifest
+  path: src/copilot_langchain/requirements.txt
+  blob_sha: af615cf5e2dbb37cf6abc7adcee412dca7d3c671
+  retrieved: true
+- type: manifest
+  path: src/copilot_promptflow/requirements.txt
+  blob_sha: 91a79eaa77add7464ed0d4bbcccf58b6c634ab1d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 68385
+    Jinja: 2880
+    Dockerfile: 850
+- type: Git tree
+  status: captured
+  sha: 8bb0bdc159baf0d5864b44ea49f5a6cc4a0e4329
+  truncated: false
+- type: source_file
+  path: src/api.py
+  blob_sha: 04d603eea2549c40b5546529157d1ee74e633ac5
+  retrieved: true
+- type: source_file
+  path: src/copilot_aisdk/chat.py
+  blob_sha: cfa0143a48bc5a39234abf4e276d0bfe9546a452
+  retrieved: true
+- type: source_file
+  path: src/copilot_langchain/chat.py
+  blob_sha: 9ac74bb03b81f091c98605439f89818290e2a6de
+  retrieved: true
+- type: source_file
+  path: src/copilot_langchain/utils.py
+  blob_sha: 2e0034092614f5cfa7707e56c93d08fb398e6004
+  retrieved: true

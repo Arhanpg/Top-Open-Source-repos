@@ -1,0 +1,187 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:48:08+00:00'
+evidence_fingerprint: 3b4d1e0a6fb8d0cdfad75629b9713b2dd1cc876d0553de390b55d86bf6dd1d07
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/fsi-gecx-bundle
+  repository_id: 1267649481
+  url: https://github.com/GoogleCloudPlatform/fsi-gecx-bundle
+  description: This digital banking demo showcases a flexible, secure, and AI-driven platform designed to modernize
+    the banking experience.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-26T19:12:16Z'
+  stars: 5
+  readme_url: https://github.com/GoogleCloudPlatform/fsi-gecx-bundle/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b880ddb781ef2af5ba56bb1cc80878e2963df831
+  manifest_paths:
+  - Makefile
+  - banking-service/Dockerfile
+  - banking-service/pyproject.toml
+  - banking-ui/Dockerfile
+  - banking-ui/package.json
+  - blocking-function/package.json
+  source_files_inspected:
+  - banking-service/main.py
+  - blocking-function/index.js
+  - banking-ui/src/AppRoutes.jsx
+  - banking-ui/src/components/AccountOpeningModal.jsx
+  repository_tree:
+    status: captured
+    sha: e88b987bf2b268ca91756b2dbf3616bf89f75b81
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository is a collection of resources for the Financial Services Industry (FSI) GECX Bundle.
+  why_used: This digital banking demo showcases a flexible, secure, and AI-driven platform designed to modernize
+    the banking experience.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - JavaScript
+    - HCL
+    - Shell
+    - Makefile
+    - Java
+    - HTML
+    - Dockerfile
+    - CSS
+    - Mako
+    frameworks_and_libraries: []
+    dependencies:
+    - '@eslint/js'
+    - '@microsoft/fetch-event-source'
+    - '@tailwindcss/vite'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@vitejs/plugin-react'
+    - alembic
+    - axios
+    - cachetools
+    - cryptography
+    - eslint
+    - eslint-plugin-react-hooks
+    - eslint-plugin-react-refresh
+    - fastapi
+    - fastmcp
+    - firebase-admin
+    - gcip-cloud-functions
+    - globals
+    - google-adk
+    - google-cloud-bigquery
+    - google-cloud-dataplex
+    - google-cloud-discoveryengine
+    - google-cloud-documentai
+    - google-cloud-kms
+    - google-cloud-monitoring
+    - google-cloud-pubsub
+    - google-cloud-secret-manager
+    - google-cloud-storage
+    - greenlet
+    - httpx
+    - jeepney
+    - joserfc
+    - js-yaml
+    - livekit
+    - livekit-api
+    - livekit-client
+    - lucide-react
+    - psycopg2-binary
+    - python-dotenv
+    - python-multipart
+    - react
+    - react-dom
+    - react-joyride
+    - react-markdown
+    - react-router-dom
+    - redis
+    - secretstorage
+    - sqlalchemy
+    - tailwindcss
+    - uvicorn
+    - vite
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: banking-service/main.py,
+    blocking-function/index.js, banking-ui/src/AppRoutes.jsx, banking-ui/src/components/AccountOpeningModal.jsx'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/fsi-gecx-bundle/blob/main/README.md
+  path: README.md
+  blob_sha: b880ddb781ef2af5ba56bb1cc80878e2963df831
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 2e17a942904ef7ba298cee791fa7f6aac19b4d04
+  retrieved: true
+- type: manifest
+  path: banking-service/Dockerfile
+  blob_sha: 4d65487d4847516e57e22af24bc2ce8c7ad91f91
+  retrieved: true
+- type: manifest
+  path: banking-service/pyproject.toml
+  blob_sha: 6c7261560d08e68512e95344e6ddcec419637db7
+  retrieved: true
+- type: manifest
+  path: banking-ui/Dockerfile
+  blob_sha: 813e829f133211ca3579cab498521cc41655a0e7
+  retrieved: true
+- type: manifest
+  path: banking-ui/package.json
+  blob_sha: 8877a833a9aea852ee286fbb91f3ed8a5b6a33e7
+  retrieved: true
+- type: manifest
+  path: blocking-function/package.json
+  blob_sha: 605b78129f80a36252262255fdb311ea4fb7e8bc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 4015856
+    JavaScript: 1486228
+    HCL: 294394
+    Shell: 101143
+    Makefile: 32479
+    Java: 29086
+    HTML: 13852
+    Dockerfile: 7940
+    CSS: 4796
+    Mako: 1280
+- type: Git tree
+  status: captured
+  sha: e88b987bf2b268ca91756b2dbf3616bf89f75b81
+  truncated: false
+- type: source_file
+  path: banking-service/main.py
+  blob_sha: 78f26a1e0aeb160ee35ee162eeabd0082239e0b9
+  retrieved: true
+- type: source_file
+  path: blocking-function/index.js
+  blob_sha: 3b1a9c17bdeb6b54201bc87e2402b89775b9f5c2
+  retrieved: true
+- type: source_file
+  path: banking-ui/src/AppRoutes.jsx
+  blob_sha: 968392194698a82891f8877f80b8d5c9ad0caf28
+  retrieved: true
+- type: source_file
+  path: banking-ui/src/components/AccountOpeningModal.jsx
+  blob_sha: 8d0634c565134ae5641108d81ca26ddfff60cced
+  retrieved: true

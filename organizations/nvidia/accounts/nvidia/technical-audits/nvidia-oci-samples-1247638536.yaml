@@ -1,0 +1,152 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:31:52+00:00'
+evidence_fingerprint: eb3d6025222d8d61b34cc32872e0ce04ce3341e019992d2234babec4afa900dc
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nvidia-oci-samples
+  repository_id: 1247638536
+  url: https://github.com/NVIDIA/nvidia-oci-samples
+  description: NVIDIA GPU Accelerated Application Samples in Oracle Cloud Infrastructure (OCI)
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-09T19:13:13Z'
+  stars: 3
+  readme_url: https://github.com/NVIDIA/nvidia-oci-samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c54fba4ee8ffb2ea9d6ac7c7ff8d6851d01fefdb
+  manifest_paths:
+  - agentic/generative-ai/nemo-relay-advisor/requirements.txt
+  - inference/compute/flux-1-benchmarking/Makefile
+  - industry-solutions/compute/nemotron/agentic-multimodal-expense-intelligence/package.json
+  - inference/compute/model-optimizer/flux-1-quantization/Makefile
+  - inference/dgx-spark/vllm/nemotron-lightning-endpoint/requirements.txt
+  - inference/oke/vllm/nemotron-lightning-endpoint/requirements.txt
+  source_files_inspected:
+  - industry-solutions/compute/nemotron/agentic-multimodal-expense-intelligence/server/index.ts
+  - industry-solutions/compute/nemotron/agentic-multimodal-expense-intelligence/public/app.js
+  - industry-solutions/compute/nemotron/agentic-multimodal-expense-intelligence/server/audit.ts
+  - industry-solutions/compute/nemotron/agentic-multimodal-expense-intelligence/server/csvExport.ts
+  repository_tree:
+    status: captured
+    sha: 7fe4713eb2f54bf720bc2d441bb2e50abeaad187
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Table Of Contents**'
+  why_used: NVIDIA GPU Accelerated Application Samples in Oracle Cloud Infrastructure (OCI)
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - Shell
+    - HCL
+    - Jupyter Notebook
+    - JavaScript
+    - HTML
+    - CSS
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - datasets
+    - huggingface_hub
+    - ipykernel
+    - ipywidgets
+    - jupyterlab
+    - langchain
+    - langchain-oci
+    - matplotlib
+    - nemo-relay
+    - openai
+    - requests
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: industry-solutions/compute/nemotron/agentic-multimodal-expense-intelligence/server/index.ts,
+    industry-solutions/compute/nemotron/agentic-multimodal-expense-intelligence/public/app.js, industry-solutions/compute/nemotron/agentic-multimodal-expense-intelligence/server/audit.ts,
+    industry-solutions/compute/nemotron/agentic-multimodal-expense-intelligence/server/csvExport.ts'
+  setup_and_usage:
+  - 'Quickstart: 1. Clone this repository:'
+  - 'Quickstart: git clone https://github.com/NVIDIA/nvidia-oci-samples.git'
+  - 'Quickstart: cd nvidia-oci-samples'
+  - 'Quickstart: 2. Browse the Samples section below and pick the one that matches your use case.'
+  - 'Quickstart: 3. Follow the README inside that sample''s directory for setup and run instructions.'
+  - 'Usage: Each sample directory contains its own README with detailed deployment and usage instructions. In general:'
+  - 'Usage: 1. Provision the required OCI infrastructure (cluster, compute, networking, storage) as described in
+    the sample.'
+  - 'Usage: 2. Deploy the NVIDIA software components.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nvidia-oci-samples/blob/main/README.md
+  path: README.md
+  blob_sha: c54fba4ee8ffb2ea9d6ac7c7ff8d6851d01fefdb
+  retrieved: true
+- type: manifest
+  path: agentic/generative-ai/nemo-relay-advisor/requirements.txt
+  blob_sha: 59cd884b221268579c7932805977feece958f132
+  retrieved: true
+- type: manifest
+  path: inference/compute/flux-1-benchmarking/Makefile
+  blob_sha: 472d5a7f97519fa3f5128368ca174406b0b23aa1
+  retrieved: true
+- type: manifest
+  path: industry-solutions/compute/nemotron/agentic-multimodal-expense-intelligence/package.json
+  blob_sha: a670251208498ad03da265c83de9ddf8e5864ece
+  retrieved: true
+- type: manifest
+  path: inference/compute/model-optimizer/flux-1-quantization/Makefile
+  blob_sha: 1997443661da539e5da4eab98ecee1e13d2fcbc8
+  retrieved: true
+- type: manifest
+  path: inference/dgx-spark/vllm/nemotron-lightning-endpoint/requirements.txt
+  blob_sha: f716053ed9995fcb941f456760efc8d9b2723774
+  retrieved: true
+- type: manifest
+  path: inference/oke/vllm/nemotron-lightning-endpoint/requirements.txt
+  blob_sha: 4e00bca8fec06c735ae339984b222bffffe3b857
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 520554
+    TypeScript: 109397
+    Shell: 93154
+    HCL: 79055
+    Jupyter Notebook: 64057
+    JavaScript: 37761
+    HTML: 12868
+    CSS: 9881
+    Makefile: 3365
+- type: Git tree
+  status: captured
+  sha: 7fe4713eb2f54bf720bc2d441bb2e50abeaad187
+  truncated: false
+- type: source_file
+  path: industry-solutions/compute/nemotron/agentic-multimodal-expense-intelligence/server/index.ts
+  blob_sha: 9b203b83de97bac360fd5645aa92fedc807103bc
+  retrieved: true
+- type: source_file
+  path: industry-solutions/compute/nemotron/agentic-multimodal-expense-intelligence/public/app.js
+  blob_sha: d4056941c119e9c8127525e7b19cee7b1f5e2999
+  retrieved: true
+- type: source_file
+  path: industry-solutions/compute/nemotron/agentic-multimodal-expense-intelligence/server/audit.ts
+  blob_sha: 1dd2ea46f74cd666542a8a5e3e160396daec97aa
+  retrieved: true
+- type: source_file
+  path: industry-solutions/compute/nemotron/agentic-multimodal-expense-intelligence/server/csvExport.ts
+  blob_sha: 646c108a44ac92f18785ef7fc62f49f2b4229112
+  retrieved: true

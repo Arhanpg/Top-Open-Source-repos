@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:50:40+00:00'
+evidence_fingerprint: d54d8460ace377469d23acf4df0d34738c377fffe4c8259d7fdd0f67b005985a
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/fever
+  repository_id: 124588451
+  url: https://github.com/awslabs/fever
+  description: FEVER (Fact Extraction and VERification) Annotation Platform and Baselines
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-20T22:37:36Z'
+  stars: 131
+  readme_url: https://github.com/awslabs/fever/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 2f44222c2779a3dc936bb6ffcde3004cb9c4f79a
+  manifest_paths:
+  - fever-annotations-platform/build.gradle
+  - fever-annotations-platform/requirements.txt
+  - fever-annotations-platform/setup.py
+  source_files_inspected:
+  - fever-annotations-platform/www/js/app.js
+  - fever-annotations-platform/src/annotation/flask_services/annotation_request.py
+  repository_tree:
+    status: captured
+    sha: c1edd22cd98cf363f29a9779948237d6d9ac841f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This is the main repository for the dataset and experiments presented in our NAACL2018 paper: FEVER:
+    A large-scale dataset for Fact Extraction and VERification.'
+  why_used: FEVER (Fact Extraction and VERification) Annotation Platform and Baselines
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - Python
+    - JavaScript
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - Flask-cors
+    - PyMySQL
+    - SQLAlchemy
+    - boto3
+    - botocore
+    - jnius
+    - mwparserfromhell
+    - nltk
+    - statsmodels
+    - tqdm
+    build_and_package_tools:
+    - Gradle build file
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: fever-annotations-platform/www/js/app.js,
+    fever-annotations-platform/src/annotation/__init__.py, fever-annotations-platform/src/annotation/flask_services/__init__.py,
+    fever-annotations-platform/src/annotation/flask_services/annotation_request.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/fever/blob/master/README.md
+  path: README.md
+  blob_sha: 2f44222c2779a3dc936bb6ffcde3004cb9c4f79a
+  retrieved: true
+- type: manifest
+  path: fever-annotations-platform/build.gradle
+  blob_sha: 0d8b69c962380a9b19ea8217865b0eab3cc54072
+  retrieved: true
+- type: manifest
+  path: fever-annotations-platform/requirements.txt
+  blob_sha: bd2b88eba264334772cf229c075e741225cf9351
+  retrieved: true
+- type: manifest
+  path: fever-annotations-platform/setup.py
+  blob_sha: 86f0972f5842c08cae88604e54d5fad4537c6cd5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 142698
+    Python: 130575
+    JavaScript: 77744
+    CSS: 2606
+- type: Git tree
+  status: captured
+  sha: c1edd22cd98cf363f29a9779948237d6d9ac841f
+  truncated: false
+- type: source_file
+  path: fever-annotations-platform/www/js/app.js
+  blob_sha: 8e96603fb4b8a2cb4ab43fb90a28af5e4b899847
+  retrieved: true
+- type: source_file
+  path: fever-annotations-platform/src/annotation/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: fever-annotations-platform/src/annotation/flask_services/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: fever-annotations-platform/src/annotation/flask_services/annotation_request.py
+  blob_sha: 08f28f2af9eae082baef871b0b1b7952c073658f
+  retrieved: true

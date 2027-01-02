@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:31:44+00:00'
+evidence_fingerprint: f71bf9fd7ce065137ce57d65c26bd3d149dc601134bfd382841185a9f7c2c695
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/COVID19-CT-segmentation
+  repository_id: 445350238
+  url: https://github.com/microsoft/COVID19-CT-segmentation
+  description: Furthermore, we present a multitask model for joint segmentation of different classes of pulmonary
+    lesions present in COVID-19 infected lungs.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-08-30T23:52:33Z'
+  stars: 4
+  readme_url: https://github.com/microsoft/COVID19-CT-segmentation/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bbb392f41cf92d12b62169b99bbb76e2ab29f07b
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - data/__init__.py
+  - data/covid_ct_dataset.py
+  - data/dataloader.py
+  - data/preprocess_dataset.py
+  repository_tree:
+    status: captured
+    sha: de8044746aae06d112f7b82cc4594f0455d853c7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project provides code to train semantic segmentation models for pulmonary lesions segmentation from
+    Computer Tomography (CT) scans.
+  why_used: Furthermore, we present a multitask model for joint segmentation of different classes of pulmonary lesions
+    present in COVID-19 infected lungs.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - Shapely
+    - imageio
+    - imutils
+    - matplotlib
+    - opencv-python
+    - pandas
+    - pyarrow
+    - pydicom
+    - rasterio
+    - scikit-image
+    - scikit-learn
+    - tifffile
+    - tqdm
+    - xmltodict
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: data/__init__.py,
+    data/covid_ct_dataset.py, data/dataloader.py, data/preprocess_dataset.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/COVID19-CT-segmentation/blob/main/README.md
+  path: README.md
+  blob_sha: bbb392f41cf92d12b62169b99bbb76e2ab29f07b
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 3673957a28fd63e2bc7d38e0459ec7ac709e8181
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 78091
+- type: Git tree
+  status: captured
+  sha: de8044746aae06d112f7b82cc4594f0455d853c7
+  truncated: false
+- type: source_file
+  path: data/__init__.py
+  blob_sha: 170e295cb4467a57c8279b1bcb265e8f23088c7d
+  retrieved: true
+- type: source_file
+  path: data/covid_ct_dataset.py
+  blob_sha: 296e365685e4762576040bc73007edeb2d227c55
+  retrieved: true
+- type: source_file
+  path: data/dataloader.py
+  blob_sha: 8aa0263362dd58d7c0f47ed19e6b6f4584a61fe4
+  retrieved: true
+- type: source_file
+  path: data/preprocess_dataset.py
+  blob_sha: efd8aef99c33bf2954bf1ecae4a94325bb0e0bf9
+  retrieved: true

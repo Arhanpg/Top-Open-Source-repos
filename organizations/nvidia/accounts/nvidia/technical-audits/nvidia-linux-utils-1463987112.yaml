@@ -1,0 +1,69 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:26:32+00:00'
+evidence_fingerprint: e1e537c675e71925b2ad4798748fccea356fc000c1d75d5042261173c7f864b9
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nvidia-linux-utils
+  repository_id: 1463987112
+  url: https://github.com/NVIDIA/nvidia-linux-utils
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-19T18:39:52Z'
+  stars: 0
+  readme_url: https://github.com/NVIDIA/nvidia-linux-utils/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 88b1b83c32a21a1f687f5a10afd4c94a4b6ac887
+  manifest_paths: []
+  source_files_inspected:
+  - nvidia-display-carveout/nvidia-display-carveout.sh
+  repository_tree:
+    status: captured
+    sha: 289f444d3c6f7b6af2583370ff379067a43bde9d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A collection of NVIDIA Linux-specific utilities.
+  why_used: A collection of NVIDIA Linux-specific utilities.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: nvidia-display-carveout/nvidia-display-carveout.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Security: Do not report security vulnerabilities through public GitHub issues. See SECURITY.md for the reporting
+    path.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nvidia-linux-utils/blob/main/README.md
+  path: README.md
+  blob_sha: 88b1b83c32a21a1f687f5a10afd4c94a4b6ac887
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 9780
+- type: Git tree
+  status: captured
+  sha: 289f444d3c6f7b6af2583370ff379067a43bde9d
+  truncated: false
+- type: source_file
+  path: nvidia-display-carveout/nvidia-display-carveout.sh
+  blob_sha: 5d58f18a9469af37284b9c88c39a997d6f83de2b
+  retrieved: true

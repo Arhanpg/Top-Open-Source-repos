@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2027-01-01T21:52:29+00:00
+Updated: 2027-01-02T09:51:26+00:00
 
 ## Status counts
 
-- evidence_only: 551
+- evidence_only: 576
 - manual_reviewed: 38
 
 ## Repository dossiers
@@ -535,8 +535,33 @@ Updated: 2027-01-01T21:52:29+00:00
 | nvidia-installer-5785788 | evidence_only | [nvidia-installer-5785788.md](nvidia-installer-5785788.md) | [nvidia-installer-5785788.yaml](nvidia-installer-5785788.yaml) |
 | nvidia-ipmi-oem-788536563 | evidence_only | [nvidia-ipmi-oem-788536563.md](nvidia-ipmi-oem-788536563.md) | [nvidia-ipmi-oem-788536563.yaml](nvidia-ipmi-oem-788536563.yaml) |
 | nvidia-kaggle-1263337741 | evidence_only | [nvidia-kaggle-1263337741.md](nvidia-kaggle-1263337741.md) | [nvidia-kaggle-1263337741.yaml](nvidia-kaggle-1263337741.yaml) |
+| nvidia-kernel-patches-verification-1139139263 | evidence_only | [nvidia-kernel-patches-verification-1139139263.md](nvidia-kernel-patches-verification-1139139263.md) | [nvidia-kernel-patches-verification-1139139263.yaml](nvidia-kernel-patches-verification-1139139263.yaml) |
+| nvidia-linux-utils-1463987112 | evidence_only | [nvidia-linux-utils-1463987112.md](nvidia-linux-utils-1463987112.md) | [nvidia-linux-utils-1463987112.yaml](nvidia-linux-utils-1463987112.yaml) |
+| nvidia-mnccd-1340731705 | evidence_only | [nvidia-mnccd-1340731705.md](nvidia-mnccd-1340731705.md) | [nvidia-mnccd-1340731705.yaml](nvidia-mnccd-1340731705.yaml) |
+| nvidia-modprobe-9332714 | evidence_only | [nvidia-modprobe-9332714.md](nvidia-modprobe-9332714.md) | [nvidia-modprobe-9332714.yaml](nvidia-modprobe-9332714.yaml) |
+| nvidia-monitor-eventing-832821133 | evidence_only | [nvidia-monitor-eventing-832821133.md](nvidia-monitor-eventing-832821133.md) | [nvidia-monitor-eventing-832821133.yaml](nvidia-monitor-eventing-832821133.yaml) |
+| nvidia-nvme-manager-832820684 | evidence_only | [nvidia-nvme-manager-832820684.md](nvidia-nvme-manager-832820684.md) | [nvidia-nvme-manager-832820684.yaml](nvidia-nvme-manager-832820684.yaml) |
+| nvidia-oci-samples-1247638536 | evidence_only | [nvidia-oci-samples-1247638536.md](nvidia-oci-samples-1247638536.md) | [nvidia-oci-samples-1247638536.yaml](nvidia-oci-samples-1247638536.yaml) |
+| nvidia-pcm-788536581 | evidence_only | [nvidia-pcm-788536581.md](nvidia-pcm-788536581.md) | [nvidia-pcm-788536581.yaml](nvidia-pcm-788536581.yaml) |
+| nvidia-persistenced-9816453 | evidence_only | [nvidia-persistenced-9816453.md](nvidia-persistenced-9816453.md) | [nvidia-persistenced-9816453.yaml](nvidia-persistenced-9816453.yaml) |
+| nvidia-power-manager-788536606 | evidence_only | [nvidia-power-manager-788536606.md](nvidia-power-manager-788536606.md) | [nvidia-power-manager-788536606.yaml](nvidia-power-manager-788536606.yaml) |
+| nvidia-query-resource-opengl-41808501 | evidence_only | [nvidia-query-resource-opengl-41808501.md](nvidia-query-resource-opengl-41808501.md) | [nvidia-query-resource-opengl-41808501.yaml](nvidia-query-resource-opengl-41808501.yaml) |
+| nvidia-resiliency-ext-867797281 | evidence_only | [nvidia-resiliency-ext-867797281.md](nvidia-resiliency-ext-867797281.md) | [nvidia-resiliency-ext-867797281.yaml](nvidia-resiliency-ext-867797281.yaml) |
+| nvidia-retimer-788536629 | evidence_only | [nvidia-retimer-788536629.md](nvidia-retimer-788536629.md) | [nvidia-retimer-788536629.yaml](nvidia-retimer-788536629.yaml) |
+| nvidia-settings-796625 | evidence_only | [nvidia-settings-796625.md](nvidia-settings-796625.md) | [nvidia-settings-796625.yaml](nvidia-settings-796625.yaml) |
+| nvidia-tal-788536641 | evidence_only | [nvidia-tal-788536641.md](nvidia-tal-788536641.md) | [nvidia-tal-788536641.yaml](nvidia-tal-788536641.yaml) |
+| nvidia-terraform-modules-663064091 | evidence_only | [nvidia-terraform-modules-663064091.md](nvidia-terraform-modules-663064091.md) | [nvidia-terraform-modules-663064091.yaml](nvidia-terraform-modules-663064091.yaml) |
+| nvidia-vera-kist-1206313712 | evidence_only | [nvidia-vera-kist-1206313712.md](nvidia-vera-kist-1206313712.md) | [nvidia-vera-kist-1206313712.yaml](nvidia-vera-kist-1206313712.yaml) |
+| nvidia-virtual-packages-1075480123 | evidence_only | [nvidia-virtual-packages-1075480123.md](nvidia-virtual-packages-1075480123.md) | [nvidia-virtual-packages-1075480123.yaml](nvidia-virtual-packages-1075480123.yaml) |
+| nvidia-xconfig-5785809 | evidence_only | [nvidia-xconfig-5785809.md](nvidia-xconfig-5785809.md) | [nvidia-xconfig-5785809.yaml](nvidia-xconfig-5785809.yaml) |
 | nvidiaopticalflowsdk-186455511 | evidence_only | [nvidiaopticalflowsdk-186455511.md](nvidiaopticalflowsdk-186455511.md) | [nvidiaopticalflowsdk-186455511.yaml](nvidiaopticalflowsdk-186455511.yaml) |
 | nvimagecodec-700454162 | evidence_only | [nvimagecodec-700454162.md](nvimagecodec-700454162.md) | [nvimagecodec-700454162.yaml](nvimagecodec-700454162.yaml) |
+| nvindex-cloud-232365735 | evidence_only | [nvindex-cloud-232365735.md](nvindex-cloud-232365735.md) | [nvindex-cloud-232365735.yaml](nvindex-cloud-232365735.yaml) |
+| nvkind-777970452 | evidence_only | [nvkind-777970452.md](nvkind-777970452.md) | [nvkind-777970452.yaml](nvkind-777970452.yaml) |
+| nvloom-950135941 | evidence_only | [nvloom-950135941.md](nvloom-950135941.md) | [nvloom-950135941.yaml](nvloom-950135941.yaml) |
+| nvmath-python-788208729 | evidence_only | [nvmath-python-788208729.md](nvmath-python-788208729.md) | [nvmath-python-788208729.yaml](nvmath-python-788208729.yaml) |
+| nvmesh-documentation-1147922872 | evidence_only | [nvmesh-documentation-1147922872.md](nvmesh-documentation-1147922872.md) | [nvmesh-documentation-1147922872.yaml](nvmesh-documentation-1147922872.yaml) |
+| nvmesh-interop-db-1147145368 | evidence_only | [nvmesh-interop-db-1147145368.md](nvmesh-interop-db-1147145368.md) | [nvmesh-interop-db-1147145368.yaml](nvmesh-interop-db-1147145368.yaml) |
 | nvpipe-78773103 | manual_reviewed | [nvpipe-78773103.md](nvpipe-78773103.md) | [nvpipe-78773103.yaml](nvpipe-78773103.yaml) |
 | nvplsamples-719181722 | evidence_only | [nvplsamples-719181722.md](nvplsamples-719181722.md) | [nvplsamples-719181722.yaml](nvplsamples-719181722.yaml) |
 | nvsentinel-1057960049 | evidence_only | [nvsentinel-1057960049.md](nvsentinel-1057960049.md) | [nvsentinel-1057960049.yaml](nvsentinel-1057960049.yaml) |

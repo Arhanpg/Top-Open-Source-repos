@@ -1,0 +1,162 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:38:56+00:00'
+evidence_fingerprint: 4d42f1d44bd49f4c94d909e95e21d6364580d0a1bcd9da9aa0bc9f06189f83e7
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/emr-dynamodb-connector
+  repository_id: 65947212
+  url: https://github.com/awslabs/emr-dynamodb-connector
+  description: Implementations of open source Apache Hadoop/Hive interfaces which allow for ingesting data from
+    Amazon DynamoDB
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-08T22:12:34Z'
+  stars: 229
+  readme_url: https://github.com/awslabs/emr-dynamodb-connector/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9ae98bf87cee8388ff086e0a11e97ba4001af20e
+  manifest_paths:
+  - pom.xml
+  - emr-dynamodb-hadoop/pom.xml
+  - emr-dynamodb-hive/pom.xml
+  - emr-dynamodb-tools/pom.xml
+  - shims/pom.xml
+  - shims/common/pom.xml
+  source_files_inspected:
+  - emr-dynamodb-hadoop/src/main/java/org/apache/hadoop/dynamodb/AttributeValueDeserializer.java
+  - emr-dynamodb-hadoop/src/main/java/org/apache/hadoop/dynamodb/AttributeValueSerializer.java
+  - emr-dynamodb-hadoop/src/main/java/org/apache/hadoop/dynamodb/CredentialPairName.java
+  - emr-dynamodb-hadoop/src/main/java/org/apache/hadoop/dynamodb/DynamoDBClient.java
+  repository_tree:
+    status: captured
+    sha: 06ece08b700a1116a9fa59d0f5a2eacb199d5bec
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Access data stored in Amazon DynamoDB with Apache Hadoop, Apache Hive, and Apache Spark**'
+  why_used: Implementations of open source Apache Hadoop/Hive interfaces which allow for ingesting data from Amazon
+    DynamoDB
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - apache-client
+    - bom
+    - commons-lang3
+    - dynamodb
+    - emr-dynamodb-connector
+    - emr-dynamodb-hadoop
+    - emr-dynamodb-hive
+    - emr-dynamodb-tools
+    - git-commit-id-plugin
+    - gson
+    - guava
+    - hadoop-common
+    - hadoop-hdfs
+    - hadoop-mapreduce-client-app
+    - hadoop-mapreduce-client-core
+    - hadoop-mapreduce-client-hs
+    - hadoop-mapreduce-client-jobclient
+    - hadoop-yarn-server-tests
+    - hamcrest-all
+    - hive-exec
+    - hive-metastore
+    - hive-service
+    - httpclient
+    - httpcore
+    - jackson-databind
+    - joda-time
+    - junit
+    - maven-assembly-plugin
+    - maven-checkstyle-plugin
+    - maven-compiler-plugin
+    - maven-gpg-plugin
+    - maven-jar-plugin
+    - maven-javadoc-plugin
+    - maven-shade-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - mockito-inline
+    - nexus-staging-maven-plugin
+    - shims
+    - shims-common
+    - shims-loader
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: emr-dynamodb-hadoop/src/main/java/org/apache/hadoop/dynamodb/AttributeValueDeserializer.java,
+    emr-dynamodb-hadoop/src/main/java/org/apache/hadoop/dynamodb/AttributeValueSerializer.java, emr-dynamodb-hadoop/src/main/java/org/apache/hadoop/dynamodb/CredentialPairName.java,
+    emr-dynamodb-hadoop/src/main/java/org/apache/hadoop/dynamodb/DynamoDBClient.java'
+  setup_and_usage:
+  - 'Export usage: java -cp target/emr-dynamodb-tools-4.2.0-SNAPSHOT.jar org.apache.hadoop.dynamodb.tools.DynamoDBExport
+    /where/output/should/go my-dynamo-table-name'
+  - 'Import usage: java -cp target/emr-dynamodb-tools-4.2.0-SNAPSHOT.jar org.apache.hadoop.dynamodb.tools.DynamoDBImport
+    /where/input/data/is my-dynamo-table-name'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/emr-dynamodb-connector/blob/master/README.md
+  path: README.md
+  blob_sha: 9ae98bf87cee8388ff086e0a11e97ba4001af20e
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 5a368ba4ee828c1d45c7034457b42890b67133c9
+  retrieved: true
+- type: manifest
+  path: emr-dynamodb-hadoop/pom.xml
+  blob_sha: d40cc378589a90e1ce804164f1dcc10059949022
+  retrieved: true
+- type: manifest
+  path: emr-dynamodb-hive/pom.xml
+  blob_sha: 0c701bfb9919fb511d38b4f0e5afc10eedd22e57
+  retrieved: true
+- type: manifest
+  path: emr-dynamodb-tools/pom.xml
+  blob_sha: e5a3299298afe3e1e345417b7cf7af11b3d7c3e3
+  retrieved: true
+- type: manifest
+  path: shims/pom.xml
+  blob_sha: 8961cc659599f4f89a00337c835a9eb719f4696b
+  retrieved: true
+- type: manifest
+  path: shims/common/pom.xml
+  blob_sha: 0436728584db8cab96f30b80ee993e858e58f5ce
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 602193
+- type: Git tree
+  status: captured
+  sha: 06ece08b700a1116a9fa59d0f5a2eacb199d5bec
+  truncated: false
+- type: source_file
+  path: emr-dynamodb-hadoop/src/main/java/org/apache/hadoop/dynamodb/AttributeValueDeserializer.java
+  blob_sha: 307fbe3be392b58b6e2ce069390715ec31a49464
+  retrieved: true
+- type: source_file
+  path: emr-dynamodb-hadoop/src/main/java/org/apache/hadoop/dynamodb/AttributeValueSerializer.java
+  blob_sha: d8e4a7ff9df7696700b94079759bc1ac88b081c0
+  retrieved: true
+- type: source_file
+  path: emr-dynamodb-hadoop/src/main/java/org/apache/hadoop/dynamodb/CredentialPairName.java
+  blob_sha: bed331e3dd5bdbf579516e15b54c02f6dcdbe829
+  retrieved: true
+- type: source_file
+  path: emr-dynamodb-hadoop/src/main/java/org/apache/hadoop/dynamodb/DynamoDBClient.java
+  blob_sha: 0be5222b0dfa4a5411644791dff560b5e28e2fcd
+  retrieved: true

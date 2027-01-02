@@ -1,0 +1,164 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:32:40+00:00'
+evidence_fingerprint: 172f222d5a6ee995704ec23ad0737419a79291cf663dcd8c948a08f34c632282
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/akri
+  repository_id: 703265814
+  url: https://github.com/Azure/akri
+  description: A Kubernetes Resource Interface for the Edge
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2023-10-10T15:42:03Z'
+  stars: 4
+  readme_url: https://github.com/Azure/akri/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9b8667a09f667f6c0cdc9aea62c807c4d56dd915
+  manifest_paths:
+  - Cargo.toml
+  - Makefile
+  - agent/Cargo.toml
+  - controller/Cargo.toml
+  - discovery-utils/Cargo.toml
+  - shared/Cargo.toml
+  source_files_inspected:
+  - agent/src/main.rs
+  - agent/src/util/mod.rs
+  - controller/src/main.rs
+  - controller/src/util/mod.rs
+  repository_tree:
+    status: captured
+    sha: bf5dd775a0e3058fd4b998236b4bc2e29b4a592f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '---- Akri is a Cloud Native Computing Foundation (CNCF) Sandbox project.'
+  why_used: A Kubernetes Resource Interface for the Edge
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - Makefile
+    - Python
+    - Shell
+    - Mustache
+    frameworks_and_libraries: []
+    dependencies:
+    - akri-debug-echo
+    - akri-discovery-utils
+    - akri-onvif
+    - akri-opcua
+    - akri-shared
+    - akri-udev
+    - anyhow
+    - async-std
+    - async-stream
+    - async-trait
+    - blake2
+    - chrono
+    - either
+    - env_logger
+    - futures
+    - hyper
+    - k8s-openapi
+    - kube
+    - kube-runtime
+    - lazy_static
+    - log
+    - mock_instant
+    - mockall
+    - mockall_double
+    - prometheus
+    - prost
+    - rand
+    - schemars
+    - serde
+    - serde_derive
+    - serde_json
+    - serde_yaml
+    - tempfile
+    - tokio
+    - tokio-stream
+    - tonic
+    - tonic-build
+    - tower
+    - warp
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: agent/src/main.rs,
+    agent/src/util/mod.rs, controller/src/main.rs, controller/src/util/mod.rs'
+  setup_and_usage:
+  - 'Quick Start with a Demo: Try the end to end demo of Akri to see Akri discover mock video cameras and a streaming
+    app display the footage from those cameras. It includes instructions on K8s cluster setup. If you would like
+    to perform the demo on a cluster of Raspberry Pi 4''s, see the Raspberry Pi 4 demo.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/akri/blob/main/README.md
+  path: README.md
+  blob_sha: 9b8667a09f667f6c0cdc9aea62c807c4d56dd915
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: 2cf3bca67b61411ae6cc9c7d91e6113ad37a3005
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 56ebc34d2371a9c276dc286d6c3d7d514b365aa5
+  retrieved: true
+- type: manifest
+  path: agent/Cargo.toml
+  blob_sha: 7074c5f6c2267650efff5614b52c4859d65c3650
+  retrieved: true
+- type: manifest
+  path: controller/Cargo.toml
+  blob_sha: 6bbbb668165db9ceb82454c8f3e84df82e24dd55
+  retrieved: true
+- type: manifest
+  path: discovery-utils/Cargo.toml
+  blob_sha: 21d86f77d6f0d268843c2d52e6b72b0e8142ca83
+  retrieved: true
+- type: manifest
+  path: shared/Cargo.toml
+  blob_sha: 177667ae7830f1a67e9a8fa90475d3ee86230af9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 1056031
+    Makefile: 19849
+    Python: 19491
+    Shell: 12351
+    Mustache: 1793
+- type: Git tree
+  status: captured
+  sha: bf5dd775a0e3058fd4b998236b4bc2e29b4a592f
+  truncated: false
+- type: source_file
+  path: agent/src/main.rs
+  blob_sha: 36522ba521b5cc744ac54038ae88ed28d2248c79
+  retrieved: true
+- type: source_file
+  path: agent/src/util/mod.rs
+  blob_sha: cd796f956d9cc73ecedba074dca6e56a1f64f11b
+  retrieved: true
+- type: source_file
+  path: controller/src/main.rs
+  blob_sha: 82d6d0c35bf288e5f1836f087c685a426198500b
+  retrieved: true
+- type: source_file
+  path: controller/src/util/mod.rs
+  blob_sha: 4c6953c2d64f5ba932813634938cf0aa56731bbb
+  retrieved: true

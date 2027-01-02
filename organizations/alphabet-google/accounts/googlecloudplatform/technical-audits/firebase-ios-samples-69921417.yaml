@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:26:48+00:00'
+evidence_fingerprint: 3bcfbecc7d18b5ef6fd8b0fc6b168de35efb7ed95733c4cbbfe2b8f1017b627c
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/firebase-ios-samples
+  repository_id: 69921417
+  url: https://github.com/GoogleCloudPlatform/firebase-ios-samples
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-09-05T17:28:30Z'
+  stars: 15
+  readme_url: https://github.com/GoogleCloudPlatform/firebase-ios-samples/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 3de382cbd60dcc28189e914bcec868aeda81c64b
+  manifest_paths: []
+  source_files_inspected:
+  - PlayChat/AppDelegate.swift
+  - PlayChat/FirebaseLogger.swift
+  - PlayChat/LogEntry.swift
+  - PlayChat/Message.swift
+  repository_tree:
+    status: captured
+    sha: 7e3bb48e2fa87901ad5e6d5f80e4bfdb6084d65e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Playchat sample app stores chat messages in the Firebase Realtime Database, which automatically synchronizes
+    that data across devices. Playchat also writes user-event logs to the database. For more information about how
+    the sample app works, see [Build an iOS App Using Firebase and the App Engine Flexible Environment](https://cloud.google.com/solutions/mobile/mobile-firebase-app-engine-flexible-ios)
+    in the Google Cloud Platform (GCP) documentation.
+  why_used: The Playchat sample app stores chat messages in the Firebase Realtime Database, which automatically
+    synchronizes that data across devices. Playchat also writes user-event logs to the database. For more information
+    about how the sample app works, see [Build an iOS App Using Firebase and the App Engine Flexible Environment](https://cloud.google.com/solutions/mobile/mobile-firebase-app-engine-flexible-ios)
+    in the Google Cloud Platform (GCP) documentation.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - C
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: PlayChat/AppDelegate.swift,
+    PlayChat/FirebaseLogger.swift, PlayChat/LogEntry.swift, PlayChat/Message.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/firebase-ios-samples/blob/master/README.md
+  path: README.md
+  blob_sha: 3de382cbd60dcc28189e914bcec868aeda81c64b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 19581
+    C: 723
+    Ruby: 288
+- type: Git tree
+  status: captured
+  sha: 7e3bb48e2fa87901ad5e6d5f80e4bfdb6084d65e
+  truncated: false
+- type: source_file
+  path: PlayChat/AppDelegate.swift
+  blob_sha: b12e7651852a78cbd86930b80df86e09ebc9ee0c
+  retrieved: true
+- type: source_file
+  path: PlayChat/FirebaseLogger.swift
+  blob_sha: 22e70cbe6ffa2027d035bf91ef0348c7ada4202e
+  retrieved: true
+- type: source_file
+  path: PlayChat/LogEntry.swift
+  blob_sha: 021dc75af7e8da93cedbb8e33819a9a95d967a59
+  retrieved: true
+- type: source_file
+  path: PlayChat/Message.swift
+  blob_sha: ad5cfa9db976bf5730d11f4fd089f62b619497f7
+  retrieved: true

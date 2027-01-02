@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:48:24+00:00'
+evidence_fingerprint: 7d2ed0818e8c3633d9ee3ba1b1f9b5f0d5462e9c02b94edec75bd5131a2e242d
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-ivs-broadcast-snap-camera-kit-web-demo
+  repository_id: 659464903
+  url: https://github.com/aws-samples/amazon-ivs-broadcast-snap-camera-kit-web-demo
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-11-07T23:33:21Z'
+  stars: 1
+  readme_url: https://github.com/aws-samples/amazon-ivs-broadcast-snap-camera-kit-web-demo/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ab868a4c3cac4f663af7241931f6beee186b1292
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - components/About/index.js
+  - components/AlertBar/index.js
+  - components/AlertBox/index.js
+  - components/Button/index.js
+  repository_tree:
+    status: captured
+    sha: 25c90807cd3c2a3b03fe30507e36321d2d856330
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A demo web application intended as an educational tool to demonstrate how you can build a browser-based
+    streaming tool with the Amazon IVS Web Broadcast SDK and add Snap AR filters using the Snap Camera Kit Web SDK.
+  why_used: A demo web application intended as an educational tool to demonstrate how you can build a browser-based
+    streaming tool with the Amazon IVS Web Broadcast SDK and add Snap AR filters using the Snap Camera Kit Web SDK.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@snap/camera-kit'
+    - classnames
+    - eslint
+    - eslint-config-next
+    - moment
+    - next
+    - react
+    - react-device-detect
+    - react-dom
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: components/About/index.js,
+    components/AlertBar/index.js, components/AlertBox/index.js, components/Button/index.js'
+  setup_and_usage: []
+  limitations:
+  - 'Known issues and limitations: - The application is meant for demonstration purposes and **not** for production
+    use.'
+  - 'Known issues and limitations: - This application is only tested and supported on the latest Desktop versions
+    of Chrome and Firefox. Other browsers and devices, including mobile browsers and smartphones, may work with
+    this tool, but are not officially supported at this time.'
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-ivs-broadcast-snap-camera-kit-web-demo/blob/main/README.md
+  path: README.md
+  blob_sha: ab868a4c3cac4f663af7241931f6beee186b1292
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 09b503d3df6853d0208866c0f594033d6ed059ba
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 103223
+    CSS: 25149
+- type: Git tree
+  status: captured
+  sha: 25c90807cd3c2a3b03fe30507e36321d2d856330
+  truncated: false
+- type: source_file
+  path: components/About/index.js
+  blob_sha: d38f121606b7c5b82dec5a8fc4f1479413c38ae3
+  retrieved: true
+- type: source_file
+  path: components/AlertBar/index.js
+  blob_sha: 8c2d7b72a68d3c4d1edba2d344948e22a5945ae6
+  retrieved: true
+- type: source_file
+  path: components/AlertBox/index.js
+  blob_sha: bd03a8588f72389f8d686a087d7fe1803dd1f66f
+  retrieved: true
+- type: source_file
+  path: components/Button/index.js
+  blob_sha: 203a3ccfab84b5b6a08a67a85d57c3f30363675c
+  retrieved: true

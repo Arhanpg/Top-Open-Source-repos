@@ -1,0 +1,154 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:32:24+00:00'
+evidence_fingerprint: 908d207a3f402ffbbd5b4f2d7a70cff9a19762259f1dbf8e108177abd2ed5437
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-healthlake-patient-outcome-prediction
+  repository_id: 391179595
+  url: https://github.com/aws-samples/amazon-healthlake-patient-outcome-prediction
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-09-06T19:03:03Z'
+  stars: 5
+  readme_url: https://github.com/aws-samples/amazon-healthlake-patient-outcome-prediction/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 114a41878e8df37b56dbd7f178c86b08da428204
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  - assets/modeling/requirements.txt
+  - assets/modeling/docs/Makefile
+  - assets/modeling/ml/requirements.txt
+  - assets/modeling/ml/setup.py
+  source_files_inspected:
+  - app.py
+  - assets/lambda/render_dashboard.py
+  - assets/modeling/demo/config.py
+  - assets/modeling/ml/config.py
+  repository_tree:
+    status: captured
+    sha: 05c9db463c51d8af31c1f0603071c25b73db9e17
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Thank you for visiting the public repository for the Patient Outcome Prediction (POP) Project. This version
+    of the application depends on a previous version of a dependency which needs to be updated. We are archiving
+    this repository while we update our dependencies and add features. The repo will reupload with a more up-to-date
+    version at a future date.
+  why_used: Thank you for visiting the public repository for the Patient Outcome Prediction (POP) Project. This
+    version of the application depends on a previous version of a dependency which needs to be updated. We are archiving
+    this repository while we update our dependencies and add features. The repo will reupload with a more up-to-date
+    version at a future date.
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - Python
+    - Jupyter Notebook
+    - Batchfile
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-cdk.aws-apigateway
+    - aws-cdk.aws-cloudformation
+    - aws-cdk.aws-cloudwatch
+    - aws-cdk.aws-dynamodb
+    - aws-cdk.aws-iam
+    - aws-cdk.aws-lambda
+    - aws-cdk.aws-s3
+    - aws-cdk.aws-s3-deployment
+    - aws-cdk.aws-sagemaker
+    - boto3
+    - gensim
+    - graphviz
+    - htmlmin
+    - keras
+    - matplotlib
+    - plotly
+    - pyathena
+    - pydot
+    - pylint
+    - pytest
+    - sagemaker-containers
+    - shap
+    - sklearn
+    - sphinx
+    - sphinx-rtd-theme
+    - tensorflow
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app.py, assets/lambda/render_dashboard.py,
+    assets/modeling/demo/config.py, assets/modeling/ml/config.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-healthlake-patient-outcome-prediction/blob/main/README.md
+  path: README.md
+  blob_sha: 114a41878e8df37b56dbd7f178c86b08da428204
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: b3de23cb465154f7ab3f3d32a1723d614d8091cd
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: ad4e16d4a3efdbe0cbb8a6ded95b71a33892f7fb
+  retrieved: true
+- type: manifest
+  path: assets/modeling/requirements.txt
+  blob_sha: 6c4f3f7eff3f59c6abe22502ef5d767afd1360c9
+  retrieved: true
+- type: manifest
+  path: assets/modeling/docs/Makefile
+  blob_sha: d4bb2cbb9eddb1bb1b4f366623044af8e4830919
+  retrieved: true
+- type: manifest
+  path: assets/modeling/ml/requirements.txt
+  blob_sha: ae401ab3bdb161037f69a5230e4803441288bc5b
+  retrieved: true
+- type: manifest
+  path: assets/modeling/ml/setup.py
+  blob_sha: a13915936c700fac6509c27319b2998597c05319
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 401096
+    Python: 46516
+    Jupyter Notebook: 36714
+    Batchfile: 1232
+    Makefile: 634
+- type: Git tree
+  status: captured
+  sha: 05c9db463c51d8af31c1f0603071c25b73db9e17
+  truncated: false
+- type: source_file
+  path: app.py
+  blob_sha: b65122b742111461877f4100a56f067c663d0389
+  retrieved: true
+- type: source_file
+  path: assets/lambda/render_dashboard.py
+  blob_sha: 2f1951aa35aa6199fb7d567f72da61eb2d7b1055
+  retrieved: true
+- type: source_file
+  path: assets/modeling/demo/config.py
+  blob_sha: a2711b34353f513e67c07f6a57b90734da89a868
+  retrieved: true
+- type: source_file
+  path: assets/modeling/ml/config.py
+  blob_sha: e34a1dd05da0ce438a59c6dfa64607cfed5bd700
+  retrieved: true

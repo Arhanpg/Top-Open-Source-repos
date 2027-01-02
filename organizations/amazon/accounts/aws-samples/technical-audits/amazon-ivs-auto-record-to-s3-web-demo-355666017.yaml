@@ -1,0 +1,128 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:42:00+00:00'
+evidence_fingerprint: eb5d1eeb7093fe9279ea65f57d573c3d433e05877a65e5b2774edbf3efbf7775
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-ivs-auto-record-to-s3-web-demo
+  repository_id: 355666017
+  url: https://github.com/aws-samples/amazon-ivs-auto-record-to-s3-web-demo
+  description: This repository contains a basic livestream to video on-demand web application. The app is built
+    on Amazon IVS and uses the Auto-record to S3 feature to automatically record streams. Recorded streams are played
+    back using the Amazon IVS Player SDK.
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-27T00:05:03Z'
+  stars: 19
+  readme_url: https://github.com/aws-samples/amazon-ivs-auto-record-to-s3-web-demo/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9892d6fd2010c336a8965820511eb9de9f8f1021
+  manifest_paths:
+  - web-ui/package.json
+  source_files_inspected:
+  - web-ui/src/App.js
+  - web-ui/src/index.js
+  - serverless/lambda/index.js
+  - web-ui/src/App.test.js
+  repository_tree:
+    status: captured
+    sha: a3c96d9da195d522d42b5739b11faaf5227bafef
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This demo web application is an educational tool to show how to use the **Auto-record to S3** feature
+    of Amazon IVS to automatically record livestreams, and make them available for on-demand viewing.
+  why_used: This repository contains a basic livestream to video on-demand web application. The app is built on
+    Amazon IVS and uses the Auto-record to S3 feature to automatically record streams. Recorded streams are played
+    back using the Amazon IVS Player SDK.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - lodash.isempty
+    - react
+    - react-dom
+    - react-router-dom
+    - react-scripts
+    - web-vitals
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: web-ui/src/App.js,
+    web-ui/src/index.js, serverless/lambda/index.js, web-ui/src/App.test.js'
+  setup_and_usage:
+  - 'Getting Started: **\*IMPORTANT NOTE:** Deploying this demo application in your AWS account will create and
+    consume AWS resources, which will cost money.\*'
+  - 'Getting Started: To successfully complete the installation, you will need the following information and resources:'
+  - 'Getting Started: **AWS Account and Access**'
+  - 'Getting Started: If you don''t have an AWS account yet, here''s the process for creating one.'
+  - 'Getting Started: AWS uses the Identity and Access Management service to give roles and privileges to users.
+    For your reference, here''s AWS guidance on using the IAM service.'
+  - 'Getting Started: The IAM user used to install the IVS R2S3 software will need sufficient permissions to create
+    and manage the following:'
+  - 'Getting Started: * CloudFormation Stacks'
+  - 'Getting Started: **Other Information and Resources**'
+  limitations:
+  - 'Known Issues: * The Amazon IVS channel used in this demo must be named IVS-Channel.'
+  - 'Known Issues: * Because of the distributed nature of Amazon CloudFront, you may get 403 or 404 errors if you
+    try to use this application before CloudFront has completed its propagation to all EDGE locations. This may
+    take up to a few hours.'
+  - 'Known Issues: * The application was written for demonstration purposes and not for production use.'
+  - 'Known Issues: * Currently only tested in the us-west-2 (Oregon) region. Additional regions may be supported
+    depending on service availability.'
+  - 'Known Issues: * Thumbnail selection in the admin panel is not working as expected.'
+  - 'Known Issues: * Deleting a vod in the UI does not delete the corresponding m3u8 playlist files or thumbnails
+    in the S3 bucket. To remove files, follow the instructions in the Serverless README.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-ivs-auto-record-to-s3-web-demo/blob/main/README.md
+  path: README.md
+  blob_sha: 9892d6fd2010c336a8965820511eb9de9f8f1021
+  retrieved: true
+- type: manifest
+  path: web-ui/package.json
+  blob_sha: 9d709dbe14b74c378358d707d7bb1e364007f433
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 86741
+    CSS: 33771
+    HTML: 2154
+- type: Git tree
+  status: captured
+  sha: a3c96d9da195d522d42b5739b11faaf5227bafef
+  truncated: false
+- type: source_file
+  path: web-ui/src/App.js
+  blob_sha: d0e95b58b34f6393f4d901c7ec8965dd3c537336
+  retrieved: true
+- type: source_file
+  path: web-ui/src/index.js
+  blob_sha: ef2edf8ea3fc42258464231e29140c8723458c1e
+  retrieved: true
+- type: source_file
+  path: serverless/lambda/index.js
+  blob_sha: 13e21f1daae92d8177d2059cb68cf693afb5389a
+  retrieved: true
+- type: source_file
+  path: web-ui/src/App.test.js
+  blob_sha: 1f03afeece5ac28064fa3c73a29215037465f789
+  retrieved: true

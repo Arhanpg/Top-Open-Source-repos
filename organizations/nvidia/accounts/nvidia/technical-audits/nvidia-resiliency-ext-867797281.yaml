@@ -1,0 +1,208 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:37:12+00:00'
+evidence_fingerprint: 6dd4ed233e6d301be9798b17bf0b14e34f4ed83e28e0cd7a30cb8235a90c6422
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nvidia-resiliency-ext
+  repository_id: 867797281
+  url: https://github.com/NVIDIA/nvidia-resiliency-ext
+  description: NVIDIA Resiliency Extension is a python package for framework developers and users to implement fault-tolerant
+    features. It improves the effective training time by minimizing the downtime due to failures and interruptions.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-23T21:08:41Z'
+  stars: 363
+  readme_url: https://github.com/NVIDIA/nvidia-resiliency-ext/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3f91a2573d5acaf79281c39f05e61dd2f0af2fbc
+  manifest_paths:
+  - pyproject.toml
+  - docs/Makefile
+  - docs/requirements.txt
+  - services/attrsvc/deploy/Dockerfile
+  - services/attrsvc/deploy/requirements.txt
+  - examples/fault_tolerance/deployment/k8s/Dockerfile
+  source_files_inspected:
+  - src/nvidia_resiliency_ext/attribution/restart_agent/cli.py
+  - src/nvidia_resiliency_ext/services/attrsvc/__main__.py
+  - src/nvidia_resiliency_ext/services/attrsvc/app.py
+  - src/nvidia_resiliency_ext/services/smonsvc/__main__.py
+  repository_tree:
+    status: captured
+    sha: 9c5bd3b1ef81ed85a52b92e20a4832f099850583
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The NVIDIA Resiliency Extension (NVRx) integrates multiple resiliency-focused solutions for PyTorch-based
+    workloads. Users can modularly integrate NVRx capabilities into their own infrastructure to maximize AI training
+    productivity at scale. NVRx maximizes goodput by enabling system-wide health checks, quickly detecting faults
+    at runtime and resuming training automatically. NVRx minimizes loss of work by enabling fast and frequent checkpointing.
+  why_used: NVIDIA Resiliency Extension is a python package for framework developers and users to implement fault-tolerant
+    features. It improves the effective training time by minimizing the downtime due to failures and interruptions.
+  core_features:
+  - name: '**Fault Tolerance**'
+    description: '**Fault Tolerance**'
+    evidence:
+    - README.md#Core Components and Capabilities
+  - name: Section-based hang detection and coordinated worker restarts within a running job.
+    description: Section-based hang detection and coordinated worker restarts within a running job.
+    evidence:
+    - README.md#Core Components and Capabilities
+  - name: Megatron GPT recovery walkthrough with fixed CLI timeouts and NVRx-backed async checkpoints.
+    description: Megatron GPT recovery walkthrough with fixed CLI timeouts and NVRx-backed async checkpoints.
+    evidence:
+    - README.md#Core Components and Capabilities
+  - name: Small DDP example with section monitoring and synchronous PyTorch checkpoints.
+    description: Small DDP example with section monitoring and synchronous PyTorch checkpoints.
+    evidence:
+    - README.md#Core Components and Capabilities
+  - name: '**Async Checkpointing**'
+    description: '**Async Checkpointing**'
+    evidence:
+    - README.md#Core Components and Capabilities
+  - name: Providing an efficient framework for asynchronous checkpointing.
+    description: Providing an efficient framework for asynchronous checkpointing.
+    evidence:
+    - README.md#Core Components and Capabilities
+  - name: '**Local Checkpointing**'
+    description: '**Local Checkpointing**'
+    evidence:
+    - README.md#Core Components and Capabilities
+  - name: Providing an efficient framework for local checkpointing.
+    description: Providing an efficient framework for local checkpointing.
+    evidence:
+    - README.md#Core Components and Capabilities
+  - name: '**Straggler Detection**'
+    description: '**Straggler Detection**'
+    evidence:
+    - README.md#Core Components and Capabilities
+  - name: Comparing wall-clock timings of training sections across ranks and against each rank’s history.
+    description: Comparing wall-clock timings of training sections across ranks and against each rank’s history.
+    evidence:
+    - README.md#Core Components and Capabilities
+  - name: Identifying slower ranks that may impede overall training efficiency.
+    description: Identifying slower ranks that may impede overall training efficiency.
+    evidence:
+    - README.md#Core Components and Capabilities
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - C++
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - defusedxml
+    - fastapi
+    - grpcio
+    - grpcio-tools
+    - httpx
+    - mcp
+    - multi-storage-client
+    - myst-parser
+    - nemo-lens
+    - numpy
+    - nvidia-ml-py
+    - opentelemetry-api
+    - packaging
+    - protobuf
+    - psutil
+    - pydantic
+    - pydantic-settings
+    - pyjwt
+    - setproctitle
+    - slack-bolt
+    - slack-sdk
+    - slowapi
+    - sphinx
+    - sphinx-copybutton
+    - sphinx-rtd-theme
+    - sphinxcontrib-napoleon
+    - torch
+    - typing-extensions
+    - uvicorn
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/nvidia_resiliency_ext/attribution/restart_agent/cli.py,
+    src/nvidia_resiliency_ext/services/attrsvc/__main__.py, src/nvidia_resiliency_ext/services/attrsvc/app.py, src/nvidia_resiliency_ext/services/smonsvc/__main__.py'
+  setup_and_usage: []
+  limitations:
+  - 'Platform Support: | Category | Supported Versions / Requirements |'
+  - 'Platform Support: |----------------------|----------------------------------------------------------------------------|'
+  - 'Platform Support: | Architecture | x86_64, arm64 |'
+  - 'Platform Support: | Operating System | Ubuntu 22.04, 24.04 |'
+  - 'Platform Support: | Python Version | >= 3.11 (release wheels and CI: 3.12, 3.14) |'
+  - 'Platform Support: | PyTorch Version | >= 2.9.0 |'
+  - 'Platform Support: | CUDA & CUDA Toolkit | >= 12.8 |'
+  - 'Platform Support: | NVML Driver | >= 535 (570 required for GPU health check) |'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nvidia-resiliency-ext/blob/main/README.md
+  path: README.md
+  blob_sha: 3f91a2573d5acaf79281c39f05e61dd2f0af2fbc
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 8c06a72fcae2f19811f6323b350b827987847536
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: d0c3cbf1020d5c292abdedf27627c6abe25e2293
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: ab9baff99cbbeafd2872f22e0b4ee4ef67050bc6
+  retrieved: true
+- type: manifest
+  path: services/attrsvc/deploy/Dockerfile
+  blob_sha: a810f3e9262dd94aa0509211e35f518a8f189ade
+  retrieved: true
+- type: manifest
+  path: services/attrsvc/deploy/requirements.txt
+  blob_sha: f8534091db275fa180e0fc76687b431d37361445
+  retrieved: true
+- type: manifest
+  path: examples/fault_tolerance/deployment/k8s/Dockerfile
+  blob_sha: bb706b44662cdf3af0c6fb5ac0b32ac27559f361
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 6310753
+    Shell: 154044
+    C++: 58169
+    Dockerfile: 4130
+- type: Git tree
+  status: captured
+  sha: 9c5bd3b1ef81ed85a52b92e20a4832f099850583
+  truncated: false
+- type: source_file
+  path: src/nvidia_resiliency_ext/attribution/restart_agent/cli.py
+  blob_sha: db5b0801a92a55b569e8dee94e0ba34da9c4118a
+  retrieved: true
+- type: source_file
+  path: src/nvidia_resiliency_ext/services/attrsvc/__main__.py
+  blob_sha: 502b4abf86ee40e076d147cf2bf2394aaa06c5e3
+  retrieved: true
+- type: source_file
+  path: src/nvidia_resiliency_ext/services/attrsvc/app.py
+  blob_sha: fa6994b49a6905d5dfde59c08fad31f2c3b641c6
+  retrieved: true
+- type: source_file
+  path: src/nvidia_resiliency_ext/services/smonsvc/__main__.py
+  blob_sha: 0e34aabdf9e4080b8826adcdcf2967bb9dbdc0a9
+  retrieved: true

@@ -1,0 +1,160 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:27:28+00:00'
+evidence_fingerprint: b00f412a73e30b40b2304f4de3eb05c8c73a1bffa7f550111ff9ecfa478c5d18
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/COREMSRI
+  repository_id: 763951451
+  url: https://github.com/microsoft/COREMSRI
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-11-04T15:28:59Z'
+  stars: 5
+  readme_url: https://github.com/microsoft/COREMSRI/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f158b070a9355088916629602ce412483afed09f
+  manifest_paths:
+  - requirements.txt
+  - src/Utils/tree-sitter-java/Cargo.toml
+  - src/Utils/tree-sitter-java/CMakeLists.txt
+  - src/Utils/tree-sitter-java/Makefile
+  - src/Utils/tree-sitter-java/package.json
+  - src/Utils/tree-sitter-python/Cargo.toml
+  source_files_inspected:
+  - src/Utils/tree-sitter-java/bindings/node/index.js
+  - src/Utils/tree-sitter-java/bindings/rust/lib.rs
+  - src/Utils/tree-sitter-python/bindings/node/index.js
+  - src/Utils/tree-sitter-python/bindings/rust/lib.rs
+  repository_tree:
+    status: captured
+    sha: 3e9b2c11f6235ca95e363ef884bbe045c6f94917
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: CORE is a pipeline that can fix code quality issues flagged by your favourite Static Analysis tool.
+  why_used: CORE is a pipeline that can fix code quality issues flagged by your favourite Static Analysis tool.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - JavaScript
+    - Rust
+    - Shell
+    - Scheme
+    - Makefile
+    - Jinja
+    - C++
+    - Java
+    - Swift
+    - CMake
+    - C
+    frameworks_and_libraries: []
+    dependencies:
+    - bandit
+    - cc
+    - datasets
+    - gitpython
+    - jinja2
+    - langchain
+    - mypy
+    - nan
+    - numpy
+    - openai
+    - pandas
+    - python-dotenv
+    - scikit-learn
+    - tiktoken
+    - torch
+    - tqdm
+    - transformers
+    - tree-sitter
+    - tree-sitter-cli
+    - unidiff
+    - unstructured
+    build_and_package_tools:
+    - Cargo manifest
+    - CMake configuration
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Utils/tree-sitter-java/bindings/node/index.js,
+    src/Utils/tree-sitter-java/bindings/rust/lib.rs, src/Utils/tree-sitter-python/bindings/node/index.js, src/Utils/tree-sitter-python/bindings/rust/lib.rs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/COREMSRI/blob/main/README.md
+  path: README.md
+  blob_sha: f158b070a9355088916629602ce412483afed09f
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 591a55e275bb7a6f4e87e5b455f2075b57dab88d
+  retrieved: true
+- type: manifest
+  path: src/Utils/tree-sitter-java/Cargo.toml
+  blob_sha: 92477c204bd8c4c1d7807a5a854b2438e2993a6e
+  retrieved: true
+- type: manifest
+  path: src/Utils/tree-sitter-java/CMakeLists.txt
+  blob_sha: 4a81474c031cae7c415d7b94fbc4a0748d31115f
+  retrieved: true
+- type: manifest
+  path: src/Utils/tree-sitter-java/Makefile
+  blob_sha: dc2a74392f23505c1678341911ef5de19c6e168f
+  retrieved: true
+- type: manifest
+  path: src/Utils/tree-sitter-java/package.json
+  blob_sha: 073a606d58c5a8ff4c538ffc2790914664e58bfe
+  retrieved: true
+- type: manifest
+  path: src/Utils/tree-sitter-python/Cargo.toml
+  blob_sha: 22be01f32d5c1b10b735aacc2a4c2bcd8101d1f3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 175239
+    JavaScript: 54341
+    Rust: 6342
+    Shell: 4749
+    Scheme: 4618
+    Makefile: 4042
+    Jinja: 3793
+    C++: 1730
+    Java: 1341
+    Swift: 1041
+    CMake: 443
+    C: 235
+- type: Git tree
+  status: captured
+  sha: 3e9b2c11f6235ca95e363ef884bbe045c6f94917
+  truncated: false
+- type: source_file
+  path: src/Utils/tree-sitter-java/bindings/node/index.js
+  blob_sha: cd680ced025499fe5522266a6c147788b37ad431
+  retrieved: true
+- type: source_file
+  path: src/Utils/tree-sitter-java/bindings/rust/lib.rs
+  blob_sha: 6b5412926786c86ac28c7be4e13b78302330b316
+  retrieved: true
+- type: source_file
+  path: src/Utils/tree-sitter-python/bindings/node/index.js
+  blob_sha: e0f77d8003afa22d8b076dc6ba14540b0b07c29a
+  retrieved: true
+- type: source_file
+  path: src/Utils/tree-sitter-python/bindings/rust/lib.rs
+  blob_sha: 7a58509e89cfc761e29b16d50f7a94a82056c57f
+  retrieved: true

@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:47:04+00:00'
+evidence_fingerprint: ecc3fa0dd17d13ee82a4ad5050cdd4277f00d1b5a0d6ec82b0a2f3f6fd9076e8
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/friendly-cicd-helper
+  repository_id: 732043192
+  url: https://github.com/GoogleCloudPlatform/friendly-cicd-helper
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-07T15:20:26Z'
+  stars: 20
+  readme_url: https://github.com/GoogleCloudPlatform/friendly-cicd-helper/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6a6bbc19bd76c7226afde1e99d527b5d2a435cea
+  manifest_paths:
+  - Dockerfile
+  - requirements.txt
+  source_files_inspected:
+  - lib/github_api.py
+  - lib/gitlab_api.py
+  - lib/vertex_api.py
+  - friendly-cicd-helper.py
+  repository_tree:
+    status: captured
+    sha: 35b8fffc23e86ec1f000b194e6b6685e21857680
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: friendly-cicd-helper is a small demo project for how to use Vertex AI in common CI/CD tasks.
+  why_used: friendly-cicd-helper is a small demo project for how to use Vertex AI in common CI/CD tasks.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - PyGithub
+    - click
+    - google-cloud-aiplatform
+    - python-gitlab
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/github_api.py,
+    lib/gitlab_api.py, lib/vertex_api.py, friendly-cicd-helper.py'
+  setup_and_usage:
+  - 'Getting Started: To use the friendly-cicd-helper as a container image you''ll need to build and run the image:'
+  - 'Getting Started: docker build . -t friendly-cicd-helper'
+  - 'Getting Started: docker run friendly-cicd-helper --help'
+  - 'Getting Started: To use the friendly-cicd-helper as a python application you''ll need to install the dependencies
+    and then run the application:'
+  - 'Getting Started: pip install -r requirements.txt'
+  - 'Getting Started: python friendly-cicd-helper.py --help'
+  - 'Getting Started: To use the friendly-cicd-helper in a Cloud Build pipeline you''ll need to build the image
+    and then submit a pipeline that uses it.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/friendly-cicd-helper/blob/main/README.md
+  path: README.md
+  blob_sha: 6a6bbc19bd76c7226afde1e99d527b5d2a435cea
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 106aefd02b2124d70fe5f0f94ebf9ed0839873a8
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: bc4d9795dc5ca48e7c185a4616a13e41757609bf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 10362
+    Dockerfile: 945
+- type: Git tree
+  status: captured
+  sha: 35b8fffc23e86ec1f000b194e6b6685e21857680
+  truncated: false
+- type: source_file
+  path: lib/github_api.py
+  blob_sha: 7ffc0251fe5e9516c105749aa8d61bf400c71edc
+  retrieved: true
+- type: source_file
+  path: lib/gitlab_api.py
+  blob_sha: 092684da271ff7fb702ad64153643eb314b2e635
+  retrieved: true
+- type: source_file
+  path: lib/vertex_api.py
+  blob_sha: 922926478d2c34e7022c38c2aa8d9015e973c8c5
+  retrieved: true
+- type: source_file
+  path: friendly-cicd-helper.py
+  blob_sha: 0ff110b81c59ffec7b1b13fb7020af559434f7ab
+  retrieved: true

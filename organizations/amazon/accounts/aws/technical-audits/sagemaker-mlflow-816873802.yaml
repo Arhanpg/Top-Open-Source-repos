@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:50:24+00:00'
+evidence_fingerprint: 01ca4f19f7c6cd94aa63837bb0724868fb595718163fc3bf99c046a9e96a9d1a
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/sagemaker-mlflow
+  repository_id: 816873802
+  url: https://github.com/aws/sagemaker-mlflow
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-03T21:59:15Z'
+  stars: 27
+  readme_url: https://github.com/aws/sagemaker-mlflow/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4a71b6510c4d4fabc0ace9030c7b945bddc9dbcc
+  manifest_paths:
+  - pyproject.toml
+  - setup.py
+  source_files_inspected:
+  - sagemaker_mlflow/__init__.py
+  - sagemaker_mlflow/auth.py
+  - sagemaker_mlflow/auth_client.py
+  - sagemaker_mlflow/auth_provider.py
+  repository_tree:
+    status: captured
+    sha: c2c94d5db1e39d0c4088e92c4440e2bd7cf40540
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This plugin generates Signature V4 headers in each outgoing request to the Amazon SageMaker with MLflow
+    capability, determines the URL of capability to connect to tracking servers, and registers models to the SageMaker
+    Model Registry. It generates a token with the SigV4 Algorithm that the service will use to conduct Authentication
+    and Authorization using AWS IAM.
+  why_used: This plugin generates Signature V4 headers in each outgoing request to the Amazon SageMaker with MLflow
+    capability, determines the URL of capability to connect to tracking servers, and registers models to the SageMaker
+    Model Registry. It generates a token with the SigV4 Algorithm that the service will use to conduct Authentication
+    and Authorization using AWS IAM.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: sagemaker_mlflow/__init__.py,
+    sagemaker_mlflow/auth.py, sagemaker_mlflow/auth_client.py, sagemaker_mlflow/auth_provider.py'
+  setup_and_usage:
+  - 'Installation: To install this plugin (lightweight, depends on mlflow-skinny):'
+  - 'Installation: pip install sagemaker-mlflow'
+  - 'Installation: To install with the full mlflow dependency set:'
+  - 'Installation: pip install sagemaker-mlflow[full]'
+  - 'Installation: > **Note:** The default install depends on mlflow-skinny. Most of the plugin'
+  - 'Installation: > (tracking store, auth provider, artifact repository, presigned uploads) works'
+  - 'Installation: > under skinny. The access-control admin client,'
+  - 'Installation: > SageMakerMlflowAuthClient, is the exception:'
+  limitations:
+  - 'Register an IAM role as an MLflow user and promote it to Platform Admin.: client.create_user("arn:aws:iam::123456789012:role/AliceDSRole")'
+  - 'Register an IAM role as an MLflow user and promote it to Platform Admin.: client.update_user_admin("arn:aws:iam::123456789012:role/AliceDSRole",
+    is_admin=True)'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/sagemaker-mlflow/blob/main/README.md
+  path: README.md
+  blob_sha: 4a71b6510c4d4fabc0ace9030c7b945bddc9dbcc
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 55ec8d784c3cfc688c31cb32a4225e5f551937b8
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: d7948fb04edb9c294793f9a72511cfa1fd8b9330
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 212220
+- type: Git tree
+  status: captured
+  sha: c2c94d5db1e39d0c4088e92c4440e2bd7cf40540
+  truncated: false
+- type: source_file
+  path: sagemaker_mlflow/__init__.py
+  blob_sha: ec87e899bb391812b3b64750cf8e47a9b77a8d20
+  retrieved: true
+- type: source_file
+  path: sagemaker_mlflow/auth.py
+  blob_sha: 2dfcf1c482ba810e2a095ae929d74b502877b3bd
+  retrieved: true
+- type: source_file
+  path: sagemaker_mlflow/auth_client.py
+  blob_sha: 680256a81f3b0f3cbf445a64ad7f1a491b5b08d3
+  retrieved: true
+- type: source_file
+  path: sagemaker_mlflow/auth_provider.py
+  blob_sha: 062dfd53f577a94d90e90375a1f2be9455f4a72a
+  retrieved: true

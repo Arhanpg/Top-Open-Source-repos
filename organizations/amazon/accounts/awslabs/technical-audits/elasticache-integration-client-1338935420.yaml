@@ -1,0 +1,162 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:37:52+00:00'
+evidence_fingerprint: 47f550a613962f033772c5b4c74116500e091f2b1749e43caba646d2e76e7736
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/elasticache-integration-client
+  repository_id: 1338935420
+  url: https://github.com/awslabs/elasticache-integration-client
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-24T18:30:20Z'
+  stars: 17
+  readme_url: https://github.com/awslabs/elasticache-integration-client/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4af9bb717d9121029d142c681d773e076f1c6203
+  manifest_paths:
+  - java/build.gradle.kts
+  - node/package.json
+  - python/pyproject.toml
+  - java/smoke/gradle/build.gradle.kts
+  - java/smoke/maven/pom.xml
+  source_files_inspected:
+  - node/src/index.ts
+  - dotnet/src/Amazon.ElastiCache.Integrations/Auth.cs
+  - dotnet/src/Amazon.ElastiCache.Integrations/CacheEventSource.cs
+  - dotnet/src/Amazon.ElastiCache.Integrations/DynamoDbCacheInterceptor.cs
+  repository_tree:
+    status: captured
+    sha: ebc475567f03621ed67af9abde8d5bdeb94907e4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains client libraries for Amazon ElastiCache integration. Currently, cache integration
+    with Amazon DynamoDB is supported.
+  why_used: This repository contains client libraries for Amazon ElastiCache integration. Currently, cache integration
+    with Amazon DynamoDB is supported.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - TypeScript
+    - Python
+    - C#
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@arethetypeswrong/cli'
+    - '@aws-sdk/client-dynamodb'
+    - '@aws-sdk/core'
+    - '@aws-sdk/credential-providers'
+    - '@aws-sdk/nested-clients'
+    - '@aws/developer-toolkit-elasticache'
+    - '@eslint/js'
+    - '@marcbachmann/cel-js'
+    - '@smithy/core'
+    - '@smithy/hash-node'
+    - '@smithy/signature-v4'
+    - '@smithy/types'
+    - '@types/node'
+    - '@vitest/coverage-v8'
+    - aws-elasticache-integration-client
+    - aws-elasticache-integration-client-maven-smoke
+    - boto3
+    - botocore
+    - cel-python
+    - developer-toolkit-elasticache
+    - eslint
+    - exec-maven-plugin
+    - prettier
+    - publint
+    - typescript
+    - typescript-eslint
+    - vitest
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    - npm-compatible manifest
+    - Maven project manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: node/src/index.ts,
+    dotnet/src/Amazon.ElastiCache.Integrations/Auth.cs, dotnet/src/Amazon.ElastiCache.Integrations/CacheEventSource.cs,
+    dotnet/src/Amazon.ElastiCache.Integrations/DynamoDbCacheInterceptor.cs'
+  setup_and_usage:
+  - 'Getting started: You need an ElastiCache Serverless for Valkey cache with DynamoDB caching enabled. See Getting
+    started with DynamoDB caching.'
+  - 'Getting started: Then install the client for your language and add one call:'
+  - 'Getting started: import java.util.Collections;'
+  - 'Getting started: import software.amazon.awssdk.regions.Region;'
+  - 'Getting started: import software.amazon.awssdk.services.dynamodb.DynamoDbClient;'
+  - 'Getting started: import software.amazon.awssdk.services.dynamodb.model.AttributeValue;'
+  - 'Getting started: import software.amazon.elasticache.integrations.session.ElastiCacheIntegrationsClient;'
+  - 'Getting started: DynamoDbClient ddb = ElastiCacheIntegrationsClient.builder()'
+  limitations:
+  - 'Security: See CONTRIBUTING.md for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/elasticache-integration-client/blob/main/README.md
+  path: README.md
+  blob_sha: 4af9bb717d9121029d142c681d773e076f1c6203
+  retrieved: true
+- type: manifest
+  path: java/build.gradle.kts
+  blob_sha: 644e2047daf337997ba25709a44646629826d489
+  retrieved: true
+- type: manifest
+  path: node/package.json
+  blob_sha: dc42ef9cc4f0a62d99a94553fabd7a8d153943a2
+  retrieved: true
+- type: manifest
+  path: python/pyproject.toml
+  blob_sha: 1bc950c77657e0515dff0ea3aee248247d347ea8
+  retrieved: true
+- type: manifest
+  path: java/smoke/gradle/build.gradle.kts
+  blob_sha: f3848789897074f6ed93ae6baf8f44aab6b7d170
+  retrieved: true
+- type: manifest
+  path: java/smoke/maven/pom.xml
+  blob_sha: 341a5a2a9872858f3d21f249cb970458c9cf5633
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 1138973
+    TypeScript: 551303
+    Python: 550634
+    C#: 391014
+    JavaScript: 18326
+    Shell: 3274
+- type: Git tree
+  status: captured
+  sha: ebc475567f03621ed67af9abde8d5bdeb94907e4
+  truncated: false
+- type: source_file
+  path: node/src/index.ts
+  blob_sha: 9e8a4cb3a969ed760db63bf90515e23401e36db0
+  retrieved: true
+- type: source_file
+  path: dotnet/src/Amazon.ElastiCache.Integrations/Auth.cs
+  blob_sha: ce1e0a9752b0828565e7cc8de7b0e45fc040beb7
+  retrieved: true
+- type: source_file
+  path: dotnet/src/Amazon.ElastiCache.Integrations/CacheEventSource.cs
+  blob_sha: c6bbe76a05ad9ec1150103204cf6f40ac2996c8d
+  retrieved: true
+- type: source_file
+  path: dotnet/src/Amazon.ElastiCache.Integrations/DynamoDbCacheInterceptor.cs
+  blob_sha: 8ae5a9f040cee598bbac7384227ce36732a083fb
+  retrieved: true

@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:30:16+00:00'
+evidence_fingerprint: 3cbd6c976776a042c42268a44504059e5d0025e1497f9c78e0a677bfd1762f97
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-guardduty-waf-acl-ssm
+  repository_id: 704106893
+  url: https://github.com/aws-samples/amazon-guardduty-waf-acl-ssm
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-06T03:31:58Z'
+  stars: 24
+  readme_url: https://github.com/aws-samples/amazon-guardduty-waf-acl-ssm/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 294e177f3bb22c0f7d64c270b9c56e6cb847c9b3
+  manifest_paths: []
+  source_files_inspected:
+  - artifacts/guardduty_to_acl_lambda_extracted/__MACOSX/._guardduty_to_acl_lambda.py
+  - artifacts/guardduty_to_acl_lambda_extracted/guardduty_to_acl_lambda.py
+  - artifacts/guardduty_to_ssm_lambda_extracted/__MACOSX/._guardduty_to_ssm_lambda.py
+  - artifacts/guardduty_to_ssm_lambda_extracted/guardduty_to_ssm_lambda.py
+  repository_tree:
+    status: captured
+    sha: f4ff350c7291210a5e79632e2bcc58eb24b7aa69
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Automated threat detection and response not only reduce the operational workload for enterprise security
+    operators and shorten response times but also meet the requirements of security frameworks such as MLPS and
+    PCI DSS. In Amazon Web Services' cloud adoption framework security best practices guide, security automation
+    and response are explicitly stated as key guiding principles.
+  why_used: Automated threat detection and response not only reduce the operational workload for enterprise security
+    operators and shorten response times but also meet the requirements of security frameworks such as MLPS and
+    PCI DSS. In Amazon Web Services' cloud adoption framework security best practices guide, security automation
+    and response are explicitly stated as key guiding principles.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: artifacts/guardduty_to_acl_lambda_extracted/__MACOSX/._guardduty_to_acl_lambda.py,
+    artifacts/guardduty_to_acl_lambda_extracted/guardduty_to_acl_lambda.py, artifacts/guardduty_to_ssm_lambda_extracted/__MACOSX/._guardduty_to_ssm_lambda.py,
+    artifacts/guardduty_to_ssm_lambda_extracted/guardduty_to_ssm_lambda.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-guardduty-waf-acl-ssm/blob/main/README.md
+  path: README.md
+  blob_sha: 294e177f3bb22c0f7d64c270b9c56e6cb847c9b3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 39190
+- type: Git tree
+  status: captured
+  sha: f4ff350c7291210a5e79632e2bcc58eb24b7aa69
+  truncated: false
+- type: source_file
+  path: artifacts/guardduty_to_acl_lambda_extracted/__MACOSX/._guardduty_to_acl_lambda.py
+  blob_sha: f9e7bac0dfc43271b9419c152c7a49eff80dc530
+  retrieved: true
+- type: source_file
+  path: artifacts/guardduty_to_acl_lambda_extracted/guardduty_to_acl_lambda.py
+  blob_sha: 96db7e877f0dd747a95fa380e130924d4869780f
+  retrieved: true
+- type: source_file
+  path: artifacts/guardduty_to_ssm_lambda_extracted/__MACOSX/._guardduty_to_ssm_lambda.py
+  blob_sha: e1f54f27778202a58671355525b85d1ed8c8d603
+  retrieved: true
+- type: source_file
+  path: artifacts/guardduty_to_ssm_lambda_extracted/guardduty_to_ssm_lambda.py
+  blob_sha: 20ffc2ebd8a53eedd230a7b5feeb8e3bd04a8a7a
+  retrieved: true

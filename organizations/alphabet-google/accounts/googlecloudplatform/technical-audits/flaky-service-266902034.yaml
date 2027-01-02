@@ -1,0 +1,184 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:33:12+00:00'
+evidence_fingerprint: fa482d0858694d496ea4038c1b21d33022f79a6b8d204d0c694670060840ccf6
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/flaky-service
+  repository_id: 266902034
+  url: https://github.com/GoogleCloudPlatform/flaky-service
+  description: 🥐a service for collecting and tracking flaky tests
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-02-17T22:18:32Z'
+  stars: 16
+  readme_url: https://github.com/GoogleCloudPlatform/flaky-service/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 1f92da8a4bdc6dbeeab2b26c7f2979d76549f569
+  manifest_paths:
+  - packages/action/package.json
+  - packages/api/Dockerfile
+  - packages/api/package.json
+  - packages/frontend/package.json
+  source_files_inspected:
+  - packages/action/index.js
+  - packages/api/server.js
+  - packages/api/lib/analytics.js
+  - packages/api/lib/auth-middleware.js
+  repository_tree:
+    status: captured
+    sha: 387b39a90e2be1594e59059ec2cdabb197654617
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '[//]: # "This README.md file is auto-generated, all changes to this file will be lost." [//]: # "To
+    regenerate it, use python -m synthtool."'
+  why_used: 🥐a service for collecting and tracking flaky tests
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - HTML
+    - CSS
+    - Python
+    - SCSS
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@actions/core'
+    - '@actions/github'
+    - '@angular-devkit/build-angular'
+    - '@angular/animations'
+    - '@angular/cdk'
+    - '@angular/cli'
+    - '@angular/common'
+    - '@angular/compiler'
+    - '@angular/compiler-cli'
+    - '@angular/core'
+    - '@angular/flex-layout'
+    - '@angular/forms'
+    - '@angular/material'
+    - '@angular/platform-browser'
+    - '@angular/platform-browser-dynamic'
+    - '@angular/router'
+    - '@google-cloud/connect-firestore'
+    - '@google-cloud/firestore'
+    - '@types/d3'
+    - '@types/jasmine'
+    - '@types/jasminewd2'
+    - '@types/node'
+    - body-parser
+    - c8
+    - codelyzer
+    - cors
+    - d3
+    - eslint
+    - eslint-config-google
+    - express
+    - express-session
+    - firebase-tools
+    - gts
+    - jasmine-core
+    - jasmine-spec-reporter
+    - karma
+    - karma-chrome-launcher
+    - karma-coverage-istanbul-reporter
+    - karma-edgium-launcher
+    - karma-firefox-launcher
+    - karma-jasmine
+    - karma-jasmine-html-reporter
+    - karma-tap-reporter
+    - mocha
+    - moment
+    - nocache
+    - nock
+    - node-fetch
+    - protractor
+    - puppeteer
+    - rxjs
+    - semistandard
+    - sinon
+    - tap-parser
+    - tap-spec
+    - ts-node
+    - tslib
+    - tslint
+    - typescript
+    - uuid
+    - xml-js
+    - zone.js
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/action/index.js,
+    packages/api/server.js, packages/api/lib/analytics.js, packages/api/lib/auth-middleware.js'
+  setup_and_usage:
+  - 'Getting started: Your organization and repository pages on Flaky.dev will be initialized as soon as you configure
+    your Github Workflow to post your testing logs to our server. This generally consists of two steps: modifying/creating
+    a your workflow''s testing script to save your test results to disk in TAP format, and calling our custom Github
+    action which posts the'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/flaky-service/blob/master/README.md
+  path: README.md
+  blob_sha: 1f92da8a4bdc6dbeeab2b26c7f2979d76549f569
+  retrieved: true
+- type: manifest
+  path: packages/action/package.json
+  blob_sha: 575a276898c0a6a6c5cc44dde54000f595f78e8f
+  retrieved: true
+- type: manifest
+  path: packages/api/Dockerfile
+  blob_sha: 14fc5a7f4b5cf363e17b4e771aa1283c1668c66a
+  retrieved: true
+- type: manifest
+  path: packages/api/package.json
+  blob_sha: 69ec0ce22b768caf366dfdf660349d1edc627032
+  retrieved: true
+- type: manifest
+  path: packages/frontend/package.json
+  blob_sha: 7e8b925975fefc146bf1560937f0290ad4cbaf9d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 220636
+    JavaScript: 164005
+    HTML: 24051
+    CSS: 18693
+    Python: 2927
+    SCSS: 1522
+    Dockerfile: 604
+- type: Git tree
+  status: captured
+  sha: 387b39a90e2be1594e59059ec2cdabb197654617
+  truncated: false
+- type: source_file
+  path: packages/action/index.js
+  blob_sha: 349a934812aefd588c3582aa057d471799737fd5
+  retrieved: true
+- type: source_file
+  path: packages/api/server.js
+  blob_sha: f01f03df30894799298ec0fd193596acae4536ce
+  retrieved: true
+- type: source_file
+  path: packages/api/lib/analytics.js
+  blob_sha: a81a876dcb6026a7853b4ef9fcfa480d22c41bfb
+  retrieved: true
+- type: source_file
+  path: packages/api/lib/auth-middleware.js
+  blob_sha: 2df9d7662e36d6d42b53ac13c65f02d3dddcd54f
+  retrieved: true

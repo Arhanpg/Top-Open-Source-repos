@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:32:16+00:00'
+evidence_fingerprint: 0d52a7860728f010315b22d6253527c13d313168f47be5b03916daeb0a8d5458
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/sagemaker-chainer-container
+  repository_id: 123468942
+  url: https://github.com/aws/sagemaker-chainer-container
+  description: Docker container for running Chainer scripts to train and host Chainer models on SageMaker
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-10T08:53:09Z'
+  stars: 19
+  readme_url: https://github.com/aws/sagemaker-chainer-container/blob/master/README.rst
+  readme_path: README.rst
+  readme_sha: 39697448450e5d4b6422b5e0a66524f66ec35d4f
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - src/sagemaker_chainer_container/__init__.py
+  - src/sagemaker_chainer_container/serving.py
+  - src/sagemaker_chainer_container/training.py
+  - docker/base/change-hostname.sh
+  repository_tree:
+    status: captured
+    sha: 6a92c709bc5acc54562d0764812f4c02c85a6f44
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ========================== SageMaker Chainer Containers ==========================
+  why_used: Docker container for running Chainer scripts to train and host Chainer models on SageMaker
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/sagemaker_chainer_container/__init__.py,
+    src/sagemaker_chainer_container/serving.py, src/sagemaker_chainer_container/training.py, docker/base/change-hostname.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/sagemaker-chainer-container/blob/master/README.rst
+  path: README.rst
+  blob_sha: 39697448450e5d4b6422b5e0a66524f66ec35d4f
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 9793b559c30309280c7b1d02abde434320b534c5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 87458
+    C: 894
+    Shell: 207
+- type: Git tree
+  status: captured
+  sha: 6a92c709bc5acc54562d0764812f4c02c85a6f44
+  truncated: false
+- type: source_file
+  path: src/sagemaker_chainer_container/__init__.py
+  blob_sha: 77f4efcba565a1c92b3492800d65e46d4ebcf5b0
+  retrieved: true
+- type: source_file
+  path: src/sagemaker_chainer_container/serving.py
+  blob_sha: 5292c8da39420fab585ca1b385d1f0c5fe12a24c
+  retrieved: true
+- type: source_file
+  path: src/sagemaker_chainer_container/training.py
+  blob_sha: a6b7ad9398a4c69b2171d1f916e58bea0a66d974
+  retrieved: true
+- type: source_file
+  path: docker/base/change-hostname.sh
+  blob_sha: 6c4b542192092b5a9d011454c5196752d84e4ba9
+  retrieved: true

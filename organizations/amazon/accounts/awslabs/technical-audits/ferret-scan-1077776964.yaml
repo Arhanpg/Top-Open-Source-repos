@@ -1,0 +1,167 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:48:33+00:00'
+evidence_fingerprint: 09ac2222fc90dc8620a8a5dc6d083d8bb264f71dc9197e35c1e00c3c8900caff
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/ferret-scan
+  repository_id: 1077776964
+  url: https://github.com/awslabs/ferret-scan
+  description: Find and redact sensitive data before it leaks — a fast, offline CLI and Go library that detects
+    PII, secrets, and credentials in files and streams, scores them with context-aware confidence, and redacts them
+    format-preserving. Nothing leaves your host.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-21T14:08:56Z'
+  stars: 113
+  readme_url: https://github.com/awslabs/ferret-scan/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 16117f1935daae9a16902d54ed15928ea7fb20f2
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  - pyproject.toml
+  - examples/Makefile
+  - python-package/Makefile
+  source_files_inspected:
+  - cmd/suppress/main.go
+  - internal/tools/changelogcheck/main.go
+  - internal/tools/changelogrender/main.go
+  - python-package/ferret_scan/__main__.py
+  repository_tree:
+    status: captured
+    sha: f8261c8d2a57aa701aeb23cb6afd63a928380d7c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A table is the one layout GitHub renders side by side; it strips style attributes but keeps width= on
+    , align= and valign= on cells. Badges that can change are all LIVE shields endpoints (go.mod, PyPI, the latest
+    release, the licence file, the stars count, the Go Tests workflow); nothing in the row is hand-typed, so it
+    cannot go stale again. -->
+  why_used: Find and redact sensitive data before it leaks — a fast, offline CLI and Go library that detects PII,
+    secrets, and credentials in files and streams, scores them with context-aware confidence, and redacts them format-preserving.
+    Nothing leaves your host.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - JavaScript
+    - HTML
+    - Python
+    - Makefile
+    - PowerShell
+    - Dockerfile
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/clipperhouse/uax29/v2
+    - github.com/fatih/color
+    - github.com/hhrutter/tiff
+    - github.com/ledongthuc/pdf
+    - github.com/mattn/go-colorable
+    - github.com/mattn/go-isatty
+    - github.com/mattn/go-runewidth
+    - github.com/pdfcpu/pdfcpu
+    - github.com/richardlehane/mscfb
+    - github.com/richardlehane/msoleps
+    - github.com/rwcarlsen/goexif
+    - github.com/sabhiram/go-gitignore
+    - github.com/xdg-go/stringprep
+    - go.yaml.in/yaml/v3
+    - golang.org/x/crypto
+    - golang.org/x/image
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - gopkg.in/yaml.v3
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/suppress/main.go,
+    internal/tools/changelogcheck/main.go, internal/tools/changelogrender/main.go, python-package/ferret_scan/__main__.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security posture: - **Values hidden by default.** Findings never include matched text unless you pass --show-match
+    (CLI) or opt into Result.FindingsWithMatchText() (library).'
+  - 'Security posture: - **Payload-free audit records.** The library''s AuditRecord reports counts, sizes, and timing
+    — never the sensitive bytes.'
+  - 'Security posture: - **Suppression system.** Rule-based false-positive management, with bulk operations in the
+    web UI, so you tune signal without editing source.'
+  - 'Security posture: - **Hardened web server.** 127.0.0.1 binding by default, CSRF/Origin checks, and CSP headers.'
+  - 'Security posture: For the full model — trust boundaries, threats, and mitigations — see **THREAT_MODEL.md**.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/ferret-scan/blob/main/README.md
+  path: README.md
+  blob_sha: 16117f1935daae9a16902d54ed15928ea7fb20f2
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 048ac8c6573ee90baaedb38e8c38f4f10a1e7e3e
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: bfdc9b36ba2f1bd4a1e96d28c33260da5cd37a5a
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 68d8fd39b44a4ae5f482c950fcdcb9778cf86719
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 2462d92495c7c7e52b44b66198aeec41ea78597b
+  retrieved: true
+- type: manifest
+  path: examples/Makefile
+  blob_sha: 27ed04ecb9a42a602b43f452389c03a330ef8423
+  retrieved: true
+- type: manifest
+  path: python-package/Makefile
+  blob_sha: d1e6b9a301c4cf788832c71e41f421278e032f20
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 16273913
+    Shell: 403567
+    JavaScript: 119383
+    HTML: 88767
+    Python: 61627
+    Makefile: 42730
+    PowerShell: 15652
+    Dockerfile: 6017
+    Ruby: 2032
+- type: Git tree
+  status: captured
+  sha: f8261c8d2a57aa701aeb23cb6afd63a928380d7c
+  truncated: false
+- type: source_file
+  path: cmd/suppress/main.go
+  blob_sha: 6dc75d1b449e3233e0d9d763626068950573c177
+  retrieved: true
+- type: source_file
+  path: internal/tools/changelogcheck/main.go
+  blob_sha: 2092418f7777cd33c5441b128d85aa6a7e4431e7
+  retrieved: true
+- type: source_file
+  path: internal/tools/changelogrender/main.go
+  blob_sha: 9bf04d3f405d7a80fcd4a59c20ed04a065032314
+  retrieved: true
+- type: source_file
+  path: python-package/ferret_scan/__main__.py
+  blob_sha: 900ae3928bf01925c57ddbc231c5a5d7bb84534b
+  retrieved: true

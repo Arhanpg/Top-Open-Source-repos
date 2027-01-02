@@ -1,10 +1,10 @@
 # Technical audits — aws
 
-Updated: 2027-01-01T21:52:26+00:00
+Updated: 2027-01-02T09:51:22+00:00
 
 ## Status counts
 
-- evidence_only: 505
+- evidence_only: 530
 - insufficient_evidence: 1
 - manual_reviewed: 12
 
@@ -527,6 +527,31 @@ Updated: 2027-01-01T21:52:26+00:00
 | pytest-html-nova-act-995744257 | evidence_only | [pytest-html-nova-act-995744257.md](pytest-html-nova-act-995744257.md) | [pytest-html-nova-act-995744257.yaml](pytest-html-nova-act-995744257.yaml) |
 | q-command-line-discussions-720269251 | evidence_only | [q-command-line-discussions-720269251.md](q-command-line-discussions-720269251.md) | [q-command-line-discussions-720269251.yaml](q-command-line-discussions-720269251.yaml) |
 | random-cut-forest-by-aws-221992547 | evidence_only | [random-cut-forest-by-aws-221992547.md](random-cut-forest-by-aws-221992547.md) | [random-cut-forest-by-aws-221992547.yaml](random-cut-forest-by-aws-221992547.yaml) |
+| redshift-test-drive-605793048 | evidence_only | [redshift-test-drive-605793048.md](redshift-test-drive-605793048.md) | [redshift-test-drive-605793048.yaml](redshift-test-drive-605793048.yaml) |
+| repro-collection-917789367 | evidence_only | [repro-collection-917789367.md](repro-collection-917789367.md) | [repro-collection-917789367.yaml](repro-collection-917789367.yaml) |
+| res-707793954 | evidence_only | [res-707793954.md](res-707793954.md) | [res-707793954.yaml](res-707793954.yaml) |
+| rolesanywhere-credential-helper-515819615 | evidence_only | [rolesanywhere-credential-helper-515819615.md](rolesanywhere-credential-helper-515819615.md) | [rolesanywhere-credential-helper-515819615.yaml](rolesanywhere-credential-helper-515819615.yaml) |
+| s2n-netbench-726232326 | evidence_only | [s2n-netbench-726232326.md](s2n-netbench-726232326.md) | [s2n-netbench-726232326.yaml](s2n-netbench-726232326.yaml) |
+| s2n-quic-274987572 | evidence_only | [s2n-quic-274987572.md](s2n-quic-274987572.md) | [s2n-quic-274987572.yaml](s2n-quic-274987572.yaml) |
+| s2n-tls-21287076 | evidence_only | [s2n-tls-21287076.md](s2n-tls-21287076.md) | [s2n-tls-21287076.yaml](s2n-tls-21287076.yaml) |
+| sagemaker-chainer-container-123468942 | evidence_only | [sagemaker-chainer-container-123468942.md](sagemaker-chainer-container-123468942.md) | [sagemaker-chainer-container-123468942.yaml](sagemaker-chainer-container-123468942.yaml) |
+| sagemaker-code-editor-751111168 | evidence_only | [sagemaker-code-editor-751111168.md](sagemaker-code-editor-751111168.md) | [sagemaker-code-editor-751111168.yaml](sagemaker-code-editor-751111168.yaml) |
+| sagemaker-containers-118807445 | evidence_only | [sagemaker-containers-118807445.md](sagemaker-containers-118807445.md) | [sagemaker-containers-118807445.yaml](sagemaker-containers-118807445.yaml) |
+| sagemaker-core-808270103 | evidence_only | [sagemaker-core-808270103.md](sagemaker-core-808270103.md) | [sagemaker-core-808270103.yaml](sagemaker-core-808270103.yaml) |
+| sagemaker-distribution-635968047 | evidence_only | [sagemaker-distribution-635968047.md](sagemaker-distribution-635968047.md) | [sagemaker-distribution-635968047.yaml](sagemaker-distribution-635968047.yaml) |
+| sagemaker-example-notebooks-testing-300015252 | evidence_only | [sagemaker-example-notebooks-testing-300015252.md](sagemaker-example-notebooks-testing-300015252.md) | [sagemaker-example-notebooks-testing-300015252.yaml](sagemaker-example-notebooks-testing-300015252.yaml) |
+| sagemaker-experiments-215120058 | evidence_only | [sagemaker-experiments-215120058.md](sagemaker-experiments-215120058.md) | [sagemaker-experiments-215120058.yaml](sagemaker-experiments-215120058.yaml) |
+| sagemaker-feature-store-spark-404586767 | evidence_only | [sagemaker-feature-store-spark-404586767.md](sagemaker-feature-store-spark-404586767.md) | [sagemaker-feature-store-spark-404586767.yaml](sagemaker-feature-store-spark-404586767.yaml) |
+| sagemaker-huggingface-inference-toolkit-373906555 | evidence_only | [sagemaker-huggingface-inference-toolkit-373906555.md](sagemaker-huggingface-inference-toolkit-373906555.md) | [sagemaker-huggingface-inference-toolkit-373906555.yaml](sagemaker-huggingface-inference-toolkit-373906555.yaml) |
+| sagemaker-hyperpod-checkpointless-training-1098596009 | evidence_only | [sagemaker-hyperpod-checkpointless-training-1098596009.md](sagemaker-hyperpod-checkpointless-training-1098596009.md) | [sagemaker-hyperpod-checkpointless-training-1098596009.yaml](sagemaker-hyperpod-checkpointless-training-1098596009.yaml) |
+| sagemaker-hyperpod-cli-842208567 | evidence_only | [sagemaker-hyperpod-cli-842208567.md](sagemaker-hyperpod-cli-842208567.md) | [sagemaker-hyperpod-cli-842208567.yaml](sagemaker-hyperpod-cli-842208567.yaml) |
+| sagemaker-hyperpod-cluster-setup-1019749091 | evidence_only | [sagemaker-hyperpod-cluster-setup-1019749091.md](sagemaker-hyperpod-cluster-setup-1019749091.md) | [sagemaker-hyperpod-cluster-setup-1019749091.yaml](sagemaker-hyperpod-cluster-setup-1019749091.yaml) |
+| sagemaker-hyperpod-recipes-827010837 | evidence_only | [sagemaker-hyperpod-recipes-827010837.md](sagemaker-hyperpod-recipes-827010837.md) | [sagemaker-hyperpod-recipes-827010837.yaml](sagemaker-hyperpod-recipes-827010837.yaml) |
+| sagemaker-hyperpod-training-adapter-for-nemo-827014300 | evidence_only | [sagemaker-hyperpod-training-adapter-for-nemo-827014300.md](sagemaker-hyperpod-training-adapter-for-nemo-827014300.md) | [sagemaker-hyperpod-training-adapter-for-nemo-827014300.yaml](sagemaker-hyperpod-training-adapter-for-nemo-827014300.yaml) |
+| sagemaker-image-builder-839559245 | evidence_only | [sagemaker-image-builder-839559245.md](sagemaker-image-builder-839559245.md) | [sagemaker-image-builder-839559245.yaml](sagemaker-image-builder-839559245.yaml) |
+| sagemaker-inference-toolkit-187725708 | evidence_only | [sagemaker-inference-toolkit-187725708.md](sagemaker-inference-toolkit-187725708.md) | [sagemaker-inference-toolkit-187725708.yaml](sagemaker-inference-toolkit-187725708.yaml) |
+| sagemaker-jumpstart-industry-pack-397394165 | evidence_only | [sagemaker-jumpstart-industry-pack-397394165.md](sagemaker-jumpstart-industry-pack-397394165.md) | [sagemaker-jumpstart-industry-pack-397394165.yaml](sagemaker-jumpstart-industry-pack-397394165.yaml) |
+| sagemaker-mlflow-816873802 | evidence_only | [sagemaker-mlflow-816873802.md](sagemaker-mlflow-816873802.md) | [sagemaker-mlflow-816873802.yaml](sagemaker-mlflow-816873802.yaml) |
 | sigv4-for-aws-iot-embedded-sdk-335474684 | evidence_only | [sigv4-for-aws-iot-embedded-sdk-335474684.md](sigv4-for-aws-iot-embedded-sdk-335474684.md) | [sigv4-for-aws-iot-embedded-sdk-335474684.yaml](sigv4-for-aws-iot-embedded-sdk-335474684.yaml) |
 | trusted-advisor-tools-74612383 | evidence_only | [trusted-advisor-tools-74612383.md](trusted-advisor-tools-74612383.md) | [trusted-advisor-tools-74612383.yaml](trusted-advisor-tools-74612383.yaml) |
 | unified-studio-for-amazon-sagemaker-889315774 | evidence_only | [unified-studio-for-amazon-sagemaker-889315774.md](unified-studio-for-amazon-sagemaker-889315774.md) | [unified-studio-for-amazon-sagemaker-889315774.yaml](unified-studio-for-amazon-sagemaker-889315774.yaml) |

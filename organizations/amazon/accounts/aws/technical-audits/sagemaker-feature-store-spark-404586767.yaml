@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:39:44+00:00'
+evidence_fingerprint: 5427bb59e749d878d60aa951077e1378f889b33cecf2c31412ea5789a43baca6
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/sagemaker-feature-store-spark
+  repository_id: 404586767
+  url: https://github.com/aws/sagemaker-feature-store-spark
+  description: SageMaker Feature Store Spark Connector
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-13T21:07:32Z'
+  stars: 8
+  readme_url: https://github.com/aws/sagemaker-feature-store-spark/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 14f5cd8f3b456e19a21d906a3b40cb62b346584e
+  manifest_paths:
+  - pyspark-sdk/pyproject.toml
+  - pyspark-sdk/setup.py
+  source_files_inspected:
+  - pyspark-sdk/src/feature_store_pyspark/__init__.py
+  - pyspark-sdk/src/feature_store_pyspark/FeatureStoreManager.py
+  - pyspark-sdk/src/feature_store_pyspark/wrapper.py
+  repository_tree:
+    status: captured
+    sha: f14da6ee97374bbae29bebc73e4678e14121bbc9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: SageMaker FeatureStore Spark is an open source Spark library for Amazon SageMaker FeatureStore.
+  why_used: SageMaker Feature Store Spark Connector
+  core_features: []
+  technology_stack:
+    languages:
+    - Scala
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - setuptools
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: pyspark-sdk/src/__init__.py,
+    pyspark-sdk/src/feature_store_pyspark/__init__.py, pyspark-sdk/src/feature_store_pyspark/FeatureStoreManager.py,
+    pyspark-sdk/src/feature_store_pyspark/wrapper.py'
+  setup_and_usage:
+  - 'Getting Started: FeatureStoreManager is the interface for all Spark library operations, such as data ingestion
+    and loading feature definitions.'
+  limitations:
+  - 'Python / PySpark Compatibility Matrix: | Python \ PySpark | 3.1 | 3.2 | 3.3 | 3.4 | 3.5 |'
+  - 'Python / PySpark Compatibility Matrix: |---|---|---|---|---|---|'
+  - 'Python / PySpark Compatibility Matrix: | 3.8 | ✅ | ✅ | ✅ | ✅ | ✅ |'
+  - 'Python / PySpark Compatibility Matrix: | 3.9 | ✅ | ✅ | ✅ | ✅ | ✅ |'
+  - 'Python / PySpark Compatibility Matrix: | 3.10 | ❌ | ✅ | ✅ | ✅ | ✅ |'
+  - 'Python / PySpark Compatibility Matrix: | 3.11 | ❌ | ❌ | ❌ | ✅ | ✅ |'
+  - 'Python / PySpark Compatibility Matrix: | 3.12 | ❌ | ❌ | ❌ | ✅ | ✅ |'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/sagemaker-feature-store-spark/blob/main/README.md
+  path: README.md
+  blob_sha: 14f5cd8f3b456e19a21d906a3b40cb62b346584e
+  retrieved: true
+- type: manifest
+  path: pyspark-sdk/pyproject.toml
+  blob_sha: 4c2d70c6b517ce083388de534d027023ee5154bf
+  retrieved: true
+- type: manifest
+  path: pyspark-sdk/setup.py
+  blob_sha: c43a42fc9a5eaa513307618c1023b73dfaae12e8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Scala: 164723
+    Python: 58173
+- type: Git tree
+  status: captured
+  sha: f14da6ee97374bbae29bebc73e4678e14121bbc9
+  truncated: false
+- type: source_file
+  path: pyspark-sdk/src/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: pyspark-sdk/src/feature_store_pyspark/__init__.py
+  blob_sha: 5b3f44043ad742047c38bb5cca06be93c0558e70
+  retrieved: true
+- type: source_file
+  path: pyspark-sdk/src/feature_store_pyspark/FeatureStoreManager.py
+  blob_sha: 2eb1e00199253d8130b205a02ef38862a3a29d7f
+  retrieved: true
+- type: source_file
+  path: pyspark-sdk/src/feature_store_pyspark/wrapper.py
+  blob_sha: 3e50ee6f06c2b094a230912e7a372c983b4eced8
+  retrieved: true

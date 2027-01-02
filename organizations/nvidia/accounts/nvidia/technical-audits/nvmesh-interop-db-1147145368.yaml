@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:51:04+00:00'
+evidence_fingerprint: ce7c62a906489e8b7759305503336e536dcd786d6f7656b363a7361d19a2d2cf
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nvmesh-interop-db
+  repository_id: 1147145368
+  url: https://github.com/NVIDIA/nvmesh-interop-db
+  description: NVMesh by NVIDIA provides remote shared storage facilities with in-server flash performance characteristics
+    while using commodity off-the-shelf components.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-26T14:17:57Z'
+  stars: 7
+  readme_url: https://github.com/NVIDIA/nvmesh-interop-db/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 494f107be0d74725a207ec57b9f58e832f9f6aa2
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - index.js
+  - consts.js
+  - dbAPI.js
+  - Models/ArchType.js
+  repository_tree:
+    status: captured
+    sha: 28bb27ae61584b9dbc872bfeb32a5f11a2dee07b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved. SPDX-License-Identifier:
+    Apache-2.0 -->'
+  why_used: NVMesh by NVIDIA provides remote shared storage facilities with in-server flash performance characteristics
+    while using commodity off-the-shelf components.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@sequelize/core'
+    - '@sequelize/sqlite3'
+    - sequelize
+    - sqlite3
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: index.js, consts.js,
+    dbAPI.js, Models/ArchType.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nvmesh-interop-db/blob/main/README.md
+  path: README.md
+  blob_sha: 494f107be0d74725a207ec57b9f58e832f9f6aa2
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: ebd39631917a3f67235be8c29297c91da7bd22cb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 63444
+    Shell: 12248
+- type: Git tree
+  status: captured
+  sha: 28bb27ae61584b9dbc872bfeb32a5f11a2dee07b
+  truncated: false
+- type: source_file
+  path: index.js
+  blob_sha: c7d0bbdc4d4aa418b713e8f3eb6bde413b9cd04b
+  retrieved: true
+- type: source_file
+  path: consts.js
+  blob_sha: 6e25655a21f69ec04b5e0064414685458dc26ad9
+  retrieved: true
+- type: source_file
+  path: dbAPI.js
+  blob_sha: c5598857e2e81d3deba2af58666e03ead2be2cca
+  retrieved: true
+- type: source_file
+  path: Models/ArchType.js
+  blob_sha: f01adaab2de7bf1640cd41b08a840b74c9a69c7d
+  retrieved: true

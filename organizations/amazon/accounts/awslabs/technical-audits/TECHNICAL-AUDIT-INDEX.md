@@ -1,10 +1,11 @@
 # Technical audits — awslabs
 
-Updated: 2027-01-01T21:52:36+00:00
+Updated: 2027-01-02T09:51:41+00:00
 
 ## Status counts
 
-- evidence_only: 655
+- evidence_only: 679
+- insufficient_evidence: 1
 
 ## Repository dossiers
 
@@ -640,8 +641,33 @@ Updated: 2027-01-01T21:52:36+00:00
 | ecr-cleanup-lambda-73850657 | evidence_only | [ecr-cleanup-lambda-73850657.md](ecr-cleanup-lambda-73850657.md) | [ecr-cleanup-lambda-73850657.yaml](ecr-cleanup-lambda-73850657.yaml) |
 | ecs-cluster-manager-155621991 | evidence_only | [ecs-cluster-manager-155621991.md](ecs-cluster-manager-155621991.md) | [ecs-cluster-manager-155621991.yaml](ecs-cluster-manager-155621991.yaml) |
 | ecs-nginx-reverse-proxy-93189774 | evidence_only | [ecs-nginx-reverse-proxy-93189774.md](ecs-nginx-reverse-proxy-93189774.md) | [ecs-nginx-reverse-proxy-93189774.yaml](ecs-nginx-reverse-proxy-93189774.yaml) |
+| ecs-refarch-continuous-deployment-61420777 | evidence_only | [ecs-refarch-continuous-deployment-61420777.md](ecs-refarch-continuous-deployment-61420777.md) | [ecs-refarch-continuous-deployment-61420777.yaml](ecs-refarch-continuous-deployment-61420777.yaml) |
+| ecs-refarch-service-discovery-55440642 | evidence_only | [ecs-refarch-service-discovery-55440642.md](ecs-refarch-service-discovery-55440642.md) | [ecs-refarch-service-discovery-55440642.yaml](ecs-refarch-service-discovery-55440642.yaml) |
+| ecs-secrets-65053936 | evidence_only | [ecs-secrets-65053936.md](ecs-secrets-65053936.md) | [ecs-secrets-65053936.yaml](ecs-secrets-65053936.yaml) |
+| ecs-swift-sample-app-72232913 | insufficient_evidence | [ecs-swift-sample-app-72232913.md](ecs-swift-sample-app-72232913.md) | [ecs-swift-sample-app-72232913.yaml](ecs-swift-sample-app-72232913.yaml) |
+| ecs-task-kite-33103323 | evidence_only | [ecs-task-kite-33103323.md](ecs-task-kite-33103323.md) | [ecs-task-kite-33103323.yaml](ecs-task-kite-33103323.yaml) |
+| edo-992241860 | evidence_only | [edo-992241860.md](edo-992241860.md) | [edo-992241860.yaml](edo-992241860.yaml) |
+| eks-auto-mode-ebs-migration-tool-976229511 | evidence_only | [eks-auto-mode-ebs-migration-tool-976229511.md](eks-auto-mode-ebs-migration-tool-976229511.md) | [eks-auto-mode-ebs-migration-tool-976229511.yaml](eks-auto-mode-ebs-migration-tool-976229511.yaml) |
+| eks-node-viewer-575555632 | evidence_only | [eks-node-viewer-575555632.md](eks-node-viewer-575555632.md) | [eks-node-viewer-575555632.yaml](eks-node-viewer-575555632.yaml) |
+| eks-perf-tests-370876103 | evidence_only | [eks-perf-tests-370876103.md](eks-perf-tests-370876103.md) | [eks-perf-tests-370876103.yaml](eks-perf-tests-370876103.yaml) |
+| eksdemo-602343333 | evidence_only | [eksdemo-602343333.md](eksdemo-602343333.md) | [eksdemo-602343333.yaml](eksdemo-602343333.yaml) |
+| elasticache-cluster-config-net-21672795 | evidence_only | [elasticache-cluster-config-net-21672795.md](elasticache-cluster-config-net-21672795.md) | [elasticache-cluster-config-net-21672795.yaml](elasticache-cluster-config-net-21672795.yaml) |
+| elasticache-hybrid-architecture-demo-99036729 | evidence_only | [elasticache-hybrid-architecture-demo-99036729.md](elasticache-hybrid-architecture-demo-99036729.md) | [elasticache-hybrid-architecture-demo-99036729.yaml](elasticache-hybrid-architecture-demo-99036729.yaml) |
+| elasticache-integration-client-1338935420 | evidence_only | [elasticache-integration-client-1338935420.md](elasticache-integration-client-1338935420.md) | [elasticache-integration-client-1338935420.yaml](elasticache-integration-client-1338935420.yaml) |
+| emr-dynamodb-connector-65947212 | evidence_only | [emr-dynamodb-connector-65947212.md](emr-dynamodb-connector-65947212.md) | [emr-dynamodb-connector-65947212.yaml](emr-dynamodb-connector-65947212.yaml) |
+| emr-notebooks-magics-419211122 | evidence_only | [emr-notebooks-magics-419211122.md](emr-notebooks-magics-419211122.md) | [emr-notebooks-magics-419211122.yaml](emr-notebooks-magics-419211122.yaml) |
+| engineering-development-hub-212436034 | evidence_only | [engineering-development-hub-212436034.md](engineering-development-hub-212436034.md) | [engineering-development-hub-212436034.yaml](engineering-development-hub-212436034.yaml) |
 | eventwinnower-1199870788 | evidence_only | [eventwinnower-1199870788.md](eventwinnower-1199870788.md) | [eventwinnower-1199870788.yaml](eventwinnower-1199870788.yaml) |
+| export-for-vcenter-995018665 | evidence_only | [export-for-vcenter-995018665.md](export-for-vcenter-995018665.md) | [export-for-vcenter-995018665.yaml](export-for-vcenter-995018665.yaml) |
+| extending-the-context-length-of-open-source-llms-671262560 | evidence_only | [extending-the-context-length-of-open-source-llms-671262560.md](extending-the-context-length-of-open-source-llms-671262560.md) | [extending-the-context-length-of-open-source-llms-671262560.yaml](extending-the-context-length-of-open-source-llms-671262560.yaml) |
+| fargatecli-115078597 | evidence_only | [fargatecli-115078597.md](fargatecli-115078597.md) | [fargatecli-115078597.yaml](fargatecli-115078597.yaml) |
+| fast-differential-privacy-568454288 | evidence_only | [fast-differential-privacy-568454288.md](fast-differential-privacy-568454288.md) | [fast-differential-privacy-568454288.yaml](fast-differential-privacy-568454288.yaml) |
+| fast-pseudoprimes-157301538 | evidence_only | [fast-pseudoprimes-157301538.md](fast-pseudoprimes-157301538.md) | [fast-pseudoprimes-157301538.yaml](fast-pseudoprimes-157301538.yaml) |
 | fastthaig2p-1332692074 | evidence_only | [fastthaig2p-1332692074.md](fastthaig2p-1332692074.md) | [fastthaig2p-1332692074.yaml](fastthaig2p-1332692074.yaml) |
+| federated-amazon-eks-clusters-on-aws-297461379 | evidence_only | [federated-amazon-eks-clusters-on-aws-297461379.md](federated-amazon-eks-clusters-on-aws-297461379.md) | [federated-amazon-eks-clusters-on-aws-297461379.yaml](federated-amazon-eks-clusters-on-aws-297461379.yaml) |
+| ferret-scan-1077776964 | evidence_only | [ferret-scan-1077776964.md](ferret-scan-1077776964.md) | [ferret-scan-1077776964.yaml](ferret-scan-1077776964.yaml) |
+| ferret-scan-mobile-1327854667 | evidence_only | [ferret-scan-mobile-1327854667.md](ferret-scan-mobile-1327854667.md) | [ferret-scan-mobile-1327854667.yaml](ferret-scan-mobile-1327854667.yaml) |
+| fever-124588451 | evidence_only | [fever-124588451.md](fever-124588451.md) | [fever-124588451.yaml](fever-124588451.yaml) |
 | git-llm-pick-1013131524 | evidence_only | [git-llm-pick-1013131524.md](git-llm-pick-1013131524.md) | [git-llm-pick-1013131524.yaml](git-llm-pick-1013131524.yaml) |
 | github-171341712 | evidence_only | [github-171341712.md](github-171341712.md) | [github-171341712.yaml](github-171341712.yaml) |
 | hlat-848084888 | evidence_only | [hlat-848084888.md](hlat-848084888.md) | [hlat-848084888.yaml](hlat-848084888.yaml) |

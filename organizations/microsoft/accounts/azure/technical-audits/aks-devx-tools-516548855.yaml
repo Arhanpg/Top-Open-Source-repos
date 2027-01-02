@@ -1,0 +1,168 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:50:48+00:00'
+evidence_fingerprint: 2acc94e5d2685f0292714c3bf23687f541572c773780f10ffa81de6ce34c8a09
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/aks-devx-tools
+  repository_id: 516548855
+  url: https://github.com/Azure/aks-devx-tools
+  description: Create deployment files and configure GitHub Actions workflows to deploy applications to Azure Kubernetes
+    Service (AKS).
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-11-14T17:42:34Z'
+  stars: 17
+  readme_url: https://github.com/Azure/aks-devx-tools/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7e17d0f0f63335328c3258e6a25919a853fc9241
+  manifest_paths:
+  - package.json
+  - src/ui-test/test-repo/flask-hello-world/requirements.txt
+  source_files_inspected:
+  - src/ui-test/test-repo/flask-hello-world/app.py
+  - src/commands/runDraftTool/helper/commonPrompts.ts
+  - src/commands/runDraftTool/helper/draftCommandBuilder.ts
+  - src/commands/runDraftTool/helper/languages.ts
+  repository_tree:
+    status: captured
+    sha: f162de12ff97a288956e6970a68ee120a359dba6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The AKS DevX extension for Visual Studio Code (Preview) is an extension focused on enhancing your day-to-day
+    life as a developer on Azure Kubernetes Service. This extension is focused on non-cluster developer experiences.
+    If you are more interested in cluster operations, download the aks-extension.
+  why_used: Create deployment files and configure GitHub Actions workflows to deploy applications to Azure Kubernetes
+    Service (AKS).
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - '@azure/arm-authorization'
+    - '@azure/arm-containerregistry'
+    - '@azure/arm-containerservice'
+    - '@azure/arm-dns'
+    - '@azure/arm-keyvault'
+    - '@azure/arm-resources'
+    - '@azure/arm-subscriptions'
+    - '@azure/container-registry'
+    - '@azure/core-auth'
+    - '@azure/identity'
+    - '@azure/keyvault-certificates'
+    - '@azure/ms-rest-azure-env'
+    - '@azure/ms-rest-nodeauth'
+    - '@kubernetes/client-node'
+    - '@microsoft/vscode-azext-azureutils'
+    - '@microsoft/vscode-azext-utils'
+    - '@types/download'
+    - '@types/glob'
+    - '@types/mocha'
+    - '@types/node'
+    - '@types/semver'
+    - '@types/shelljs'
+    - '@types/tmp'
+    - '@types/vscode'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@vscode/test-electron'
+    - Flask
+    - Jinja2
+    - MarkupSafe
+    - Werkzeug
+    - c8
+    - certifi
+    - chardet
+    - charset-normalizer
+    - click
+    - download
+    - eslint
+    - glob
+    - handlebars
+    - idna
+    - itsdangerous
+    - mocha
+    - node-fetch
+    - prettier
+    - requests
+    - semver
+    - shelljs
+    - terser-webpack-plugin
+    - tmp
+    - ts-loader
+    - ts-mockito
+    - typescript
+    - urllib3
+    - vscode-extension-telemetry
+    - vscode-extension-tester
+    - vscode-kubernetes-tools-api
+    - webpack
+    - webpack-cli
+    - yaml
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/ui-test/test-repo/flask-hello-world/app.py,
+    src/commands/runDraftTool/helper/commonPrompts.ts, src/commands/runDraftTool/helper/draftCommandBuilder.ts,
+    src/commands/runDraftTool/helper/languages.ts'
+  setup_and_usage:
+  - 'Installation: 1. Download and install the Azure Kubernetes Service DevX Extension for Visual Studio Code.'
+  - 'Installation: 2. Wait for the extension to finish installing then reload Visual Studio Code when prompted.'
+  - 'Installation: 3. Verify that the extension is installed by browsing your installed extensions and finding Azure
+    Kubernetes Service DevX Extension'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/aks-devx-tools/blob/main/README.md
+  path: README.md
+  blob_sha: 7e17d0f0f63335328c3258e6a25919a853fc9241
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: e09a9d7d1f7ca0156b074a4733af5b54c88dca13
+  retrieved: true
+- type: manifest
+  path: src/ui-test/test-repo/flask-hello-world/requirements.txt
+  blob_sha: ed60e0a3a0139158fb42d5561eaf754db355f52a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 194536
+    JavaScript: 2872
+    Python: 201
+- type: Git tree
+  status: captured
+  sha: f162de12ff97a288956e6970a68ee120a359dba6
+  truncated: false
+- type: source_file
+  path: src/ui-test/test-repo/flask-hello-world/app.py
+  blob_sha: 0f5d1e8be780d190afff9d97e79706dcf1b87fac
+  retrieved: true
+- type: source_file
+  path: src/commands/runDraftTool/helper/commonPrompts.ts
+  blob_sha: ac981ae0f0495333f843cb7c879f4bbdef92e099
+  retrieved: true
+- type: source_file
+  path: src/commands/runDraftTool/helper/draftCommandBuilder.ts
+  blob_sha: 1d4cb53db6a9a09802b6174b77ec5b7d69f66a53
+  retrieved: true
+- type: source_file
+  path: src/commands/runDraftTool/helper/languages.ts
+  blob_sha: beb08dfc2a11d21d376cb4a24bd5bda210087077
+  retrieved: true

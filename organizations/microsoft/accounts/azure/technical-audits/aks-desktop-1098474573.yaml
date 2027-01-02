@@ -1,0 +1,178 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:49:44+00:00'
+evidence_fingerprint: b389cd62cd8586eacae288478155bb49c05ce2030a8aeeff88bf176ea0fd492a
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/aks-desktop
+  repository_id: 1098474573
+  url: https://github.com/Azure/aks-desktop
+  description: AKS desktop delivers an application focused experience for deploying and managing workloads on Azure
+    Kubernetes Service.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-24T14:07:24Z'
+  stars: 117
+  readme_url: https://github.com/Azure/aks-desktop/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8c7262c5d4ef41f3267af0a1fdb68bb1c9d07d05
+  manifest_paths:
+  - package.json
+  - .config/npm/package.json
+  - packages/headlamp-source/package.json
+  - plugins/aks-desktop-theme/package.json
+  - plugins/aks-desktop/package.json
+  - plugins/developer-cluster/package.json
+  source_files_inspected:
+  - plugins/aks-desktop/src/telemetry/index.ts
+  - packages/headlamp-source/src/bin/bundle-plugins.ts
+  - packages/headlamp-source/src/bin/compose-patches.ts
+  - packages/headlamp-source/src/bin/generate-product-manifest.ts
+  repository_tree:
+    status: captured
+    sha: d4d9ad18c21f79078a422e120516f556654adc3c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AKS desktop delivers an application focused experience for deploying and managing workloads on Azure
+    Kubernetes Service.
+  why_used: AKS desktop delivers an application focused experience for deploying and managing workloads on Azure
+    Kubernetes Service.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@azure/arm-resourcegraph'
+    - '@azure/arm-subscriptions'
+    - '@azure/identity'
+    - '@guidepup/virtual-screen-reader'
+    - '@headlamp-k8s/headlamp-source'
+    - '@kinvolk/headlamp-plugin'
+    - '@microsoft/applicationinsights-core-js'
+    - '@microsoft/applicationinsights-web'
+    - '@octokit/rest'
+    - '@playwright/test'
+    - '@reduxjs/toolkit'
+    - '@rollup/rollup-darwin-arm64'
+    - '@rollup/rollup-darwin-x64'
+    - '@rollup/rollup-linux-arm64-gnu'
+    - '@rollup/rollup-linux-arm64-musl'
+    - '@rollup/rollup-linux-x64-gnu'
+    - '@rollup/rollup-linux-x64-musl'
+    - '@rollup/rollup-win32-arm64-msvc'
+    - '@rollup/rollup-win32-x64-msvc'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@types/libsodium-wrappers'
+    - '@types/node'
+    - '@types/react'
+    - '@vitest/coverage-istanbul'
+    - concurrently
+    - cross-env
+    - cross-spawn
+    - eslint-plugin-no-barrel-files
+    - husky
+    - insights-plugin
+    - jsdom
+    - knip
+    - libsodium-wrappers
+    - lint-staged
+    - npm
+    - react
+    - react-dom
+    - recharts
+    - tsx
+    - typescript
+    - vitest
+    - yaml
+    - zod
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: plugins/aks-desktop/src/telemetry/index.ts,
+    packages/headlamp-source/src/bin/bundle-plugins.ts, packages/headlamp-source/src/bin/compose-patches.ts, packages/headlamp-source/src/bin/generate-product-manifest.ts'
+  setup_and_usage:
+  - 'Installation: Please download the latest release for your platform from the Releases page.'
+  - 'Installation: When a release includes signed checksums, follow'
+  - 'Installation: Verifying release downloads to authenticate the'
+  - 'Installation: manifest and check your download.'
+  - 'Installation: AKS desktop checks GitHub for a newer release each time it starts and shows a'
+  - 'Installation: notice when there is one. After an upgrade, it also shows the release notes once.'
+  - 'Installation: To turn both off, set the HEADLAMP_CHECK_FOR_UPDATES environment variable to'
+  - 'Installation: false. The bell icon in the notice also turns both off, but the app has no'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/aks-desktop/blob/main/README.md
+  path: README.md
+  blob_sha: 8c7262c5d4ef41f3267af0a1fdb68bb1c9d07d05
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: aeb24bf467914cc1891383cbaf84bb83f929e476
+  retrieved: true
+- type: manifest
+  path: .config/npm/package.json
+  blob_sha: 6054737122b82442e3c40f30b65adae65dfe50fc
+  retrieved: true
+- type: manifest
+  path: packages/headlamp-source/package.json
+  blob_sha: 9c32d727e194d461f4d862026cf0b93a5506b346
+  retrieved: true
+- type: manifest
+  path: plugins/aks-desktop-theme/package.json
+  blob_sha: 1e2006db5ffce0a3507b0c0ff59fd60ea012a5c3
+  retrieved: true
+- type: manifest
+  path: plugins/aks-desktop/package.json
+  blob_sha: 51a39517a791337f74a0476fe3b0ce78f7a005a0
+  retrieved: true
+- type: manifest
+  path: plugins/developer-cluster/package.json
+  blob_sha: 3117c2c6fe77d85848e183e01f47c675187a92c9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 5403311
+    JavaScript: 61138
+    Python: 14526
+    Shell: 6076
+    Dockerfile: 1155
+- type: Git tree
+  status: captured
+  sha: d4d9ad18c21f79078a422e120516f556654adc3c
+  truncated: false
+- type: source_file
+  path: plugins/aks-desktop/src/telemetry/index.ts
+  blob_sha: 5670acaed2ee9d334ee84a7bb847130c6205a26c
+  retrieved: true
+- type: source_file
+  path: packages/headlamp-source/src/bin/bundle-plugins.ts
+  blob_sha: d7ee2f956c7b0bd009d26e1444823745b7c95d1c
+  retrieved: true
+- type: source_file
+  path: packages/headlamp-source/src/bin/compose-patches.ts
+  blob_sha: 13df876d1fb7c4289e460c0559cba36754eaec6c
+  retrieved: true
+- type: source_file
+  path: packages/headlamp-source/src/bin/generate-product-manifest.ts
+  blob_sha: 4ffb3555e291630247bd9bc96daaab762d767ec7
+  retrieved: true

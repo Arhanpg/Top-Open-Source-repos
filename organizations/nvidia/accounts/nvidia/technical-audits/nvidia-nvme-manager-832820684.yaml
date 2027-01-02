@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:30:48+00:00'
+evidence_fingerprint: 6da5f159f9a071f97b02e2664e659c54f0af8c62e99efac62627bbe5fe7e3e30
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nvidia-nvme-manager
+  repository_id: 832820684
+  url: https://github.com/NVIDIA/nvidia-nvme-manager
+  description: Manage NVME drives via MCTP
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-09T12:54:08Z'
+  stars: 16
+  readme_url: https://github.com/NVIDIA/nvidia-nvme-manager/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: 3fb30e8803230b48e9b1d4050f14c25269013a60
+  manifest_paths: []
+  source_files_inspected:
+  - src/NVMeDevice.cpp
+  - src/NVMeDeviceMain.cpp
+  - src/NVMeFwUpdateHandler.cpp
+  - src/NVMeMi.cpp
+  repository_tree:
+    status: captured
+    sha: 24a8a9defd4f7cb00d017eeeddccf35c4e455d13
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A D-Bus based NVMe device management daemon for OpenBMC systems. This service discovers, monitors, and
+    manages NVMe drives through the NVMe Management Interface (NVMe-MI) over MCTP (Management Component Transport
+    Protocol).
+  why_used: Manage NVME drives via MCTP
+  core_features:
+  - name: '**Parallel Updates**: Update multiple NVMe drives simultaneously'
+    description: '**Parallel Updates**: Update multiple NVMe drives simultaneously'
+    evidence:
+    - README.md#Tool Features
+  - name: '**Chunked Transfer**: Downloads firmware in 4KB chunks for reliability'
+    description: '**Chunked Transfer**: Downloads firmware in 4KB chunks for reliability'
+    evidence:
+    - README.md#Tool Features
+  - name: '**Retry Logic**: Automatic retry for transient failures'
+    description: '**Retry Logic**: Automatic retry for transient failures'
+    evidence:
+    - README.md#Tool Features
+  - name: '**Event Logging**: Generates Redfish-style events for update progress'
+    description: '**Event Logging**: Generates Redfish-style events for update progress'
+    evidence:
+    - README.md#Tool Features
+  - name: '**D-Bus Integration**: Logs update events to OpenBMC logging infrastructure'
+    description: '**D-Bus Integration**: Logs update events to OpenBMC logging infrastructure'
+    evidence:
+    - README.md#Tool Features
+  technology_stack:
+    languages:
+    - C++
+    - Meson
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/NVMeDevice.cpp,
+    src/NVMeDeviceMain.cpp, src/NVMeFwUpdateHandler.cpp, src/NVMeMi.cpp'
+  setup_and_usage:
+  - 'Tool Usage: NVMeFwUpdate /path/to/firmware.bin GB232 \'
+  - 'Tool Usage: /xyz/openbmc_project/inventory/system/chassis/motherboard/drive 200'
+  - 'Tool Usage: #Update multiple drives in parallel'
+  - 'Tool Usage: NVMeFwUpdate /path/to/firmware.bin GB232 \'
+  - 'Tool Usage: /xyz/openbmc_project/inventory/system/chassis/motherboard/drive 200 201 202'
+  - 'Tool Usage: #Enable verbose logging'
+  - 'Tool Usage: NVMeFwUpdate /path/to/firmware.bin GB232 \'
+  - 'Tool Usage: /xyz/openbmc_project/inventory/system/chassis/motherboard/drive 200 201 -v'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nvidia-nvme-manager/blob/develop/README.md
+  path: README.md
+  blob_sha: 3fb30e8803230b48e9b1d4050f14c25269013a60
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 321489
+    Meson: 8999
+    C: 809
+- type: Git tree
+  status: captured
+  sha: 24a8a9defd4f7cb00d017eeeddccf35c4e455d13
+  truncated: false
+- type: source_file
+  path: src/NVMeDevice.cpp
+  blob_sha: f0bf46d267892e9b425db12c97c82358164eff2a
+  retrieved: true
+- type: source_file
+  path: src/NVMeDeviceMain.cpp
+  blob_sha: bdda90eb4280b05a7eadec596b88f835ca318de3
+  retrieved: true
+- type: source_file
+  path: src/NVMeFwUpdateHandler.cpp
+  blob_sha: 09a853e408db6672f232a3e3ba6defe005aef35b
+  retrieved: true
+- type: source_file
+  path: src/NVMeMi.cpp
+  blob_sha: dc8b762bbdfa233865c26443ef7748161d5824a0
+  retrieved: true

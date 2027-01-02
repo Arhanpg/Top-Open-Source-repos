@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:27:52+00:00'
+evidence_fingerprint: 383953b1e164c21560e24fc103ddbace01e2976170fcea92d7a61da751943090
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/firestore-ecosystem
+  repository_id: 1478379295
+  url: https://github.com/GoogleCloudPlatform/firestore-ecosystem
+  description: Open-source tools for Google Cloud Firestore
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-25T20:44:16Z'
+  stars: 0
+  readme_url: https://github.com/GoogleCloudPlatform/firestore-ecosystem/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e76e6c0e28d1048a762892baa79763d36210f1a4
+  manifest_paths:
+  - firesync/go.mod
+  - test-infra/go.mod
+  - firesync/e2e/go.mod
+  source_files_inspected:
+  - firesync/cmd/firesync/main.go
+  - firesync/cmd/firesync/cli.go
+  - firesync/cmd/firesync/cli_test.go
+  - firesync/cmd/firesync/main_test.go
+  repository_tree:
+    status: captured
+    sha: c1f0da37bccdddc41e55a5bc541a211ae1443dee
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository serves as a central hub for resources related to Google Cloud Firestore, providing links
+    to various tools, libraries, and documentation that contribute to the Firestore Ecosystem.
+  why_used: Open-source tools for Google Cloud Firestore
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/GoogleCloudPlatform/firestore-ecosystem/firesync
+    - github.com/GoogleCloudPlatform/firestore-ecosystem/test-infra
+    - github.com/golang/snappy
+    - github.com/google/go-cmp
+    - github.com/klauspost/compress
+    - github.com/montanaflynn/stats
+    - github.com/sirupsen/logrus
+    - github.com/xdg-go/pbkdf2
+    - github.com/xdg-go/scram
+    - github.com/xdg-go/stringprep
+    - github.com/youmark/pkcs8
+    - go.mongodb.org/mongo-driver
+    - golang.org/x/crypto
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/text
+    - golang.org/x/time
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: firesync/cmd/firesync/main.go,
+    firesync/cmd/firesync/cli.go, firesync/cmd/firesync/cli_test.go, firesync/cmd/firesync/main_test.go'
+  setup_and_usage: []
+  limitations:
+  - 'Security: For reporting security vulnerabilities, see SECURITY.md.'
+  - 'Security: Eligibility for the Google Open Source Software Vulnerability Rewards Program is determined by the
+    Google Open Source Software Vulnerability Reward Program Rules.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/firestore-ecosystem/blob/main/README.md
+  path: README.md
+  blob_sha: e76e6c0e28d1048a762892baa79763d36210f1a4
+  retrieved: true
+- type: manifest
+  path: firesync/go.mod
+  blob_sha: bef44e0279053c4244ee8ecd2bed5fc10bd98f22
+  retrieved: true
+- type: manifest
+  path: test-infra/go.mod
+  blob_sha: 388f746ddf141011af8dd77acb457d2b20a86980
+  retrieved: true
+- type: manifest
+  path: firesync/e2e/go.mod
+  blob_sha: ba4bbb0fbaaad06790a165860988ebf1f269e9d7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 2086848
+- type: Git tree
+  status: captured
+  sha: c1f0da37bccdddc41e55a5bc541a211ae1443dee
+  truncated: false
+- type: source_file
+  path: firesync/cmd/firesync/main.go
+  blob_sha: 499a947c40eaff9bcf6f77902ffc9cc8486f9a58
+  retrieved: true
+- type: source_file
+  path: firesync/cmd/firesync/cli.go
+  blob_sha: fbce4980cde2543ec618936171e4c46d596bbab5
+  retrieved: true
+- type: source_file
+  path: firesync/cmd/firesync/cli_test.go
+  blob_sha: bd5f6673424e6aa4f0eb6b460011cd2fa723a47d
+  retrieved: true
+- type: source_file
+  path: firesync/cmd/firesync/main_test.go
+  blob_sha: 29d18c1a8e9438e2746cb6e2a47163a0fa277a05
+  retrieved: true

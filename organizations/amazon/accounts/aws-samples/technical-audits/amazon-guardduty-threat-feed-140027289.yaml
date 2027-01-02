@@ -1,0 +1,75 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:24:56+00:00'
+evidence_fingerprint: a6ec5ddc1c99b37e52d42df6c2afa7c24948480fafc7dfe910c8df792c42fe6c
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-guardduty-threat-feed
+  repository_id: 140027289
+  url: https://github.com/aws-samples/amazon-guardduty-threat-feed
+  description: 'Guard Duty Threat Feed: Automatically keeps FIRE_EYE feeds updated'
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-08-17T02:33:16Z'
+  stars: 18
+  readme_url: https://github.com/aws-samples/amazon-guardduty-threat-feed/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a06665c2eeec2d5583ffc3891e9935111de28c9f
+  manifest_paths: []
+  source_files_inspected:
+  - deployment/build-s3-dist.sh
+  - source/guard-duty-threat-feed/lambda_function.py
+  repository_tree:
+    status: captured
+    sha: d098b392eb0878b50463ce9cc249df5df0e6f30d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Third party threat feed ingestion to Amazon GuardDuty
+  why_used: 'Guard Duty Threat Feed: Automatically keeps FIRE_EYE feeds updated'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: deployment/build-s3-dist.sh,
+    source/guard-duty-threat-feed/lambda_function.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-guardduty-threat-feed/blob/master/README.md
+  path: README.md
+  blob_sha: a06665c2eeec2d5583ffc3891e9935111de28c9f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 11703
+    Shell: 4430
+- type: Git tree
+  status: captured
+  sha: d098b392eb0878b50463ce9cc249df5df0e6f30d
+  truncated: false
+- type: source_file
+  path: deployment/build-s3-dist.sh
+  blob_sha: 01abed48d68625f6bfded088971407ab1efe4d67
+  retrieved: true
+- type: source_file
+  path: source/guard-duty-threat-feed/lambda_function.py
+  blob_sha: 474b33f52c134ab825093158ddf23b97a59d82e8
+  retrieved: true

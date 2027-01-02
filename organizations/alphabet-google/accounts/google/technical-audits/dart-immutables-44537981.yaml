@@ -1,0 +1,70 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:38:23+00:00'
+evidence_fingerprint: 91821855b4389c6c7ec3651d830729be3b17fb52646207112c36e5ebbeb5fe86
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/dart-immutables
+  repository_id: 44537981
+  url: https://github.com/google/dart-immutables
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2015-10-19T14:34:45Z'
+  stars: 6
+  readme_url: https://github.com/google/dart-immutables/blob/master/README.md
+  readme_path: README.md
+  readme_sha: dc418d94bc90dcb81ff7f38f8e2584811886d543
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 8ec0dfcc7c2d3f99e62d9603b333c27c20b1ec52
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: An experiment on wrapping arbitrary values to make them *recursively* immutable.
+  why_used: An experiment on wrapping arbitrary values to make them *recursively* immutable.
+  core_features: []
+  technology_stack:
+    languages:
+    - Dart
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Note on mirror usage: This library does not require any symbol to be preserved, but does need some'
+  - 'Note on mirror usage: way to call getters / methods by symbol (not by name). This is currently done'
+  - 'Note on mirror usage: with the smoke library, but since I'
+  - 'Note on mirror usage: haven''t written the required transformer yet the whole immutable library is just'
+  - 'Note on mirror usage: disabled when compiling with dart2js.'
+  - 'Usage: For instance, if you have a class Foo that you want to expose as immutable:'
+  - 'Usage: import ''package:di/di.dart'';'
+  - 'Usage: import ''package:immutables/immutables.dart'';'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/dart-immutables/blob/master/README.md
+  path: README.md
+  blob_sha: dc418d94bc90dcb81ff7f38f8e2584811886d543
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Dart: 40389
+- type: Git tree
+  status: captured
+  sha: 8ec0dfcc7c2d3f99e62d9603b333c27c20b1ec52
+  truncated: false

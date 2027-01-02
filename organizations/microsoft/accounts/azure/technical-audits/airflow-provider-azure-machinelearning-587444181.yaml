@@ -1,0 +1,138 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:29:28+00:00'
+evidence_fingerprint: d8d4265a8890539500393b5c59e10844df9020d917c8c3e651feb0c9d315b062
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/airflow-provider-azure-machinelearning
+  repository_id: 587444181
+  url: https://github.com/Azure/airflow-provider-azure-machinelearning
+  description: Airflow provider for Azure Machine Learning
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-06-18T00:11:32Z'
+  stars: 8
+  readme_url: https://github.com/Azure/airflow-provider-azure-machinelearning/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 437d0129e646a51f050270efcba8c83dbef39232
+  manifest_paths:
+  - Makefile
+  - pyproject.toml
+  - dev/requirements.txt
+  - dev/local/Dockerfile
+  - dev/local/Makefile
+  - dev/pypi/Makefile
+  source_files_inspected:
+  - airflow_provider_azure_machinelearning/example_dags/dags_data/jobs/single-step/lightgbm/iris/src/main.py
+  - airflow_provider_azure_machinelearning/example_dags/dags_data/jobs/single-step/lightgbm/src/main.py
+  - airflow_provider_azure_machinelearning/example_dags/dags_data/jobs/single-step/scikit-learn/diabetes/src/main.py
+  - airflow_provider_azure_machinelearning/example_dags/dags_data/jobs/pipeline/1g_pipeline_with_parallel_nodes/src/file_batch_inference.py
+  repository_tree:
+    status: captured
+    sha: 2c39c9cea8639711c1f65165a6731c4f218e5dc1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Airflow Provider for Azure Machine Learning
+  why_used: Airflow provider for Azure Machine Learning
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Dockerfile
+    - Makefile
+    - Roff
+    frameworks_and_libraries: []
+    dependencies:
+    - apache-airflow
+    - azure-ai-ml
+    - black
+    - flake8
+    - pre-commit
+    - pytest
+    - setuptools
+    - twine
+    - wheel
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: airflow_provider_azure_machinelearning/example_dags/dags_data/jobs/single-step/lightgbm/iris/src/main.py,
+    airflow_provider_azure_machinelearning/example_dags/dags_data/jobs/single-step/lightgbm/src/main.py, airflow_provider_azure_machinelearning/example_dags/dags_data/jobs/single-step/scikit-learn/diabetes/src/main.py,
+    airflow_provider_azure_machinelearning/example_dags/dags_data/jobs/pipeline/1g_pipeline_with_parallel_nodes/src/file_batch_inference.py'
+  setup_and_usage:
+  - 'Installation: In you Apache Airflow instance, run:'
+  - 'Installation: pip install airflow-provider-azure-machinelearning'
+  - 'Installation: Or, try it out by following examples in the dev folder, or Airflow''s How-to-Guide to set up
+    Airflow in Docker containers.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/airflow-provider-azure-machinelearning/blob/main/README.md
+  path: README.md
+  blob_sha: 437d0129e646a51f050270efcba8c83dbef39232
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: fecb382aabd5280f70c3b629e6516f592e051e47
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 63c7ee90a5f2a4eecafbdef5340a429f2cab5785
+  retrieved: true
+- type: manifest
+  path: dev/requirements.txt
+  blob_sha: 4d3171b8a945e519f57c009b8d66737c4f5f6d03
+  retrieved: true
+- type: manifest
+  path: dev/local/Dockerfile
+  blob_sha: 33be5348954d7838454ae0745fe8eff0209b75f8
+  retrieved: true
+- type: manifest
+  path: dev/local/Makefile
+  blob_sha: 33cf348f0d840334a061de3f3679617ad616ccb0
+  retrieved: true
+- type: manifest
+  path: dev/pypi/Makefile
+  blob_sha: 06edb431de946563ca890dcd64010582eec9c76c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 172668
+    Python: 159712
+    Dockerfile: 1421
+    Makefile: 968
+    Roff: 58
+- type: Git tree
+  status: captured
+  sha: 2c39c9cea8639711c1f65165a6731c4f218e5dc1
+  truncated: false
+- type: source_file
+  path: airflow_provider_azure_machinelearning/example_dags/dags_data/jobs/single-step/lightgbm/iris/src/main.py
+  blob_sha: cacb934b2c04e8b7a2618c04e11917488fe3f9e9
+  retrieved: true
+- type: source_file
+  path: airflow_provider_azure_machinelearning/example_dags/dags_data/jobs/single-step/lightgbm/src/main.py
+  blob_sha: cacb934b2c04e8b7a2618c04e11917488fe3f9e9
+  retrieved: true
+- type: source_file
+  path: airflow_provider_azure_machinelearning/example_dags/dags_data/jobs/single-step/scikit-learn/diabetes/src/main.py
+  blob_sha: 19e6a8aceaea4b7d55ed037a7778720a8596a080
+  retrieved: true
+- type: source_file
+  path: airflow_provider_azure_machinelearning/example_dags/dags_data/jobs/pipeline/1g_pipeline_with_parallel_nodes/src/file_batch_inference.py
+  blob_sha: 085d001256c43d1fbf3591952036a9b6747964d2
+  retrieved: true

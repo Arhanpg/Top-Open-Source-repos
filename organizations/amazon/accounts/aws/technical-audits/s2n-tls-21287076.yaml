@@ -1,0 +1,148 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:31:13+00:00'
+evidence_fingerprint: ed5e27ee041403ae7eb19c73d56651d58a49c59a901f355340504d39ec36e9f5
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/s2n-tls
+  repository_id: 21287076
+  url: https://github.com/aws/s2n-tls
+  description: An implementation of the TLS/SSL protocols
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-25T00:10:06Z'
+  stars: 4797
+  readme_url: https://github.com/aws/s2n-tls/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 920ea3b293caed896dd04b71810d56ea7e5ac2de
+  manifest_paths:
+  - CMakeLists.txt
+  - Makefile
+  - bin/Makefile
+  - coverage/Makefile
+  - crypto/Makefile
+  - error/Makefile
+  source_files_inspected:
+  - bindings/rust-examples/io-callbacks/src/lib.rs
+  - bindings/rust-examples/key-logging/src/lib.rs
+  - bindings/rust/aws-kms-tls-auth/src/lib.rs
+  - bindings/rust/extended/generate/src/main.rs
+  repository_tree:
+    status: captured
+    sha: c83e64d9c029974c3cd7e590bbe5d52f816a9a41
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: s2n-tls is a C99 implementation of the TLS/SSL protocols that is designed to be simple, small, fast,
+    and with security as a priority. It is released and licensed under the Apache License 2.0.
+  why_used: An implementation of the TLS/SSL protocols
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Rust
+    - Python
+    - Makefile
+    - Shell
+    - CMake
+    - Rocq Prover
+    - Nix
+    - Ruby
+    - Perl
+    - Java
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bindings/rust-examples/io-callbacks/src/lib.rs,
+    bindings/rust-examples/key-logging/src/lib.rs, bindings/rust/aws-kms-tls-auth/src/lib.rs, bindings/rust/extended/generate/src/main.rs'
+  setup_and_usage: []
+  limitations:
+  - 'Platform Support: We’ve listed the distributions and platforms under two tiers: Tier 1 platforms are guaranteed
+    to build, run, and pass tests in CI. Tier 2 platforms are guaranteed to build and we''ll address issues opened
+    against them, but they aren''t currently running in our CI and are not actively reviewed with every commit.
+    If you use a platform not listed below '
+  - 'Security issue notifications: If you discover a potential security issue in s2n-tls we ask that you notify'
+  - 'Security issue notifications: AWS Security via our vulnerability reporting page. Please do **not** create a
+    public github issue.'
+  - 'Security issue notifications: If you package or distribute s2n-tls, or use s2n-tls as part of a large multi-user
+    service, you may be eligible for pre-notification of future s2n-tls releases. Please contact s2n-pre-notification@amazon.com.'
+  - 'Security issue notifications: See our Security Reporting Policy for additional guidance on issues considered
+    in-scope for our threat model.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/s2n-tls/blob/main/README.md
+  path: README.md
+  blob_sha: 920ea3b293caed896dd04b71810d56ea7e5ac2de
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 9b69b416b5c412d29b75f024f3c7e34a821c7bdd
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 545e6519031b231ab941b89bd3a22938a2cdf533
+  retrieved: true
+- type: manifest
+  path: bin/Makefile
+  blob_sha: d8b99470b9dd63896ada6e19bcd5b52a19f71c16
+  retrieved: true
+- type: manifest
+  path: coverage/Makefile
+  blob_sha: ef378af32c28148b9a6921c77f269d004aed6c3d
+  retrieved: true
+- type: manifest
+  path: crypto/Makefile
+  blob_sha: a7fad2c31140dca45e396d34507ff60167889ee0
+  retrieved: true
+- type: manifest
+  path: error/Makefile
+  blob_sha: 1baa3eef27d7d44b00cd2df5f6373241c95241ed
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 8977199
+    Rust: 1472104
+    Python: 328036
+    Makefile: 274597
+    Shell: 222067
+    CMake: 43234
+    Rocq Prover: 29938
+    Nix: 16050
+    Ruby: 6523
+    Perl: 4252
+    Java: 3761
+    HTML: 686
+- type: Git tree
+  status: captured
+  sha: c83e64d9c029974c3cd7e590bbe5d52f816a9a41
+  truncated: false
+- type: source_file
+  path: bindings/rust-examples/io-callbacks/src/lib.rs
+  blob_sha: 1d21d80b3a311cc355e283df80f0e89672783b77
+  retrieved: true
+- type: source_file
+  path: bindings/rust-examples/key-logging/src/lib.rs
+  blob_sha: 8feed34d9dfc67493b87a4d65fc2176040389caf
+  retrieved: true
+- type: source_file
+  path: bindings/rust/aws-kms-tls-auth/src/lib.rs
+  blob_sha: ee84f2b710a7133eab38caad99a0051aa7e84294
+  retrieved: true
+- type: source_file
+  path: bindings/rust/extended/generate/src/main.rs
+  blob_sha: 7c98cbdf3a7930cfaa4b6d6ecdc2a9b00a107fa9
+  retrieved: true

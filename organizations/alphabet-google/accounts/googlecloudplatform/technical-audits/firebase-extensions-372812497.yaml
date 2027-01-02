@@ -1,0 +1,181 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:25:44+00:00'
+evidence_fingerprint: a9584086b267bebb4a36a9517c7521deae837aa514ed17c1b18c3cba9fa269f2
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/firebase-extensions
+  repository_id: 372812497
+  url: https://github.com/GoogleCloudPlatform/firebase-extensions
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-21T02:35:37Z'
+  stars: 125
+  readme_url: https://github.com/GoogleCloudPlatform/firebase-extensions/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bf944ec79bc2c917b91c5e617cd943fef3f39867
+  manifest_paths:
+  - package.json
+  - firestore-incremental-capture-pipeline/pom.xml
+  - _emulator/functions/package.json
+  - bigquery-firestore-export/functions/package.json
+  - firestore-genai-chatbot/functions/package.json
+  - firestore-incremental-capture/functions/package.json
+  source_files_inspected:
+  - bigquery-firestore-export/functions/src/index.ts
+  - firestore-genai-chatbot/functions/src/firestore-onwrite-processor/index.ts
+  - firestore-genai-chatbot/functions/src/generative-client/index.ts
+  - firestore-genai-chatbot/functions/src/index.ts
+  repository_tree:
+    status: captured
+    sha: 3ffdc638f74b7eab92ab695de02d545c563f4029
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the source for Firebase Extensions produced by the Google Cloud team.
+  why_used: This repository contains the source for Firebase Extensions produced by the Google Cloud team.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Java
+    - Shell
+    - Go Template
+    frameworks_and_libraries: []
+    dependencies:
+    - '@genkit-ai/firebase'
+    - '@genkit-ai/google-genai'
+    - '@google-ai/generativelanguage'
+    - '@google-cloud/aiplatform'
+    - '@google-cloud/bigquery'
+    - '@google-cloud/bigquery-data-transfer'
+    - '@google-cloud/cloudbuild'
+    - '@google-cloud/dataflow'
+    - '@google-cloud/firestore'
+    - '@google-cloud/precise-date'
+    - '@google-cloud/pubsub'
+    - '@google-cloud/spanner'
+    - '@google-cloud/vertexai'
+    - '@google/generative-ai'
+    - '@invertase/firebase-extension-utilities'
+    - '@types/jest'
+    - '@types/lodash.mapvalues'
+    - '@types/node'
+    - '@types/traverse'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - beam-runners-direct-java
+    - beam-runners-google-cloud-dataflow-java
+    - beam-sdks-java-core
+    - beam-sdks-java-io-google-cloud-platform
+    - concurrently
+    - dotenv
+    - eslint
+    - eslint-config-google
+    - eslint-plugin-import
+    - eslint-plugin-prettier
+    - exec-maven-plugin
+    - firebase-admin
+    - firebase-functions
+    - firebase-functions-test
+    - genkit
+    - google-auth-library
+    - google-gax
+    - gts
+    - jest
+    - junit
+    - lerna
+    - lodash.mapvalues
+    - maven-jar-plugin
+    - maven-shade-plugin
+    - maven-surefire-plugin
+    - mocked-env
+    - node-gyp
+    - pipeline
+    - prettier
+    - rimraf
+    - slf4j-api
+    - slf4j-simple
+    - traverse
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bigquery-firestore-export/functions/src/index.ts,
+    firestore-genai-chatbot/functions/src/firestore-onwrite-processor/index.ts, firestore-genai-chatbot/functions/src/generative-client/index.ts,
+    firestore-genai-chatbot/functions/src/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/firebase-extensions/blob/main/README.md
+  path: README.md
+  blob_sha: bf944ec79bc2c917b91c5e617cd943fef3f39867
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 19aa9d19666bcab145a32c8d5b5c5e311132a9a9
+  retrieved: true
+- type: manifest
+  path: firestore-incremental-capture-pipeline/pom.xml
+  blob_sha: a0272398871f4c7a03dd8e599e9d4fdc14ddd80d
+  retrieved: true
+- type: manifest
+  path: _emulator/functions/package.json
+  blob_sha: aba7aa7e885ec79c3d84d0add9fc2018934918da
+  retrieved: true
+- type: manifest
+  path: bigquery-firestore-export/functions/package.json
+  blob_sha: 344111a40073ae80e14904ec931320c1cd38c87c
+  retrieved: true
+- type: manifest
+  path: firestore-genai-chatbot/functions/package.json
+  blob_sha: 32e4fdc3379273434356b9e9c15af7c5da3dfd75
+  retrieved: true
+- type: manifest
+  path: firestore-incremental-capture/functions/package.json
+  blob_sha: b6ada2bf9c037ef898fd2adf21aeee4b01252033
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 970994
+    JavaScript: 46674
+    Java: 34412
+    Shell: 29291
+    Go Template: 556
+- type: Git tree
+  status: captured
+  sha: 3ffdc638f74b7eab92ab695de02d545c563f4029
+  truncated: false
+- type: source_file
+  path: bigquery-firestore-export/functions/src/index.ts
+  blob_sha: f77aa3cb44ffc7c2aa53255495899ae2dedab5d4
+  retrieved: true
+- type: source_file
+  path: firestore-genai-chatbot/functions/src/firestore-onwrite-processor/index.ts
+  blob_sha: 02bb1b4e3a85925e8151466f14268be07cda23e1
+  retrieved: true
+- type: source_file
+  path: firestore-genai-chatbot/functions/src/generative-client/index.ts
+  blob_sha: be9210c9806856e55ad1732f4dbb440d42f13862
+  retrieved: true
+- type: source_file
+  path: firestore-genai-chatbot/functions/src/index.ts
+  blob_sha: 311870080b9e2ab65a5635d83806d4c76e407d80
+  retrieved: true

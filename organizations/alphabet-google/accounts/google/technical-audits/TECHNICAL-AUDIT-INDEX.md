@@ -1,10 +1,10 @@
 # Technical audits — google
 
-Updated: 2027-01-01T21:52:45+00:00
+Updated: 2027-01-02T09:51:09+00:00
 
 ## Status counts
 
-- evidence_only: 677
+- evidence_only: 702
 - insufficient_evidence: 19
 - manual_reviewed: 8
 
@@ -645,7 +645,32 @@ Updated: 2027-01-01T21:52:45+00:00
 | cvelist-246646555 | evidence_only | [cvelist-246646555.md](cvelist-246646555.md) | [cvelist-246646555.yaml](cvelist-246646555.yaml) |
 | cwd-jmp-31638387 | evidence_only | [cwd-jmp-31638387.md](cwd-jmp-31638387.md) | [cwd-jmp-31638387.yaml](cwd-jmp-31638387.yaml) |
 | cwisstable-448351636 | evidence_only | [cwisstable-448351636.md](cwisstable-448351636.md) | [cwisstable-448351636.yaml](cwisstable-448351636.yaml) |
+| cxx-std-draft-6461354 | evidence_only | [cxx-std-draft-6461354.md](cxx-std-draft-6461354.md) | [cxx-std-draft-6461354.yaml](cxx-std-draft-6461354.yaml) |
+| cyanobyte-175742133 | evidence_only | [cyanobyte-175742133.md](cyanobyte-175742133.md) | [cyanobyte-175742133.yaml](cyanobyte-175742133.yaml) |
+| cybernetic-agent-governance-engine-1291215338 | evidence_only | [cybernetic-agent-governance-engine-1291215338.md](cybernetic-agent-governance-engine-1291215338.md) | [cybernetic-agent-governance-engine-1291215338.yaml](cybernetic-agent-governance-engine-1291215338.yaml) |
+| dagger-7968417 | evidence_only | [dagger-7968417.md](dagger-7968417.md) | [dagger-7968417.yaml](dagger-7968417.yaml) |
+| daguerreotype-672894703 | evidence_only | [daguerreotype-672894703.md](daguerreotype-672894703.md) | [daguerreotype-672894703.yaml](daguerreotype-672894703.yaml) |
+| dana-111172199 | evidence_only | [dana-111172199.md](dana-111172199.md) | [dana-111172199.yaml](dana-111172199.yaml) |
 | daplink-port-280530485 | evidence_only | [daplink-port-280530485.md](daplink-port-280530485.md) | [daplink-port-280530485.yaml](daplink-port-280530485.yaml) |
+| dart-basics-242862131 | evidence_only | [dart-basics-242862131.md](dart-basics-242862131.md) | [dart-basics-242862131.yaml](dart-basics-242862131.yaml) |
+| dart-cli-pkg-190057522 | evidence_only | [dart-cli-pkg-190057522.md](dart-cli-pkg-190057522.md) | [dart-cli-pkg-190057522.yaml](dart-cli-pkg-190057522.yaml) |
+| dart-cli-script-362583771 | evidence_only | [dart-cli-script-362583771.md](dart-cli-script-362583771.md) | [dart-cli-script-362583771.yaml](dart-cli-script-362583771.yaml) |
+| dart-collab-10223486 | evidence_only | [dart-collab-10223486.md](dart-collab-10223486.md) | [dart-collab-10223486.yaml](dart-collab-10223486.yaml) |
+| dart-doc-coverage-33324423 | evidence_only | [dart-doc-coverage-33324423.md](dart-doc-coverage-33324423.md) | [dart-doc-coverage-33324423.yaml](dart-doc-coverage-33324423.yaml) |
+| dart-emacs-plugin-unsupported-21917503 | evidence_only | [dart-emacs-plugin-unsupported-21917503.md](dart-emacs-plugin-unsupported-21917503.md) | [dart-emacs-plugin-unsupported-21917503.yaml](dart-emacs-plugin-unsupported-21917503.yaml) |
+| dart-gif-encoder-11666488 | evidence_only | [dart-gif-encoder-11666488.md](dart-gif-encoder-11666488.md) | [dart-gif-encoder-11666488.yaml](dart-gif-encoder-11666488.yaml) |
+| dart-gl-41054945 | evidence_only | [dart-gl-41054945.md](dart-gl-41054945.md) | [dart-gl-41054945.yaml](dart-gl-41054945.yaml) |
+| dart-glfw-41054902 | evidence_only | [dart-glfw-41054902.md](dart-glfw-41054902.md) | [dart-glfw-41054902.yaml](dart-glfw-41054902.yaml) |
+| dart-google-apps-122464567 | evidence_only | [dart-google-apps-122464567.md](dart-google-apps-122464567.md) | [dart-google-apps-122464567.yaml](dart-google-apps-122464567.yaml) |
+| dart-immutables-44537981 | evidence_only | [dart-immutables-44537981.md](dart-immutables-44537981.md) | [dart-immutables-44537981.yaml](dart-immutables-44537981.yaml) |
+| dart-json-diff-26498342 | evidence_only | [dart-json-diff-26498342.md](dart-json-diff-26498342.md) | [dart-json-diff-26498342.yaml](dart-json-diff-26498342.yaml) |
+| dart-neats-177103495 | evidence_only | [dart-neats-177103495.md](dart-neats-177103495.md) | [dart-neats-177103495.yaml](dart-neats-177103495.yaml) |
+| dart-scissors-44536387 | evidence_only | [dart-scissors-44536387.md](dart-scissors-44536387.md) | [dart-scissors-44536387.yaml](dart-scissors-44536387.yaml) |
+| dart-shapeshift-26498355 | evidence_only | [dart-shapeshift-26498355.md](dart-shapeshift-26498355.md) | [dart-shapeshift-26498355.yaml](dart-shapeshift-26498355.yaml) |
+| dart-sync-socket-12301534 | evidence_only | [dart-sync-socket-12301534.md](dart-sync-socket-12301534.md) | [dart-sync-socket-12301534.yaml](dart-sync-socket-12301534.yaml) |
+| dart-sync-webdriver-12769998 | evidence_only | [dart-sync-webdriver-12769998.md](dart-sync-webdriver-12769998.md) | [dart-sync-webdriver-12769998.yaml](dart-sync-webdriver-12769998.yaml) |
+| dart-tagtree-16852812 | evidence_only | [dart-tagtree-16852812.md](dart-tagtree-16852812.md) | [dart-tagtree-16852812.yaml](dart-tagtree-16852812.yaml) |
+| dart2java-69287409 | evidence_only | [dart2java-69287409.md](dart2java-69287409.md) | [dart2java-69287409.yaml](dart2java-69287409.yaml) |
 | directxshadercompiler-85727471 | evidence_only | [directxshadercompiler-85727471.md](directxshadercompiler-85727471.md) | [directxshadercompiler-85727471.yaml](directxshadercompiler-85727471.yaml) |
 | dom-tutorials-230737408 | evidence_only | [dom-tutorials-230737408.md](dom-tutorials-230737408.md) | [dom-tutorials-230737408.yaml](dom-tutorials-230737408.yaml) |
 | earlgrey-51094210 | evidence_only | [earlgrey-51094210.md](earlgrey-51094210.md) | [earlgrey-51094210.yaml](earlgrey-51094210.yaml) |

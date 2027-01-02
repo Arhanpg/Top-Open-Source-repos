@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:26:08+00:00'
+evidence_fingerprint: 0f8bd16880abded37d4b501767bed5d44dd3b03d1606d0fb2b9de140ce294f76
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/ecs-refarch-service-discovery
+  repository_id: 55440642
+  url: https://github.com/awslabs/ecs-refarch-service-discovery
+  description: 'An EC2 Container Service Reference Architecture for providing Service Discovery to containers using
+    CloudWatch Events, Lambda and Route 53 private hosted zones. '
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-02-20T21:31:23Z'
+  stars: 440
+  readme_url: https://github.com/awslabs/ecs-refarch-service-discovery/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 1228b92d2b65729e5b1e724ff54af2f0e67e58d4
+  manifest_paths:
+  - microservices/goodreads/Dockerfile
+  - microservices/portal/Dockerfile
+  - microservices/twitch/Dockerfile
+  source_files_inspected:
+  - microservices/goodreads/src/goodreads.go
+  - microservices/portal/src/portal.go
+  - microservices/twitch/src/twitch.go
+  - ecs-register-service-dns-lambda.py
+  repository_tree:
+    status: captured
+    sha: e168f2b2ea1c81f1230d2afb561afc735a42820f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Service discovery is a key component of most distributed systems and service-oriented architectures.
+    With service discovery, services are automatically discovered as they get created and terminated on a given
+    infrastructure. This reference architecture illustrates how service discovery can be built on AWS.
+  why_used: An EC2 Container Service Reference Architecture for providing Service Discovery to containers using
+    CloudWatch Events, Lambda and Route 53 private hosted zones.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - HTML
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: microservices/goodreads/src/goodreads.go,
+    microservices/portal/src/portal.go, microservices/twitch/src/twitch.go, ecs-register-service-dns-lambda.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/ecs-refarch-service-discovery/blob/master/README.md
+  path: README.md
+  blob_sha: 1228b92d2b65729e5b1e724ff54af2f0e67e58d4
+  retrieved: true
+- type: manifest
+  path: microservices/goodreads/Dockerfile
+  blob_sha: 3f0a641c7324585b6f9741403d4828be382a06f9
+  retrieved: true
+- type: manifest
+  path: microservices/portal/Dockerfile
+  blob_sha: 853ece0b283050f5407ce472139c9f3abd323fde
+  retrieved: true
+- type: manifest
+  path: microservices/twitch/Dockerfile
+  blob_sha: 3b4d7c05a548cc8685c8c72e4cba92abf9778191
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 16470
+    HTML: 7516
+    Python: 2228
+- type: Git tree
+  status: captured
+  sha: e168f2b2ea1c81f1230d2afb561afc735a42820f
+  truncated: false
+- type: source_file
+  path: microservices/goodreads/src/goodreads.go
+  blob_sha: 23955fb3883b08681c74ac697387114ec0b02477
+  retrieved: true
+- type: source_file
+  path: microservices/portal/src/portal.go
+  blob_sha: bd1bf8afa67349b74926ecc0bbab061d18d62c8c
+  retrieved: true
+- type: source_file
+  path: microservices/twitch/src/twitch.go
+  blob_sha: c2ab96e9a23cf3256394b10c3dcfcb18d4126778
+  retrieved: true
+- type: source_file
+  path: ecs-register-service-dns-lambda.py
+  blob_sha: 3f087f1528453bb4e10ba8035d883eb09080eb63
+  retrieved: true

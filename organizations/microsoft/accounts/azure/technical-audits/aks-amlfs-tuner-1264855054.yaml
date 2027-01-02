@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:34:48+00:00'
+evidence_fingerprint: 88bb706d5d8c2125684680c7113f16fdd31759a5efe9e22c729327987023f0ad
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/aks-amlfs-tuner
+  repository_id: 1264855054
+  url: https://github.com/Azure/aks-amlfs-tuner
+  description: This repository contains an AKS Daemonset for custom client parameters tuning on AKS
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-10T15:24:36Z'
+  stars: 0
+  readme_url: https://github.com/Azure/aks-amlfs-tuner/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 55a23fe4ffb934fca7a5559343ee608c45a71906
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 98ece06097b964801300d73b9b76951ec2c726dd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A lightweight Kubernetes DaemonSet that applies Lustre client tuning parameters on Azure Kubernetes Service
+    (AKS) nodes that mount an Azure Managed Lustre (AMLFS) file system through the Azure Lustre CSI driver.
+  why_used: This repository contains an AKS Daemonset for custom client parameters tuning on AKS
+  core_features:
+  - name: '**Declarative tuning** — parameters are defined in a single ConfigMap and applied cluster-wide.'
+    description: '**Declarative tuning** — parameters are defined in a single ConfigMap and applied cluster-wide.'
+    evidence:
+    - README.md#Features
+  - name: '**Per-device-type configuration** — nested config supports multiple Lustre client target types (mdc,
+      osc, ...), each with its own tunables.'
+    description: '**Per-device-type configuration** — nested config supports multiple Lustre client target types
+      (mdc, osc, ...), each with its own tunables.'
+    evidence:
+    - README.md#Features
+  - name: '**Targeted application** — only devices whose connection NID matches a configured MGS IP address are
+      tuned.'
+    description: '**Targeted application** — only devices whose connection NID matches a configured MGS IP address
+      are tuned.'
+    evidence:
+    - README.md#Features
+  - name: '**Continuous reconciliation** — re-applies on a configurable interval and auto-reloads when the ConfigMap
+      changes, with no pod restart.'
+    description: '**Continuous reconciliation** — re-applies on a configurable interval and auto-reloads when the
+      ConfigMap changes, with no pod restart.'
+    evidence:
+    - README.md#Features
+  - name: '**Idempotent & cached** — a per-pod cache avoids redundant lctl set_param calls; the cache is invalidated
+      automatically when the configuration changes.'
+    description: '**Idempotent & cached** — a per-pod cache avoids redundant lctl set_param calls; the cache is
+      invalidated automatically when the configuration changes.'
+    evidence:
+    - README.md#Features
+  - name: '**Multi-OS** — separate DaemonSets for Ubuntu 22.04 (jammy) and Ubuntu 24.04 (noble) node pools.'
+    description: '**Multi-OS** — separate DaemonSets for Ubuntu 22.04 (jammy) and Ubuntu 24.04 (noble) node pools.'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Quick start: 1. **Configure** the MGS IP address(es) and the parameters you want in configmap.yaml:'
+  - 'Quick start: max_mod_rpcs_in_flight: 4'
+  - 'Quick start: max_rpcs_in_flight: 16'
+  - 'Quick start: max_pages_per_rpc: 128'
+  - 'Quick start: max_rpcs_in_flight: 8'
+  - 'Quick start: max_pages_per_rpc: 128'
+  - 'Quick start: 2. **Deploy** with Kustomize:'
+  - 'Quick start: Or apply the manifests individually:'
+  limitations:
+  - 'Security: See SECURITY.md for information on reporting security vulnerabilities.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/aks-amlfs-tuner/blob/main/README.md
+  path: README.md
+  blob_sha: 55a23fe4ffb934fca7a5559343ee608c45a71906
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 98ece06097b964801300d73b9b76951ec2c726dd
+  truncated: false

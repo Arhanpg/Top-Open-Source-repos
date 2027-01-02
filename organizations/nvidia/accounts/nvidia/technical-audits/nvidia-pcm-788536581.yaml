@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:32:56+00:00'
+evidence_fingerprint: 0a9a344dfdb73ff6a5849efd9f9a918b8b6d540c7467691140e3b6fdcc31d6e6
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nvidia-pcm
+  repository_id: 788536581
+  url: https://github.com/NVIDIA/nvidia-pcm
+  description: Platform configuration manager
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-17T04:25:08Z'
+  stars: 5
+  readme_url: https://github.com/NVIDIA/nvidia-pcm/blob/develop/Readme.md
+  readme_path: Readme.md
+  readme_sha: a231cc38c657211b6b840d7017bdfc191ec1bdfb
+  manifest_paths: []
+  source_files_inspected:
+  - src/dbus_accessor.cpp
+  - src/log.cpp
+  - src/pcm_main.cpp
+  - src/platform_actions.cpp
+  repository_tree:
+    status: captured
+    sha: 13e95f8402ecb754b2b4e20849089787ad83d0ec
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Nvidia Platform Configuration Manager
+  why_used: Platform configuration manager
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Meson
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/dbus_accessor.cpp,
+    src/log.cpp, src/pcm_main.cpp, src/platform_actions.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nvidia-pcm/blob/develop/Readme.md
+  path: Readme.md
+  blob_sha: a231cc38c657211b6b840d7017bdfc191ec1bdfb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 74420
+    Meson: 4058
+- type: Git tree
+  status: captured
+  sha: 13e95f8402ecb754b2b4e20849089787ad83d0ec
+  truncated: false
+- type: source_file
+  path: src/dbus_accessor.cpp
+  blob_sha: e7fa2bf94c0d9f273065a8650eab0072fc8a55ff
+  retrieved: true
+- type: source_file
+  path: src/log.cpp
+  blob_sha: df85b1a8564b0ca1aa8234e2ea048120229298aa
+  retrieved: true
+- type: source_file
+  path: src/pcm_main.cpp
+  blob_sha: 957cbc4c7039c0723322e189a90d1ed13a00cbe7
+  retrieved: true
+- type: source_file
+  path: src/platform_actions.cpp
+  blob_sha: f5eba620b043bd7fdfed35ade1ba1978a773fd7c
+  retrieved: true

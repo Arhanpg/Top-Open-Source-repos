@@ -1,0 +1,119 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:49:28+00:00'
+evidence_fingerprint: cd154993967146680ee9947d01391ef7d77ab9dcd311bc374fe9d4930b3d1599
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-ivs-broadcast-web-demo
+  repository_id: 572726134
+  url: https://github.com/aws-samples/amazon-ivs-broadcast-web-demo
+  description: A demo web application that shows how to implement a browser-based streaming tool with Nextjs and
+    the Amazon IVS Web Broadcast SDK.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T08:06:33Z'
+  stars: 39
+  readme_url: https://github.com/aws-samples/amazon-ivs-broadcast-web-demo/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bd8e3f763de630c3699dcabbf7fbfeca40cddc3f
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - components/About/index.js
+  - components/BroadcastApp/index.js
+  - components/Button/index.js
+  - components/CameraCanvas/index.js
+  repository_tree:
+    status: captured
+    sha: d7ad50fc0c835d5fb1d463ffc6c30d04a0b214a2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A demo web application intended as an educational tool to demonstrate how you can build a browser-based
+    streaming tool with the Amazon IVS Web Broadcast SDK.
+  why_used: A demo web application that shows how to implement a browser-based streaming tool with Nextjs and the
+    Amazon IVS Web Broadcast SDK.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@headlessui/react'
+    - '@heroicons/react'
+    - amazon-ivs-web-broadcast
+    - autoprefixer
+    - clsx
+    - core-js-pure
+    - eslint
+    - eslint-config-next
+    - expr-eval
+    - moment
+    - next
+    - postcss
+    - react
+    - react-device-detect
+    - react-dom
+    - react-hot-toast
+    - tailwind-merge
+    - tailwindcss
+    - tailwindcss-themer
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: components/About/index.js,
+    components/BroadcastApp/index.js, components/Button/index.js, components/CameraCanvas/index.js'
+  setup_and_usage: []
+  limitations:
+  - 'Known issues and limitations: - The application is meant for demonstration purposes and **not** for production
+    use.'
+  - 'Known issues and limitations: - This application is only tested and supported on the latest Desktop versions
+    of Chrome and Firefox. Other browsers and devices, including mobile browsers and smartphones, may work with
+    this tool, but are not officially supported at this time.'
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-ivs-broadcast-web-demo/blob/main/README.md
+  path: README.md
+  blob_sha: bd8e3f763de630c3699dcabbf7fbfeca40cddc3f
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 78ac3869f01202377c1ef1302c31bd0c3b285d8e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 130582
+    CSS: 59
+- type: Git tree
+  status: captured
+  sha: d7ad50fc0c835d5fb1d463ffc6c30d04a0b214a2
+  truncated: false
+- type: source_file
+  path: components/About/index.js
+  blob_sha: d38f121606b7c5b82dec5a8fc4f1479413c38ae3
+  retrieved: true
+- type: source_file
+  path: components/BroadcastApp/index.js
+  blob_sha: 3c7f03f469c618543336a80b219b3315c9a9ee4c
+  retrieved: true
+- type: source_file
+  path: components/Button/index.js
+  blob_sha: 203a3ccfab84b5b6a08a67a85d57c3f30363675c
+  retrieved: true
+- type: source_file
+  path: components/CameraCanvas/index.js
+  blob_sha: 848e66b2b6e5e93aeab113fcc34188a69a419153
+  retrieved: true

@@ -1,0 +1,145 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:40:40+00:00'
+evidence_fingerprint: d3016998e5c821608a950b4078ac8b24ad165d4572f255643806a5720cd7b082
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/fluentbit-bigquery-writeapi-sink
+  repository_id: 814799707
+  url: https://github.com/GoogleCloudPlatform/fluentbit-bigquery-writeapi-sink
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-30T18:26:45Z'
+  stars: 13
+  readme_url: https://github.com/GoogleCloudPlatform/fluentbit-bigquery-writeapi-sink/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7774db851eb78cd9fed97ddc401afaa9c227485e
+  manifest_paths:
+  - go.mod
+  source_files_inspected:
+  - integration_test.go
+  - out_writeapi.go
+  - out_writeapi.h
+  - out_writeapi_test.go
+  repository_tree:
+    status: captured
+    sha: c6bf67b0f2c37838dc461dfc6ac355b512013af2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This README includes all the necessary information to use the WriteAPI output plugin, which allows you
+    to stream records into Google Cloud BigQuery. This implementation only supports the following formats:'
+  why_used: 'This README includes all the necessary information to use the WriteAPI output plugin, which allows
+    you to stream records into Google Cloud BigQuery. This implementation only supports the following formats:'
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - C
+    frameworks_and_libraries: []
+    dependencies:
+    - cloud.google.com/go
+    - cloud.google.com/go/auth
+    - cloud.google.com/go/auth/oauth2adapt
+    - cloud.google.com/go/bigquery
+    - cloud.google.com/go/compute/metadata
+    - cloud.google.com/go/iam
+    - github.com/agiledragon/gomonkey/v2
+    - github.com/apache/arrow/go/v15
+    - github.com/davecgh/go-spew
+    - github.com/felixge/httpsnoop
+    - github.com/fluent/fluent-bit-go
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/goccy/go-json
+    - github.com/google/flatbuffers
+    - github.com/google/s2a-go
+    - github.com/google/uuid
+    - github.com/googleapis/enterprise-certificate-proxy
+    - github.com/googleapis/gax-go/v2
+    - github.com/klauspost/compress
+    - github.com/klauspost/cpuid/v2
+    - github.com/pierrec/lz4/v4
+    - github.com/pmezard/go-difflib
+    - github.com/stretchr/testify
+    - github.com/ugorji/go/codec
+    - github.com/zeebo/xxh3
+    - go.opencensus.io
+    - go.opentelemetry.io/auto/sdk
+    - go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc
+    - go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/trace
+    - golang.org/x/crypto
+    - golang.org/x/exp
+    - golang.org/x/mod
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/telemetry
+    - golang.org/x/text
+    - golang.org/x/time
+    - golang.org/x/tools
+    - golang.org/x/xerrors
+    - google.golang.org/api
+    - google.golang.org/genproto
+    - google.golang.org/genproto/googleapis/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - gopkg.in/yaml.v3
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: integration_test.go,
+    out_writeapi.go, out_writeapi.h, out_writeapi_test.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/fluentbit-bigquery-writeapi-sink/blob/main/README.md
+  path: README.md
+  blob_sha: 7774db851eb78cd9fed97ddc401afaa9c227485e
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 0afab8950ca089829df97e20a0f2f1d2e8cd7b7a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 89404
+    C: 1993
+- type: Git tree
+  status: captured
+  sha: c6bf67b0f2c37838dc461dfc6ac355b512013af2
+  truncated: false
+- type: source_file
+  path: integration_test.go
+  blob_sha: ad6b33c61efa996ea1cbff959c00f46c3dcd11dd
+  retrieved: true
+- type: source_file
+  path: out_writeapi.go
+  blob_sha: 68b8b241d3b19b883d53a013c51d7d059d966a41
+  retrieved: true
+- type: source_file
+  path: out_writeapi.h
+  blob_sha: 7eb9eb656583d71d3aa3ed855f952134b2d015b1
+  retrieved: true
+- type: source_file
+  path: out_writeapi_test.go
+  blob_sha: 94873c0f0d6b39d2ee0e411f6eb5540b4af93cdd
+  retrieved: true

@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: insufficient_evidence
+generated_at: '2027-01-02T09:28:16+00:00'
+evidence_fingerprint: 62ad6fe810c385626812be49af02403b5a1503d8e844ef924c3d63f6d2d6b1ba
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/ecs-swift-sample-app
+  repository_id: 72232913
+  url: https://github.com/awslabs/ecs-swift-sample-app
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2016-11-10T17:29:40Z'
+  stars: 10
+  readme_url: null
+  readme_path: null
+  readme_sha: null
+  manifest_paths:
+  - example/Dockerfile
+  source_files_inspected:
+  - example/App/Controllers/UserController.swift
+  - example/App/main.swift
+  - example/App/Middleware/SampleMiddleware.swift
+  - example/App/Models/User.swift
+  repository_tree:
+    status: captured
+    sha: 5d30d9dc671a75589d3f14fea32466d702ad0881
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Unknown from inspected evidence
+  why_used: Unknown from inspected evidence
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: example/App/Controllers/UserController.swift,
+    example/App/main.swift, example/App/Middleware/SampleMiddleware.swift, example/App/Models/User.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: low
+evidence_sources:
+- type: README
+  url: null
+  path: null
+  blob_sha: null
+  retrieved: false
+- type: manifest
+  path: example/Dockerfile
+  blob_sha: 43dc5a45fa22f7ae44d2154b6463d0946de25f79
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 10189
+    HTML: 2345
+    CSS: 1067
+- type: Git tree
+  status: captured
+  sha: 5d30d9dc671a75589d3f14fea32466d702ad0881
+  truncated: false
+- type: source_file
+  path: example/App/Controllers/UserController.swift
+  blob_sha: 8e7d65d24c3b9ab1533f1f197a482c123f1fdb62
+  retrieved: true
+- type: source_file
+  path: example/App/main.swift
+  blob_sha: 075110057399d780386ee070683ff7beda810120
+  retrieved: true
+- type: source_file
+  path: example/App/Middleware/SampleMiddleware.swift
+  blob_sha: ee82e929372b699b238a27384d7aafd279334264
+  retrieved: true
+- type: source_file
+  path: example/App/Models/User.swift
+  blob_sha: 86f79a4a6f45b4036897fad5161a97b1c488f549
+  retrieved: true

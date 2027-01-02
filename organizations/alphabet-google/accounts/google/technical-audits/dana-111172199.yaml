@@ -1,0 +1,190 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:29:52+00:00'
+evidence_fingerprint: 1c5e844da382c84ca395894c5e525dcadb42d8bb9fdecf1d9265eb06181979c5
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/dana
+  repository_id: 111172199
+  url: https://github.com/google/dana
+  description: Test/benchmark regression and comparison system with dashboard
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-06-19T17:04:01Z'
+  stars: 120
+  readme_url: https://github.com/google/dana/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 26f774ba102dd2d2d9ceb92ec6d08d62027ca3d4
+  manifest_paths:
+  - package.json
+  - dana-bot/package.json
+  - dana-websocket-client/package.json
+  - third_party/bootstrap/package.json
+  - third_party/jquery.easy-pie-chart/package.json
+  - third_party/select2/package.json
+  source_files_inspected:
+  - dana-bot/src/server.js
+  - src/server.js
+  - dana-bot/src/bot.js
+  - dana-bot/src/git.js
+  repository_tree:
+    status: captured
+    sha: 070bfb916a5c11cfe9a776e5b0ae00f72b55bae7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Dana (DAta ANalysis) system provides:'
+  why_used: Test/benchmark regression and comparison system with dashboard
+  core_features:
+  - name: Please file them on https://github.com/google/dana/issues
+    description: Please file them on https://github.com/google/dana/issues
+    evidence:
+    - README.md#Bugs, feature requests
+  technology_stack:
+    languages:
+    - JavaScript
+    - EJS
+    frameworks_and_libraries: []
+    dependencies:
+    - almond
+    - ascii-table
+    - body-parser
+    - btoa
+    - connect-ensure-login
+    - connect-flash
+    - cookie-parser
+    - ejs
+    - eslint
+    - eslint-config-google
+    - express
+    - express-session
+    - glob
+    - google-auth-library
+    - googleapis
+    - grunt
+    - grunt-autoprefixer
+    - grunt-banner
+    - grunt-cli
+    - grunt-contrib-clean
+    - grunt-contrib-compress
+    - grunt-contrib-concat
+    - grunt-contrib-connect
+    - grunt-contrib-copy
+    - grunt-contrib-csslint
+    - grunt-contrib-cssmin
+    - grunt-contrib-htmlmin
+    - grunt-contrib-jade
+    - grunt-contrib-jshint
+    - grunt-contrib-less
+    - grunt-contrib-nodeunit
+    - grunt-contrib-qunit
+    - grunt-contrib-requirejs
+    - grunt-contrib-symlink
+    - grunt-contrib-uglify
+    - grunt-contrib-watch
+    - grunt-csscomb
+    - grunt-exec
+    - grunt-gh-pages
+    - grunt-html
+    - grunt-jekyll
+    - grunt-jscs
+    - grunt-karma
+    - grunt-readme
+    - grunt-sass
+    - grunt-saucelabs
+    - grunt-sed
+    - grunt-umd
+    - jquery-mousewheel
+    - karma
+    - karma-chrome-launcher
+    - karma-coffee-preprocessor
+    - karma-firefox-launcher
+    - karma-html2js-preprocessor
+    - karma-jasmine
+    - karma-phantomjs-launcher
+    - karma-requirejs
+    - karma-script-launcher
+    - load-grunt-tasks
+    - log4js
+    - markdown-it
+    - morgan
+    - npm-shrinkwrap
+    - passport
+    - passport-local
+    - requirejs
+    - socket.io
+    - time-grunt
+    - ws
+    - yauzl
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dana-bot/src/server.js,
+    src/server.js, dana-bot/src/bot.js, dana-bot/src/git.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/dana/blob/main/README.md
+  path: README.md
+  blob_sha: 26f774ba102dd2d2d9ceb92ec6d08d62027ca3d4
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 96de546060b5a9b1694cee64aee6e9b08d01c83a
+  retrieved: true
+- type: manifest
+  path: dana-bot/package.json
+  blob_sha: e209c6df3606b6325fbc30470e4572b23cadefc2
+  retrieved: true
+- type: manifest
+  path: dana-websocket-client/package.json
+  blob_sha: c2254a8f584e599fb3dbc27d3469c8f675ad9c14
+  retrieved: true
+- type: manifest
+  path: third_party/bootstrap/package.json
+  blob_sha: 998088bc405d648612fb9061189f41df5ca8e98c
+  retrieved: true
+- type: manifest
+  path: third_party/jquery.easy-pie-chart/package.json
+  blob_sha: 611fd19ffaac82c87d694a22872155436019eb35
+  retrieved: true
+- type: manifest
+  path: third_party/select2/package.json
+  blob_sha: 3eda0e8a73b8d04126e166a49fcc4c86c07f28cf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 361658
+    EJS: 287180
+- type: Git tree
+  status: captured
+  sha: 070bfb916a5c11cfe9a776e5b0ae00f72b55bae7
+  truncated: false
+- type: source_file
+  path: dana-bot/src/server.js
+  blob_sha: 1e2645c338821d2fe2431aaa978a12b15dfa69c2
+  retrieved: true
+- type: source_file
+  path: src/server.js
+  blob_sha: c4ab6417a64a10038e0fef28f40c241c297be5de
+  retrieved: true
+- type: source_file
+  path: dana-bot/src/bot.js
+  blob_sha: afe08a47b6eba9243f7b9f0935ad57b206fc8774
+  retrieved: true
+- type: source_file
+  path: dana-bot/src/git.js
+  blob_sha: a98780400483a63d9a4ec957aba3f0b5cfc25468
+  retrieved: true

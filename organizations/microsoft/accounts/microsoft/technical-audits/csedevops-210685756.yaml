@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:47:44+00:00'
+evidence_fingerprint: 975a74fd7d0108d55c05475fe1f812eec9a3b6285efc81353b741a7243a18674
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/CSEDevOps
+  repository_id: 210685756
+  url: https://github.com/microsoft/CSEDevOps
+  description: Azure DevOps extensions from CSE DevOps team
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-12T17:05:39Z'
+  stars: 28
+  readme_url: https://github.com/microsoft/CSEDevOps/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ac910d2ea5d770d812b73049238afc48e036d273
+  manifest_paths:
+  - CreatePrComment/package.json
+  source_files_inspected:
+  - CreatePrComment/src/task.ts
+  - CreatePrComment/src/variableresolver.ts
+  repository_tree:
+    status: captured
+    sha: 97320cc3fd560db57d6b19a905ad7c00f2e35b45
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Please see the guidance provided in the documentation for each perspective extension linked above as
+    well as the Marketplace. Please submit issues with a descriptions of problems you encounter while using these
+    extension.
+  why_used: Azure DevOps extensions from CSE DevOps team
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/chai'
+    - '@types/mocha'
+    - '@types/node'
+    - '@types/q'
+    - '@types/sinon'
+    - azure-devops-node-api
+    - azure-pipelines-task-lib
+    - chai
+    - copyfiles
+    - loop
+    - mocha
+    - mocha-junit-reporter
+    - nyc
+    - rewiremock
+    - rimraf
+    - sinon
+    - source-map-support
+    - tfx-cli
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: CreatePrComment/src/task.ts,
+    CreatePrComment/src/variableresolver.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/CSEDevOps/blob/main/README.md
+  path: README.md
+  blob_sha: ac910d2ea5d770d812b73049238afc48e036d273
+  retrieved: true
+- type: manifest
+  path: CreatePrComment/package.json
+  blob_sha: 6dd6f9c811239504fe84d3e42b14467cb30e2b2c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 9398
+- type: Git tree
+  status: captured
+  sha: 97320cc3fd560db57d6b19a905ad7c00f2e35b45
+  truncated: false
+- type: source_file
+  path: CreatePrComment/src/task.ts
+  blob_sha: faf35aeff5c1edc3e4d7f2b5606a8c105a84162b
+  retrieved: true
+- type: source_file
+  path: CreatePrComment/src/variableresolver.ts
+  blob_sha: d5958c465022a76fc5e49dfbb44c193822339640
+  retrieved: true

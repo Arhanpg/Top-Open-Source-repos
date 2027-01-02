@@ -1,0 +1,232 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:45:20+00:00'
+evidence_fingerprint: 5912f5b42b4a612f437b08c1e8fec4002b32c60b587b2d9040e3bf61593d847b
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/fast-differential-privacy
+  repository_id: 568454288
+  url: https://github.com/awslabs/fast-differential-privacy
+  description: Fast, memory-efficient, scalable optimization of deep learning with differential privacy
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-22T20:31:59Z'
+  stars: 146
+  readme_url: https://github.com/awslabs/fast-differential-privacy/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 83e0f8ee04400a97c4a7735a20547308b8dd7e12
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  - examples/requirements.txt
+  source_files_inspected:
+  - fastDP/__init__.py
+  - fastDP/accounting/accounting_manager.py
+  - fastDP/accounting/rdp_accounting.py
+  repository_tree:
+    status: captured
+    sha: 3c145ed98f9bf6c7140c6d5abbff2118fee51ff5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '*Fast Differential Privacy* (**fastDP**) is a library that allows differentially private optimization
+    of PyTorch models, with a few additional lines of code. The goal of this library is to make DP deep learning
+    as similar to the standard non-private learning as possible, in terms of **speed, memory cost, scalability,
+    accuracy and hyperparameter-tuning**. It supports all PyTorch optimizers, popular models in TIMM, torchvision,
+    HuggingFace (up to supported modules), multiple privacy accountants, multiple clipping functions/styles, most
+    parameter-efficient training methods, and distribute solutions such as DeepSpeed and FSDP. The library has provably
+    little overhead in terms of training time and memory cost, compared with the standard non-private optimization.'
+  why_used: Fast, memory-efficient, scalable optimization of deep learning with differential privacy
+  core_features:
+  - name: This library enables large model training in the **multi-GPU distributed setting** and **supports mixed
+      precision training** under DeepSpeed and FSDP.
+    description: This library enables large model training in the **multi-GPU distributed setting** and **supports
+      mixed precision training** under DeepSpeed and FSDP.
+    evidence:
+    - README.md#Highlights
+  - name: This library enables DP training to have almost **the same time and space complexity** as the standard
+      non-private training. This is achieved by three key techn
+    description: 'This library enables DP training to have almost **the same time and space complexity** as the
+      standard non-private training. This is achieved by three key techniques as described in [4]: mixed ghost norm,
+      book-keeping, and ghost differentiation. In practice, we observe <20% memory overhead and <25% slowdown across
+      different tasks.'
+    evidence:
+    - README.md#Highlights
+  - name: 'Specifically, this library overcomes the severe memory issues of large model (commonly encountered by
+      Opacus, which computes the per-sample gradients) and high '
+    description: Specifically, this library overcomes the severe memory issues of large model (commonly encountered
+      by Opacus, which computes the per-sample gradients) and high dimensional data (commonly encountered by ghost
+      clipping, e.g. in Private transformers), by leveraging the mixed ghost norm trick [3,8].
+    evidence:
+    - README.md#Highlights
+  - name: We **support all optimizers** in torch.optim (SGD, Adam, AdaGrad,...) and a wide range of **models** (BERT,
+      RoBERTa, GPT, ViT, BEiT, CrossViT, DEiT, ResNet, VGG
+    description: We **support all optimizers** in torch.optim (SGD, Adam, AdaGrad,...) and a wide range of **models**
+      (BERT, RoBERTa, GPT, ViT, BEiT, CrossViT, DEiT, ResNet, VGG, DenseNet,...), including their parameter-efficient
+      variants. For example, one can run DP bias-term fine-tuning (DP-BiTFiT) by simply freezing non-bias terms,
+      as in examples/image_classification.
+    evidence:
+    - README.md#Highlights
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - Pillow
+    - PySocks
+    - PyWavelets
+    - PyYAML
+    - SQLAlchemy
+    - argcomplete
+    - avro-python3
+    - azure-storage-blob
+    - bottle
+    - certifi
+    - chardet
+    - charset-normalizer
+    - click
+    - crcmod
+    - cycler
+    - datasets
+    - deepspeed
+    - diffimg
+    - docopt
+    - fairscale
+    - fastavro
+    - filelock
+    - fire
+    - fusepy
+    - future
+    - gdown
+    - gpytorch
+    - httplib2
+    - idna
+    - imageio
+    - indexed-gzip-fileobj-fork-epicfaace
+    - isodate
+    - joblib
+    - jupyter
+    - jupyterlab
+    - kiwisolver
+    - lazy_loader
+    - markdown2
+    - marshmallow
+    - marshmallow-jsonapi
+    - matplotlib
+    - ml-swissknife
+    - mock
+    - networkx
+    - nltk
+    - numpy
+    - oauth2client
+    - opacus
+    - opt_einsum
+    - packaging
+    - pandas
+    - pathtools
+    - pbr
+    - prv-accountant
+    - psutil
+    - pyasn1
+    - pyasn1-modules
+    - pycparser
+    - pydantic
+    - pydot
+    - pymongo
+    - pyparsing
+    - pytest
+    - python-dateutil
+    - pytz
+    - regex
+    - requests
+    - retry
+    - sacremoses
+    - scikit-image
+    - scikit-learn
+    - scipy
+    - seaborn
+    - selenium
+    - sentence-transformers
+    - sentencepiece
+    - sentry-sdk
+    - six
+    - termcolor
+    - threadpoolctl
+    - tifffile
+    - tokenizers
+    - torch
+    - tqdm
+    - transformers
+    - typing-extensions
+    - urllib3
+    - watchdog
+    - websocket-client
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: fastDP/__init__.py,
+    fastDP/accounting/__init__.py, fastDP/accounting/accounting_manager.py, fastDP/accounting/rdp_accounting.py'
+  setup_and_usage:
+  - 'Installation.: To install the library after Git clone, run'
+  - 'Installation.: python -m setup develop'
+  - 'Installation.: > :warning: **NOTE**: We strongly recommend Python>=3.8 and torch<=1.11 (it is a known issue
+    that torch 1.12 can slow down as much as 3 times).'
+  - 'Getting started: To train a model with differential privacy, simply create a PrivacyEngine and continue the
+    standard training pipeline:'
+  - 'Getting started: from fastDP import PrivacyEngine'
+  - 'Getting started: optimizer = SGD(model.parameters(), lr=0.05)'
+  - 'Getting started: privacy_engine = PrivacyEngine('
+  - 'Getting started: clipping_fn=''automatic'','
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/fast-differential-privacy/blob/main/README.md
+  path: README.md
+  blob_sha: 83e0f8ee04400a97c4a7735a20547308b8dd7e12
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 7fb23a74b9f59d414ec5030dd922d0430b61f06f
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 84fc0f06536c9a44d2b6b0a01b0a2637899758b6
+  retrieved: true
+- type: manifest
+  path: examples/requirements.txt
+  blob_sha: 629e288e0fca79ed6dc58c70f89cbb9b5936aac9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 194854
+- type: Git tree
+  status: captured
+  sha: 3c145ed98f9bf6c7140c6d5abbff2118fee51ff5
+  truncated: false
+- type: source_file
+  path: fastDP/__init__.py
+  blob_sha: 5e95d4d83aec5e7115c86aa2b8d7eb38aff8277a
+  retrieved: true
+- type: source_file
+  path: fastDP/accounting/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: fastDP/accounting/accounting_manager.py
+  blob_sha: 81c39d84df20144bd030bfc18fbf217eb85c5037
+  retrieved: true
+- type: source_file
+  path: fastDP/accounting/rdp_accounting.py
+  blob_sha: 89a9b0f24b1a1ba30bc59721e6a91ed6ba00c0ce
+  retrieved: true

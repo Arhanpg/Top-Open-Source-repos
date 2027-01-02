@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:46:24+00:00'
+evidence_fingerprint: 0d4253454214deddf1eda6d5e3bb695de1534d574ad8f53098a9715d715a6f74
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/fast-pseudoprimes
+  repository_id: 157301538
+  url: https://github.com/awslabs/fast-pseudoprimes
+  description: Rust program to find pseudoprimes that pass fixed Miller Rabin bases
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-09-12T18:51:27Z'
+  stars: 6
+  readme_url: https://github.com/awslabs/fast-pseudoprimes/blob/master/README.md
+  readme_path: README.md
+  readme_sha: cdf36065e61e567f08aae1cb6d5b7b939b61c926
+  manifest_paths:
+  - Cargo.toml
+  source_files_inspected:
+  - src/bitset/mod.rs
+  - src/bloomfilter/mod.rs
+  - src/lib.rs
+  - src/main.rs
+  repository_tree:
+    status: captured
+    sha: 4a3627ef07f1fd59d0ac3c6e7908e5c9760a369c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This package finds 55 fake primes that pass the Miller Rabin test for the fixed bases [2,3,5,7,11,13,17,19,23,29,31,37,41].
+  why_used: Rust program to find pseudoprimes that pass fixed Miller Rabin bases
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    frameworks_and_libraries: []
+    dependencies:
+    - itertools
+    - lazy_static
+    - libc
+    - modinverse
+    - nix
+    - rand
+    - rug
+    - threadpool
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/bitset/mod.rs,
+    src/bloomfilter/mod.rs, src/lib.rs, src/main.rs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/fast-pseudoprimes/blob/master/README.md
+  path: README.md
+  blob_sha: cdf36065e61e567f08aae1cb6d5b7b939b61c926
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: 66bffda3e0b287ebb599e5c4efd806350bcb8f7b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 53703
+- type: Git tree
+  status: captured
+  sha: 4a3627ef07f1fd59d0ac3c6e7908e5c9760a369c
+  truncated: false
+- type: source_file
+  path: src/bitset/mod.rs
+  blob_sha: 9137250de86e4b9497bfd1f4842f865da35811bc
+  retrieved: true
+- type: source_file
+  path: src/bloomfilter/mod.rs
+  blob_sha: 108a0c9235dac98de691de940f5468c0d7f679af
+  retrieved: true
+- type: source_file
+  path: src/lib.rs
+  blob_sha: f53c5327554fd69412adfd3e85f72ec625339fcb
+  retrieved: true
+- type: source_file
+  path: src/main.rs
+  blob_sha: 5b0a7e777a4a8f96d6b8cc8f11ea8c3fef74bb01
+  retrieved: true

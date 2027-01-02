@@ -1,0 +1,162 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:26:56+00:00'
+evidence_fingerprint: ad3e8e6726000f3dbff090b83e8d55f096b080cdf41ad0dfd77123799f30dd62
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/res
+  repository_id: 707793954
+  url: https://github.com/aws/res
+  description: Research and Engineering Studio (RES) is an AWS supported open source product that enables IT administrators
+    to provide an easy-to-use web portal for scientists and engineers to run technical computing workloads on AWS.
+  default_branch: mainline
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-29T20:32:05Z'
+  stars: 120
+  readme_url: https://github.com/aws/res/blob/mainline/README.md
+  readme_path: README.md
+  readme_sha: b312204d30419bea010f11e9923648854f484c48
+  manifest_paths:
+  - pyproject.toml
+  - deployment/ecr/ad-sync/Dockerfile
+  - source/infra/host_modules/go.mod
+  - source/res/api/build.gradle
+  - source/idea/ad-sync/src/setup.py
+  - source/idea/data-model/src/setup.py
+  source_files_inspected:
+  - source/idea/ad-sync/src/adsync/main.py
+  - source/idea/data-model/src/datamodel/models/dcv_session_management/server.py
+  - source/idea/idea-cluster-manager/webapp/src/client/index.ts
+  - source/idea/idea-cluster-manager/webapp/src/common/index.ts
+  repository_tree:
+    status: captured
+    sha: 2ffd23b72aa227edf3b0d5b79d6f655747583bcd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> **End of development notice:** AWS is discontinuing development of Research and Engineering Studio
+    on AWS (RES). 2026.09 is the final release, supported through September 30, 2027. RES remains open source and
+    keeps running in your account. For more information, see RES end of support.'
+  why_used: Research and Engineering Studio (RES) is an AWS supported open source product that enables IT administrators
+    to provide an easy-to-use web portal for scientists and engineers to run technical computing workloads on AWS.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - Shell
+    - Smithy
+    - Go
+    - PowerShell
+    - Jinja
+    - HTML
+    - C
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/ini
+    - github.com/aws/aws-sdk-go-v2/service/cognitoidentityprovider
+    - github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/ssooidc
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/smithy-go
+    - github.com/davecgh/go-spew
+    - github.com/pmezard/go-difflib
+    - github.com/stretchr/objx
+    - github.com/stretchr/testify
+    - golang.org/x/crypto
+    - golang.org/x/sys
+    - gopkg.in/yaml.v3
+    build_and_package_tools:
+    - Gradle build file
+    - Docker build configuration
+    - Go module manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/idea/ad-sync/src/adsync/main.py,
+    source/idea/data-model/src/datamodel/models/dcv_session_management/server.py, source/idea/idea-cluster-manager/webapp/src/client/index.ts,
+    source/idea/idea-cluster-manager/webapp/src/common/index.ts'
+  setup_and_usage:
+  - 'Public Installation: Refer to Research and Engineering Studio Installation.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/res/blob/mainline/README.md
+  path: README.md
+  blob_sha: b312204d30419bea010f11e9923648854f484c48
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 3dcdcb41662f1580131b7a2088b51d7c3f1e1e43
+  retrieved: true
+- type: manifest
+  path: deployment/ecr/ad-sync/Dockerfile
+  blob_sha: d17ed20b71b9f68fd35a23f41b969e0d97d74df8
+  retrieved: true
+- type: manifest
+  path: source/infra/host_modules/go.mod
+  blob_sha: fd6c9a7002e3a573a4366472c2989e7e13571a5f
+  retrieved: true
+- type: manifest
+  path: source/res/api/build.gradle
+  blob_sha: dc579d40cac40e62f5196d8db8dfc96bba2257b8
+  retrieved: true
+- type: manifest
+  path: source/idea/ad-sync/src/setup.py
+  blob_sha: 84195f5cd281bef5ce19aa3a4c4918204440908b
+  retrieved: true
+- type: manifest
+  path: source/idea/data-model/src/setup.py
+  blob_sha: a18dc8979211a75843bfa8daec8fa17a7acfe9da
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 7737016
+    TypeScript: 2291738
+    Shell: 236924
+    Smithy: 74067
+    Go: 64976
+    PowerShell: 32380
+    Jinja: 12328
+    HTML: 2822
+    C: 2637
+    Dockerfile: 2565
+- type: Git tree
+  status: captured
+  sha: 2ffd23b72aa227edf3b0d5b79d6f655747583bcd
+  truncated: false
+- type: source_file
+  path: source/idea/ad-sync/src/adsync/main.py
+  blob_sha: b74d21f949d0fa0295fe7484d13032a908440e6f
+  retrieved: true
+- type: source_file
+  path: source/idea/data-model/src/datamodel/models/dcv_session_management/server.py
+  blob_sha: 9b0dd1a075ec7487a3dabff617f2f01133d4e5f2
+  retrieved: true
+- type: source_file
+  path: source/idea/idea-cluster-manager/webapp/src/client/index.ts
+  blob_sha: 9afe62c1d648c1e32e5b6cbb6c43f3860d40c2ce
+  retrieved: true
+- type: source_file
+  path: source/idea/idea-cluster-manager/webapp/src/common/index.ts
+  blob_sha: dc9e69af38c09fd4c65ae38dc9cabef4ff6aed53
+  retrieved: true

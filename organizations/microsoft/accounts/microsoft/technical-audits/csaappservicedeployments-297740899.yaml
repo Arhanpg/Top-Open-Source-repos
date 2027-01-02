@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:40:16+00:00'
+evidence_fingerprint: 31bd788b2fb97fffc28dc0e82fdd253e2b52ce0435610e2305aa7834615ba482
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/CSAAppServiceDeployments
+  repository_id: 297740899
+  url: https://github.com/microsoft/CSAAppServiceDeployments
+  description: null
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-07T21:39:42Z'
+  stars: 6
+  readme_url: https://github.com/microsoft/CSAAppServiceDeployments/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 96e6361daa79fcf048a6257dac3afb519d4fe351
+  manifest_paths: []
+  source_files_inspected:
+  - AzureCost_to_LogAnalytics/AzureCost_to_LogAnalytics/AzureCost_to_LogAnalytics.cs
+  - AzureCost_to_LogAnalytics/AzureCost_to_LogAnalytics/Model.cs
+  - AzureCost_to_LogAnalytics/AzureCost_to_LogAnalytics/OMSIngestionApi.cs
+  - AzureCost_to_LogAnalytics/AzureCost_to_LogAnalytics/PreLoadLogAnalytics.cs
+  repository_tree:
+    status: captured
+    sha: 5d536280086b477d3e5326df94d2bed2ac03b01b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo will contain several examples of deploying an App Services. All of these deployments use nested
+    deployments that are located in the CSA Nested Template Repo
+  why_used: This repo will contain several examples of deploying an App Services. All of these deployments use nested
+    deployments that are located in the CSA Nested Template Repo
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: AzureCost_to_LogAnalytics/AzureCost_to_LogAnalytics/AzureCost_to_LogAnalytics.cs,
+    AzureCost_to_LogAnalytics/AzureCost_to_LogAnalytics/Model.cs, AzureCost_to_LogAnalytics/AzureCost_to_LogAnalytics/OMSIngestionApi.cs,
+    AzureCost_to_LogAnalytics/AzureCost_to_LogAnalytics/PreLoadLogAnalytics.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/CSAAppServiceDeployments/blob/main/README.md
+  path: README.md
+  blob_sha: 96e6361daa79fcf048a6257dac3afb519d4fe351
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 25870
+- type: Git tree
+  status: captured
+  sha: 5d536280086b477d3e5326df94d2bed2ac03b01b
+  truncated: false
+- type: source_file
+  path: AzureCost_to_LogAnalytics/AzureCost_to_LogAnalytics/AzureCost_to_LogAnalytics.cs
+  blob_sha: 15ee169b1bc27f9638aedbaab4f11d74a83d8180
+  retrieved: true
+- type: source_file
+  path: AzureCost_to_LogAnalytics/AzureCost_to_LogAnalytics/Model.cs
+  blob_sha: b6c2ab94261d199fb24b16b651baef4ab71af0e4
+  retrieved: true
+- type: source_file
+  path: AzureCost_to_LogAnalytics/AzureCost_to_LogAnalytics/OMSIngestionApi.cs
+  blob_sha: 3c47665937f1cb025e8734f55fa0a7e09848571b
+  retrieved: true
+- type: source_file
+  path: AzureCost_to_LogAnalytics/AzureCost_to_LogAnalytics/PreLoadLogAnalytics.cs
+  blob_sha: 5d3b2b9744b13e5190c74a30133e880127a29b56
+  retrieved: true

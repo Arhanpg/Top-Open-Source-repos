@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:29:20+00:00'
+evidence_fingerprint: 7b5506c9dbde85ae175d533440f1402645d5212d33192577f3d9bbf4fab18e70
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/ecs-task-kite
+  repository_id: 33103323
+  url: https://github.com/awslabs/ecs-task-kite
+  description: 'ECS Task Kite - A simple ambassador container for inter-task communication on ECS - http://aws.amazon.com/ecs/ '
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2017-06-26T18:06:07Z'
+  stars: 60
+  readme_url: https://github.com/awslabs/ecs-task-kite/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 6e53e4f3db85f6bc616a224639856a8bdf1d78e6
+  manifest_paths:
+  - Dockerfile
+  - Makefile
+  source_files_inspected:
+  - Godeps/_workspace/src/github.com/aws/aws-sdk-go/aws/awserr/error.go
+  - Godeps/_workspace/src/github.com/aws/aws-sdk-go/aws/awserr/types.go
+  - Godeps/_workspace/src/github.com/aws/aws-sdk-go/aws/awsutil/copy.go
+  - Godeps/_workspace/src/github.com/aws/aws-sdk-go/aws/awsutil/copy_test.go
+  repository_tree:
+    status: captured
+    sha: 3204fab719f71c9373c9f3094c54e3fdd2513b31
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: You and your space-buddy are stowing away on a starship in a pair of corrugated tin containers. You know
+    your best gal, Monday, is stowed away aboard another spaceship near the station. "Hey buddy, did you bring your
+    Kite?" You knock on the container wall to get his attention, "I really need to flash a sig at my girl". "Yeah,
+    my Kite's already out on the Sail, just give me her deets". Moments later, without Monday having a clue where
+    you are, your buddy has used the reflected radiation (or lack thereof) on his Kite to find her and get your
+    signal through. All would be well&hellip; if there weren't five girls named Monday and your buddy's Kite picked
+    the wrong one at random.
+  why_used: ECS Task Kite - A simple ambassador container for inter-task communication on ECS - http://aws.amazon.com/ecs/
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Godeps/_workspace/src/github.com/aws/aws-sdk-go/aws/awserr/error.go,
+    Godeps/_workspace/src/github.com/aws/aws-sdk-go/aws/awserr/types.go, Godeps/_workspace/src/github.com/aws/aws-sdk-go/aws/awsutil/copy.go,
+    Godeps/_workspace/src/github.com/aws/aws-sdk-go/aws/awsutil/copy_test.go'
+  setup_and_usage:
+  - 'Usage: To use the Task Kite, simply add it to your task definition, link to it, and'
+  - 'Usage: set the below options as appropriate.'
+  - 'Usage: * Flag: -name= set to the name of the container to proxy to within the referenced task or service.'
+  - 'Usage: * Flag: -family= XOR -service= .'
+  - 'Usage: * Flag: -public= : Whether to proxy to the public IP of the EC2 instance(s); default false.'
+  - 'Usage: * Flag: -cluster= : The ECS cluster containing the above tasks or service; default "default".'
+  - 'Usage: * Environment variable: AWS_REGION= set to the region of the task(s) you will be ambassadoring; default
+    current region.'
+  - 'Usage: The Task Kite will proxy to a task of the specified family or within the'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/ecs-task-kite/blob/master/README.md
+  path: README.md
+  blob_sha: 6e53e4f3db85f6bc616a224639856a8bdf1d78e6
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 64bbcc9bf9a78d7bbfb0a3e637b31035842de112
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 196b8d81a0fc8d02b751ba55ce2239e5afc04d07
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 244864
+    Makefile: 1404
+    Shell: 962
+- type: Git tree
+  status: captured
+  sha: 3204fab719f71c9373c9f3094c54e3fdd2513b31
+  truncated: false
+- type: source_file
+  path: Godeps/_workspace/src/github.com/aws/aws-sdk-go/aws/awserr/error.go
+  blob_sha: a52743bef1cd32fb9004704b8a48264e464658b6
+  retrieved: true
+- type: source_file
+  path: Godeps/_workspace/src/github.com/aws/aws-sdk-go/aws/awserr/types.go
+  blob_sha: 003a6e8067e4ab77752b0caf76db3f25161f5f33
+  retrieved: true
+- type: source_file
+  path: Godeps/_workspace/src/github.com/aws/aws-sdk-go/aws/awsutil/copy.go
+  blob_sha: f91743c6e1d32d768a820b2285031b76b23511e3
+  retrieved: true
+- type: source_file
+  path: Godeps/_workspace/src/github.com/aws/aws-sdk-go/aws/awsutil/copy_test.go
+  blob_sha: 4f26241a2b8bfcc5fd2cd7ff3a45798205a6a376
+  retrieved: true

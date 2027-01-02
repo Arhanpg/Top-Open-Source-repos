@@ -1,0 +1,145 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:50:56+00:00'
+evidence_fingerprint: e122308478a45e36236c462d4b2fe16702f7e94c886b658f54a6304a232e4485
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/CSPO
+  repository_id: 1192459909
+  url: https://github.com/microsoft/CSPO
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-24T01:46:11Z'
+  stars: 3
+  readme_url: https://github.com/microsoft/CSPO/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e3f5572f03cc734ba3b8ec7b27f0ebcd797979d4
+  manifest_paths:
+  - requirements.txt
+  - src/open-r1-multimodal/Makefile
+  - src/open-r1-multimodal/setup.py
+  source_files_inspected:
+  - src/eval/compile_utils.py
+  - src/eval/inference_CSPO.py
+  - src/eval/inference_GRPO.py
+  - src/eval/llm_judge/agents/Agent.py
+  repository_tree:
+    status: captured
+    sha: e5af0f513868d7ece91e7ad3356dd62e0150678d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ACL 2026 (Main Conference)
+  why_used: ACL 2026 (Main Conference)
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - accelerate
+    - anytree
+    - apted
+    - babel
+    - bitsandbytes
+    - datasets
+    - deepspeed
+    - einops
+    - flash-attn
+    - httpx
+    - huggingface-hub
+    - json-repair
+    - latex2sympy2-extended
+    - liger-kernel
+    - math-verify
+    - matplotlib
+    - numpy
+    - openai
+    - packaging
+    - pandas
+    - peft
+    - pillow
+    - pycocotools
+    - python-Levenshtein
+    - python-dotenv
+    - qwen-vl-utils
+    - requests
+    - safetensors
+    - sentencepiece
+    - setuptools
+    - tensorboardX
+    - torch
+    - torchvision
+    - tqdm
+    - transformers
+    - trl
+    - wandb
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/eval/compile_utils.py,
+    src/eval/inference_CSPO.py, src/eval/inference_GRPO.py, src/eval/llm_judge/agents/Agent.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: Microsoft takes the security of our software products and services seriously.'
+  - 'Security: Please do not report security vulnerabilities through public GitHub issues.'
+  - 'Security: For security reporting information, locations, contact information, and policies,'
+  - 'Security: review the guidance in SECURITY.md.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/CSPO/blob/main/README.md
+  path: README.md
+  blob_sha: e3f5572f03cc734ba3b8ec7b27f0ebcd797979d4
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 0b0e026711564d22ff6306d466efb35bbb0d6263
+  retrieved: true
+- type: manifest
+  path: src/open-r1-multimodal/Makefile
+  blob_sha: 47999e65c24d98abb5fee6f072a43aa9d6b0c101
+  retrieved: true
+- type: manifest
+  path: src/open-r1-multimodal/setup.py
+  blob_sha: cdc353894d85be9318908fd04a2bf292c57f3547
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 962300
+    Shell: 27894
+    Makefile: 486
+- type: Git tree
+  status: captured
+  sha: e5af0f513868d7ece91e7ad3356dd62e0150678d
+  truncated: false
+- type: source_file
+  path: src/eval/compile_utils.py
+  blob_sha: 8c8c8c63d5620bda8778c133fb8bd45da319e8b3
+  retrieved: true
+- type: source_file
+  path: src/eval/inference_CSPO.py
+  blob_sha: 1ac8308a48968ddb56044d91dba958206d00d438
+  retrieved: true
+- type: source_file
+  path: src/eval/inference_GRPO.py
+  blob_sha: 76f022c2013847e77a7c942bf80ee53e7840fb85
+  retrieved: true
+- type: source_file
+  path: src/eval/llm_judge/agents/Agent.py
+  blob_sha: 0fe8066919b659b0eea1d7d39559ea6cbeacebc2
+  retrieved: true

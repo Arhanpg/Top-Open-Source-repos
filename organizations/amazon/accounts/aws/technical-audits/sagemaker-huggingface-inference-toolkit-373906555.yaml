@@ -1,0 +1,122 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:40:48+00:00'
+evidence_fingerprint: 293070621eaa0601fe8e994e0d394432129abc1ff5db1f18167a31fb3122b53f
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/sagemaker-huggingface-inference-toolkit
+  repository_id: 373906555
+  url: https://github.com/aws/sagemaker-huggingface-inference-toolkit
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-17T19:53:51Z'
+  stars: 271
+  readme_url: https://github.com/aws/sagemaker-huggingface-inference-toolkit/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7891a0cbbe9e80ff3c267e3532b870b3b7b1014e
+  manifest_paths:
+  - makefile
+  - pyproject.toml
+  - setup.py
+  source_files_inspected:
+  - src/sagemaker_huggingface_inference_toolkit/__init__.py
+  - src/sagemaker_huggingface_inference_toolkit/content_types.py
+  - src/sagemaker_huggingface_inference_toolkit/decoder_encoder.py
+  - src/sagemaker_huggingface_inference_toolkit/diffusers_utils.py
+  repository_tree:
+    status: captured
+    sha: d5484887c1eb878128909ce85958ec7cba816444
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: SageMaker Hugging Face Inference Toolkit is an open-source library for serving 🤗 Transformers and Diffusers
+    models on Amazon SageMaker. This library provides default pre-processing, predict and postprocessing for certain
+    🤗 Transformers and Diffusers models and tasks. It utilizes the SageMaker Inference Toolkit for starting up the
+    model server, which is responsible for handling inference requests.
+  why_used: SageMaker Hugging Face Inference Toolkit is an open-source library for serving 🤗 Transformers and Diffusers
+    models on Amazon SageMaker. This library provides default pre-processing, predict and postprocessing for certain
+    🤗 Transformers and Diffusers models and tasks. It utilizes the SageMaker Inference Toolkit for starting up the
+    model server, which is responsible for handling inference requests.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/sagemaker_huggingface_inference_toolkit/__init__.py,
+    src/sagemaker_huggingface_inference_toolkit/content_types.py, src/sagemaker_huggingface_inference_toolkit/decoder_encoder.py,
+    src/sagemaker_huggingface_inference_toolkit/diffusers_utils.py'
+  setup_and_usage:
+  - '💻 Getting Started with 🤗 Inference Toolkit: _needs to be adjusted -> currently pseudo code_'
+  - '💻 Getting Started with 🤗 Inference Toolkit: **Install Amazon SageMaker Python SDK**'
+  - '💻 Getting Started with 🤗 Inference Toolkit: pip install sagemaker --upgrade'
+  - '💻 Getting Started with 🤗 Inference Toolkit: **Create a Amazon SageMaker endpoint with a trained model.**'
+  - '💻 Getting Started with 🤗 Inference Toolkit: from sagemaker.huggingface import HuggingFaceModel'
+  limitations:
+  - '⚠️ Ownership & Security Disclaimer: Although this repository lives under the aws/ GitHub organization, it is
+    **co-owned by Hugging Face and AWS SageMaker** and is **not managed by AWS Security**. The code in this toolkit
+    is authored and maintained by Hugging Face.'
+  - '⚠️ Ownership & Security Disclaimer: **Reporting security issues:** Security issues in Hugging Face–maintained
+    components (this toolkit and the underlying 🤗 Transformers, Diffusers, Optimum, and related libraries) should
+    be reported to HuggingFace directly. See the Hugging Face security policy for how to report vulnerabilities.'
+  - '⚠️ Ownership & Security Disclaimer: > **Note:** This package is on route to deprecation. Hugging Face will
+    move to a fully Hugging Face–owned library for future inference images, and this repository will be archived
+    once the transition is complete.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/sagemaker-huggingface-inference-toolkit/blob/main/README.md
+  path: README.md
+  blob_sha: 7891a0cbbe9e80ff3c267e3532b870b3b7b1014e
+  retrieved: true
+- type: manifest
+  path: makefile
+  blob_sha: ba39de0d35a57569668f0e5e3ea6feb819a0fef3
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 839cac14c5a47888c340b96d4fb202bbb7f290b0
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: dd08295de5de0c7c078e135c0b7ac3174befb935
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 117740
+    Makefile: 640
+- type: Git tree
+  status: captured
+  sha: d5484887c1eb878128909ce85958ec7cba816444
+  truncated: false
+- type: source_file
+  path: src/sagemaker_huggingface_inference_toolkit/__init__.py
+  blob_sha: 5f8fe911f499186f2ee56206a5a4ac40f747df45
+  retrieved: true
+- type: source_file
+  path: src/sagemaker_huggingface_inference_toolkit/content_types.py
+  blob_sha: f0c2116941e2f51d4f587719ac82e47b01bf4643
+  retrieved: true
+- type: source_file
+  path: src/sagemaker_huggingface_inference_toolkit/decoder_encoder.py
+  blob_sha: df8d7aa3d69cc24ea5b21f818c427611598465ae
+  retrieved: true
+- type: source_file
+  path: src/sagemaker_huggingface_inference_toolkit/diffusers_utils.py
+  blob_sha: 3f70cee1f0ba66ac89a287c53d6a927690841850
+  retrieved: true

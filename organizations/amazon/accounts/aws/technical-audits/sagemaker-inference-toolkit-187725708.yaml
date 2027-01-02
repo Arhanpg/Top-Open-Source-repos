@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:48:16+00:00'
+evidence_fingerprint: 2dd9c80278888688747bd1a0f965b88425a79cc6f5911229e9a60ea3cffb7a46
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/sagemaker-inference-toolkit
+  repository_id: 187725708
+  url: https://github.com/aws/sagemaker-inference-toolkit
+  description: Serve machine learning models within a 🐳 Docker container using 🧠 Amazon SageMaker.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-11-20T20:07:41Z'
+  stars: 412
+  readme_url: https://github.com/aws/sagemaker-inference-toolkit/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 47d1af7f957159469851c684805f6d7b99fb74c4
+  manifest_paths:
+  - setup.py
+  - test/container/dummy/Dockerfile
+  - test/container/mxnet/Dockerfile
+  source_files_inspected:
+  - src/sagemaker_inference/content_types.py
+  - src/sagemaker_inference/decoder.py
+  - src/sagemaker_inference/default_handler_service.py
+  repository_tree:
+    status: captured
+    sha: 6ceea41e25040f9efe92f211dde0a54da9190618
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Serve machine learning models within a Docker container using Amazon SageMaker.
+  why_used: Serve machine learning models within a 🐳 Docker container using 🧠 Amazon SageMaker.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/sagemaker_inference/__init__.py,
+    src/sagemaker_inference/content_types.py, src/sagemaker_inference/decoder.py, src/sagemaker_inference/default_handler_service.py'
+  setup_and_usage:
+  - ':hammer_and_wrench: Installation: To install this library in your Docker image, add the following line to your
+    Dockerfile:'
+  - ':hammer_and_wrench: Installation: RUN pip3 install multi-model-server sagemaker-inference'
+  - ':hammer_and_wrench: Installation: Here is an example of a Dockerfile that installs SageMaker Inference Toolkit.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/sagemaker-inference-toolkit/blob/master/README.md
+  path: README.md
+  blob_sha: 47d1af7f957159469851c684805f6d7b99fb74c4
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 6b174cd019149e2e0003f669acc42f0c733431d8
+  retrieved: true
+- type: manifest
+  path: test/container/dummy/Dockerfile
+  blob_sha: 30b10e22dedc0c87d48989f3a75d2f0d3626f83c
+  retrieved: true
+- type: manifest
+  path: test/container/mxnet/Dockerfile
+  blob_sha: 7a20f93b57b89a0a3267d92d4e6f1897871c2515
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 117344
+    Dockerfile: 6440
+- type: Git tree
+  status: captured
+  sha: 6ceea41e25040f9efe92f211dde0a54da9190618
+  truncated: false
+- type: source_file
+  path: src/sagemaker_inference/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/sagemaker_inference/content_types.py
+  blob_sha: c6714150a1727c4825c10a52940d15c5294fc659
+  retrieved: true
+- type: source_file
+  path: src/sagemaker_inference/decoder.py
+  blob_sha: 3fb8b6772527a938a6cd6dc8d821e2a793fdabbf
+  retrieved: true
+- type: source_file
+  path: src/sagemaker_inference/default_handler_service.py
+  blob_sha: cc6e390f05beaf7a7cc40c61edf6067361bfc6f5
+  retrieved: true

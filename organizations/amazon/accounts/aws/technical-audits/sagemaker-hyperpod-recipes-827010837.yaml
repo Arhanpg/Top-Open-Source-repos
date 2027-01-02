@@ -1,0 +1,146 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:45:04+00:00'
+evidence_fingerprint: 6b6ecfed4617eb034391ccf9f0be2da712b07fd637bef2e0995328a3fe01129c
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/sagemaker-hyperpod-recipes
+  repository_id: 827010837
+  url: https://github.com/aws/sagemaker-hyperpod-recipes
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-15T00:59:42Z'
+  stars: 102
+  readme_url: https://github.com/aws/sagemaker-hyperpod-recipes/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1319e34cad6d2bb7333d91cdb8266b9d572706a6
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  - launcher/nemo/nemo_framework_launcher/Dockerfile
+  - launcher/nemo/nemo_framework_launcher/requirements.txt
+  - launcher/nemo/nemo_framework_launcher/csp_tools/aws/Dockerfile
+  source_files_inspected:
+  - launcher/nemo/nemo_framework_launcher/auto_configurator/main.py
+  - launcher/nemo/nemo_framework_launcher/launcher_scripts/main.py
+  - main.py
+  - launcher/nemo/nemo_framework_launcher/launcher_scripts/nemo_launcher/core/__init__.py
+  repository_tree:
+    status: captured
+    sha: cfd3701b63d3c356fcb09fe7cb0b81561145e313
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon SageMaker HyperPod recipes help customers get started with training and fine-tuning popular publicly
+    available foundation models in just minutes, with state-of-the-art performance. They provide a pre-configured
+    training stack that is tested and validated on Amazon SageMaker.
+  why_used: Amazon SageMaker HyperPod recipes help customers get started with training and fine-tuning popular publicly
+    available foundation models in just minutes, with state-of-the-art performance. They provide a pre-configured
+    training stack that is tested and validated on Amazon SageMaker.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - boto3
+    - hydra-core
+    - omegaconf
+    - pathspec
+    - pydantic
+    - pynvml
+    - pytest-cov
+    - pytest-subtests
+    - pytest-xdist
+    - requests
+    - ruamel.yaml
+    - sagemaker
+    - tensorboard
+    - tqdm
+    - zstandard
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: launcher/nemo/nemo_framework_launcher/auto_configurator/main.py,
+    launcher/nemo/nemo_framework_launcher/launcher_scripts/main.py, main.py, launcher/nemo/nemo_framework_launcher/launcher_scripts/nemo_launcher/core/__init__.py'
+  setup_and_usage:
+  - 'Installation: Amazon SageMaker HyperPod recipes should be installed on the head node of your HyperPod cluster
+    or on your local machine with a virtual python environment.'
+  - 'Installation: git clone --recursive git@github.com:aws/sagemaker-hyperpod-recipes.git'
+  - 'Installation: cd sagemaker-hyperpod-recipes'
+  - 'Installation: source venv/bin/activate'
+  - 'Installation: pip3 install -r requirements.txt'
+  - 'Usage Guide: When using the SageMaker HyperPod recipes, you can either create your own training script or use
+    the provided recipes which include popular publicly-available models. Based on your specific needs, you might
+    need to modify the parameters defined in the recipes for pre-training or fine-tuning. Once your configurations
+    are setup, you can run training '
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/sagemaker-hyperpod-recipes/blob/main/README.md
+  path: README.md
+  blob_sha: 1319e34cad6d2bb7333d91cdb8266b9d572706a6
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: a7ca22af5e9d5d84bd3da8c13a24f4df75e90dd0
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: c653e2acf2ce7963d589900d82e379dccd2de783
+  retrieved: true
+- type: manifest
+  path: launcher/nemo/nemo_framework_launcher/Dockerfile
+  blob_sha: b250d0dbe079e77f96de03b42fe0e8f6a41f3be9
+  retrieved: true
+- type: manifest
+  path: launcher/nemo/nemo_framework_launcher/requirements.txt
+  blob_sha: 25494fe9abfeba1a566ab3b3fa4448b12dcb0c88
+  retrieved: true
+- type: manifest
+  path: launcher/nemo/nemo_framework_launcher/csp_tools/aws/Dockerfile
+  blob_sha: 12fef3d6ce11add248d644d00eb1b61183dcd47a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 3282406
+    Shell: 1008228
+    Dockerfile: 10564
+- type: Git tree
+  status: captured
+  sha: cfd3701b63d3c356fcb09fe7cb0b81561145e313
+  truncated: false
+- type: source_file
+  path: launcher/nemo/nemo_framework_launcher/auto_configurator/main.py
+  blob_sha: 156b08679cbac9702d0676e2cf1393f6f7574a11
+  retrieved: true
+- type: source_file
+  path: launcher/nemo/nemo_framework_launcher/launcher_scripts/main.py
+  blob_sha: 67e61f01969f040640a1999c369c1ab5029bd6a8
+  retrieved: true
+- type: source_file
+  path: main.py
+  blob_sha: 97812451a7f1f59ac7a09f464a4663d34cedd4e6
+  retrieved: true
+- type: source_file
+  path: launcher/nemo/nemo_framework_launcher/launcher_scripts/nemo_launcher/core/__init__.py
+  blob_sha: 2db92b2574167fb3436c079fd7941450ae0c316b
+  retrieved: true

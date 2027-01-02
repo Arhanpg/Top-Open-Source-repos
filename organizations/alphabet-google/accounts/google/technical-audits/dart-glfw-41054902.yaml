@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:37:20+00:00'
+evidence_fingerprint: 70657a5dacd4939839bc038b1ba6e63bb5dd72e32b9f0376f0b5f257b465b133
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/dart-glfw
+  repository_id: 41054902
+  url: https://github.com/google/dart-glfw
+  description: Dart bindings for GLFW, a multiplatform library for creating windows with OpenGL contexts.
+  default_branch: master
+  license_spdx: BSD-3-Clause
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-09-23T06:26:24Z'
+  stars: 37
+  readme_url: https://github.com/google/dart-glfw/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 2a1bd41dcd6a0a633c5ee8b6bb7fdde99e9f022c
+  manifest_paths:
+  - lib/Makefile
+  source_files_inspected:
+  - lib/src/glfw_extension.cc
+  - lib/src/glfw_extension.h
+  - lib/src/instantiate_glfw_classes.cc
+  - lib/src/instantiate_glfw_classes.h
+  repository_tree:
+    status: captured
+    sha: a02e9d1c586f4aceb3d8f443f709a59236715fbc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Supports Linux and Windows. OSX is not supported due to inherent incompatibilites in the OSX UI threading
+    model, as well as Apple announcing the discontinuing of support of OpenGL on OSX (https://goo.gl/qQdeQ5).
+  why_used: Dart bindings for GLFW, a multiplatform library for creating windows with OpenGL contexts.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Dart
+    - Objective-C
+    - C
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/src/glfw_extension.cc,
+    lib/src/glfw_extension.h, lib/src/instantiate_glfw_classes.cc, lib/src/instantiate_glfw_classes.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/dart-glfw/blob/master/README.md
+  path: README.md
+  blob_sha: 2a1bd41dcd6a0a633c5ee8b6bb7fdde99e9f022c
+  retrieved: true
+- type: manifest
+  path: lib/Makefile
+  blob_sha: 7d1f2d78bad60d5ccb8ea02b805d2b2da3262e9e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 77192
+    Dart: 55522
+    Objective-C: 7088
+    C: 2578
+    Makefile: 1171
+- type: Git tree
+  status: captured
+  sha: a02e9d1c586f4aceb3d8f443f709a59236715fbc
+  truncated: false
+- type: source_file
+  path: lib/src/glfw_extension.cc
+  blob_sha: 3a8983f5548ae69f4d2aa4ffa22b0b1ed05b9c0a
+  retrieved: true
+- type: source_file
+  path: lib/src/glfw_extension.h
+  blob_sha: b83490eeb195ec8eaec94784f0e6ced0a6662739
+  retrieved: true
+- type: source_file
+  path: lib/src/instantiate_glfw_classes.cc
+  blob_sha: 23cb438bbdd9928224c604c6833b23e7b0f5ab97
+  retrieved: true
+- type: source_file
+  path: lib/src/instantiate_glfw_classes.h
+  blob_sha: ff10fbc16857e4e3c37022d833e8201b8ce3b846
+  retrieved: true

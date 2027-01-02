@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:46:40+00:00'
+evidence_fingerprint: 520fe2992d446137c0fd8b2d0ababbec9dd2960b5c7c53765b875ea69d1a25af
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/CSE-Telehealth-Samples
+  repository_id: 107320559
+  url: https://github.com/microsoft/CSE-Telehealth-Samples
+  description: Sample code and documentation for building virtual meetings with Office 365
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-11T22:57:42Z'
+  stars: 18
+  readme_url: https://github.com/microsoft/CSE-Telehealth-Samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3aa7deb6c1eafe2a704142eddadc9a52390742b0
+  manifest_paths: []
+  source_files_inspected:
+  - API/App_Start/BundleConfig.cs
+  - API/App_Start/FilterConfig.cs
+  - API/App_Start/RouteConfig.cs
+  - API/App_Start/WebApiConfig.cs
+  repository_tree:
+    status: captured
+    sha: a0445ca454844e90d9b64c2cd5830b1e62dfc65e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This solution provides sample code for services that enable telehealth virtual visits between patients
+    and care providers using Office 365. This solution is in the same spirit as the Skype for Business healthcare
+    templates, but aims to exemplify how to integrate a Skype for Business-powered virtual visit workflow into existing
+    applications, such as an EMR or billing management software using REST APIs. It is intended to serve as a reference,
+    and will likely need to be adjusted to match your particular workflow.
+  why_used: Sample code and documentation for building virtual meetings with Office 365
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - JavaScript
+    - HTML
+    - CSS
+    - ASP.NET
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: API/App_Start/BundleConfig.cs,
+    API/App_Start/FilterConfig.cs, API/App_Start/RouteConfig.cs, API/App_Start/WebApiConfig.cs'
+  setup_and_usage:
+  - 'Usage: Keep in mind that your existing logins may interfere with the sequence below - the software will prefer
+    any existing AAD logins instead of guest join, for example. It is helpful to use separate profiles or your browser''s
+    private browsing features when testing the CSE Telehealth Samples.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/CSE-Telehealth-Samples/blob/main/README.md
+  path: README.md
+  blob_sha: 3aa7deb6c1eafe2a704142eddadc9a52390742b0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 124435
+    JavaScript: 121509
+    HTML: 47950
+    CSS: 40062
+    ASP.NET: 340
+- type: Git tree
+  status: captured
+  sha: a0445ca454844e90d9b64c2cd5830b1e62dfc65e
+  truncated: false
+- type: source_file
+  path: API/App_Start/BundleConfig.cs
+  blob_sha: d4024f5222c7ba7ae5daf67283bfee9cbc838f19
+  retrieved: true
+- type: source_file
+  path: API/App_Start/FilterConfig.cs
+  blob_sha: 880f2d049c85b49baea3a8e01c11ec0fd3b0e391
+  retrieved: true
+- type: source_file
+  path: API/App_Start/RouteConfig.cs
+  blob_sha: 374f01d84505df3c209c1ae26e97c2f5f295f9aa
+  retrieved: true
+- type: source_file
+  path: API/App_Start/WebApiConfig.cs
+  blob_sha: f0e8b4cb189265a9ee25d18a5dd0e0d40660613c
+  retrieved: true

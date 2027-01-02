@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:30:31+00:00'
+evidence_fingerprint: 729a7242e8d1e4488544c9624c78ea49c0415ec9863feb41c73cdfd7518c9a0c
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/airi
+  repository_id: 841481237
+  url: https://github.com/Azure/airi
+  description: AI Reference implementaiton
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-08-13T13:31:20Z'
+  stars: 0
+  readme_url: https://github.com/Azure/airi/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 206b57adf898b23cea9602dd673107989d00bb5e
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: f95f59cce1059abcb179d524cdb2ade7bfac191c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The AI Reference Implementation (AIRI) is a modular, scalable, and secure framework designed to accelerate
+    the deployment of AI solutions on Azure. AIRI provides a pre-configured, best-practice approach that integrates
+    seamlessly with Azure’s suite of services, enabling data scientists, engineers, and organizations to rapidly
+    build and deploy AI applications.
+  why_used: AI Reference implementaiton
+  core_features:
+  - name: '**Modularity:** Customize the implementation to fit your specific project needs with modular components.'
+    description: '**Modularity:** Customize the implementation to fit your specific project needs with modular components.'
+    evidence:
+    - README.md#Key Features
+  - name: '**Security by Design:** Built-in security best practices, including private endpoints, encryption, and
+      role-based access control.'
+    description: '**Security by Design:** Built-in security best practices, including private endpoints, encryption,
+      and role-based access control.'
+    evidence:
+    - README.md#Key Features
+  - name: '**Observability:** Integrated tools for real-time monitoring, logging, and alerting, ensuring a fully
+      observable AI environment.'
+    description: '**Observability:** Integrated tools for real-time monitoring, logging, and alerting, ensuring
+      a fully observable AI environment.'
+    evidence:
+    - README.md#Key Features
+  - name: '**Scalability:** Supports scaling from small proofs of concept to large-scale, production AI deployments.'
+    description: '**Scalability:** Supports scaling from small proofs of concept to large-scale, production AI deployments.'
+    evidence:
+    - README.md#Key Features
+  - name: '**Compliance:** Designed to meet industry standards and regulatory requirements, such as GDPR, HIPAA,
+      and ISO 27001.'
+    description: '**Compliance:** Designed to meet industry standards and regulatory requirements, such as GDPR,
+      HIPAA, and ISO 27001.'
+    evidence:
+    - README.md#Key Features
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Getting Started: To start using AIRI, follow these steps:'
+  - 'Getting Started: 1. **Assess Your AI Scenario:** Determine the specific AI use case you want to implement.
+    Examples and templates are available in the examples/ directory.'
+  - 'Getting Started: 2. **Set Up Your Environment:** Follow the instructions in the Environment Setup guide to
+    install the necessary tools and authenticate with Azure.'
+  - 'Getting Started: 3. **Deploy the Implementation:** Use Terraform to deploy AIRI by referencing the module and
+    configuring it according to your needs. Detailed steps can be found in the Getting Started guide.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/airi/blob/main/README.md
+  path: README.md
+  blob_sha: 206b57adf898b23cea9602dd673107989d00bb5e
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: f95f59cce1059abcb179d524cdb2ade7bfac191c
+  truncated: false

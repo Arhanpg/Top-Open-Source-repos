@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:39:20+00:00'
+evidence_fingerprint: c7bfde29bcc53f30e2fcc69a7ad2f1fbef564592fe5b0d217091d1fbe2ef991d
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nvidia-settings
+  repository_id: 796625
+  url: https://github.com/NVIDIA/nvidia-settings
+  description: NVIDIA driver control panel
+  default_branch: main
+  license_spdx: GPL-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-01T17:13:09Z'
+  stars: 351
+  readme_url: https://github.com/NVIDIA/nvidia-settings/blob/main/samples/README
+  readme_path: samples/README
+  readme_sha: 67bfb47d07753ebd8725f6723fae0a123c02604b
+  manifest_paths:
+  - Makefile
+  - doc/Makefile
+  - samples/Makefile
+  - src/Makefile
+  - src/libXNVCtrl/Makefile
+  source_files_inspected:
+  - src/app-profiles.c
+  - src/app-profiles.h
+  - src/command-line.c
+  - src/command-line.h
+  repository_tree:
+    status: captured
+    sha: d11b23c18111b444dbd0d33a3d52814b3c5f659d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NV-CONTROL X Extension Samples
+  why_used: NVIDIA driver control panel
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/app-profiles.c,
+    src/app-profiles.h, src/command-line.c, src/command-line.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nvidia-settings/blob/main/samples/README
+  path: samples/README
+  blob_sha: 67bfb47d07753ebd8725f6723fae0a123c02604b
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 826fba9c49bb7630046ec0ced1989e8cbdff455d
+  retrieved: true
+- type: manifest
+  path: doc/Makefile
+  blob_sha: 98084719839ffe9036e6547cac6398a4850e3d96
+  retrieved: true
+- type: manifest
+  path: samples/Makefile
+  blob_sha: 7c2561b3a061f620b3f7fdaf082e0ec43ca75bc4
+  retrieved: true
+- type: manifest
+  path: src/Makefile
+  blob_sha: 9b7e9b7a76505c5207c0722445468dfff45641ca
+  retrieved: true
+- type: manifest
+  path: src/libXNVCtrl/Makefile
+  blob_sha: 214aa6d183732358c3b07084baf6a6fc0e4ceb0e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 5119577
+    Makefile: 76965
+- type: Git tree
+  status: captured
+  sha: d11b23c18111b444dbd0d33a3d52814b3c5f659d
+  truncated: false
+- type: source_file
+  path: src/app-profiles.c
+  blob_sha: 2911f34b1885ac968a4b097b5dad3f369ef50c6f
+  retrieved: true
+- type: source_file
+  path: src/app-profiles.h
+  blob_sha: b5feb14f658bb5206a7a68131e0f84e131f43b09
+  retrieved: true
+- type: source_file
+  path: src/command-line.c
+  blob_sha: 863e3710ea149d9d023cc9daa963ed1f2b8df50d
+  retrieved: true
+- type: source_file
+  path: src/command-line.h
+  blob_sha: aa0298c338cc070dcd9a34502b8df84ff221c26c
+  retrieved: true

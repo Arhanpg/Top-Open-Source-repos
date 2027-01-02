@@ -1,0 +1,155 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:49:37+00:00'
+evidence_fingerprint: f70c785efbad0c924d836bc4243123bb4c1d031fefbd8af8b956d4ebc4fcb013
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/ferret-scan-mobile
+  repository_id: 1327854667
+  url: https://github.com/awslabs/ferret-scan-mobile
+  description: On-device scanner for PII, secrets and card numbers in your files and photos. Native iOS, macOS and
+    Android apps built on the ferret-scan engine.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-25T06:08:14Z'
+  stars: 4
+  readme_url: https://github.com/awslabs/ferret-scan-mobile/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cfc2ecef4eb4b8c9807a175e4c865edd25323f8b
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - android/build.gradle.kts
+  - android/app/build.gradle.kts
+  source_files_inspected:
+  - tools/changelog/main.go
+  - android/app/src/androidTest/java/com/awslabs/ferretscan/EngineLogExposureTest.kt
+  - android/app/src/main/java/com/awslabs/ferretscan/About.kt
+  - android/app/src/main/java/com/awslabs/ferretscan/AIVerifier.kt
+  repository_tree:
+    status: captured
+    sha: c9a6c6cc48ade43784132e7fe61effa0ded57bb3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Native **iOS**, **macOS** and **Android** apps that find and review sensitive data (PII, secrets, credit
+    cards, SSNs, document/image metadata) **on-device, no network**.
+  why_used: On-device scanner for PII, secrets and card numbers in your files and photos. Native iOS, macOS and
+    Android apps built on the ferret-scan engine.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - Kotlin
+    - Go
+    - Shell
+    - Python
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/clipperhouse/uax29/v2
+    - github.com/fatih/color
+    - github.com/hhrutter/tiff
+    - github.com/ledongthuc/pdf
+    - github.com/mattn/go-colorable
+    - github.com/mattn/go-isatty
+    - github.com/mattn/go-runewidth
+    - github.com/pdfcpu/pdfcpu
+    - github.com/richardlehane/mscfb
+    - github.com/richardlehane/msoleps
+    - github.com/rwcarlsen/goexif
+    - github.com/xdg-go/stringprep
+    - go.yaml.in/yaml/v3
+    - golang.org/x/crypto
+    - golang.org/x/image
+    - golang.org/x/mobile
+    - golang.org/x/mod
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/text
+    - golang.org/x/tools
+    - gopkg.in/yaml.v3
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: tools/changelog/main.go,
+    android/app/src/androidTest/java/com/awslabs/ferretscan/EngineLogExposureTest.kt, android/app/src/main/java/com/awslabs/ferretscan/About.kt,
+    android/app/src/main/java/com/awslabs/ferretscan/AIVerifier.kt'
+  setup_and_usage: []
+  limitations:
+  - 'Verify the dependency graph (go mod verify + go vet), either platform:: make -f Makefile.ios verify'
+  - 'Verify the dependency graph (go mod verify + go vet), either platform:: > **The engine pin lives in go.mod**
+    — ferret-scan is an ordinary'
+  - 'Verify the dependency graph (go mod verify + go vet), either platform:: > versioned Go module dependency, so
+    a fresh clone builds the exact same engine and'
+  - 'Verify the dependency graph (go mod verify + go vet), either platform:: > go mod verify (the verify target
+    that gates every build) checks every'
+  - 'Verify the dependency graph (go mod verify + go vet), either platform:: > dependency''s contents against the
+    hashes in go.sum. The same version is parsed'
+  - 'Verify the dependency graph (go mod verify + go vet), either platform:: > out of go.mod for the About screen
+    on both platforms, so what is displayed can'
+  - 'Verify the dependency graph (go mod verify + go vet), either platform:: > never disagree with what was linked.
+    To build against a different engine:'
+  - 'Verify the dependency graph (go mod verify + go vet), either platform:: > go get github.com/awslabs/ferret-scan/v2@'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/ferret-scan-mobile/blob/main/README.md
+  path: README.md
+  blob_sha: cfc2ecef4eb4b8c9807a175e4c865edd25323f8b
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 08efb0c64ef96822b8c562ca35c478150aff699a
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 70fa52272694c16d9f252c14c21aac94a9388de0
+  retrieved: true
+- type: manifest
+  path: android/build.gradle.kts
+  blob_sha: cb29a613a5fccf916a27588bbdcf2c34d7568870
+  retrieved: true
+- type: manifest
+  path: android/app/build.gradle.kts
+  blob_sha: 248b8ef88a2cfe2a82c0f7c6b162f67127d1b79e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 1831563
+    Kotlin: 1277558
+    Go: 159844
+    Shell: 73130
+    Python: 7670
+    Makefile: 502
+- type: Git tree
+  status: captured
+  sha: c9a6c6cc48ade43784132e7fe61effa0ded57bb3
+  truncated: false
+- type: source_file
+  path: tools/changelog/main.go
+  blob_sha: 8b0ad9fcc80952f2c4b23609aa1b05d14ed761b9
+  retrieved: true
+- type: source_file
+  path: android/app/src/androidTest/java/com/awslabs/ferretscan/EngineLogExposureTest.kt
+  blob_sha: d751c6bebf2dea5e39a72c3cedaf011591bf1288
+  retrieved: true
+- type: source_file
+  path: android/app/src/main/java/com/awslabs/ferretscan/About.kt
+  blob_sha: 457826aa074683206f1e6b8451034ab7ef0720aa
+  retrieved: true
+- type: source_file
+  path: android/app/src/main/java/com/awslabs/ferretscan/AIVerifier.kt
+  blob_sha: 7c8059cebafe90aefb8857a8e63ee7f5a105180e
+  retrieved: true

@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:39:36+00:00'
+evidence_fingerprint: e56c9ecec878f289c29b00a2133e9e2b39cb95bb30d14689c72b8710abb53456
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/fluent-plugin-iis
+  repository_id: 94351952
+  url: https://github.com/GoogleCloudPlatform/fluent-plugin-iis
+  description: IIS Input Plugin for Fluentd
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-01T15:00:52Z'
+  stars: 2
+  readme_url: https://github.com/GoogleCloudPlatform/fluent-plugin-iis/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 83f9c5a2caa3f0204a20443cc981140b86a65f68
+  manifest_paths:
+  - Gemfile
+  source_files_inspected:
+  - lib/fluent/plugin/in_iis.rb
+  - lib/fluent/plugin/log_directives.rb
+  - lib/fluent/plugin/log_state.rb
+  - lib/fluent/plugin/position.rb
+  repository_tree:
+    status: captured
+    sha: 6c1cf2e9100d4099efaf2f0bde7db2d5ca7bc3a6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'TODO(talarico): Write me.'
+  why_used: IIS Input Plugin for Fluentd
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/fluent/plugin/in_iis.rb,
+    lib/fluent/plugin/log_directives.rb, lib/fluent/plugin/log_state.rb, lib/fluent/plugin/position.rb'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/fluent-plugin-iis/blob/master/README.md
+  path: README.md
+  blob_sha: 83f9c5a2caa3f0204a20443cc981140b86a65f68
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: fa75df15632305f9badb9a7ac0028e4b2ef4d221
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 51108
+- type: Git tree
+  status: captured
+  sha: 6c1cf2e9100d4099efaf2f0bde7db2d5ca7bc3a6
+  truncated: false
+- type: source_file
+  path: lib/fluent/plugin/in_iis.rb
+  blob_sha: f4dc3ab6149a372e0b0b2bc04c4929a053ae4103
+  retrieved: true
+- type: source_file
+  path: lib/fluent/plugin/log_directives.rb
+  blob_sha: f63820ccbe14322595287291d948b00b353c290a
+  retrieved: true
+- type: source_file
+  path: lib/fluent/plugin/log_state.rb
+  blob_sha: 5ae20c9e16c1d75a151d41ea8bdfd6b4eceb1219
+  retrieved: true
+- type: source_file
+  path: lib/fluent/plugin/position.rb
+  blob_sha: e832fc6aab5d541be92bfc4b1a45648656e31f3b
+  retrieved: true

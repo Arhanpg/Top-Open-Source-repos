@@ -1,0 +1,130 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:37:44+00:00'
+evidence_fingerprint: 72f0db07a61fd11eaf58dd5388aafc949e06cfea9d6cc8efca195cd59ce0a422
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-ipc-ai-saas
+  repository_id: 364504727
+  url: https://github.com/aws-samples/amazon-ipc-ai-saas
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-04-11T08:08:24Z'
+  stars: 10
+  readme_url: https://github.com/aws-samples/amazon-ipc-ai-saas/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1532caaf56b3617d2e92a9fc6b5c9063775a3d5e
+  manifest_paths:
+  - source/package.json
+  - source/containers/body-detection/Dockerfile
+  - source/containers/face-comparison/Dockerfile
+  - source/containers/face-detection/Dockerfile
+  source_files_inspected:
+  - source/lambda/main.py
+  - source/lib/ipc-ai-saas-stack.ts
+  - deployment/build-customized-ecr.sh
+  - deployment/build-ecr.sh
+  repository_tree:
+    status: captured
+    sha: ba0b187dcbe5b117e8ccf8e665eb5ac7821d726c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 中文
+  why_used: 中文
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - TypeScript
+    - Dockerfile
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/assert'
+    - '@aws-cdk/aws-apigateway'
+    - '@aws-cdk/aws-iam'
+    - '@aws-cdk/aws-lambda'
+    - '@aws-cdk/aws-s3'
+    - '@aws-cdk/aws-sagemaker'
+    - '@aws-cdk/core'
+    - '@types/jest'
+    - '@types/node'
+    - aws-cdk
+    - cdk-bootstrapless-synthesizer
+    - jest
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/lambda/main.py,
+    source/lib/ipc-ai-saas-stack.ts, deployment/build-customized-ecr.sh, deployment/build-ecr.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-ipc-ai-saas/blob/main/README.md
+  path: README.md
+  blob_sha: 1532caaf56b3617d2e92a9fc6b5c9063775a3d5e
+  retrieved: true
+- type: manifest
+  path: source/package.json
+  blob_sha: 956cad3d416ba4bc60e2369352ad333771267e89
+  retrieved: true
+- type: manifest
+  path: source/containers/body-detection/Dockerfile
+  blob_sha: 2be29488827ba1cd01a2ae4a98893deaab70f0bc
+  retrieved: true
+- type: manifest
+  path: source/containers/face-comparison/Dockerfile
+  blob_sha: 3d856804758fafac9c97dde69c8f5c108e1b4706
+  retrieved: true
+- type: manifest
+  path: source/containers/face-detection/Dockerfile
+  blob_sha: bec095b0f7d6ef0ac0ce3b300d939bdfb8e19fbd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 64949
+    Shell: 15227
+    TypeScript: 9546
+    Dockerfile: 7576
+    JavaScript: 593
+- type: Git tree
+  status: captured
+  sha: ba0b187dcbe5b117e8ccf8e665eb5ac7821d726c
+  truncated: false
+- type: source_file
+  path: source/lambda/main.py
+  blob_sha: 303ef748e72671c24f5e06ad6371f670f046f5bd
+  retrieved: true
+- type: source_file
+  path: source/lib/ipc-ai-saas-stack.ts
+  blob_sha: c943ea3f75e634af13dcaa7804af11a1e66468c4
+  retrieved: true
+- type: source_file
+  path: deployment/build-customized-ecr.sh
+  blob_sha: d0e898f0891b258a4adec2959dbc6c637630e368
+  retrieved: true
+- type: source_file
+  path: deployment/build-ecr.sh
+  blob_sha: afc601d857093e5ee20bb9624929ad5129799f94
+  retrieved: true

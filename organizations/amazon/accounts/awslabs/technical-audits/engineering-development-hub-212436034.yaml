@@ -1,0 +1,129 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:41:04+00:00'
+evidence_fingerprint: 526dad2540586c6c03cb078685ace7dd4e4196ab4a046b35eb92108da0922189
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/engineering-development-hub
+  repository_id: 212436034
+  url: https://github.com/awslabs/engineering-development-hub
+  description: Engineering Development Hub (EDH) is a solution that helps customers deploy and operate a multiuser
+    environment for computationally intensive workflows.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-18T08:08:28Z'
+  stars: 147
+  readme_url: https://github.com/awslabs/engineering-development-hub/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d406bba0d44c1f03a0a6079a281709f8b17640bb
+  manifest_paths:
+  - source/requirements.txt
+  - installer/resources/src/requirements.txt
+  - installer/resources/functions/UsbAllowlistResolver/requirements.txt
+  - installer/resources/src/helpers/cdk/cross_region/setup.py
+  source_files_inspected:
+  - source/soca/cluster_manager/mesh_sidecar/app.py
+  - source/soca/cluster_manager/overlay_daemon/__main__.py
+  - source/soca/cluster_manager/tools/edhctl/app.py
+  - source/soca/cluster_manager/tools/j2generator/app.py
+  repository_tree:
+    status: captured
+    sha: 971b837632500c8f0e25f94a17c47c5ee284727f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Engineering Development Hub (EDH) is a complete environment designed to help you run your engineering
+    workloads on AWS and run your simulations at scale.
+  why_used: Engineering Development Hub (EDH) is a solution that helps customers deploy and operate a multiuser
+    environment for computationally intensive workflows.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    - Jinja
+    - Shell
+    - C
+    frameworks_and_libraries: []
+    dependencies:
+    - Babel
+    - PyYAML
+    - aws-cdk-lib
+    - boto3
+    - botocore
+    - colored
+    - cryptography
+    - email-validator
+    - jinja2
+    - psycopg
+    - pydantic
+    - questionary
+    - requests
+    - rich
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/soca/cluster_manager/mesh_sidecar/app.py,
+    source/soca/cluster_manager/overlay_daemon/__main__.py, source/soca/cluster_manager/tools/edhctl/app.py, source/soca/cluster_manager/tools/j2generator/app.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/engineering-development-hub/blob/main/README.md
+  path: README.md
+  blob_sha: d406bba0d44c1f03a0a6079a281709f8b17640bb
+  retrieved: true
+- type: manifest
+  path: source/requirements.txt
+  blob_sha: aeb934fb62d460b1228166c3086d5436942f6f4c
+  retrieved: true
+- type: manifest
+  path: installer/resources/src/requirements.txt
+  blob_sha: 6dbf8ca32711d749687381636e3a495d6725a356
+  retrieved: true
+- type: manifest
+  path: installer/resources/functions/UsbAllowlistResolver/requirements.txt
+  blob_sha: f4d039ac8cefbd159f4abe6bdaaeb7a51a103069
+  retrieved: true
+- type: manifest
+  path: installer/resources/src/helpers/cdk/cross_region/setup.py
+  blob_sha: d86f77d7be54b481ce0fe82747c77a877a19e1a4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 8446265
+    HTML: 2094978
+    Jinja: 721383
+    Shell: 415628
+    C: 3268
+- type: Git tree
+  status: captured
+  sha: 971b837632500c8f0e25f94a17c47c5ee284727f
+  truncated: false
+- type: source_file
+  path: source/soca/cluster_manager/mesh_sidecar/app.py
+  blob_sha: c5579a7307a531f6951c256464ca0bacc5b361a4
+  retrieved: true
+- type: source_file
+  path: source/soca/cluster_manager/overlay_daemon/__main__.py
+  blob_sha: a91e8ff9eaa619609ba1630197a84da56f9f7ace
+  retrieved: true
+- type: source_file
+  path: source/soca/cluster_manager/tools/edhctl/app.py
+  blob_sha: ea8893cc8f8262ededea875e55384be17ed3bd4d
+  retrieved: true
+- type: source_file
+  path: source/soca/cluster_manager/tools/j2generator/app.py
+  blob_sha: 11a493d9a8e8be9fa85bd21de936b2b2abd92d86
+  retrieved: true

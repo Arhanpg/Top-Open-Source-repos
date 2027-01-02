@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:40:24+00:00'
+evidence_fingerprint: 56329e48999165afe91845615dd410e66dfe9bc9bd7f8291f67e43104b301fb8
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/nvidia-tal
+  repository_id: 788536641
+  url: https://github.com/NVIDIA/nvidia-tal
+  description: Telemetry abstraction layer
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-24T20:57:06Z'
+  stars: 2
+  readme_url: https://github.com/NVIDIA/nvidia-tal/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: d46584b1bafb187c0b30eb9790530bd0453c6855
+  manifest_paths: []
+  source_files_inspected:
+  - lib/include/nst/types.hpp
+  - lib/include/tal.hpp
+  - lib/include/tal_module.hpp
+  - lib/include/tal_nst.hpp
+  repository_tree:
+    status: captured
+    sha: 63d49d74b9884e72637247f8c4e8b0b08de0a18b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Author: Deepak kamat Rohit Pai'
+  why_used: Telemetry abstraction layer
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - Meson
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/include/nst/types.hpp,
+    lib/include/tal.hpp, lib/include/tal_module.hpp, lib/include/tal_nst.hpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/nvidia-tal/blob/develop/README.md
+  path: README.md
+  blob_sha: d46584b1bafb187c0b30eb9790530bd0453c6855
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 727383
+    Python: 38634
+    Meson: 18955
+    Shell: 1949
+- type: Git tree
+  status: captured
+  sha: 63d49d74b9884e72637247f8c4e8b0b08de0a18b
+  truncated: false
+- type: source_file
+  path: lib/include/nst/types.hpp
+  blob_sha: b8047143c1b0d7689a968fa600e43d8d28f3e831
+  retrieved: true
+- type: source_file
+  path: lib/include/tal.hpp
+  blob_sha: 4dfe64defc1895bc1f685a7dd0cf0c8ca8f7017c
+  retrieved: true
+- type: source_file
+  path: lib/include/tal_module.hpp
+  blob_sha: e08dd75a4ac77c34c4710f70fda549de64531a68
+  retrieved: true
+- type: source_file
+  path: lib/include/tal_nst.hpp
+  blob_sha: af2a0d67dc1dcc98e91ba4f60bc9e64337c2e13a
+  retrieved: true

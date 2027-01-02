@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:48:00+00:00'
+evidence_fingerprint: e8d477a3599600af6a4d3eaf185c439a6f64aad54d577f006e0a4d1eb3207708
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/dart_cli_pkg
+  repository_id: 190057522
+  url: https://github.com/google/dart_cli_pkg
+  description: A set of Grinder tasks that make it easy to release a Dart command-line application
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-15T03:53:13Z'
+  stars: 62
+  readme_url: https://github.com/google/dart_cli_pkg/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 439b290f6de58b1897ba47d1ff81e14d5d75b730
+  manifest_paths:
+  - browser_library_test/package.json
+  source_files_inspected:
+  - browser_library_test/lib/import.js
+  - browser_library_test/lib/require.js
+  - browser_library_test/webpack.config.js
+  repository_tree:
+    status: captured
+    sha: 6b5f305ffe29e891e2253faf8b4141087a1d2a28
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This package provides a set of [Grinder][] tasks that make it easy to release a Dart command-line application
+    on many different release channels, to Dart users and non-Dart users alike. It also integrates with Travis CI
+    to make it easy to automatically deploy packages.
+  why_used: A set of Grinder tasks that make it easy to release a Dart command-line application
+  core_features: []
+  technology_stack:
+    languages:
+    - Dart
+    - JavaScript
+    - HTML
+    - Shell
+    - Mustache
+    frameworks_and_libraries: []
+    dependencies:
+    - '@jspm/generator'
+    - '@rollup/plugin-commonjs'
+    - '@rollup/plugin-node-resolve'
+    - browserify
+    - cli-pkg-test
+    - esbuild
+    - esmify
+    - prettier
+    - rollup
+    - vite
+    - webpack
+    - webpack-cli
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: browser_library_test/lib/import.js,
+    browser_library_test/lib/require.js, browser_library_test/webpack.config.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/dart_cli_pkg/blob/main/README.md
+  path: README.md
+  blob_sha: 439b290f6de58b1897ba47d1ff81e14d5d75b730
+  retrieved: true
+- type: manifest
+  path: browser_library_test/package.json
+  blob_sha: ab6ed04d040ece722202da4aee0ad21b2ff79b9d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Dart: 324094
+    JavaScript: 4478
+    HTML: 2984
+    Shell: 1065
+    Mustache: 373
+- type: Git tree
+  status: captured
+  sha: 6b5f305ffe29e891e2253faf8b4141087a1d2a28
+  truncated: false
+- type: source_file
+  path: browser_library_test/lib/import.js
+  blob_sha: cc50224669e4eae18c96d4b6a809b74654198334
+  retrieved: true
+- type: source_file
+  path: browser_library_test/lib/require.js
+  blob_sha: 1bafc6f5b792c35bae8dd0e6e89f538142c509a9
+  retrieved: true
+- type: source_file
+  path: browser_library_test/webpack.config.js
+  blob_sha: ba46a8ff3af2b16da4847ac9d396fc0f1babd331
+  retrieved: true

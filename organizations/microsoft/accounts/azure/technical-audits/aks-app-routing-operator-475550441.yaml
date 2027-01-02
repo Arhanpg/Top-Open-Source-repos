@@ -1,0 +1,204 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:36:56+00:00'
+evidence_fingerprint: db4ae5cb08551a58baef84d75f06f41e3b531da65e4dff7bd2294f1efbade9ca
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/aks-app-routing-operator
+  repository_id: 475550441
+  url: https://github.com/Azure/aks-app-routing-operator
+  description: Kubernetes operator that implements AKS Application Routing
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-09T22:10:45Z'
+  stars: 40
+  readme_url: https://github.com/Azure/aks-app-routing-operator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 68b2f5473f00dd0dac51cddd2842ef6f14c14284
+  manifest_paths:
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - cmd/e2e/main.go
+  - cmd/main.go
+  - cmd/operator/main.go
+  - pkg/clients/default-domain/cached_client.go
+  repository_tree:
+    status: captured
+    sha: 436dbed395fafd9096985756918ef1be4ec6b3b7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A Kubernetes operator that manages resources related to AKS Application Routing functionality.
+  why_used: Kubernetes operator that implements AKS Application Routing
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - HCL
+    - Makefile
+    - Shell
+    - Dockerfile
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - cel.dev/expr
+    - github.com/AdaLogics/go-fuzz-headers
+    - github.com/Azure/azure-sdk-for-go/sdk/azcore
+    - github.com/Azure/azure-sdk-for-go/sdk/azidentity
+    - github.com/Azure/azure-sdk-for-go/sdk/internal
+    - github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/authorization/armauthorization/v2
+    - github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/containerregistry/armcontainerregistry
+    - github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/containerservice/armcontainerservice/v8
+    - github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/dns/armdns
+    - github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/internal
+    - github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/keyvault/armkeyvault
+    - github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/msi/armmsi
+    - github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/network/armnetwork
+    - github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/privatedns/armprivatedns
+    - github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/resources/armresources
+    - github.com/Azure/azure-sdk-for-go/sdk/security/keyvault/azcertificates
+    - github.com/Azure/azure-sdk-for-go/sdk/security/keyvault/internal
+    - github.com/Azure/go-autorest
+    - github.com/Azure/go-autorest/autorest
+    - github.com/Azure/go-autorest/autorest/adal
+    - github.com/Azure/go-autorest/autorest/date
+    - github.com/Azure/go-autorest/autorest/to
+    - github.com/Azure/go-autorest/logger
+    - github.com/Azure/go-autorest/tracing
+    - github.com/Azure/secrets-store-csi-driver-provider-azure
+    - github.com/AzureAD/microsoft-authentication-library-for-go
+    - github.com/Microsoft/hcsshim
+    - github.com/agnivade/levenshtein
+    - github.com/antlr4-go/antlr/v4
+    - github.com/beorn7/perks
+    - github.com/blang/semver/v4
+    - github.com/cenkalti/backoff/v5
+    - github.com/cespare/xxhash/v2
+    - github.com/cjlapao/common-go
+    - github.com/containerd/cgroups/v3
+    - github.com/containerd/containerd
+    - github.com/containerd/continuity
+    - github.com/containerd/errdefs
+    - github.com/containerd/log
+    - github.com/containerd/platforms
+    - github.com/davecgh/go-spew
+    - github.com/distribution/reference
+    - github.com/docker/cli
+    - github.com/docker/distribution
+    - github.com/docker/docker
+    - github.com/docker/docker-credential-helpers
+    - github.com/docker/go-connections
+    - github.com/docker/go-metrics
+    - github.com/dominikbraun/graph
+    - github.com/emicklei/go-restful/v3
+    - github.com/evanphx/json-patch/v5
+    - github.com/felixge/httpsnoop
+    - github.com/fsnotify/fsnotify
+    - github.com/fxamacker/cbor/v2
+    - github.com/go-ini/ini
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/go-logr/zapr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/gobwas/glob
+    - github.com/gogo/protobuf
+    - github.com/golang-jwt/jwt/v4
+    - github.com/golang-jwt/jwt/v5
+    - github.com/golang/glog
+    - github.com/google/btree
+    - github.com/google/cel-go
+    - github.com/google/gnostic-models
+    - github.com/google/go-cmp
+    - github.com/google/uuid
+    - github.com/gorilla/mux
+    - github.com/grpc-ecosystem/grpc-gateway/v2
+    - github.com/hashicorp/errwrap
+    - github.com/hashicorp/go-multierror
+    - github.com/inconshreveable/mousetrap
+    - github.com/josharian/intern
+    - github.com/json-iterator/go
+    - github.com/klauspost/compress
+    - github.com/kylelemons/godebug
+    - github.com/mailru/easyjson
+    - github.com/microsoft/kiota-abstractions-go
+    - github.com/microsoft/kiota-authentication-azure-go
+    - github.com/microsoft/kiota-http-go
+    - github.com/microsoft/kiota-serialization-form-go
+    - github.com/microsoft/kiota-serialization-json-go
+    - github.com/microsoft/kiota-serialization-multipart-go
+    - github.com/microsoft/kiota-serialization-text-go
+    - github.com/microsoftgraph/msgraph-sdk-go
+    - github.com/microsoftgraph/msgraph-sdk-go-core
+    - github.com/moby/locker
+    - github.com/moby/sys/mountinfo
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/munnerz/goautoneg
+    - github.com/onsi/ginkgo/v2
+    - github.com/open-policy-agent/frameworks/constraint
+    - github.com/open-policy-agent/gatekeeper/v3
+    - github.com/open-policy-agent/opa
+    - github.com/opencontainers/go-digest
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/e2e/main.go, cmd/main.go,
+    cmd/operator/main.go, pkg/clients/default-domain/cached_client.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/aks-app-routing-operator/blob/main/README.md
+  path: README.md
+  blob_sha: 68b2f5473f00dd0dac51cddd2842ef6f14c14284
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 3c84953f791f607c295554859434bb82510c3508
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 7d70f275ddfbfdccf1aa640aabf5594a33226e53
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 1432596
+    HCL: 15287
+    Makefile: 4870
+    Shell: 3116
+    Dockerfile: 2008
+    HTML: 94
+- type: Git tree
+  status: captured
+  sha: 436dbed395fafd9096985756918ef1be4ec6b3b7
+  truncated: false
+- type: source_file
+  path: cmd/e2e/main.go
+  blob_sha: 49f3bcab797224e1343f89b567d1baee18e5383d
+  retrieved: true
+- type: source_file
+  path: cmd/main.go
+  blob_sha: da6148e824d1fbae13cd12228c20c5ca212703b1
+  retrieved: true
+- type: source_file
+  path: cmd/operator/main.go
+  blob_sha: 615299bfbfcf2745c50956172f29c9f4213bb97a
+  retrieved: true
+- type: source_file
+  path: pkg/clients/default-domain/cached_client.go
+  blob_sha: ed9d9c2da7da8768c53530cd89225958f356fa74
+  retrieved: true

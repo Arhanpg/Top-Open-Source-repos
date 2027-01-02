@@ -1,0 +1,165 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:40:56+00:00'
+evidence_fingerprint: 4fdd694f1194a3b7e060040c870bc19d337599d03d8efa38b08cf39d594152c9
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-ivs-auto-captions-web-demo
+  repository_id: 376856750
+  url: https://github.com/aws-samples/amazon-ivs-auto-captions-web-demo
+  description: An experimental solution to illustrate how Amazon Transcribe can be used in conjunction with Amazon
+    IVS to deliver real-time captions for live streams.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-03-11T15:39:12Z'
+  stars: 62
+  readme_url: https://github.com/aws-samples/amazon-ivs-auto-captions-web-demo/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8d55202b70dc2266cc6a04d6f9604cace9fe060f
+  manifest_paths:
+  - configuration/package.json
+  - deployment/package.json
+  - serverless/stream-server/Dockerfile
+  - serverless/transcribe-server/Dockerfile
+  - serverless/transcribe-server/package.json
+  - serverless/translate-server/Dockerfile
+  source_files_inspected:
+  - web-ui/player-app/src/assets/icons/index.js
+  - web-ui/player-app/src/components/App/App.js
+  - web-ui/player-app/src/components/App/index.js
+  - web-ui/player-app/src/components/ClosedCaptionPlayer/index.js
+  repository_tree:
+    status: captured
+    sha: 974d868eda54276d8983cbee6459e1d2f73ade21
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!CAUTION] > **This code sample is a proof of concept designed exclusively for educational purposes**.
+    It is **not** intended for production use. Its primary goal is to help you understand the concepts and capabilities
+    of AWS services. **DO NOT** use this solution in any production environment. By using this solution, you understand
+    and accept its risks and limitations.'
+  why_used: An experimental solution to illustrate how Amazon Transcribe can be used in conjunction with Amazon
+    IVS to deliver real-time captions for live streams.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Shell
+    - CSS
+    - Dockerfile
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-apigatewayv2'
+    - '@aws-sdk/client-dynamodb'
+    - '@aws-sdk/client-ec2'
+    - '@aws-sdk/client-ecs'
+    - '@aws-sdk/client-ivs'
+    - '@aws-sdk/client-transcribe-streaming'
+    - archiver
+    - js-yaml
+    - js-yaml-cloudformation-schema
+    - lodash
+    - minimist
+    - ws
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: web-ui/player-app/src/assets/icons/index.js,
+    web-ui/player-app/src/components/App/App.js, web-ui/player-app/src/components/App/index.js, web-ui/player-app/src/components/ClosedCaptionPlayer/index.js'
+  setup_and_usage: []
+  limitations:
+  - '⛔️ This demo is experimental, and should only be used for educational purposes. Do not use this solution in
+    any production environment. By deploying this solution, you understand and accept its risks and limitations.:
+    ⚠️ *Deploying this demo application in your AWS account will create and consume AWS resources, which will cost
+    money.*'
+  - '⛔️ This demo is experimental, and should only be used for educational purposes. Do not use this solution in
+    any production environment. By deploying this solution, you understand and accept its risks and limitations.:
+    To get the demo running in your own AWS account, follow these instructions.'
+  - '⛔️ This demo is experimental, and should only be used for educational purposes. Do not use this solution in
+    any production environment. By deploying this solution, you understand and accept its risks and limitations.:
+    1. If you do not have an AWS account, please see How do I create and activate a new Amazon Web Services account?'
+  - '⛔️ This demo is experimental, and should only be used for educational purposes. Do not use this solution in
+    any production environment. By deploying this solution, you understand and accept its risks and limitations.:
+    2. Log into the AWS console if you are not already. Note: If you are logged in as an IAM user, ensure your account
+    has permissions to create and manage the necessary resources and components for this application.'
+  - '⛔️ This demo is experimental, and should only be used for educational purposes. Do not use this solution in
+    any production environment. By deploying this solution, you understand and accept its risks and limitations.:
+    3. Follow the instructions for deploying to AWS.'
+  - '⚠️ Known issues and limitations: * The solution was built for demonstration purposes only and **not for production
+    use**.'
+  - '⚠️ Known issues and limitations: * The solution requires streaming to an ECS container instead of directly
+    to Amazon IVS, which may add points of failure and additional latency.'
+  - '⚠️ Known issues and limitations: * The solution is currently **limited to a maximum connected viewers of ~200**
+    (this limitation comes from the captions delivery mechanism, not Amazon IVS). Starting from 200 connected users
+    and up, the execution time of the process to deliver the captions to connected clients increases and causes
+    a timeout in the Lambda function (which is set at 3'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-ivs-auto-captions-web-demo/blob/main/README.md
+  path: README.md
+  blob_sha: 8d55202b70dc2266cc6a04d6f9604cace9fe060f
+  retrieved: true
+- type: manifest
+  path: configuration/package.json
+  blob_sha: d11dd6da158b1ead285ce93d47df7b01b11f3d24
+  retrieved: true
+- type: manifest
+  path: deployment/package.json
+  blob_sha: 97e8529002b58c81aaa53d72997dbaee928559f4
+  retrieved: true
+- type: manifest
+  path: serverless/stream-server/Dockerfile
+  blob_sha: 40212f1af51b29e2c43c46f12f9344153b4408e9
+  retrieved: true
+- type: manifest
+  path: serverless/transcribe-server/Dockerfile
+  blob_sha: 16874cb819129496f19d887ee5405f2e607dd31e
+  retrieved: true
+- type: manifest
+  path: serverless/transcribe-server/package.json
+  blob_sha: f0268dc1924c624a9f5503f6618cf642a3f03648
+  retrieved: true
+- type: manifest
+  path: serverless/translate-server/Dockerfile
+  blob_sha: a5edeb6ed8504f751cb02ea6d21581912c9a4db7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 76583
+    Shell: 21065
+    CSS: 6050
+    Dockerfile: 3291
+    HTML: 836
+- type: Git tree
+  status: captured
+  sha: 974d868eda54276d8983cbee6459e1d2f73ade21
+  truncated: false
+- type: source_file
+  path: web-ui/player-app/src/assets/icons/index.js
+  blob_sha: f589ee2f404b4eddbdd1b84d8833baeaa6aab65f
+  retrieved: true
+- type: source_file
+  path: web-ui/player-app/src/components/App/App.js
+  blob_sha: 5454e6399f69e70796a33fdeaeb30b3d5be0bd4f
+  retrieved: true
+- type: source_file
+  path: web-ui/player-app/src/components/App/index.js
+  blob_sha: 9122fa1a9e0c3dd7a64fc53cf505307b751d8389
+  retrieved: true
+- type: source_file
+  path: web-ui/player-app/src/components/ClosedCaptionPlayer/index.js
+  blob_sha: a736d93ec36777e6f85007a42bfc66683ee8cfc7
+  retrieved: true

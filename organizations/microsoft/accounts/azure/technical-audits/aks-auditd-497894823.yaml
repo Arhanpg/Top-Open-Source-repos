@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2027-01-02T09:39:04+00:00'
+evidence_fingerprint: 482b2a0385daca1cfeb7e116f0164a84da5640f59f28937ee11509d594fd745e
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/aks-auditd
+  repository_id: 497894823
+  url: https://github.com/Azure/aks-auditd
+  description: aks-auditd provides an easy and highly configurable way to gain visibility into your AKS worker node
+    and container kernel level activity. It does this by using auditd and audit rules mounted in a Daemonset as
+    ConfigMaps.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-05-30T11:36:41Z'
+  stars: 5
+  readme_url: https://github.com/Azure/aks-auditd/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f4a02d81128ac7fc25c7cb9e9cde259f72a02f15
+  manifest_paths:
+  - image/Dockerfile
+  source_files_inspected:
+  - image/app/monitor.sh
+  - image/app/setup.sh
+  - image/entrypoint.sh
+  repository_tree:
+    status: captured
+    sha: a26400985e1200ad4c9f4e22416e1f86c8c5958d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '*aks-auditd* provides you with an easy and highly configurable way to gain visibility into your AKS
+    worker node and container kernel level activity. If you are running a multi-tenant cluster, having visibility
+    into your AKS worker node activity is critical and the Kubernetes API server logs aren''t always be enough.
+    auditd provides a good solution to this.'
+  why_used: aks-auditd provides an easy and highly configurable way to gain visibility into your AKS worker node
+    and container kernel level activity. It does this by using auditd and audit rules mounted in a Daemonset as
+    ConfigMaps.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: image/app/monitor.sh,
+    image/app/setup.sh, image/entrypoint.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/aks-auditd/blob/main/README.md
+  path: README.md
+  blob_sha: f4a02d81128ac7fc25c7cb9e9cde259f72a02f15
+  retrieved: true
+- type: manifest
+  path: image/Dockerfile
+  blob_sha: 83b1f6745e94e32ee90cb07aad597baf29da2e7a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 712
+    Dockerfile: 174
+- type: Git tree
+  status: captured
+  sha: a26400985e1200ad4c9f4e22416e1f86c8c5958d
+  truncated: false
+- type: source_file
+  path: image/app/monitor.sh
+  blob_sha: 4521c58b0f53d0f4b5944a7d713a8373712115e5
+  retrieved: true
+- type: source_file
+  path: image/app/setup.sh
+  blob_sha: ac3364ee451af4ff984b8e2459162779363a6da1
+  retrieved: true
+- type: source_file
+  path: image/entrypoint.sh
+  blob_sha: 96789c388189a1424831f0f847ce9f49e80b3e12
+  retrieved: true
