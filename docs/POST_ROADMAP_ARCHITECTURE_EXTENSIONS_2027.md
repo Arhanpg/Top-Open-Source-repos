@@ -85,3 +85,17 @@ Evaluate MoneyPrinterTurbo: provider registries, typed request schemas, async ru
 - **Phase 18:** Keep a versioned source catalogue with upstream commit, inspection date, endpoint/version changes and regression review.
 
 Distinguish observed source facts from marketing claims and inference. No code transplant without license and dependency review.
+
+
+## Top-Open-Source-repos phases 19–21 — adoption provenance and reproducible source review
+
+### Phase 19 — Immutable source identity and archive provenance
+For every reviewed repository record canonical owner/name, source URL, exact commit/tag or package release, inspection date, retrieved archive SHA-256, license files/notices, file inventory and whether the analysis used source code, documentation or generated metadata. Archive filename or branch name is not an immutable source revision. Do not claim a pinned commit when only a ZIP snapshot was provided.
+
+### Phase 20 — Dependency, plugin and nested-license review
+Extend repository dossiers to distinguish root license from per-directory/component licenses, fonts, images, models, datasets, vendored binaries, plugin scripts and transitive dependencies. Flag mixed-license or unknown-license packages for manual review. Separate adopt, adapt, reference-only and do-not-adopt decisions, with explicit redistribution and execution status.
+
+### Phase 21 — Reproducible adoption decision and maintenance watch
+Require a claim-to-file/source map, exact evidence line/path, test/benchmark status, compatibility matrix, known limitations, security review, maintenance signals and reviewer decision. Separate popularity/community stars from code quality, safety, support and fit. Revalidate source pins on new releases and mark stale findings rather than silently assuming they remain current.
+
+These phases formalize the evidence standards for the catalogue; they do not automate code transplantation or imply source execution.
